@@ -87207,9 +87207,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
     ],
-    "notes": "R-92: named on 1909%E2%80%9310_Manchester_United_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1909%E2%80%9310_Manchester_United_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "john-swann-1865",
@@ -87243,9 +87244,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
     ],
-    "notes": "R-92: named on 1909%E2%80%9310_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1909%E2%80%9310_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "harry-chapelhow-1865",
@@ -87303,9 +87305,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
     ],
-    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "donald-mckinlay-1865",
@@ -87315,9 +87318,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
     ],
-    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "james-speakman-1865",
@@ -87327,9 +87331,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
     ],
-    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1909%E2%80%9310_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "billy-gerrish-1865",
@@ -87471,9 +87476,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "harry-ness-1865",
@@ -87483,9 +87489,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "bob-glendenning-1865",
@@ -87495,9 +87502,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "wilfred-bartrop-1865",
@@ -87507,9 +87515,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "harry-tufnell-1865",
@@ -87519,9 +87528,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "george-lillycrop-1865",
@@ -87531,9 +87541,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1910_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
     ],
-    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "ernie-gadsby-1865",
@@ -87579,9 +87590,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "john-chaplin-1865",
@@ -87627,9 +87639,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "len-wall-1865",
@@ -87639,9 +87652,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Manchester_City_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "bert-leavey-1865",
@@ -87663,9 +87677,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Liverpool_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "bill-renneville-1865",
@@ -87687,9 +87702,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "clem-stephenson-1865",
@@ -87699,9 +87715,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "brendel-anstey-1865",
@@ -87807,9 +87824,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield"
+      "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
     ],
-    "notes": "R-92: named on 1910_FA_Charity_Shield (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910_FA_Charity_Shield (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "albert-lindon-1865",
@@ -87819,9 +87837,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "crosby-henderson-1865",
@@ -87867,9 +87886,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "jack-mckay-1865",
@@ -87879,9 +87899,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
     ],
-    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "bert-powell-1865",
@@ -88119,9 +88140,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1911_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
     ],
-    "notes": "R-92: named on 1911_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
+    "notes": "R-92: named on 1911_FA_Cup_final (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
     "id": "frank-thompson-1865",
@@ -88386,5 +88408,2105 @@
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_Leeds_City_F.C._season"
     ],
     "notes": "R-90: goalscorer named in the match tables of the 1905-06 Leeds City season page (no squad table, no first-name or nationality given beyond the page text; England assumed); birth not given, placeholder 1865."
+  },
+  {
+    "id": "bert-crossthwaite-1865",
+    "firstName": "Bert",
+    "lastName": "Crossthwaite",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-george-1865-2",
+    "firstName": "Billy",
+    "lastName": "George",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-ball-1865",
+    "firstName": "William",
+    "lastName": "Ball",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-green-1865",
+    "firstName": "Arthur",
+    "lastName": "Green",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alec-mcclure-1865",
+    "firstName": "Alec",
+    "lastName": "McClure",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-robertson-1865-4",
+    "firstName": "George",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alf-tinkler-1865",
+    "firstName": "Alf",
+    "lastName": "Tinkler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-bates-1865",
+    "firstName": "Harry",
+    "lastName": "Bates",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "richard-gibson-1865",
+    "firstName": "Richard",
+    "lastName": "Gibson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-graham-1865-3",
+    "firstName": "Harry",
+    "lastName": "Graham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-hall-1865-2",
+    "firstName": "Jack",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ian-hastie-1865",
+    "firstName": "Ian",
+    "lastName": "Hastie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-kidd-1865",
+    "firstName": "Jack",
+    "lastName": "Kidd",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charlie-millington-1865-2",
+    "firstName": "Charlie",
+    "lastName": "Millington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "david-morris-1865",
+    "firstName": "David",
+    "lastName": "Morris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-reed-1865",
+    "firstName": "Arthur",
+    "lastName": "Reed",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "sid-webb-1865",
+    "firstName": "Sid",
+    "lastName": "Webb",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-bovill-1865",
+    "firstName": "John",
+    "lastName": "Bovill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "kenny-campbell-1865",
+    "firstName": "Kenny",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "sammy-gilligan-1865",
+    "firstName": "Sammy",
+    "lastName": "Gilligan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tommy-gracie-1865",
+    "firstName": "Tommy",
+    "lastName": "Gracie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-lacey-1865-2",
+    "firstName": "Billy",
+    "lastName": "Lacey",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "hugh-lester-1865",
+    "firstName": "Hugh",
+    "lastName": "Lester",
+    "born": "1865",
+    "country": "united-states",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-lowe-1865",
+    "firstName": "Harry",
+    "lastName": "Lowe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jock-mcconnell-1865",
+    "firstName": "Jock",
+    "lastName": "McConnell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-mcdonald-1865-4",
+    "firstName": "John",
+    "lastName": "McDonald",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-miller-1865",
+    "firstName": "Tom",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bob-pursell-1865",
+    "firstName": "Bob",
+    "lastName": "Pursell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "james-scott-1865-2",
+    "firstName": "James",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-stewart-1865",
+    "firstName": "Jimmy",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-stuart-1865",
+    "firstName": "William",
+    "lastName": "Stuart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jim-goodchild-1865",
+    "firstName": "Jim",
+    "lastName": "Goodchild",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "eli-fletcher-1865",
+    "firstName": "Eli",
+    "lastName": "Fletcher",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "sid-hoad-1865",
+    "firstName": "Sid",
+    "lastName": "Hoad",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alex-young-1865",
+    "firstName": "Alex",
+    "lastName": "Young",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joe-bentley-1865",
+    "firstName": "Joe",
+    "lastName": "Bentley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-brooks-1865-2",
+    "firstName": "George",
+    "lastName": "Brooks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "robert-davies-1865",
+    "firstName": "Robert",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-henry-1865",
+    "firstName": "Billy",
+    "lastName": "Henry",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "albert-keary-1865",
+    "firstName": "Albert",
+    "lastName": "Keary",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-kelly-1865",
+    "firstName": "William",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "val-lawrence-1865",
+    "firstName": "Val",
+    "lastName": "Lawrence",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "richard-herron-1865",
+    "firstName": "Richard",
+    "lastName": "Herron",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "james-hay-1865-2",
+    "firstName": "James",
+    "lastName": "Hay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-smart-1865",
+    "firstName": "George",
+    "lastName": "Smart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-turner-1865",
+    "firstName": "George",
+    "lastName": "Turner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "archie-dyke-1865",
+    "firstName": "Archie",
+    "lastName": "Dyke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jock-grieve-1865",
+    "firstName": "Jock",
+    "lastName": "Grieve",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ernest-hodkin-1865",
+    "firstName": "Ernest",
+    "lastName": "Hodkin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joe-jones-1865",
+    "firstName": "Joe",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-mcgillvray-1865",
+    "firstName": "Jimmy",
+    "lastName": "McGillvray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-robinson-1865",
+    "firstName": "Jack",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "frank-jordan-1865",
+    "firstName": "Frank",
+    "lastName": "Jordan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-leese-1865",
+    "firstName": "Harry",
+    "lastName": "Leese",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-lenaghan-1865",
+    "firstName": "John",
+    "lastName": "Lenaghan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bill-nixon-1865",
+    "firstName": "Bill",
+    "lastName": "Nixon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-peart-1865",
+    "firstName": "Jack",
+    "lastName": "Peart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-revill-1865",
+    "firstName": "Tom",
+    "lastName": "Revill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-smith-1865-10",
+    "firstName": "William",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-pullen-1865",
+    "firstName": "Harry",
+    "lastName": "Pullen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "gilbert-ovens-1865",
+    "firstName": "Gilbert",
+    "lastName": "Ovens",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "francis-weblin-1865",
+    "firstName": "Francis",
+    "lastName": "Weblin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "herbert-butterworth-1865",
+    "firstName": "Herbert",
+    "lastName": "Butterworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alf-whyman-1865",
+    "firstName": "Alf",
+    "lastName": "Whyman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bill-wake-1865",
+    "firstName": "Bill",
+    "lastName": "Wake",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-birch-1865",
+    "firstName": "Jimmy",
+    "lastName": "Birch",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-gaul-1865",
+    "firstName": "William",
+    "lastName": "Gaul",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "teddy-revill-1865",
+    "firstName": "Teddy",
+    "lastName": "Revill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bob-browning-1865",
+    "firstName": "Bob",
+    "lastName": "Browning",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "dan-mckie-1865",
+    "firstName": "Dan",
+    "lastName": "McKie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "vincent-jackman-1865",
+    "firstName": "Vincent",
+    "lastName": "Jackman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "james-sangster-1865",
+    "firstName": "James",
+    "lastName": "Sangster",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-thornton-1865",
+    "firstName": "Harry",
+    "lastName": "Thornton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-smith-1865",
+    "firstName": "Arthur",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alex-king-1865",
+    "firstName": "Alex",
+    "lastName": "King",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-tosswill-1865",
+    "firstName": "John",
+    "lastName": "Tosswill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "enoch-west-1865-2",
+    "firstName": "Enoch",
+    "lastName": "West",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-nuttall-1865",
+    "firstName": "Tom",
+    "lastName": "Nuttall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "mickey-hamill-1865",
+    "firstName": "Mickey",
+    "lastName": "Hamill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "dicky-roose-1865",
+    "firstName": "Dicky",
+    "lastName": "Roose",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "les-askew-1865",
+    "firstName": "Les",
+    "lastName": "Askew",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-birch-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Birch",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harold-edgley-1865",
+    "firstName": "Harold",
+    "lastName": "Edgley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bert-goode-1865-2",
+    "firstName": "Bert",
+    "lastName": "Goode",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tommy-weston-1865",
+    "firstName": "Tommy",
+    "lastName": "Weston",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "frank-mann-1865",
+    "firstName": "Frank",
+    "lastName": "Mann",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "albert-ralphs-1865",
+    "firstName": "Albert",
+    "lastName": "Ralphs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "len-richards-1865",
+    "firstName": "Len",
+    "lastName": "Richards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "walter-watson-1865",
+    "firstName": "Walter",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bill-morris-1865",
+    "firstName": "Bill",
+    "lastName": "Morris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "wilfred-littlewood-1865",
+    "firstName": "Wilfred",
+    "lastName": "Littlewood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alfred-edwards-1865-2",
+    "firstName": "Alfred",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-cooper-1865",
+    "firstName": "Jack",
+    "lastName": "Cooper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "archie-taylor-1865",
+    "firstName": "Archie",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "philip-bratley-1865",
+    "firstName": "Philip",
+    "lastName": "Bratley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-travers-1865-2",
+    "firstName": "George",
+    "lastName": "Travers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-moore-1865",
+    "firstName": "Jimmy",
+    "lastName": "Moore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "hubert-pearson-1865",
+    "firstName": "Hubert",
+    "lastName": "Pearson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-cook-1865",
+    "firstName": "Arthur",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-baddeley-1865-2",
+    "firstName": "George",
+    "lastName": "Baddeley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "fred-buck-1865-2",
+    "firstName": "Fred",
+    "lastName": "Buck",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "claude-jephcott-1865",
+    "firstName": "Claude",
+    "lastName": "Jephcott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-wright-1865",
+    "firstName": "Harry",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bob-pailor-1865",
+    "firstName": "Bob",
+    "lastName": "Pailor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "sid-bowser-1865",
+    "firstName": "Sid",
+    "lastName": "Bowser",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ben-shearman-1865",
+    "firstName": "Ben",
+    "lastName": "Shearman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joe-roulson-1865",
+    "firstName": "Joe",
+    "lastName": "Roulson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joseph-smith-1865",
+    "firstName": "Joseph",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-ballantyne-1865",
+    "firstName": "John",
+    "lastName": "Ballantyne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charlie-duncan-1865",
+    "firstName": "Charlie",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-morgan-1865",
+    "firstName": "Billy",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "andy-smith-1865",
+    "firstName": "Andy",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-smith-1865-2",
+    "firstName": "Arthur",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charles-sprigg-1865",
+    "firstName": "Charles",
+    "lastName": "Sprigg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bob-ferguson-1865",
+    "firstName": "Bob",
+    "lastName": "Ferguson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ralph-holden-1865",
+    "firstName": "Ralph",
+    "lastName": "Holden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-metcalf-1865",
+    "firstName": "Arthur",
+    "lastName": "Metcalf",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "elisha-scott-1865",
+    "firstName": "Elisha",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-tosswill-1865-2",
+    "firstName": "John",
+    "lastName": "Tosswill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "fred-howard-1865",
+    "firstName": "Fred",
+    "lastName": "Howard",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-taylor-1865",
+    "firstName": "Harry",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-garner-1865",
+    "firstName": "William",
+    "lastName": "Garner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "len-jobling-1865",
+    "firstName": "Len",
+    "lastName": "Jobling",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "peter-mcguire-1865",
+    "firstName": "Peter",
+    "lastName": "McGuire",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-wallace-1865-4",
+    "firstName": "William",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_City_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bert-gadsden-1865",
+    "firstName": "Bert",
+    "lastName": "Gadsden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charles-james-1865",
+    "firstName": "Charles",
+    "lastName": "James",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alec-milne-1865",
+    "firstName": "Alec",
+    "lastName": "Milne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "crop-hawkins-1865",
+    "firstName": "Crop",
+    "lastName": "Hawkins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "henry-hargreaves-1865",
+    "firstName": "Henry",
+    "lastName": "Hargreaves",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-mcvay-1865",
+    "firstName": "Jimmy",
+    "lastName": "McVay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "albert-pitt-1865",
+    "firstName": "Albert",
+    "lastName": "Pitt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-roche-1865",
+    "firstName": "George",
+    "lastName": "Roche",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-bailey-1865",
+    "firstName": "Tom",
+    "lastName": "Bailey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "richard-coates-1865",
+    "firstName": "Richard",
+    "lastName": "Coates",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harold-leese-1865",
+    "firstName": "Harold",
+    "lastName": "Leese",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "archie-heggarty-1865",
+    "firstName": "Archie",
+    "lastName": "Heggarty",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-herbert-1865",
+    "firstName": "Billy",
+    "lastName": "Herbert",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-holmes-1865",
+    "firstName": "William",
+    "lastName": "Holmes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "fred-pentland-1865-2",
+    "firstName": "Fred",
+    "lastName": "Pentland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "archie-sproson-1865",
+    "firstName": "Archie",
+    "lastName": "Sproson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-tempest-1865",
+    "firstName": "Billy",
+    "lastName": "Tempest",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "enos-whittaker-1865",
+    "firstName": "Enos",
+    "lastName": "Whittaker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-jefferies-1865",
+    "firstName": "Harry",
+    "lastName": "Jefferies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-draper-1865",
+    "firstName": "Billy",
+    "lastName": "Draper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joe-wingrove-1865",
+    "firstName": "Joe",
+    "lastName": "Wingrove",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joseph-wilde-1865",
+    "firstName": "Joseph",
+    "lastName": "Wilde",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "dan-higgins-1865",
+    "firstName": "Dan",
+    "lastName": "Higgins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-gregory-1865",
+    "firstName": "Jack",
+    "lastName": "Gregory",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jack-broster-1865",
+    "firstName": "Jack",
+    "lastName": "Broster",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "andy-thompson-1865",
+    "firstName": "Andy",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "david-anderson-1865-3",
+    "firstName": "David",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "billy-thompson-1865",
+    "firstName": "Billy",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ben-ives-1865",
+    "firstName": "Ben",
+    "lastName": "Ives",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-miller-1865-5",
+    "firstName": "John",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "herbert-strugnell-1865",
+    "firstName": "Herbert",
+    "lastName": "Strugnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-fortune-1865",
+    "firstName": "Jimmy",
+    "lastName": "Fortune",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "richard-day-1865",
+    "firstName": "Richard",
+    "lastName": "Day",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Queens_Park_Rangers_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "george-anderson-1865-7",
+    "firstName": "George",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-whalley-1865",
+    "firstName": "Arthur",
+    "lastName": "Whalley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jackie-sheldon-1865",
+    "firstName": "Jackie",
+    "lastName": "Sheldon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "william-hunter-1865-3",
+    "firstName": "William",
+    "lastName": "Hunter",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tommy-barber-1865",
+    "firstName": "Tommy",
+    "lastName": "Barber",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jimmy-leach-1865",
+    "firstName": "Jimmy",
+    "lastName": "Leach",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "andy-ducat-1865",
+    "firstName": "Andy",
+    "lastName": "Ducat",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "andy-mclachlan-1865",
+    "firstName": "Andy",
+    "lastName": "McLachlan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "arthur-dobson-1865",
+    "firstName": "Arthur",
+    "lastName": "Dobson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "stuart-doncaster-1865",
+    "firstName": "Stuart",
+    "lastName": "Doncaster",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "joe-butler-1865",
+    "firstName": "Joe",
+    "lastName": "Butler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charlie-gladwin-1865",
+    "firstName": "Charlie",
+    "lastName": "Gladwin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "charlie-thomson-1865-2",
+    "firstName": "Charlie",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harry-low-1865",
+    "firstName": "Harry",
+    "lastName": "Low",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jackie-mordue-1865-2",
+    "firstName": "Jackie",
+    "lastName": "Mordue",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "james-richardson-1865-2",
+    "firstName": "James",
+    "lastName": "Richardson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "henry-martin-1865-2",
+    "firstName": "Henry",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913_FA_Cup_final"
+    ],
+    "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   }
 ]
