@@ -341,18 +341,11 @@ public class ContractManager {
 
         for (Club club : uniqueClubs(g)) {
             boolean managed = mine != null && mine.getId() != null && mine.getId().equals(club.getId());
-            List<PlayerContract> ending = new ArrayList<>();
-            for (PlayerContract c : club.getPlayerContracts()) {
-                if (c != null && (Integer.valueOf(season).equals(c.getSeason())
-                        || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
-                    ending.add(c);
-                }
-            }
+            List<PlayerContract> ending = endingOf(club, season);
             if (ending.isEmpty()) {
                 continue;
             }
             settled.add(club);
-            ending.sort(Comparator.comparing(PlayerContract::getPlayerId, Comparator.nullsLast(Comparator.naturalOrder())));
             if (!managed) {
                 for (PlayerContract c : ending) {
                     c.clearRetainedList(); // a manager who left the club: his marks no longer count
@@ -428,93 +421,43 @@ public class ContractManager {
     }
 
     /**
-     * A committee's retained list for the men it has not decided (all of them at an AI club): it keeps its best men
-     * (its judges' estimate of their ability, SCT-03; ties by id) up to its band's squad size, but lets veterans and, on a seeded whim, a few others outside
-     * its best eleven go; the retained get about their asking wage and keep summer pay if they had it.
+     * The club's engagements that end with {@code season} (those of that season, or undated ones ending before the
+     * next season starts), in player id order: the men the retained list and the 1 May rollover are about.
      */
-    void committeeDecides(Club club, List<PlayerContract> ending, int season, LocalDate day) {
-        ContractBand band = bandOf(club, season + 1);
-        List<Player> ranked = new ArrayList<>();
-        for (PlayerContract c : ending) {
-            Player p = playerOf(club, c);
-            if (p != null) {
-                ranked.add(p);
+    public static List<PlayerContract> endingOf(Club club, int season) {
+        List<PlayerContract> ending = new ArrayList<>();
+        if (club == null) {
+            return ending;
+        }
+        LocalDateTime start = ContractCalendar.nextSeasonStart(season);
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && (Integer.valueOf(season).equals(c.getSeason())
+                    || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
+                ending.add(c);
             }
         }
-        // SCT-03: ranked by what its own judges make of each man (the club view), not by the truth
-        ClubJudges judges = ClubJudges.of(game(), club, random());
-        ranked.sort(Comparator.comparingDouble((Player p) -> -judges.clubAbility(p))
-                .thenComparing(ContractManager::idOf, Comparator.nullsLast(Comparator.naturalOrder())));
-        List<PlayerContract> decided = new ArrayList<>();
-        for (int i = 0; i < ranked.size(); i++) {
-            Player p = ranked.get(i);
-            PlayerContract c = contractOf(ending, p);
-            if (c == null || c.getRetain() != null) {
+        ending.sort(Comparator.comparing(PlayerContract::getPlayerId, Comparator.nullsLast(Comparator.naturalOrder())));
+        return ending;
+    }
+
+    /**
+     * A committee's retained list for the men it has not decided (all of them at an AI club): {@link CommitteeView}
+     * (RET-02b), the same view the committee's advice on the retained list shows, applied to the undecided men.
+     */
+    void committeeDecides(Club club, List<PlayerContract> ending, int season, LocalDate day) {
+        CommitteeView view = CommitteeView.of(game(), random(), club, ending, season, day);
+        for (CommitteeView.Choice choice : view.choices()) {
+            if (!choice.undecided()) {
                 continue; // the manager decided him
             }
-            RandomSource rng = random().fork("contracts:committee:" + season + ":" + club.getId() + ":" + idOf(p));
-            boolean keep = i < band.getSquadSize();
-            if (i >= 11 && ContractTerms.age(p, day) >= COMMITTEE_VETERAN_AGE) {
-                keep = false;
-            }
-            if (i >= 11 && rng.nextDouble() < COMMITTEE_WHIM) {
-                keep = false;
-            }
-            if (!keep) {
+            PlayerContract c = choice.contract();
+            if (!choice.keep()) {
                 c.setRetain(PlayerContract.Retain.NOT_RETAINED);
                 continue;
             }
             c.setRetain(PlayerContract.Retain.RETAINED);
-            if (c.isAmateur()) {
-                c.setOfferedWage(BigDecimal.ZERO);
-                c.setOfferedSummerWage(BigDecimal.ZERO);
-            } else {
-                BigDecimal asking = ContractTerms.askingWage(p, band, day);
-                BigDecimal wage = com.rndmodgames.futtoboru.system.generators.PlayerContractGenerator
-                        .withNoise(asking, 0.25 + 0.5 * rng.nextDouble(), band);
-                c.setOfferedWage(wage);
-                c.setOfferedSummerWage(c.hasSummerPay() ? ContractTerms.summerFor(wage, band) : BigDecimal.ZERO);
-                decided.add(c);
-            }
-        }
-        cutOffersToMeans(club, decided, season + 1);
-    }
-
-    /**
-     * FIX-STOKE-2: the committee's offers keep a League club's professional wage bill within its means
-     * ({@link StartingTerms#meansOf}): the men it decided are offered the same share less (no draw), never below
-     * {@link StartingTerms#MIN_WAGE_SHILLINGS}. Every other engagement of the club (amateurs' expenses, men the
-     * manager decided or already engaged) counts as spent.
-     */
-    private void cutOffersToMeans(Club club, List<PlayerContract> offers, int season) {
-        BigDecimal means = StartingTerms.meansOf(game(), club, season);
-        if (means == null || offers.isEmpty()) {
-            return;
-        }
-        BigDecimal offered = BigDecimal.ZERO;
-        for (PlayerContract c : offers) {
-            offered = offered.add(c.getOfferedWage());
-        }
-        BigDecimal spent = BigDecimal.ZERO;
-        for (PlayerContract c : club.getPlayerContracts()) {
-            if (c == null || offers.contains(c) || !Boolean.TRUE.equals(c.getIsActive())
-                    || c.getRetain() == PlayerContract.Retain.NOT_RETAINED) {
-                continue;
-            }
-            BigDecimal wage = c.getRetain() == PlayerContract.Retain.RETAINED && c.getOfferedWage() != null
-                    ? c.getOfferedWage() : c.getWeeklyWage();
-            spent = spent.add(wage != null ? wage : BigDecimal.ZERO)
-                    .add(c.getWeeklyExpenses() != null ? c.getWeeklyExpenses() : BigDecimal.ZERO);
-        }
-        BigDecimal room = means.subtract(spent);
-        if (offered.signum() <= 0 || offered.compareTo(room) <= 0) {
-            return;
-        }
-        double share = Math.max(0, room.doubleValue()) / offered.doubleValue();
-        for (PlayerContract c : offers) {
-            BigDecimal wage = StartingTerms.cutWage(c.getOfferedWage(), share);
-            c.setOfferedSummerWage(StartingTerms.cutSummer(c.getOfferedSummerWage(), share, wage));
-            c.setOfferedWage(wage);
+            c.setOfferedWage(choice.wage());
+            c.setOfferedSummerWage(choice.summer());
         }
     }
 
