@@ -1,0 +1,309 @@
+[
+  {
+    "id": "ifab-1892-penalty-kicker-no-second-touch",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1892-penalty-kicker-no-second-touch"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "Law 14: the kicker may not touch the ball again until another player has played it (proposal by the SFA). Wikipedia adds that time may be extended so a penalty can be taken. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention. No era parameter for penalty-kick detail; effects empty."
+  },
+  {
+    "id": "ifab-1892-dangerous-play-defined",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1892-dangerous-play-defined"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/"
+    ],
+    "notes": "Playing in a dangerous manner is defined (any play likely to cause injury is a foul) and deliberately turning an opponent's back is prohibited. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention. Effects empty: no foul-severity parameter exists."
+  },
+  {
+    "id": "ifab-1893-penalty-for-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1893-06-01",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1893-penalty-for-pushing"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "Pushing an opponent inside the penalty area is added to the offences punished by a penalty kick (proposal by the FA). Day of the 1893 meeting not found; 1 June follows core's convention."
+  },
+  {
+    "id": "ifab-1895-referee-full-power",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1895-06-01",
+    "effective": "1895-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1895-referee-full-power",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-5-the-referee-en/"
+    ],
+    "notes": "Referee is given 'full power'; only the national association in whose competition an offence occurs sets the punishment, so the referee reports it to that association at once (proposal by the FA). Re-emphasised 1896; 1897 specifies his decision on the match as final. The referee's authority over the umpires/linesmen is already core ifab-1891-referee-linesmen; no separate 1894 change was found in the nachspielzeiten history of Law 5 (see RESEARCH)."
+  },
+  {
+    "id": "ifab-1896-penalty-forward-and-charging-from-behind",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1896-06-01",
+    "effective": "1896-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1896-penalty-forward-and-charging-from-behind",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "Penalty kick refined: charging from behind in the penalty area added as an offence, handball limited to wilful handball with the referee deciding, the ball must be kicked forward and (Wikipedia) the requirement for an appeal is dropped. Proposals by the SFA and the FA. Core ifab-1891-referee-linesmen already sets refereeActsWithoutAppeal."
+  },
+  {
+    "id": "ifab-1896-no-goal-direct-from-free-kick",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1896-06-01",
+    "effective": "1896-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1896-no-goal-direct-from-free-kick"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-13-free-kicks-en/"
+    ],
+    "notes": "Goals cannot be scored directly from a free kick (except from a penalty kick); kick-offs, corner kicks and goal kicks are classed as free kicks (proposal by the FA). Effects empty: baseline rules.directFreeKicks is false and core ifab-1903-direct-free-kicks sets it true; see RESEARCH for the baseline question."
+  },
+  {
+    "id": "ifab-1896-corner-flags",
+    "kind": "equipment",
+    "authority": "ifab",
+    "announced": "1896-06-01",
+    "effective": "1896-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1896-corner-flags"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-1-the-field-of-play-en/"
+    ],
+    "notes": "Four corner flags become mandatory (minimum height set by the FA). No kit/ground parameter; effects empty."
+  },
+  {
+    "id": "ifab-1897-laws-recodified-pitch-dimensions",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1897-06-01",
+    "effective": "1897-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1897-laws-recodified-pitch-dimensions",
+      "priority": "HIGH",
+      "mandatory": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-1-the-field-of-play-en/",
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "Re-codified Laws of 1897: pitch 100-130 yards by 50-100 yards (internationals 110-120 by 70-80), touch lines meet goal lines at right angles, a half-way line is introduced (Wikipedia: maximum length cut from 200 to 130 yards) and the goal area becomes a 6-yard semicircle round each post instead of a line. Rectangular goal and penalty areas of 1902 are excluded. Core ifab-1897-eleven-players covers the eleven-a-side clause. No pitch-size parameter in the baseline; effects empty."
+  },
+  {
+    "id": "ifab-1897-ninety-minutes-half-time",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1897-06-01",
+    "effective": "1897-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1897-ninety-minutes-half-time"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-7-the-duration-of-the-match-en/"
+    ],
+    "notes": "Match fixed at 90 minutes 'unless otherwise mutually agreed' and half-time at most five minutes unless the referee agrees. Baseline rules.minutes is already 90, so effects are empty."
+  },
+  {
+    "id": "ifab-1897-wilful-handling-impeding-defined",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1897-06-01",
+    "effective": "1897-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1897-wilful-handling-impeding-defined"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/",
+      "https://nachspielzeiten.de/law-3-the-number-of-players-en/"
+    ],
+    "notes": "Only wilful handball is forbidden; 'impeding the progress' of an opponent is defined (opponent not within playing distance of the ball); a team may have one goalkeeper on the field and must tell the referee of a change. Effects empty."
+  },
+  {
+    "id": "ifab-1898-intentional-handling-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1898-06-01",
+    "effective": "1898-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1898-intentional-handling-pushing"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/",
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "Only intentional handball is punished (a penalty only inside the penalty area); pushing or any action likely to cause injury is always forbidden (proposals by the FA). Effects empty. Core ifab-1898-added-time covers the added-time clause."
+  },
+  {
+    "id": "league-1893-wage-guideline-140-pounds",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1893-06-01",
+    "effective": "1893-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.league-1893-wage-guideline-140-pounds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "One secondary article says the League first restricted pay in 1893 to 140 pounds a year, with optional close-season payments capped at 1 pound a week. Not found elsewhere; maxWagePerWeek is weekly and no annual-cap parameter exists, so effects are empty and the event is news-only."
+  },
+  {
+    "id": "press-1893-derby-proposes-maximum-wage",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-09-01",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-derby-proposes-maximum-wage",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_Footballers%27_Union",
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "notes": "Derby County propose a 4 pound weekly maximum to the Football League (September 1893); it is not adopted then (the cap came in 1900-01). Top earners at up to 10 pounds a week saw it as a threat."
+  },
+  {
+    "id": "press-1893-groves-first-three-figure-fee",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-groves-first-three-figure-fee",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://leicestershirefootballarchive.com/?p=9220"
+    ],
+    "notes": "Willie Groves moves to Aston Villa for 100 pounds in 1893, the first three-figure fee, just as retain-and-transfer begins. Month not found. Core league-1893-retain-and-transfer carries the parameter."
+  },
+  {
+    "id": "press-1898-stoke-burnley-test-match-draw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-30",
+    "effective": "1898-04-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-stoke-burnley-test-match-draw",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "On 30 April 1898 Stoke and Burnley draw 0-0 in their last test match, which keeps both in the First Division; the test matches are 'brought into disrepute' and replaced by automatic promotion and relegation of two clubs per division, both divisions at 18 clubs (core league-1898-automatic-promotion carries the parameters)."
+  },
+  {
+    "id": "fa-1900-maximum-wage-statute",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1900-05-01",
+    "effective": "1901-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1900-maximum-wage-statute",
+      "priority": "HIGH"
+    },
+    "confidence": "disputed",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_Footballers%27_Union",
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
+    ],
+    "notes": "The FA's annual general meeting adds a 4 pound weekly maximum for League professionals to its statutes, at Stoke City's urging (Wikipedia AFU: 1900, removed 1904); Spartacus says it applied from 1901-02; the retain-and-transfer page credits the Football League in 1901. Core league-1901-maximum-wage already sets league.maxWagePerWeek=4 at 1901-09-01, so no effect is repeated. The May 1900 AGM comes from a search summary; day unknown."
+  },
+  {
+    "id": "fa-1900-match-bonuses-banned",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1900-05-01",
+    "effective": "1901-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1900-match-bonuses-banned"
+    },
+    "confidence": "disputed",
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm",
+      "https://en.wikipedia.org/wiki/Association_Footballers%27_Union"
+    ],
+    "notes": "The same meeting outlaws match (result-linked) bonuses; the AFU page says the League abolished bonuses in 1901. A ban on signing-on fees was NOT found in any source (see RESEARCH); Southern League clubs then lured League men with signing-on fees of up to 100 pounds. No bonus parameter exists; effects empty."
+  }
+]
