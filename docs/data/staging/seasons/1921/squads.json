@@ -64,5 +64,39 @@
       "manuel-dellavalle-1865"
     ],
     "notes": "R-103: men a source places with this club in 1921, calendar-year season: Argentina XIs of the Copa América 1921 with club as printed by albicelestes (a man listed here played that tournament for the club, not necessarily the whole year). No other line-up of the club read."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "rivero-athletic-1865",
+      "beguiristain-athletic-1865",
+      "luis-hurtado-1865",
+      "pacho-belauste-1865",
+      "jose-maria-belauste-1889",
+      "sabino-bilbao-1897",
+      "villavaso-athletic-1865",
+      "rafael-moreno-aranzadi-1892",
+      "anton-allende-1865",
+      "jose-maria-laca-1898",
+      "domingo-gomez-acedo-1898"
+    ],
+    "notes": "R-108: starting XI of the 1921 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1921); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "francisco-duran-1865",
+      "ramon-olalquiaga-1865",
+      "miguel-duran-1865",
+      "francisco-martinez-de-la-escalera-1865",
+      "desiderio-fajardo-1899",
+      "jesus-olarreaga-1865",
+      "ramon-amann-1865",
+      "andres-tuduri-1898",
+      "ramon-triana-1865",
+      "angel-del-rio-1865",
+      "luis-olaso-1900"
+    ],
+    "notes": "R-108: starting XI of the 1921 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1921); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
   }
 ]

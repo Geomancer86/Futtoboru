@@ -40153,9 +40153,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
     ],
-    "notes": "Spain 1-0 Italy, friendly, Mestalla, Valencia."
+    "notes": "Spain 1-0 Italy, friendly, Mestalla, Valencia. Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Mestalla (Valencia): Spain 1-0 Italy (Errazquin 25')."
   },
   {
     "id": "press-1925-0618-portugal-italy",
@@ -40363,5 +40364,2704 @@
       "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
     ],
     "notes": "Czechoslovakia 3-1 Italy, friendly, Stadion Slavia, Prague (Levratto 18')."
+  },
+  {
+    "id": "press-1921-copa-del-rey-final-athletic-athletic-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-05-08",
+    "effective": "1921-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-copa-del-rey-final-athletic-athletic-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1921"
+    ],
+    "notes": "Copa del Rey final, 8 May 1921, 17:30, San Mamés (Bilbao), 15,000: Athletic Club 4-1 Athletic Club de Madrid (J. M. Laca 29', Monchín Triana 38' for Madrid, Gómez-Acedo 41' pen. and 68', Laca 73'), referee Berraondo. Athletic Club de Madrid's first national final, against its parent club. Quarter-finals: Fortuna de Vigo 5-1 and 2-3 Real Unión, tiebreaker Real Unión 4-3 (Madrid); Athletic 2-1 and 1-0 Sporting de Gijón; Sevilla 2-0 and 3-0 Levante. Semi-finals: Real Unión 1-2 and 2-5 Athletic de Madrid (7-3 agg.); Athletic Club's own semi-final tie is not in the page extract read. The page notes the Athletic-Sevilla matches of 1-2 May were friendlies (Sevilla fielded four ineligible players). Line-ups (es.wikipedia) - athletic-club (coach Billy Barnes): Rivero, Beguiristaín, Luis Hurtado, Pacho Belauste, José María Belauste, Sabino Bilbao, Villavaso, Rafael Moreno Aranzadi (Pichichi), Antón Allende, José María Laca, Domingo Gómez-Acedo | athletic-club-de-madrid (coach Vincent Hayes): Francisco Durán, Ramón Olalquiaga, Miguel Durán (Pololo), Francisco Martínez de la Escalera, Desiderio Fajardo, Jesús Olarreaga, Ramón Amann, Andrés Tuduri, Ramón Triana (Monchín), Ángel del Río, Luis Olaso."
+  },
+  {
+    "id": "press-1922-copa-del-rey-final-barcelona-real-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-05-14",
+    "effective": "1922-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-copa-del-rey-final-barcelona-real-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1922"
+    ],
+    "notes": "Copa del Rey final, 14 May 1922, 16:30, Campo de Coia (Vigo), 12,000: FC Barcelona 5-1 Real Unión (Torralba 22', Arabolaza 30' for Unión, Samitier, Alcántara, Gracia 85', Alcántara 90'), referee M. Balways. Quarter-finals: Arenas 6-5 Real Madrid after three tiebreakers (Madrid advanced; 3-0 in Madrid, 29 March); Real Unión 9-0 Fortuna de Vigo; Sporting de Gijón 13-0 España FC; Sevilla 1-8 Barcelona. Semi-finals: Real Madrid 1-5 Real Unión (2-1, 1-4, tiebreaker 0-4 in San Sebastián, 11 April); Sporting 8-9 Barcelona. Line-ups (es.wikipedia) - fc-barcelona (coach Jack Greenwell): Ricardo Zamora, José Planas, Salvador Martínez Surroca, Ramón Torralba, Agustín Sancho, José Samitier, Vicente Piera, Vicente Martínez, Clemente Gracia, Paulino Alcántara, Emilio Sagi Barba | real-union: Domingo Muguruza, Ignacio Berges, Román Emery, Francisco Gamborena, René Petit, Ramón Eguiazábal, José Echeveste, José Luis Zabala, Patricio Arabolaza, Ramón Azurza, Elías Acosta."
+  },
+  {
+    "id": "press-1923-copa-del-rey-final-athletic-europa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-05-13",
+    "effective": "1923-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-copa-del-rey-final-athletic-europa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1923"
+    ],
+    "notes": "Copa del Rey final, 13 May 1923, 16:30, Campo de Les Corts (Barcelona), 30,000: Athletic Club 1-0 CD Europa (Travieso 29'), referee Rasero. Quarter-finals: Real Madrid 1-3 and 0-5 Athletic; Vigo Sporting 3-1 and 0-3 Real Sociedad (tiebreaker 1-4, San Sebastián 15 April); Valencia 1-0 and 1-6 Sporting de Gijón (tiebreaker 0-2 Oviedo); Europa 4-0 and 2-1 Sevilla. Semi-finals: Real Sociedad 0-0 and 0-2 Athletic; Europa 3-2 and 2-1 Sporting. Line-ups (es.wikipedia) - athletic-club (coach Fred Pentland): Manuel Vidal, Alberto Duñabeitia, Ángel María Rousse, Sabino Bilbao, Jesús Larraza, José Domingo Legarreta, Germán Echebarría, Félix Sesúmaga, Manuel López (Travieso), Carmelo Goyenechea, Domingo Gómez-Acedo (captain Carmelo Goyenechea) | cd-europa (coach Ralph Kirby): Juan Bordoy, Pedro Serra, Camilo Vidal, Javier Bonet, Esteban Pelaó, Francisco Artisús, Juan Pellicer, José Juliá, Manuel Cros, Juan Olivella, Antonio Alcázar (captain Esteban Pelaó)."
+  },
+  {
+    "id": "press-1924-copa-del-rey-final-real-union-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-05-04",
+    "effective": "1924-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-copa-del-rey-final-real-union-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1924"
+    ],
+    "notes": "Copa del Rey final, 4 May 1924, Estadio de Atocha (San Sebastián): Real Unión 1-0 Real Madrid (Echeveste 58'), referee Fermín Sánchez; attendance not on the page. Preliminary round: Barcelona 8-1 and 9-0 Stadium de Zaragoza; Sporting de Gijón 7-0 and 3-2 Racing de Santander. Quarter-finals: Real Madrid 4-0 and 3-2 Club Natación Alicante; Celta 1-1 and 1-6 Athletic; Sevilla 1-1 and 0-2 Real Unión; Barcelona 2-0, 0-2 and 3-1 Sporting (the Sporting players walked off in protest in the Madrid play-off). Semi-finals: Athletic 3-1, 0-3 and 0-1 Real Madrid (15 April, Madrid); Real Unión 1-0, 0-2 and 6-1 Barcelona (San Sebastián, 30 April). Line-ups (es.wikipedia) - real-union (coach Steve Bloomer): Antonio Emery, Manuel Anatol, Ignacio Berges, Francisco Gamborena, René Petit, Ramón Eguiazábal, José Echeveste, Joaquín Vázquez, Juan Errazquin, Matías Aguinaga, Ramón Azurza (captain René Petit) | madrid-fc (coach Juanito Cárcer): Cándido Martínez, Félix Quesada, Pedro Escobal (Perico), Juan Pablo Barrero, Adolfo Mengotti, Ernesto Mejía, José María Muñagorri, Manuel Fernández Valderrama, Juan Mojardín, Félix Pérez, Jerónimo Víctor del Campo (captain Juan Mojardín)."
+  },
+  {
+    "id": "press-1925-copa-del-rey-final-barcelona-arenas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-05-10",
+    "effective": "1925-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-copa-del-rey-final-barcelona-arenas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1925"
+    ],
+    "notes": "Copa del Rey final, 10 May 1925, 16:30, Estadio Reina Victoria (Sevilla), 6,000: FC Barcelona 2-0 Arenas Club de Guecho (Samitier 9', Sancho 34'), referee Tomás Balaguer. First Copa with a group stage: Group I Barcelona (7 pts), Valencia, Stadium de Zaragoza; Group II Athletic de Madrid and Sevilla only (Real Murcia did not register); Group III Arenas, Real Sociedad, Racing; Group IV Celta (8 pts), Oviedo, Español. Semi-finals (19 and 26 April): Barcelona 3-2 and 1-2 Athletic de Madrid, tiebreaker 2-1 (Zaragoza, 3 May); Arenas 1-0 and 1-1 Celta. Line-ups (es.wikipedia) - fc-barcelona (coach Ralph Kirby): Franz Platko, José Planas, Emilio Walter, Ramón Torralba, Agustín Sancho, Domingo Carulla, Vicente Piera, Arnau, José Samitier, Paulino Alcántara, Emilio Sagi Barba (captain Samitier) | arenas-club-getxo: José María Jáuregui, Pedro Vallana, Domingo Careaga, José Urresti, Antonio Laña, José María Peña, Javier Rivero, Mateo Aguirregoitia, José María Yermo Solaegui, Fidel Sesúmaga, Robustiano Bilbao (Robus) (captain Pedro Vallana)."
+  },
+  {
+    "id": "press-1926-copa-del-rey-final-barcelona-athletic-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-05-16",
+    "effective": "1926-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-copa-del-rey-final-barcelona-athletic-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1926"
+    ],
+    "notes": "Copa del Rey final, 16 May 1926, 17:30, Estadio de Mestalla (Valencia), 17,000: FC Barcelona 3-2 Athletic Club de Madrid after extra time (Palacios 16', Cosme Vázquez 58' pen. for Madrid; Samitier 62', Just 63', Alcántara 112'), referee Pablo Saracho. Eight groups of three; quarter-finals: Español 6-1 and 0-2 Athletic de Madrid, play-off 2-3 (Zaragoza, 2 May); Celta 2-1 and 2-2 Real Sociedad; Real Madrid 1-5 and 0-3 Barcelona; Real Unión 3-0 and 4-3 Deportivo. Semi-finals (9 May): Athletic de Madrid 3-2 Celta (Bilbao); Barcelona 2-1 Real Unión (Zaragoza). The page's Español-Athletic aggregate does not add up to a tie as printed. Line-ups (es.wikipedia) - fc-barcelona (coach Richard Dombi): Franz Platko, José Planas, Emilio Walter, Ramón Torralba, Agustín Sancho, Domingo Carulla, Just, Vicente Piera, José Samitier, Paulino Alcántara, Emilio Sagi Barba (captain Samitier) | athletic-club-de-madrid (coach Fred Pentland): Javier Barroso, Miguel Durán (Pololo), Alfonso Olaso, Francisco Marín (Quico), Andrés Tuduri, Domingo Burdiel, Antonio de Miguel, Ramón Triana (Monchín), Vicente Palacios, Cosme Vázquez, Luis Olaso (captain Javier Barroso)."
+  },
+  {
+    "id": "press-1927-copa-del-rey-final-real-union-arenas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-05-15",
+    "effective": "1927-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-copa-del-rey-final-real-union-arenas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1927"
+    ],
+    "notes": "Copa del Rey final, 15 May 1927, 17:15, Estadio de Torrero (Zaragoza), 16,000: Real Unión 1-0 Arenas Club de Guecho after extra time (Echeveste 117'), 0-0 after 90 minutes, referee Pedro Escartín. Quarter-finals: Sporting 3-2 and 1-4 Real Unión, play-off Unión 3-1 (Santander); Real Madrid 2-0 and 1-4 Europa, play-off Madrid 8-1 (Zaragoza); Arenas 3-1 and 1-3 Celta, play-off Arenas 3-2 (Madrid); Barcelona 4-1 and 0-1 Betis, play-off Barcelona 1-0 (Madrid). Semi-finals (8 May, Zaragoza): Real Unión 2-0 Real Madrid; Arenas 4-3 Barcelona. Coaches not on the page. Line-ups (es.wikipedia) - real-union: Antonio Emery, Manuel Alza, Ignacio Berges, Pedro Regueiro, Francisco Gamborena, Alberto Villaverde, Manuel Sagarzazu, Luis Regueiro, René Petit, José Echeveste, Emilio Garmendia (captain Francisco Gamborena) | arenas-club-getxo: José María Jáuregui, Ricardo Llantada, Sesúmaga (Crepúsculo), Antonio Laña, José Urresti, Fidel Sesúmaga, Justo de Anduiza, Javier Rivero, José María Yermo Solaegui, Manuel Gurruchaga, Robustiano Bilbao (Robus) (captain Antonio Laña)."
+  },
+  {
+    "id": "press-1928-copa-del-rey-final-barcelona-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-05-20",
+    "effective": "1928-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-del-rey-final-barcelona-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928"
+    ],
+    "notes": "Copa del Rey final, 20 May 1928, 16:30, Campos de Sport de El Sardinero (Santander), 18,000: FC Barcelona 1-1 Real Sociedad (Samitier 53'; Mariscal 83'), referee Pedro Vallana. Played as the first league-format Copa: preliminary round Real Madrid 10-1 Patria FC, Europa 13-3 Mahón; four groups of six (top two advance): Celta and Oviedo; Alavés and Real Madrid; Barcelona (16) and Real Sociedad (16); Murcia and Valencia. Quarter-finals: Barcelona 9-5 Oviedo; Alavés 5-2 Murcia; Real Sociedad 4-2 Celta; Valencia 4-3 Real Madrid. Semi-finals: Barcelona 8-0 Alavés; Real Sociedad 10-3 Valencia. Line-ups (es.wikipedia) - FC Barcelona (coach Romà Forns): Franz Platko; Emilio Walter, Enrique Mas; Ramón Guzmán, José Carlos Castillo, Domingo Carulla; Vicente Piera, Josep Sastre, José Samitier (captain), Ángel Arocha, Manuel Parera | Real Sociedad (coach Benito Díaz): Jesús Izaguirre; Antonio Arrillaga (captain), Domingo Zaldúa; Amadeo Labarta, Martín Marculeta, José Trino Arizcorreta; Francisco Bienzobas, Ángel Mariscal, Ignacio María Alcorta (Cholín), Luis Iruretagoyena (Kiriki), Mariano Yurrita."
+  },
+  {
+    "id": "press-1928-copa-del-rey-final-first-replay-barcelona-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-05-22",
+    "effective": "1928-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-del-rey-final-first-replay-barcelona-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928"
+    ],
+    "notes": "Copa del Rey final, first replay, 22 May 1928, 11:00, El Sardinero (Santander), 15,000: FC Barcelona 1-1 Real Sociedad after extra time (Iruretagoyena 'Kiriki' 32'; Piera 69'), sent off Guzmán 70' (Barcelona) and Alcorta 'Cholín' 80' (Real Sociedad), referee Pedro Escartín. Line-ups (es.wikipedia) - FC Barcelona: Ramón Llorens; Emilio Walter, Enrique Mas; Ramón Guzmán, Domingo Carulla, Andrés Bosch; Vicente Piera, Josep Sastre, José Samitier (captain), Ángel Arocha, Emilio Sagi-Barba | Real Sociedad: Jesús Izaguirre; Antonio Arrillaga (captain), Domingo Zaldúa; Amadeo Labarta, Martín Marculeta, José Trino Arizcorreta; Francisco Bienzobas, Ángel Mariscal, Ignacio María Alcorta (Cholín), Luis Iruretagoyena (Kiriki), Mariano Yurrita."
+  },
+  {
+    "id": "press-1928-copa-del-rey-final-second-replay-barcelona-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-29",
+    "effective": "1928-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-copa-del-rey-final-second-replay-barcelona-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1928"
+    ],
+    "notes": "Copa del Rey final, second replay, 29 June 1928, 17:00, El Sardinero (Santander), 17,000: FC Barcelona 3-1 Real Sociedad (Samitier 8', Arocha 21', Sastre 25'; Zaldúa 16' pen.), sent off Carulla 65' and Mariscal 65', referee Pablo Saracho. Barcelona won the Copa. Line-ups (es.wikipedia) - FC Barcelona: Ramón Llorens; Emilio Walter, Enrique Mas; Ramón Guzmán, José Carlos Castillo, Domingo Carulla; Vicente Piera, Josep Sastre, José Samitier (captain), Ángel Arocha, Emilio Sagi-Barba | Real Sociedad: Jesús Izaguirre; Antonio Arrillaga (captain), Domingo Zaldúa; Amadeo Labarta, Martín Marculeta, José Trino Arizcorreta; Francisco Bienzobas, Ángel Mariscal, Ignacio María Alcorta (Cholín), Félix Ilundain, Mariano Yurrita."
+  },
+  {
+    "id": "press-1922-les-corts-inaugurated",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-05-20",
+    "effective": "1922-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-les-corts-inaugurated",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Camp_de_Les_Corts"
+    ],
+    "notes": "FC Barcelona inaugurated Camp de Les Corts on 20 May 1922 (construction 19 February to 19 May 1922); first match a friendly against Scotland's St Mirren, Barcelona 2-1 (own goal by Birrel, Alcántara). Capacity 25,000 or 30,000 at opening (the page gives both), 45,000 after 1926 and about 60,000 later."
+  },
+  {
+    "id": "press-1923-metropolitano-inaugurated",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-05-13",
+    "effective": "1923-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-metropolitano-inaugurated",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
+      "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid"
+    ],
+    "notes": "Athletic Club de Madrid's Estadio Metropolitano (Madrid) was inaugurated on 13 May 1923: Athletic de Madrid 2-1 Real Sociedad, Triana scoring the first goal there. The en.wikipedia club page puts the club's move there after it became independent of Athletic Club in 1921 and calls it a 35,800-seat ground built by a company on land bought in 1919 (no date given). The Campo de O'Donnell's last match was 8 April 1923."
+  },
+  {
+    "id": "press-1924-chamartin-inaugurated",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-05-17",
+    "effective": "1924-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-chamartin-inaugurated",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_de_Chamart%C3%ADn"
+    ],
+    "notes": "Real Madrid's Estadio de Chamartín opened on 17 May 1924 during the San Isidro festivities: Real Madrid 3-2 Newcastle United (Félix Pérez twice, Muñagorri; Newcastle's Willie Gibson scored the first goal there). Planned capacity 15,000 (22,500 later, 25,000 at its final size)."
+  },
+  {
+    "id": "press-1925-les-corts-closed-anthem-whistling",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-14",
+    "effective": "1925-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-les-corts-closed-anthem-whistling",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Camp_de_Les_Corts",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "FC Barcelona v CE Júpiter at Les Corts, 14 June 1925: the crowd whistled the Spanish anthem played with the British one by a Royal Marines band. The authorities closed the ground for six months, later reduced to three; president Joan Gamper resigned. The 1925-26 Catalan championship started late because of the closure."
+  },
+  {
+    "id": "press-1926-spanish-professional-football-regulation",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-30",
+    "effective": "1926-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-spanish-professional-football-regulation",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Federaci%C3%B3n_Espa%C3%B1ola_de_F%C3%BAtbol"
+    ],
+    "notes": "The clubs approved the first Reglamento del Fútbol Profesional Español on 30 June 1926 after a long debate (RFEF page; it mentions no assembly). The federation presidents of the decade: Luis Argüello 1920-21 (acting), David Ormaechea 1921-23, Gabriel Maura Gamazo 1923-24, Julián Olave 1924-26, Antonio Bernabéu 1926-27, Pedro Díez de Rivera 1927-31."
+  },
+  {
+    "id": "press-1928-acha-proposes-national-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-04-30",
+    "effective": "1928-04-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-acha-proposes-national-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a"
+    ],
+    "notes": "In April 1928 José María Acha, director of Arenas de Getxo, was the first to propose a national league. Earlier 1927-28 attempts, the Liga Española de Foot-ball, had failed amid disputes between 'maximalists' (former Copa champions) and 'minimalists' (former regional champions) and split into two unfinished competitions, the Torneo de Campeones and the Liga Máxima. Exact day not on the page: dated to the month."
+  },
+  {
+    "id": "press-1928-assembly-creates-primera-division",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-11-23",
+    "effective": "1928-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-assembly-creates-primera-division",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a",
+      "https://en.wikipedia.org/wiki/1929_La_Liga"
+    ],
+    "notes": "Extraordinary assembly of the Spanish federation in Madrid, 23 November 1928: approved the bases of a 10-club Primera División for 1929 (Second Division: the nine clubs left out plus a tenth). The ten: six Copa champions (Athletic Club, Arenas, Real Madrid, Real Sociedad as successor of Ciclista, FC Barcelona, Real Unión), three finalists (Athletic de Madrid, Español, Europa) and Racing de Santander, winner of a qualifying tournament over Valencia, Betis and Sevilla. Sevilla, Betis, Celta, Deportivo, Valencia and Oviedo became founders of the Segunda División. Promotion and relegation were set up. The en.wikipedia 1929 page gives the same date and counts; the es infobox gives 10 February 1928 as the foundation date (conflict, not used)."
+  },
+  {
+    "id": "press-1929-0210-la-liga-first-matchday",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-02-10",
+    "effective": "1929-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0210-la-liga-first-matchday",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1928-29"
+    ],
+    "notes": "First matchday of the first La Liga season, 10 February 1929: RCD Español 3-2 Real Unión (Pitus Prat scored the competition's first goal), Arenas 2-3 Athletic de Madrid (Alfonso Olaso scored the first own goal), Real Madrid 5-0 Europa (Jaime Lazcano, first hat-trick; Madrid the first leader). Matchday 2: Athletic Club 9-0 Español. Other first-matchday results not read."
+  },
+  {
+    "id": "press-1929-la-liga-barcelona-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-06-30",
+    "effective": "1929-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-la-liga-barcelona-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1928-29",
+      "https://en.wikipedia.org/wiki/1929_La_Liga"
+    ],
+    "notes": "First La Liga season 1928-29 (10 February to 30 June 1929, 18 matchdays), won by FC Barcelona, decided on 30 June after a postponed match. Final table (es.wikipedia; P W D L GF-GA pts): 1 Barcelona 18 11 3 4 37-23 25; 2 Real Madrid 18 11 1 6 40-27 23; 3 Athletic Club 18 8 4 6 43-33 20; 4 Real Sociedad 18 8 4 6 46-41 20; 5 Arenas 18 8 3 7 32-39 19; 6 Athletic de Madrid 18 8 2 8 43-41 18; 7 Español 18 7 4 7 32-38 18; 8 Europa 18 6 4 8 45-49 16; 9 Real Unión 18 5 2 11 40-42 12; 10 Racing de Santander 18 3 3 12 25-50 9. Conflicts: en.wikipedia prints Athletic 47-34, Arenas 33-43 and says Barcelona clinched it by beating Real Unión 4-1 on the last round (with Madrid losing 5-1 at Athletic); the es page text says Barcelona's late win over Arenas. Top scorer Paco Bienzobas (Real Sociedad) 17 (es; Marca's Pichichi list has him on 14 ahead of Lafuente, Luis Regueiro and Gaspar Rubio with 12); Cosme Vázquez 15, Luis Marín 12, Ramón Lafuente 12, Santiago Urtizberea 11; best goalkeeper Ricardo Zamora (Español), 24 goals in 15 matches. Real Madrid beat Barcelona 1-0 on matchday 11 (9 May); Real Sociedad 5-4 Real Madrid, 19 May; Athletic 2-3 Arenas, 26 May; Arenas 3-0 Español, 9 June; Athletic 3-3 Athletic de Madrid, 16 June; Athletic de Madrid 7-1 Español, 23 June. Grounds: Arenas Ibaiondo, Athletic San Mamés, Athletic de Madrid Metropolitano, Barcelona Les Corts, Español Sarrià, Europa El Guinardó, Racing El Sardinero, Real Madrid Chamartín, Real Sociedad Atocha, Real Unión Gal; three Barcelona matches (v Athletic, at Europa, at Español) were played at Montjuïc."
+  },
+  {
+    "id": "press-1929-la-liga-relegation-playoff-racing-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-07-14",
+    "effective": "1929-07-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-la-liga-relegation-playoff-racing-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1928-29",
+      "https://en.wikipedia.org/wiki/1929_La_Liga"
+    ],
+    "notes": "Relegation play-off, last of the Primera (Racing de Santander) against the Segunda champion Sevilla: Sevilla 2-1 Racing (7 July 1929, Nervión), Racing 2-0 Sevilla (14 July, El Sardinero; goals Loredo and Cladera), so Racing won 3-2 on aggregate and kept its place (the es page also writes the aggregate as 2-3); no team was relegated or promoted."
+  },
+  {
+    "id": "press-1921-1009-spain-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-10-09",
+    "effective": "1921-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-1009-spain-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, San Mamés (Bilbao): Spain 2-0 Belgium (Alcántara 55', 80')."
+  },
+  {
+    "id": "press-1921-1218-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-18",
+    "effective": "1921-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-1218-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Campo de O'Donnell (Madrid): Spain 3-1 Portugal (Meana 20', Alcántara 23', 50'; Augusto 75' pen.)."
+  },
+  {
+    "id": "press-1922-0430-spain-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-04-30",
+    "effective": "1922-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-0430-spain-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Le Bouscat (Bordeaux): France 0-4 Spain (Travieso 20', 33', Alcántara 27', 35')."
+  },
+  {
+    "id": "press-1922-1217-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-17",
+    "effective": "1922-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-1217-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Lumiar (Lisbon): Portugal 1-2 Spain (Gonçalves 23'; Piera 60', Monjardín 80')."
+  },
+  {
+    "id": "press-1923-0128-spain-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-01-28",
+    "effective": "1923-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-0128-spain-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Atocha (San Sebastián): Spain 3-0 France (Monjardín 11', 83', Zabala 42')."
+  },
+  {
+    "id": "press-1923-0204-spain-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-02-04",
+    "effective": "1923-02-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-0204-spain-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Antwerp: Belgium 1-0 Spain (Coppée 75' pen.)."
+  },
+  {
+    "id": "press-1923-1216-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-16",
+    "effective": "1923-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-1216-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Reina Victoria (Seville): Spain 3-0 Portugal (Zabala 14', 57', 70')."
+  },
+  {
+    "id": "press-1924-0309-spain-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-03-09",
+    "effective": "1924-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-0309-spain-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Milan: Italy 0-0 Spain."
+  },
+  {
+    "id": "press-1924-0525-spain-italy-olympics",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-05-25",
+    "effective": "1924-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-0525-spain-italy-olympics",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Olympic Games 1924, first round, Colombes: Spain 0-1 Italy (Vallana, own goal, 84')."
+  },
+  {
+    "id": "press-1924-1221-spain-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-21",
+    "effective": "1924-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-1221-spain-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Les Corts (Barcelona): Spain 2-1 Austria (Juantegui 3', Samitier 87'; Horvath 35')."
+  },
+  {
+    "id": "press-1925-0517-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-05-17",
+    "effective": "1925-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-0517-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Lumiar (Lisbon): Portugal 0-2 Spain (Carmelo 8', Piera 17')."
+  },
+  {
+    "id": "press-1925-0601-spain-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-01",
+    "effective": "1925-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-0601-spain-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Neufeld (Bern): Switzerland 0-3 Spain (Errazquin 55', 60', 70')."
+  },
+  {
+    "id": "press-1925-0927-spain-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-09-27",
+    "effective": "1925-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-0927-spain-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Hohe Warte (Vienna): Austria 0-1 Spain (Cubells 15')."
+  },
+  {
+    "id": "press-1925-1004-spain-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-10-04",
+    "effective": "1925-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-1004-spain-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Ferencváros (Budapest): Hungary 0-1 Spain (Carmelo 52')."
+  },
+  {
+    "id": "press-1926-1219-spain-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-19",
+    "effective": "1926-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1219-spain-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Campo de Coia (Vigo): Spain 4-2 Hungary (Errazquin 12', 87', Goiburu 17', Carmelo 66'; Opata 36', Braun 84')."
+  },
+  {
+    "id": "press-1927-0417-spain-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-04-17",
+    "effective": "1927-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0417-spain-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, El Sardinero (Santander): Spain 1-0 Switzerland (Óscar 34')."
+  },
+  {
+    "id": "press-1927-0522-spain-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-05-22",
+    "effective": "1927-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0522-spain-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Colombes: France 1-4 Spain (Boyer 22'; Zaldúa 24' pen., 75' pen., Yermo 27', Olaso 68')."
+  },
+  {
+    "id": "press-1927-0529-spain-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-05-29",
+    "effective": "1927-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0529-spain-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Bologna: Italy 2-0 Spain (Baloncieri 31', Zaldúa own goal 52')."
+  },
+  {
+    "id": "press-1928-0108-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-01-08",
+    "effective": "1928-01-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0108-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Lumiar (Lisbon): Portugal 2-2 Spain (Martins 25' pen., Santos 84'; Zaldúa 30' pen., Goiburu 58')."
+  },
+  {
+    "id": "press-1928-0422-spain-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-04-22",
+    "effective": "1928-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0422-spain-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, El Molinón (Gijón): Spain 1-1 Italy (Quesada 15' pen.; Libonatti 66')."
+  },
+  {
+    "id": "press-1928-0530-spain-mexico-olympics",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-05-30",
+    "effective": "1928-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0530-spain-mexico-olympics",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Olympic Games 1928, round of 16, Amsterdam: Spain 7-1 Mexico (Regueiro 13', 27', Yermo 43', 63', 85', Marculeta 66', Mariscal 70'; Carreño 76')."
+  },
+  {
+    "id": "press-1928-0601-spain-italy-olympics",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-01",
+    "effective": "1928-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0601-spain-italy-olympics",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Olympic Games 1928, quarter-final, Amsterdam: Spain 1-1 Italy (Zaldúa 11'; Baloncieri 63')."
+  },
+  {
+    "id": "press-1928-0604-spain-italy-olympics-replay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-04",
+    "effective": "1928-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0604-spain-italy-olympics-replay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Olympic Games 1928, quarter-final replay, Amsterdam: Spain 1-7 Italy (Yermo 47'; Magnozzi 14', Schiavo 15', Baloncieri 18', Bernardini 40', Rivolta 72', Levratto 76', 77'); Spain out."
+  },
+  {
+    "id": "press-1929-0317-spain-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-03-17",
+    "effective": "1929-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0317-spain-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Heliópolis (Seville), 14,000, referee John Langenus (Belgium): Spain 5-0 Portugal (Rubio 2', 9', 20'; Padrón 30', 45')."
+  },
+  {
+    "id": "press-1929-0414-spain-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-04-14",
+    "effective": "1929-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0414-spain-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Torrero (Zaragoza), 15,000, referee Albert Prince-Cox (England): Spain 8-1 France (Bienzobas 6', 60' pen.; Rubio 40', 56', 77', 81'; Goiburu 73', 80'; Veinante 87')."
+  },
+  {
+    "id": "press-1929-0515-spain-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-05-15",
+    "effective": "1929-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0515-spain-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spain_national_football_team_results_(1920%E2%80%931939)"
+    ],
+    "notes": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Metropolitano (Madrid), 45,000, referee John Langenus (Belgium): Spain 4-3 England (Rubio 40', 80'; Lazcano 42'; Goiburu 82'; Carter 15', 73' pen.; Bradford 20'). Spain's first win over England. No line-up on the page read."
+  },
+  {
+    "id": "press-1921-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1920-21: champion FC Barcelona. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1921-22: champion FC Barcelona. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campionat-de-catalunya-ce-europa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campionat-de-catalunya-ce-europa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1922-23: champion CE Europa. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1923-24: champion FC Barcelona. Campeonato A expanded to eight teams in 1924-25. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1924-25: champion FC Barcelona. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1925-26: champion FC Barcelona. Season started late: Les Corts closed after the anthem whistling; Español fielded its second team in the second round (America tour). Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1926-27: champion FC Barcelona. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campionat-de-catalunya-fc-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campionat-de-catalunya-fc-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1927-28: champion FC Barcelona. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campionat-de-catalunya-rcd-espanol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campionat-de-catalunya-rcd-espanol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Catalu%C3%B1a_de_f%C3%BAtbol"
+    ],
+    "notes": "Campionat de Catalunya 1928-29: champion RCD Español. Cut to six teams, played September to November, because the Spanish league started. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-centro-athletic-de-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-centro-athletic-de-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1920-21: champion Athletic de Madrid; runner-up Racing Club. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1921-22: champion Real Madrid; runner-up Athletic de Madrid. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1922-23: champion Real Madrid; runner-up Athletic de Madrid. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1923-24: champion Real Madrid; runner-up Racing Club. Widened to five teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-centro-athletic-de-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-centro-athletic-de-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1924-25: champion Athletic de Madrid; runner-up Real Madrid. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1925-26: champion Real Madrid; runner-up Athletic de Madrid. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1926-27: champion Real Madrid; runner-up Athletic de Madrid. Home-and-away system introduced. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-centro-athletic-de-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-centro-athletic-de-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1927-28: champion Athletic de Madrid; runner-up Madrid FC (3-1 in the deciding match). Widened to six teams with a final play-off. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-centro-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-centro-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Centro"
+    ],
+    "notes": "Campeonato Regional Centro 1928-29: champion Real Madrid; runner-up Athletic de Madrid. Cut to five teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-vizcaya-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-vizcaya-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1922-23: champion Athletic Club; runner-up Arenas de Guecho. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-vizcaya-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-vizcaya-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1923-24: champion Athletic Club; runner-up Arenas de Guecho. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-vizcaya-arenas-de-guecho",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-vizcaya-arenas-de-guecho",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1924-25: champion Arenas de Guecho; runner-up Athletic Club. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-vizcaya-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-vizcaya-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1925-26: champion Athletic Club; runner-up Arenas de Guecho. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-vizcaya-arenas-de-guecho",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-vizcaya-arenas-de-guecho",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1926-27: champion Arenas de Guecho; runner-up Athletic Club. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-vizcaya-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-vizcaya-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1927-28: champion Athletic Club; runner-up CD Alavés. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-vizcaya-athletic-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-vizcaya-athletic-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Vizcaya"
+    ],
+    "notes": "Campeonato Regional de Vizcaya 1928-29: champion Athletic Club; runner-up Arenas de Guecho. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1920-21: champion Real Unión (RUC Irún); runner-up Real Sociedad. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1921-22: champion Real Unión (RUC Irún); runner-up Real Sociedad. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-guipuzcoa-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-guipuzcoa-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1922-23: champion Real Sociedad; runner-up Real Unión (RUC Irún). Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1923-24: champion Real Unión (RUC Irún); runner-up Real Sociedad. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-guipuzcoa-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-guipuzcoa-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1924-25: champion Real Sociedad; runner-up Real Unión (RUC Irún). Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1925-26: champion Real Unión (RUC Irún); runner-up Real Sociedad. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-guipuzcoa-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-guipuzcoa-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1926-27: champion Real Sociedad; runner-up Real Unión (RUC Irún). Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-guipuzcoa-real-union-ruc-irun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1927-28: champion Real Unión (RUC Irún); runner-up Real Sociedad. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-guipuzcoa-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-guipuzcoa-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Guip%C3%BAzcoa"
+    ],
+    "notes": "Campeonato Regional de Guipúzcoa 1928-29: champion Real Sociedad; runner-up CD Logroño. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1920-21: champion Sevilla FC; runner-up Real Betis. Final 1-0. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1921-22: champion Sevilla FC; runner-up Español FC. Real Betis excluded for failing to appear for the final. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1922-23: champion Sevilla FC; runner-up Real Betis. Finals 6-1 and 1-1. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1923-24: champion Sevilla FC; runner-up Real Betis. Final 4-2. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1924-25: champion Sevilla FC; runner-up Real Betis. Final 3-0. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1925-26: champion Sevilla FC; runner-up Real Betis. Finals 2-1 and 2-2. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1926-27: champion Sevilla FC; runner-up Real Betis. Final 3-1. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-sur-real-betis",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-sur-real-betis",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1927-28: champion Real Betis; runner-up Sevilla FC. Final 3-1. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-sur-sevilla-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-sur-sevilla-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_Sur"
+    ],
+    "notes": "Campeonato Regional Sur (Andalusia) 1928-29: champion Sevilla FC; runner-up Real Betis. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-galicia-real-fortuna-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-galicia-real-fortuna-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1920-21: champion Real Fortuna FC; runner-up Real Vigo SC. League of five teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-galicia-real-fortuna-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-galicia-real-fortuna-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1921-22: champion Real Fortuna FC; runner-up Pontevedra AC. League of four teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-galicia-real-vigo-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-galicia-real-vigo-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1922-23: champion Real Vigo SC; runner-up Real Fortuna FC. League of five teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-galicia-club-celta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-galicia-club-celta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1923-24: champion Club Celta; runner-up Racing Ferrol FC. Final of three with double matches. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-galicia-rc-celta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-galicia-rc-celta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1924-25: champion RC Celta; runner-up RC Deportivo de La Coruña. League of six teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-galicia-rc-celta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-galicia-rc-celta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1925-26: champion RC Celta; runner-up RC Deportivo de La Coruña. League of six teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-galicia-rc-deportivo-de-la-coruna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-galicia-rc-deportivo-de-la-coruna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1926-27: champion RC Deportivo de La Coruña; runner-up RC Celta. League of five teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-galicia-rc-deportivo-de-la-coruna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-galicia-rc-deportivo-de-la-coruna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1927-28: champion RC Deportivo de La Coruña; runner-up RC Celta. League of six teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-galicia-racing-ferrol-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-galicia-racing-ferrol-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+    ],
+    "notes": "Campeonato Regional de Galicia 1928-29: champion Racing Ferrol FC; runner-up RC Celta. League of six teams. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-valencia-gimnastico-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-valencia-gimnastico-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1920-21: champion Gimnástico FC; runner-up Valencia FC. Final 3-1 for the Levante championship between the Castellón and Valencia champions, won by Cervantes FC. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-valencia-espana-de-valencia-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-valencia-espana-de-valencia-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1921-22: champion España de Valencia FC; runner-up Levante FC. Group of four. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-valencia-valencia-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-valencia-valencia-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1922-23: champion Valencia FC; runner-up Gimnástico FC. Group of six. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-valencia-gimnastico-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-valencia-gimnastico-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1923-24: champion Gimnástico FC; runner-up Valencia FC. Group of five. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-valencia-valencia-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-valencia-valencia-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1924-25: champion Valencia FC; runner-up Gimnástico FC. Three provincial groups (Castellón, Valencia, Alicante) and a play-off of the three winners. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-valencia-valencia-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-valencia-valencia-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1925-26: champion Valencia FC; runner-up Levante FC. Group of ten. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-valencia-valencia-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-valencia-valencia-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1926-27: champion Valencia FC; runner-up CD Castellón. Group of nine. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-valencia-levante-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-valencia-levante-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1927-28: champion Levante FC; runner-up Valencia FC. Group of nine. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-valencia-cd-castellon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-valencia-cd-castellon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Valencia"
+    ],
+    "notes": "Campeonato Regional de Valencia (Levante) 1928-29: champion CD Castellón; runner-up Valencia FC. Group of four. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1921-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-31",
+    "effective": "1921-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1920-21: champion Iberia SC; runner-up no data. Unofficial championship. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1922-campeonato-regional-aragon-union-deportiva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-12-31",
+    "effective": "1922-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-campeonato-regional-aragon-union-deportiva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1921-22: champion Unión Deportiva; runner-up Iberia SC. Unofficial championship. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1923-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-31",
+    "effective": "1923-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1922-23: champion Iberia SC; runner-up RSA Stadium. Primera Categoría Serie A (official). Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1924-campeonato-regional-aragon-rsa-stadium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-31",
+    "effective": "1924-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-campeonato-regional-aragon-rsa-stadium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1923-24: champion RSA Stadium; runner-up SD Universitaria. Official. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1925-campeonato-regional-aragon-rsa-stadium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-12-31",
+    "effective": "1925-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-campeonato-regional-aragon-rsa-stadium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1924-25: champion RSA Stadium; runner-up Iberia SC. Official. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1926-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1925-26: champion Iberia SC; runner-up Real Zaragoza CD. Official. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1927-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1926-27: champion Iberia SC; runner-up Real Zaragoza CD. Official. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1928-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1927-28: champion Iberia SC; runner-up CD Patria Aragón. Official. Dates are placeholders (31 Dec of the end year)."
+  },
+  {
+    "id": "press-1929-campeonato-regional-aragon-iberia-sc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-campeonato-regional-aragon-iberia-sc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+    ],
+    "notes": "Campeonato Regional de Aragón 1928-29: champion Iberia SC; runner-up CD Patria Aragón. Official. Dates are placeholders (31 Dec of the end year)."
   }
 ]

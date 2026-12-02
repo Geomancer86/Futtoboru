@@ -101,5 +101,39 @@
       "alfredo-ghierra-1891"
     ],
     "notes": "R-103: men a source places with this club in 1924, calendar-year season: clubs printed in the Uruguay 1924 Olympic squad (en Wikipedia squads page). No other line-up of the club read."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "candido-martinez-1865",
+      "felix-quesada-1902",
+      "pedro-escobal-1865",
+      "juan-pablo-barrero-1865",
+      "adolfo-mengotti-1901",
+      "ernesto-mejia-1865",
+      "jose-maria-munagorri-1865",
+      "manuel-fernandez-valderrama-1904",
+      "juan-mojardin-1865",
+      "felix-perez-1865",
+      "jeronimo-victor-del-campo-1865"
+    ],
+    "notes": "R-108: starting XI of the 1924 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1924); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
+  },
+  {
+    "club": "real-union",
+    "players": [
+      "antonio-emery-1865",
+      "manuel-anatol-1903",
+      "ignacio-berges-1865",
+      "francisco-gamborena-1901",
+      "rene-petit-1899",
+      "ramon-eguiazabal-1896",
+      "jose-echeveste-1865",
+      "joaquin-vazquez-1897",
+      "juan-errazquin-1906",
+      "matias-aguinaga-1865",
+      "ramon-azurza-1865"
+    ],
+    "notes": "R-108: starting XI of the 1924 Copa del Rey final named for this club (es.wikipedia Copa_del_Rey_de_F%C3%BAtbol_1924); calendar-year season. No other line-up of the club read. Surname-only or nickname entries are as printed."
   }
 ]

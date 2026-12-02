@@ -31,3 +31,21 @@ All 32 matches of the en.wikipedia list are covered: the five 1920 Olympic match
 1. Copa del Rey 1921-28 quarter/semi-final XIs; full 1928-29 Liga fixture list and squads (en/es season pages per club, RSSSF); more first names for surname-only men (Rivero, Beguiristaín, Villavaso, Arnau, Just, Loredo, Cladera, Prat) and births for the ~70 placeholders (Basque and Catalan pages other than es Wikipedia: athletic-club.eus, FCBarcelona.cat were not tried).
 2. Spain line-ups of the 1924 and 1928 Olympic matches and the 1920s friendlies (the es "selección" season pages 404; try es/en Olympic squads pages, eu-football.info, BDFutbol).
 3. Segunda División 1929 (Sevilla champions) and the Copa del Rey 1929 (Español); regional champions 1920-21 / 1921-22 for Vizcaya.
+
+## Fold (R-108, 2026-12-02)
+- `incoming/R-108/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 116 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 114 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - era/events.json: `press-1925-0614-spain-italy` differs from the top-level record (top-level kept, sources/notes merged)
