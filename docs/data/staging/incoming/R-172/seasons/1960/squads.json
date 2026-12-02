@@ -1,0 +1,36 @@
+[
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "alberto-callejo-1932",
+      "alvarito-atletico-madrid-1865",
+      "ramiro-atletico-madrid-1865",
+      "chuzo-atletico-madrid-1865",
+      "polo-atletico-madrid-1865",
+      "adelardo-rodriguez-1939",
+      "miguel-jones-1938",
+      "joaquin-peiro-1936",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-172: the XI of the 1960 Copa del Generalisimo final only (3-1 v Real Madrid; not the whole squad); manager Jose Villalonga; Enrique Collar captain. Source: https://en.wikipedia.org/wiki/1960_Copa_del_General%C3%ADsimo_final"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "rogelio-antonio-dominguez-1931",
+      "pantaleon-real-madrid-1865",
+      "jose-santamaria-1929",
+      "miche-real-madrid-1865",
+      "jose-maria-vidal-1935",
+      "jose-maria-zarraga-1930",
+      "chus-herrera-real-madrid-1865",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1960 Copa del Generalisimo final only (1-3 v Atletico Madrid; not the whole squad); manager Miguel Munoz; Zarraga captain. Source: https://en.wikipedia.org/wiki/1960_Copa_del_General%C3%ADsimo_final"
+  }
+]
