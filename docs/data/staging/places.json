@@ -3537,5 +3537,19 @@
     "notes": "R-69: Chesterfield Town, Saltergate; Derbyshire. No 1891 census figure read on the page (1841: 6,212).",
     "lat": 53.236,
     "lon": -1.429
+  },
+  {
+    "id": "stockport",
+    "name": "Stockport",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport"
+    ],
+    "notes": "R-70: Stockport County, Green Lane in Heaton Norris (the part of the township north of the Mersey, in Lancashire, within the Stockport parliamentary borough since 1832); most of the town lies in Cheshire. No 1891 census figure on the page (its table starts in 1901: 92,832).",
+    "lat": 53.408,
+    "lon": -2.149
   }
 ]

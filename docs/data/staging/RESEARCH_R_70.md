@@ -29,3 +29,14 @@ Harry Wood (Southampton, new id) is likely Harry Wood 1868 (Wolverhampton Wander
 1. 1899-1900 depth: club heritage sites for Everton, Sunderland, Wolves, Bury, Wednesday, Bolton, Chesterfield, Middlesbrough (R-43 rule).
 2. Season 1900-01 (Stockport and Blackpool's first season, Tower's end, Villa-Liverpool title race).
 3. Births for the 73 new men (placeholder sweep).
+
+## Fold (R-70, 2026-12-01)
+- `incoming/R-70/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 73 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899-1900/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

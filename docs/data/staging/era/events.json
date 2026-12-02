@@ -7958,7 +7958,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 21 April 1900, Crystal Palace, attendance 68,945, referee Arthur Kingscott: Bury 4-0 Southampton (McLuckie 2, Wood, Plant)."
+    "notes": "FA Cup final, 21 April 1900, Crystal Palace, attendance 68,945, referee Arthur Kingscott: Bury 4-0 Southampton (McLuckie 2, Wood, Plant). Bury (First Division, 12th; captain Jack Pray, secretary Harry Spencer Hamer): Fred Thompson; Johnny Darroch, Tommy Davidson; Jack Pray, Joe Leeming, George Ross; Billy Richards, Willie Wood, Jasper McLuckie, Charlie Sagar, Jack Plant. Southampton (Southern League; captain Jack Farrell, secretary Ernest Arnfield): Jack Robinson; Peter Meechan, Peter Durber; Samuel Meston, Arthur Chadwick, Bob Petrie; Archie Turner, Jimmy Yates, Jack Farrell, Harry Wood, Alf Milward. Goals: McLuckie 9 and 23, Wood 16, Plant 80. Weather hot and dry. Route: Bury beat Burnley 1-0 away, Notts County (0-0, 2-0), Sheffield United (2-2, 2-0) and Nottingham Forest in the semi-final (1-1 at the Victoria Ground, 3-2 replay at Bramall Lane); Southampton, in at the first round proper after a bye through the qualifying rounds, beat Everton 3-0, Newcastle United (first match abandoned, then 4-1), West Bromwich Albion 2-1 and Millwall Athletic in the semi-final (0-0 at Crystal Palace, 3-0 replay at Elm Park)."
   },
   {
     "id": "press-1901-fa-cup-final-tottenham-sheffield-united",
@@ -8065,9 +8065,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Aston_Villa_F.C._season"
     ],
-    "notes": "Aston Villa won the 1899-1900 First Division with 50 points (their fifth title), two ahead of Sheffield United (48); eighteen clubs. Month only: the date is not on the page."
+    "notes": "Aston Villa won the 1899-1900 First Division with 50 points (their fifth title; 22 won, 6 drawn, 6 lost, 77 goals for, 35 against, goal average 2.200), two ahead of Sheffield United (48; 18-12-4, 63-33) and nine ahead of Sunderland (41); eighteen clubs. Manager George Ramsay; ever-presents Billy George and Fred Wheldon (Villa season page, which prints no squad table); top scorer of the League Billy Garraty 27; highest crowd of the season 60,000 at Villa's 4-2 win over Sunderland on 30 December 1899; Villa averaged 18,765. Month only: the date is not on the page."
   },
   {
     "id": "press-1901-liverpool-league-champions",
@@ -14145,5 +14146,80 @@
       "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
     ],
     "notes": "Ted Robbins became secretary of the Football Association of Wales in 1909 and held the post until his death in 1946."
+  },
+  {
+    "id": "press-1900-wednesday-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1900-04-01",
+    "effective": "1900-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-wednesday-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "The Wednesday won the 1899-1900 Second Division with 54 points (25 won, 4 drawn, 5 lost, 84 goals for, 22 against, goal average 3.818) and went straight back up; Bolton Wanderers, 2nd on 52 (22-8-4, 79-25, 3.160), came up with them (the pair that had gone down together in 1899). Then Small Heath 46, Newton Heath 44 (the best defensive record after Wednesday: 63-27), Leicester Fosse 43, Grimsby Town 40, and the new Chesterfield Town 7th on 38 (16-6-12, 65-60); Middlesbrough, the other new club, 14th on 24 (8-8-18, 39-69). Eighteen clubs, 34 games each. Bottom: Barnsley 16th 23, Luton Town 17th 18 (5-8-21, 40-75), Loughborough 18th 8 points (1 win, 6 draws, 27 defeats, 18 goals for, 100 against). Top scorer Jocky Wright 24. The page gives no Second Division attendances. Month only: no last match day on the page. Copied as printed."
+  },
+  {
+    "id": "press-1900-burnley-glossop-relegated-wednesday-bolton-promoted",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1900-04-28",
+    "effective": "1900-04-28",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-burnley-glossop-relegated-wednesday-bolton-promoted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "Second year of automatic promotion and relegation: Burnley (17th, 27 points, 11-5-18, 34-54) and Glossop (18th, 18 points, 4-10-20, 31-74; one season in the First Division) went down; The Wednesday and Bolton Wanderers came up. First Division: Aston Villa 50, Sheffield United 48 (18-12-4, 63-33), Sunderland 41, Wolves 39, Newcastle United 36, Derby County 36, Manchester City 34, Forest 34, Stoke 34, Liverpool 33, Everton 33, Bury 32, West Bromwich Albion 30, Blackburn Rovers 30, Notts County 29, Preston North End 28. Eighteen clubs, 34 games. Top scorer Billy Garraty (Aston Villa) 27. Highest crowd 60,000, Aston Villa 4-2 Sunderland (30 December 1899); lowest 300, Blackburn Rovers 2-1 Nottingham Forest (5 March 1900); average 9,417 (Villa 18,765, Newcastle 16,445, Manchester City 15,510, Everton 13,875; Glossop lowest 4,005). Month only for the date."
+  },
+  {
+    "id": "league-1900-annual-meeting-stockport-blackpool-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1900-05-25",
+    "effective": "1900-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1900-annual-meeting-stockport-blackpool-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+      "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+      "https://en.wikipedia.org/wiki/Loughborough_F.C.",
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
+    ],
+    "notes": "Annual meeting of 25 May 1900 (the Blackpool page gives the date; no page read gives the venue or vote counts, so the day is single-sourced). Stockport County (1900-01 page infobox: new club) were admitted to the Second Division, and Blackpool, out of the League since failing re-election in 1899 and third in the Lancashire League in 1899-1900, 'were permitted back into Division Two' (the page does not explain the vote). Loughborough (18th, 8 points, arguably the worst record in League history) failed re-election; they applied to rejoin the Midland League but missed the fixtures meeting on 9 June, and a meeting on 29 June 1900 declared the club defunct. Luton Town (17th, 18 points) left too: the 1899-1900 League page marks them 'failed re-election, demoted to the Southern League', while the Luton page says the League became too expensive (poor gates, wages, travel to the northern clubs) and a return to the Southern League was 'arranged' for 1900-01; the sources disagree and neither is a vote report. For 1900-01 the Second Division had Stockport and Blackpool in and Luton and Loughborough out (New Brighton Tower, 10th in 1899-1900, are marked 'folded' in the 1900-01 infobox: a later fact, not staged here)."
   }
 ]
