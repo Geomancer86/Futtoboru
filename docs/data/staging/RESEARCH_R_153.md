@@ -29,3 +29,13 @@ The 1945 Dynamo Moscow tour of Britain was already staged and is only referred t
 1. Squads and XIs: Hajduk Split, Partizan, Red Star, Dinamo Zagreb 1946-50; Ripensia and Venus 1932-40; Sparta and Slavia 1935-48; Dynamo Moscow and CDKA 1945-50.
 2. Yugoslav 1927-40 league tables, Polish 1921-26 and 1948 tables, Bulgarian State Championship tables, Bulgarian Cup, Romanian wartime league.
 3. The remaining clubs of the tables (Vladislav Varna, Colentina, Prahova, Slavija Sarajevo, SAŠK, Torpedo Moscow, Dynamo Kyiv, Spartak Subotica, Ferencváros-style rivals) and the Slovak wartime league.
+
+## Fold (R-153, 2026-12-02)
+- `incoming/R-153/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 66 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

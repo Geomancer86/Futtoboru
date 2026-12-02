@@ -102287,5 +102287,1584 @@
       "https://en.wikipedia.org/wiki/Portugal_national_football_team_results_(1940%E2%80%931959)"
     ],
     "notes": "Portugal international (friendly): Portugal 2-2 Switzerland, 1947-01-05, Estádio Nacional, Lisbon. Portugal: Pipi 17'; Moreira 50'. Switzerland: Fatton 7', 55'. No line-ups printed on the en results page (names only for scorers; referees and attendances not staged). Home team first as the page prints it."
+  },
+  {
+    "id": "press-1940-0601-yugoslav-champions-1923-1940",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-01",
+    "effective": "1940-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0601-yugoslav-champions-1923-1940",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslav_First_League",
+      "https://en.wikipedia.org/wiki/Yugoslav_Cup"
+    ],
+    "notes": "R-153: Yugoslav national champions 1923 to 1939-40 (Kingdom of Serbs, Croats and Slovenes, from 1929 Yugoslavia; staged as serbia, proposal 8). The first four seasons (1923-26) and 1932 and 1936 were cup tournaments, 1927-31, 1933, 1935 and 1936-37 to 1939-40 league seasons; no championship was played in 1934. Season: champions (runners-up; top scorer). 1923 Građanski Zagreb (SAŠK Sarajevo; Dragan Jovanović, SK Jugoslavija, 4); 1924 SK Jugoslavija (Hajduk Split; Dragan Jovanović, 6); 1925 SK Jugoslavija (Građanski Zagreb; Dragan Jovanović, 4); 1926 Građanski Zagreb (SK Jugoslavija; Dušan Petković, SK Jugoslavija, 4); 1927 Hajduk Split (BSK; Kuzman Sotirović, BSK, 6); 1928 Građanski Zagreb (Hajduk Split; Ljubo Benčić, Hajduk, 8); 1929 Hajduk Split (BSK; Đorđe Vujadinović, BSK, 10); 1930 Concordia Zagreb (SK Jugoslavija; Blagoje Marjanović, BSK, 10); 1931 BSK (Concordia Zagreb; Đorđe Vujadinović, 12); 1932 Concordia Zagreb (Hajduk Split; Svetislav Valjarević, Concordia, 10); 1933 BSK (Hajduk Split; Vladimir Kragić, Hajduk, 21); 1935 BSK (SK Jugoslavija; Leo Lemešić, Hajduk, 18); 1936 BSK (Slavija Sarajevo; Blagoje Marjanović, 5); 1936-37 Građanski Zagreb (Hajduk Split; Blagoje Marjanović, BSK, 21); 1937-38 HAŠK Zagreb (BSK; August Lešnik, Građanski, 17); 1938-39 BSK (Građanski Zagreb; August Lešnik, 22); 1939-40 Građanski Zagreb (BSK; Svetislav Glišović, BSK, 10). The page says the 1923-26 competition was held irregularly, with regional squads in 1924-27 (Split XI was Hajduk Split players only), the league began in 1923 with a cup format and the first round-robin season was 1927; the association moved its headquarters to Belgrade in May 1930. Separate Croatian and Serbian leagues ran during the war; the 1945 post-war tournament was won by SR Serbia (JNA second; Stjepan Bobek, JNA, 8). Dates are season placeholders (the page gives no clinching days)."
+  },
+  {
+    "id": "press-1947-0601-yugoslav-league-1946-47-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0601-yugoslav-league-1946-47-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Yugoslav_First_League",
+      "https://en.wikipedia.org/wiki/Yugoslav_First_League"
+    ],
+    "notes": "R-153: Yugoslav First League 1946-47, the first season of the federal league after the war: Partizan champion with 47 points, 14 clubs, 26 matches each, five clubs relegated (Kvarner, Budućnost, Željezničar, 14. Oktobar, Nafta). Top scorer Franjo Wölfl (Dinamo Zagreb), 28 goals. Dates are season placeholders (the page prints none). Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (612); wins equal losses (155)): 1 Partizan 23-1-2 77-17 47; 2 Dinamo Zagreb 19-4-3 81-26 42; 3 Red Star Belgrade 18-2-6 66-23 38; 4 Hajduk Split 16-4-6 57-21 36; 5 Metalac Belgrade 13-3-10 40-35 29; 6 Spartak Subotica 11-6-9 40-34 28; 7 Lokomotiva Zagreb 10-4-12 34-43 24; 8 Pobeda Skopje 8-6-12 41-49 22; 9 Kvarner Rijeka 7-7-12 27-42 21; 10 Budućnost Titograd 7-6-13 44-54 20; 11 Ponziana Trieste 9-2-15 35-50 20; 12 Željezničar 7-4-15 31-54 18; 13 14. Oktobar Niš 4-5-17 26-76 13; 14 Nafta Lendava 3-0-23 13-88 6."
+  },
+  {
+    "id": "press-1948-0601-yugoslav-league-1947-48-dinamo-zagreb",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0601-yugoslav-league-1947-48-dinamo-zagreb",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Yugoslav_First_League",
+      "https://en.wikipedia.org/wiki/Yugoslav_First_League"
+    ],
+    "notes": "R-153: Yugoslav First League 1947-48: Dinamo Zagreb champion with 29 points (Hajduk Split second on 24, Partizan third on 24), 10 clubs, 90 matches, Vardar, Spartak Subotica and Sarajevo relegated. Top scorer Franjo Wölfl (Dinamo Zagreb), 22 goals. Dates are season placeholders. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (286); wins equal losses (69)): 1 Dinamo Zagreb 14-1-3 56-20 29; 2 Hajduk Split 11-2-5 40-15 24; 3 Partizan 10-4-4 46-22 24; 4 Lokomotiva 7-5-6 21-18 19; 5 Red Star Belgrade 5-6-7 24-25 16; 6 Metalac Belgrade 4-8-6 16-24 16; 7 Ponziana 6-4-8 21-45 16; 8 Vardar 5-4-9 22-39 14; 9 Spartak Subotica 5-1-12 21-38 11; 10 Sarajevo 2-7-9 19-40 11."
+  },
+  {
+    "id": "press-1949-0601-yugoslav-league-1948-49-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-01",
+    "effective": "1949-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0601-yugoslav-league-1948-49-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Yugoslav_First_League",
+      "https://en.wikipedia.org/wiki/Yugoslav_First_League"
+    ],
+    "notes": "R-153: Yugoslav First League 1948-49: Partizan champion with 29 points, 10 clubs, Sloga Novi Sad and Ponziana relegated. Top scorer Frane Matošić (Hajduk Split), 17 goals by the infobox and 16 in the top-scorers table (the page is inconsistent). Dates are season placeholders. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (290); wins equal losses (73)): 1 Partizan 14-1-3 39-14 29; 2 Red Star Belgrade 11-4-3 37-19 26; 3 Hajduk Split 10-5-3 41-20 25; 4 Dinamo Zagreb 7-5-6 29-25 19; 5 Naša Krila 6-4-8 32-28 16; 6 Budućnost 6-4-8 29-36 16; 7 Metalac Belgrade 5-4-9 31-34 14; 8 Lokomotiva 6-1-11 23-38 13; 9 Sloga Novi Sad 5-2-11 17-31 12; 10 Ponziana 3-4-11 12-45 10."
+  },
+  {
+    "id": "press-1950-1201-yugoslav-league-1950-hajduk-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-yugoslav-league-1950-hajduk-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Yugoslav_First_League",
+      "https://en.wikipedia.org/wiki/Yugoslav_First_League"
+    ],
+    "notes": "R-153: Yugoslav First League 1950 (a single calendar-year season): Hajduk Split champion with 28 points and no defeat (10 wins, 8 draws), 10 clubs, Budućnost relegated. Top scorer Marko Valok (Partizan), 17 goals. Dates are season placeholders. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (256); wins equal losses (69)): 1 Hajduk Split 10-8-0 28-13 28; 2 Red Star Belgrade 12-2-4 44-18 26; 3 Partizan 12-2-4 46-19 26; 4 Dinamo Zagreb 9-4-5 23-17 22; 5 Sarajevo 7-3-8 30-27 17; 6 Naša Krila 5-4-9 18-29 14; 7 BSK Belgrade 4-6-8 19-32 14; 8 Lokomotiva 4-5-9 18-28 13; 9 Spartak Subotica 3-4-11 15-29 10; 10 Budućnost 3-4-11 15-44 10."
+  },
+  {
+    "id": "press-1950-1201-yugoslav-cup-finals-1947-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-yugoslav-cup-finals-1947-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugoslav_Cup"
+    ],
+    "notes": "R-153: Yugoslav Cup finals 1947-1950 (the page gives no match dates): 1947 Partizan 2-0 Naša Krila Zemun (Stadion JNA, 10,000), Partizan also won the league that year (the page marks a double); 1948 Red Star 3-0 Partizan (Stadion Crvene zvezde, 30,000); 1949 Red Star 3-2 Naša Krila Zemun (Stadion JNA, 50,000); 1950 Red Star 1-1 Dinamo Zagreb after extra time (Stadion JNA, 50,000), replay Red Star 3-0 (45,000). Earlier cups of the Kingdom: 1923 HAŠK 2-0 HŠK Concordia (Zagreb clubs only); 1924, 1925 and 1926 Zagreb XI over Split XI (3-2, 3-1) and Belgrade XI (3-1); 1927 Belgrade XI 3-0 Subotica XI; 1930-31 SAND (2-2, 2-1) over SAŠK; 1934 BSK over Hajduk Split; 1936 SK Jugoslavija (1-2, 4-0) over Građanski Zagreb; 1938 Građanski Zagreb (4-1, 2-2) over BSK; 1938-40 SK Jugoslavija (5-1, 0-0) over Slavija Sarajevo. Dates are season placeholders."
+  },
+  {
+    "id": "press-1948-1201-polish-champions-1921-1926-and-1948",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-12-01",
+    "effective": "1948-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1201-polish-champions-1921-1926-and-1948",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Polish_Football_Championship"
+    ],
+    "notes": "R-153: Polish champions outside the Ekstraklasa tables read: 1921 Cracovia, 1922 Pogoń Lwów, 1923 Pogoń Lwów, 1924 abandoned (so that the national team could prepare for the Olympic tournament), 1925 Pogoń Lwów, 1926 Pogoń Lwów, 1939 abandoned at the outbreak of the war (Ruch Chorzów leading on 31 August 1939), 1940-45 none, 1948 Cracovia (the 1948 season page was not available; champion only, from the list on the Ekstraklasa page). The league was founded in Warsaw in December 1926, the first matches were played on 3 April 1927, the Polish football association first opposed it and Cracovia boycotted the first season, joining in 1928. Title counts as printed: Cracovia 5, Pogoń Lwów 4, Wisła Kraków 4. Dates are placeholders."
+  },
+  {
+    "id": "press-1927-1113-ekstraklasa-1927-wisla-krakow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-13",
+    "effective": "1927-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1113-ekstraklasa-1927-wisla-krakow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1927, the first league season (3 April to 13 November 1927): Wisła Kraków champion with 40 points, 14 clubs, 26 matches each, Jutrzenka Kraków relegated. Top scorer Henryk Reyman (Wisła Kraków), 37 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (827); wins equal losses (157)): 1 Wisła Kraków 19-2-5 95-32 40; 2 1. FC Katowice 18-0-8 67-43 36; 3 Warta Poznań 15-2-9 79-55 32; 4 Pogoń Lwów 13-3-10 65-42 29; 5 Legia Warsaw 12-3-11 70-65 27; 6 Klub Turystów Łódź 12-3-11 52-57 27; 7 ŁKS Łódź 11-3-12 54-51 25; 8 Polonia Warsaw 9-7-10 61-68 25; 9 Czarni Lwów 10-4-12 45-50 24; 10 TKS Toruń 10-4-12 56-86 24; 11 Hasmonea Lwów 8-7-11 55-78 23; 12 Ruch Hajduki Wielkie 9-5-12 35-54 23; 13 Warszawianka Warszawa 8-2-16 52-64 18; 14 Jutrzenka Kraków 3-5-18 41-82 11."
+  },
+  {
+    "id": "press-1928-1201-ekstraklasa-1928-wisla-krakow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-01",
+    "effective": "1928-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-1201-ekstraklasa-1928-wisla-krakow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1928: Wisła Kraków champion with 42 points, 15 clubs (Cracovia joined), three clubs relegated (Hasmonea Lwów, Śląsk Świętochłowice, TKS Toruń). Top scorer Ludwik Gintel (Cracovia), 28 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (852); wins equal losses (182)): 1 Wisła Kraków 20-2-6 98-36 42; 2 Warta Poznań 16-8-4 63-39 40; 3 Legia Warsaw 17-2-9 77-43 36; 4 KS Cracovia 15-6-7 70-42 36; 5 1. FC Kattowitz 16-3-9 64-49 35; 6 Pogoń Lwów 14-3-11 61-55 31; 7 Polonia Warsaw 14-2-12 63-61 30; 8 Czarni Lwów 13-3-12 54-51 29; 9 Klub Turystów Łódź 13-3-12 51-49 29; 10 Warszawianka Warszawa 11-7-10 50-60 29; 11 ŁKS Łódź 10-5-13 58-57 25; 12 Ruch Chorzów 10-5-13 43-54 25; 13 Hasmonea Lwów 6-3-19 43-71 15; 14 Śląsk Świętochłowice 5-2-21 29-86 12; 15 TKS Toruń 2-2-24 28-99 6."
+  },
+  {
+    "id": "press-1929-1201-ekstraklasa-1929-warta-poznan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-01",
+    "effective": "1929-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1201-ekstraklasa-1929-warta-poznan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1929: Warta Poznań champion with 33 points, 13 clubs, 1. FC Kattowitz and Klub Turystów Łódź relegated. Top scorer Rochus Nastula, 25 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (608); wins equal losses (119)): 1 Warta Poznań 15-3-6 58-33 33; 2 Garbarnia Kraków 13-6-5 62-43 32; 3 Wisła Kraków 13-4-7 62-46 30; 4 Legia Warsaw 12-6-6 44-34 30; 5 ŁKS Łódź 11-7-6 41-41 29; 6 KS Cracovia 10-8-6 60-35 28; 7 Polonia Warsaw 8-4-12 47-57 20; 8 Warszawianka Warszawa 6-8-10 36-54 20; 9 Pogoń Lwów 7-5-12 43-48 19; 10 Ruch Chorzów 6-7-11 32-48 19; 11 Czarni Lwów 7-4-13 59-63 18; 12 1. FC Kattowitz 5-7-12 33-51 17; 13 Klub Turystów Łódź 6-5-13 31-55 17."
+  },
+  {
+    "id": "press-1930-1201-ekstraklasa-1930-cracovia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-01",
+    "effective": "1930-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-1201-ekstraklasa-1930-cracovia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1930: Cracovia champion with 33 points, 12 clubs, ŁTSG Łódź relegated. Top scorer Karol Kossok, 24 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (508); wins equal losses (100)): 1 KS Cracovia 16-1-5 46-22 33; 2 Wisła Kraków 14-4-4 53-34 32; 3 Legia Warsaw 12-6-4 67-27 30; 4 Polonia Warsaw 10-6-6 59-39 26; 5 Warta Poznań 11-4-7 50-37 26; 6 Garbarnia Kraków 8-5-9 50-49 21; 7 Pogoń Lwów 4-11-7 34-36 19; 8 Ruch Chorzów 7-5-10 34-51 19; 9 Czarni Lwów 5-9-8 25-40 19; 10 ŁKS Łódź 6-3-13 38-40 15; 11 Warszawianka Warszawa 4-4-14 27-66 12; 12 ŁTSG Łódź 3-6-13 25-67 12."
+  },
+  {
+    "id": "press-1931-1201-ekstraklasa-1931-garbarnia-krakow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-12-01",
+    "effective": "1931-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-1201-ekstraklasa-1931-garbarnia-krakow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1931: Garbarnia Kraków champion with 30 points (the club's only title), 12 clubs, Lechia Lwów relegated. Top scorer Walerian Kisieliński, 24 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (511); wins equal losses (114)): 1 Garbarnia Kraków 13-4-5 51-22 30; 2 Wisła Kraków 13-3-6 53-30 29; 3 Legia Warsaw 14-1-7 57-34 29; 4 Pogoń Lwów 11-6-5 47-33 28; 5 Ruch Chorzów 11-3-8 45-46 25; 6 ŁKS Łódź 10-4-8 48-38 24; 7 Warta Poznań 11-1-10 56-34 23; 8 Polonia Warsaw 7-4-11 34-46 18; 9 KS Cracovia 6-6-10 33-52 18; 10 Czarni Lwów 7-2-13 28-50 16; 11 Warszawianka Warszawa 6-1-15 36-60 13; 12 Lechia Lwów 5-1-16 23-66 11."
+  },
+  {
+    "id": "press-1932-1201-ekstraklasa-1932-cracovia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-01",
+    "effective": "1932-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1201-ekstraklasa-1932-cracovia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1932: Cracovia champion with 29 points, 12 clubs, Polonia Warsaw relegated. Top scorer Kajetan Kryszkiewicz, 16 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (452); wins equal losses (110)): 1 KS Cracovia 12-5-5 55-30 29; 2 Pogoń Lwów 13-2-7 32-24 28; 3 Warta Poznań 13-1-8 55-37 27; 4 ŁKS Łódź 11-4-7 50-32 26; 5 Legia Warsaw 10-3-9 37-25 23; 6 Wisła Kraków 9-4-9 37-42 22; 7 Ruch Chorzów 8-4-10 33-35 20; 8 Warszawianka Warszawa 8-4-10 27-47 20; 9 WKS 22 pp Siedlce 7-5-10 36-47 19; 10 Garbarnia Kraków 7-4-11 39-43 18; 11 Czarni Lwów 6-4-12 24-39 16; 12 Polonia Warsaw 6-4-12 27-51 16."
+  },
+  {
+    "id": "press-1933-1201-ekstraklasa-1933-ruch-chorzow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-01",
+    "effective": "1933-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1201-ekstraklasa-1933-ruch-chorzow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1933: the league was played in two phases; Ruch Chorzów won the championship group (10 matches, 14 points) ahead of Pogoń Lwów and Wisła Kraków (13 points each); Czarni Lwów were relegated from the relegation group. Top scorer Artur Woźniak, 19 goals. The first-phase tables were not read. The date is a season placeholder. Championship group as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (111); wins equal losses (25)): 1 Ruch Chorzów 7-0-3 25-15 14; 2 Pogoń Lwów 6-1-3 29-16 13; 3 Wisła Kraków 5-3-2 15-9 13; 4 KS Cracovia 4-2-4 20-19 10; 5 ŁKS Łódź 2-2-6 11-27 6; 6 Legia Warsaw 1-2-7 11-25 4. Relegation group as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (110); wins equal losses (25)): 1 Warszawianka Warszawa 5-2-3 22-16 12; 2 22 pp Siedlce 5-1-4 18-20 11; 3 Warta Poznań 4-2-4 18-18 10; 4 Podgórze Kraków 4-2-4 12-15 10; 5 Czarni Lwów 4-1-5 18-20 9; 6 Garbarnia Kraków 3-2-5 22-21 8."
+  },
+  {
+    "id": "press-1934-1201-ekstraklasa-1934-ruch-chorzow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-01",
+    "effective": "1934-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1201-ekstraklasa-1934-ruch-chorzow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1934: Ruch Chorzów champion with 36 points and 90 goals, 12 clubs, Podgórze Kraków and Strzelec Siedlce relegated. Top scorer Ernst Wilimowski, 33 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 508 != GA 496), so some result or row on the page is incomplete and the figures are kept as printed): 1 Ruch Chorzów 16-4-2 90-29 36; 2 KS Cracovia 14-1-7 48-32 29; 3 Wisła Kraków 13-2-7 54-36 28; 4 Garbarnia Kraków 11-3-7 49-36 25; 5 Legia Warsaw 10-4-8 37-30 24; 6 Pogoń Lwów 12-0-10 41-38 24; 7 Warta Poznań 9-4-9 50-44 22; 8 ŁKS Łódź 10-1-10 31-45 21; 9 Polonia Warsaw 6-6-10 30-47 18; 10 Warszawianka Warszawa 8-1-13 26-33 17; 11 Podgórze Kraków 6-3-13 37-53 15; 12 Strzelec Siedlce 1-1-20 15-73 3."
+  },
+  {
+    "id": "press-1935-1201-ekstraklasa-1935-ruch-chorzow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-01",
+    "effective": "1935-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-1201-ekstraklasa-1935-ruch-chorzow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1935: Ruch Chorzów champion with 26 points (Pogoń Lwów one point behind), 11 clubs, Cracovia and Polonia Warsaw relegated. Top scorer Michał Matyas, 22 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 404 != GA 402), so some result or row on the page is incomplete and the figures are kept as printed): 1 Ruch Chorzów 10-6-4 37-26 26; 2 Pogoń Lwów 11-3-6 55-31 25; 3 Warta Poznań 10-4-6 50-33 24; 4 Wisła Kraków 10-3-7 51-33 23; 5 Śląsk Świętochłowice 10-2-8 34-40 22; 6 ŁKS Łódź 9-2-9 30-34 20; 7 Garbarnia Kraków 7-5-8 37-31 19; 8 Warszawianka Warszawa 6-6-8 29-37 18; 9 Legia Warsaw 8-2-10 32-46 18; 10 KS Cracovia 6-5-9 34-34 17; 11 Polonia Warsaw 3-2-15 15-57 8."
+  },
+  {
+    "id": "press-1936-1201-ekstraklasa-1936-ruch-hajduki-wielkie",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-01",
+    "effective": "1936-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-1201-ekstraklasa-1936-ruch-hajduki-wielkie",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1936: Ruch (printed as Ruch Hajduki Wielkie) champion with 24 points, 10 clubs, Śląsk Świętochłowice and Legia Warsaw relegated. Top scorers Teodor Peterek and Ernst Wilimowski, 18 goals each. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (332); wins equal losses (80)): 1 Ruch Hajduki Wielkie 11-2-5 50-33 24; 2 Wisła Kraków 10-2-6 30-24 22; 3 Warta Poznań 10-1-7 43-31 21; 4 Garbarnia Kraków 9-3-6 32-27 21; 5 Warszawianka 9-3-6 30-27 21; 6 Pogoń Lwów 9-1-8 36-29 19; 7 Łódzki KS 8-3-7 37-32 19; 8 Dąb Katowice 7-0-11 29-43 14; 9 Śląsk Świętochłowice 4-3-11 21-40 11; 10 Legia Warsaw 3-2-13 24-46 8."
+  },
+  {
+    "id": "press-1937-1201-ekstraklasa-1937-cracovia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-01",
+    "effective": "1937-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1201-ekstraklasa-1937-cracovia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1937: Cracovia champion with 22 points (the club's fourth title), 10 clubs; Garbarnia Kraków and Dąb Katowice relegated (the page prints Dąb with no matches). Top scorer Artur Woźniak, 12 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 271 != GA 273), so some result or row on the page is incomplete and the figures are kept as printed): 1 KS Cracovia 8-6-2 37-16 22; 2 AKS Chorzów 8-4-4 31-22 20; 3 Ruch Chorzów 7-5-4 40-29 19; 4 Warta Poznań 6-4-6 34-38 16; 5 Wisła Kraków 6-3-7 30-23 15; 6 Pogoń Lwów 6-3-7 19-23 15; 7 Warszawianka Warszawa 6-2-8 28-44 14; 8 ŁKS Łódź 5-2-9 30-39 12; 9 Garbarnia Kraków 3-5-8 22-39 11."
+  },
+  {
+    "id": "press-1938-1201-ekstraklasa-1938-ruch-chorzow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-12-01",
+    "effective": "1938-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1201-ekstraklasa-1938-ruch-chorzow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1938, the last pre-war season: Ruch Chorzów champion with 27 points, 10 clubs, ŁKS Łódź and Śmigły Wilno relegated. Top scorer Teodor Peterek, 21 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 386 != GA 383), so some result or row on the page is incomplete and the figures are kept as printed): 1 Ruch Chorzów 13-1-4 57-35 27; 2 Warta Poznań 9-3-6 58-38 21; 3 Wisła Kraków 8-4-6 41-36 20; 4 Polonia Warsaw 9-1-8 40-35 19; 5 Pogoń Lwów 9-1-8 23-26 19; 6 AKS Chorzów 8-2-8 42-30 18; 7 KS Cracovia 8-2-8 37-42 18; 8 Warszawianka Warszawa 7-1-10 34-46 15; 9 ŁKS Łódź 4-4-10 25-45 12; 10 Śmigły Wilno 5-1-12 29-50 11."
+  },
+  {
+    "id": "press-1946-1201-polish-championship-1946-polonia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-12-01",
+    "effective": "1946-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-1201-polish-championship-1946-polonia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Polish_Football_Championship"
+    ],
+    "notes": "R-153: Polish championship 1946 (25 August to 1 December 1946), the first after the war: 18 regional champions entered a cup-style system (qualifying round, first and second round) and the title was decided in a final tournament of four teams; Polonia Warsaw won its first title. Top scorer Henryk Spodzieja (AKS Chorzów), 8 goals. Final tournament as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (67); wins equal losses (10)): 1 Polonia Warsaw 4-1-1 18-12 9; 2 Warta Poznań 2-2-2 16-17 6; 3 AKS Chorzów 2-1-3 17-11 5; 4 ŁKS Łódź 2-0-4 16-27 4."
+  },
+  {
+    "id": "press-1947-1130-polish-championship-1947-warta-poznan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-30",
+    "effective": "1947-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1130-polish-championship-1947-warta-poznan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Polish_Football_Championship"
+    ],
+    "notes": "R-153: Polish championship 1947 (30 March to 30 November 1947), played on a spring-autumn system: 28 teams in three groups (round-robin, home and away, two points for a win and one for a draw), the group winners played a final group; Warta Poznań won. The page calls it the last edition played in a non-league format. Top scorer Mieczysław Gracz (Wisła Kraków), 4 goals. Final group as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (24); wins equal losses (6)): 1 Warta Poznań 4-0-0 13-3 8; 2 Wisła Kraków 2-0-2 9-8 4; 3 AKS Chorzów 0-0-4 2-13 0."
+  },
+  {
+    "id": "press-1949-1201-ekstraklasa-1949-wisla-krakow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-12-01",
+    "effective": "1949-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1201-ekstraklasa-1949-wisla-krakow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1949: Wisła Kraków champion with 30 points, 12 clubs, Polonia Bytom and Lechia Gdańsk relegated. Top scorer Teodor Anioła (Lech Poznań), 20 goals in the table and 21 in the infobox. The page relies on a single source (90minut.pl). The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 492 != GA 498), so some result or row on the page is incomplete and the figures are kept as printed): 1 Wisła Kraków 13-4-5 50-21 30; 2 KS Cracovia 10-9-3 44-29 29; 3 Lech Poznań 10-7-5 60-37 27; 4 Polonia Warsaw 11-5-6 43-29 27; 5 AKS Chorzów 9-5-8 40-44 23; 6 ŁKS Łódź 8-6-8 43-48 22; 7 Warta Poznań 7-7-8 36-35 21; 8 Ruch Chorzów 7-5-10 42-48 19; 9 Legia Warsaw 7-5-10 37-43 19; 10 Szombierki Bytom 7-5-10 34-54 19; 11 Polonia Bytom 6-5-11 37-43 17; 12 Lechia Gdańsk 4-3-15 26-67 11."
+  },
+  {
+    "id": "press-1950-1201-ekstraklasa-1950-wisla-krakow-gwardia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-ekstraklasa-1950-wisla-krakow-gwardia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Ekstraklasa",
+      "https://en.wikipedia.org/wiki/Ekstraklasa"
+    ],
+    "notes": "R-153: Ekstraklasa 1950: the table names Gwardia Kraków as champion with 33 points, while the infobox and overview name Wisła Kraków (its fourth title); the page does not explain the difference (the list on the Ekstraklasa page also gives Wisła Kraków). Szombierki Bytom and Warta Poznań relegated. Top scorer Teodor Anioła (Lech Poznań), 20 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (453); wins equal losses (107)): 1 Gwardia Kraków 16-1-5 51-17 33; 2 Unia Chorzów 14-4-4 50-24 32; 3 Lech Poznań 11-4-7 52-37 26; 4 KS Cracovia 9-5-8 32-29 23; 5 Górnik Radlin 10-3-9 33-31 23; 6 Garbarnia Kraków 9-5-8 38-39 23; 7 Polonia Warsaw 8-5-9 40-46 21; 8 AKS Chorzów 6-7-9 32-29 19; 9 ŁKS Łódź 8-3-11 36-46 19; 10 Legia Warsaw 7-4-11 38-40 18; 11 Szombierki Bytom 7-4-11 33-64 18; 12 Warta Poznań 2-5-15 18-51 9."
+  },
+  {
+    "id": "press-1932-0601-romanian-champions-1909-10-to-1931-32",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-06-01",
+    "effective": "1932-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0601-romanian-champions-1909-10-to-1931-32",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Romanian champions before the national Divizia A (season: champion, runner-up, as read from the club table of the Liga I page): 1909-10 Olympia București (Colentina); 1910-11 Olympia București (Prahova Ploiești); 1911-12 Prahova Ploiești (Colentina); 1912-13 Colentina (Cercul Atletic București); 1913-14 Colentina (Bukarester FC); 1914-15 Româno-Americană București (Prahova Ploiești); 1915-16 Prahova Ploiești (Bukarester FC); 1916-17 to 1918-19 none (the competition was suspended in the First World War); 1919-20 Venus București (Unirea Tricolor); 1920-21 Unirea Tricolor București (Venus); 1921-22 to 1926-27 Chinezul Timișoara six times (runners-up Victoria Cluj twice, Club Atletic Oradea, Jiul Petroșani, Petrolul Ploiești, Colțea Brașov); 1927-28 Colțea Brașov (Minerul Lupeni); 1928-29 Venus București (Victoria Cluj); 1929-30 Petrolul Ploiești (Gloria Arad); 1930-31 CSM Reșița (SG Sibiu); 1931-32 Venus București (CSM Reșița). Dates are season placeholders. No championship was held 1941-42 to 1945-46 (the Second World War)."
+  },
+  {
+    "id": "press-1933-0601-divizia-a-1932-33-ripensia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-01",
+    "effective": "1933-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0601-divizia-a-1932-33-ripensia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1932-33, the first season as a nationwide league (the 21st of the competition): 14 clubs in two groups of seven (two withdrew from 16), the group winners met in a two-legged final in which Ripensia Timișoara beat Universitatea Cluj 5-3 on aggregate. Top scorer Ștefan Dobay (Ripensia), 16 goals in the table and 15 in the infobox. The date is a season placeholder. Group 1 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (156); wins equal losses (37)): 1 Ripensia Timișoara 10-0-2 49-10 20; 2 CFR București 8-1-3 34-15 17; 3 Crișana Oradea 7-1-4 22-22 15; 4 Gloria CFR Arad 6-1-5 21-20 13; 5 Tricolor Ploiești 3-3-6 12-27 9; 6 România Cluj 2-2-8 11-25 6; 7 Șoimii Sibiu 1-2-9 7-37 4. Group 2 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (163); wins equal losses (36)): 1 Universitatea Cluj 8-2-2 24-15 18; 2 CA Oradea 8-1-3 30-17 17; 3 Unirea Tricolor București 7-2-3 31-21 16; 4 Venus București 6-4-2 34-17 16; 5 AMEF Arad 4-0-8 17-35 8; 6 RGM Timișoara 3-2-7 17-27 8; 7 Brașovia Brașov 0-1-11 10-31 1."
+  },
+  {
+    "id": "press-1934-0601-divizia-a-1933-34-venus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-01",
+    "effective": "1934-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0601-divizia-a-1933-34-venus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1933-34: two groups of eight (14 matches each); the group winners Venus București and Ripensia Timișoara met in a two-legged final won by Venus (the aggregate is garbled on the page text and is not staged). Top scorer Ștefan Dobay (Ripensia), 25 goals in the table and 20 in the infobox. The date is a season placeholder. Group 1 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (223); wins equal losses (48)): 1 Venus București 9-1-4 41-23 19; 2 Crișana Oradea 7-4-3 29-19 18; 3 Universitatea Cluj 8-1-5 33-17 17; 4 CFR București 7-3-4 29-18 17; 5 AMEF Arad 7-3-4 26-22 17; 6 Chinezul Timișoara 8-0-6 33-25 16; 7 Brașovia Brașov 1-2-11 18-54 4; 8 Tricolor Ploiești 1-2-11 14-45 4. Group 2 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (240); wins equal losses (48)): 1 Ripensia Timișoara 10-2-2 55-13 22; 2 Unirea Tricolor București 9-2-3 40-19 20; 3 CA Oradea 8-2-4 44-19 18; 4 Juventus București 8-2-4 26-21 18; 5 România Cluj 7-2-5 24-21 16; 6 Gloria CFR Arad 5-2-7 29-38 12; 7 Mureșul Târgu Mureș 1-2-11 15-53 4; 8 Șoimii Sibiu 0-2-12 7-56 2."
+  },
+  {
+    "id": "press-1935-0601-divizia-a-1934-35-ripensia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-01",
+    "effective": "1935-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0601-divizia-a-1934-35-ripensia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1934-35: a single league of 12 clubs, 22 matches each, Ripensia Timișoara champion with 32 points; AMEF Arad (last) beat Jiul Petroșani 2-0 on aggregate in the relegation play-off. Top scorer Ștefan Dobay (Ripensia), 24 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (543); wins equal losses (109)): 1 Ripensia Timișoara 14-4-4 66-34 32; 2 CA Oradea 14-1-7 50-28 29; 3 Venus București 14-1-7 57-38 29; 4 Universitatea Cluj 12-1-9 36-34 25; 5 Chinezul Timișoara 9-5-8 58-57 23; 6 România Cluj 9-5-8 41-41 23; 7 Crișana Oradea 8-6-8 46-50 22; 8 Gloria Arad 7-7-8 45-57 21; 9 Unirea Tricolor București 6-7-9 49-54 19; 10 CFR București 8-1-13 39-51 17; 11 Juventus București 6-4-12 32-46 16; 12 AMEF Arad 2-4-16 24-53 8."
+  },
+  {
+    "id": "press-1936-0601-divizia-a-1935-36-ripensia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-06-01",
+    "effective": "1936-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0601-divizia-a-1935-36-ripensia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1935-36: 12 clubs, Ripensia Timișoara champion with 30 points; Universitatea Cluj (12th) won the promotion-relegation play-off against ILSA Timișoara 5-1 on aggregate. Top scorer Ștefan Barbu (CFR București), 23 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (552); wins equal losses (109)): 1 Ripensia Timișoara 13-4-5 59-37 30; 2 AMEF Arad 11-6-5 40-27 28; 3 Juventus București 9-6-7 48-32 24; 4 CA Oradea 9-6-7 37-32 24; 5 Venus București 9-6-7 57-50 24; 6 Gloria Arad 10-2-10 45-50 22; 7 CFR București 10-0-12 55-50 20; 8 Crișana Oradea 8-3-11 44-48 19; 9 Chinezul Timișoara 8-3-11 45-58 19; 10 Victoria Cluj 8-3-11 39-57 19; 11 Unirea Tricolor București 7-5-10 54-58 19; 12 Universitatea Cluj 7-2-13 29-53 16."
+  },
+  {
+    "id": "press-1937-0601-divizia-a-1936-37-venus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-01",
+    "effective": "1937-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0601-divizia-a-1936-37-venus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1936-37: 12 clubs, Venus București champion with 32 points (Rapid București second); nobody was relegated because the next season was widened to 20 clubs. Top scorers Ștefan Dobay (Ripensia) and Traian Iordache (Unirea Tricolor), 21 goals each. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (wins 110 != losses 112), so some result or row on the page is incomplete and the figures are kept as printed): 1 Venus București 13-6-3 63-26 32; 2 Rapid București 13-4-5 58-27 30; 3 Ripensia Timișoara 13-1-8 59-39 27; 4 AMEF Arad 10-7-5 46-27 27; 5 Victoria Cluj 12-1-9 55-47 25; 6 CA Oradea 8-4-10 39-45 20; 7 Juventus București 8-4-10 41-51 20; 8 Gloria Arad 8-2-12 42-52 18; 9 Universitatea Cluj 8-2-12 38-62 18; 10 Chinezul Timișoara 6-4-12 40-55 16; 11 Crișana Oradea 5-5-12 35-53 15; 12 Unirea Tricolor București 6-2-14 49-81 14."
+  },
+  {
+    "id": "press-1938-0601-divizia-a-1937-38-ripensia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-01",
+    "effective": "1938-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0601-divizia-a-1937-38-ripensia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1937-38: 20 clubs in two groups of ten (18 matches each); the group winners Rapid București and Ripensia Timișoara met in a two-legged final, Ripensia winning 4-0 on aggregate (0-2 and 0-2 as printed), and became champions; positions 6 to 10 of each group were relegated. Top scorer Ludovic Thierjung (Chinezul Timișoara), 22 goals. The date is a season placeholder. Group 1 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (336); wins equal losses (74)): 1 Rapid București 12-2-4 41-16 26; 2 AMEFA Arad 12-2-4 48-25 26; 3 Victoria Cluj 10-3-5 40-25 23; 4 Chinezul Timișoara 9-2-7 57-37 20; 5 Phoenix Baia Mare 9-2-7 30-30 20; 6 Unirea Tricolor București 6-6-6 32-36 18; 7 CA Oradea 5-4-9 29-36 14; 8 Jiul Petroșani 5-4-9 25-43 14; 9 Dacia Unirea Brăila 4-2-12 21-48 10; 10 Olimpia CFR Satu Mare 2-5-11 13-40 9. Group 2 as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (363); wins equal losses (77)): 1 Ripensia Timișoara 15-0-3 63-25 30; 2 Venus București 13-3-2 64-16 29; 3 Gloria Arad 9-6-3 41-24 24; 4 Juventus București 7-5-6 30-31 19; 5 Sportul Studențesc București 7-4-7 33-34 18; 6 Universitatea Cluj 7-2-9 33-50 16; 7 Vulturii Textila Lugoj 6-2-10 24-41 14; 8 Crișana Oradea 5-1-12 23-40 11; 9 CFR Brașov 4-3-11 26-45 11; 10 Dragoș Vodă Cernăuți 4-0-14 26-57 8."
+  },
+  {
+    "id": "press-1939-0601-divizia-a-1938-39-venus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-01",
+    "effective": "1939-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0601-divizia-a-1938-39-venus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1938-39: 12 clubs, Venus București champion with 35 points and one defeat; Chinezul Timișoara, Tricolor Ploiești and Gloria Arad relegated. Top scorer Adalbert Marksteiner (Ripensia), 21 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (443); wins equal losses (102)): 1 Venus București 14-7-1 51-20 35; 2 Ripensia Timișoara 11-4-7 53-39 26; 3 AMEF Arad 10-5-7 40-35 25; 4 UD Reșița 9-5-8 30-33 23; 5 Rapid București 8-5-9 40-33 21; 6 Victoria Cluj 9-3-10 38-38 21; 7 Carpați Baia Mare 8-5-9 25-35 21; 8 Juventus București 8-4-10 37-37 20; 9 Sportul Studențesc București 7-5-10 31-36 19; 10 Chinezul Timișoara 6-7-9 48-56 19; 11 Tricolor Ploiești 7-3-12 23-38 17; 12 Gloria Arad 5-7-10 27-43 17."
+  },
+  {
+    "id": "press-1940-0601-divizia-a-1939-40-venus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-01",
+    "effective": "1940-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0601-divizia-a-1939-40-venus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1939-40: 12 clubs, Venus București champion with 31 points (Rapid București second); Juventus București and Victoria Cluj relegated. Top scorer István Avar (Rapid București), 21 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (476); wins equal losses (101)): 1 Venus București 14-3-5 59-19 31; 2 Rapid București 11-7-4 64-31 29; 3 Sportul Studențesc București 8-11-3 42-31 27; 4 UD Reșița 8-9-5 43-42 25; 5 CAM Timișoara 9-5-8 37-49 23; 6 Carpați Baia Mare 9-4-9 41-41 22; 7 Ripensia Timișoara 8-6-8 36-37 22; 8 AMEF Arad 10-1-11 37-39 21; 9 Unirea Tricolor București 8-5-9 36-40 21; 10 Gloria CFR Galați 8-1-13 27-59 17; 11 Juventus București 4-6-12 36-48 14; 12 Victoria Cluj 4-4-14 18-40 12."
+  },
+  {
+    "id": "press-1941-0601-divizia-a-1940-41-unirea-tricolor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-06-01",
+    "effective": "1941-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0601-divizia-a-1940-41-unirea-tricolor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1940-41, the last season before the war break: 13 clubs, Unirea Tricolor București champion with 38 points (19 wins), ahead of Rapid București on 35. Top scorers Ion Bogdan (Rapid București) and Valeriu Niculescu (Unirea Tricolor), 21 goals each. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 618 != GA 624; wins 133 != losses 135), so some result or row on the page is incomplete and the figures are kept as printed): 1 Unirea Tricolor București 19-0-5 62-25 38; 2 Rapid București 15-5-4 57-27 35; 3 Venus București 14-4-6 65-34 32; 4 Ripensia Timișoara 13-6-5 58-32 32; 5 Mica Brad 12-0-12 51-43 24; 6 Sportul Studențesc București 10-3-11 48-51 23; 7 UD Reșița 9-5-10 59-58 23; 8 Gloria Arad 9-4-11 46-48 22; 9 FC Craiova 8-5-11 38-58 21; 10 FC Ploiești 7-4-13 34-59 18; 11 Universitatea Cluj-Sibiu 8-1-15 42-58 17; 12 Gloria CFR Galați 5-6-13 27-41 16; 13 FC Brăila 4-1-19 31-90 9."
+  },
+  {
+    "id": "press-1947-0601-divizia-a-1946-47-ita-arad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0601-divizia-a-1946-47-ita-arad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1946-47, the first season after the war: 14 clubs, 26 matches each, ITA Arad champion with 44 points (the Liga I list prints the club as UTA Arad); Prahova Ploiești and FC Craiova relegated. Top scorer Ladislau Bonyhádi (ITA Arad), 26 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; as printed on the page the totals do not close (GF 765 != GA 771), so some result or row on the page is incomplete and the figures are kept as printed): 1 ITA Arad 20-4-2 94-35 44; 2 Carmen București 14-5-7 90-44 33; 3 CFR Timișoara 14-5-7 63-57 33; 4 Juventus București 15-2-9 60-37 32; 5 CFR București 13-5-8 64-32 31; 6 Ferar Cluj 13-4-9 44-29 30; 7 Ciocanul București 12-6-8 57-40 30; 8 Libertatea Oradea 12-4-10 50-49 28; 9 Universitatea Cluj 11-3-12 54-47 25; 10 Dermagant Târgu Mureș 10-3-13 52-60 23; 11 UD Reșița 9-4-13 49-64 22; 12 Jiul Petroșani 7-4-15 39-67 18; 13 Prahova Ploiești 5-1-20 26-97 11; 14 FC Craiova 2-0-24 23-113 4."
+  },
+  {
+    "id": "press-1948-0601-divizia-a-1947-48-ita-arad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0601-divizia-a-1947-48-ita-arad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1947-48: 16 clubs, 30 matches each, ITA Arad champion again with 50 points and 129 goals; four clubs relegated or sent to play-offs (Dermata Cluj, FC Ploiești, Unirea Tricolor, UD Reșița marked relegated). Top scorer Ladislau Bonyhádi (ITA Arad), 49 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (948); wins equal losses (193)): 1 ITA Arad 22-6-2 129-31 50; 2 CFR Timișoara 21-3-6 84-43 45; 3 CFR București 20-2-8 87-42 42; 4 Universitatea Cluj 14-6-10 58-50 34; 5 Distribuția București 13-7-10 69-50 33; 6 Libertatea Oradea 10-10-10 52-49 30; 7 CFR Cluj 9-10-11 48-52 28; 8 Ciocanul București 12-4-14 43-47 28; 9 RATA Târgu Mureș 12-4-14 55-64 28; 10 Jiul Petroșani 10-7-13 46-65 27; 11 Dermata Cluj 7-11-12 41-50 25; 12 CSM Mediaș 10-5-15 48-77 25; 13 FC Ploiești 10-4-16 48-86 24; 14 ASA București 8-6-16 44-66 22; 15 Unirea Tricolor București 8-5-17 51-86 21; 16 UD Reșița 7-4-19 45-90 18."
+  },
+  {
+    "id": "press-1949-0601-divizia-a-1948-49-ico-oradea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-01",
+    "effective": "1949-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0601-divizia-a-1948-49-ico-oradea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1948-49: 14 clubs, ICO Oradea champion with 37 points; four clubs relegated (CFR Cluj, CSU Cluj, Metalochimic, Gaz Metan Mediaș). Top scorer Gheorghe Váczi (ICO Oradea), 24 goals in the table and 21 in the infobox. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (662); wins equal losses (142)): 1 ICO Oradea 16-5-5 60-36 37; 2 CFR București 14-4-8 61-33 32; 3 Jiul Petroșani 11-8-7 44-40 30; 4 RATA Târgu Mureș 13-4-9 51-37 30; 5 CFR Timișoara 12-6-8 47-30 30; 6 CSCA București 10-9-7 58-53 29; 7 Petrolul București 11-7-8 47-37 29; 8 Dinamo București 11-6-9 55-50 28; 9 ITA Arad 9-9-8 45-34 27; 10 CSU Timișoara 11-3-12 47-45 25; 11 CFR Cluj 9-5-12 39-67 23; 12 CSU Cluj 7-5-14 31-50 19; 13 Metalochimic București 5-4-17 50-80 14; 14 Gaz Metan Mediaș 3-5-18 27-70 11."
+  },
+  {
+    "id": "press-1950-1201-divizia-a-1950-flamura-rosie-arad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-divizia-a-1950-flamura-rosie-arad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Divizia_A",
+      "https://en.wikipedia.org/wiki/Liga_I"
+    ],
+    "notes": "R-153: Divizia A 1950 (a calendar-year season, listed on the Liga I page as 1949-50): 12 clubs, 22 matches each, Flamura Roșie Arad champion with 28 points (level with Locomotiva București); Metalul Reșița and Locomotiva Sibiu relegated. Top scorer Andrei Rădulescu (Locomotiva București), 18 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (441); wins equal losses (95)): 1 Flamura Roșie Arad 11-6-5 43-27 28; 2 Locomotiva București 11-6-5 43-33 28; 3 Știința Timișoara 9-7-6 30-37 25; 4 Locomotiva Timișoara 11-2-9 40-28 24; 5 CCA București 8-8-6 37-26 24; 6 Partizanul Petroșani 7-8-7 39-38 22; 7 ICO Oradea 8-6-8 32-34 22; 8 Dinamo București 9-3-10 40-45 21; 9 Locomotiva Târgu Mureș 6-6-10 32-38 18; 10 Partizanul București 5-8-9 39-49 18; 11 Metalul Reșița 6-6-10 38-48 18; 12 Locomotiva Sibiu 4-8-10 28-38 16."
+  },
+  {
+    "id": "press-1950-1201-cupa-romaniei-finals-1933-34-to-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-cupa-romaniei-finals-1933-34-to-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-153: Cupa României winners (season: winner over runner-up; the page read gives no scores or dates): 1933-34 Ripensia Timișoara (Universitatea Cluj); 1934-35 Rapid București (Ripensia); 1935-36 Ripensia (Unirea Tricolor); 1936-37 Rapid (Ripensia); 1937-38 Rapid (CAM Timișoara); 1938-39 Rapid (Sportul Studențesc); 1939-40 Rapid (Venus București); 1940-41 Rapid (Unirea Tricolor); 1941-42 Rapid (Universitatea Cluj); 1942-43 CFR Turnu Severin (Sportul Studențesc); 1943-44 to 1946-47 no final listed; 1947-48 UTA Arad (CFR Timișoara); 1948-49 Steaua București (Universitatea Cluj); 1949-50 Steaua București (UTA Arad). The cup has been held annually since 1933-34 except during the war. Dates are season placeholders."
+  },
+  {
+    "id": "press-1940-0601-bulgarian-champions-1924-1940",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-01",
+    "effective": "1940-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0601-bulgarian-champions-1924-1940",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_Professional_Football_League_(Bulgaria)",
+      "https://en.wikipedia.org/wiki/List_of_Bulgarian_football_champions"
+    ],
+    "notes": "R-153: Bulgarian national champions 1924 to 1939-40 (champion, runner-up): 1924 not finished (the first championship was a knockout of six teams, each representing a regional sports federation, abandoned after a dispute between Vladislav and Levski over the replay of the final); 1925 Vladislav Varna (Levski Sofia); 1926 Vladislav (Slavia Sofia); 1927 not held; 1928 Slavia Sofia (Vladislav); 1929 Botev Plovdiv (Levski); 1930 Slavia Sofia (Vladislav); 1931 Atletik-Slava 23 (Spartak Varna); 1932 Spartak Varna (Slavia); 1933 Levski Sofia (Spartak Varna); 1934 Vladislav (Slavia); 1935 Sportklub Sofia (Ticha Varna); 1936 Slavia Sofia (Ticha); 1937 Levski Sofia (Levski Ruse); 1937-38 Ticha Varna (Vladislav); 1938-39 Slavia Sofia (Vladislav); 1939-40 Lokomotiv Sofia (Levski Sofia). From 1937-38 to 1939-40 ten teams played a round-robin. No top scorers are listed before 1948-49. Dates are season placeholders."
+  },
+  {
+    "id": "press-1950-1201-bulgarian-champions-1941-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-bulgarian-champions-1941-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_Professional_Football_League_(Bulgaria)",
+      "https://en.wikipedia.org/wiki/List_of_Bulgarian_football_champions",
+      "https://en.wikipedia.org/wiki/PFC_Levski_Sofia"
+    ],
+    "notes": "R-153: Bulgarian national champions 1941 to 1950 (champion, runner-up): 1941 Slavia Sofia (Lokomotiv Sofia); 1942 Levski Sofia (Makedonia Skopje); 1943 Slavia Sofia (Levski); 1944 not finished; 1945 Lokomotiv Sofia (Sportist Sofia); 1946 Levski (Lokomotiv); 1947 Levski (Lokomotiv); 1948 CSKA Sofia (Levski; the A Group was established that year and the league has been played as a league since); 1948-49 Levski (CSKA Sofia; top scorers Dimitar Milanov, CSKA, and Nedko Nedev, Cherno More, 11 goals each); 1950 Levski (Slavia Sofia; top scorer Lyubomir Hranov, Levski, 11 goals). Dates are season placeholders. The page of the Levski Sofia club lists its titles to 1949 in the part read; the 1950 title rests on the two league pages."
+  },
+  {
+    "id": "press-1936-0601-czechoslovak-league-1935-36-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-06-01",
+    "effective": "1936-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0601-czechoslovak-league-1935-36-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1935-36 (staged as czech-republic, proposal 8): 14 clubs, Sparta Prague champion level on 41 points with Slavia Prague; DFC Prag, Teplitzer FK, AFK Kolín and DSV Saaz Žatec relegated. Top scorer Vojtěch Bradáč, 42 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (821); wins equal losses (147)): 1 Sparta Prague 19-3-4 100-27 41; 2 Slavia Prague 19-3-4 90-32 41; 3 SK Prostějov 16-4-6 66-41 36; 4 SK Židenice 13-6-7 65-42 32; 5 SK Plzeň 13-4-9 80-61 30; 6 SK Náchod 11-3-12 60-67 25; 7 1. ČsŠK Bratislava 10-5-11 50-61 25; 8 Viktoria Plzeň 9-6-11 52-54 24; 9 SK Kladno 7-7-12 59-80 21; 10 Moravská Slavia Brno 7-7-12 42-60 21; 11 DFC Prag 7-6-13 30-57 20; 12 Teplitzer FK 7-4-15 49-65 18; 13 AFK Kolín 4-8-14 44-82 16; 14 DSV Saaz Žatec 5-4-17 34-92 14."
+  },
+  {
+    "id": "press-1937-0601-czechoslovak-league-1936-37-slavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-01",
+    "effective": "1937-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0601-czechoslovak-league-1936-37-slavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1936-37: 12 clubs, Slavia Prague champion with 38 points and one defeat; Rusj Užhorod and Moravská Slavia Brno relegated. Top scorer František Kloz, 28 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (577); wins equal losses (111)): 1 Slavia Prague 17-4-1 86-23 38; 2 Sparta Prague 14-3-5 74-29 31; 3 SK Prostějov 14-1-7 56-37 29; 4 1. ČsŠK Bratislava 11-5-6 44-36 27; 5 SK Kladno 11-3-8 53-46 25; 6 SK Plzeň 10-4-8 56-44 24; 7 SK Židenice 11-2-9 41-52 24; 8 SK Náchod 8-5-9 48-49 21; 9 Viktoria Žižkov 6-8-8 47-40 20; 10 Viktoria Plzeň 5-4-13 29-48 14; 11 Rusj Užhorod 3-2-17 24-79 8; 12 Moravská Slavia Brno 1-1-20 19-94 3."
+  },
+  {
+    "id": "press-1938-0601-czechoslovak-league-1937-38-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-01",
+    "effective": "1938-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0601-czechoslovak-league-1937-38-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1937-38 (August 1937 to May 1938): 12 clubs, Sparta Prague champion with 36 points; SK Prostějov and Viktoria Plzeň relegated. Top scorer Josef Bican, 26 goals by the infobox and 22 in the overview text. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (537); wins equal losses (112)): 1 Sparta Prague 17-2-3 66-34 36; 2 Slavia Prague 14-1-7 72-33 29; 3 SK Židenice 11-4-7 46-27 26; 4 SK Kladno 11-2-9 38-37 24; 5 1. ČsŠK Bratislava 10-1-11 46-53 21; 6 SK Náchod 9-3-10 37-53 21; 7 SK Plzeň 8-4-10 47-51 20; 8 Viktoria Žižkov 9-2-11 36-42 20; 9 SK Pardubice 6-7-9 34-39 19; 10 Slezská Ostrava 8-2-12 43-52 18; 11 SK Prostějov 5-6-11 39-65 16; 12 Viktoria Plzeň 4-6-12 33-51 14."
+  },
+  {
+    "id": "press-1939-0601-czechoslovak-league-1938-39-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-01",
+    "effective": "1939-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0601-czechoslovak-league-1938-39-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Bohemia and Moravia league 1938-39 (the Czech clubs' table, played in the months of the Munich Agreement and the German occupation of Czechoslovakia): Sparta Prague champion with 32 points, one ahead of Slavia Prague; SK Libeň relegated. Top scorer Josef Bican, 29 goals. The date is a season placeholder. Final table (Bohemia and Moravia) as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (545); wins equal losses (94)): 1 Sparta Prague 15-2-3 85-30 32; 2 Slavia Prague 15-1-4 86-30 31; 3 SK Pardubice 13-2-5 50-34 28; 4 SK Plzeň 9-4-7 53-53 22; 5 Baťa Zlín 9-3-8 50-52 21; 6 SK Židenice 6-6-8 33-41 18; 7 Slezská Ostrava 7-4-9 29-39 18; 8 Viktoria Žižkov 7-3-10 56-60 17; 9 SK Kladno 5-3-12 35-75 13; 10 SK Náchod 5-2-13 37-56 12; 11 SK Libeň 3-2-15 31-75 8."
+  },
+  {
+    "id": "press-1944-0601-bohemia-moravia-league-1939-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-01",
+    "effective": "1944-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0601-bohemia-moravia-league-1939-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Bohemian-Moravian League 1939-40 to 1943-44 (champion, runner-up; top scorer, as listed on the Czechoslovak First League page): 1939-40 Slavia Prague (Sparta; Josef Bican, 50); 1940-41 Slavia (SK Plzeň; Bican, 38); 1941-42 Slavia (SK Prostějov; Bican, 45); 1942-43 Slavia (Sparta; Bican, 39); 1943-44 Sparta Prague (Slavia; Bican, 57). The page says Czechs ran their own league in the Protectorate of Bohemia and Moravia while Slovakia created its own league (not staged). Dates are season placeholders."
+  },
+  {
+    "id": "press-1946-0601-czechoslovak-league-1945-46-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-01",
+    "effective": "1946-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0601-czechoslovak-league-1945-46-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak State League 1945-46, the first season after the war: Sparta Prague won the championship (group A table below; Sparta qualified for the championship play-off, group B was not read). Top scorer Josef Bican, 31 goals. The date is a season placeholder. Group A as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (511); wins equal losses (83)): 1 Sparta Prague 16-0-2 80-34 32; 2 Baťa Zlín 11-1-6 66-44 23; 3 SK Bratislava 9-3-6 54-41 21; 4 Slezská Ostrava 9-1-8 55-57 19; 5 Bohemians Prague 8-2-8 58-38 18; 6 MŠK Žilina 8-2-8 43-46 18; 7 SK Rakovník 7-0-11 40-54 14; 8 Čechie Karlín 6-2-10 37-59 14; 9 Polaban Nymburk 5-2-11 57-69 12; 10 SK Baťovany 4-1-13 21-69 9."
+  },
+  {
+    "id": "press-1947-0601-czechoslovak-league-1946-47-slavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0601-czechoslovak-league-1946-47-slavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak State League 1946-47: 14 clubs, Slavia Prague champion with 40 points, one ahead of Sparta; SK Olomouc ASO, Viktoria Žižkov and SK Libeň relegated. Top scorer Josef Bican, 43 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (929); wins equal losses (163)): 1 Slavia Prague 19-2-5 110-54 40; 2 Sparta Prague 18-3-5 101-35 39; 3 SK Kladno 15-2-9 68-56 32; 4 ŠK Žilina 13-5-8 62-50 31; 5 Bohemians Prague 13-3-10 77-61 29; 6 ŠK Bratislava 13-2-11 78-48 28; 7 Slezská Ostrava 12-3-11 62-57 27; 8 Jednota Košice 12-3-11 63-60 27; 9 Viktoria Plzeň 11-5-10 67-83 27; 10 Baťa Zlín 9-4-13 63-66 22; 11 SK Židenice 10-2-14 64-78 22; 12 SK Olomouc ASO 10-2-14 44-57 22; 13 Viktoria Žižkov 5-2-19 45-108 12; 14 SK Libeň 3-0-23 25-116 6."
+  },
+  {
+    "id": "press-1948-0601-czechoslovak-league-1947-48-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0601-czechoslovak-league-1947-48-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak State League 1947-48: 11 clubs, Sparta Prague champion on 27 points (level with Slavia Prague); České Budějovice and Čechie Karlín relegated. Top scorers Josef Bican and Jaroslav Cejp, 21 goals each. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (540); wins equal losses (89)): 1 Sparta Prague 12-3-5 62-35 27; 2 Slavia Prague 11-5-4 64-39 27; 3 ŠK Bratislava 10-4-6 57-31 24; 4 Bohemians Vršovice 10-4-6 56-46 24; 5 TSS Trnava 9-3-8 38-40 21; 6 Jednota Košice 7-6-7 46-39 20; 7 Slezská Ostrava 7-5-8 48-56 19; 8 Viktoria Plzeň 8-1-11 48-56 17; 9 MŠK Žilina 6-4-10 36-56 16; 10 České Budějovice 4-5-11 42-80 13; 11 Čechie Karlín 5-2-13 43-62 12."
+  },
+  {
+    "id": "press-1948-1201-czechoslovak-league-1948-not-completed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-12-01",
+    "effective": "1948-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1201-czechoslovak-league-1948-not-completed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1948: not completed; the page says the season was interrupted by a league reorganisation after 13 matches, with Sokol Slavia Prague VII and Viktoria Plzeň level on 18 points at the top, and no championship was awarded. Top scorer Josef Bican, 21 goals. The date is a season placeholder. Table after 13 matches as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (426); wins equal losses (73)): 1 Sokol Slavia Prague VII 8-2-3 71-33 18; 2 Viktoria Plzeň 8-2-3 37-22 18; 3 Sparta Bubeneč 8-1-4 42-22 17; 4 Bohemians Prague 6-5-2 37-24 17; 5 SK Žilina 7-3-3 25-24 17; 6 NV Trnava 5-4-4 25-24 14; 7 Jednota Košice 5-3-5 23-24 13; 8 ATK Prague 5-2-6 20-27 12; 9 Sokol Teplice 4-3-6 27-27 11; 10 NV Bratislava 4-3-6 20-22 11; 11 Slezská Ostrava 4-3-6 23-35 11; 12 SK Kladno 3-2-8 32-42 8; 13 Zbrojovka Židenice 3-2-8 21-43 8; 14 Manet Považská Bystrica 3-1-9 23-57 7."
+  },
+  {
+    "id": "press-1949-1201-czechoslovak-league-1949-nv-bratislava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-12-01",
+    "effective": "1949-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1201-czechoslovak-league-1949-nv-bratislava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1949: 14 clubs, NV Bratislava (ŠK Bratislava, a Slovak club) champion with 41 points; four clubs relegated. Top scorer Ladislav Hlaváček, 28 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (832); wins equal losses (149)): 1 NV Bratislava 18-5-3 93-33 41; 2 Bratrství Sparta 16-5-5 89-42 37; 3 Železničáři Prague 14-5-7 80-50 33; 4 ATK Prague 13-4-9 80-58 30; 5 Dynamo Slavia Prague 14-2-10 71-54 30; 6 Technomat Teplice 12-5-9 63-48 29; 7 Slovena Žilina 11-6-9 48-56 28; 8 Dynamo ČSD Košice 8-8-10 45-42 24; 9 Kovosmalt Trnava 9-6-11 48-53 24; 10 Škoda Plzeň 9-6-11 53-62 24; 11 Sokol Trojice Ostrava 9-4-13 38-55 22; 12 Zbrojovka Brno 6-5-15 47-94 17; 13 Manet Považská Bystrica 7-3-16 38-79 17; 14 SONP Kladno 3-2-21 39-106 8."
+  },
+  {
+    "id": "press-1950-1203-czechoslovak-league-1950-nv-bratislava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-03",
+    "effective": "1950-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1203-czechoslovak-league-1950-nv-bratislava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Czechoslovak_First_League",
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-153: Czechoslovak First League 1950 (5 March to 3 December): 14 clubs, NV Bratislava champion on 35 points, level with Bratrství Sparta and Železničáři Prague; Kovosmalt Trnava and ČSD Plzeň relegated. Top scorer Josef Bican, 22 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (698); wins equal losses (140)): 1 NV Bratislava 16-3-7 62-35 35; 2 Bratrství Sparta 13-9-4 64-37 35; 3 Železničáři Prague 14-7-5 52-36 35; 4 Vítkovické železárny 13-5-8 53-47 31; 5 ATK Prague 12-4-10 60-54 28; 6 OD Karlín 11-5-10 45-49 27; 7 Dynamo Slavia Prague 10-5-11 58-47 25; 8 Technomat Teplice 8-9-9 51-50 25; 9 Dukla Prešov 9-7-10 41-42 25; 10 Škoda Plzeň 10-5-11 57-60 25; 11 Dynamo ČSD Košice 8-8-10 39-39 24; 12 Slovena Žilina 7-6-13 49-65 20; 13 Kovosmalt Trnava 6-7-13 36-45 19; 14 ČSD Plzeň 3-4-19 31-92 10."
+  },
+  {
+    "id": "press-1936-0717-soviet-top-league-1936-spring-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-07-17",
+    "effective": "1936-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0717-soviet-top-league-1936-spring-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: First Soviet championship, spring half of 1936 (Group A; 24 May to 17 July 1936, the first match on 22 May): Dynamo Moscow won all six matches. Points were 3 for a win, 2 for a draw, 1 for a loss and 0 for not appearing; ties were ranked by goal ratio. Top scorer Mikhail Semichastny (Dynamo Moscow), 6 goals. The league was founded on 22 May 1936. Spring table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 3-2-1 points equals the points on every row; goals for equal goals against (85); wins equal losses (19)): 1 Dynamo Moscow 6-0-0 22-5 18; 2 Dynamo Kiev 4-0-2 18-11 14; 3 Spartak Moscow 3-1-2 12-7 13; 4 CDKA Moscow 2-1-3 13-18 11; 5 Lokomotiv Moscow 2-0-4 7-11 10; 6 Dynamo Leningrad 1-1-4 5-12 9; 7 Krasnaya Zarya Leningrad 1-1-4 8-21 9."
+  },
+  {
+    "id": "press-1936-1030-soviet-top-league-1936-autumn-spartak-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-10-30",
+    "effective": "1936-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-1030-soviet-top-league-1936-autumn-spartak-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet championship, autumn half of 1936 (5 September to 30 October 1936): Spartak Moscow won the autumn half and the first national title on 17 points; CDKA Moscow was relegated and returned to the top tier shortly after. Top scorer Georgy Glazkov (Spartak Moscow), 7 goals. Autumn table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 3-2-1 points equals the points on every row; goals for equal goals against (117); wins equal losses (21)): 1 Spartak Moscow 4-2-1 19-10 17; 2 Dynamo Moscow 3-3-1 21-12 16; 3 Dynamo Tbilisi 3-3-1 14-9 16; 4 Lokomotiv Moscow 4-0-3 18-14 15; 5 Krasnaya Zarya Leningrad 3-0-4 13-18 13; 6 Dynamo Kiev 1-3-3 16-19 12; 7 Dynamo Leningrad 1-3-3 7-15 12; 8 CDKA Moscow 2-0-5 9-20 11."
+  },
+  {
+    "id": "press-1936-0828-soviet-cup-1936-final-lokomotiv-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-28",
+    "effective": "1936-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0828-soviet-cup-1936-final-lokomotiv-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Cup",
+      "https://en.wikipedia.org/wiki/1936_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/FC_Dinamo_Tbilisi"
+    ],
+    "notes": "R-153: First Soviet Cup final, 28 August 1936, Central Dynamo Stadium, Moscow: Lokomotiv Moscow 2-0 Dinamo Tbilisi (the cup ran from 18 July to 28 August 1936)."
+  },
+  {
+    "id": "press-1937-1030-soviet-top-league-1937-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-10-30",
+    "effective": "1937-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1030-soviet-top-league-1937-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1937 (23 July to 30 October 1937): nine clubs, Dynamo Moscow champion with 38 points (its second title) ahead of Spartak Moscow on 37; points 3-2-1; no club was relegated. Top scorers (8 goals each) Boris Paichadze (Dinamo Tbilisi), Leonid Rumyantsev (Spartak Moscow) and Vasily Smirnov (Dynamo Moscow). Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 3-2-1 points equals the points on every row; goals for equal goals against (224); wins equal losses (51)): 1 Dynamo Moscow 8-6-2 37-20 38; 2 Spartak Moscow 8-5-3 24-16 37; 3 Dynamo Kyiv 7-6-3 33-24 36; 4 Dynamo Tbilisi 7-4-5 30-24 34; 5 Metallurg Moscow 7-2-7 26-21 32; 6 Lokomotiv Moscow 5-5-6 18-20 31; 7 Dynamo Leningrad 2-9-5 21-25 29; 8 Krasnaya Zarya Leningrad 4-4-8 17-31 28; 9 CDKA Moscow 3-1-12 18-43 23."
+  },
+  {
+    "id": "press-1938-1114-soviet-top-league-1938-spartak-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-11-14",
+    "effective": "1938-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1114-soviet-top-league-1938-spartak-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1938 (10 May to 14 November 1938): 26 clubs, Spartak Moscow champion with 39 points (CDKA Moscow second); points were 2 for a win and 1 for a draw from this season to 1991; positions 15 to 26 were relegated. Top scorer Makar Honcharenko (Dinamo Kyiv), 19 goals. The page cites RSSSF for the table. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (1175); wins equal losses (244)): 1 Spartak Moscow 18-3-4 74-19 39; 2 CDKA Moscow 17-3-5 52-24 37; 3 Metallurg Moscow 16-5-4 57-29 37; 4 Dynamo Kiev 15-6-4 76-35 36; 5 Dynamo Moscow 14-4-7 69-34 32; 6 Dynamo Tbilisi 11-9-5 54-39 31; 7 Dynamo Leningrad 12-6-7 52-32 30; 8 Lokomotiv Moscow 12-6-7 44-37 30; 9 Torpedo Moscow 9-11-5 51-38 29; 10 Dynamo Odessa 9-11-5 39-35 29; 11 Stakhanovets Stalino 11-7-7 56-51 29; 12 Traktor Stalingrad 12-3-10 53-48 27; 13 Elektrik Leningrad 8-8-9 42-44 24; 14 Stalinets Leningrad 7-10-8 38-57 24; 15 Silmash Kharkiv 8-6-11 34-45 22; 16 Stalinets Moscow 8-5-12 36-44 21; 17 Lokomotyv Kiev 8-5-12 43-64 21; 18 Dynamo Rostov-on-Don 7-6-12 39-43 20; 19 Temp Baku 6-8-11 33-40 20; 20 Spartak Leningrad 6-8-11 30-39 20; 21 Spartak Kharkiv 5-7-13 43-63 17; 22 Zenit Leningrad 7-3-15 35-57 17; 23 Pishchevik Moscow 5-6-14 25-53 16; 24 Lokomotiv Tbilisi 5-5-15 44-62 15; 25 Krylia Sovetov Moscow 4-7-14 28-56 15; 26 Burevestnik Moscow 4-4-17 28-87 12."
+  },
+  {
+    "id": "press-1939-1130-soviet-top-league-1939-spartak-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-11-30",
+    "effective": "1939-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-1130-soviet-top-league-1939-spartak-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1939 (12 May to 30 November 1939; the main calendar was due to end on 19 October and protests and postponements moved the finish): 14 clubs, Spartak Moscow champion with 37 points; Elektrik Leningrad and Dynamo Odessa relegated. Top scorer Grigory Fedotov (CDKA Moscow), 21 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (649); wins equal losses (141)): 1 Spartak Moscow 14-9-3 58-23 37; 2 Dynamo Tbilisi 14-5-7 60-41 33; 3 CDKA Moscow 14-4-8 68-43 32; 4 Traktor Stalingrad 13-4-9 50-39 30; 5 Lokomotiv Moscow 12-6-8 42-39 30; 6 Metallurg Moscow 12-5-9 53-50 29; 7 Dynamo Moscow 12-4-10 60-46 28; 8 Dynamo Kiev 9-8-9 39-44 26; 9 Torpedo Moscow 8-7-11 51-51 23; 10 Dynamo Leningrad 8-6-12 41-56 22; 11 Stalinets Leningrad 7-7-12 30-46 21; 12 Stakhanovets Stalino 5-10-11 40-55 20; 13 Elektrik Leningrad 6-5-15 32-49 17; 14 Dynamo Odessa 7-2-17 25-67 16."
+  },
+  {
+    "id": "press-1940-1201-soviet-top-league-1940-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-12-01",
+    "effective": "1940-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-1201-soviet-top-league-1940-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1940: Dynamo Moscow champion with 36 points (Dynamo Tbilisi second on 34). The page also prints Lokomotiv Tbilisi with no matches (not counted; a page error) and tags the results as needing a citation; club names are as printed. Top scorers Grigory Fedotov (CDKA Moscow) and Sergei Solovyov (Dynamo Moscow), 21 goals each. The date is a season placeholder. Final table (13 clubs) as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (551); wins equal losses (118)): 1 Dynamo Moscow 16-4-4 74-30 36; 2 Dynamo Tbilisi 15-4-5 56-30 34; 3 Spartak Moscow 13-5-6 54-35 31; 4 CDKA 10-9-5 46-35 29; 5 Dynamo Leningrad 11-5-8 47-44 27; 6 Lokomotiv 10-5-9 36-52 25; 7 Traktor 8-7-9 38-37 23; 8 Dynamo Kiev 6-9-9 32-49 21; 9 Krylia Sovetov Moscow 6-7-11 26-34 19; 10 Zenit Leningrad 6-6-12 37-42 18; 11 Torpedo 6-6-12 36-50 18; 12 Stakhanovets 6-4-14 32-43 16; 13 Metallurg Moscow 5-5-14 37-70 15."
+  },
+  {
+    "id": "press-1944-1201-soviet-championship-1941-1944-cancelled",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-12-01",
+    "effective": "1944-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-1201-soviet-championship-1941-1944-cancelled",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Cup"
+    ],
+    "notes": "R-153: Soviet Top League 1941 to 1944: the 1941 season was cancelled on 24 June because of the war (Dynamo Moscow had the best record at that time) and the seasons 1942-44 were not played; the Soviet Cup was played in 1944 (Zenit Leningrad 2-1 CDKA Moscow). The date is a season placeholder."
+  },
+  {
+    "id": "press-1945-1201-soviet-top-league-1945-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-12-01",
+    "effective": "1945-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-1201-soviet-top-league-1945-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1945, the first after the war: 12 clubs, 22 matches each, Dynamo Moscow champion with 40 points (its fourth title; CDKA Moscow 39). Top scorer Vsevolod Bobrov (CDKA Moscow), 24 goals. The page prints only three match dates (19 May Lokomotiv Moscow 1-7 CDKA, 26 June Dynamo Moscow 10-0 Krylia Sovetov Moscow, 7 July Traktor Stalingrad 0-6 CDKA). The Dynamo Moscow tour of Britain in the autumn of 1945 is already staged. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (412); wins equal losses (105)): 1 Dynamo Moscow 19-2-1 73-13 40; 2 CDKA Moscow 18-3-1 69-23 39; 3 Torpedo Moscow 12-3-7 41-21 27; 4 Dynamo Tbilisi 9-8-5 37-22 26; 5 Dynamo Leningrad 11-3-8 42-29 25; 6 Zenit Leningrad 8-7-7 35-31 23; 7 Traktor Stalingrad 9-3-10 23-38 21; 8 Krylia Sovetov Moscow 6-6-10 23-48 18; 9 Dynamo Minsk 5-7-10 20-39 17; 10 Spartak Moscow 6-3-13 22-44 15; 11 Dynamo Kiev 1-6-15 13-50 8; 12 Lokomotiv Moscow 1-3-18 14-54 5."
+  },
+  {
+    "id": "press-1946-1201-soviet-top-league-1946-cdka-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-12-01",
+    "effective": "1946-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-1201-soviet-top-league-1946-cdka-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1946: 12 clubs, CDKA Moscow champion with 37 points (Dynamo Moscow and Dynamo Tbilisi 33 each). Top scorer Aleksandr Ponomaryov (Torpedo Moscow), 18 goals. The date is a season placeholder (the page prints none). Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (403); wins equal losses (103)): 1 CDKA Moscow 17-3-2 55-13 37; 2 Dynamo Moscow 16-1-5 68-17 33; 3 Dynamo Tbilisi 15-3-4 47-26 33; 4 Torpedo Moscow 11-5-6 44-29 27; 5 Dynamo Leningrad 10-4-8 37-35 24; 6 Spartak Moscow 8-5-9 38-40 21; 7 Krylia Sovetov Moscow 5-8-9 14-24 18; 8 Traktor Stalingrad 6-4-12 22-40 16; 9 Zenit Leningrad 5-5-12 22-45 15; 10 Krylia Sovetov Kuybyshev 3-8-11 16-52 14; 11 Dynamo Minsk 3-7-12 22-43 13; 12 Dynamo Kiev 4-5-13 18-39 13."
+  },
+  {
+    "id": "press-1947-1201-soviet-top-league-1947-cdka-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-12-01",
+    "effective": "1947-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1201-soviet-top-league-1947-cdka-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1947: 13 clubs, CDKA Moscow and Dynamo Moscow level on 40 points, CDKA champion (the page prints the final table in this order; the tie-break is not stated on the page read). Top scorers Vsevolod Bobrov and Valentin Nikolayev (both CDKA) and Sergei Solovyov (Dynamo Moscow), 14 goals each. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (465); wins equal losses (120)): 1 CDKA Moscow 17-6-1 61-16 40; 2 Dynamo Moscow 19-2-3 57-15 40; 3 Dynamo Tbilisi 14-5-5 57-30 33; 4 Dynamo Kiev 9-9-6 27-31 27; 5 Torpedo Moscow 9-6-9 36-29 24; 6 Zenit Leningrad 10-2-12 35-49 22; 7 Krylia Sovetov Kuybyshev 8-6-10 32-45 22; 8 Spartak Moscow 6-9-9 34-26 21; 9 Traktor Stalingrad 7-7-10 34-39 21; 10 Dynamo Leningrad 7-5-12 32-48 19; 11 Krylia Sovetov Moscow 6-6-12 22-37 18; 12 Dynamo Minsk 5-4-15 17-46 14; 13 VVS Moscow 3-5-16 21-54 11."
+  },
+  {
+    "id": "press-1948-1201-soviet-top-league-1948-cdka-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-12-01",
+    "effective": "1948-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1201-soviet-top-league-1948-cdka-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1948: 14 clubs, CDKA Moscow champion with 41 points (its third title; Dynamo Moscow 40). Top scorer Sergei Solovyov (Dynamo Moscow), 25 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (637); wins equal losses (145)): 1 CDKA Moscow 19-3-4 82-30 41; 2 Dynamo Moscow 18-4-4 85-28 40; 3 Spartak Moscow 18-1-7 64-34 37; 4 Dynamo Tbilisi 13-7-6 54-35 33; 5 Torpedo Moscow 15-3-8 58-43 33; 6 Dynamo Leningrad 10-5-11 42-47 25; 7 Lokomotiv Moscow 10-4-12 38-64 24; 8 Torpedo Stalingrad 7-7-12 28-44 21; 9 VVS Moscow 9-3-14 33-52 21; 10 Dynamo Kiev 7-6-13 32-50 20; 11 Krylia Sovetov Kuybyshev 5-9-12 22-40 19; 12 Dynamo Minsk 5-8-13 38-62 18; 13 Zenit Leningrad 4-9-13 29-48 17; 14 Krylia Sovetov Moscow 5-5-16 32-60 15."
+  },
+  {
+    "id": "press-1949-1201-soviet-top-league-1949-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-12-01",
+    "effective": "1949-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1201-soviet-top-league-1949-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1949: 18 clubs, 34 matches each, Dynamo Moscow champion with 57 points (its fifth title). Top scorer Nikita Simonyan (Spartak Moscow), 26 goals. The page cites RSSSF. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (922); wins equal losses (232)): 1 Dynamo Moscow 26-5-3 104-30 57; 2 CDKA Moscow 22-7-5 86-30 51; 3 Spartak Moscow 21-7-6 93-43 49; 4 Torpedo Moscow 16-10-8 64-42 42; 5 Zenit Leningrad 17-8-9 48-48 42; 6 Dynamo Tbilisi 15-10-9 62-45 40; 7 Dynamo Kiev 17-6-11 48-47 40; 8 VVS Moscow 13-9-12 48-42 35; 9 Dynamo Leningrad 12-10-12 53-53 34; 10 Krylia Sovetov Kuybyshev 10-12-12 40-61 32; 11 Lokomotiv Moscow 11-8-15 59-56 30; 12 Lokomotiv Kharkov 10-10-14 41-51 30; 13 Torpedo Stalingrad 8-10-16 36-52 26; 14 Neftyanik Baku 6-12-16 26-42 24; 15 Dinamo Minsk 8-6-20 36-73 22; 16 Dynamo Yerevan 8-5-21 36-70 21; 17 Daugava Riga 7-5-22 21-64 19; 18 Shakhtyor Stalino 5-8-21 21-73 18."
+  },
+  {
+    "id": "press-1950-1201-soviet-top-league-1950-cdka-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-soviet-top-league-1950-cdka-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Soviet_Top_League",
+      "https://en.wikipedia.org/wiki/Soviet_Top_League"
+    ],
+    "notes": "R-153: Soviet Top League 1950: 19 clubs, 36 matches each, CDKA Moscow champion with 53 points (its fourth title), six clubs marked relegated. Top scorer Nikita Simonyan (Spartak Moscow), 34 goals. The date is a season placeholder. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played and 2W+D equals the points on every row; goals for equal goals against (1041); wins equal losses (265)): 1 CDKA Moscow 20-13-3 91-31 53; 2 Dynamo Moscow 22-6-8 88-36 50; 3 Dynamo Tbilisi 20-7-9 78-50 47; 4 VVS Moscow 20-5-11 78-52 45; 5 Spartak Moscow 17-10-9 77-40 44; 6 Zenit Leningrad 19-5-12 70-59 43; 7 Krylia Sovetov Kuybyshev 15-10-11 44-44 40; 8 Dynamo Leningrad 14-10-12 63-50 38; 9 Spartak Tbilisi 14-9-13 50-53 37; 10 Torpedo Moscow 13-10-13 57-60 36; 11 Shakhtyor Stalino 13-7-16 49-63 33; 12 Daugava Riga 12-8-16 37-45 32; 13 Dynamo Kiev 10-11-15 39-53 31; 14 Dynamo Yerevan 10-11-15 39-57 31; 15 Lokomotiv Moscow 11-8-17 41-73 30; 16 Lokomotiv Kharkov 12-4-20 33-52 28; 17 Dinamo Minsk 9-5-22 44-73 23; 18 Torpedo Stalingrad 8-6-22 26-77 22; 19 Neftyanik Baku 6-9-21 37-73 21."
+  },
+  {
+    "id": "press-1950-1201-soviet-cup-finals-1937-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-01",
+    "effective": "1950-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1201-soviet-cup-finals-1937-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soviet_Cup"
+    ],
+    "notes": "R-153: Soviet Cup winners 1937-1950 (final venue Central Dynamo Stadium, Moscow, throughout; the page gives season spans, not match dates, and leaves some cells empty): 1937 Dynamo Moscow 5-2 (runner-up not shown); 1938 Spartak Moscow 3-2 Elektrik Leningrad; 1939 winner not shown in the season table (3-1 over Stalinets Leningrad; the club table credits Spartak Moscow); 1940 cancelled after the qualification stage; 1941-43 none; 1944 Zenit Leningrad 2-1 CDKA Moscow; 1945 CDKA Moscow 2-1 Dynamo Moscow; 1946 Spartak Moscow 3-2 after extra time over Dinamo Tbilisi; 1947 2-0 over Torpedo Moscow (winner not shown, Spartak by the club table); 1948 CDKA Moscow 3-0 Spartak Moscow; 1949 Torpedo Moscow 2-1 Dynamo Moscow; 1950 Spartak Moscow 3-0 (runner-up not shown). Dates are season placeholders."
   }
 ]
