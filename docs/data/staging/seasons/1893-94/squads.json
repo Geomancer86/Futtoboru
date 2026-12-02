@@ -18,9 +18,13 @@
       "alexander-mcmahon-1865-2",
       "john-divers-1865",
       "charles-mceleny-1865",
-      "sandy-mcmahon-1870"
+      "sandy-mcmahon-1870",
+      "joseph-cullen-1865",
+      "jerry-reynolds-1867",
+      "jake-madden-1865",
+      "joe-cassidy-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309091.html, https://londonhearts.com/scores/games/189403101.html, https://londonhearts.com/scores/games/189405191.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309091.html, https://londonhearts.com/scores/games/189403101.html, https://londonhearts.com/scores/games/189405191.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1894_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "dumbarton",
@@ -182,9 +186,15 @@
       "david-boyd-1865",
       "john-barker-1865",
       "hugh-mccreadie-1874",
-      "john-mcpherson-1865"
+      "john-mcpherson-1865",
+      "neil-kerr-1871",
+      "archibald-mckenzie-1865",
+      "john-muir-1865",
+      "john-johnstone-1865-3",
+      "archie-montgomery-1865",
+      "james-davie-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310141.html, https://londonhearts.com/scores/games/189404141.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189310141.html, https://londonhearts.com/scores/games/189404141.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893%E2%80%9394_Rangers_F.C._season, https://en.wikipedia.org/wiki/1894_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "renton",

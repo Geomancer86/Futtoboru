@@ -697,9 +697,14 @@
       "thomas-cornock-1865",
       "james-mcmillan-1869",
       "james-j-paton-1865",
-      "james-mclachlan-1865"
+      "james-mclachlan-1865",
+      "archie-osborne-1869",
+      "john-mcnicol-1865",
+      "james-sharp-1865",
+      "jimmy-mclachlan-1865-2",
+      "jim-paton-1865-2"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911301.html",
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911301.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1890_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
     "ground": "millburn-park"
   },
   {
@@ -773,9 +778,18 @@
     "players": [
       "thomas-robertson-1863",
       "walter-arnott-1861",
-      "william-berry-1867"
+      "william-berry-1867",
+      "george-gillespie-1858",
+      "bob-smellie-1865",
+      "james-mcara-1865",
+      "allan-stewart-1865",
+      "tom-robertson-1865-3",
+      "william-gulliland-1871",
+      "james-hamilton-1869",
+      "david-allan-1865",
+      "william-sellar-1864"
     ],
-    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1889-90 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1889-90 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1890_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "partick-thistle",

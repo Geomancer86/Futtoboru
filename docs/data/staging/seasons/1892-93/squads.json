@@ -360,9 +360,11 @@
       "james-blessington-1865",
       "michael-mulvey-1865",
       "thomas-towie-1865",
-      "john-curran-1865"
+      "john-curran-1865",
+      "joseph-cullen-1865",
+      "jake-madden-1865"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189304171.html"
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189208271.html, https://londonhearts.com/scores/games/189211051.html, https://londonhearts.com/scores/games/189301021.html, https://londonhearts.com/scores/games/189304171.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "abercorn",
@@ -524,9 +526,13 @@
       "donald-sillars-1868",
       "david-stewart-1865",
       "robert-smellie-1867",
-      "thomas-waddell-1870"
+      "thomas-waddell-1870",
+      "bob-smellie-1865",
+      "robert-mcfarlane-1865-4",
+      "tom-waddell-1865",
+      "tom-robertson-1865-3"
     ],
-    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1892-93; not a full squad. Sources: https://londonhearts.com/scores/games/189302041.html, https://londonhearts.com/scores/games/189302111.html R-61: men capped in the 1892-93 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1893_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "rangers",

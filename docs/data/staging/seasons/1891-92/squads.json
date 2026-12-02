@@ -465,9 +465,13 @@
       "james-mcghee-1865",
       "sandy-mcmahon-1870",
       "john-campbell-1872",
-      "patrick-gallacher-1865"
+      "patrick-gallacher-1865",
+      "joseph-cullen-1865",
+      "alex-brady-1865",
+      "jake-madden-1865",
+      "paddy-gallacher-1865"
     ],
-    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players."
+    "notes": "Scottish Cup winners 1892 (final replay line-up on the Wikipedia final page), 2nd in the League. Joe Cullen signed January 1892 (Celtic Wiki snippet). Not the full squad. Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189110171.html, https://en.wikipedia.org/wiki/1892_Scottish_Cup_final, https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "third-lanark",
@@ -872,9 +876,15 @@
       "william-sellar-1864",
       "andrew-baird-1866",
       "william-lambie-1873",
-      "james-hamilton-1869"
+      "james-hamilton-1869",
+      "bob-smellie-1865",
+      "john-gillespie-1865-2",
+      "tom-robertson-1865-3",
+      "david-stewart-1865",
+      "tom-waddell-1865",
+      "john-lambie-1865"
     ],
-    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "loughborough-town",

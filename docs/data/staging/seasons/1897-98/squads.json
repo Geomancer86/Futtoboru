@@ -175,9 +175,13 @@
       "david-mitchell-1866",
       "peter-turnbull-1865",
       "bobby-neil-1865",
-      "jimmy-millar-1871"
+      "jimmy-millar-1871",
+      "andrew-mccreadie-1863",
+      "david-crawford-1865",
+      "jimmy-oswald-1868",
+      "neil-kerr-1871"
     ],
-    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
+    "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1897-98; not a full squad. Sources: https://londonhearts.com/scores/games/189709201.html, https://londonhearts.com/scores/games/189710021.html R-50: the men named in the Rangers XI of the 1898 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1898_Scottish_Cup_final R-61: men capped in the 1897-98 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "st-mirren",

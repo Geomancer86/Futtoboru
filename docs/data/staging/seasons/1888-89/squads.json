@@ -316,5 +316,39 @@
       "john-kelly-1865"
     ],
     "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1888-89 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/188809221.html"
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "robert-downie-1867",
+      "andrew-thomson-1865",
+      "john-rae-1862",
+      "alex-lochhead-1863",
+      "john-auld-1865-2",
+      "robert-mcfarlane-1865",
+      "john-marshall-1865-2",
+      "john-oswald-1865",
+      "jimmy-oswald-1868",
+      "william-johnstone-1864",
+      "jimmy-hannah-1868"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1889_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "john-kelly-1865-2",
+      "paddy-gallacher-1865",
+      "michael-mckeown-1865",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "james-mclaren-1865",
+      "neil-mccallum-1868",
+      "michael-dunbar-1865",
+      "willie-groves-1865",
+      "john-coleman-1865",
+      "tom-maley-1865"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1889_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   }
 ]

@@ -54,3 +54,41 @@ Founded 1891 as a rival to the Scottish League by five Glasgow clubs (Clyde, Lin
 1. Hibernian/Celtic/Rangers squads from londonhearts matches 1900-01 and Wikipedia player pages (appearances by club) for births of the 56 new placeholders (R-44 method).
 2. Scottish Alliance tables and 1893-97 Division Two/Alliance members from the 1893-97 Wikipedia league pages or the Scottish Football Museum; Scottish Qualifying Cup.
 3. Dedupe pass of the unsure same-name pairs listed above (Battles, Orr, Robertson, McLeod...).
+
+## Fold (R-68, 2026-12-01)
+- `incoming/R-68/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 56 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 2 differing, 1 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1893-94/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1894-95/squads.json`: 1 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1895-96/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1897-98/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1898-99/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1899-1900/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `queens-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `vale-of-leven` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `queens-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `queens-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `st-bernards` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1895-96/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1899-1900/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1899-1900/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)

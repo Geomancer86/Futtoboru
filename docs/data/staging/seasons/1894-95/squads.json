@@ -261,9 +261,13 @@
       "neilly-gibson-1865",
       "alec-smith-1865",
       "john-mcneish-1865",
-      "peter-mcintyre-1865"
+      "peter-mcintyre-1865",
+      "willie-gibson-1865-2",
+      "jack-pray-1865",
+      "james-hamilton-1865-2",
+      "henry-gardiner-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189410201.html, https://londonhearts.com/scores/games/189411241.html, https://londonhearts.com/scores/games/189501191.html, https://londonhearts.com/scores/games/189503021.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189410201.html, https://londonhearts.com/scores/games/189411241.html, https://londonhearts.com/scores/games/189501191.html, https://londonhearts.com/scores/games/189503021.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1894%E2%80%9395_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "sheffield-wednesday",
@@ -308,9 +312,13 @@
       "robert-middleton-1865",
       "william-campbell-1865-2",
       "alex-sharp-1865",
-      "david-j-muir-1865"
+      "david-j-muir-1865",
+      "bob-foyers-1865",
+      "coombe-hall-1865",
+      "tom-robertson-1865-4",
+      "daniel-paton-1865"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189408111.html, https://londonhearts.com/scores/games/189410061.html, https://londonhearts.com/scores/games/189503091.html, https://londonhearts.com/scores/games/189503161.html, https://londonhearts.com/scores/games/189504061.html, https://londonhearts.com/scores/games/189505041.html, https://londonhearts.com/scores/games/189505151.html, https://londonhearts.com/scores/games/189505251.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189408111.html, https://londonhearts.com/scores/games/189410061.html, https://londonhearts.com/scores/games/189503091.html, https://londonhearts.com/scores/games/189503161.html, https://londonhearts.com/scores/games/189504061.html, https://londonhearts.com/scores/games/189505041.html, https://londonhearts.com/scores/games/189505151.html, https://londonhearts.com/scores/games/189505251.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
   {
     "club": "st-mirren",
@@ -674,5 +682,22 @@
       "willie-stewart-1870"
     ],
     "notes": "R-55: the 13 goalscorers named on the season page's match tables (no squad table): not a full squad. Second Division 3rd, lost the test match 0-3 to Stoke. Reused: Donaldson, McNaught, Erentz, Cassidy, Stewart. Source: https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+  },
+  {
+    "club": "renton",
+    "players": [
+      "matthew-dickie-1865",
+      "john-l-ritchie-1865",
+      "archie-mccall-1865",
+      "david-tait-1865-2",
+      "william-mccoll-1865",
+      "robert-glen-1865",
+      "john-mclean-1865-2",
+      "john-murray-1865-2",
+      "jack-pryce-1865",
+      "david-gilfillan-1865",
+      "robert-duncan-1865"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   }
 ]
