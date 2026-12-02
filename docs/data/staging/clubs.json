@@ -4944,9 +4944,10 @@
       "https://en.wikipedia.org/wiki/Burton_United_F.C.",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
     ],
-    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place."
+    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place. R-86: second from bottom in 1904-05 and 1905-06 (19th of 20 in 1905-06, re-elected), 20th with 23 points in 1906-07 and failed re-election; applied for Port Vale's vacancy in 1907 but Oldham Athletic got it."
   },
   {
     "id": "northampton-town",
@@ -5073,9 +5074,12 @@
     "origin": "cricket",
     "sources": [
       "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/Millfields_Road"
     ],
-    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton)."
+    "notes": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City."
   },
   {
     "id": "croydon-common",
@@ -5702,5 +5706,18 @@
       "https://es.wikipedia.org/wiki/Antonio_Neyra"
     ],
     "notes": "R-84: Vizcaya side of the 1907 Copa (Madrid FC 1-0 Vizcaya in the play-off of 30 March 1907), made up of Athletic, Bilbao and Madrid-loaned players (Murga and Hermenegildo Garcia came from Athletic Club de Madrid); Antonio Neyra is said to have played for a Club Vizcaya in 1906-07. Founding year 1906 is a placeholder from that season; not the 1902 Bizcaya selection (Bizcaya 2-1 Barcelona, Copa de la Coronacion)."
+  },
+  {
+    "id": "oldham-athletic",
+    "name": "Oldham Athletic",
+    "fullName": "Oldham Athletic Association Football Club",
+    "country": "england",
+    "founded": 1895,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C.",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C."
+    ],
+    "notes": "R-86 minimal record: formed in July 1895 as Pine Villa by John Garland (licensee) and his son; renamed Oldham Athletic in 1899 after Oldham County folded and moved into Boundary Park (boundary-park). Lancashire Combination champions 1906-07; took Burslem Port Vale's vacated Second Division place for 1907-08 (the Burton United page: Burton applied, Oldham received it; finished third in 1907-08). History and exact election date not researched."
   }
 ]
