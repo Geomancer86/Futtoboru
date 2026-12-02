@@ -25,3 +25,10 @@ Certain: Boyle (richard-boyle-1865 and richard-hill-boyle-1865 into dickie-boyle
 1. Page the full category lists for Man City (Ardwick), Birmingham City (Small Heath) and Port Vale from "G" on, then Sheffield Wednesday, Preston, Derby, Wolves where placeholders remain.
 2. The remaining ~230 placeholders at Scottish clubs have no Wikipedia page; try Scottish club heritage pages and London Hearts player pages.
 3. Dedupe pass for the probable pairs above and the ~75 same-name cross-club pairs from R-45.
+
+## Fold (R-49, 2026-12-01)
+- `incoming/R-49/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `proposed/dedupe.json`: 18 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 276 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'willie-groves-1865', 'willie-groves-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)

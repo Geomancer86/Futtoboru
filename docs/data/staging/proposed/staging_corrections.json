@@ -14386,5 +14386,3317 @@
     ],
     "notes": "Notes only (no nameHistory: the model has no open-ended 'to'). Penarol page and es 1913/1914 season pages.",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-daniel-taylor-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-01-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: John Daniel Taylor; extract names no club, matched on name + St Mirren category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-daniel-taylor-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: John Daniel Taylor; extract names no club, matched on name + St Mirren category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-herbert-fyfe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-03-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)"
+    ],
+    "notes": "R-49: John Herbert Fyfe; extract names no club, matched on name + St Mirren category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-herbert-fyfe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)"
+    ],
+    "notes": "R-49: John Herbert Fyfe; extract names no club, matched on name + St Mirren category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-brown-bennie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-09-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Bennie_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Robert Brown Bennie; Newcastle United per extract, St Mirren per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-brown-bennie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Bennie_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Robert Brown Bennie; Newcastle United per extract, St Mirren per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-crawford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-03-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Crawford_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: St Mirren (two spells), Rangers; Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-crawford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Crawford_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: St Mirren (two spells), Rangers; Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dunlop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-05-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Dunlop_(footballer)"
+    ],
+    "notes": "R-49: St Mirren captain; Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-dunlop-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Dunlop_(footballer)"
+    ],
+    "notes": "R-49: St Mirren captain; Scotland international.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-goldie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Everton, Celtic, St Mirren, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-goldie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Everton, Celtic, St Mirren, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "donald-greenlees-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-49: St Mirren then Southampton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "donald-greenlees-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-49: St Mirren then Southampton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "michael-mcavoy-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_McAvoy"
+    ],
+    "notes": "R-49: Darwen, St Mirren (300+ apps over 13 years), Abercorn; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "michael-mcavoy-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_McAvoy"
+    ],
+    "notes": "R-49: Darwen, St Mirren (300+ apps over 13 years), Abercorn; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-fitzsimmons-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-06-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Fitzsimmons"
+    ],
+    "notes": "R-49: Born Annbank, Ayrshire; St Mirren, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-fitzsimmons-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Fitzsimmons"
+    ],
+    "notes": "R-49: Born Annbank, Ayrshire; St Mirren, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-patrick-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-01-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Born Kilsyth; St Mirren goalkeeper to 1901.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-patrick-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Born Kilsyth; St Mirren goalkeeper to 1901.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-russell-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: Leith Athletic, St Mirren, Port Glasgow, Arsenal; same man as the Leith Athletic id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-russell-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: Leith Athletic, St Mirren, Port Glasgow, Arsenal; same man as the Leith Athletic id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morgan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-09-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
+    ],
+    "notes": "R-49: Born Lanarkshire; St Mirren, Liverpool 1898-1900.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morgan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
+    ],
+    "notes": "R-49: Born Lanarkshire; St Mirren, Liverpool 1898-1900.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-brandon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)"
+    ],
+    "notes": "R-49: St Mirren, Bootle, Preston; page gives 1865 (year only).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mccartney-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McCartney_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Born Darvel, Ayrshire; St Mirren (category), Liverpool; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-hill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "notes": "R-49: James Hill b. 1872 (year only); extract names Burnley, New Brighton Tower, Stoke, St Mirren only via category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-hill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
+    ],
+    "notes": "R-49: James Hill b. 1872 (year only); extract names Burnley, New Brighton Tower, Stoke, St Mirren only via category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-may-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_May_(footballer)"
+    ],
+    "notes": "R-49: Year only; extract names Preston, St Mirren only via category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-may-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_May_(footballer)"
+    ],
+    "notes": "R-49: Year only; extract names Preston, St Mirren only via category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-mcguigan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-02-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McGuigan"
+    ],
+    "notes": "R-49: Hibernian, Liverpool from 1900, Middlesbrough.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-mcguigan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McGuigan"
+    ],
+    "notes": "R-49: Hibernian, Liverpool from 1900, Middlesbrough.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcghee-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1862-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McGhee"
+    ],
+    "notes": "R-49: Hibernian, Celtic; later Hearts manager.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcghee-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McGhee"
+    ],
+    "notes": "R-49: Hibernian, Celtic; later Hearts manager.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-martin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Martin_(footballer)"
+    ],
+    "notes": "R-49: Rangers, Leith Athletic, Celtic, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-martin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Martin_(footballer)"
+    ],
+    "notes": "R-49: Rangers, Leith Athletic, Celtic, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-07-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-49: Robert Atherton; Welsh per page; Hearts, Hibernian, Middlesbrough, Chelsea.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-49: Robert Atherton; Welsh per page; Hearts, Hibernian, Middlesbrough, Chelsea.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865-2",
+    "field": "country",
+    "old": "scotland",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-49: Robert Atherton; Welsh per page; Hearts, Hibernian, Middlesbrough, Chelsea.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-groves-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-08-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Groves"
+    ],
+    "notes": "R-49: Patrick William Groves; Hibernian, Celtic, WBA, Aston Villa. Same man as willie-groves-1865-2 (R-45 pair).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-groves-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Groves"
+    ],
+    "notes": "R-49: Patrick William Groves; Hibernian, Celtic, WBA, Aston Villa. Same man as willie-groves-1865-2 (R-45 pair).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mick-mckeown-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-01-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
+    ],
+    "notes": "R-49: Thomas Michael McKeown; Hibernian, Celtic, Blackburn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "mick-mckeown-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
+    ],
+    "notes": "R-49: Thomas Michael McKeown; Hibernian, Celtic, Blackburn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-pryce-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-01-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pryce"
+    ],
+    "notes": "R-49: Renton, Hibernian, Glossop, Sheffield Wednesday.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-pryce-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pryce"
+    ],
+    "notes": "R-49: Renton, Hibernian, Glossop, Sheffield Wednesday.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-dougal-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-03-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dougal"
+    ],
+    "notes": "R-49: Glossop, Manchester City, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-dougal-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dougal"
+    ],
+    "notes": "R-49: Glossop, Manchester City, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-clifford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-49: Hibernian, Stoke, Celtic, Liverpool, Man City.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-clifford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-49: Hibernian, Stoke, Celtic, Liverpool, Man City.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-neill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-09-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
+    ],
+    "notes": "R-49: Bobby Neill, Hibernian 1895, Liverpool 1896-97, Rangers; birth as staged by R-45 (same man as the Liverpool Neill id).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-neill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
+    ],
+    "notes": "R-49: Bobby Neill, Hibernian 1895, Liverpool 1896-97, Rangers; birth as staged by R-45 (same man as the Liverpool Neill id).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-anderson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-49: George Horsley Anderson; Leith Athletic per category, Blackburn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-anderson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-49: George Horsley Anderson; Leith Athletic per category, Blackburn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-cleghorn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-02-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+    ],
+    "notes": "R-49: Born Leith; Leith Athletic, Blackburn 1894, Liverpool 1896-99. Page text reads \"13 Febrruary 1870\" (typo).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-cleghorn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+    ],
+    "notes": "R-49: Born Leith; Leith Athletic, Blackburn 1894, Liverpool 1896-99. Page text reads \"13 Febrruary 1870\" (typo).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-gillespie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-12-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Gillespie"
+    ],
+    "notes": "R-49: Born Bridgeton, Glasgow; Thistle, Blackburn, Accrington, Leith, Lincoln, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-gillespie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Gillespie"
+    ],
+    "notes": "R-49: Born Bridgeton, Glasgow; Thistle, Blackburn, Accrington, Leith, Lincoln, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-henderson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Henderson"
+    ],
+    "notes": "R-49: Charles Joe Henderson b. April 1870; Leith per category only: doubt; page calls him English, country left.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-henderson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Henderson"
+    ],
+    "notes": "R-49: Charles Joe Henderson b. April 1870; Leith per category only: doubt; page calls him English, country left.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-henderson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1871)"
+    ],
+    "notes": "R-49: Year only; Bury per extract, Leith per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-henderson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1871)"
+    ],
+    "notes": "R-49: Year only; Bury per extract, Leith per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-laidlaw-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-11-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Laidlaw"
+    ],
+    "notes": "R-49: James A. Laidlaw; Newcastle, Woolwich Arsenal; Leith per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-laidlaw-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Laidlaw"
+    ],
+    "notes": "R-49: James A. Laidlaw; Newcastle, Woolwich Arsenal; Leith per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mcqueen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_McQueen"
+    ],
+    "notes": "R-49: Born Harthill, Lanarkshire; Leith Athletic, Liverpool Oct 1892.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-mcqueen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_McQueen"
+    ],
+    "notes": "R-49: Matthew McQueen, Leith, Liverpool Oct 1892.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-marshall-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Marshall_(footballer,_born_1876)"
+    ],
+    "notes": "R-49: Robert Grant Marshall; Leith to 1897, Liverpool, Portsmouth; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-marshall-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Marshall_(footballer,_born_1876)"
+    ],
+    "notes": "R-49: Robert Grant Marshall; Leith to 1897, Liverpool, Portsmouth; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-scott-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: John C. Scott, born Edinburgh; Leith, Sheffield United.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-scott-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: John C. Scott, born Edinburgh; Leith, Sheffield United.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1876)"
+    ],
+    "notes": "R-49: Leith Athletic, Hearts, Lincoln.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1876)"
+    ],
+    "notes": "R-49: Leith Athletic, Hearts, Lincoln.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-walker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-11-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Walker_(footballer,_born_1871)"
+    ],
+    "notes": "R-49: Broxburn, Leith, Liverpool 1897-98.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-walker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Walker_(footballer,_born_1871)"
+    ],
+    "notes": "R-49: Broxburn, Leith, Liverpool 1897-98.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-gardener-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Gardner_(footballer)"
+    ],
+    "notes": "R-49: Alexander Gardner b. 1877 (year only); Leith per category: doubt (spelling Gardener staged).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-gardener-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Gardner_(footballer)"
+    ],
+    "notes": "R-49: Alexander Gardner b. 1877 (year only); Leith per category: doubt (spelling Gardener staged).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-russell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: Leith Athletic, St Mirren, Port Glasgow, Arsenal; same man as the St Mirren id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-russell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+    ],
+    "notes": "R-49: Leith Athletic, St Mirren, Port Glasgow, Arsenal; same man as the St Mirren id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-methven-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-12-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    ],
+    "notes": "R-49: Born Ceres, Fife; Leith, Hearts, St Bernard's, Derby.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-methven-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    ],
+    "notes": "R-49: Born Ceres, Fife; Leith, Hearts, St Bernard's, Derby.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "duncan-mcnicol-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_McNicol"
+    ],
+    "notes": "R-49: Born Bonhill; Vale of Leven, Darwen, Clyde, St Bernard's, Arsenal 1899-1903.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "duncan-mcnicol-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_McNicol"
+    ],
+    "notes": "R-49: Born Bonhill; Vale of Leven, Darwen, Clyde, St Bernard's, Arsenal 1899-1903.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-foyer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-06-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Foyers"
+    ],
+    "notes": "R-49: Robert Foyers (staged Foyer); St Bernard's per category, Newcastle.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-foyer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Foyers"
+    ],
+    "notes": "R-49: Robert Foyers (staged Foyer); St Bernard's per category, Newcastle.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "combe-hall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-09-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall"
+    ],
+    "notes": "R-49: Blackburn Rovers (1891 FA Cup), St Bernard's (1895 Scottish Cup).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "combe-hall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall"
+    ],
+    "notes": "R-49: Blackburn Rovers (1891 FA Cup), St Bernard's (1895 Scottish Cup).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-fisher-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Fisher_(footballer)"
+    ],
+    "notes": "R-49: Born Stirling; East Stirlingshire, St Bernard's, Aston Villa; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-fisher-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Fisher_(footballer)"
+    ],
+    "notes": "R-49: Born Stirling; East Stirlingshire, St Bernard's, Aston Villa; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-maxwell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-49: Darwen, Everton, Stoke; St Bernard's per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "allan-maxwell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-49: Darwen, Everton, Stoke; St Bernard's per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-houston-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-01-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Houston"
+    ],
+    "notes": "R-49: St Bernard's, Hearts, Tottenham.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-houston-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Houston"
+    ],
+    "notes": "R-49: St Bernard's, Hearts, Tottenham.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-j-smellie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-12-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
+    ],
+    "notes": "R-49: Robert Smellie; Queen's Park, Motherwell, St Bernard's; middle initial J staged, page names none.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-j-smellie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
+    ],
+    "notes": "R-49: Robert Smellie; Queen's Park, Motherwell, St Bernard's; middle initial J staged, page names none.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-49: In the St Bernard's and Abercorn categories; no club in the extract.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-49: In the St Bernard's and Abercorn categories; no club in the extract.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-john-ferguson-paton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-12-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-49: Daniel John Ferguson Paton; Vale of Leven, St Bernard's, Aston Villa, Clyde.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-john-ferguson-paton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-49: Daniel John Ferguson Paton; Vale of Leven, St Bernard's, Aston Villa, Clyde.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "patrick-mcmanus-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-09-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_McManus_(footballer)"
+    ],
+    "notes": "R-49: In the St Bernard's and Cowlairs categories; WBA per extract.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "patrick-mcmanus-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrick_McManus_(footballer)"
+    ],
+    "notes": "R-49: In the St Bernard's and Cowlairs categories; WBA per extract.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-goldie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-01-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
+    ],
+    "notes": "R-49: Liverpool, New Brighton Tower, Small Heath; Clyde per category. Same as the R-45 Goldie.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-goldie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
+    ],
+    "notes": "R-49: Liverpool, New Brighton Tower, Small Heath; Clyde per category. Same as the R-45 Goldie.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-hannah-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-09-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Hannah"
+    ],
+    "notes": "R-49: Andrew Boyd Hannah; Everton, Liverpool first captain; Scotland 1888.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andrew-hannah-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Hannah"
+    ],
+    "notes": "R-49: Andrew Boyd Hannah; Everton, Liverpool first captain; Scotland 1888.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-bowie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-12-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Bowie_(footballer)"
+    ],
+    "notes": "R-49: Linthouse, Clyde, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-bowie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Bowie_(footballer)"
+    ],
+    "notes": "R-49: Linthouse, Clyde, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-c-chalmers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1860-07-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Chalmers_(1880s_footballer)"
+    ],
+    "notes": "R-49: William Crawford Chalmers; Rangers, Clyde, Middlesbrough Ironopolis; Scotland 1885.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-c-chalmers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Chalmers_(1880s_footballer)"
+    ],
+    "notes": "R-49: William Crawford Chalmers; Rangers, Clyde, Middlesbrough Ironopolis; Scotland 1885.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ralph-mcelhaney-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-03-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_McElhaney"
+    ],
+    "notes": "R-49: Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ralph-mcelhaney-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_McElhaney"
+    ],
+    "notes": "R-49: Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mccorkindale-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McCorkindale"
+    ],
+    "notes": "R-49: Clyde per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mccorkindale-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McCorkindale"
+    ],
+    "notes": "R-49: Clyde per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-sawers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-06-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-49: Blackburn, Stoke, Dundee; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-sawers-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-49: Blackburn, Stoke, Dundee; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-m-raisbeck-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-12-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-49: William Raisbeck b. 22 Dec 1875; staged middle initial M, page names none: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-m-raisbeck-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-49: William Raisbeck b. 22 Dec 1875; staged middle initial M, page names none: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-stevenson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stevenson"
+    ],
+    "notes": "R-49: Derby, Newcastle, Grimsby, Leicester Fosse, Clyde; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-stevenson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stevenson"
+    ],
+    "notes": "R-49: Derby, Newcastle, Grimsby, Leicester Fosse, Clyde; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mcinnes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-07-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Thomas Fair MacAulay McInnes; Forest, Lincoln, Clyde, Port Glasgow.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-mcinnes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Thomas Fair MacAulay McInnes; Forest, Lincoln, Clyde, Port Glasgow.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-miller-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Miller_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Born Dumbarton c. 1870; Bolton, Derby, Wednesday; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-miller-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Miller_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Born Dumbarton c. 1870; Bolton, Derby, Wednesday; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-watson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-10-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)"
+    ],
+    "notes": "R-49: Sunderland 1901-02; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-watson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)"
+    ],
+    "notes": "R-49: Sunderland 1901-02; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-muir-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-09-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Muir"
+    ],
+    "notes": "R-49: Robert Bryce Muir; Notts County; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-muir-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Muir"
+    ],
+    "notes": "R-49: Robert Bryce Muir; Notts County; Clyde per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Vale of Clyde, Hibernian, Clyde, Celtic, Liverpool 1896-97.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Vale of Clyde, Hibernian, Clyde, Celtic, Liverpool 1896-97.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-2",
+    "field": "country",
+    "old": "scotland",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Vale of Clyde, Hibernian, Clyde, Celtic, Liverpool 1896-97.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Liverpool May 1896, 1896-97; same man as the Clyde id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Liverpool May 1896, 1896-97; same man as the Clyde id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-donnelly-1865-3",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-49: Born Magherafelt; Liverpool May 1896, 1896-97; same man as the Clyde id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-49: In the Abercorn and St Bernard's categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-cleland-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-49: In the Abercorn and St Bernard's categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "neil-munro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-01-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neil_Munro_(footballer)"
+    ],
+    "notes": "R-49: Abercorn, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "neil-munro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neil_Munro_(footballer)"
+    ],
+    "notes": "R-49: Abercorn, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-mclardie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_McLardy"
+    ],
+    "notes": "R-49: Alexander Stewart McLardy (staged McLardie); Abercorn 1888-89, Burnley; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-mclardie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_McLardy"
+    ],
+    "notes": "R-49: Alexander Stewart McLardy (staged McLardie); Abercorn 1888-89, Burnley; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-w-marshall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-10-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Marshall_(footballer)"
+    ],
+    "notes": "R-49: Robert William Marshall; Rangers per extract, Abercorn per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-w-marshall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Marshall_(footballer)"
+    ],
+    "notes": "R-49: Robert William Marshall; Rangers per extract, Abercorn per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-robertson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Robertson_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Abercorn, Small Heath, Bristol Rovers.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-robertson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Robertson_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Abercorn, Small Heath, Bristol Rovers.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-johnston-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-09-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Johnston_(footballer,_born_1866)"
+    ],
+    "notes": "R-49: Abercorn per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-johnston-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Johnston_(footballer,_born_1866)"
+    ],
+    "notes": "R-49: Abercorn per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-paterson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Paterson_(footballer)"
+    ],
+    "notes": "R-49: Abercorn per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-paterson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Paterson_(footballer)"
+    ],
+    "notes": "R-49: Abercorn per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mcpherson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1868)"
+    ],
+    "notes": "R-49: Cowlairs, Kilmarnock, Rangers; Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mcleod-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1860",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McLeod_(footballer)"
+    ],
+    "notes": "R-49: c. 1860 (approximate on the page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mcleod-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McLeod_(footballer)"
+    ],
+    "notes": "R-49: c. 1860 (approximate on the page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-bruce-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-03-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+    ],
+    "notes": "R-49: Daniel Rodger Bruce; Vale 1890 Scottish Cup final, Notts County, Small Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-bruce-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+    ],
+    "notes": "R-49: Daniel Rodger Bruce; Vale 1890 Scottish Cup final, Notts County, Small Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-bruce-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-11-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)"
+    ],
+    "notes": "R-49: Born Bonhill; Vale of Leven, Renton, St Mirren 1898-.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-bruce-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)"
+    ],
+    "notes": "R-49: Born Bonhill; Vale of Leven, Renton, St Mirren 1898-.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cowan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-12-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Aston Villa, Preston; Vale per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cowan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Aston Villa, Preston; Vale per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-darroch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-49: John Darroch; Vale and Dundee categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-darroch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-49: John Darroch; Vale and Dundee categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-sharp-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-02-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Darwen, Preston, Vale 1890 Scottish Cup final.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-sharp-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1870)"
+    ],
+    "notes": "R-49: Darwen, Preston, Vale 1890 Scottish Cup final.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-john-ferguson-paton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-12-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-49: Daniel John Ferguson Paton; Vale of Leven start and end of career.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-john-ferguson-paton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-49: Daniel John Ferguson Paton; Vale of Leven start and end of career.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mcnicol-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1863-08-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McNicol"
+    ],
+    "notes": "R-49: Vale of Leven, Dumbarton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mcnicol-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McNicol"
+    ],
+    "notes": "R-49: Vale of Leven, Dumbarton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-w-osborne-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Osborne"
+    ],
+    "notes": "R-49: Archibald Samuel Osborne (staged middle initial W): doubt; Vale 1890 final, Notts County; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-w-osborne-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Osborne"
+    ],
+    "notes": "R-49: Archibald Samuel Osborne (staged middle initial W): doubt; Vale 1890 final, Notts County; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mclachlan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McLachlan"
+    ],
+    "notes": "R-49: Derby, Notts County; Vale per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mclachlan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_McLachlan"
+    ],
+    "notes": "R-49: Derby, Notts County; Vale per category; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-winning-murray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-49: John Winning Murray; Blackburn, Sunderland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-winning-murray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-49: John Winning Murray; Blackburn, Sunderland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-mccall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-05-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_McCall"
+    ],
+    "notes": "R-49: Renton, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archibald-mccall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_McCall"
+    ],
+    "notes": "R-49: Renton, Scotland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-glen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "notes": "R-49: Renton, Sheffield Wednesday, Rangers, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-glen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "notes": "R-49: Renton, Sheffield Wednesday, Rangers, Hibernian.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mcnee-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-03-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_McNee"
+    ],
+    "notes": "R-49: John McNee, Renton per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mcnee-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_McNee"
+    ],
+    "notes": "R-49: John McNee, Renton per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-robinson-kelso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-10-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-49: Robert Robison Kelso; Renton, West End, Preston, Everton, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-robinson-kelso-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-49: Robert Robison Kelso; Renton, West End, Preston, Everton, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-lindsay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1858-11-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Lindsay"
+    ],
+    "notes": "R-49: Renton per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-lindsay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Lindsay"
+    ],
+    "notes": "R-49: Renton per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcbride-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
+    ],
+    "notes": "R-49: Renton per category, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-robinson-kelso-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-10-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-49: Renton, Preston, Everton, Dundee; same man as the Renton id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-robinson-kelso-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-49: Renton, Preston, Everton, Dundee; same man as the Renton id.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "malcolm-mcvean-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-03-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_McVean"
+    ],
+    "notes": "R-49: Third Lanark, Liverpool 1892-97, Burnley, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "malcolm-mcvean-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_McVean"
+    ],
+    "notes": "R-49: Third Lanark, Liverpool 1892-97, Burnley, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-darroch-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-49: John Darroch; Vale and Dundee categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-darroch-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-49: John Darroch; Vale and Dundee categories.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-matthew-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Matthew"
+    ],
+    "notes": "R-49: Henry Moram Matthew; Bolton, Preston, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-matthew-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Matthew"
+    ],
+    "notes": "R-49: Henry Moram Matthew; Bolton, Preston, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-f-blyth-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-10-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Blyth"
+    ],
+    "notes": "R-49: Robert Fleming Blyth.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-f-blyth-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Blyth"
+    ],
+    "notes": "R-49: Robert Fleming Blyth.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "francis-barrett-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-08-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)"
+    ],
+    "notes": "R-49: Born Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "francis-barrett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)"
+    ],
+    "notes": "R-49: Born Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-petrie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-49: Sheffield Wednesday, Southampton; Dundee per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-petrie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-49: Sheffield Wednesday, Southampton; Dundee per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-hendry-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hendry"
+    ],
+    "notes": "R-49: William Harold Hendry, born Newport-on-Tay.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-hendry-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hendry"
+    ],
+    "notes": "R-49: William Harold Hendry, born Newport-on-Tay.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-robertson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Robertson_(footballer,_born_1878)"
+    ],
+    "notes": "R-49: Born Dundee; Dundee Violet, Dundee, Middlesbrough, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-robertson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Robertson_(footballer,_born_1878)"
+    ],
+    "notes": "R-49: Born Dundee; Dundee Violet, Dundee, Middlesbrough, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-m-dow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dow_(footballer)"
+    ],
+    "notes": "R-49: John M. Dow, born Dundee; Dundee, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-m-dow-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dow_(footballer)"
+    ],
+    "notes": "R-49: John M. Dow, born Dundee; Dundee, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-clark-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Clark_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Joseph Carter Clark, born Dundee; Dundee, Newton Heath; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-clark-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Clark_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: Joseph Carter Clark, born Dundee; Dundee, Newton Heath; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-thomson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Thomson_(Dundee_footballer)"
+    ],
+    "notes": "R-49: Dundee per page title.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-thomson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Thomson_(Dundee_footballer)"
+    ],
+    "notes": "R-49: Dundee per page title.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stormont-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-49: Dundee per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stormont-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-49: Dundee per category.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-napier-malloch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-11-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Malloch"
+    ],
+    "notes": "R-49: John Napier Malloch; page says English; Dundee, Wednesday, Barnsley.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-napier-malloch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Malloch"
+    ],
+    "notes": "R-49: John Napier Malloch; page says English; Dundee, Wednesday, Barnsley.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-napier-malloch-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Malloch"
+    ],
+    "notes": "R-49: John Napier Malloch; page says English; Dundee, Wednesday, Barnsley.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-vail-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Vail"
+    ],
+    "notes": "R-49: Lochgelly, Dundee, Bolton; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-vail-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Vail"
+    ],
+    "notes": "R-49: Lochgelly, Dundee, Bolton; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-fleming-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-12-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Fleming"
+    ],
+    "notes": "R-49: William Thomas Fleming; Sheffield United, Bury, Dundee, Abercorn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-fleming-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Fleming"
+    ],
+    "notes": "R-49: William Thomas Fleming; Sheffield United, Bury, Dundee, Abercorn.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mcarthur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-08-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McArthur"
+    ],
+    "notes": "R-49: Bolton, Leicester Fosse, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mcarthur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McArthur"
+    ],
+    "notes": "R-49: Bolton, Leicester Fosse, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-gilligan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Gilligan"
+    ],
+    "notes": "R-49: William Anderson Gilligan; Dundee, Bolton; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-gilligan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Gilligan"
+    ],
+    "notes": "R-49: William Anderson Gilligan; Dundee, Bolton; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-burgess-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-11-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Burgess_(footballer)"
+    ],
+    "notes": "R-49: Charles Millar Burgess; Newcastle United, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charles-burgess-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Burgess_(footballer)"
+    ],
+    "notes": "R-49: Charles Millar Burgess; Newcastle United, Dundee.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-campbell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-12-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Campbell_(footballer,_born_1864)"
+    ],
+    "notes": "R-49: Aston Villa per extract; Dundee per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-campbell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Campbell_(footballer,_born_1864)"
+    ],
+    "notes": "R-49: Aston Villa per extract; Dundee per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-alfred-owen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Owen_(footballer)"
+    ],
+    "notes": "R-49: Born Chirk; Newton Heath from Jan 1889; Welsh per page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-alfred-owen-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Owen_(footballer)"
+    ],
+    "notes": "R-49: Born Chirk; Newton Heath from Jan 1889; Welsh per page.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mathieson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Mathieson"
+    ],
+    "notes": "R-49: Born Glasgow; Clydesdale, Glasgow Thistle, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mathieson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Mathieson"
+    ],
+    "notes": "R-49: Born Glasgow; Clydesdale, Glasgow Thistle, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-henrys-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Henrys"
+    ],
+    "notes": "R-49: Born Newcastle; Man Utd, Leicester Fosse; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-henrys-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Henrys"
+    ],
+    "notes": "R-49: Born Newcastle; Man Utd, Leicester Fosse; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-erentz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-06-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Erentz"
+    ],
+    "notes": "R-49: Frederick Charles Erentz; Dundee Our Boys, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-erentz-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Erentz"
+    ],
+    "notes": "R-49: Frederick Charles Erentz; Dundee Our Boys, Newton Heath.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-brady-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Brady_(footballer)"
+    ],
+    "notes": "R-49: Year only; extract names no club; Man Utd per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-brady-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Brady_(footballer)"
+    ],
+    "notes": "R-49: Year only; extract names no club; Man Utd per category: doubt.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "felix-mooney-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Felix_Mooney"
+    ],
+    "notes": "R-49: Ardwick, Bury; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "felix-mooney-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Felix_Mooney"
+    ],
+    "notes": "R-49: Ardwick, Bury; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "dick-wilcock-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Wilcock"
+    ],
+    "notes": "R-49: Albert Richard Wilcock; Small Heath Feb-Apr 1890, one Wales cap.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "josiah-roberts-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josiah_Roberts"
+    ],
+    "notes": "R-49: Josiah Edmund Roberts, born West Smethwick; Small Heath 1892; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "josiah-roberts-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josiah_Roberts"
+    ],
+    "notes": "R-49: Josiah Edmund Roberts, born West Smethwick; Small Heath 1892; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-allen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1860",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Allen_(footballer)"
+    ],
+    "notes": "R-49: Born Hockley, Birmingham; Small Heath 1890-92; July 1860 (page; Luton line may be another Allen).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-allen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Allen_(footballer)"
+    ],
+    "notes": "R-49: Born Hockley, Birmingham; Small Heath 1890-92; July 1860 (page; Luton line may be another Allen).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-clutton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Clutton"
+    ],
+    "notes": "R-49: Burslem Port Vale; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-clutton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Clutton"
+    ],
+    "notes": "R-49: Burslem Port Vale; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-delves-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Delves"
+    ],
+    "notes": "R-49: William Delves, Port Vale 1891-93; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-delves-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Delves"
+    ],
+    "notes": "R-49: William Delves, Port Vale 1891-93; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-elson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Elson"
+    ],
+    "notes": "R-49: William Elson; year only (same as placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-farrington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Farrington"
+    ],
+    "notes": "R-49: Port Vale 1888-94; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-farrington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Farrington"
+    ],
+    "notes": "R-49: Port Vale 1888-94; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-ditchfield-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Ditchfield"
+    ],
+    "notes": "R-49: James H. Ditchfield, Port Vale 1886-96; year only (same as placeholder year).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wallace-bliss-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_Bliss"
+    ],
+    "notes": "R-49: Burslem Port Vale; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wallace-bliss-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wallace_Bliss"
+    ],
+    "notes": "R-49: Burslem Port Vale; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-drummond-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-03-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Drummond_(footballer)"
+    ],
+    "notes": "R-49: Born Edinburgh; Partick Thistle, Preston, Sheffield United, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-drummond-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Drummond_(footballer)"
+    ],
+    "notes": "R-49: Born Edinburgh; Partick Thistle, Preston, Sheffield United, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-mccabe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)"
+    ],
+    "notes": "R-49: Born Sheffield; Sheffield United Jul 1892-Jul 1895.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-mccabe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)"
+    ],
+    "notes": "R-49: Born Sheffield; Sheffield United Jul 1892-Jul 1895.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cunningham-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cunningham_(Scottish_footballer)"
+    ],
+    "notes": "R-49: Born Glasgow; Preston, Sheffield United, Villa, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cunningham-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cunningham_(Scottish_footballer)"
+    ],
+    "notes": "R-49: Born Glasgow; Preston, Sheffield United, Villa, Man Utd; year only.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-thacker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thacker"
+    ],
+    "notes": "R-49: Francis William Thacker; Chesterfield, Orient, Sheffield United.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-thacker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thacker"
+    ],
+    "notes": "R-49: Francis William Thacker; Chesterfield, Orient, Sheffield United.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-thickett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+    ],
+    "notes": "R-49: Henry Thickitt, born Hexthorpe; two ids staged (Thickett/Thickitt).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-thickitt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+    ],
+    "notes": "R-49: Henry Thickitt, born Hexthorpe; two ids staged (Thickett/Thickitt).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-thickitt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+    ],
+    "notes": "R-49: Henry Thickitt, born Hexthorpe; two ids staged (Thickett/Thickitt).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-10-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "notes": "R-49: Born Dore, Sheffield; Sheffield United, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "notes": "R-49: Born Dore, Sheffield; Sheffield United, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-cunliffe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-06-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Cunliffe"
+    ],
+    "notes": "R-49: One England cap 1900.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "daniel-cunliffe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Cunliffe"
+    ],
+    "notes": "R-49: One England cap 1900.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-goldie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-01-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Goldie"
+    ],
+    "notes": "R-49: William Glover Goldie.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-goldie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Goldie"
+    ],
+    "notes": "R-49: William Glover Goldie.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sydney-ross-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
+    ],
+    "notes": "R-49: Sydney Henderson Ross, Liverpool 1892-93 goalkeeper.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-storer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-07-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Storer_Sr."
+    ],
+    "notes": "R-49: Arsenal, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-storer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Storer_Sr."
+    ],
+    "notes": "R-49: Arsenal, Liverpool.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-4",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-08-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Armadale, Hearts, Liverpool, Rangers, Morton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-4",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-49: Armadale, Hearts, Liverpool, Rangers, Morton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-08-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: William Peden Dunlop; Liverpool; Scotland 1906.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(footballer,_born_1874)"
+    ],
+    "notes": "R-49: William Peden Dunlop; Liverpool; Scotland 1906.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-cleghorn-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-02-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+    ],
+    "notes": "R-49: Liverpool 1896-99; same man as the Leith id. Page text has a typo \"13 Febrruary 1870\".",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-cleghorn-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+    ],
+    "notes": "R-49: Liverpool 1896-99; same man as the Leith id. Page text has a typo \"13 Febrruary 1870\".",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "geordie-anderson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-49: George Horsley Anderson.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-murray-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-49: John Winning Murray; Blackburn, Sunderland.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-murray-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-49: John Winning Murray; Blackburn, Sunderland.",
+    "applied": true
   }
 ]

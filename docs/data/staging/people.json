@@ -816,9 +816,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
-      "https://en.wikipedia.org/wiki/Jimmy_Jamieson"
+      "https://en.wikipedia.org/wiki/Jimmy_Jamieson",
+      "https://londonhearts.com/scores/games/189102141.html",
+      "https://londonhearts.com/scores/games/189105021.html",
+      "https://londonhearts.com/scores/games/189109051.html",
+      "https://londonhearts.com/scores/games/189112261.html",
+      "https://londonhearts.com/scores/games/189411121.html"
     ],
-    "notes": "Named on the season page; no birth year found, estimated."
+    "notes": "Named on the season page; no birth year found, estimated. Merged duplicate james-jamieson-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. Merged duplicate jimmy-jamieson-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
     "id": "daniel-kirkwood-1865",
@@ -1295,7 +1300,7 @@
     "lastName": "Wilcock",
     "born": "1867-10-31",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Dick_Wilcock",
@@ -2445,7 +2450,7 @@
     "lastName": "McPherson",
     "born": "1868-06-19",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season",
@@ -2784,9 +2789,13 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Dickie_Boyle",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season",
+      "https://londonhearts.com/scores/games/189209191.html",
+      "https://londonhearts.com/scores/games/189104201.html",
+      "https://londonhearts.com/scores/games/189108291.html",
+      "https://londonhearts.com/scores/games/189201021.html"
     ],
-    "notes": "Richard Hill Boyle, born Dumbarton; Dumbarton 1888-92, then Everton. Birth date from his own Wikipedia page."
+    "notes": "Richard Hill Boyle, born Dumbarton; Dumbarton 1888-92, then Everton. Birth date from his own Wikipedia page. Merged duplicate richard-boyle-1865. R-26: named in a Hearts match page line-up (everton, 1892-93); full name as printed, no birth source found (1865 placeholder). Merged duplicate richard-hill-boyle-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-hannah-1865",
@@ -3193,14 +3202,15 @@
     "id": "william-mathieson-1865",
     "firstName": "William",
     "lastName": "Mathieson",
-    "born": "1865",
+    "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
       "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
-      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/mathieson_william.html"
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/mathieson_william.html",
+      "https://en.wikipedia.org/wiki/William_Mathieson"
     ],
     "notes": "mufcinfo: William Mathieson, outside-left, born Glasgow (Glasgow Thistle), joined Newton Heath March 1892, 10 apps to 1894, Fairfield 1894-96. Birth date unknown."
   },
@@ -3223,14 +3233,15 @@
     "id": "arthur-henrys-1865",
     "firstName": "Arthur",
     "lastName": "Henrys",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18911892.htm",
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season",
       "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players_(1%E2%80%9324_appearances)",
-      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/henrys_arthur.html"
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/henrys_arthur.html",
+      "https://en.wikipedia.org/wiki/Arthur_Henrys"
     ],
     "notes": "mufcinfo: Arthur Henrys, engine fitter, born Newcastle (Nottingham clubs, Gainsborough Trinity 1890-91), Newton Heath 1891-93, Leicester Fosse Mar 1893; died 29 Jun 1922. Birth date unknown."
   },
@@ -3404,11 +3415,12 @@
     "id": "fred-allen-1865",
     "firstName": "Fred",
     "lastName": "Allen",
-    "born": "1865",
+    "born": "1860",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Fred_Allen_(footballer)"
     ],
     "notes": "Forward, 3 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -7558,15 +7570,16 @@
     "id": "archibald-mccall-1865",
     "firstName": "Archibald",
     "lastName": "McCall",
-    "born": "1865",
+    "born": "1867-05-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189109121.html",
       "https://londonhearts.com/scores/games/189201231.html",
       "https://londonhearts.com/scores/games/189201301.html",
       "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189204091.html"
+      "https://londonhearts.com/scores/games/189204091.html",
+      "https://en.wikipedia.org/wiki/Archie_McCall"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
   },
@@ -7750,9 +7763,9 @@
     "id": "daniel-bruce-1865",
     "firstName": "Daniel",
     "lastName": "Bruce",
-    "born": "1865",
+    "born": "1868-03-21",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html",
@@ -7763,7 +7776,8 @@
       "https://www.londonhearts.com/scotland/games/18900322.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91, vale-of-leven 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890."
   },
@@ -7787,12 +7801,13 @@
     "id": "daniel-john-ferguson-paton-1865",
     "firstName": "Daniel John Ferguson",
     "lastName": "Paton",
-    "born": "1865",
+    "born": "1871-12-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189203191.html"
+      "https://londonhearts.com/scores/games/189203191.html",
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1891-92."
   },
@@ -8061,12 +8076,13 @@
     "id": "george-anderson-1865",
     "firstName": "George",
     "lastName": "Anderson",
-    "born": "1865",
+    "born": "1870-04-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html"
+      "https://londonhearts.com/scores/games/189204301.html",
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
   },
@@ -8393,11 +8409,12 @@
     "lastName": "McQueen",
     "born": "1867-10-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
       "https://londonhearts.com/scores/games/189204301.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Hugh_McQueen"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
   },
@@ -8646,9 +8663,9 @@
     "id": "james-dunlop-1865",
     "firstName": "James",
     "lastName": "Dunlop",
-    "born": "1865",
+    "born": "1870-05-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html",
@@ -8659,7 +8676,8 @@
       "https://www.londonhearts.com/scotland/games/18900322.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/James_Dunlop_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 22 Mar 1890 v Wales (5-0, Paisley). Debut for Scotland on 22 Mar 1890."
   },
@@ -8715,40 +8733,27 @@
     "id": "james-henderson-1865-2",
     "firstName": "James",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1871",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html"
+      "https://londonhearts.com/scores/games/189204301.html",
+      "https://en.wikipedia.org/wiki/James_Henderson_(footballer,_born_1871)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
-  },
-  {
-    "id": "james-jamieson-1865",
-    "firstName": "James",
-    "lastName": "Jamieson",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189102141.html",
-      "https://londonhearts.com/scores/games/189105021.html",
-      "https://londonhearts.com/scores/games/189109051.html",
-      "https://londonhearts.com/scores/games/189112261.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
   },
   {
     "id": "james-johnston-1865",
     "firstName": "James",
     "lastName": "Johnston",
-    "born": "1865",
+    "born": "1866-09-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189103281.html",
-      "https://londonhearts.com/scores/games/189104251.html"
+      "https://londonhearts.com/scores/games/189104251.html",
+      "https://en.wikipedia.org/wiki/James_Johnston_(footballer,_born_1866)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1890-91."
   },
@@ -8883,14 +8888,15 @@
     "lastName": "McBride",
     "born": "1873-12-30",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189109121.html",
       "https://londonhearts.com/scores/games/189201231.html",
       "https://londonhearts.com/scores/games/189201301.html",
       "https://londonhearts.com/scores/games/189202061.html",
       "https://londonhearts.com/scores/games/189204091.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
   },
@@ -8999,12 +9005,13 @@
     "id": "james-sharp-1865",
     "firstName": "James",
     "lastName": "Sharp",
-    "born": "1865",
+    "born": "1870-02-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
-      "https://londonhearts.com/scores/games/189105091.html"
+      "https://londonhearts.com/scores/games/189105091.html",
+      "https://en.wikipedia.org/wiki/James_Sharp_(footballer,_born_1870)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
   },
@@ -9288,14 +9295,15 @@
     "id": "john-cowan-1865",
     "firstName": "John",
     "lastName": "Cowan",
-    "born": "1865",
+    "born": "1870-12-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html",
       "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189203191.html"
+      "https://londonhearts.com/scores/games/189203191.html",
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91, vale-of-leven 1891-92."
   },
@@ -9303,12 +9311,13 @@
     "id": "john-darroch-1865",
     "firstName": "John",
     "lastName": "Darroch",
-    "born": "1865",
+    "born": "1871-01-28",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
-      "https://londonhearts.com/scores/games/189105091.html"
+      "https://londonhearts.com/scores/games/189105091.html",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
   },
@@ -9421,13 +9430,14 @@
     "lastName": "McCartney",
     "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189102211.html",
       "https://londonhearts.com/scores/games/189104111.html",
       "https://londonhearts.com/scores/games/189108221.html",
       "https://londonhearts.com/scores/games/189110101.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/John_McCartney_(footballer,_born_1870)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1890-91, st-mirren 1891-92."
   },
@@ -9435,9 +9445,9 @@
     "id": "john-mccorkindale-1865",
     "firstName": "John",
     "lastName": "McCorkindale",
-    "born": "1865",
+    "born": "1867",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110031.html",
       "https://londonhearts.com/scores/games/189112051.html",
@@ -9447,7 +9457,8 @@
       "https://www.londonhearts.com/scotland/games/18910321.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://en.wikipedia.org/wiki/John_McCorkindale"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891."
   },
@@ -9469,12 +9480,13 @@
     "id": "john-mcnicol-1865",
     "firstName": "John",
     "lastName": "McNicol",
-    "born": "1865",
+    "born": "1863-08-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189203191.html"
+      "https://londonhearts.com/scores/games/189203191.html",
+      "https://en.wikipedia.org/wiki/John_McNicol"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1891-92."
   },
@@ -9764,15 +9776,16 @@
     "id": "joseph-lindsay-1865",
     "firstName": "Joseph",
     "lastName": "Lindsay",
-    "born": "1865",
+    "born": "1858-11-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189109121.html",
       "https://londonhearts.com/scores/games/189201231.html",
       "https://londonhearts.com/scores/games/189201301.html",
       "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189204091.html"
+      "https://londonhearts.com/scores/games/189204091.html",
+      "https://en.wikipedia.org/wiki/Joseph_Lindsay"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
   },
@@ -9799,7 +9812,7 @@
     "lastName": "McQueen",
     "born": "1863-05-18",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110241.html",
       "https://londonhearts.com/scores/games/189204301.html",
@@ -9812,7 +9825,8 @@
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Matt_McQueen"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (2): 22 Mar 1890 v Wales (5-0, Paisley); 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 22 Mar 1890."
   },
@@ -9870,9 +9884,9 @@
     "id": "neil-munro-1865",
     "firstName": "Neil",
     "lastName": "Munro",
-    "born": "1865",
+    "born": "1868-01-25",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189109211.html",
       "https://londonhearts.com/scores/games/189203121.html",
@@ -9880,7 +9894,8 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/18890413.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://en.wikipedia.org/wiki/Neil_Munro_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: abercorn 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 13 Apr 1889 v England (3-2, London). Cap 2 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window)."
   },
@@ -10288,15 +10303,16 @@
     "id": "robert-robinson-kelso-1865",
     "firstName": "Robert Robinson",
     "lastName": "Kelso",
-    "born": "1865",
+    "born": "1865-10-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189109121.html",
       "https://londonhearts.com/scores/games/189201231.html",
       "https://londonhearts.com/scores/games/189201301.html",
       "https://londonhearts.com/scores/games/189202061.html",
-      "https://londonhearts.com/scores/games/189204091.html"
+      "https://londonhearts.com/scores/games/189204091.html",
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
   },
@@ -10356,13 +10372,14 @@
     "lastName": "Ross",
     "born": "1869-06-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189102141.html",
       "https://londonhearts.com/scores/games/189105021.html",
       "https://londonhearts.com/scores/games/189109051.html",
       "https://londonhearts.com/scores/games/189112261.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
   },
@@ -10439,13 +10456,14 @@
     "id": "thomas-mcinnes-1865",
     "firstName": "Thomas",
     "lastName": "McInnes",
-    "born": "1865",
+    "born": "1873-07-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110031.html",
       "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
+      "https://londonhearts.com/scores/games/189204161.html",
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
   },
@@ -10528,12 +10546,13 @@
     "id": "walter-bruce-1865",
     "firstName": "Walter",
     "lastName": "Bruce",
-    "born": "1865",
+    "born": "1873-11-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189203191.html"
+      "https://londonhearts.com/scores/games/189203191.html",
+      "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1891-92."
   },
@@ -10568,9 +10587,9 @@
     "id": "william-bowie-1865",
     "firstName": "William",
     "lastName": "Bowie",
-    "born": "1865",
+    "born": "1869-12-31",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110031.html",
       "https://londonhearts.com/scores/games/189112051.html",
@@ -10578,7 +10597,8 @@
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/18910328.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://en.wikipedia.org/wiki/William_Bowie_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
   },
@@ -10663,12 +10683,13 @@
     "id": "william-mcleod-1865",
     "firstName": "William",
     "lastName": "McLeod",
-    "born": "1865",
+    "born": "1860",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189009131.html",
-      "https://londonhearts.com/scores/games/189103071.html"
+      "https://londonhearts.com/scores/games/189103071.html",
+      "https://en.wikipedia.org/wiki/William_McLeod_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cowlairs 1890-91."
   },
@@ -10724,13 +10745,14 @@
     "id": "william-sawers-1865",
     "firstName": "William",
     "lastName": "Sawers",
-    "born": "1865",
+    "born": "1871-06-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189110031.html",
       "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
+      "https://londonhearts.com/scores/games/189204161.html",
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
   },
@@ -15144,11 +15166,12 @@
     "id": "arthur-mccabe-1865",
     "firstName": "Arthur",
     "lastName": "McCabe",
-    "born": "1865",
+    "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)"
     ],
     "notes": "Midfielder; Sheffield United 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15257,11 +15280,12 @@
     "id": "billy-delves-1865",
     "firstName": "Billy",
     "lastName": "Delves",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Delves"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (2 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15285,9 +15309,10 @@
     "lastName": "Elson",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Elson"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (19 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15445,11 +15470,12 @@
     "id": "felix-mooney-1865",
     "firstName": "Felix",
     "lastName": "Mooney",
-    "born": "1865",
+    "born": "1868",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Ardwick_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Ardwick_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Felix_Mooney"
     ],
     "notes": "Forward; Ardwick 1892-93 (9 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15506,11 +15532,12 @@
     "id": "fred-farrington-1865",
     "firstName": "Fred",
     "lastName": "Farrington",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Fred_Farrington"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (20 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -15724,11 +15751,12 @@
     "id": "james-clutton-1865",
     "firstName": "James",
     "lastName": "Clutton",
-    "born": "1865",
+    "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/James_Clutton"
     ],
     "notes": "Full back; Burslem Port Vale 1892-93 (24 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15847,9 +15875,10 @@
     "lastName": "Ditchfield",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Ditchfield"
     ],
     "notes": "Forward; Burslem Port Vale 1892-93 (12 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -15981,11 +16010,12 @@
     "id": "john-drummond-1865",
     "firstName": "John",
     "lastName": "Drummond",
-    "born": "1865",
+    "born": "1869-03-15",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Drummond_(footballer)"
     ],
     "notes": "Forward; Sheffield United 1892-93 (33 apps). No birth year found, so 1865 is an estimate (placeholder). Not staged jock-drummond-1870 (Falkirk/Rangers)."
   },
@@ -16090,11 +16120,12 @@
     "id": "josiah-roberts-1865",
     "firstName": "Josiah",
     "lastName": "Roberts",
-    "born": "1865",
+    "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Josiah_Roberts"
     ],
     "notes": "Full back; Small Heath 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16336,11 +16367,12 @@
     "id": "wallace-bliss-1865",
     "firstName": "Wallace",
     "lastName": "Bliss",
-    "born": "1865",
+    "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Wallace_Bliss"
     ],
     "notes": "Forward; Burslem Port Vale 1892-93 (14 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16862,11 +16894,12 @@
     "id": "james-methven-1865",
     "firstName": "James",
     "lastName": "Methven",
-    "born": "1865",
+    "born": "1868-12-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188809271.html"
+      "https://londonhearts.com/scores/games/188809271.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -16936,9 +16969,10 @@
     "lastName": "Brandon",
     "born": "1865",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188809291.html"
+      "https://londonhearts.com/scores/games/188809291.html",
+      "https://en.wikipedia.org/wiki/James_Brandon_(footballer)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17030,11 +17064,12 @@
     "id": "james-mcghee-1865-2",
     "firstName": "James",
     "lastName": "McGhee",
-    "born": "1865",
+    "born": "1862-04-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188811241.html"
+      "https://londonhearts.com/scores/games/188811241.html",
+      "https://en.wikipedia.org/wiki/James_McGhee"
     ],
     "notes": "R-26: named in a Hearts match page line-up (hibernian, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17102,11 +17137,12 @@
     "id": "hugh-clifford-1865",
     "firstName": "Hugh",
     "lastName": "Clifford",
-    "born": "1865",
+    "born": "1873-04-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188902091.html"
+      "https://londonhearts.com/scores/games/188902091.html",
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
     ],
     "notes": "R-26: named in a Hearts match page line-up (hibernian, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17199,11 +17235,12 @@
     "id": "william-c-chalmers-1865",
     "firstName": "William",
     "lastName": "C Chalmers",
-    "born": "1865",
+    "born": "1860-07-27",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188903161.html"
+      "https://londonhearts.com/scores/games/188903161.html",
+      "https://en.wikipedia.org/wiki/William_Chalmers_(1880s_footballer)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (clyde, 1888-89); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17391,11 +17428,12 @@
     "id": "james-hill-1865",
     "firstName": "James",
     "lastName": "Hill",
-    "born": "1865",
+    "born": "1872",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188910121.html"
+      "https://londonhearts.com/scores/games/188910121.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Hill_(Scottish_footballer)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17452,11 +17490,12 @@
     "id": "john-winning-murray-1865",
     "firstName": "John",
     "lastName": "Winning Murray",
-    "born": "1865",
+    "born": "1865-04-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188911301.html"
+      "https://londonhearts.com/scores/games/188911301.html",
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (vale-of-leven, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17464,11 +17503,12 @@
     "id": "archibald-w-osborne-1865",
     "firstName": "Archibald",
     "lastName": "W Osborne",
-    "born": "1865",
+    "born": "1869",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188911301.html"
+      "https://londonhearts.com/scores/games/188911301.html",
+      "https://en.wikipedia.org/wiki/Archie_Osborne"
     ],
     "notes": "R-26: named in a Hearts match page line-up (vale-of-leven, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17500,11 +17540,12 @@
     "id": "james-mclachlan-1865",
     "firstName": "James",
     "lastName": "McLachlan",
-    "born": "1865",
+    "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/188911301.html"
+      "https://londonhearts.com/scores/games/188911301.html",
+      "https://en.wikipedia.org/wiki/Jimmy_McLachlan"
     ],
     "notes": "R-26: named in a Hearts match page line-up (vale-of-leven, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17513,10 +17554,11 @@
     "firstName": "George",
     "lastName": "Alfred Owen",
     "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189001011.html"
+      "https://londonhearts.com/scores/games/189001011.html",
+      "https://en.wikipedia.org/wiki/George_Owen_(footballer)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newton-heath, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17796,26 +17838,14 @@
     "id": "thomas-cleghorn-1865",
     "firstName": "Thomas",
     "lastName": "Cleghorn",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189209171.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
-    "id": "richard-boyle-1865",
-    "firstName": "Richard",
-    "lastName": "Boyle",
-    "born": "1869-09-24",
+    "born": "1870-02-13",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189209191.html",
-      "https://en.wikipedia.org/wiki/Dickie_Boyle"
+      "https://londonhearts.com/scores/games/189209171.html",
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (everton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "james-j-murray-1865",
@@ -17833,11 +17863,12 @@
     "id": "john-patrick-1865",
     "firstName": "John",
     "lastName": "Patrick",
-    "born": "1865",
+    "born": "1870-01-10",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189209241.html"
+      "https://londonhearts.com/scores/games/189209241.html",
+      "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -17845,11 +17876,12 @@
     "id": "david-crawford-1865",
     "firstName": "David",
     "lastName": "Crawford",
-    "born": "1865",
+    "born": "1873-03-09",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189209241.html"
+      "https://londonhearts.com/scores/games/189209241.html",
+      "https://en.wikipedia.org/wiki/David_Crawford_(footballer,_born_1873)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-mirren, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18019,11 +18051,12 @@
     "id": "james-stevenson-1865",
     "firstName": "James",
     "lastName": "Stevenson",
-    "born": "1865",
+    "born": "1877",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189210151.html"
+      "https://londonhearts.com/scores/games/189210151.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Stevenson"
     ],
     "notes": "R-26: named in a Hearts match page line-up (clyde, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18358,11 +18391,12 @@
     "id": "alex-mclardie-1865",
     "firstName": "Alex",
     "lastName": "McLardie",
-    "born": "1865",
+    "born": "1867",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189303111.html"
+      "https://londonhearts.com/scores/games/189303111.html",
+      "https://en.wikipedia.org/wiki/Alexander_McLardy"
     ],
     "notes": "R-26: named in a Hearts match page line-up (abercorn, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18468,11 +18502,12 @@
     "id": "john-russell-1865-2",
     "firstName": "John",
     "lastName": "Russell",
-    "born": "1865",
+    "born": "1872-12-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189304151.html"
+      "https://londonhearts.com/scores/games/189304151.html",
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18589,11 +18624,12 @@
     "id": "robert-foyer-1865",
     "firstName": "Robert",
     "lastName": "Foyer",
-    "born": "1865",
+    "born": "1868-06-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189305271.html"
+      "https://londonhearts.com/scores/games/189305271.html",
+      "https://en.wikipedia.org/wiki/Bob_Foyers"
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18685,11 +18721,12 @@
     "id": "robert-glen-1865",
     "firstName": "Robert",
     "lastName": "Glen",
-    "born": "1865",
+    "born": "1875-01-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189212311.html"
+      "https://londonhearts.com/scores/games/189212311.html",
+      "https://en.wikipedia.org/wiki/Robert_Glen"
     ],
     "notes": "R-26: named in a Hearts match page line-up (renton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18714,9 +18751,10 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189301031.html",
-      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
+      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)",
+      "https://londonhearts.com/scores/games/189411121.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (dumbarton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (dumbarton, 1892-93); full name as printed, no birth source found (1865 placeholder). Merged duplicate bob-ferrier-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
     "id": "john-curran-1865",
@@ -18871,11 +18909,12 @@
     "id": "charles-henderson-1865",
     "firstName": "Charles",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189305201.html"
+      "https://londonhearts.com/scores/games/189305201.html",
+      "https://en.wikipedia.org/wiki/Charlie_Henderson"
     ],
     "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -19551,10 +19590,11 @@
     "lastName": "Thickett",
     "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
-      "https://en.wikipedia.org/wiki/Harry_Thickett"
+      "https://en.wikipedia.org/wiki/Harry_Thickett",
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
     ],
     "notes": "Rotherham Town full-back in the Championship Match 2 Apr 1893; the source gives no more (a Harry Thickett also played for Sheffield United: same man not checked). No birth year in the source; 1865 placeholder."
   },
@@ -19980,7 +20020,7 @@
     "lastName": "Anderson",
     "born": "1870-04-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
       "https://en.wikipedia.org/wiki/Geordie_Anderson"
@@ -20004,11 +20044,12 @@
     "id": "fred-erentz-1865",
     "firstName": "Fred",
     "lastName": "Erentz",
-    "born": "1865",
+    "born": "1870-06-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.mufcinfo.com/manupag/season/1892-1893"
+      "https://www.mufcinfo.com/manupag/season/1892-1893",
+      "https://en.wikipedia.org/wiki/Fred_Erentz"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Frederick Erentz, 32 apps for Newton Heath 1892-93 (mufcinfo season table); his mufcinfo page URL was not found."
   },
@@ -20122,12 +20163,13 @@
     "id": "william-brady-1865",
     "firstName": "William",
     "lastName": "Brady",
-    "born": "1865",
+    "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/brady_william.html",
-      "https://www.mufcinfo.com/manupag/season/1892-1893"
+      "https://www.mufcinfo.com/manupag/season/1892-1893",
+      "https://en.wikipedia.org/wiki/William_Brady_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Inside right, born Renton, from Dundee Harp 17 Jan 1893, back to Dundee Harp Feb 1893 (mufcinfo); 1 app."
   },
@@ -20593,19 +20635,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "barney-battles-snr-1865",
-    "firstName": "Barney Battles",
-    "lastName": "Snr",
-    "born": "1875-01-13",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189408291.html",
-      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "william-phillips-1865",
     "firstName": "William",
     "lastName": "Phillips",
@@ -20865,14 +20894,15 @@
     "id": "combe-hall-1865",
     "firstName": "Combe",
     "lastName": "Hall",
-    "born": "1865",
+    "born": "1871-09-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/188910051.html",
       "https://londonhearts.com/scores/games/189001181.html",
       "https://londonhearts.com/scores/games/189004051.html",
-      "https://londonhearts.com/scores/games/189503091.html"
+      "https://londonhearts.com/scores/games/189503091.html",
+      "https://en.wikipedia.org/wiki/Coombe_Hall"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21038,11 +21068,12 @@
     "id": "willie-groves-1865-2",
     "firstName": "Willie",
     "lastName": "Groves",
-    "born": "1865",
+    "born": "1868-08-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189004121.html"
+      "https://londonhearts.com/scores/games/189004121.html",
+      "https://en.wikipedia.org/wiki/Willie_Groves"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21124,11 +21155,12 @@
     "id": "mick-mckeown-1865-2",
     "firstName": "Mick",
     "lastName": "McKeown",
-    "born": "1865",
+    "born": "1869-01-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189008061.html"
+      "https://londonhearts.com/scores/games/189008061.html",
+      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21398,20 +21430,6 @@
     "confidence": "placeholder",
     "sources": [
       "https://londonhearts.com/scores/games/189101101.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "richard-hill-boyle-1865",
-    "firstName": "Richard Hill",
-    "lastName": "Boyle",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189104201.html",
-      "https://londonhearts.com/scores/games/189108291.html",
-      "https://londonhearts.com/scores/games/189201021.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21715,14 +21733,15 @@
     "id": "john-scott-1865-2",
     "firstName": "John",
     "lastName": "Scott",
-    "born": "1865",
+    "born": "1872-01-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189308101.html",
       "https://londonhearts.com/scores/games/189308191.html",
       "https://londonhearts.com/scores/games/189312021.html",
-      "https://londonhearts.com/scores/games/189401011.html"
+      "https://londonhearts.com/scores/games/189401011.html",
+      "https://en.wikipedia.org/wiki/John_Scott_(footballer,_born_1872)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21781,15 +21800,16 @@
     "id": "william-walker-1865",
     "firstName": "William",
     "lastName": "Walker",
-    "born": "1865",
+    "born": "1871-11-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189312021.html",
       "https://londonhearts.com/scores/games/189401011.html",
       "https://londonhearts.com/scores/games/189409151.html",
       "https://londonhearts.com/scores/games/189411171.html",
-      "https://londonhearts.com/scores/games/189504131.html"
+      "https://londonhearts.com/scores/games/189504131.html",
+      "https://en.wikipedia.org/wiki/William_Walker_(footballer,_born_1871)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21825,9 +21845,9 @@
     "id": "allan-martin-1865",
     "firstName": "Allan",
     "lastName": "Martin",
-    "born": "1865",
+    "born": "1872-02-26",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189308121.html",
       "https://londonhearts.com/scores/games/189310281.html",
@@ -21836,7 +21856,8 @@
       "https://londonhearts.com/scores/games/189401061.html",
       "https://londonhearts.com/scores/games/189408041.html",
       "https://londonhearts.com/scores/games/189412081.html",
-      "https://londonhearts.com/scores/games/189501011.html"
+      "https://londonhearts.com/scores/games/189501011.html",
+      "https://en.wikipedia.org/wiki/Allan_Martin_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21908,14 +21929,15 @@
     "id": "john-herbert-fyfe-1865",
     "firstName": "John Herbert",
     "lastName": "Fyfe",
-    "born": "1865",
+    "born": "1873-03-18",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189308261.html",
       "https://londonhearts.com/scores/games/189311181.html",
       "https://londonhearts.com/scores/games/189311251.html",
-      "https://londonhearts.com/scores/games/189402031.html"
+      "https://londonhearts.com/scores/games/189402031.html",
+      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22164,11 +22186,12 @@
     "id": "john-m-dow-1865",
     "firstName": "John M",
     "lastName": "Dow",
-    "born": "1865",
+    "born": "1873",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189310211.html"
+      "https://londonhearts.com/scores/games/189310211.html",
+      "https://en.wikipedia.org/wiki/John_Dow_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22191,12 +22214,13 @@
     "id": "henry-matthew-1865",
     "firstName": "Henry",
     "lastName": "Matthew",
-    "born": "1865",
+    "born": "1870-04-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189310211.html",
-      "https://londonhearts.com/scores/games/189403171.html"
+      "https://londonhearts.com/scores/games/189403171.html",
+      "https://en.wikipedia.org/wiki/Harry_Matthew"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22222,12 +22246,13 @@
     "id": "robert-petrie-1865",
     "firstName": "Robert",
     "lastName": "Petrie",
-    "born": "1865",
+    "born": "1874-10-25",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189310211.html",
-      "https://londonhearts.com/scores/games/189312161.html"
+      "https://londonhearts.com/scores/games/189312161.html",
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22282,15 +22307,16 @@
     "id": "francis-barrett-1865",
     "firstName": "Francis",
     "lastName": "Barrett",
-    "born": "1865",
+    "born": "1872-08-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189312161.html",
       "https://londonhearts.com/scores/games/189403171.html",
       "https://londonhearts.com/scores/games/189409221.html",
       "https://londonhearts.com/scores/games/189412221.html",
-      "https://londonhearts.com/scores/games/189503301.html"
+      "https://londonhearts.com/scores/games/189503301.html",
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22298,13 +22324,14 @@
     "id": "george-campbell-1865",
     "firstName": "George",
     "lastName": "Campbell",
-    "born": "1865",
+    "born": "1864-12-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189312161.html",
       "https://londonhearts.com/scores/games/189409221.html",
-      "https://londonhearts.com/scores/games/189503301.html"
+      "https://londonhearts.com/scores/games/189503301.html",
+      "https://en.wikipedia.org/wiki/George_Campbell_(footballer,_born_1864)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22393,12 +22420,13 @@
     "id": "john-mcnee-1865",
     "firstName": "John",
     "lastName": "McNee",
-    "born": "1865",
+    "born": "1866-03-30",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189311041.html",
-      "https://londonhearts.com/scores/games/189403031.html"
+      "https://londonhearts.com/scores/games/189403031.html",
+      "https://en.wikipedia.org/wiki/Jack_McNee"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22625,12 +22653,13 @@
     "id": "robert-neill-1865",
     "firstName": "Robert",
     "lastName": "Neill",
-    "born": "1865",
+    "born": "1875-09-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189412081.html",
-      "https://londonhearts.com/scores/games/189501011.html"
+      "https://londonhearts.com/scores/games/189501011.html",
+      "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22675,12 +22704,13 @@
     "id": "patrick-mcmanus-1865",
     "firstName": "Patrick",
     "lastName": "McManus",
-    "born": "1865",
+    "born": "1867-09-10",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189408111.html",
-      "https://londonhearts.com/scores/games/189503091.html"
+      "https://londonhearts.com/scores/games/189503091.html",
+      "https://en.wikipedia.org/wiki/Patrick_McManus_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22688,12 +22718,13 @@
     "id": "daniel-john-ferguson-paton-1865-2",
     "firstName": "Daniel John Ferguson",
     "lastName": "Paton",
-    "born": "1865",
+    "born": "1871-12-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189408111.html",
-      "https://londonhearts.com/scores/games/189503091.html"
+      "https://londonhearts.com/scores/games/189503091.html",
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22838,11 +22869,12 @@
     "id": "hugh-goldie-1865",
     "firstName": "Hugh",
     "lastName": "Goldie",
-    "born": "1865",
+    "born": "1874-02-10",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189409011.html"
+      "https://londonhearts.com/scores/games/189409011.html",
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22850,11 +22882,12 @@
     "id": "john-daniel-taylor-1865-2",
     "firstName": "John Daniel",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1872-01-27",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189409011.html"
+      "https://londonhearts.com/scores/games/189409011.html",
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22862,11 +22895,12 @@
     "id": "thomas-fitzsimmons-1865",
     "firstName": "Thomas",
     "lastName": "Fitzsimmons",
-    "born": "1865",
+    "born": "1872-06-15",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189409011.html"
+      "https://londonhearts.com/scores/games/189409011.html",
+      "https://en.wikipedia.org/wiki/Tommy_Fitzsimmons"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -22949,12 +22983,13 @@
     "id": "matthew-gillespie-1865",
     "firstName": "Matthew",
     "lastName": "Gillespie",
-    "born": "1865",
+    "born": "1869-12-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189409151.html",
-      "https://londonhearts.com/scores/games/189411171.html"
+      "https://londonhearts.com/scores/games/189411171.html",
+      "https://en.wikipedia.org/wiki/Matthew_Gillespie"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23105,13 +23140,14 @@
     "id": "john-darroch-1865-2",
     "firstName": "John",
     "lastName": "Darroch",
-    "born": "1865",
+    "born": "1871-01-28",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189409221.html",
       "https://londonhearts.com/scores/games/189412221.html",
-      "https://londonhearts.com/scores/games/189503301.html"
+      "https://londonhearts.com/scores/games/189503301.html",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23119,12 +23155,13 @@
     "id": "william-fleming-1865",
     "firstName": "William",
     "lastName": "Fleming",
-    "born": "1865",
+    "born": "1871-12-11",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189409221.html",
-      "https://londonhearts.com/scores/games/189503301.html"
+      "https://londonhearts.com/scores/games/189503301.html",
+      "https://en.wikipedia.org/wiki/Billy_Fleming"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23360,31 +23397,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
-    "id": "jimmy-jamieson-1865-2",
-    "firstName": "Jimmy",
-    "lastName": "Jamieson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189411121.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
-    "id": "bob-ferrier-1865",
-    "firstName": "Bob",
-    "lastName": "Ferrier",
-    "born": "1872-08-14",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189411121.html",
-      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "alec-brady-1865-2",
     "firstName": "Alec",
     "lastName": "Brady",
@@ -23413,12 +23425,13 @@
     "id": "archibald-goldie-1865",
     "firstName": "Archibald",
     "lastName": "Goldie",
-    "born": "1865",
+    "born": "1874-01-05",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189412011.html",
-      "https://londonhearts.com/scores/games/189503231.html"
+      "https://londonhearts.com/scores/games/189503231.html",
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23450,12 +23463,13 @@
     "id": "john-miller-1865-2",
     "firstName": "John",
     "lastName": "Miller",
-    "born": "1865",
+    "born": "1870",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189412011.html",
-      "https://londonhearts.com/scores/games/189503231.html"
+      "https://londonhearts.com/scores/games/189503231.html",
+      "https://en.wikipedia.org/wiki/John_Miller_(footballer,_born_1870)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23548,11 +23562,12 @@
     "id": "william-robertson-1865",
     "firstName": "William",
     "lastName": "Robertson",
-    "born": "1865",
+    "born": "1874-04-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189412151.html"
+      "https://londonhearts.com/scores/games/189412151.html",
+      "https://en.wikipedia.org/wiki/William_Robertson_(footballer,_born_1874)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23722,12 +23737,13 @@
     "id": "robert-marshall-1865-2",
     "firstName": "Robert",
     "lastName": "Marshall",
-    "born": "1865",
+    "born": "1876",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189501051.html",
-      "https://londonhearts.com/scores/games/189504131.html"
+      "https://londonhearts.com/scores/games/189504131.html",
+      "https://en.wikipedia.org/wiki/Bobby_Marshall_(footballer,_born_1876)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23893,11 +23909,12 @@
     "id": "james-cleland-1865-2",
     "firstName": "James",
     "lastName": "Cleland",
-    "born": "1865",
+    "born": "1869-10-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189503091.html"
+      "https://londonhearts.com/scores/games/189503091.html",
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -24894,50 +24911,6 @@
     "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
-    "id": "alex-king-1865",
-    "firstName": "Alex",
-    "lastName": "King",
-    "born": "1871-07-27",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189508031.html",
-      "https://londonhearts.com/scores/games/189508101.html",
-      "https://londonhearts.com/scores/games/189508171.html",
-      "https://londonhearts.com/scores/games/189509071.html",
-      "https://londonhearts.com/scores/games/189509141.html",
-      "https://londonhearts.com/scores/games/189509161.html",
-      "https://londonhearts.com/scores/games/189509211.html",
-      "https://londonhearts.com/scores/games/189509281.html",
-      "https://londonhearts.com/scores/games/189510051.html",
-      "https://londonhearts.com/scores/games/189510121.html",
-      "https://londonhearts.com/scores/games/189510191.html",
-      "https://londonhearts.com/scores/games/189510261.html",
-      "https://londonhearts.com/scores/games/189511021.html",
-      "https://londonhearts.com/scores/games/189511091.html",
-      "https://londonhearts.com/scores/games/189511161.html",
-      "https://londonhearts.com/scores/games/189511231.html",
-      "https://londonhearts.com/scores/games/189511301.html",
-      "https://londonhearts.com/scores/games/189512071.html",
-      "https://londonhearts.com/scores/games/189512141.html",
-      "https://londonhearts.com/scores/games/189512211.html",
-      "https://londonhearts.com/scores/games/189601021.html",
-      "https://londonhearts.com/scores/games/189601041.html",
-      "https://londonhearts.com/scores/games/189602151.html",
-      "https://londonhearts.com/scores/games/189602221.html",
-      "https://londonhearts.com/scores/games/189602291.html",
-      "https://londonhearts.com/scores/games/189603141.html",
-      "https://londonhearts.com/scores/games/189604181.html",
-      "https://londonhearts.com/scores/games/189604201.html",
-      "https://londonhearts.com/scores/games/189604251.html",
-      "https://londonhearts.com/scores/games/189604291.html",
-      "https://londonhearts.com/scores/games/189605021.html",
-      "https://londonhearts.com/scores/games/189605061.html",
-      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
-    ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
     "id": "john-leighton-1865",
     "firstName": "John",
     "lastName": "Leighton",
@@ -25115,12 +25088,13 @@
     "id": "john-russell-1865-3",
     "firstName": "John",
     "lastName": "Russell",
-    "born": "1865",
+    "born": "1872-12-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189508171.html",
-      "https://londonhearts.com/scores/games/189510261.html"
+      "https://londonhearts.com/scores/games/189510261.html",
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25141,12 +25115,13 @@
     "id": "william-donnelly-1865-2",
     "firstName": "William",
     "lastName": "Donnelly",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
+    "born": "1872",
+    "country": "ireland",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189508241.html",
-      "https://londonhearts.com/scores/games/189510051.html"
+      "https://londonhearts.com/scores/games/189510051.html",
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25206,11 +25181,12 @@
     "id": "ralph-mcelhaney-1865",
     "firstName": "Ralph",
     "lastName": "McElhaney",
-    "born": "1865",
+    "born": "1874-03-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189508241.html"
+      "https://londonhearts.com/scores/games/189508241.html",
+      "https://en.wikipedia.org/wiki/Ralph_McElhaney"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25368,9 +25344,14 @@
     "sources": [
       "https://londonhearts.com/scores/games/189509141.html",
       "https://londonhearts.com/scores/games/189511231.html",
-      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+      "https://en.wikipedia.org/wiki/Barney_Battles_Sr.",
+      "https://londonhearts.com/scores/games/189710161.html",
+      "https://londonhearts.com/scores/games/189710301.html",
+      "https://londonhearts.com/scores/games/189802051.html",
+      "https://londonhearts.com/scores/games/189804231.html",
+      "https://londonhearts.com/scores/games/189408291.html"
     ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (celtic, 1895-96); full name as printed, no birth source found (1865 placeholder). Merged duplicate bernard-battles-1865-2. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Bernard Battles, born Springburn, Glasgow; Dundee 1897-98); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: bernard-battles-1865. Merged duplicate bernard-battles-1865-3. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Bernard Battles, born Springburn, Glasgow; Liverpool loan spells 1896 and 1898); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: bernard-battles-1865. Country is the club's (not sourced; many of these men were Scots). Merged duplicate barney-battles-snr-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "peter-orourke-1865",
@@ -25509,12 +25490,13 @@
     "id": "charles-burgess-1865",
     "firstName": "Charles",
     "lastName": "Burgess",
-    "born": "1865",
+    "born": "1873-11-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189510121.html",
-      "https://londonhearts.com/scores/games/189511021.html"
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://en.wikipedia.org/wiki/Charles_Burgess_(footballer)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25522,12 +25504,13 @@
     "id": "william-hendry-1865",
     "firstName": "William",
     "lastName": "Hendry",
-    "born": "1865",
+    "born": "1869-06-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189510121.html",
-      "https://londonhearts.com/scores/games/189511021.html"
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://en.wikipedia.org/wiki/Billy_Hendry"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25535,12 +25518,13 @@
     "id": "william-thomson-1865-3",
     "firstName": "William",
     "lastName": "Thomson",
-    "born": "1865",
+    "born": "1874-04-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189510121.html",
-      "https://londonhearts.com/scores/games/189511021.html"
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://en.wikipedia.org/wiki/William_Thomson_(Dundee_footballer)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25548,12 +25532,13 @@
     "id": "thomas-vail-1865",
     "firstName": "Thomas",
     "lastName": "Vail",
-    "born": "1865",
+    "born": "1873",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189510121.html",
-      "https://londonhearts.com/scores/games/189511021.html"
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://en.wikipedia.org/wiki/Tommy_Vail"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (dundee, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -25996,11 +25981,12 @@
     "id": "robert-j-smellie-1865-2",
     "firstName": "Robert J",
     "lastName": "Smellie",
-    "born": "1865",
+    "born": "1867-12-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189602221.html"
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://en.wikipedia.org/wiki/Bob_Smellie"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (st-bernards, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -26098,11 +26084,12 @@
     "id": "george-dougal-1865",
     "firstName": "George",
     "lastName": "Dougal",
-    "born": "1865",
+    "born": "1875-03-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189604201.html"
+      "https://londonhearts.com/scores/games/189604201.html",
+      "https://en.wikipedia.org/wiki/George_Dougal"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (hibernian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -26158,12 +26145,13 @@
     "id": "john-walker-1865-3",
     "firstName": "John",
     "lastName": "Walker",
-    "born": "1865",
+    "born": "1876-06-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189605161.html",
-      "https://londonhearts.com/scores/games/189605251.html"
+      "https://londonhearts.com/scores/games/189605251.html",
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1876)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (leith-athletic, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -26514,11 +26502,12 @@
     "id": "john-murray-1865-3",
     "firstName": "John",
     "lastName": "Murray",
-    "born": "1865",
+    "born": "1865-04-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
     ],
     "notes": "R-43. \"John Murray 1892-96\" in the Wikipedia Blackburn Rovers list (no player page found: R-37 also failed to find one); \"Murray\" back in the Blackburn XIs v Everton 1893-95 (bluecorrespondent.co.uk). 1865 placeholder; country is the club's, not sourced. Not john-murray-1865 (Sunderland/Vale of Leven), -2 (Renton)."
   },
@@ -27750,9 +27739,9 @@
     "id": "robert-robinson-kelso-1865-2",
     "firstName": "Robert Robinson",
     "lastName": "Kelso",
-    "born": "1865",
+    "born": "1865-10-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608151.html",
       "https://londonhearts.com/scores/games/189609191.html",
@@ -27761,7 +27750,8 @@
       "https://londonhearts.com/scores/games/189710161.html",
       "https://londonhearts.com/scores/games/189710301.html",
       "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189804271.html"
+      "https://londonhearts.com/scores/games/189804271.html",
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-kelso-1863, robert-robinson-kelso-1865."
   },
@@ -27781,13 +27771,14 @@
     "id": "robert-stormont-1865",
     "firstName": "Robert",
     "lastName": "Stormont",
-    "born": "1865",
+    "born": "1872-04-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608151.html",
       "https://londonhearts.com/scores/games/189704031.html",
-      "https://londonhearts.com/scores/games/189804271.html"
+      "https://londonhearts.com/scores/games/189804271.html",
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -27846,11 +27837,12 @@
     "id": "alex-robertson-1865",
     "firstName": "Alex",
     "lastName": "Robertson",
-    "born": "1865",
+    "born": "1878",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189608151.html"
+      "https://londonhearts.com/scores/games/189608151.html",
+      "https://en.wikipedia.org/wiki/Sandy_Robertson_(footballer,_born_1878)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -27941,16 +27933,17 @@
     "id": "james-laidlaw-1865",
     "firstName": "James",
     "lastName": "Laidlaw",
-    "born": "1865",
+    "born": "1873-11-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608171.html",
       "https://londonhearts.com/scores/games/189703271.html",
       "https://londonhearts.com/scores/games/189709021.html",
       "https://londonhearts.com/scores/games/189802261.html",
       "https://londonhearts.com/scores/games/189803191.html",
-      "https://londonhearts.com/scores/games/189804091.html"
+      "https://londonhearts.com/scores/games/189804091.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Laidlaw"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -27990,12 +27983,13 @@
     "id": "robert-w-marshall-1865",
     "firstName": "Robert W",
     "lastName": "Marshall",
-    "born": "1865",
+    "born": "1864-10-30",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608221.html",
-      "https://londonhearts.com/scores/games/189610311.html"
+      "https://londonhearts.com/scores/games/189610311.html",
+      "https://en.wikipedia.org/wiki/Robert_Marshall_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: robert-marshall-1865, robert-marshall-1865-2."
   },
@@ -28028,11 +28022,12 @@
     "id": "thomas-paterson-1865",
     "firstName": "Thomas",
     "lastName": "Paterson",
-    "born": "1865",
+    "born": "1874",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189608221.html"
+      "https://londonhearts.com/scores/games/189608221.html",
+      "https://en.wikipedia.org/wiki/Thomas_Paterson_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28077,11 +28072,12 @@
     "id": "james-cleland-1865-3",
     "firstName": "James",
     "lastName": "Cleland",
-    "born": "1865",
+    "born": "1869-10-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189608221.html"
+      "https://londonhearts.com/scores/games/189608221.html",
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-cleland-1865, james-cleland-1865-2."
   },
@@ -28101,13 +28097,14 @@
     "id": "robert-brown-bennie-1865",
     "firstName": "Robert Brown",
     "lastName": "Bennie",
-    "born": "1865",
+    "born": "1873-09-28",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608291.html",
       "https://londonhearts.com/scores/games/189709251.html",
-      "https://londonhearts.com/scores/games/189711271.html"
+      "https://londonhearts.com/scores/games/189711271.html",
+      "https://en.wikipedia.org/wiki/Bob_Bennie_(footballer,_born_1873)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28115,14 +28112,15 @@
     "id": "michael-mcavoy-1865",
     "firstName": "Michael",
     "lastName": "McAvoy",
-    "born": "1865",
+    "born": "1871",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608291.html",
       "https://londonhearts.com/scores/games/189610171.html",
       "https://londonhearts.com/scores/games/189709251.html",
-      "https://londonhearts.com/scores/games/189711271.html"
+      "https://londonhearts.com/scores/games/189711271.html",
+      "https://en.wikipedia.org/wiki/Michael_McAvoy"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28168,14 +28166,15 @@
     "id": "hugh-morgan-1865",
     "firstName": "Hugh",
     "lastName": "Morgan",
-    "born": "1865",
+    "born": "1869-09-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189608291.html",
       "https://londonhearts.com/scores/games/189610171.html",
       "https://londonhearts.com/scores/games/189709251.html",
-      "https://londonhearts.com/scores/games/189711271.html"
+      "https://londonhearts.com/scores/games/189711271.html",
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28258,9 +28257,41 @@
       "https://londonhearts.com/scores/games/189705151.html",
       "https://londonhearts.com/scores/games/189709111.html",
       "https://londonhearts.com/scores/games/189710231.html",
-      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)"
+      "https://en.wikipedia.org/wiki/Alexander_King_(footballer)",
+      "https://londonhearts.com/scores/games/189508031.html",
+      "https://londonhearts.com/scores/games/189508101.html",
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189509071.html",
+      "https://londonhearts.com/scores/games/189509141.html",
+      "https://londonhearts.com/scores/games/189509161.html",
+      "https://londonhearts.com/scores/games/189509211.html",
+      "https://londonhearts.com/scores/games/189509281.html",
+      "https://londonhearts.com/scores/games/189510051.html",
+      "https://londonhearts.com/scores/games/189510121.html",
+      "https://londonhearts.com/scores/games/189510191.html",
+      "https://londonhearts.com/scores/games/189510261.html",
+      "https://londonhearts.com/scores/games/189511021.html",
+      "https://londonhearts.com/scores/games/189511091.html",
+      "https://londonhearts.com/scores/games/189511161.html",
+      "https://londonhearts.com/scores/games/189511231.html",
+      "https://londonhearts.com/scores/games/189511301.html",
+      "https://londonhearts.com/scores/games/189512071.html",
+      "https://londonhearts.com/scores/games/189512141.html",
+      "https://londonhearts.com/scores/games/189512211.html",
+      "https://londonhearts.com/scores/games/189601021.html",
+      "https://londonhearts.com/scores/games/189601041.html",
+      "https://londonhearts.com/scores/games/189602151.html",
+      "https://londonhearts.com/scores/games/189602221.html",
+      "https://londonhearts.com/scores/games/189602291.html",
+      "https://londonhearts.com/scores/games/189603141.html",
+      "https://londonhearts.com/scores/games/189604181.html",
+      "https://londonhearts.com/scores/games/189604201.html",
+      "https://londonhearts.com/scores/games/189604251.html",
+      "https://londonhearts.com/scores/games/189604291.html",
+      "https://londonhearts.com/scores/games/189605021.html",
+      "https://londonhearts.com/scores/games/189605061.html"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Alexander King, born Shotts; Hearts 1895-96, Celtic 1896-1900 (same man as heart-of-midlothian alex-king-1865)); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: alex-king-1865."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Alexander King, born Shotts; Hearts 1895-96, Celtic 1896-1900 (same man as heart-of-midlothian alex-king-1865)); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: alex-king-1865. Merged duplicate alex-king-1865. R-40: named in the printed line-up of a London Hearts match page (heart-of-midlothian, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "robert-crawford-1865-2",
@@ -28441,9 +28472,9 @@
     "id": "joseph-clark-1865",
     "firstName": "Joseph",
     "lastName": "Clark",
-    "born": "1865",
+    "born": "1874",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189609191.html",
       "https://londonhearts.com/scores/games/189702271.html",
@@ -28452,7 +28483,8 @@
       "https://londonhearts.com/scores/games/189710301.html",
       "https://londonhearts.com/scores/games/189802051.html",
       "https://londonhearts.com/scores/games/189803051.html",
-      "https://londonhearts.com/scores/games/189804271.html"
+      "https://londonhearts.com/scores/games/189804271.html",
+      "https://en.wikipedia.org/wiki/Joe_Clark_(footballer,_born_1874)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28460,9 +28492,9 @@
     "id": "william-mcarthur-1865",
     "firstName": "William",
     "lastName": "McArthur",
-    "born": "1865",
+    "born": "1870-08-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189609191.html",
       "https://londonhearts.com/scores/games/189702271.html",
@@ -28471,7 +28503,8 @@
       "https://londonhearts.com/scores/games/189710301.html",
       "https://londonhearts.com/scores/games/189802051.html",
       "https://londonhearts.com/scores/games/189803051.html",
-      "https://londonhearts.com/scores/games/189804271.html"
+      "https://londonhearts.com/scores/games/189804271.html",
+      "https://en.wikipedia.org/wiki/Willie_McArthur"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28500,9 +28533,9 @@
     "id": "john-pryce-1865",
     "firstName": "John",
     "lastName": "Pryce",
-    "born": "1865",
+    "born": "1874-01-25",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189609261.html",
       "https://londonhearts.com/scores/games/189612051.html",
@@ -28513,7 +28546,8 @@
       "https://londonhearts.com/scores/games/189801011.html",
       "https://londonhearts.com/scores/games/189802121.html",
       "https://londonhearts.com/scores/games/189803261.html",
-      "https://londonhearts.com/scores/games/189805211.html"
+      "https://londonhearts.com/scores/games/189805211.html",
+      "https://en.wikipedia.org/wiki/Jack_Pryce"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28590,13 +28624,14 @@
     "id": "james-fisher-1865",
     "firstName": "James",
     "lastName": "Fisher",
-    "born": "1865",
+    "born": "1876",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189610031.html",
       "https://londonhearts.com/scores/games/189703201.html",
-      "https://londonhearts.com/scores/games/189705071.html"
+      "https://londonhearts.com/scores/games/189705071.html",
+      "https://en.wikipedia.org/wiki/James_Fisher_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28691,12 +28726,13 @@
     "id": "robert-muir-1865",
     "firstName": "Robert",
     "lastName": "Muir",
-    "born": "1865",
+    "born": "1876-09-23",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189610101.html",
-      "https://londonhearts.com/scores/games/189702201.html"
+      "https://londonhearts.com/scores/games/189702201.html",
+      "https://en.wikipedia.org/wiki/Bobby_Muir"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28704,13 +28740,14 @@
     "id": "william-m-raisbeck-1865",
     "firstName": "William M",
     "lastName": "Raisbeck",
-    "born": "1865",
+    "born": "1875-12-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189610101.html",
       "https://londonhearts.com/scores/games/189711061.html",
-      "https://londonhearts.com/scores/games/189712041.html"
+      "https://londonhearts.com/scores/games/189712041.html",
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -28951,13 +28988,14 @@
     "id": "andrew-hannah-1865",
     "firstName": "Andrew",
     "lastName": "Hannah",
-    "born": "1865",
+    "born": "1864-09-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189701091.html",
       "https://londonhearts.com/scores/games/189702131.html",
-      "https://londonhearts.com/scores/games/189702201.html"
+      "https://londonhearts.com/scores/games/189702201.html",
+      "https://en.wikipedia.org/wiki/Andrew_Hannah"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: andrew-hannah-1864."
   },
@@ -29082,13 +29120,14 @@
     "id": "harry-storer-1865",
     "firstName": "Harry",
     "lastName": "Storer",
-    "born": "1865",
+    "born": "1870-07-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189703061.html",
       "https://londonhearts.com/scores/games/189704241.html",
-      "https://londonhearts.com/scores/games/189804231.html"
+      "https://londonhearts.com/scores/games/189804231.html",
+      "https://en.wikipedia.org/wiki/Harry_Storer_Sr."
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -29111,12 +29150,13 @@
     "id": "billy-dunlop-1865-2",
     "firstName": "Billy",
     "lastName": "Dunlop",
-    "born": "1865",
+    "born": "1874-08-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189703061.html",
-      "https://londonhearts.com/scores/games/189704241.html"
+      "https://londonhearts.com/scores/games/189704241.html",
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(footballer,_born_1874)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: billy-dunlop-1865, william-t-p-dunlop-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -29138,13 +29178,14 @@
     "id": "thomas-cleghorn-1865-2",
     "firstName": "Thomas",
     "lastName": "Cleghorn",
-    "born": "1865",
+    "born": "1870-02-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189703061.html",
       "https://londonhearts.com/scores/games/189704241.html",
-      "https://londonhearts.com/scores/games/189801031.html"
+      "https://londonhearts.com/scores/games/189801031.html",
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: thomas-cleghorn-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -29680,12 +29721,13 @@
     "id": "allan-maxwell-1865-2",
     "firstName": "Allan",
     "lastName": "Maxwell",
-    "born": "1865",
+    "born": "1869-04-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189709061.html",
-      "https://londonhearts.com/scores/games/189710091.html"
+      "https://londonhearts.com/scores/games/189710091.html",
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: allan-maxwell-1865."
   },
@@ -29783,12 +29825,13 @@
     "id": "donald-greenlees-1865",
     "firstName": "Donald",
     "lastName": "Greenlees",
-    "born": "1865",
+    "born": "1875-01-14",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189709251.html",
-      "https://londonhearts.com/scores/games/189711271.html"
+      "https://londonhearts.com/scores/games/189711271.html",
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -29820,13 +29863,14 @@
     "id": "duncan-mcnicol-1865",
     "firstName": "Duncan",
     "lastName": "McNicol",
-    "born": "1865",
+    "born": "1874-01-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189710091.html",
       "https://londonhearts.com/scores/games/189711201.html",
-      "https://londonhearts.com/scores/games/189804021.html"
+      "https://londonhearts.com/scores/games/189804021.html",
+      "https://en.wikipedia.org/wiki/Duncan_McNicol"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -29844,30 +29888,16 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
-    "id": "bernard-battles-1865-2",
-    "firstName": "Bernard",
-    "lastName": "Battles",
-    "born": "1875-01-13",
+    "id": "robert-f-blyth-1865",
+    "firstName": "Robert F",
+    "lastName": "Blyth",
+    "born": "1869-10-16",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189710161.html",
       "https://londonhearts.com/scores/games/189710301.html",
-      "https://londonhearts.com/scores/games/189802051.html",
-      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Bernard Battles, born Springburn, Glasgow; Dundee 1897-98); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: bernard-battles-1865."
-  },
-  {
-    "id": "robert-f-blyth-1865",
-    "firstName": "Robert F",
-    "lastName": "Blyth",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189710161.html",
-      "https://londonhearts.com/scores/games/189710301.html"
+      "https://en.wikipedia.org/wiki/Bob_Blyth"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-blyth-1865."
   },
@@ -29875,14 +29905,15 @@
     "id": "malcolm-mcvean-1865",
     "firstName": "Malcolm",
     "lastName": "McVean",
-    "born": "1865",
+    "born": "1871-03-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189710161.html",
       "https://londonhearts.com/scores/games/189710301.html",
       "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189803051.html"
+      "https://londonhearts.com/scores/games/189803051.html",
+      "https://en.wikipedia.org/wiki/Malcolm_McVean"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: malcolm-mcvean-1871."
   },
@@ -29890,13 +29921,14 @@
     "id": "john-napier-malloch-1865",
     "firstName": "John Napier",
     "lastName": "Malloch",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
+    "born": "1877-11-02",
+    "country": "england",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189710161.html",
       "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189803051.html"
+      "https://londonhearts.com/scores/games/189803051.html",
+      "https://en.wikipedia.org/wiki/Jock_Malloch"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -30134,13 +30166,14 @@
     "id": "robert-houston-1865",
     "firstName": "Robert",
     "lastName": "Houston",
-    "born": "1865",
+    "born": "1877-01-09",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189711201.html",
       "https://londonhearts.com/scores/games/189803121.html",
-      "https://londonhearts.com/scores/games/189804021.html"
+      "https://londonhearts.com/scores/games/189804021.html",
+      "https://en.wikipedia.org/wiki/Bob_Houston"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -30161,11 +30194,12 @@
     "id": "james-may-1865",
     "firstName": "James",
     "lastName": "May",
-    "born": "1865",
+    "born": "1877",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189711271.html"
+      "https://londonhearts.com/scores/games/189711271.html",
+      "https://en.wikipedia.org/wiki/James_May_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -30209,11 +30243,12 @@
     "id": "james-watson-1865",
     "firstName": "James",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1877-10-04",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189712041.html"
+      "https://londonhearts.com/scores/games/189712041.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-doods-watson-1865, james-watson-1855."
   },
@@ -30257,15 +30292,16 @@
     "id": "bobby-atherton-1865-2",
     "firstName": "Bobby",
     "lastName": "Atherton",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
+    "born": "1876-07-29",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189712181.html",
       "https://londonhearts.com/scores/games/189801011.html",
       "https://londonhearts.com/scores/games/189802121.html",
       "https://londonhearts.com/scores/games/189803261.html",
-      "https://londonhearts.com/scores/games/189805211.html"
+      "https://londonhearts.com/scores/games/189805211.html",
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bobby-atherton-1865."
   },
@@ -30383,11 +30419,12 @@
     "id": "william-donnelly-1865-3",
     "firstName": "William",
     "lastName": "Donnelly",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1872",
+    "country": "ireland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189801031.html"
+      "https://londonhearts.com/scores/games/189801031.html",
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: william-donnelly-1865, william-donnelly-1865-2. Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -30420,12 +30457,13 @@
     "id": "bill-goldie-1865",
     "firstName": "Bill",
     "lastName": "Goldie",
-    "born": "1865",
+    "born": "1878-01-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189801031.html",
-      "https://londonhearts.com/scores/games/189804231.html"
+      "https://londonhearts.com/scores/games/189804231.html",
+      "https://en.wikipedia.org/wiki/William_Goldie"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -30447,11 +30485,12 @@
     "id": "john-walker-1865-4",
     "firstName": "John",
     "lastName": "Walker",
-    "born": "1865",
+    "born": "1873-08-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189801031.html"
+      "https://londonhearts.com/scores/games/189801031.html",
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: john-walker-1865, john-walker-1865-2, john-walker-1865-3, johnny-walker-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -30604,12 +30643,13 @@
     "id": "william-gilligan-1865",
     "firstName": "William",
     "lastName": "Gilligan",
-    "born": "1865",
+    "born": "1876",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189803051.html"
+      "https://londonhearts.com/scores/games/189803051.html",
+      "https://en.wikipedia.org/wiki/Billy_Gilligan"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -30647,15 +30687,16 @@
     "id": "alex-gardener-1865",
     "firstName": "Alex",
     "lastName": "Gardener",
-    "born": "1865",
+    "born": "1877",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189802261.html",
       "https://londonhearts.com/scores/games/189803191.html",
       "https://londonhearts.com/scores/games/189804091.html",
       "https://londonhearts.com/scores/games/189804301.html",
-      "https://londonhearts.com/scores/games/189805141.html"
+      "https://londonhearts.com/scores/games/189805141.html",
+      "https://en.wikipedia.org/wiki/Alex_Gardner_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
@@ -30902,11 +30943,12 @@
     "id": "harry-thickitt-1865",
     "firstName": "Harry",
     "lastName": "Thickitt",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189804181.html"
+      "https://londonhearts.com/scores/games/189804181.html",
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -30964,11 +31006,12 @@
     "id": "frank-thacker-1865",
     "firstName": "Frank",
     "lastName": "Thacker",
-    "born": "1865",
+    "born": "1876-06-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189804181.html"
+      "https://londonhearts.com/scores/games/189804181.html",
+      "https://en.wikipedia.org/wiki/Frank_Thacker"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -30989,11 +31032,12 @@
     "id": "john-cunningham-1865-2",
     "firstName": "John",
     "lastName": "Cunningham",
-    "born": "1865",
+    "born": "1868",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189804181.html"
+      "https://londonhearts.com/scores/games/189804181.html",
+      "https://en.wikipedia.org/wiki/John_Cunningham_(Scottish_footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: john-cunningham-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -31001,36 +31045,25 @@
     "id": "rab-howell-1865-2",
     "firstName": "Rab",
     "lastName": "Howell",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189804231.html"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: rab-howell-1865. Country is the club's (not sourced; many of these men were Scots)."
-  },
-  {
-    "id": "bernard-battles-1865-3",
-    "firstName": "Bernard",
-    "lastName": "Battles",
-    "born": "1875-01-13",
+    "born": "1867-10-12",
     "country": "england",
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189804231.html",
-      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+      "https://en.wikipedia.org/wiki/Rab_Howell"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Bernard Battles, born Springburn, Glasgow; Liverpool loan spells 1896 and 1898); identification by club and years, not by name alone. Kept apart from same-name men staged at other clubs, never merged by name alone: bernard-battles-1865. Country is the club's (not sourced; many of these men were Scots)."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: rab-howell-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "daniel-cunliffe-1865",
     "firstName": "Daniel",
     "lastName": "Cunliffe",
-    "born": "1865",
+    "born": "1875-06-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189804231.html"
+      "https://londonhearts.com/scores/games/189804231.html",
+      "https://en.wikipedia.org/wiki/Dan_Cunliffe"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -31088,11 +31121,12 @@
     "id": "andrew-mcguigan-1865",
     "firstName": "Andrew",
     "lastName": "McGuigan",
-    "born": "1865",
+    "born": "1878-02-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189805211.html"
+      "https://londonhearts.com/scores/games/189805211.html",
+      "https://en.wikipedia.org/wiki/Andy_McGuigan"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
