@@ -553,9 +553,17 @@
       "willie-mason-1865",
       "robert-boyd-1867",
       "james-rae-1865",
-      "jack-bell-1868"
+      "jack-bell-1868",
+      "james-fraser-1868",
+      "james-beaumont-1865",
+      "joe-ross-1865",
+      "andrew-foyers-1865",
+      "john-stirling-1865",
+      "jock-fairbairn-1871",
+      "john-bell-1865",
+      "thomas-lamb-1865"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909141.html, https://londonhearts.com/scores/games/188909211.html, https://londonhearts.com/scores/games/188910121.html, https://londonhearts.com/scores/games/188911231.html, https://londonhearts.com/scores/games/188911301.html, https://londonhearts.com/scores/games/189001011.html, https://londonhearts.com/scores/games/189001021.html, https://londonhearts.com/scores/games/189001041.html, https://londonhearts.com/scores/games/189002081.html, https://londonhearts.com/scores/games/189002151.html, https://londonhearts.com/scores/games/189003011.html, https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189004191.html, https://londonhearts.com/scores/games/189005031.html, https://londonhearts.com/scores/games/189005101.html, https://londonhearts.com/scores/games/189005171.html",
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909141.html, https://londonhearts.com/scores/games/188909211.html, https://londonhearts.com/scores/games/188910121.html, https://londonhearts.com/scores/games/188911231.html, https://londonhearts.com/scores/games/188911301.html, https://londonhearts.com/scores/games/189001011.html, https://londonhearts.com/scores/games/189001021.html, https://londonhearts.com/scores/games/189001041.html, https://londonhearts.com/scores/games/189002081.html, https://londonhearts.com/scores/games/189002151.html, https://londonhearts.com/scores/games/189003011.html, https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189004191.html, https://londonhearts.com/scores/games/189005031.html, https://londonhearts.com/scores/games/189005101.html, https://londonhearts.com/scores/games/189005171.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188908201.html, https://londonhearts.com/scores/games/188908241.html, https://londonhearts.com/scores/games/188908311.html, https://londonhearts.com/scores/games/188909071.html, https://londonhearts.com/scores/games/188909261.html, https://londonhearts.com/scores/games/188909281.html, https://londonhearts.com/scores/games/188910051.html, https://londonhearts.com/scores/games/188910191.html, https://londonhearts.com/scores/games/188910261.html, https://londonhearts.com/scores/games/188911021.html, https://londonhearts.com/scores/games/188911091.html, https://londonhearts.com/scores/games/188911161.html, https://londonhearts.com/scores/games/188912071.html, https://londonhearts.com/scores/games/188912141.html, https://londonhearts.com/scores/games/188912211.html, https://londonhearts.com/scores/games/188912281.html, https://londonhearts.com/scores/games/189001111.html, https://londonhearts.com/scores/games/189001181.html, https://londonhearts.com/scores/games/189001251.html, https://londonhearts.com/scores/games/189002011.html, https://londonhearts.com/scores/games/189003151.html, https://londonhearts.com/scores/games/189003221.html, https://londonhearts.com/scores/games/189003291.html, https://londonhearts.com/scores/games/189004051.html, https://londonhearts.com/scores/games/189004121.html, https://londonhearts.com/scores/games/189004211.html, https://londonhearts.com/scores/games/189004261.html, https://londonhearts.com/scores/games/189005011.html",
     "ground": "tynecastle-park"
   },
   {
@@ -572,9 +580,11 @@
       "alex-mclachlan-1865",
       "robert-laing-1865",
       "hugh-mcqueen-1865",
-      "george-mcmillan-1865"
+      "george-mcmillan-1865",
+      "james-cuthbertson-1865",
+      "john-mcinroy-1865"
     ],
-    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189005101.html",
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189005101.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189002011.html",
     "ground": "bank-park"
   },
   {
@@ -805,5 +815,73 @@
       "edmund-howell-1867"
     ],
     "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "alloa-athletic",
+    "players": [
+      "thomas-a-bowie-1865",
+      "louis-sharkey-1865",
+      "james-hepburn-1865-2",
+      "archibald-harrower-1865",
+      "william-gourlay-1865",
+      "archibald-ewing-1865",
+      "james-laing-1865",
+      "james-m-ure-1865",
+      "james-hendry-1865",
+      "john-duff-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911091.html"
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-mcghee-1865-2",
+      "james-quigley-1865",
+      "alexander-mcmahon-1865",
+      "george-smith-1865-2",
+      "charles-mcghee-1865",
+      "willie-groves-1865-2"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189001251.html, https://londonhearts.com/scores/games/189003151.html, https://londonhearts.com/scores/games/189004121.html, https://londonhearts.com/scores/games/189005011.html"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "james-waddell-1865",
+      "john-lappin-1865",
+      "james-murray-1865",
+      "james-gavin-1865",
+      "james-gray-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189003221.html"
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "william-mcintosh-1865",
+      "james-methven-1865",
+      "andrew-foyer-1865",
+      "william-ross-1865",
+      "james-hutton-1865",
+      "john-waterston-1865-2",
+      "thomas-petrie-1865",
+      "james-baillie-1865",
+      "jamie-low-1865",
+      "thomas-lamb-1865-2",
+      "john-bell-1865-2",
+      "john-foyer-1865",
+      "combe-hall-1865",
+      "andrew-bishop-1865-2",
+      "robert-foyer-1865",
+      "william-mackay-1865",
+      "george-murdoch-1865-2",
+      "william-mcleod-1865-2",
+      "james-mcpherson-1865-2",
+      "john-potter-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909071.html, https://londonhearts.com/scores/games/188910051.html, https://londonhearts.com/scores/games/188912071.html, https://londonhearts.com/scores/games/189001181.html, https://londonhearts.com/scores/games/189004051.html"
   }
 ]

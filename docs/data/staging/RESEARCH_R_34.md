@@ -37,3 +37,42 @@ Model: Sonnet. Normal fetch tool only (WebFetch of londonhearts.com and en.wikip
 1. R-34b: the remaining unread londonhearts seasons 1895-96 onwards (Hearts' own pages are the best Scottish source; same URL pattern `/scores/sea/<YYYY-YY>.html`), and create club records for Boness, Erin Rovers, Broxburn Shamrock, Kings Park (needs a Wikipedia/club-history source for founding years) to stage the men listed above.
 2. A Wikipedia births pass for the Celtic, Rangers, Queen's Park, Third Lanark, St Mirren, Dundee and Sunderland men staged by R-26/R-34 (search via `en.wikipedia.org/w/api.php?action=query&list=search`; direct titles like `Joe_Cassidy_(footballer,_born_1871)` often 404).
 3. Dedupe pass over the same-man pairs above (use `proposed/dedupe.json`).
+
+## Fold (R-34, 2026-12-01)
+- `incoming/R-34/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- `people.json`: 293 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 47 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1889-90/squads.json`: 4 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1890-91/squads.json`: 3 new, 0 identical, 6 differing, 6 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 5 differing, 4 squads unioned
+- `seasons/1892-93/squads.json`: 1 new, 0 identical, 2 differing, 1 squads unioned
+- `seasons/1893-94/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `east-stirlingshire` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-hendry-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-brown-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-brandon-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'abe-hartley-1865', 'born', '"1872-02-08"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'abe-hartley-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'billy-dunlop-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1888-89/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1888-89/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1888-89/squads.json: `st-bernards` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `leith-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `east-stirlingshire` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `leith-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `clyde` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `leith-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `leith-athletic` differs from the top-level record (top-level kept, sources/notes merged)

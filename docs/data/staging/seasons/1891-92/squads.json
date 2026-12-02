@@ -307,9 +307,10 @@
       "john-barker-1865",
       "frank-watt-1865",
       "jock-drummond-1870",
-      "peter-turnbull-1865"
+      "peter-turnbull-1865",
+      "robert-scott-1865-2"
     ],
-    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged."
+    "notes": "5th in 1891-92. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season. Surname-only entries on the page (Hay, Scott, Cullen, Tait, Fraser, Fleming, Glass, McGowan, McBain, Allan, J. Steel, J. Law, D. McPherson) were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html"
   },
   {
     "club": "dumbarton",
@@ -329,9 +330,12 @@
       "john-miller-1870",
       "james-galbraith-1865",
       "jack-taylor-1872",
-      "william-thomson-1865"
+      "william-thomson-1865",
+      "thomas-mcmillan-1865",
+      "richard-hill-boyle-1865",
+      "john-daniel-taylor-1865"
     ],
-    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged."
+    "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html"
   },
   {
     "club": "newton-heath",
@@ -439,9 +443,10 @@
       "david-ellis-1865",
       "bob-brand-1865-2",
       "john-stirling-1865",
-      "john-mcpherson-1863"
+      "john-mcpherson-1863",
+      "james-fraser-1868"
     ],
-    "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages)."
+    "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html"
   },
   {
     "club": "celtic",
@@ -598,7 +603,7 @@
       "john-cherrie-1865",
       "andrew-johnstone-1865"
     ],
-    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html."
+    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111281.html"
   },
   {
     "club": "leith-athletic",
@@ -615,9 +620,11 @@
       "robert-clements-1865",
       "hugh-mcqueen-1865",
       "alex-mcleod-1865",
-      "james-henderson-1865-2"
+      "james-henderson-1865-2",
+      "george-mcmillan-1865",
+      "alex-mathieson-1865"
     ],
-    "notes": "Leith Athletic, elected to the League for 1891-92 (4th). Leith line-ups on the London Hearts pages (24 Oct 1891, 30 Apr 1892); surname-only entry (Scott) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110241.html, https://londonhearts.com/scores/games/189204301.html."
+    "notes": "Leith Athletic, elected to the League for 1891-92 (4th). Leith line-ups on the London Hearts pages (24 Oct 1891, 30 Apr 1892); surname-only entry (Scott) skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189110241.html, https://londonhearts.com/scores/games/189204301.html. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189205281.html"
   },
   {
     "club": "linfield",
@@ -889,5 +896,28 @@
       "george-bowman-1872"
     ],
     "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "james-baillie-1865",
+      "james-philip-1865",
+      "george-hogg-1865-2",
+      "james-mcnab-1865",
+      "william-wardrop-1865",
+      "james-guthrie-1865",
+      "john-clark-1865",
+      "frank-w-scott-1865",
+      "william-mackay-1865",
+      "robert-marr-1865",
+      "mal-sutherland-1865",
+      "robert-foyer-1865",
+      "william-urquhart-baird-1865",
+      "george-mcdonald-1865",
+      "alexander-jack-christie-1865",
+      "harry-marshall-1865-2",
+      "george-anderson-1865-3"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189205161.html"
   }
 ]
