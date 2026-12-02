@@ -74,6 +74,8 @@ public final class MatchEventDetector {
     private final AthleteComponent[] athleteOf;
     /** MD-02h: the stat events. */
     private final StatsDetector stats;
+    /** The ball's possession once it exists ({@link #possession()}). */
+    private PossessionComponent possession;
 
     /** E-23: notes the toss at tick 0 (call once, before the first tick). */
     public void logToss(com.rndmodgames.futtoboru.match.ecs.pitch.Team winner,
@@ -139,7 +141,7 @@ public final class MatchEventDetector {
     /** Reads the tick just run ({@code world.tickCount() - 1}). */
     public void afterTick() {
         long now = world.tickCount() - 1;
-        PossessionComponent poss = ballEntity.getComponent(PossessionComponent.class);
+        PossessionComponent poss = possession();
         stats.ballControl(poss != null ? poss.lastTouchTeam : -1);
         if (actions != null) {
             for (int k = 0, n = actions.recordCount(); k < n; k++) {
@@ -169,6 +171,14 @@ public final class MatchEventDetector {
             heavyLogged = true;
             log.add(now, MatchEventType.HEAVY_BALL, -1, -1, -1, ball.x, ball.y, (int) Math.round(ball.massKg * 1000));
         }
+    }
+
+    /** The ball's possession, looked up once it exists (E-19c: no class-keyed lookup per tick). */
+    private PossessionComponent possession() {
+        if (possession == null) {
+            possession = ballEntity.getComponent(PossessionComponent.class);
+        }
+        return possession;
     }
 
     // ---- ball actions -----------------------------------------------------------------------------------------------
@@ -293,7 +303,7 @@ public final class MatchEventDetector {
     }
 
     private void goal(LawRecord r, long now, boolean disputed) {
-        PossessionComponent poss = ballEntity.getComponent(PossessionComponent.class);
+        PossessionComponent poss = possession();
         int index = poss != null ? poss.lastTouchIndex : -1;
         int team = team(index);
         boolean own = team >= 0 && team != r.scoringTeam;

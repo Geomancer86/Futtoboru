@@ -267,6 +267,22 @@ the event list by minute; the report writer turns events into period prose.
 
 - **Budget (proposal):** ≤ 1 s CPU per match headless on a mid laptop core; a 1888-89 matchday (6 league games) ≤
   2 s wall on 4 cores; later seasons with two divisions and the cup ≤ 4 s. The Continue button shows progress.
+- **Measured (E-19c, 2026-12-02, `EcsPerfBenchTest`, WORKSTATION under other lanes' load; mean of two runs each, stub
+  sides, 162 000 ticks a match).** Since E-19b the new per-tick work (StatsDetector, body blocks, clearX/throwMate,
+  crowd) costs +0.4 µs/tick (+2 %, paired run: Action +0.10, after-tick readers +0.06). E-19c made the facing angle
+  lazy (`BodyComponent.turn`/`facing()`: one `StrictMath.atan2` per read, not per player per tick), cached the ball's
+  possession in the detector and hoisted the block loop; goldens and state hash unchanged, still `ecs-0.14`.
+
+  | µs/tick (match) | Perception | Decision | Locomotion | Contact | Action | rest | **total** | CPU/match | 6-game day, 4 threads |
+  |---|---|---|---|---|---|---|---|---|---|
+  | develop before | 4.4 | 5.5 | 4.2 | 2.6 | 0.65 | 0.9 | **18.1** | 2.8 s | 6.7 s |
+  | after E-19c | 3.5 | 4.8 | 2.9 | 2.2 | 0.53 | 0.8 | **15.1** | 2.5 s | 5.6 s |
+  | budget | | | | | | | ≈ 6 | ≤ 1 s | ≤ 2 s |
+
+  **Still over budget by about 2.5x (CPU per match) and 2.8x (match day).** Zero-bit cuts are nearly spent: allocation is
+  ~3 bytes/tick, and Perception + Decision are 55 % of the tick (4 uniforms per perceived pair at 10 Hz, an intercept
+  solve per team-mate). The next lever is the *tick profile per competition* below (15 Hz halves every system: ~1.3 s
+  a match, ~2.8 s a day), then perception/decision rates by distance; both move bits (version bump, CAL-01 again).
 - **Where we are:** the spike's 4.1 µs/tick (ball + 22 seekers) is 0.65 s per match at 30 Hz before AI. Perception
   and decisions at 10 Hz staggered should add 2-4x → **~1.5-2.5 s per match single core**: over budget, so E-19
   plans: hot loops over plain double arrays snapshotted once per tick (no mapper lookups per pair), spatial grid

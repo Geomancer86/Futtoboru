@@ -85,14 +85,14 @@ class LocomotionSystemTest {
         BodyComponent b = Bodies.body(e);
         AthleteComponent a = Bodies.athlete(e);
         Bodies.cmd(e).set(0, 20);
-        double heading = b.facing;
+        double heading = b.facing();
         for (int t = 1; t < 600; t++) {
             double v = b.speed();
             w.tick();
-            double step = Math.abs(LocomotionSystem.wrap(b.facing - heading));
+            double step = Math.abs(LocomotionSystem.wrap(b.facing() - heading));
             assertTrue(step <= a.turnRate(v) * w.tickSeconds() + EPS, "turn step " + step + " at " + v);
             maxTurnStep[0] = Math.max(maxTurnStep[0], step);
-            heading = b.facing;
+            heading = b.facing();
             if (Math.abs(LocomotionSystem.wrap(heading - StrictMath.PI / 2)) < StrictMath.toRadians(5)
                     && b.speed() > 0.5) {
                 return t;

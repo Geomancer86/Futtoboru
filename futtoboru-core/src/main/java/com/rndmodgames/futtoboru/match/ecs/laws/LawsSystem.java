@@ -723,9 +723,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             b.prevY = -b.prevY;
             b.vx = 0;
             b.vy = 0;
-            b.fx = -b.fx;
-            b.fy = -b.fy;
-            b.facing = b.facing >= 0 ? b.facing - StrictMath.PI : b.facing + StrictMath.PI;
+            b.turnAbout();
             athlete[i].halfTime(pp.body);
             move[i].stop();
             if (command[i] != null) {

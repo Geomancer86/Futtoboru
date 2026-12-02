@@ -581,26 +581,33 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         double dt = world.tickSeconds();
         double rb = pp.ballRadiusM;
         double min2 = a.blockMinSpeedMps * a.blockMinSpeedMps;
+        // E-19c: what does not change across the bodies, read once; the cheap geometric tests before the lookups
+        double bx = ball.x;
+        double by = ball.y;
+        double bvx = ball.vx;
+        double bvy = ball.vy;
+        double leg = ball.z <= a.footMaxZ ? a.blockLegM : 0;
+        int lastTeam = poss.lastTouchTeam;
         int best = -1;
         double bestT = Double.MAX_VALUE;
         for (int i = 0; i < cached; i++) {
             BodyComponent b = body[i];
-            if (b.team.ordinal() == poss.lastTouchTeam || b.isDown() || injury[i] != null && injury[i].isOff()) {
-                continue;
-            }
-            double rx = ball.x - b.x;
-            double ry = ball.y - b.y;
-            double rvx = ball.vx - b.vx;
-            double rvy = ball.vy - b.vy;
+            double rx = bx - b.x;
+            double ry = by - b.y;
+            double rvx = bvx - b.vx;
+            double rvy = bvy - b.vy;
             double v2 = rvx * rvx + rvy * rvy;
             double dot = rx * rvx + ry * rvy;
             if (v2 < min2 || dot >= 0) {
                 continue; // too slow to matter, or going away from him
             }
+            if (b.team.ordinal() == lastTeam || b.isDown() || injury[i] != null && injury[i].isOff()) {
+                continue;
+            }
             if (command[i].armed() && (rx + rvx * dt) * rvx + (ry + rvy * dt) * rvy < 0) {
                 continue; // he waits to play it and it is still coming at the next tick: his action meets it
             }
-            double reach = b.radius + rb + (ball.z <= a.footMaxZ ? a.blockLegM : 0);
+            double reach = b.radius + rb + leg;
             double c = rx * rx + ry * ry - reach * reach;
             if (c < 0) {
                 continue; // already inside his circle (at his feet): his to play, not a block
