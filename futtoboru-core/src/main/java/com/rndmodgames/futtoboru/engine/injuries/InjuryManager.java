@@ -59,7 +59,7 @@ public final class InjuryManager {
         List<String> lines = new ArrayList<>();
         for (MatchInjury i : injuries) {
             Player p = playerOf(club, i.getPersonId());
-            InjuryKind kind = i.getKindEnum();
+            InjuryKind kind = i.lastingKind(); // MATCH-03: a man whose injury got worse is out as carried off
             if (p == null || kind == null) {
                 continue;
             }

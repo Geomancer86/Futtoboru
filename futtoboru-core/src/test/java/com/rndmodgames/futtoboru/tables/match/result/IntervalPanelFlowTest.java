@@ -31,24 +31,31 @@ import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.HurtCall;
+import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.IntervalWord;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.contracts.FollowAdviceTests;
+import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.team.TeamSelector;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MATCH-02, headless (a no-op GL and batch): the secretary's match followed minute by minute stops at the change of
  * ends with the interval panel (score, captain and trainer, standing order, four words); a word resumes the ticker,
- * plays the second half on it and records the match; a skip leaves it to the standing order.
+ * plays the second half on it and records the match; a skip leaves it to the standing order. MATCH-03: a man hurt in
+ * the first half is asked about (keep on, wing, play short; the trainer's advice chosen) and the call acts.
  */
 class IntervalPanelFlowTest extends BaseTest {
 
@@ -173,9 +180,23 @@ class IntervalPanelFlowTest extends BaseTest {
 
     /** the secretary plays his match minute by minute: it stops at the interval; the screen tells it */
     private MatchResultScreenTable playToInterval(Stage stage) {
+        return playToInterval(stage, null);
+    }
+
+    /**
+     * MATCH-03: as {@link #playToInterval(Stage)}, with the home side's men hurt in the match set to {@code hurt}
+     * (null: as rolled) and nobody hurt on the away side, before the match is played
+     */
+    private MatchResultScreenTable playToInterval(Stage stage, List<MatchInjury> hurt) {
         FuttoboruGameEngine engine = world.engine;
         FuttoboruGameEngine.PlayerMatch pm = engine.startMatchResult();
         assertNotNull(pm, "the match of the day");
+        if (hurt != null) {
+            // the fixture reads the match's own lists: the engine plays with these men hurt
+            match.getHomeInjuries().clear();
+            match.getHomeInjuries().addAll(hurt);
+            match.getAwayInjuries().clear();
+        }
         assertTrue(engine.playToInterval(pm), "the instant result stops at the change of ends");
         assertSame(match, engine.matchAtInterval());
         assertFalse(home.getPlayedMatches().contains(match), "not recorded before the word");
@@ -259,6 +280,93 @@ class IntervalPanelFlowTest extends BaseTest {
             IntervalWord expected = StandingOrder.LEVEL_ATTACK.resolve(homeHalf, awayHalf);
             assertEquals(expected != null ? expected.name() : null, match.getHomeIntervalWord());
             assertFalse(screen.tickerRunning());
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /** the man the club's sheet has in place {@code slot} (the sheet frozen at kick-off is a copy of it) */
+    private Player onSheet(int slot) {
+        Long id = home.getTeamSheet().getPlayerId(slot);
+        return home.getPlayers().stream().filter(p -> p.getId().equals(id)).findFirst().orElseThrow();
+    }
+
+    /** MATCH-03: the home back in place 2 hurt in minute 20 as a passenger, condition 70 (the trainer: the wing) */
+    private MatchResultScreenTable playToIntervalWithHurtBack(Stage stage) {
+        Player back = onSheet(2);
+        back.setCondition(70.0);
+        return playToInterval(stage,
+                new ArrayList<>(List.of(new MatchInjury(back.getPerson().getId(), InjuryKind.PASSENGER, 20, null, 10))));
+    }
+
+    @Test
+    void aManHurtInTheFirstHalfIsAskedAboutAndTheCallActs() {
+        Stage stage = stage();
+        try {
+            Player back = onSheet(2);
+            MatchResultScreenTable screen = playToIntervalWithHurtBack(stage);
+            screen.advanceTicker(MinuteTicker.SECONDS);
+            settle(stage);
+            assertTrue(screen.atInterval());
+            Actor panel = screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME);
+            String shown = text(panel);
+            String name = MatchVoices.surname(back);
+            assertTrue(shown.contains(name), "the hurt man is named: " + shown);
+            assertFalse(shown.contains("hurt_") || shown.contains("interval_"), "no raw key: " + shown);
+            for (HurtCall c : HurtCall.values()) {
+                assertNotNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + c.name()), c.name());
+            }
+            assertEquals(HurtCall.WING, screen.hurtCall(), "the trainer's advice is chosen (condition 70)");
+            assertTrue(shown.contains(LanguageModLoader.format("hurt_advice_wing", name)),
+                    "the trainer gives his advice in words: " + shown);
+            long homeFirst = firstHalfGoals(match.getHomeGoalMinutes());
+
+            // the secretary overrules: play short, then the word
+            VisTextButton shortSide = screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + "SHORT");
+            shortSide.setChecked(true);
+            settle(stage);
+            assertEquals(HurtCall.SHORT, screen.hurtCall());
+            assertTrue(screen.atInterval(), "a call alone does not end the interval");
+            VisTextButton silent = screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT");
+            silent.setChecked(true);
+            settle(stage);
+            assertNull(world.engine.matchAtInterval(), "the interval is over");
+            assertTrue(home.getPlayedMatches().contains(match), "recorded with the call");
+            MatchInjury after = match.getHomeInjuries().get(0);
+            assertEquals("SHORT", after.getCall(), "the call is on the match's record");
+            assertNull(after.getWorsenedMinute(), "off: no further risk");
+            assertEquals(homeFirst, firstHalfGoals(match.getHomeGoalMinutes()), "the first half stands");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void aSkipFollowsTheTrainer() {
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = playToIntervalWithHurtBack(stage);
+            screen.advanceTicker(MinuteTicker.SECONDS);
+            settle(stage);
+            assertTrue(screen.atInterval());
+            screen.skipTicker();
+            assertTrue(home.getPlayedMatches().contains(match));
+            assertEquals("WING", match.getHomeInjuries().get(0).getCall(), "the trainer's call stands");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void nobodyHurtAsksNothing() {
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = playToInterval(stage, new ArrayList<>());
+            screen.advanceTicker(MinuteTicker.SECONDS);
+            settle(stage);
+            assertTrue(screen.atInterval());
+            assertNull(screen.findActor(MatchResultScreenTable.HURT_CALL_NAME + "KEEP"), "nobody hurt: no question");
+            assertNull(screen.hurtCall());
         } finally {
             stage.dispose();
         }

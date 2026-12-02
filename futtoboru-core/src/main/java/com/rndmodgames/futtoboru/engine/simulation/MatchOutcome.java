@@ -2,6 +2,8 @@ package com.rndmodgames.futtoboru.engine.simulation;
 
 import java.util.List;
 
+import com.rndmodgames.futtoboru.data.MatchInjury;
+
 /**
  * Result of {@link MatchEngine#play}: the score and the scorers in goal order (person ids of each side's players;
  * fewer ids than goals when a goal has no known scorer).
@@ -16,10 +18,23 @@ import java.util.List;
  *
  * MATCH-02: such an engine also gives what was decided at the change of ends ({@code interval}: each side's word;
  * null when it has nothing to say), stored on the match for the captain's full-time line.
+ *
+ * MATCH-03: and each side's injuries as the second half left them ({@code homeInjuries} / {@code awayInjuries}: the
+ * interval's choice on each hurt man and an injury that got worse), stored on the match in place of the kick-off
+ * record; null when nothing was decided about a hurt man (the match keeps its record).
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
-        String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval) {
+        String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries) {
+
+    /** MATCH-02: with the interval's words, the injuries as kicked off. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, null, null);
+    }
 
     /** MATCH-01: the score at the change of ends. */
     public record HalfScore(int homeGoals, int awayGoals) {

@@ -119,6 +119,13 @@ public class MatchResultScreenTable extends VisTable {
     /** Name of the interval panel, and prefix of its word buttons' names (the {@code IntervalWord} name follows). */
     public static final String INTERVAL_PANEL_NAME = "interval-panel";
     public static final String INTERVAL_WORD_NAME = "interval-word-";
+    /** MATCH-03: prefix of the hurt man's call buttons' names (the {@code HurtCall} name follows). */
+    public static final String HURT_CALL_NAME = "hurt-call-";
+
+    /** MATCH-03: the man hurt in the first half the panel asks about, null when none; and the call chosen for him */
+    private com.rndmodgames.futtoboru.data.MatchInjury hurtMan;
+    private com.rndmodgames.futtoboru.data.HurtCall hurtCall;
+    private VisTable hurtButtons;
 
     private VisTable intervalPanel;
     private boolean intervalShown;
@@ -143,9 +150,89 @@ public class MatchResultScreenTable extends VisTable {
         }
         Log.info(Log.UI_MATCH, "MatchResultScreenTable", "Word at the interval: " + word);
         tickerFlow.resume(ticker.elapsed());
-        engine.giveIntervalWord(word); // records the match; the menu may rebuild this screen (the resume is taken)
+        // MATCH-03: the call on the hurt man goes with the word (none asked: the trainer's advice)
+        java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
+                ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
+        engine.giveIntervalOrders(word, calls); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
+        }
+    }
+
+    /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
+    public com.rndmodgames.futtoboru.data.HurtCall hurtCall() {
+        return hurtCall;
+    }
+
+    /** MATCH-03: chooses what becomes of the hurt man; it acts when the word is given. */
+    public void chooseHurtCall(com.rndmodgames.futtoboru.data.HurtCall call) {
+        if (hurtMan == null || call == null) {
+            return;
+        }
+        hurtCall = call;
+        fillHurtButtons();
+    }
+
+    /**
+     * MATCH-03: the hurt man's question on the interval panel: who, when, the trainer's advice in words, and the three
+     * calls (the advised one chosen); nothing when none of the secretary's men was hurt in the first half.
+     */
+    private void fillHurtRow(Match match, float wrap) {
+        FuttoboruGameEngine engine = game.getGameEngine();
+        List<com.rndmodgames.futtoboru.data.MatchInjury> hurt = engine != null ? engine.intervalHurt() : List.of();
+        hurtMan = hurt.isEmpty() ? null : hurt.get(0);
+        hurtCall = null;
+        hurtButtons = null;
+        if (hurtMan == null) {
+            return;
+        }
+        Club mine = game.getSession().getGame().getClubById(
+                engine.intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        com.rndmodgames.futtoboru.data.Player man =
+                com.rndmodgames.futtoboru.engine.simulation.IntervalWords.playerOf(mine, hurtMan.getPersonId());
+        String name = man != null && MatchVoices.surname(man) != null ? MatchVoices.surname(man) : "?";
+        hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId());
+        VisLabel line = new VisLabel(LanguageModLoader.format("interval_hurt_line", name, hurtMan.getMinute()));
+        line.setWrap(true);
+        intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
+        VisLabel advice = new VisLabel(LanguageModLoader.format("interval_voice",
+                LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey),
+                LanguageModLoader.format(adviceKey(hurtCall), name)));
+        advice.setWrap(true);
+        intervalPanel.add(advice).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        hurtButtons = new VisTable(true);
+        fillHurtButtons();
+        intervalPanel.add(hurtButtons).center().padTop(UiTheme.space("xxs")).row();
+    }
+
+    /** MATCH-03: the trainer's line for his advice */
+    private static String adviceKey(com.rndmodgames.futtoboru.data.HurtCall call) {
+        return switch (call) {
+            case KEEP -> "hurt_advice_keep";
+            case WING -> "hurt_advice_wing";
+            case SHORT -> "hurt_advice_short";
+        };
+    }
+
+    /** MATCH-03: the three calls, the chosen one in the primary style */
+    private void fillHurtButtons() {
+        if (hurtButtons == null) {
+            return;
+        }
+        hurtButtons.clear();
+        for (com.rndmodgames.futtoboru.data.HurtCall call : com.rndmodgames.futtoboru.data.HurtCall.values()) {
+            VisTextButton b = call == hurtCall
+                    ? new VisTextButton(LanguageModLoader.getValue(call.labelKey()), UiTheme.style("button.primary"))
+                    : new VisTextButton(LanguageModLoader.getValue(call.labelKey()));
+            b.setName(HURT_CALL_NAME + call.name());
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, call.tipKey());
+            b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    chooseHurtCall(call);
+                }
+            });
+            hurtButtons.add(b).pad(UiTheme.space("xxs"));
         }
     }
 
@@ -199,6 +286,7 @@ public class MatchResultScreenTable extends VisTable {
         VisLabel orderLine = CompetitionUi.dim(orderText);
         orderLine.setWrap(true);
         intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
+        fillHurtRow(match, wrap);
         VisTable words = new VisTable(true);
         IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
         for (IntervalWord word : IntervalWord.values()) {
@@ -216,7 +304,8 @@ public class MatchResultScreenTable extends VisTable {
             words.add(b).pad(UiTheme.space("xxs"));
         }
         intervalPanel.add(words).center().padTop(UiTheme.space("xs")).row();
-        VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue("interval_note"));
+        VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue(
+                hurtMan != null ? "interval_hurt_note" : "interval_note"));
         note.setWrap(true);
         intervalPanel.add(note).width(wrap).left().row();
     }

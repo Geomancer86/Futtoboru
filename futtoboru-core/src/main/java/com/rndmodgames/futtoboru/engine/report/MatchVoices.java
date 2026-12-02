@@ -396,8 +396,13 @@ public final class MatchVoices {
             if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
                 continue;
             }
-            hurt.add(new Hurt(i.getMinute(), i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null,
-                    i.getKindEnum(), i.getReturnedMinute(), i.getDaysOut() != null ? i.getDaysOut() : 0));
+            String name = i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null;
+            hurt.add(new Hurt(i.getMinute(), name, i.getKindEnum(), i.getReturnedMinute(),
+                    i.getDaysOut() != null ? i.getDaysOut() : 0));
+            if (i.getWorsenedMinute() != null) {
+                // MATCH-03: kept on after the interval, his injury got worse and he was carried off
+                hurt.add(new Hurt(i.getWorsenedMinute(), name, InjuryKind.CARRIED_OFF, null, 0));
+            }
         }
         hurt.sort(Comparator.comparingInt(Hurt::minute));
         return hurt;
@@ -414,7 +419,7 @@ public final class MatchVoices {
     }
 
     /** a man's surname, his name when he has none, null without a person */
-    private static String surname(Player p) {
+    public static String surname(Player p) {
         if (p.getPerson() == null) {
             return null;
         }

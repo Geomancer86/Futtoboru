@@ -277,8 +277,17 @@ public class MatchSimulator {
      * only the second half follows the word. AI sides' words are theirs as ever.
      */
     public MatchOutcome computeWithWord(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said) {
+        return computeAtInterval(p, said, java.util.Map.of());
+    }
+
+    /**
+     * MATCH-03: as {@link #computeWithWord}, with the secretary's calls on his men hurt in the first half
+     * ({@code calls} by person id; a man not named gets the trainer's advice).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -369,6 +378,9 @@ public class MatchSimulator {
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // MATCH-03: the injuries as the second half left them (the interval's call, a worsening), else as kicked off
+        match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
+        match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);

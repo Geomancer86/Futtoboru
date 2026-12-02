@@ -1,19 +1,36 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.IntervalWord;
 
 /**
- * MATCH-01 / MATCH-02: what is decided at the change of ends and acts on the second half of the instant result: the
- * word each captain carries into it ({@link IntervalWord}, null: nothing said). MATCH-03 adds what becomes of the hurt
- * man. {@link #NONE} plays the second half on the half-time state alone, bit for bit as MATCH-01 did.
+ * MATCH-01 / MATCH-02 / MATCH-03: what is decided at the change of ends and acts on the second half of the instant
+ * result: the word each captain carries into it ({@link IntervalWord}, null: nothing said) and what becomes of each
+ * man hurt in the first half who can still stand ({@link HurtCall} by person id; a man not named plays on as before,
+ * with no risk drawn). {@link #NONE} plays the second half on the half-time state alone, bit for bit as MATCH-01 did.
  *
- * @param homeWord the home side's word at the interval, or null
- * @param awayWord the away side's word at the interval, or null
+ * @param homeWord  the home side's word at the interval, or null
+ * @param awayWord  the away side's word at the interval, or null
+ * @param homeCalls the home side's hurt men and what is done with each (never null)
+ * @param awayCalls the away side's
  */
-public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord) {
+public record IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord, Map<Long, HurtCall> homeCalls,
+        Map<Long, HurtCall> awayCalls) {
 
     /** Nothing decided at the interval. */
     public static final IntervalDecisions NONE = new IntervalDecisions(null, null);
+
+    public IntervalDecisions {
+        homeCalls = homeCalls == null ? Map.of() : Map.copyOf(homeCalls);
+        awayCalls = awayCalls == null ? Map.of() : Map.copyOf(awayCalls);
+    }
+
+    /** MATCH-02: the words alone, nobody's hurt man decided. */
+    public IntervalDecisions(IntervalWord homeWord, IntervalWord awayWord) {
+        this(homeWord, awayWord, Map.of(), Map.of());
+    }
 
     /** The factor on the home side's second-half goal expectation: its own word, then the away side's. */
     public double homeGoalFactor() {
