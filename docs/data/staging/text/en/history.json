@@ -6636,6 +6636,50 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Sol_de_Am%C3%A9rica_(Asunci%C3%B3n)"
       ]
+    },
+    "ogc-nice": {
+      "hook": "The Riviera club that won the league in 1951 and 1952 and the cup in 1952 and 1954.",
+      "history": [
+        "Nice was founded on 9 July 1904 in the Les Baumettes district as Gymnaste Club and became Olympique Gymnaste Club de Nice on 22 December 1924. It wears the red and black adopted after the 1919 merger with Gallia Football Athletic Club and has played at the Stade du Ray since 1927.",
+        "Under Numa Andoire it won the Division 1 title in 1950-51 and again in 1951-52, when it added the Coupe de France with a 5-3 win over Bordeaux, and it won the cup again in 1954 (2-1 against Marseille). Luis Carniglia and Victor Nurenberg scored in both finals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OGC_Nice",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952"
+      ]
+    },
+    "fc-nancy": {
+      "hook": "The Lorraine club that lost the 1953 Coupe de France final to Lille.",
+      "history": [
+        "The page traces the club to 1910 as Union sportive Frontiere; it became Association Sportive Lorraine in 1928 and AS Nancy Lorraine in 1967, and was FC Nancy in the 1950s. It plays at the Stade Marcel Picot, opened on 8 August 1926.",
+        "It won the second division in 1946 and reached the Coupe de France final on 31 May 1953, losing 2-1 to Lille with a goal from Bachir Belaid; Roger Piantoni, the 1951 top scorer of Division 1 with 28, was in the side."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Nancy",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953"
+      ]
+    },
+    "us-valenciennes-anzin": {
+      "hook": "The northern Second Division club that reached the 1951 Coupe de France final.",
+      "history": [
+        "The club was founded in 1913, took the name Union Sportive de Valenciennes Anzin after a merger completed in 1916, and turned professional in 1933. It played two seasons in Division 1 in the 1930s and spent about a decade in Division 2 after the war.",
+        "Under Charles Demeillez it reached the Coupe de France final on 6 May 1951 while in Division 2, and lost 3-0 to Strasbourg at Colombes. It was promoted to the top flight for 1956-57."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valenciennes_FC",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951"
+      ]
+    },
+    "evv-eindhoven": {
+      "hook": "The Eindhoven club that won the last amateur Dutch championship in 1954.",
+      "history": [
+        "EVV was founded on 16 November 1909 from a fusion of Sparta and Eindhovia and took the name EVV Eindhoven after merging with Gestel in 1921. It won the KNVB Cup in 1937 and gave the Netherlands its first international, Noud van Melis, in 1950.",
+        "In 1953-54, the last season on an amateur basis, it won its division and the championship round, beating DOS, PSV and DWS, for its first title. It turned professional in 1954 and played in the Eredivisie from 1956-57 until relegation in 1957."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Eindhoven",
+        "https://en.wikipedia.org/wiki/1953%E2%80%9354_Netherlands_Football_League_Championship"
+      ]
     }
   },
   "person": {
@@ -7152,6 +7196,12 @@
       "bio": "Born on 20 May 1886, Ali Sami Yen was a student of Galatasaray High School, first president of Galatasaray and its member No. 1 at the founding in 1905.",
       "sources": [
         "https://en.wikipedia.org/wiki/Ali_Sami_Yen"
+      ]
+    },
+    "raymond-kopa-1931": {
+      "bio": "Born Raymond Kopaszewski at Noeux-les-Mines on 13 October 1931 to a family of Polish origin, Kopa played for Angers (1949-51) and Stade de Reims (1951-56) before joining Real Madrid. He won 45 caps for France between 1952 and 1962, scored twice in the 6-1 win over Wales in 1953, and won the Ballon d Or in 1958. He died in Angers on 3 March 2017.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raymond_Kopa"
       ]
     }
   }

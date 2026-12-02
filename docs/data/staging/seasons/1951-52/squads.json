@@ -92,5 +92,39 @@
       "george-christie-1865"
     ],
     "notes": "R-158: the XI of the 1952 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1952_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "marcel-domingo-1924",
+      "mohamed-firoud-1921",
+      "guy-poitevin-1927",
+      "hector-cesar-gonzales-1865",
+      "antoine-bonifaci-1931",
+      "jean-belver-1921",
+      "victor-nurenberg-1930",
+      "luis-carniglia-1917",
+      "jean-courteaux-1926",
+      "georges-cesari-1928",
+      "abdelaziz-ben-tifour-1927"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1952 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "christian-villenave-1927",
+      "guy-meynieu-1922",
+      "manuel-garriga-1926",
+      "jean-swiatek-1921",
+      "rene-gallice-1919",
+      "jan-de-kubber-1865",
+      "rene-persillon-1919",
+      "andre-doye-1924",
+      "henri-baillot-1924",
+      "edouard-kargu-1925",
+      "lambertus-de-harder-1920"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1952 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952 ; see the final event for scorers, referee and coaches."
   }
 ]

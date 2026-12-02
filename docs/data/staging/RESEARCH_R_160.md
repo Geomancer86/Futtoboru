@@ -32,3 +32,20 @@ Every 1954 World Cup match, and (to be safe) the 1954 qualifiers (France v Luxem
 1. Grounds: Stade Yves-du-Manoir (Colombes), Stade du Ray, Heysel (1930), Estadio Nacional do Jamor with coordinates and capacities.
 2. Division 1 squads 1950-54 (Reims of Kopa/Batteux, Nice, Lille) and Coupe de France earlier rounds from the fr season pages.
 3. Per-match pages for France, Belgium and Portugal internationals 1950-54 to get XIs (match lists on the federation or per-match pages), and Dutch matches v other opponents 1950-54.
+
+## Fold (R-160, 2026-12-02)
+- `incoming/R-160/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 56 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 127 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950-51/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951-52/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1954/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

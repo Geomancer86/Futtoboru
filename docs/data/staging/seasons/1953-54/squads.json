@@ -96,5 +96,39 @@
       "jack-hather-1926"
     ],
     "notes": "R-158: the XI of the 1954 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1954_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "babkin-hairabedian-1865",
+      "mokhtar-ben-nacef-1927",
+      "guy-poitevin-1927",
+      "hector-cesar-gonzales-1865",
+      "antoine-cuissard-1924",
+      "abderrahman-mahjoub-1865",
+      "joseph-ujlaki-1929",
+      "emile-antonio-1928",
+      "luis-carniglia-1917",
+      "just-fontaine-1933",
+      "victor-nurenberg-1930"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1954 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1953-1954 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "pierre-angel-1924",
+      "maurice-gransart-1930",
+      "gunnar-johansson-1924",
+      "abdelsalem-ben-miloud-1865",
+      "barthelemy-mesas-1865",
+      "gabriel-rossi-1930",
+      "larbi-ben-barek-1865",
+      "roger-scotti-1925",
+      "jean-palluch-1923",
+      "gunnar-andersson-1928",
+      "francois-mercurio-1930"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1954 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1953-1954 ; see the final event for scorers, referee and coaches."
   }
 ]
