@@ -1,0 +1,93 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "lauren-1977",
+      "martin-keown-1966",
+      "oleh-luzhnyi-1968",
+      "ashley-cole-1980",
+      "robert-pires-1973",
+      "ray-parlour-1973",
+      "gilberto-silva-1976",
+      "freddie-ljungberg-1977",
+      "dennis-bergkamp-1969",
+      "thierry-henry-1977",
+      "sylvain-wiltord-1974",
+      "stuart-taylor-1980",
+      "kolo-toure-1981",
+      "giovanni-van-bronckhorst-1975",
+      "nwankwo-kanu-1976"
+    ],
+    "ground": "highbury",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_FA_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "antti-niemi-1972",
+      "chris-baird-1982",
+      "claus-lundekvam-1973",
+      "michael-svensson-1975",
+      "wayne-bridge-1980",
+      "paul-telfer-1971",
+      "matthew-oakley-1865",
+      "anders-svensson-1976",
+      "chris-marsden-1969",
+      "brett-ormerod-1976",
+      "james-beattie-1978",
+      "paul-jones-1967",
+      "jo-tessem-1972",
+      "fabrice-fernandes-1979",
+      "paul-williams-1971",
+      "danny-higginbotham-1978"
+    ],
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_FA_Cup_final. Players listed once even if in several finals. No ground set: the home ground is not staged."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "jerzy-dudek-1973",
+      "jamie-carragher-1978",
+      "stephane-henchoz-1974",
+      "sami-hyypia-1973",
+      "john-arne-riise-1980",
+      "el-hadji-diouf-1981",
+      "dietmar-hamann-1973",
+      "steven-gerrard-1980",
+      "danny-murphy-1977",
+      "michael-owen-1979",
+      "emile-heskey-1978",
+      "milan-baros-1981",
+      "vladimir-smicer-1973",
+      "igor-biscan-1978",
+      "pegguy-arphexad-1973",
+      "djimi-traore-1980"
+    ],
+    "ground": "anfield",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_Football_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "fabien-barthez-1971",
+      "gary-neville-1975",
+      "wes-brown-1979",
+      "rio-ferdinand-1978",
+      "mikael-silvestre-1977",
+      "david-beckham-1975",
+      "roy-keane-1971",
+      "juan-sebastian-veron-1975",
+      "ryan-giggs-1973",
+      "paul-scholes-1974",
+      "ruud-van-nistelrooy-1976",
+      "ole-gunnar-solskjaer-1973",
+      "roy-carroll-1977",
+      "phil-neville-1977",
+      "nicky-butt-1975",
+      "john-o-shea-1981"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2002-03 as printed on https://en.wikipedia.org/wiki/2003_Football_League_Cup_final. Players listed once even if in several finals."
+  }
+]

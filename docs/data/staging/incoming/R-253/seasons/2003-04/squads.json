@@ -1,0 +1,92 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "tim-howard-1979",
+      "gary-neville-1975",
+      "wes-brown-1979",
+      "mikael-silvestre-1977",
+      "john-o-shea-1981",
+      "cristiano-ronaldo-1865",
+      "darren-fletcher-1984",
+      "roy-keane-1971",
+      "ryan-giggs-1973",
+      "paul-scholes-1974",
+      "ruud-van-nistelrooy-1976",
+      "roy-carroll-1977",
+      "nicky-butt-1975",
+      "ole-gunnar-solskjaer-1973",
+      "phil-neville-1977",
+      "eric-djemba-djemba-1865"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_FA_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "andy-marshall-1975",
+      "marvin-elliott-1984",
+      "matt-lawrence-1865",
+      "darren-ward-1978",
+      "robbie-ryan-1977",
+      "paul-ifill-1979",
+      "dennis-wise-1966",
+      "david-livermore-1980",
+      "peter-sweeney-1984",
+      "tim-cahill-1979",
+      "neil-harris-1977",
+      "barry-cogan-1984",
+      "mark-mccammon-1978",
+      "curtis-weston-1987",
+      "willy-gueret-1973",
+      "alan-dunne-1982"
+    ],
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_FA_Cup_final. Players listed once even if in several finals. No ground set: the home ground is not staged."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "jussi-jaaskelainen-1975",
+      "nicky-hunt-1983",
+      "bruno-ngotty-1971",
+      "emerson-thome-1972",
+      "simon-charlton-1971",
+      "per-frandsen-1970",
+      "ivan-campo-1865",
+      "jay-jay-okocha-1973",
+      "kevin-nolan-1982",
+      "youri-djorkaeff-1968",
+      "kevin-davies-1977",
+      "henrik-pedersen-1975",
+      "javi-moreno-1974",
+      "stelios-giannakopoulos-1974",
+      "kevin-poole-1963",
+      "anthony-barness-1973"
+    ],
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Football_League_Cup_final. Players listed once even if in several finals. No ground set: the home ground is not staged."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "mark-schwarzer-1972",
+      "danny-mills-1977",
+      "ugo-ehiogu-1972",
+      "gareth-southgate-1970",
+      "franck-queudrue-1978",
+      "gaizka-mendieta-1974",
+      "george-boateng-1975",
+      "doriva-1972",
+      "boudewijn-zenden-1976",
+      "juninho-paulista-1973",
+      "joseph-desire-job-1977",
+      "michael-ricketts-1978",
+      "brad-jones-1982",
+      "chris-riggott-1980",
+      "stewart-downing-1984",
+      "massimo-maccarone-1979"
+    ],
+    "ground": "riverside-stadium",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Football_League_Cup_final. Players listed once even if in several finals."
+  }
+]
