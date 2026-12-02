@@ -286,3 +286,4 @@
 - 2026-12-01 · MERGE · R-49 @ b2f20610, folded (276 corrections, 9 merges) · validate_staging 0 errors. CLAIM R-52 `ws/R-R-52` Uruguay 4.
 - 2026-12-01 · MERGE · R-51 @ 1a45f547, folded (18 corrections) · Argentine grounds + 1912-14 tables; online Argentine births exhausted; validate_staging 0 errors. CLAIM R-53 `ws/R-R-53`.
 - 2026-12-01 · MERGE · R-50 @ 43639137, folded (15 corrections) · Hearts 1898-1901; validate_staging 0 errors. CLAIM R-54 `ws/R-R-54` season 1893-94.
+- 2026-12-01 · MERGE · R-52 @ f0f21de5, folded · Uruguay 4; R-48's Spanish histories replaced with the corrected texts; validate_staging 0 errors. CLAIM R-55 `ws/R-R-55` season 1894-95.

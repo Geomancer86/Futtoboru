@@ -8080,5 +8080,690 @@
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
     ],
     "notes": "Liverpool won the 1900-01 First Division with 45 points (19 won, 7 drawn, 8 lost), two ahead of Sunderland (43), their first English title; eighteen clubs. Month only: the date is not on the page."
+  },
+  {
+    "id": "press-1903-segunda-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-12-31",
+    "effective": "1903-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-segunda-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1903: champion River Plate. first Segunda, River Plate (first title). List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1905-segunda-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-12-31",
+    "effective": "1905-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-segunda-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1905: champion River Plate. second River Plate title (no tournament in 1904, civil war). List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1906-segunda-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-31",
+    "effective": "1906-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-segunda-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1906: champion River Plate. third title; River Plate was then allowed into Primera for 1907. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1907-segunda-bristol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-31",
+    "effective": "1907-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-segunda-bristol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1907: champion Bristol. Bristol first title; promoted with Dublin, French and Albion for 1908 per the 1907 season page. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1908-segunda-central",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-12-31",
+    "effective": "1908-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-segunda-central",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1908: champion Central. Central first title (beat Nacional second team 3-1 per es Wikipedia on Central); en Wikipedia on Colon also lists a 1908 Segunda title, unresolved. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1909-segunda-curcc-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-31",
+    "effective": "1909-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-segunda-curcc-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1909: champion CURCC B. reserve team of CURCC; the senior side played Primera. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1910-segunda-nacional-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-segunda-nacional-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1910: champion Nacional B. reserve team of Nacional; the senior side played Primera. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1911-segunda-universal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-segunda-universal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1911: champion Universal. Universal first title; Primera from 1912. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1912-segunda-reformers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-segunda-reformers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1912: champion Reformers. Reformers first title (promoted for 1913). List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1913-segunda-independencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-31",
+    "effective": "1913-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-segunda-independencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1913: champion Independencia. Independencia first title. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1914-segunda-defensor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-31",
+    "effective": "1914-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-segunda-defensor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)"
+    ],
+    "notes": "Uruguayan Segunda Division 1914: champion Defensor. Defensor (listed as Defensor Sporting) first title; the Segunda was replaced by the Divisional Intermedia in 1915. List only (no finals, runners-up or dates found; English Wikipedia says records are sparse). Date is a 31 Dec placeholder."
+  },
+  {
+    "id": "press-1905-copa-cousenier-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-09-10",
+    "effective": "1905-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-copa-cousenier-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1905: Nacional (Uruguay) 3-2 Alumni (Argentina), Parque Central, Montevideo, 10 Sep 1905 (RSSSF); Nacional's first Cousenier. Wikipedia scorers: Rincon 2, de Castro. The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1906-copa-cousenier-alumni",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-10-14",
+    "effective": "1906-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-copa-cousenier-alumni",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1906: Alumni (Argentina) 2-2 Nacional (Uruguay) on 16 Sep 1906, replay Alumni 3-1 Nacional on 14 Oct 1906 (RSSSF), Parque Central. Alumni champion. The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1907-copa-cousenier-belgrano-athletic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-10-20",
+    "effective": "1907-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-copa-cousenier-belgrano-athletic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1907: Belgrano Athletic (Argentina) 2-1 CURCC (Uruguay) after extra time, 20 Oct 1907 (RSSSF), Parque Central. The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1908-copa-cousenier-wanderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-10-11",
+    "effective": "1908-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-copa-cousenier-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1908: Montevideo Wanderers (Uruguay) 2-0 Quilmes (Argentina), 11 Oct 1908 (RSSSF), Parque Central. The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1909-copa-cousenier-curcc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-10-17",
+    "effective": "1909-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-copa-cousenier-curcc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1909: CURCC (Uruguay) 4-2 San Isidro (Argentina), 17 Oct 1909 (RSSSF), Parque Central. The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1911-copa-cousenier-curcc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-copa-cousenier-curcc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1911: CURCC (Uruguay) 2-0 Newell's Old Boys (Argentina), Parque Central (English Wikipedia; no date found, 31 Dec placeholder). The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1912-copa-cousenier-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-copa-cousenier-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1912: River Plate of Montevideo 2-1 Racing (Argentina), Parque Central (English Wikipedia; no date found, 31 Dec placeholder). The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1913-copa-cousenier-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-31",
+    "effective": "1913-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-copa-cousenier-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_Cousenier",
+      "https://rsssf.org/sacups/arguruhonor.html"
+    ],
+    "notes": "Copa de Honor Cousenier 1913: Racing (Argentina) beat Nacional (Uruguay), 1-1 then 3-2 in the replay by the table's order (which side scored which is not labelled), Parque Central (English Wikipedia; no date found, 31 Dec placeholder). The 1910 edition was not held (the Argentine cup was abandoned after the quarter-finals, so Wanderers did not play) and 1914 was a Uruguay-only match, see the Copa de Honor 1914 event. Sources spell it Cousenier and Cusenier."
+  },
+  {
+    "id": "press-1905-copa-honor-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-09-03",
+    "effective": "1905-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-copa-honor-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1905: final Nacional 5-3 Montevideo Wanderers, 3 Sep 1905 (RSSSF)."
+  },
+  {
+    "id": "press-1906-copa-honor-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-09-09",
+    "effective": "1906-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-copa-honor-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1906: final Nacional 0-0 CURCC on 15 Jul 1906, replay Nacional 1-0 CURCC on 9 Sep 1906 (RSSSF)."
+  },
+  {
+    "id": "press-1907-copa-honor-curcc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-31",
+    "effective": "1907-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-copa-honor-curcc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1907: CURCC champion (English Wikipedia list; runner-up, score and date not found)."
+  },
+  {
+    "id": "press-1908-copa-honor-wanderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-12-31",
+    "effective": "1908-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-copa-honor-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1908: Montevideo Wanderers champion, Nacional runner-up (English Wikipedia list; score and date not found)."
+  },
+  {
+    "id": "press-1909-copa-honor-curcc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-31",
+    "effective": "1909-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-copa-honor-curcc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1909: CURCC champion (English Wikipedia list; runner-up, score and date not found)."
+  },
+  {
+    "id": "press-1910-copa-honor-wanderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-copa-honor-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1910: Montevideo Wanderers champion, Central runner-up (English Wikipedia list; score and date not found). Wanderers qualified for the Cousenier but it was not held."
+  },
+  {
+    "id": "press-1911-copa-honor-curcc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-31",
+    "effective": "1911-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-copa-honor-curcc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1911: CURCC champion (English Wikipedia list; runner-up, score and date not found)."
+  },
+  {
+    "id": "press-1912-copa-honor-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-31",
+    "effective": "1912-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-copa-honor-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1912: River Plate champion (English Wikipedia list; runner-up, score and date not found)."
+  },
+  {
+    "id": "press-1913-copa-honor-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-11-02",
+    "effective": "1913-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-copa-honor-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1913: final Nacional 1-0 Montevideo Wanderers, 2 Nov 1913, Gran Parque Central; goal by Lucio Gorga (Gorla) 85 (RSSSF)."
+  },
+  {
+    "id": "press-1914-copa-honor-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-06",
+    "effective": "1914-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-copa-honor-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Honor_(Uruguay)",
+      "https://rsssf.org/tablesu/uruhoncuphist.html"
+    ],
+    "notes": "Copa de Honor Uruguaya 1914: final Nacional 1-0 Peñarol, 6 Dec 1914 (RSSSF), played by Uruguayan clubs only; Wikipedia does not count it as a Cousenier edition. Peñarol is CURCC under its new name (see curcc notes)."
   }
 ]

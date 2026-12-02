@@ -3563,5 +3563,87 @@
       "https://es.wikipedia.org/wiki/Abd%C3%B3n_Porte"
     ],
     "notes": "Defunct Montevideo club (no article of its own on es or en Wikipedia). Promoted from the Segunda for 1910 (seventh of nine, 4-4-8, 17-23, 12 points), eighth and last of eight in 1911 (2-3-9, 12-33, 7 points) and relegated. Abdon Porte played for it in 1911 before joining Nacional (es Porte page: 'extinto club Libertad'). No founding date, ground or other players found."
+  },
+  {
+    "id": "colon-montevideo",
+    "name": "Colón",
+    "fullName": "Colón Fútbol Club",
+    "founded": 1907,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Col%C3%B3n_Football_Club",
+      "https://en.wikipedia.org/wiki/Col%C3%B3n_F.C.",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+    ],
+    "notes": "Founded 12 Mar 1907 in Brazo Oriental, Montevideo (es Wikipedia: several versions of the place; founders named include Guillermo Baysse, Francisco Zunino and Fausto Piñeyro). Green and red first, white added later. Primera 1909 (eighth of eleven in the staged table, 13 points), then 1928, 1929 and 1965 only. English Wikipedia lists a Segunda title in 1908, which the Segunda list (Central 1908) does not; unresolved. Ground Parque Doctor Carlos Suero dates from 1968, not the 1909 field."
+  },
+  {
+    "id": "oriental-montevideo",
+    "name": "Oriental",
+    "fullName": "Oriental Football Club",
+    "founded": 1908,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Oriental_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+    ],
+    "notes": "Founded 23 Oct 1908, main promoter Juan Peña, other founders Jorge Clulow, Francisco Simón and Germán Arímalo; blue, white and red from Artigas's flag. Admitted to Primera in 1909 by a qualifying test; last of eleven (1-2-17, 4 points) and relegated. Then the Federación Anglo-Uruguaya; in May 1910 more than forty members incl. Peña, Clulow and Simón joined Nacional. No ground found."
+  },
+  {
+    "id": "universal-montevideo",
+    "name": "Universal",
+    "fullName": "Universal Football Club",
+    "founded": 1907,
+    "country": "uruguay",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universal_Football_Club",
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+    ],
+    "notes": "Founded 25 May 1907 in Parque Capurro by students of the Instituto Universal; white and green; ground Parque Salvo. Segunda champion 1911 (Segunda list), Primera 1912-1927 (14 seasons): seventh of eight in 1912, level with Reformers on 10 points in 1913 (seventh by the staged table order), fourth in 1914. Best finish second in 1919. Later Copa León Peyrou 1919 and Copa de Honor 1920. Dissolution date not found."
+  },
+  {
+    "id": "independencia-montevideo",
+    "name": "Independencia",
+    "fullName": "Independencia Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Segunda_Divisi%C3%B3n_(1903%E2%80%931914)",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914",
+      "https://rsssf.org/tablesu/uru-ccomp1914.html"
+    ],
+    "notes": "Montevideo club (no article of its own found; the es title Independencia Football Club is a Brazilian-border club of 1924, a different one). Segunda champion 1913 per the Segunda list; last of eight in 1914 Primera (2 points); relegated from Primera in 1915 per a secondary summary. Founding year, colours and ground not found."
+  },
+  {
+    "id": "french-montevideo",
+    "name": "French",
+    "fullName": "French Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+      "https://rsssf.org/tablesu/uru-ccomp1910.html"
+    ],
+    "notes": "Promoted for 1908 with Bristol, Dublin and Albion. Primera 1908 (ninth of ten, 9 points), 1909 (tenth of eleven, 8 points) and 1910 (ninth of nine, 5 points; about 2-1-13, 15 goals for, 38 against), relegated after 1910. Lost 0-7 to CURCC in the 1910 Copa Competencia first round at Parque Central. No article, founding year, colours or ground found. Table-only record."
+  },
+  {
+    "id": "intrepido-montevideo",
+    "name": "Intrépido",
+    "fullName": "Intrépido Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908"
+    ],
+    "notes": "Primera 1906 (fifth of six, 4 points), 1907 (sixth of six, 2 points; 1-0-9 per RSSSF) and 1908 (tenth of ten, no points, 5 goals for and 42 against per RSSSF), relegated after 1908. No article, founding year, colours or ground found. Table-only record."
   }
 ]

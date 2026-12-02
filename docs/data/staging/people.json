@@ -27312,12 +27312,13 @@
     "id": "federico-crocker-1865",
     "firstName": "Federico",
     "lastName": "Crocker",
-    "born": "1865",
+    "born": "1889-07-08",
     "country": "uruguay",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://albicelestes.com/1908/argentina-uruguay-2",
-      "https://en.wikipedia.org/wiki/Uruguay_national_football_team_results_(1902%E2%80%931939)"
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team_results_(1902%E2%80%931939)",
+      "https://pl.wikipedia.org/wiki/Federico_Crocker"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Uruguay back v Argentina 4 Oct 1908. No Wikipedia birth found in es/en/pl (page missing or 'unknown')."
   },

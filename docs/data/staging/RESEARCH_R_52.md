@@ -30,3 +30,13 @@ RSSSF has no Uruguay early-international player list online, and 11v11/national-
 1. Uruguay 5: Nacional "Historia" and Penarol history pages for 1906-14 line-ups; Uruguay national team 1906-1914 matches with XIs (albicelestes, already used for Argentina side) to give the Uruguayan men dates.
 2. Copa Competencia 1905-1914 finals (rsssf.org/tablesu/uru-ccomp<year>.html pages exist).
 3. Liga Uruguaya 1906-14 top scorers and Montevideo census for the placeholders.
+
+## Fold (R-52, 2026-12-01)
+- `incoming/R-52/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/es_history_fixes.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
