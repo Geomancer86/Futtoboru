@@ -6,6 +6,7 @@ import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -27,7 +28,11 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -147,6 +152,7 @@ public class MatchResultScreenTable extends VisTable {
         tickerLines.setName("ticker-lines");
         tickerLinesShown = -1;
         card.add(tickerLines).growX().padTop(UiTheme.space("sm")).row();
+        card.add(tickerControls()).center().padTop(UiTheme.space("md")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
@@ -154,10 +160,74 @@ public class MatchResultScreenTable extends VisTable {
                 skipTicker();
             }
         });
-        card.add(skip).center().padTop(UiTheme.space("md")).row();
+        card.add(skip).center().padTop(UiTheme.space("sm")).row();
         this.row().padTop(UiTheme.space("md"));
         this.add(card).width(cardWidth()).row();
         refreshTicker();
+    }
+
+    /** MD-01i: the mode switch (key events / all voices) and the speed (slow / normal / fast), both remembered */
+    private VisTable tickerControls() {
+        VisTable controls = new VisTable(true);
+        controls.setName("ticker-controls");
+        ButtonGroup<VisTextButton> modes = new ButtonGroup<>();
+        for (GameOptions.TickerMode mode : GameOptions.TickerMode.values()) {
+            VisTextButton b = toggle(LanguageModLoader.getValue(mode.labelKey()), "ticker-mode-" + mode.name(),
+                    () -> setTickerMode(mode));
+            modes.add(b);
+            controls.add(b);
+        }
+        modes.getButtons().get(GameOptions.tickerMode().ordinal()).setChecked(true);
+        controls.add().width(UiTheme.space("md"));
+        ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
+        for (GameOptions.TickerSpeed speed : GameOptions.TickerSpeed.values()) {
+            VisTextButton b = toggle(LanguageModLoader.getValue(speed.labelKey()), "ticker-speed-" + speed.name(),
+                    () -> setTickerSpeed(speed));
+            speeds.add(b);
+            controls.add(b);
+        }
+        speeds.getButtons().get(GameOptions.tickerSpeed().ordinal()).setChecked(true);
+        return controls;
+    }
+
+    private static VisTextButton toggle(String text, String name, Runnable onCheck) {
+        VisTextButton b = new VisTextButton(text, UiTheme.style("button.toggle"));
+        b.setName(name);
+        b.setProgrammaticChangeEvents(false);
+        b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (b.isChecked()) {
+                    onCheck.run();
+                }
+            }
+        });
+        return b;
+    }
+
+    /** MD-01i: the ticker prints this mode from now on (the lines so far reprinted); saved for the next match */
+    void setTickerMode(GameOptions.TickerMode mode) {
+        if (game.preferences != null) {
+            game.preferences.updateTickerMode(mode);
+        } else {
+            GameOptions.setTickerMode(mode);
+        }
+        tickerLinesShown = -1;
+        refreshTicker();
+    }
+
+    /** MD-01i: the ticker runs at this speed from now on; saved for the next match */
+    void setTickerSpeed(GameOptions.TickerSpeed speed) {
+        if (game.preferences != null) {
+            game.preferences.updateTickerSpeed(speed);
+        } else {
+            GameOptions.setTickerSpeed(speed);
+        }
+    }
+
+    /** MD-01i: the lines of the chosen mode */
+    private List<MatchVoices.Line> tickerFeed() {
+        return TickerFeed.filter(tickerVoices, GameOptions.tickerMode());
     }
 
     /** MD-01f: the strip's clock line: the half and minute, "Half time" at the interval, "Full time" at the end */
@@ -187,7 +257,8 @@ public class MatchResultScreenTable extends VisTable {
         }
         int minute = ticker.minute();
         tickerBoard.set(ticker.homeScore(), ticker.awayScore(), clockLine(minute, ticker.length()));
-        int reached = linesBy(tickerVoices, minute);
+        List<MatchVoices.Line> feed = tickerFeed();
+        int reached = linesBy(feed, minute);
         if (reached == tickerLinesShown) {
             return;
         }
@@ -198,7 +269,7 @@ public class MatchResultScreenTable extends VisTable {
         float gap = UiTheme.space("xs");
         float textW = Math.max(minuteW, cardInner() - minuteW - chip - voiceW - 3 * gap);
         for (int i = Math.max(0, reached - TICKER_LINES); i < reached; i++) {
-            MatchVoices.Line line = tickerVoices.get(i);
+            MatchVoices.Line line = feed.get(i);
             VisTable row = new VisTable();
             row.setName(line.voice() == MatchVoices.Voice.INTERVAL ? "ticker-ends" : "voice-line");
             row.add(CompetitionUi.dim(LanguageModLoader.format("ticker_minute", line.minute()))).width(minuteW)
@@ -230,8 +301,9 @@ public class MatchResultScreenTable extends VisTable {
         if (ticker == null) {
             return List.of();
         }
-        int reached = linesBy(tickerVoices, ticker.minute());
-        return tickerVoices.subList(Math.max(0, reached - TICKER_LINES), reached);
+        List<MatchVoices.Line> feed = tickerFeed();
+        int reached = linesBy(feed, ticker.minute());
+        return feed.subList(Math.max(0, reached - TICKER_LINES), reached);
     }
 
     /** MD-01g: lets the running ticker's clock move on (tests) */
@@ -242,7 +314,7 @@ public class MatchResultScreenTable extends VisTable {
     @Override
     public void act(float delta) {
         super.act(delta);
-        if (tickerFlow.advance(delta)) {
+        if (tickerFlow.advance(TickerFeed.scaled(delta, GameOptions.tickerSpeed()))) {
             updateDynamicComponents(); // the final score is the report's header
         } else if (tickerFlow.running()) {
             refreshTicker();
@@ -297,6 +369,7 @@ public class MatchResultScreenTable extends VisTable {
         }
 
         MatchReport report = MatchReport.of(game.getSession().getGame(), match);
+        MatchVoices.Input voicesIn = MatchVoices.inputOf(game.getSession().getGame(), match, Futtoboru.randomOf(game));
 
         // CMP-01: right after Play match the score builds minute by minute first (stored goal minutes only)
         // PT1-11: the ticker no longer ends when the screen is re-parented (the content scroll pane wraps it right
@@ -369,6 +442,11 @@ public class MatchResultScreenTable extends VisTable {
             addFact(facts, LanguageModLoader.getValue("match_capacity"), GameFormat.integer(ground.getCapacity()));
         }
         // P2-14: who took the gate at a neutral ground (1888-89: the Football Association)
+        // MD-01i: the weather the match was played in (what the instant result knows: its weather stream)
+        String weather = weatherText(voicesIn);
+        if (weather != null) {
+            addFact(facts, LanguageModLoader.getValue("match_weather"), weather);
+        }
         if (NeutralVenues.isNeutral(match)) {
             NeutralVenues.Gate gate = NeutralVenues.gateOf(match, game.getSession().getGame());
             addFact(facts, LanguageModLoader.getValue("match_gate"), LanguageModLoader.getValue(gate == NeutralVenues.Gate.ASSOCIATION ? "match_gate_association"
@@ -380,7 +458,7 @@ public class MatchResultScreenTable extends VisTable {
         this.add(details).width(column).padTop(UiTheme.space("sm")).row();
 
         // MD-01h: the captain's and the trainer's last word at the whistle (the secretary's own matches)
-        VisTable whistle = whistleTable(match);
+        VisTable whistle = whistleTable(voicesIn);
         if (whistle != null) {
             this.add(CompetitionUi.heading(LanguageModLoader.getValue("voices_whistle_heading"))).width(column).padTop(UiTheme.space("md")).row();
             this.add(whistle).width(column).padTop(UiTheme.space("xs")).row();
@@ -401,11 +479,14 @@ public class MatchResultScreenTable extends VisTable {
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_ratings_heading"))).width(column).padTop(UiTheme.space("md")).row();
         this.add(ratingsTable(match)).padTop(UiTheme.space("xs")).row();
 
-        // F-12: the team stats (an instant match: goals only, a dash elsewhere)
+        // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
+        // hurt; an ECS match: its stored stats), and the rows it has none of named with "the reporter kept no count"
         this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_stats_heading"))).width(column).padTop(UiTheme.space("md")).row();
         int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-        this.add(new MatchStatsTable(MatchStats.of(match), homeClub.getName(), awayClub.getName(), year,
-            "text.primary", "text.secondary")).padTop(UiTheme.space("xs")).row();
+        MatchStatsTable stats = new MatchStatsTable(MatchStats.of(match), homeClub.getName(), awayClub.getName(), year,
+            "text.primary", "text.secondary");
+        stats.setName("result-full-time");
+        this.add(stats).padTop(UiTheme.space("xs")).row();
 
         // Report (G-03): the headline and the paragraph left-aligned at a readable width
         this.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("match_report_heading")), "match_report_heading")).width(column).padTop(UiTheme.space("md")).row();
@@ -438,9 +519,8 @@ public class MatchResultScreenTable extends VisTable {
         return out;
     }
 
-    private VisTable whistleTable(Match match) {
-        List<MatchVoices.Line> lines = whistleLines(MatchVoices.lines(MatchVoices.inputOf(game.getSession().getGame(),
-                match, Futtoboru.randomOf(game))));
+    private VisTable whistleTable(MatchVoices.Input voicesIn) {
+        List<MatchVoices.Line> lines = whistleLines(MatchVoices.lines(voicesIn));
         if (lines.isEmpty()) {
             return null;
         }
@@ -536,6 +616,17 @@ public class MatchResultScreenTable extends VisTable {
         String first = p.getPerson().getName() == null ? "" : p.getPerson().getName();
         String last = p.getPerson().getLastname() == null ? "" : p.getPerson().getLastname();
         return (first + " " + last).trim();
+    }
+
+    /** MD-01i: "Rain, ground soft" from the voices' input, null when the weather is unknown */
+    static String weatherText(MatchVoices.Input in) {
+        Surface[] surfaces = Surface.values();
+        if (in == null || in.surface() < 0 || in.surface() >= surfaces.length) {
+            return null;
+        }
+        MatchPreviewData.Forecast f = MatchPreviewData.forecast(new MatchWeather(surfaces[in.surface()], in.wetness()));
+        return LanguageModLoader.format("match_weather_value", LanguageModLoader.getValue(f.skyKey()),
+                LanguageModLoader.getValue(f.groundKey()));
     }
 
     /** a label/value line of the match facts */
