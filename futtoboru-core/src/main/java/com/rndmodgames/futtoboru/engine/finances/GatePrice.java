@@ -43,6 +43,38 @@ public final class GatePrice {
         return chosen != null ? chosen : economy.admissionPence(matchType);
     }
 
+    /** GATE-02: the price one step dearer than the club's own for {@code matchType} (the same at the top step). */
+    public static double occasionPence(Club club, ClubEconomy economy, Integer matchType) {
+        double now = pence(club, economy, matchType);
+        for (double s : economy.getAdmissionSteps()) {
+            if (s > now) {
+                return s;
+            }
+        }
+        return now;
+    }
+
+    /** GATE-02: a Cup tie or a holiday (Christmas, New Year, Good Friday, Easter Monday) charges a step dearer, for every club. */
+    public static boolean isOccasion(Match match) {
+        if (match == null) {
+            return false;
+        }
+        if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH) {
+            return true;
+        }
+        return match.getMatchDateTime() != null && Holidays.isHoliday(match.getMatchDateTime().toLocalDate());
+    }
+
+    /**
+     * GATE-02: the admission in pence charged at the gate of {@code match}: the club's price, a step dearer on an
+     * occasion. The crowd's answer ({@link #crowd(SaveGame, Club, Match, ClubEconomy)}) reads the club's own price:
+     * the big day's crowd carries the step (placeholder, D30).
+     */
+    public static double matchPence(Club club, ClubEconomy economy, Match match) {
+        return isOccasion(match) ? occasionPence(club, economy, match.getMatchType())
+                : pence(club, economy, match.getMatchType());
+    }
+
     /** The admission in pounds the club charges for {@code matchType} on {@code day}. */
     public static BigDecimal admission(SaveGame game, Club club, Integer matchType, LocalDate day) {
         ClubEconomy economy = ClubEconomies.of(game, club, day);

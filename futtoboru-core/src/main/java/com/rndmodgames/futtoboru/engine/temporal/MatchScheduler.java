@@ -41,7 +41,7 @@ public class MatchScheduler {
      */
     private BigDecimal ticketPrice(Club seller, Match match) {
         return com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
-                .pence(seller, economyOf(seller, match), match.getMatchType()));
+                .matchPence(seller, economyOf(seller, match), match));
     }
 
     private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {

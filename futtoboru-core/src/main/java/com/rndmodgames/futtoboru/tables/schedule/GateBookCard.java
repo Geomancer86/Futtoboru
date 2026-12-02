@@ -66,6 +66,12 @@ final class GateBookCard {
             line.add(text).growX().minWidth(UiTheme.space("none"));
             card.add(line).growX().padBottom(UiTheme.space("xs")).row();
         }
+        String[] dearer = new String[kinds.length];
+        for (int i = 0; i < kinds.length; i++) {
+            dearer[i] = LanguageModLoader.format("gate_price_pence", penceText(GatePrice.occasionPence(club, economy, kinds[i])));
+        }
+        card.add(small(LanguageModLoader.format("gate_price_occasion", dearer[0], dearer[1], dearer[2]), "text.muted"))
+                .growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
     }
 
     private static String penceText(double pence) {
