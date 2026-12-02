@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
+| VH-1 research: drink, temperance, the pledge, illness (Russian flu 1889-90, TB), patent medicines, gambling, 1888-92; sourced rates for DIS-03 and VH-2+ (docs/data only) | BOOK3PRO | `b3/VH-1` | 2026-12-02 |
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
 | WS lane: MD-01b hub step 1 the other side (expected eleven in words + stars, shape, form, men to fear, men out) | WORKSTATION | `ws/MD-01b` | 2026-12-02 |
 | WS lane: MD-01c hub step 3 orders to the captain (shape, style, captain; his answer line) | WORKSTATION | `ws/MD-01c` | 2026-12-02 |

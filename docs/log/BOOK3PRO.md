@@ -223,3 +223,5 @@
 - 2026-12-02 · CLAIM · H-DIS (research, docs/data only; not in WS staging PLAN).
 - 2026-12-02 · MERGE · H-DIS @ bf41e02d · docs/data/history/DISCIPLINE_1888-89.md: no ordering-off found in 1888-89 League/Cup; discipline by complaint → FA commission → suspension by letter (Hodgetts, Dick, Siddons ~1-2 months, sourced); rate, offence mix, hearing delay placeholder; no club fines/ground closures in the season. Docs only.
 - 2026-12-02 · CLAIM · DIS-02 as post-match complaint (no InstantMatchEngine change; WS owns match results).
+- 2026-12-02 · MERGE · FIX-LEDGER @ e0936319 · **develop green again**: DIS-01 fines moved clubBalance without a book record (the 0.75/1.25 gap) → Shortlists.receive books a ONE_OFF; Finances 'Other income (fines, fees)' row; FinancialSnapshots.weekly counts one-offs. Non-League break-even test: seed noise near the threshold (bisected: COM-01 13/23, GATE-02a back to 16; other seeds 17-20), no economy change. 53 tests incl. all 6 EconomySeasonTests green on the merged tree.
+- 2026-12-02 · CLAIM · VH-1 research (docs only); the four open questions of VICES_AND_HEALTH §8 put to the producer.
