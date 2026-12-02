@@ -4402,5 +4402,47 @@
    "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_squads"
   ],
   "notes": "R-220: 1990 FIFA World Cup squad of Netherlands (club Ajax (Netherlands); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
+ },
+ {
+  "id": "andy-townsend-1963",
+  "firstName": "Andy",
+  "lastName": "Townsend",
+  "born": "1963-07-23",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q527899",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_F",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_knockout_stage"
+  ],
+  "notes": "R-220: birth 1963-07-23 from Wikidata Q527899 (exact English label, association football player, query result for the name, within the 1949-1971 birth window); the man played for the Republic of Ireland in the staged 1990 FIFA World Cup matches. The Republic of Ireland squad table was not readable (the squads page is cut off at its heading), so no club is staged. Country = the national team."
+ },
+ {
+  "id": "john-sheridan-1964",
+  "firstName": "John",
+  "lastName": "Sheridan",
+  "born": "1964-10-01",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q552767",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_F",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_knockout_stage"
+  ],
+  "notes": "R-220: birth 1964-10-01 from Wikidata Q552767 (exact English label, association football player, query result for the name, within the 1949-1971 birth window); the man played for the Republic of Ireland in the staged 1990 FIFA World Cup matches. The Republic of Ireland squad table was not readable (the squads page is cut off at its heading), so no club is staged. Country = the national team."
+ },
+ {
+  "id": "alan-mcloughlin-1967",
+  "firstName": "Alan",
+  "lastName": "McLoughlin",
+  "born": "1967-04-20",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2720209",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_F",
+   "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_knockout_stage"
+  ],
+  "notes": "R-220: birth 1967-04-20 from Wikidata Q2720209 (exact English label, association football player, query result for the name, within the 1949-1971 birth window); the man played for the Republic of Ireland in the staged 1990 FIFA World Cup matches. The Republic of Ireland squad table was not readable (the squads page is cut off at its heading), so no club is staged. Country = the national team."
  }
 ]
