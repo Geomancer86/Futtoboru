@@ -253,9 +253,9 @@ public final class DisciplineCases {
             case FINE -> {
                 Spirits.fine(p);
                 BigDecimal fine = c.getFine() != null ? c.getFine() : BigDecimal.ZERO;
-                club.setClubBalance(club.getClubBalance().add(fine));
-                club.setSeasonIncome(club.getSeasonIncome().add(fine));
-                club.setMonthIncome(club.getMonthIncome().add(fine));
+                // FIX-RED5: booked once as a one-off income line (otherIncome), so the books explain the balance
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club,
+                        fine.multiply(BigDecimal.valueOf(240)).setScale(0, RoundingMode.HALF_UP).intValueExact(), today);
             }
             case LEAVE_OUT -> {
                 p.setSuspendedUntil(nextMatchDay(club, today));

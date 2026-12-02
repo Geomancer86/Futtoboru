@@ -85,6 +85,19 @@ class DisciplineCaseTests extends BaseTest {
         assertFalse(c.isOpen());
     }
 
+    /** FIX-RED5: the fine is a one-off income line in the books (otherIncome), so every balance change is explained. */
+    @Test
+    void aFineIsOneIncomeLineInTheBooks() {
+        DisciplineCase c = caseOf(holmes, false);
+        c.setFine(new BigDecimal("0.75"));
+        int lines = preston.getExpensesHistory().size();
+        DisciplineCases.answer(game, c, DisciplineCases.Answer.FINE, wednesday, messages());
+        assertEquals(lines + 1, preston.getExpensesHistory().size(), "one line booked");
+        com.rndmodgames.futtoboru.data.ClubExpenses line = preston.getExpensesHistory().get(lines);
+        assertEquals(0, new BigDecimal("0.75").compareTo(line.getOtherIncome()), "as other income");
+        assertEquals(0, BigDecimal.ZERO.compareTo(line.getTotalExpenses()), "no expense");
+    }
+
     @Test
     void leftOutIsUnavailableForOneMatchThenFree() {
         Match next = new Match();
