@@ -1,0 +1,38 @@
+[
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "heinz-stuy-1945",
+      "wim-suurbier-1945",
+      "barry-hulshoff-1946",
+      "horst-blankenburg-1947",
+      "ruud-krol-1949",
+      "johan-neeskens-1951",
+      "arie-haan-1948",
+      "gerrie-muhren-1946",
+      "sjaak-swart-1938",
+      "johan-cruyff-1947",
+      "piet-keizer-1943"
+    ],
+    "notes": "R-194: the XI of the 1972 European Cup final (Inter 0-2 Ajax, Rotterdam, 31 May 1972; manager Stefan Kovacs, captain Piet Keizer); no substitutes printed; event press-1972-0531-european-cup-final-inter-ajax."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "ivano-bordon-1951",
+      "mauro-bellugi-1950",
+      "giacinto-facchetti-1942",
+      "gabriele-oriali-1952",
+      "mario-giubertoni-1945",
+      "tarcisio-burgnich-1939",
+      "jair-da-costa-1940",
+      "gianfranco-bedin-internazionale-milano-1865",
+      "roberto-boninsegna-1943",
+      "sandro-mazzola-internazionale-milano-1865",
+      "mario-frustalupi-1942",
+      "mario-bertini-1944",
+      "sergio-pellizzaro-1945"
+    ],
+    "notes": "R-194: the XI of the 1972 European Cup final (manager Giovanni Invernizzi, captain Sandro Mazzola) plus the two substitutes (Bertini on 12', Pellizzaro on 56'); event press-1972-0531-european-cup-final-inter-ajax."
+  }
+]
