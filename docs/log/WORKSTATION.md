@@ -423,3 +423,4 @@
 - 2026-12-02 · MERGE · STARS-01 @ 9c421dd8 · words + stars on squad list (exact, word on hover), player detail attributes + marks, match preview (other side via `ClubJudges.quality`: fixes a leak of true ratings), result ratings, personal details (reputation/confidence); `PerceptionStars.exact/onScale/band`; figures only with Show figures; `docs/design/STARS.md`. Clean merge. CLAIM · ws/STARS-02 (leftovers; preview side strength is a leak too).
 - 2026-12-02 · MERGE · R-116 @ 633c65ee, folded (25 corrections) · England 1929-32; validate 0 errors. CLAIM R-117 Scotland 1930-35 + Ireland 1921-30. Queued R-119.
 - 2026-12-02 · MERGE · R-118 @ eab946e6, folded · South America 1931-35; validate 0 errors. CLAIM R-119 England 1932-35. Queued R-120.
+- 2026-12-02 · MERGE · R-115 @ 41e74aa1, folded · Germany 1926-33; validate 0 errors. CLAIM R-120 1934 World Cup + 1936 Olympics.

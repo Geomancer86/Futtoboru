@@ -112,5 +112,40 @@
       "william-mcstay-1865"
     ],
     "notes": "R-114: the XI only (not a full squad) of the 1928 Scottish Cup final; manager Willie Maley per the season page, which names no squad. Source: https://en.wikipedia.org/wiki/1928_Scottish_Cup_final"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "wilhelm-blunk-1902",
+      "albert-beier-1900",
+      "walter-risse-1893",
+      "hans-lang-1899",
+      "asbjorn-halvorsen-1898",
+      "otto-carlsson-1901",
+      "walter-kolzen-1899",
+      "heinrich-ziegenspeck-1897",
+      "otto-harder-1892",
+      "franz-horn-1904",
+      "hans-rave-1903"
+    ],
+    "notes": "R-115: XI of the 1928 final (1928-07-29; https://en.wikipedia.org/wiki/1928_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1927/28). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "alfred-gotze-1900",
+      "emil-domscheidt-1899",
+      "max-fischer-1889",
+      "otto-leuschner-1901",
+      "karl-tewes-1886",
+      "ernst-muller-1901",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "hans-grenzel-1903",
+      "willi-kirsei-1902",
+      "erich-gulle-1902"
+    ],
+    "notes": "R-115: XI of the 1928 final (1928-07-29; https://en.wikipedia.org/wiki/1928_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1927/28). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
   }
 ]

@@ -8581,5 +8581,30 @@
       "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube"
     ],
     "notes": "Founded 25 January 1930 by the merger of AA das Palmeiras with many players and some officials of Club Athletico Paulistano, which closed its football department in 1929; it played on the Chácara da Floresta inherited from AA das Palmeiras ('São Paulo da Floresta'). Campeão paulista 1931; runner-up of the 1933 and 1934 APEA championships. In May 1935 it merged with Clube de Regatas Tietê and ended its football department; former members re-founded the club on 16 December 1935."
+  },
+  {
+    "id": "fortuna-duesseldorf",
+    "name": "Fortuna Düsseldorf",
+    "fullName": "Düsseldorfer Turn- und Sportverein Fortuna 1895",
+    "founded": 1895,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fortuna_D%C3%BCsseldorf",
+      "https://en.wikipedia.org/wiki/Flinger_Broich"
+    ],
+    "notes": "Roots in the gymnastics club Turnverein Flingern (5 May 1895); Düsseldorfer Fußball-Club Fortuna 1911 formed mid-1912 from Düsseldorfer Fußballklub Spielverein (1908) and FK Alemania 1911; on 15 November 1919 TV Flingern joined to make Düsseldorfer Turn- und Sportverein Fortuna (English Wikipedia). Bezirksliga titles 1927 and 1929; first player capped 1928 (Ernst Albrecht); Western champion 1930-31; beat Schalke 04 3-0 in the 1933 final, the first national champion from the Rhine-Ruhr area. Ground: Flinger Broich from 1930 (flinger-broich-duesseldorf). The founded year is the gymnastics club's, not the football club's (the football sides date from 1908-12)."
+  },
+  {
+    "id": "tsv-1860-muenchen",
+    "name": "1860 München",
+    "fullName": "Turn- und Sportverein München von 1860",
+    "founded": 1860,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TSV_1860_Munich"
+    ],
+    "notes": "The gymnastics club traces to a meeting of 15 July 1848, was banned in 1849 and re-established on 17 May 1860; a football department was created on 6 March 1899; renamed TSV München 1860 in 1919 (English Wikipedia). German-championship semi-finalist 1927 and 1933 (lost 0-4 to Schalke), runner-up in 1931 (2-3 to Hertha BSC in Cologne, 14 June 1931); coach Max Breunig 1930-37. Plays at the Grünwalder Stadion (Sechzgerstadion, built 1911; Bayern shared it 1925-72)."
   }
 ]

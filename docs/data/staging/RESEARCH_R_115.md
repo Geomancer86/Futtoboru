@@ -36,3 +36,21 @@ The 1933 German final (11 June 1933) was the last championship of the regional-a
 1. Germany 1933-45 is out of scope; the staged men could instead get births for the 16 placeholders and club ids for Tennis Borussia, Dresdner SC, VfB Königsberg, Beuthener SuSV 09, Breslauer SC 08 with grounds.
 2. Germany internationals 1930-33 venues, attendances and referees from the DFB Datencenter or another source that fetches, and the XIs of the 1928 Olympic matches.
 3. Quarter- and semi-final XIs of 1927-33 and Schalke 04 / Hertha BSC / Bayern histories 1926-33 with Szepan and Kuzorra's Schalker Kreisel.
+
+## Fold (R-115, 2026-12-02)
+- `incoming/R-115/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 127 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
