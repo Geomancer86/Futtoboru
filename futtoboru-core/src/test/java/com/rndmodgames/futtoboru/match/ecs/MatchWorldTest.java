@@ -240,9 +240,10 @@ class MatchWorldTest {
      * Golden hash of {@code play} over a short match (two halves of 3 minutes, 10,800 ticks): the full loop with the
      * player AI (E-15) and the laws (E-16); see BallPhysicsTest for the rule. The 90-minute goldens and the wet-ball
      * masses are in {@link EcsPlayGoldenTest} (slow tier). Pinned by E-15 (ecs-0.5); re-pinned by E-16b (ecs-0.6);
-     * by E-20 (ecs-0.8): home advantage and a fifth of the injury rate; E-20c (ecs-0.9): shot range 28 to 27 m; E-18 (ecs-0.10): crowd sections; E-23 (ecs-0.11): seeded toss.
+     * by E-20 (ecs-0.8): home advantage and a fifth of the injury rate; E-20c (ecs-0.9): shot range 28 to 27 m; E-18 (ecs-0.10): crowd sections; E-23 (ecs-0.11): seeded toss;
+     * CAL-01b (ecs-0.12): rating offset, shot range, away noise (CAL-01b re-pinned only EcsPlayGoldenTest; FIX-RED this).
      */
-    static final long GOLDEN_SHORT_PLAY = 0xca962735db0f5118L; // E-23 value (FIX-03: E-23 pinned this one without running it)
+    static final long GOLDEN_SHORT_PLAY = 0x1bbfbec82dddb07dL; // CAL-01b value
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

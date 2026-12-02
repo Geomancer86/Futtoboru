@@ -311,6 +311,11 @@ public final class Signings {
             offer.setSigningOnPence(0);
         } else {
             offer.setExpensesPence(0);
+            // FIX-RED: an offer sent before the committee's first day (a new game's day one) went to a vote of nobody,
+            // an automatic 0-1; the committee is made here as its first day would make it (same seeded members)
+            if (root != null && game.getGameDate() != null) {
+                com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(game, club, root);
+            }
             Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(offer.getWeeklyPence()));
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",

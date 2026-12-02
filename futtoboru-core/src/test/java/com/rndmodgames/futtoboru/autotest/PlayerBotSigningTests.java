@@ -55,6 +55,10 @@ class PlayerBotSigningTests extends BaseTest {
         bot.sign(club);
         Offer o = Signings.openOffer(g, club.getId(), first.getId());
         assertNotNull(o, "the man listed longest gets the offer");
+        // FIX-RED: day one, before the committee's first day: the offer over the club's means went to an automatic
+        // 0-1 "vote" of no committee; now the club's seeded committee is made and votes
+        assertNotNull(club.getCommittee(), "the committee that voted on his wage");
+        org.junit.jupiter.api.Assertions.assertFalse(club.getCommittee().getMembers().isEmpty());
         assertEquals(1, bot.actions.offersMade);
         bot.sign(club);
         assertNull(Signings.openOffer(g, club.getId(), second.getId()), "one offer open at a time");
