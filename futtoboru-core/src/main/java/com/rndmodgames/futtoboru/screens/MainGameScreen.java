@@ -211,6 +211,9 @@ public class MainGameScreen implements Screen {
              */
             @Override
             public boolean keyDown(int keycode) {
+                if (com.rndmodgames.futtoboru.dialogs.LoadGameDialog.isLoading()) {
+                    return true; // PT1-13b: no key does anything while a save loads
+                }
                 switch (keycode) {
                 
                 /**

@@ -406,9 +406,81 @@ public class LoadGameDialog extends VisDialog {
      * @return true when the game was loaded and its screen opened
      */
     public static boolean loadAndStart(Futtoboru game, Stage stage, SaveSummary save) {
+        if (LOADING.loading()) {
+            return false; // PT1-13b: a second press while a save is loading
+        }
         game.awaitAutosave();
-        LoadResult result = SaveLoadSystem.loadGame(save.getFile());
+        if (stage == null) {
+            return startLoaded(game, null, SaveLoadSystem.loadGame(save.getFile()));
+        }
+        // PT1-13b: the file read and JSON parse on the worker while the window repaints behind a curtain that takes
+        // every press; the database rebuild, the game and its screen on the render thread when the curtain polls
+        LoadingCurtain curtain = new LoadingCurtain();
+        stage.addActor(curtain);
+        return loadOffThread(LOADING, save.getFile(), com.badlogic.gdx.utils.TimeUtils.millis(), result -> {
+            curtain.remove();
+            startLoaded(game, stage, result);
+        }, error -> {
+            curtain.remove();
+            com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
+                    "LoadGameDialog", "Error loading " + save.getFile(), error);
+            UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(LoadResult.Status.UNREADABLE));
+        });
+    }
 
+    /**
+     * PT1-13b: {@code file} read and parsed on {@code loading}'s worker; when {@code loading.poll()} sees it done, the
+     * database is rebuilt and the game built on the polling thread and handed to {@code loaded}. Nothing rebuilds
+     * the database off the polling thread, so a screen drawn meanwhile never sees it half built.
+     */
+    static boolean loadOffThread(SaveLoading<SaveLoadSystem.PendingLoad> loading, File file, long nowMs,
+            java.util.function.Consumer<LoadResult> loaded, java.util.function.Consumer<Throwable> failed) {
+        return loading.start(nowMs, () -> SaveLoadSystem.readSave(file),
+                pending -> loaded.accept(SaveLoadSystem.finishLoad(pending)), failed);
+    }
+
+    /** PT1-13b: one save loads at a time (render thread). */
+    private static final SaveLoading<SaveLoadSystem.PendingLoad> LOADING = new SaveLoading<>();
+
+    /** PT1-13b: true while a save is being read and decoded. */
+    public static boolean isLoading() {
+        return LOADING.loading();
+    }
+
+    /**
+     * PT1-13b: over the whole stage while a save loads: takes every press (nothing behind it can be used) and, past
+     * 150 ms, shows "Loading..." with the busy bar; each frame it hands the finished load back to the render thread.
+     */
+    private static final class LoadingCurtain extends VisTable {
+        private final com.kotcrab.vis.ui.widget.VisLabel label =
+                new com.kotcrab.vis.ui.widget.VisLabel(LanguageModLoader.getValue("loading"));
+        private final com.kotcrab.vis.ui.widget.BusyBar bar = new com.kotcrab.vis.ui.widget.BusyBar();
+
+        LoadingCurtain() {
+            setFillParent(true);
+            setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
+            add(label).row();
+            add(bar).width(UiTheme.size("busybar.w")).padTop(UiTheme.space("sm"));
+            label.setVisible(false);
+            bar.setVisible(false);
+        }
+
+        @Override
+        public void act(float delta) {
+            super.act(delta);
+            boolean show = LOADING.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis());
+            label.setVisible(show);
+            bar.setVisible(show);
+            LOADING.poll();
+        }
+
+        @Override
+        public Actor hit(float x, float y, boolean touchable) {
+            return this;
+        }
+    }
+
+    private static boolean startLoaded(Futtoboru game, Stage stage, LoadResult result) {
         if (!result.isLoaded()) {
             if (stage != null) {
                 UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(result.getStatus()));

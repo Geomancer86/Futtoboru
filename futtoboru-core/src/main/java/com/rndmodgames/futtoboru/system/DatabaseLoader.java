@@ -133,7 +133,22 @@ public class DatabaseLoader {
     private boolean loaded;
 
     /** True while {@link #reload} runs: the generators it calls look the database up and get it as it is so far. */
-    private boolean loading;
+    private volatile boolean loading;
+
+    /** PT1-13b: the thread that last built the database (tests check a save load rebuilds it on the render thread). */
+    private volatile String builtOn;
+
+    /** PT1-13b: true while the database is being built: a screen reading it now would see it half built. */
+    public static boolean isRebuilding() {
+        DatabaseLoader db = current;
+        return db != null && db.loading;
+    }
+
+    /** PT1-13b: the name of the thread that last built the database, or null. */
+    public static String builtOnThread() {
+        DatabaseLoader db = current;
+        return db != null ? db.builtOn : null;
+    }
 
     /** True after {@link #bindGame} until the next build: the lookups hold a game's objects, not fresh data ones (T-06). */
     private boolean bound;
@@ -319,6 +334,7 @@ public class DatabaseLoader {
      */
     private void reload(GameData data, RandomSource rng) {
         loading = true;
+        builtOn = Thread.currentThread().getName();
         try {
             build(data, rng);
             bound = false;
