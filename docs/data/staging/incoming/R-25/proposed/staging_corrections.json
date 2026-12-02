@@ -1,0 +1,438 @@
+[
+  {
+    "kind": "place",
+    "id": "darlington",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 38060,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Darlington (M.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "stockton-on-tees",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 49708,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Stockton on Tees (M.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "middlesbrough",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 75532,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Middlesbrough (C.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "rotherham",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 42061,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Rotherham (C.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "bury",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 57212,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Bury (C.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "leicester",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 174624,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Leicester (C.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "swindon",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 33001,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Swindon (M.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "ipswich",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 57433,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "1911 Census General Report Table 9, 1891 column: Ipswich (C.B.) (borough as tabulated)"
+  },
+  {
+    "kind": "place",
+    "id": "doncaster",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 25933,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10210483/cube/TOT_POP"
+    ],
+    "notes": "Doncaster Urban Sanitary District, 1891 census (Ages Table 3)"
+  },
+  {
+    "kind": "place",
+    "id": "gainsborough",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 14468,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10417259/cube/TOT_POP"
+    ],
+    "notes": "Gainsborough Parish, 1891 Census Population tables 2, Table 2 (civil parish); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "luton",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 32401,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10207563/cube/TOT_POP"
+    ],
+    "notes": "Luton Parish, 1891 Census Population tables 2, Table 2 (civil parish); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "watford",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 20269,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10038637/cube/TOT_POP"
+    ],
+    "notes": "Watford Parish, 1891 Census Population tables 2, Table 2 (civil parish); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "bishop-auckland",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 10527,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10165556/cube/TOT_POP"
+    ],
+    "notes": "Bishop Auckland Parish, figure is the 1891 comparison shown on the 1901 row (1901 boundaries; Table 12 of the 1901 County Report); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "leek",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 14122,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10287870/cube/TOT_POP"
+    ],
+    "notes": "Leek Parish, 1891 comparison shown on the 1901 row (1901 boundaries); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "holywell",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 9471,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10220014/cube/TOT_POP"
+    ],
+    "notes": "Holywell Parish, 1891 Census Population tables 2, Table 2 (civil parish); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "rhyl",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 6491,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10301350/cube/TOT_POP"
+    ],
+    "notes": "Rhyl Parish, 1891 comparison shown on the 1901 row (1901 boundaries); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "mold",
+    "field": "population",
+    "old": null,
+    "new": {
+      "count": 4457,
+      "year": 1891
+    },
+    "sources": [
+      "https://test.visionofbritain.org.uk/unit/10282676/cube/TOT_POP"
+    ],
+    "notes": "Mold Urban Parish, 1891 comparison shown on the 1901 row (1901 boundaries); parish, not sanitary district"
+  },
+  {
+    "kind": "place",
+    "id": "rotherham",
+    "field": "lat",
+    "old": null,
+    "new": 53.43,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Rotherham"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "rotherham",
+    "field": "lon",
+    "old": null,
+    "new": -1.357,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Rotherham"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "gainsborough",
+    "field": "lat",
+    "old": null,
+    "new": 53.4016,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Gainsborough,_Lincolnshire"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "gainsborough",
+    "field": "lon",
+    "old": null,
+    "new": -0.7732,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Gainsborough,_Lincolnshire"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "burslem",
+    "field": "lat",
+    "old": null,
+    "new": 53.0456,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Burslem"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "burslem",
+    "field": "lon",
+    "old": null,
+    "new": -2.198,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Burslem"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "higher-walton",
+    "field": "lat",
+    "old": null,
+    "new": 53.743,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Higher_Walton,_Lancashire"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "higher-walton",
+    "field": "lon",
+    "old": null,
+    "new": -2.644,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Higher_Walton,_Lancashire"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "south-bank",
+    "field": "lat",
+    "old": null,
+    "new": 54.58,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=South_Bank,_Redcar_and_Cleveland"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "south-bank",
+    "field": "lon",
+    "old": null,
+    "new": -1.17,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=South_Bank,_Redcar_and_Cleveland"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "bury",
+    "field": "lat",
+    "old": null,
+    "new": 53.593,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Bury,_Greater_Manchester"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "bury",
+    "field": "lon",
+    "old": null,
+    "new": -2.298,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Bury,_Greater_Manchester"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "birtley",
+    "field": "lat",
+    "old": null,
+    "new": 54.9,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Birtley,_Tyne_and_Wear"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "birtley",
+    "field": "lon",
+    "old": null,
+    "new": -1.577,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Birtley,_Tyne_and_Wear"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "halliwell",
+    "field": "lat",
+    "old": null,
+    "new": 53.59,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Halliwell,_Bolton"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "halliwell",
+    "field": "lon",
+    "old": null,
+    "new": -2.447,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Halliwell,_Bolton"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "fallowfield",
+    "field": "lat",
+    "old": null,
+    "new": 53.4425,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Fallowfield"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  },
+  {
+    "kind": "place",
+    "id": "fallowfield",
+    "field": "lon",
+    "old": null,
+    "new": -2.2186,
+    "sources": [
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Fallowfield"
+    ],
+    "notes": "Wikipedia primary coordinates via the MediaWiki API"
+  }
+]
