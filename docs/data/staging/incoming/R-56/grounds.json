@@ -1,0 +1,94 @@
+[
+ {
+  "id": "ulsterville-avenue-linfield",
+  "name": "Ulsterville Avenue (Linfield 1889-94)",
+  "opened": 1889,
+  "description": "Linfield's ground from 1889 for five years, until housing development forced a move in 1894. Hosted the 1889-90 Irish Cup final replay (12 April 1890), the 1892-93 Irish Cup final (Linfield 5-1 Cliftonville) and Ireland 7-2 Wales (7 Feb 1891). Core already holds `ulsterville-avenue`; this record only adds the 1894 end date and the finals.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linfield_F.C.",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup",
+   "https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup"
+  ],
+  "notes": "R-56: do not promote as a second ground; fold the 1894 end and the finals into core `ulsterville-avenue`. After 1894 Linfield played at opponents' grounds until about 1897."
+ },
+ {
+  "id": "balmoral-linfield",
+  "name": "Balmoral (Myrtlefield)",
+  "opened": 1897,
+  "description": "Linfield's temporary ground at Myrtlefield, Balmoral, south Belfast, on a lease secured by club president Robert Gibson and other members; the league pages list it as Linfield's home from 1896-97. Replaced by Windsor Park (land bought 1 October 1904; first game 29 August 1905, 0-0 v Distillery).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linfield_F.C.",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_League",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+  ],
+  "ownedByClub": false,
+  "notes": "1897 is the end of the 'opponents' grounds' years 1894-97 per the Linfield page; the 1896-97 league page already prints Balmoral, so 1896-97 is possible. No capacity or rent found. Windsor Park (1905) is outside the window."
+ },
+ {
+  "id": "celtic-park-belfast",
+  "name": "Celtic Park (Belfast)",
+  "opened": 1901,
+  "description": "Belfast Celtic's ground on Donegall Road, west Belfast ('Paradise'), used from 1901 per the club page. The 1897-98 and 1899-1900 league pages already print 'Celtic Park' as the club's home; Distillery's Broadway ground (1882-87) was next to it. Capacity not stated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_League",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+  ],
+  "notes": "Conflict: league pages say Celtic Park in 1897-1900; the club page says from 1901 only and does not say where the club played before. A pre-1901 Celtic Park on or near the site is likely but not sourced. Distinct from `celtic-park-1888` / `celtic-park-1892` (Glasgow)."
+ },
+ {
+  "id": "jones-road-bohemians",
+  "name": "Jones Road",
+  "opened": 1893,
+  "description": "Private ground off Jones Road, Dublin (the City and Suburban Racecourse / Jones' Road sports ground owned by Maurice Butterly; later Croke Park). Bohemians' home from 1893, the first venue where they could charge admission.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bohemian_F.C.",
+   "https://en.wikipedia.org/wiki/Croke_Park"
+  ],
+  "ownedByClub": false,
+  "notes": "The land was already a sports ground in the 1880s (GAA athletics there in 1891); 1893 is when Bohemians began using it. They left for Whitehall Farm, Glasnevin, in 1895-96, then Dalymount in 1901."
+ },
+ {
+  "id": "dalymount-park",
+  "name": "Dalymount Park",
+  "opened": 1901,
+  "description": "Bohemians' ground in Phibsborough, Dublin, officially opened 7 September 1901 (4-2 v Shelbourne before about 3,000; Harold Sloan scored the first goal). Previously common land with a vegetable plot known as 'Pisser Dignam's Field'. Capacity 4,443 (text) or 4,500 (infobox) are modern figures. Outside the 1888-1900 window; staged as a note.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalymount_Park",
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "R-56: opens after 1900; coordinates 53.36167, -6.27500. Not for the 1888-1900 seasons."
+ },
+ {
+  "id": "brandywell-road-derry",
+  "name": "Brandywell Road",
+  "opened": 1892,
+  "description": "Ground of Derry Olympic in Derry in 1892-93 (the Brandywell had been used for football 'until the end of the 19th century' per the stadium page; St Columb's Hall Celtic moved there in 1900). The 1928 Derry City stadium is on the same site.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derry_Olympic_F.C.",
+   "https://en.wikipedia.org/wiki/Brandywell_Stadium",
+   "https://en.wikipedia.org/wiki/St_Columb%27s_Hall_Celtic_F.C."
+  ],
+  "notes": "Opened year is the first season in the sources, not an opening date. Coordinates 54.99056, -7.33611. Celtic Park, Derry (St Columb's Hall Celtic 1894-1900) is not staged (no location found)."
+ },
+ {
+  "id": "havelock-square-shelbourne",
+  "name": "Havelock Square",
+  "opened": 1895,
+  "description": "Shelbourne's first pitch, in Ringsend/Ballsbridge, Dublin, behind what is now the north stand of the Aviva Stadium. Year is the club's founding, not an opening date.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shelbourne_F.C."
+  ],
+  "notes": "No capacity, landlord or rent found. Shelbourne moved to Shelbourne Park in 1913."
+ },
+ {
+  "id": "sandymount-freebooters",
+  "name": "Freebooters' ground, Sandymount",
+  "opened": 1898,
+  "description": "Freebooters' ground in Sandymount, Dublin, between the Star of the Sea Church and Ringsend; Shelbourne began playing home games there in 1906. Hosted a women's international (Irish v Scottish XIs) in 1903.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Freebooters_F.C."
+  ],
+  "notes": "Year is the club's founding. No capacity found."
+ }
+]

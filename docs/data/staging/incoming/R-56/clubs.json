@@ -1,0 +1,186 @@
+[
+ {
+  "id": "belfast-celtic",
+  "name": "Belfast Celtic",
+  "fullName": "Celtic Football Club (Belfast)",
+  "founded": 1891,
+  "country": "ireland",
+  "origin": "other",
+  "nameHistory": [
+   {
+    "name": "Celtic",
+    "from": 1891,
+    "to": 1901,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+    ]
+   },
+   {
+    "name": "Belfast Celtic",
+    "from": 1901,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_League",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+  ],
+  "notes": "Founded 1891 in Belfast simply as Celtic, after Glasgow's Celtic; became Belfast Celtic only on incorporation in 1901. Irish Junior League titles 1893-94, 1894-95, 1895-96; County Antrim Shield 1894-95 (3-1 v Distillery); Irish League member from 1896-97 (6th of 6 in 1896-97; 4th 1897-98; 5th 1898-99); first Irish League title 1899-1900 (13 points, ahead of Linfield on 12). Founders not named by the page. The league tables call the club Celtic; it is not the Glasgow `celtic`. Colours before 1901 not described."
+ },
+ {
+  "id": "shelbourne",
+  "name": "Shelbourne",
+  "fullName": "Shelbourne Football Club",
+  "founded": 1895,
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shelbourne_F.C.",
+   "https://en.wikipedia.org/wiki/Freebooters_F.C."
+  ],
+  "notes": "Formed 1895 in Ringsend, Dublin, by a group led by James Rowan, a general labourer; first meeting at the Shelbourne House hostelry, Bath Avenue; named after nearby Shelbourne Road. First competitive season 1896-97 (28 matches, 25 wins; Leinster Junior Cup and Leinster Junior League). Senior from 1897-98: Leinster Senior Cup final at the first attempt (lost to Bohemians); won the 1900 Leinster Senior Cup final 1-0 v Freebooters. First ground Havelock Square. Irish League only from 1904-05; first southern Irish Cup winners 1906. No Irish Cup final in 1888-1900."
+ },
+ {
+  "id": "bohemians",
+  "name": "Bohemians",
+  "fullName": "Bohemian Football Club",
+  "founded": 1890,
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bohemian_F.C.",
+   "https://en.wikipedia.org/wiki/Irish_Cup",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup"
+  ],
+  "notes": "Founded 6 September 1890 at the Phoenix Park Gate Lodge (by the North Circular Road entrance) by students and staff of Bell's Academy, a civil-service college, and the Royal Hibernian Military School, plus medical students. First played at the Polo Grounds, Phoenix Park; Jones Road (later Croke Park) from 1893, the first ground where they could charge admission; red and black from 1894 (before: white with two red stripes); Whitehall Farm, Glasnevin, 1895-96 (unsatisfactory); Dalymount Park from 7 September 1901. Irish Cup finalists 1894-95 (lost 1-10 to Linfield, Belfast) and 1899-1900 (lost 1-2 to Cliftonville); the Bohemian page omits the 1900 final, the Irish Cup page lists it. First Dublin club in the Irish League (1902)."
+ },
+ {
+  "id": "freebooters",
+  "name": "Freebooters",
+  "fullName": "Freebooters Football Club",
+  "founded": 1898,
+  "country": "ireland",
+  "origin": "old-boys",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Freebooters_F.C."
+  ],
+  "notes": "Amateur club of Sandymount, Dublin, founded 1898 and dissolved c.1906, its players mostly former English public-school boys (several from Beaumont College), modelled on Corinthian F.C.; played in white ('the Whites', 'the Pirates'). Lost the 1900 Leinster Senior Cup final 1-0 to Shelbourne. Irish Cup finalists 1901 (beat Linfield 2-1 in the semi-final, lost 0-1 to Cliftonville at Grosvenor Park), which is after the 1888-1900 window. Not the Cork/Kilkenny Freebooters."
+ },
+ {
+  "id": "derry-olympic",
+  "name": "Derry Olympic",
+  "fullName": "Derry Olympic Football Club",
+  "founded": 1892,
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derry_Olympic_F.C.",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_League"
+  ],
+  "notes": "Formed April 1892 to give County Londonderry a representative in the Irish League; James Wilton picked the side mainly from the Intermediate clubs St Columb's Court and Limavady. Red shirts ('the Redshirts'), ground Brandywell Road, Derry. Lost its first league match 8-1 at Cliftonville (Sept 1892), drew 2-2 at Distillery, no wins; forfeited 4 of its 10 league games (travel costs) and had not paid its IFA subscription by October; scratched from the 1892-93 Irish Cup at the third round; fined 5 pounds and ordered to play Linfield in Belfast, which it did not do. Name revived by Wilton for exhibition games in October 1894."
+ },
+ {
+  "id": "st-columbs-hall-celtic",
+  "name": "St Columb's Hall Celtic",
+  "fullName": "St Columb's Hall Celtic Football Club (Derry Celtic)",
+  "founded": 1890,
+  "country": "ireland",
+  "origin": "church",
+  "nameHistory": [
+   {
+    "name": "St Columb's Hall",
+    "from": 1890,
+    "to": 1893,
+    "sources": [
+     "https://en.wikipedia.org/wiki/St_Columb%27s_Hall_Celtic_F.C."
+    ]
+   },
+   {
+    "name": "Derry Celtic",
+    "from": 1893,
+    "to": 1896,
+    "sources": [
+     "https://en.wikipedia.org/wiki/St_Columb%27s_Hall_Celtic_F.C."
+    ]
+   },
+   {
+    "name": "St Columb's Hall Celtic",
+    "from": 1896,
+    "to": 1913,
+    "sources": [
+     "https://en.wikipedia.org/wiki/St_Columb%27s_Hall_Celtic_F.C."
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Columb%27s_Hall_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_Cup"
+  ],
+  "notes": "Derry club formed as St Columb's Hall in 1890, renamed Derry Celtic in 1893 and St Columb's Hall Celtic in 1896 (still usually called Derry Celtic). Irish Cup finalists 1897-98 (lost 0-2 to Linfield at the Oval). Celtic Park, Derry, 1894-1900, then the Brandywell from 1900. Nine County Londonderry/North West Senior Cup titles 1893-94 to 1902-03 (not 1899-1900). Irish League member 1900-01 to 1913. Green and white stripes."
+ },
+ {
+  "id": "gordon-highlanders-belfast",
+  "name": "Gordon Highlanders",
+  "fullName": "Gordon Highlanders (Belfast garrison team)",
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Linfield_F.C.",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "British Army regimental side stationed in Belfast; Irish Cup winners 1889-90 (2-2, then replay win over Cliftonville), the only army side to win the Cup. Bob Milne signed for Linfield from the Gordon Highlanders in 1890. No founding date."
+ },
+ {
+  "id": "black-watch-belfast",
+  "name": "Black Watch",
+  "fullName": "Black Watch (Belfast garrison team)",
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup",
+   "https://en.wikipedia.org/wiki/County_Antrim_Shield"
+  ],
+  "notes": "British Army regimental side stationed in Belfast; Irish Cup finalists 1891-92 (lost 0-7 to Linfield at Solitude); County Antrim Shield winners 1890-91 (4-2 v Oldpark at Solitude). No founding date."
+ },
+ {
+  "id": "sherwood-foresters-belfast",
+  "name": "Sherwood Foresters",
+  "fullName": "Sherwood Foresters (Belfast garrison team)",
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup"
+  ],
+  "notes": "British Army regimental side; Irish Cup finalists 1896-97 (lost 1-3 to Cliftonville at Grosvenor Park). No founding date."
+ },
+ {
+  "id": "north-staffordshire-regiment",
+  "name": "North Staffordshire Regiment",
+  "fullName": "North Staffordshire Regiment (Belfast garrison team)",
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_League",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_League",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_League",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+  ],
+  "notes": "British Army regimental side in the Irish League 1896-97 to 1898-99 (5th of 6 on 8 points in 1896-97; 6th on 5 in 1897-98; 0 points and withdrew in 1898-99); no home ground. Did not compete in 1899-1900 because the regiment was sent to South Africa. No founding date."
+ },
+ {
+  "id": "royal-scots-belfast",
+  "name": "Royal Scots",
+  "fullName": "Royal Scots (Belfast garrison team)",
+  "country": "ireland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
+  ],
+  "notes": "British Army regimental side; replaced the North Staffordshire Regiment in the 1899-1900 Irish League (7 games, 5 points) and resigned when the regiment was posted to South Africa for the Boer War; no home ground. No founding date."
+ }
+]

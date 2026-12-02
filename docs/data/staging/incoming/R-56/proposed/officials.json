@@ -1,0 +1,66 @@
+[
+ {
+  "id": "john-mcalery-1848-irish-football-association-secretary",
+  "person": "john-mcalery-1848",
+  "club": "irish-football-association",
+  "role": "secretary",
+  "from": "1880-11-18",
+  "until": "1888",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_McAlery"
+  ]
+ },
+ {
+  "id": "john-mcalery-1848-cliftonville-founder",
+  "person": "john-mcalery-1848",
+  "club": "cliftonville",
+  "role": "founder",
+  "from": "1879-09-20",
+  "until": "1879-09-20",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_McAlery",
+   "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+  ],
+  "notes": "Advertised for members of the football club 20 September 1879; also captain and treasurer (cricket club)."
+ },
+ {
+  "id": "lord-spencer-chichester-1865-irish-football-association-president",
+  "person": "lord-spencer-chichester-1865",
+  "club": "irish-football-association",
+  "role": "president",
+  "from": "1880",
+  "until": "1889",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Football_Association"
+  ]
+ },
+ {
+  "id": "charles-vane-tempest-stewart-1852-irish-football-association-president",
+  "person": "charles-vane-tempest-stewart-1852",
+  "club": "irish-football-association",
+  "role": "president",
+  "from": "1889",
+  "until": "1909",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Football_Association",
+   "https://en.wikipedia.org/wiki/Charles_Vane-Tempest-Stewart,_6th_Marquess_of_Londonderry"
+  ]
+ },
+ {
+  "id": "m-mcneice-1865-irish-football-league-president",
+  "person": "m-mcneice-1865",
+  "club": "irish-football-league",
+  "role": "president",
+  "from": "1890-03-14",
+  "until": "",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+  ],
+  "notes": "First president of the Irish League; end year not found."
+ }
+]
