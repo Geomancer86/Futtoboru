@@ -25,7 +25,8 @@ Dead: none hit. Not read: Wikidata (births), league season pages (see Gaps).
 - Pepe Reina printed as Pepe Reina (a staged José Manuel Reina may exist as another id).
 
 ## Gaps (not reached in the time budget)
-- Wikidata births (batches) for the finals' XI men; all 169 people stay placeholders.
+- Wikidata births: 6 batches of 9-12 names (each query about 450 characters; human, exact en label, enwiki sitelink, club in his club list) gave 54 births (`proposed/staging_corrections.json`, 108 rows: born + confidence, `applied: false`). Not dated: no row or two dates (Fabiano Eller 1977-11-16 / -19), club check failed (Samuel Vanegas: Wikidata's man lists only FC Barcelona and Junior; Pablo Álvarez 1997 FC Karpaty Lviv), a first query returned no row for Fabián Vargas, Xavi, Fabão, Josué, Lenílson, Diego Arango, Édgar Cataño, Jorge Agudelo, and every mononym or not-queried man (about 110 placeholders remain).
+- Same-man pairs to decide (probable, not applied): Iarley (certain, `proposed/dedupe.json`: staged once per club), Rubén Velásquez / Rubén Velázquez (Once Caldas, two spellings on the pages), Jefrey Díaz / Jeffrey Díaz, Willy / Wilfredo Caballero, Raúl Cascini / Alfredo Cascini (the 2004 final page prints "Alfredo Cascini"); the two Renan ids (São Paulo 2005 bench, Internacional 2006 bench) are different clubs and not asserted to be one man.
 - League champions 2003-06 with tables (Argentina Apertura/Clausura, Brasileiro, Paulista, Carioca, Uruguay, Chile, Colombia, Ecuador, Paraguay, Peru, Bolivia, Venezuela) and the clubs they need.
 - Copa América 2004 line-ups (not printed on the page); Libertadores group/knock-out scorers; the Copa Sudamericana semi-final legs; Recopa leg data.
 
