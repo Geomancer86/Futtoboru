@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "alec-campbell-1865",
+    "firstName": "Alec",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alex-doolan-1865",
+    "firstName": "Alex",
+    "lastName": "Doolan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alex-finney-1865",
+    "firstName": "Alex",
+    "lastName": "Finney",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1923_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "alex-hunter-1895",
+    "firstName": "Alex",
+    "lastName": "Hunter",
+    "born": "1895-09-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Hunter_(footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-09-27 from Wikidata (SPARQL, exact name + club in his club list), article Alex_Hunter_(footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "alf-basnett-1893",
+    "firstName": "Alf",
+    "lastName": "Basnett",
+    "born": "1893-04-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Basnett",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1893-04-10 from Wikidata (SPARQL, exact name + club in his club list), article Alf_Basnett; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "alf-riley-1865",
+    "firstName": "Alf",
+    "lastName": "Riley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "archibald-rawlings-1891",
+    "firstName": "Archibald",
+    "lastName": "Rawlings",
+    "born": "1891-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Rawlings",
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1891-10-02 from Wikidata (SPARQL, exact name + club in his club list), article Archie_Rawlings; named on https://en.wikipedia.org/wiki/1922_FA_Cup_final."
+  },
+  {
+    "id": "arthur-dominy-1893",
+    "firstName": "Arthur",
+    "lastName": "Dominy",
+    "born": "1893-02-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Dominy",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1893-02-11 from Wikidata (SPARQL, exact name + club in his club list), article Arthur_Dominy; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "arthur-grimsdell-1894",
+    "firstName": "Arthur",
+    "lastName": "Grimsdell",
+    "born": "1894-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Grimsdell",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1894-03-23 from Wikidata (SPARQL, exact name + club in his club list), article Arthur_Grimsdell; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "arthur-potts-1888",
+    "firstName": "Arthur",
+    "lastName": "Potts",
+    "born": "1888-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Potts_(footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1888-06-26 from Wikidata (SPARQL, exact name + club in his club list), article Arthur_Potts_(footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "benny-cross-1898",
+    "firstName": "Benny",
+    "lastName": "Cross",
+    "born": "1898-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benny_Cross",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-08-23 from Wikidata (SPARQL, exact name + club in his club list), article Benny_Cross; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "bert-bliss-1890",
+    "firstName": "Bert",
+    "lastName": "Bliss",
+    "born": "1890-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Bliss",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1890-03-29 from Wikidata (SPARQL, exact name + club in his club list), article Bert_Bliss; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "bert-shelley-1899",
+    "firstName": "Bert",
+    "lastName": "Shelley",
+    "born": "1899-08-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Shelley",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1899-08-11 from Wikidata (SPARQL, exact name + club in his club list), article Bert_Shelley; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "bill-rawlings-1896",
+    "firstName": "Bill",
+    "lastName": "Rawlings",
+    "born": "1896-01-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Rawlings",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-01-03 from Wikidata (SPARQL, exact name + club in his club list), article Bill_Rawlings; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "bill-taylor-1865-2",
+    "firstName": "Bill",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "bill-turner-1894",
+    "firstName": "Bill",
+    "lastName": "Turner",
+    "born": "1894-12-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Turner_(footballer,_born_1894)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1894-12-22 from Wikidata (SPARQL, exact name + club in his club list), article Bill_Turner_(footballer,_born_1894); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "billy-brown-1900",
+    "firstName": "Billy",
+    "lastName": "Brown",
+    "born": "1900-08-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Brown_(footballer,_born_1900)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1900-08-22 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Brown_(footballer,_born_1900); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "billy-butler-1900",
+    "firstName": "Billy",
+    "lastName": "Butler",
+    "born": "1900-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Butler_(footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1900-03-17 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Butler_(footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "billy-henderson-1900",
+    "firstName": "Billy",
+    "lastName": "Henderson",
+    "born": "1900-01-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Henderson_(footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1900-01-05 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Henderson_(footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "billy-jennings-1893",
+    "firstName": "Billy",
+    "lastName": "Jennings",
+    "born": "1893-02-25",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Jennings_(Welsh_footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1893-02-25 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Jennings_(Welsh_footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "billy-matthews-1897",
+    "firstName": "Billy",
+    "lastName": "Matthews",
+    "born": "1897-04-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Matthews_(footballer,_born_1897)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1897-04-16 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Matthews_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "billy-moore-1894",
+    "firstName": "Billy",
+    "lastName": "Moore",
+    "born": "1894-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Moore_(footballer,_born_1894)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1894-10-06 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Moore_(footballer,_born_1894); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "billy-morgan-1896",
+    "firstName": "Billy",
+    "lastName": "Morgan",
+    "born": "1896-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Morgan_(footballer,_born_1896)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-12-16 from Wikidata (SPARQL, exact name + club in his club list), article Billy_Morgan_(footballer,_born_1896); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "bob-haworth-1897",
+    "firstName": "Bob",
+    "lastName": "Haworth",
+    "born": "1897-06-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Haworth",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-06-26 from Wikidata (SPARQL, exact name + club in his club list), article Bob_Haworth; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "bob-hutchinson-1894",
+    "firstName": "Bob",
+    "lastName": "Hutchinson",
+    "born": "1894-12-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hutchinson_(footballer)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1894-12-22 from Wikidata (SPARQL, exact name + club in his club list), article Bob_Hutchinson_(footballer); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "bob-kelly-1893",
+    "firstName": "Bob",
+    "lastName": "Kelly",
+    "born": "1893-11-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelly_(footballer)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1893-11-16 from Wikidata (SPARQL, exact name + club in his club list), article Bob_Kelly_(footballer); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "bob-lilley-1893",
+    "firstName": "Bob",
+    "lastName": "Lilley",
+    "born": "1893-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Lilley_(footballer,_born_1893)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1893-04-03 from Wikidata (SPARQL, exact name + club in his club list), article Bob_Lilley_(footballer,_born_1893); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "bob-mcdonald-1895",
+    "firstName": "Bob",
+    "lastName": "McDonald",
+    "born": "1895-02-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McDonald_(Scottish_footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-02-25 from Wikidata (SPARQL, exact name + club in his club list), article Bob_McDonald_(Scottish_footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "bob-mcgrory-1891",
+    "firstName": "Bob",
+    "lastName": "McGrory",
+    "born": "1891-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McGrory",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1891-10-17 from Wikidata (SPARQL, exact name + club in his club list), article Bob_McGrory; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "charles-howson-1896",
+    "firstName": "Charles",
+    "lastName": "Howson",
+    "born": "1896-07-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Howson",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-07-18 from Wikidata (SPARQL, exact name + club in his club list), article Charles_Howson; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "charlie-brown-1898",
+    "firstName": "Charlie",
+    "lastName": "Brown",
+    "born": "1898-01-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Brown_(footballer,_born_1898)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-01-14 from Wikidata (SPARQL, exact name + club in his club list), article Charlie_Brown_(footballer,_born_1898); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "charlie-walters-1897",
+    "firstName": "Charlie",
+    "lastName": "Walters",
+    "born": "1897-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Walters",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-04-01 from Wikidata (SPARQL, exact name + club in his club list), article Charlie_Walters; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "clement-rigg-1865",
+    "firstName": "Clement",
+    "lastName": "Rigg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "cliff-jones-1865",
+    "firstName": "Cliff",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "cyril-gilhespy-1898",
+    "firstName": "Cyril",
+    "lastName": "Gilhespy",
+    "born": "1898-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyril_Gilhespy",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-02-18 from Wikidata (SPARQL, exact name + club in his club list), article Cyril_Gilhespy; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "danny-shone-1899",
+    "firstName": "Danny",
+    "lastName": "Shone",
+    "born": "1899-05-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Shone",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1899-05-22 from Wikidata (SPARQL, exact name + club in his club list), article Danny_Shone; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "david-jack-1898",
+    "firstName": "David",
+    "lastName": "Jack",
+    "born": "1898-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Jack",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1898-04-03 from Wikidata (SPARQL, exact name + club in his club list), article David_Jack; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "david-pratt-1896",
+    "firstName": "David",
+    "lastName": "Pratt",
+    "born": "1896-03-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Pratt_(footballer)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-03-05 from Wikidata (SPARQL, exact name + club in his club list), article David_Pratt_(footballer); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "david-wilson-1884",
+    "firstName": "David",
+    "lastName": "Wilson",
+    "born": "1884-01-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Wilson_(footballer,_born_1884)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1884-01-14 from Wikidata (SPARQL, exact name + club in his club list), article David_Wilson_(footballer,_born_1884); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "dick-crawshaw-1898",
+    "firstName": "Dick",
+    "lastName": "Crawshaw",
+    "born": "1898-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Crawshaw",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-09-21 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Crawshaw; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "dick-forshaw-1895",
+    "firstName": "Dick",
+    "lastName": "Forshaw",
+    "born": "1895-08-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Forshaw",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-08-20 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Forshaw; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "dick-johnson-1895",
+    "firstName": "Dick",
+    "lastName": "Johnson",
+    "born": "1895",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Johnson_(footballer)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1895 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Johnson_(footballer); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season. Birth is a year only (Wikidata gives 1 Jan)."
+  },
+  {
+    "id": "dick-pym-1893",
+    "firstName": "Dick",
+    "lastName": "Pym",
+    "born": "1893-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Pym",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1893-02-02 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Pym; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "dick-richards-1890",
+    "firstName": "Dick",
+    "lastName": "Richards",
+    "born": "1890-02-14",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Richards_(footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1890-02-14 from Wikidata (SPARQL, exact name + club in his club list), article Dick_Richards_(footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "eddie-eastwood-1902",
+    "firstName": "Eddie",
+    "lastName": "Eastwood",
+    "born": "1902-01-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Eastwood",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1902-01-07 from Wikidata (SPARQL, exact name + club in his club list), article Eddie_Eastwood; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "ernie-braidwood-1895",
+    "firstName": "Ernie",
+    "lastName": "Braidwood",
+    "born": "1895-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Braidwood",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-04-14 from Wikidata (SPARQL, exact name + club in his club list), article Ernie_Braidwood; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "frank-birchenough-1898",
+    "firstName": "Frank",
+    "lastName": "Birchenough",
+    "born": "1898-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Birchenough",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-09-11 from Wikidata (SPARQL, exact name + club in his club list), article Frank_Birchenough; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "frank-burrill-1865",
+    "firstName": "Frank",
+    "lastName": "Burrill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "frank-checkland-1865",
+    "firstName": "Frank",
+    "lastName": "Checkland",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "frank-mitchell-1890",
+    "firstName": "Frank",
+    "lastName": "Mitchell",
+    "born": "1890-05-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Mitchell_(goalkeeper)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1890-05-25 from Wikidata (SPARQL, exact name + club in his club list), article Frank_Mitchell_(goalkeeper); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "fred-foxall-1898",
+    "firstName": "Fred",
+    "lastName": "Foxall",
+    "born": "1898-04-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Foxall",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-04-02 from Wikidata (SPARQL, exact name + club in his club list), article Fred_Foxall; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "fred-hopkin-1895",
+    "firstName": "Fred",
+    "lastName": "Hopkin",
+    "born": "1895-09-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Hopkin",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-09-23 from Wikidata (SPARQL, exact name + club in his club list), article Fred_Hopkin; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "fred-titmuss-1898",
+    "firstName": "Fred",
+    "lastName": "Titmuss",
+    "born": "1898-02-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Titmuss",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-02-15 from Wikidata (SPARQL, exact name + club in his club list), article Fred_Titmuss; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "george-douglas-1893",
+    "firstName": "George",
+    "lastName": "Douglas",
+    "born": "1893-08-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Douglas_(footballer)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1893-08-18 from Wikidata (SPARQL, exact name + club in his club list), article George_Douglas_(footballer); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "george-edmonds-1893",
+    "firstName": "George",
+    "lastName": "Edmonds",
+    "born": "1893-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Edmonds_(footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1893-04-04 from Wikidata (SPARQL, exact name + club in his club list), article George_Edmonds_(footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "george-getgood-1892",
+    "firstName": "George",
+    "lastName": "Getgood",
+    "born": "1892-11-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Getgood",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1892-11-15 from Wikidata (SPARQL, exact name + club in his club list), article George_Getgood; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "george-kay-1891",
+    "firstName": "George",
+    "lastName": "Kay",
+    "born": "1891-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Kay_(footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1891-09-21 from Wikidata (SPARQL, exact name + club in his club list), article George_Kay_(footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "george-marshall-1865-2",
+    "firstName": "George",
+    "lastName": "Marshall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "harold-wadsworth-1898",
+    "firstName": "Harold",
+    "lastName": "Wadsworth",
+    "born": "1898-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harold_Wadsworth",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-10-01 from Wikidata (SPARQL, exact name + club in his club list), article Harold_Wadsworth; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "harry-abbott-1895",
+    "firstName": "Harry",
+    "lastName": "Abbott",
+    "born": "1895-03-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Abbott_(footballer,_born_1895)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-03-15 from Wikidata (SPARQL, exact name + club in his club list), article Harry_Abbott_(footballer,_born_1895); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "harry-beadles-1897",
+    "firstName": "Harry",
+    "lastName": "Beadles",
+    "born": "1897-09-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Beadles",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1897-09-28 from Wikidata (SPARQL, exact name + club in his club list), article Harry_Beadles; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "harry-chambers-1896",
+    "firstName": "Harry",
+    "lastName": "Chambers",
+    "born": "1896-12-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Chambers",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-12-17 from Wikidata (SPARQL, exact name + club in his club list), article Harry_Chambers; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "harry-lewis-1896",
+    "firstName": "Harry",
+    "lastName": "Lewis",
+    "born": "1896-12-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lewis_(footballer,_born_1896)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-12-19 from Wikidata (SPARQL, exact name + club in his club list), article Harry_Lewis_(footballer,_born_1896); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "harry-nuttall-1897",
+    "firstName": "Harry",
+    "lastName": "Nuttall",
+    "born": "1897-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Nuttall_(footballer)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-11-09 from Wikidata (SPARQL, exact name + club in his club list), article Harry_Nuttall_(footballer); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "henry-johnson-1897",
+    "firstName": "Henry",
+    "lastName": "Johnson",
+    "born": "1897-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Johnson_(footballer)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1897-11-19 from Wikidata (SPARQL, exact name + club in his club list), article Henry_Johnson_(footballer); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "jack-bamber-1895",
+    "firstName": "Jack",
+    "lastName": "Bamber",
+    "born": "1895-04-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Bamber",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-04-11 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Bamber; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "jack-lane-1898",
+    "firstName": "Jack",
+    "lastName": "Lane",
+    "born": "1898-05-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lane",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-05-29 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Lane; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "jack-sambrook-1899",
+    "firstName": "Jack",
+    "lastName": "Sambrook",
+    "born": "1899-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Sambrook",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1899-03-10 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Sambrook; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season."
+  },
+  {
+    "id": "jack-smith-1895",
+    "firstName": "Jack",
+    "lastName": "Smith",
+    "born": "1895-04-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Smith_(footballer,_born_1895)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-04-02 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Smith_(footballer,_born_1895); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "jack-tresadern-1890",
+    "firstName": "Jack",
+    "lastName": "Tresadern",
+    "born": "1890-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Tresadern",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1890-09-26 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Tresadern; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "jack-young-1895",
+    "firstName": "Jack",
+    "lastName": "Young",
+    "born": "1895",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Young_(footballer,_born_1895)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895 from Wikidata (SPARQL, exact name + club in his club list), article Jack_Young_(footballer,_born_1895); named on https://en.wikipedia.org/wiki/1923_FA_Cup_final. Birth is a year only (Wikidata gives 1 Jan)."
+  },
+  {
+    "id": "james-lindsay-1891",
+    "firstName": "James",
+    "lastName": "Lindsay",
+    "born": "1891-10-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Lindsay_(footballer)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1891-10-16 from Wikidata (SPARQL, exact name + club in his club list), article James_Lindsay_(footballer); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "james-mitchell-1897",
+    "firstName": "James",
+    "lastName": "Mitchell",
+    "born": "1897-11-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Mitchell_(footballer,_born_1897)",
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-11-18 from Wikidata (SPARQL, exact name + club in his club list), article James_Mitchell_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1922_FA_Cup_final."
+  },
+  {
+    "id": "james-price-1865",
+    "firstName": "James",
+    "lastName": "Price",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "jerry-dawson-1888",
+    "firstName": "Jerry",
+    "lastName": "Dawson",
+    "born": "1888-03-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jerry_Dawson_(footballer,_born_1888)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1888-03-18 from Wikidata (SPARQL, exact name + club in his club list), article Jerry_Dawson_(footballer,_born_1888); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "jimmy-banks-1893",
+    "firstName": "Jimmy",
+    "lastName": "Banks",
+    "born": "1893-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Banks_(English_footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1893-04-28 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Banks_(English_footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "jimmy-broadhead-1894",
+    "firstName": "Jimmy",
+    "lastName": "Broadhead",
+    "born": "1894-08-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Broadhead",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1894-08-25 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Broadhead; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "jimmy-dimmock-1900",
+    "firstName": "Jimmy",
+    "lastName": "Dimmock",
+    "born": "1900-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Dimmock",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1900-12-05 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Dimmock; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "jimmy-ruffell-1900",
+    "firstName": "Jimmy",
+    "lastName": "Ruffell",
+    "born": "1900-08-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Ruffell",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1900-08-08 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Ruffell; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "jimmy-seddon-1895",
+    "firstName": "Jimmy",
+    "lastName": "Seddon",
+    "born": "1895-05-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Seddon",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-05-20 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Seddon; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "jimmy-seed-1895",
+    "firstName": "Jimmy",
+    "lastName": "Seed",
+    "born": "1895-03-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Seed",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-03-25 from Wikidata (SPARQL, exact name + club in his club list), article Jimmy_Seed; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "jock-mcnab-1894",
+    "firstName": "Jock",
+    "lastName": "McNab",
+    "born": "1894-04-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_McNab",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1894-04-17 from Wikidata (SPARQL, exact name + club in his club list), article Jock_McNab; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none)."
+  },
+  {
+    "id": "joe-anderson-1895",
+    "firstName": "Joe",
+    "lastName": "Anderson",
+    "born": "1895",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Anderson_(Scottish_footballer)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1895 from Wikidata (SPARQL, exact name + club in his club list), article Joe_Anderson_(Scottish_footballer); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none). Birth is a year only (Wikidata gives 1 Jan)."
+  },
+  {
+    "id": "joe-barratt-1895",
+    "firstName": "Joe",
+    "lastName": "Barratt",
+    "born": "1895-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Barratt",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-02-21 from Wikidata (SPARQL, exact name + club in his club list), article Joe_Barratt; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "joe-eddleston-1896",
+    "firstName": "Joe",
+    "lastName": "Eddleston",
+    "born": "1896-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Eddleston",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1896-12-29 from Wikidata (SPARQL, exact name + club in his club list), article Joe_Eddleston; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "joe-hodnett-1896",
+    "firstName": "Joe",
+    "lastName": "Hodnett",
+    "born": "1896-07-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Hodnett",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1896-07-18 from Wikidata (SPARQL, exact name + club in his club list), article Joe_Hodnett; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "john-black-1865",
+    "firstName": "John",
+    "lastName": "Black",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "john-steel-1895",
+    "firstName": "John",
+    "lastName": "Steel",
+    "born": "1895",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Steel_(footballer,_born_1895)",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1895 from Wikidata (SPARQL, exact name + club in his club list), article John_Steel_(footballer,_born_1895); named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season. Country inferred from his Scottish clubs / article title (the season page prints none). Birth is a year only (Wikidata gives 1 Jan)."
+  },
+  {
+    "id": "johnny-williamson-1895",
+    "firstName": "Johnny",
+    "lastName": "Williamson",
+    "born": "1895-10-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Williamson_(footballer,_born_1895)",
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1895-10-16 from Wikidata (SPARQL, exact name + club in his club list), article Johnny_Williamson_(footballer,_born_1895); named on https://en.wikipedia.org/wiki/1922_FA_Cup_final."
+  },
+  {
+    "id": "joseph-birds-1887",
+    "firstName": "Joseph",
+    "lastName": "Birds",
+    "born": "1887-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Birds",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: birth 1887-10-29 from Wikidata (SPARQL, exact name + club in his club list), article Joseph_Birds; named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season."
+  },
+  {
+    "id": "len-andrews-1888",
+    "firstName": "Len",
+    "lastName": "Andrews",
+    "born": "1888-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Andrews",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1888-12-09 from Wikidata (SPARQL, exact name + club in his club list), article Len_Andrews; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "len-moorwood-1888",
+    "firstName": "Len",
+    "lastName": "Moorwood",
+    "born": "1888-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Moorwood",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1888-09-21 from Wikidata (SPARQL, exact name + club in his club list), article Len_Moorwood; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "len-smelt-1885",
+    "firstName": "Len",
+    "lastName": "Smelt",
+    "born": "1885-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Smelt",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1885-12-10 from Wikidata (SPARQL, exact name + club in his club list), article Len_Smelt; named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "maurice-woodward-1891",
+    "firstName": "Maurice",
+    "lastName": "Woodward",
+    "born": "1891-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Woodward",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1891-10-12 from Wikidata (SPARQL, exact name + club in his club list), article Maurice_Woodward; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "noel-george-1897",
+    "firstName": "Noel",
+    "lastName": "George",
+    "born": "1897-12-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noel_George",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-12-26 from Wikidata (SPARQL, exact name + club in his club list), article Noel_George; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "peter-quinn-1892",
+    "firstName": "Peter",
+    "lastName": "Quinn",
+    "born": "1892-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Quinn_(footballer,_born_1892)",
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1892-12-03 from Wikidata (SPARQL, exact name + club in his club list), article Peter_Quinn_(footballer,_born_1892); named on https://en.wikipedia.org/wiki/1922_FA_Cup_final."
+  },
+  {
+    "id": "roland-woodhouse-1865",
+    "firstName": "Roland",
+    "lastName": "Woodhouse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "sam-wadsworth-1896",
+    "firstName": "Sam",
+    "lastName": "Wadsworth",
+    "born": "1896-09-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Wadsworth",
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1896-09-13 from Wikidata (SPARQL, exact name + club in his club list), article Sam_Wadsworth; named on https://en.wikipedia.org/wiki/1922_FA_Cup_final."
+  },
+  {
+    "id": "sammy-brooks-1890",
+    "firstName": "Sammy",
+    "lastName": "Brooks",
+    "born": "1890-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sammy_Brooks_(footballer)",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1890-03-28 from Wikidata (SPARQL, exact name + club in his club list), article Sammy_Brooks_(footballer); named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "sid-bishop-1865",
+    "firstName": "Sid",
+    "lastName": "Bishop",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1923_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tancy-lea-1865",
+    "firstName": "Tancy",
+    "lastName": "Lea",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "ted-hufton-1892",
+    "firstName": "Ted",
+    "lastName": "Hufton",
+    "born": "1892-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Hufton",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1892-11-25 from Wikidata (SPARQL, exact name + club in his club list), article Ted_Hufton; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "ted-parry-1892",
+    "firstName": "Ted",
+    "lastName": "Parry",
+    "born": "1892-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Parry",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1892-12-09 from Wikidata (SPARQL, exact name + club in his club list), article Ted_Parry; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "ted-vizard-1889-2",
+    "firstName": "Ted",
+    "lastName": "Vizard",
+    "born": "1889-06-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Vizard",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1889-06-07 from Wikidata (SPARQL, exact name + club in his club list), article Ted_Vizard; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "tom-bromilow-1894",
+    "firstName": "Tom",
+    "lastName": "Bromilow",
+    "born": "1894-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Bromilow",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1894-10-07 from Wikidata (SPARQL, exact name + club in his club list), article Tom_Bromilow; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "tom-brophy-1865",
+    "firstName": "Tom",
+    "lastName": "Brophy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-duxbury-1865",
+    "firstName": "Tom",
+    "lastName": "Duxbury",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-hamilton-1865",
+    "firstName": "Tom",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tom-parker-1897",
+    "firstName": "Tom",
+    "lastName": "Parker",
+    "born": "1897-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Parker_(footballer,_born_1897)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1897-11-19 from Wikidata (SPARQL, exact name + club in his club list), article Tom_Parker_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "tommy-allen-1897",
+    "firstName": "Tommy",
+    "lastName": "Allen",
+    "born": "1897-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Allen_(footballer,_born_1897)",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "R-104: birth 1897-05-01 from Wikidata (SPARQL, exact name + club in his club list), article Tommy_Allen_(footballer,_born_1897); named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season."
+  },
+  {
+    "id": "tommy-clay-1865",
+    "firstName": "Tommy",
+    "lastName": "Clay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "tommy-lucas-1895",
+    "firstName": "Tommy",
+    "lastName": "Lucas",
+    "born": "1895-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Lucas",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: birth 1895-09-20 from Wikidata (SPARQL, exact name + club in his club list), article Tommy_Lucas; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
+  },
+  {
+    "id": "tommy-roberts-1865",
+    "firstName": "Tommy",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "val-gregory-1888",
+    "firstName": "Val",
+    "lastName": "Gregory",
+    "born": "1888-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Val_Gregory",
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1888-02-14 from Wikidata (SPARQL, exact name + club in his club list), article Val_Gregory; named on https://en.wikipedia.org/wiki/1921_FA_Cup_final."
+  },
+  {
+    "id": "vic-watson-1897",
+    "firstName": "Vic",
+    "lastName": "Watson",
+    "born": "1897-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vic_Watson",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: birth 1897-11-10 from Wikidata (SPARQL, exact name + club in his club list), article Vic_Watson; named on https://en.wikipedia.org/wiki/1923_FA_Cup_final."
+  },
+  {
+    "id": "walter-weaver-1898",
+    "firstName": "Walter",
+    "lastName": "Weaver",
+    "born": "1898-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Weaver_(footballer)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "R-104: birth 1898-11-09 from Wikidata (SPARQL, exact name + club in his club list), article Walter_Weaver_(footballer); named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season."
+  },
+  {
+    "id": "william-bennett-1865",
+    "firstName": "William",
+    "lastName": "Bennett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  },
+  {
+    "id": "willie-cunningham-1865",
+    "firstName": "Willie",
+    "lastName": "Cunningham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "R-104: named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
+  }
+]

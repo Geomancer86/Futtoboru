@@ -1,0 +1,220 @@
+[
+  {
+    "id": "ashington",
+    "name": "Ashington",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C."
+    ],
+    "notes": "R-104: Northumberland pit town; Ashington AFC, Portland Park; Third Division North 1921-29. No census or coordinates sourced."
+  },
+  {
+    "id": "durham-city",
+    "name": "Durham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-104: Durham City AFC, Kepier Haughs (1920-23) and Holiday Park; Third Division North 1921-28. No census or coordinates sourced."
+  },
+  {
+    "id": "nelson-lancashire",
+    "name": "Nelson",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "R-104: Lancashire cotton town (now Borough of Pendle); Nelson FC, Seedhill; Third Division North champions 1922-23. No census or coordinates sourced."
+  },
+  {
+    "id": "wigan",
+    "name": "Wigan",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "R-104: Wigan Borough (1920-31), Springfield Park; the rugby league town. No census or coordinates sourced."
+  },
+  {
+    "id": "birkenhead",
+    "name": "Birkenhead",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+    ],
+    "notes": "R-104: Tranmere Rovers, Prenton Park (Tranmere was a township absorbed into Birkenhead). No census or coordinates sourced."
+  },
+  {
+    "id": "rochdale",
+    "name": "Rochdale",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
+    ],
+    "notes": "R-104: Rochdale AFC, Spotland (opened 1920). No census or coordinates sourced."
+  },
+  {
+    "id": "southport",
+    "name": "Southport",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-104: Southport FC (Southport Central 1888 -> Vulcan 1918 -> Southport 1921), Haig Avenue from 1905-06. No census or coordinates sourced."
+  },
+  {
+    "id": "stalybridge",
+    "name": "Stalybridge",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-104: Stalybridge Celtic, Bower Fold; Third Division North 1921-23. No census or coordinates sourced."
+  },
+  {
+    "id": "barrow-in-furness",
+    "name": "Barrow-in-Furness",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "R-104: Barrow AFC, Holker Street from 1909 (the shipbuilding town on the Furness peninsula, then Lancashire). No census or coordinates sourced."
+  },
+  {
+    "id": "halifax",
+    "name": "Halifax",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "R-104: Halifax Town, The Shay from 1921. No census or coordinates sourced."
+  },
+  {
+    "id": "hartlepool",
+    "name": "Hartlepool",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-104: Hartlepools United, Victoria Ground; the club represented both West Hartlepool and old Hartlepool. No census or coordinates sourced."
+  },
+  {
+    "id": "swansea",
+    "name": "Swansea",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+    ],
+    "notes": "R-104: Swansea Town (1912), Vetch Field. No census or coordinates sourced."
+  },
+  {
+    "id": "newport-gwent",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+    ],
+    "notes": "R-104: Newport County (1912), Somerton Park; Lysaght's Orb Works. No census or coordinates sourced."
+  },
+  {
+    "id": "charlton",
+    "name": "Charlton",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    ],
+    "notes": "R-104: Charlton Athletic (1905), The Valley from 1919; district of south-east London (staged as the club's home, no census). No coordinates sourced."
+  },
+  {
+    "id": "south-shields",
+    "name": "South Shields",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_A.F.C."
+    ],
+    "notes": "R-104: South Shields (the first club, 1899, Horsley Hill) Second Division 1919-30. No census or coordinates sourced."
+  },
+  {
+    "id": "aberdare",
+    "name": "Aberdare",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+    ],
+    "notes": "R-104: Aberdare Athletic, the Athletic Ground; Third Division South 1921-27. No census or coordinates sourced."
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    ],
+    "notes": "R-104: Leeds United from 17 Oct 1919, Elland Road. No census or coordinates sourced."
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+    ],
+    "notes": "R-104: Wembley Park, site of the Empire Stadium (opened 28 April 1923, the first FA Cup final there). Coordinates of the stadium from its page: 51 33 20 N, 0 16 47 W.",
+    "lat": 51.5556,
+    "lon": -0.2797
+  }
+]

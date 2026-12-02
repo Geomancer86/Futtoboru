@@ -1,0 +1,69 @@
+[
+  {
+    "club": "burnley",
+    "players": [
+      "joe-anderson-1895",
+      "alf-basnett-1893",
+      "frank-birchenough-1898",
+      "tommy-boyle-1865",
+      "tom-brophy-1865",
+      "benny-cross-1898",
+      "jerry-dawson-1888",
+      "george-douglas-1893",
+      "bert-freeman-1885",
+      "george-halley-1865",
+      "cliff-jones-1865",
+      "bob-kelly-1893",
+      "jack-lane-1898",
+      "james-lindsay-1891",
+      "bob-mcgrory-1891",
+      "len-moorwood-1888",
+      "billy-morgan-1896",
+      "eddie-mosscrop-1892",
+      "billy-nesbitt-1865",
+      "len-smelt-1885",
+      "bill-taylor-1865-2",
+      "david-taylor-1865-3",
+      "billy-watson-1865",
+      "walter-weaver-1898"
+    ],
+    "notes": "R-104: the 24 men with first-team appearances in the Wikipedia season page's squad table (all competitions, friendlies excluded); manager John Haworth, captain Tommy Boyle. George Richardson and John Pearson (signed, no appearances) and Thomas Jackson (squad until Jan 1921, friendly only) left out. Sources: https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season",
+    "ground": "turf-moor"
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "alex-hunter-1895",
+      "tommy-clay-1865",
+      "bob-mcdonald-1895",
+      "bert-smith-1865",
+      "charlie-walters-1897",
+      "arthur-grimsdell-1894",
+      "jimmy-banks-1893",
+      "jimmy-seed-1895",
+      "jimmy-cantrell-1865",
+      "bert-bliss-1890",
+      "jimmy-dimmock-1900"
+    ],
+    "notes": "R-104: the XI of the 23 April 1921 FA Cup final only (not a squad list); manager Peter McWilliam, captain Arthur Grimsdell. The match page's team headings are swapped (the XI under 'Wolves' is Tottenham's); assigned by the scorer Jimmy Dimmock. Source: https://en.wikipedia.org/wiki/1921_FA_Cup_final",
+    "ground": "white-hart-lane"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "noel-george-1897",
+      "maurice-woodward-1891",
+      "george-marshall-1865-2",
+      "val-gregory-1888",
+      "joe-hodnett-1896",
+      "alf-riley-1865",
+      "tancy-lea-1865",
+      "frank-burrill-1865",
+      "george-edmonds-1893",
+      "arthur-potts-1888",
+      "sammy-brooks-1890"
+    ],
+    "notes": "R-104: the XI of the 23 April 1921 FA Cup final only (not a squad list); manager Jack Addenbrooke, captain Val Gregory. Headings swapped on the page; assigned by the scorer. Source: https://en.wikipedia.org/wiki/1921_FA_Cup_final",
+    "ground": "molineux"
+  }
+]
