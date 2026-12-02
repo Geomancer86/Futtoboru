@@ -31,3 +31,10 @@ Both 1945-46 tables: 22 rows, W+D+L = 42, 2W+D = points, descending points: all 
 1. England 1946-47 to 1949-50: the resumed League (Manchester United champions 1947, Portsmouth 1949 and 1950), FA Cup finals 1947-50 with XIs, England official internationals with RSSSF XIs (eng-intres40/50), the 1950 World Cup.
 2. Wartime Scotland and Wales: Southern League and Scottish regional leagues, wartime internationals (Scottish and Welsh XIs from the same RSSSF page).
 3. The 1945 Services XI and FA tours abroad (Paris, Brussels 1944-45) and clubs lost to bombing (grounds: Stamford Bridge, Highbury, Old Trafford damaged).
+
+## Fold (R-134, 2026-12-02)
+- `incoming/R-134/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 91 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945-46/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
