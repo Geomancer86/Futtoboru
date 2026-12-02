@@ -12029,12 +12029,12 @@
     "name": "Dynamo Kyiv",
     "fullName": "Kyivan Proletarian Sport Society Dynamo",
     "founded": 1927,
-    "country": "russia",
+    "country": "ukraine",
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv"
     ],
-    "notes": "R-173: founded 13 May 1927 (the statute of the Kyivan Proletarian Sport Society Dynamo was registered), a branch of the all-Union Dynamo society; first match 1 July 1928 (2-1 loss in Bila Tserkva); Kyiv city champions 1928; Dynamo stadium opened 12 June 1933; founder member of the first Soviet Top League in 1936 (second). Soviet Cup winners 1954; league runners-up 1951 and 1960; Soviet champions in 1961, four points ahead of Torpedo Moscow, the first non-Moscow champions. Staged under russia (Soviet Union) as the staging pack has no Ukraine records. Supplied three men to the 1962 World Cup squad of the Soviet Union."
+    "notes": "R-173: founded 13 May 1927 (the statute of the Kyivan Proletarian Sport Society Dynamo was registered), a branch of the all-Union Dynamo society; first match 1 July 1928 (2-1 loss in Bila Tserkva); Kyiv city champions 1928; Dynamo stadium opened 12 June 1933; founder member of the first Soviet Top League in 1936 (second). Soviet Cup winners 1954; league runners-up 1951 and 1960; Soviet champions in 1961, four points ahead of Torpedo Moscow, the first non-Moscow champions. Staged under russia (Soviet Union) as the staging pack has no Ukraine records. Supplied three men to the 1962 World Cup squad of the Soviet Union. PM (R-250 flag): country set to ukraine (the club is in Kyiv; the validator now accepts ukraine); its Soviet-era league seasons stay under the USSR competition."
   },
   {
     "id": "esporte-clube-bahia",
@@ -17465,5 +17465,601 @@
       "https://es.wikipedia.org/wiki/Atlético_Torino"
     ],
     "notes": "R-247: infobox and lead founding 20 March 1957 in Talara, Piura (the history section says 1952: the page contradicts itself); founded by a group led by Cosme Maldonado Luna and named by vote after Torino of Turin; no former names printed. Garnet and white. Ground Estadio Campeonísimo, capacity 8,000, opened 1977. Copa Perú 1970, 1975, 1977, 1982 and 1994 (a record); first division 1970, relegated after 1973; national runner-up 1980 and 1981 Copa Libertadores (no win); relegated again after 1997; Segunda División 2009-2016. First 100,000 of 101,470 characters read."
+  },
+  {
+    "id": "halmstads-bk",
+    "name": "Halmstad",
+    "fullName": "Halmstads Bollklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halmstads_BK"
+    ],
+    "notes": "R-250: infobox founding 7 February 1914; the text says a group of youngsters met at Hotel Lugnet in 1913 (the page does not name it as the founding place). Ground Orjans Vall, Halmstad, capacity 10,873, built 1922 as printed. Allsvenskan winners 1976, 1979, 1997 and 2000; runners-up 1954-55 and 2004; Svenska Cupen winners 1994-95 (3-1 over AIK in the final); Superettan 2020. Freddie Ljungberg sold to Arsenal in 1998. Colours not printed in text. Former names: none printed. First 100,000 of 108,866 characters read.",
+    "founded": 1914
+  },
+  {
+    "id": "hammarby-if",
+    "name": "Hammarby",
+    "fullName": "Hammarby Idrottsforening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hammarby_IF"
+    ],
+    "notes": "R-250: page prints 10 April 1889 as Hammarby Roddforening (a rowing club) and 7 March 1897 as Hammarby Idrottsforening, in Sodermalm, Stockholm. The page is the multi-sport club; football champions in 2001 (first title), Swedish Cup 2021. Hammarby IP (Kanalplan) built 1915, opened 15 September 1915, capacity not printed; Tele2 Arena for men's football. Green and white. Nothing is printed for 1994-2002 apart from a 1999 reorganisation into an alliance association.",
+    "founded": 1889,
+    "nameHistory": [
+      {
+        "name": "Hammarby Roddforening",
+        "from": 1889,
+        "to": 1897,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hammarby_IF"
+        ]
+      },
+      {
+        "name": "Hammarby Idrottsforening",
+        "from": 1897,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hammarby_IF"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "herfolge-bk",
+    "name": "Herfolge",
+    "fullName": "Herfolge Boldklub 1921",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herf%C3%B8lge_Boldklub"
+    ],
+    "notes": "R-250: page prints founded 1921, based in Herfolge, a southern suburb of Koge; founding place and former names not printed. Danish Superliga champions 1999-2000 (first of 12); season table 1998-99 5th, 2000-01 11th, 2001-02 5th of 16 in the 1. Division. Ground Herfolge Stadion, capacity and opening not printed. Colours not printed in text.",
+    "founded": 1921
+  },
+  {
+    "id": "fk-obilic",
+    "name": "Obilic",
+    "fullName": "Fudbalski klub Obilic",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Obili%C4%87"
+    ],
+    "notes": "R-250: infobox founding 1 August 1924, place not printed; Cuburac after the Second World War (year not printed), Obilic restored in 1952 after the merger with FK Sumadija. Ground Obilic Stadium, capacity 4,600 (infobox) or about 4,550 (text), opening not printed. FR Yugoslavia First League winners 1997-98, runners-up 1998-99, third 1999-2000 and 2000-01, fourth 2001-02; First B League winners 1996-97, first-league debut 1995-96; FR Yugoslavia Cup runners-up 1994-95 (to Red Star) and 1997-98 (to Partizan). Europe: Cup Winners' Cup 1995-96, Champions League and UEFA Cup 1998-99. Nickname Vitezovi (the Knights).",
+    "founded": 1924
+  },
+  {
+    "id": "rts-widzew-lodz",
+    "name": "Widzew Lodz",
+    "fullName": "Robotnicze Towarzystwo Sportowe Widzew Lodz",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Widzew_%C5%81%C3%B3d%C5%BA"
+    ],
+    "notes": "R-250: infobox TMRF Widzew 25 November 1910 and RTS Widzew 24 January 1922; the lead says formed in 1922 and later named itself the successor of TMRF Widzew (first club of the Widzew district of Lodz). Ground Widzew Lodz Stadium, capacity 18,018, opening not printed. Red and white. Ekstraklasa champions 1980-81, 1981-82, 1995-96, 1996-97; Polish Cup 1984-85; Super Cup 1996. First 100,000 of 138,467 characters read.",
+    "founded": 1910
+  },
+  {
+    "id": "lks-lodz",
+    "name": "LKS Lodz",
+    "fullName": "Lodzki Klub Sportowy S.A.",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C5%81KS_%C5%81%C3%B3d%C5%BA"
+    ],
+    "notes": "R-250: page prints founded 1908, place and former names not printed. Ground Wladyslaw Krol Municipal Stadium, capacity 18,033, opening not printed. Ekstraklasa champions 1958 and 1997-98; Polish Cup winners 1956-57, runners-up 1993-94; Super Cup runners-up 1994 and 1998; Cup Winners' Cup 1994-95, Champions League and UEFA Cup 1998-99. Colours not printed in text.",
+    "founded": 1908
+  },
+  {
+    "id": "fc-slovan-liberec",
+    "name": "Slovan Liberec",
+    "fullName": "Football Club Slovan Liberec, a.s.",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Slovan_Liberec"
+    ],
+    "notes": "R-250: page prints TJ Slovan Liberec formed 12 July 1958. Names as printed: TJ Slovan Elitex Liberec (1980s), FC Slovan Liberec (announced 1993), FC Slovan WSK Liberec (1993), FC Slovan WSK Vratislav Liberec (1994), FC Slovan Liberec again from 1995. Ground Stadion u Nisy, capacity 9,900, opening not printed. Blue and white, nickname Modrobili. Czech First League winners 2001-02, 2005-06, 2011-12; Czech Cup 1999-2000 (2-1 over Banik Ratiskovice) and 2014-15. First 100,000 of 125,000 characters read.",
+    "founded": 1958,
+    "nameHistory": [
+      {
+        "name": "FC Slovan WSK Liberec",
+        "from": 1993,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Slovan_Liberec"
+        ]
+      },
+      {
+        "name": "FC Slovan WSK Vratislav Liberec",
+        "from": 1994,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Slovan_Liberec"
+        ]
+      },
+      {
+        "name": "FC Slovan Liberec",
+        "from": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Slovan_Liberec"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-shakhtar-donetsk",
+    "name": "Shakhtar Donetsk",
+    "fullName": "Football Club Shakhtar Donetsk",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk"
+    ],
+    "notes": "R-250: page prints founded 24 May 1936; Stakhanovets 1936-46, Shakhtyor (Shakhtar) 1946-92, FC Shakhtar from 1992. Black and orange (official since 1961). Ukrainian Cup 1994-95 (on penalties 7-6 over Dnipro), 1996-97, 2000-01 and 2001-02; first Ukrainian Premier League title 2001-02, runners-up 1996-97 to 2000-01; Soviet Top League runners-up 1975 and 1979; Soviet Cup 1961, 1962, 1980, 1983. The page names Arena Lviv (capacity 34,915) as present home from 2023-24; the 1994-2002 ground is not printed, so no ground is staged. The honours list and the prose differ on the 2002 cup. First 100,000 of 278,326 characters read.",
+    "founded": 1936,
+    "nameHistory": [
+      {
+        "name": "Stakhanovets",
+        "from": 1936,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk"
+        ]
+      },
+      {
+        "name": "Shakhtyor",
+        "from": 1946,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk"
+        ]
+      },
+      {
+        "name": "FC Shakhtar",
+        "from": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-spartak-vladikavkaz",
+    "name": "Spartak Vladikavkaz",
+    "fullName": "Football Club Spartak Vladikavkaz",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+    ],
+    "notes": "R-250: page prints founded 1921 (place not printed; the city is Vladikavkaz, formerly Ordzhonikidze, North Ossetia-Alania). Names as printed: Spartak Ordzhonikidze 1937-1990, Spartak Vladikavkaz 1990-1994, Spartak-Alania Vladikavkaz 1995-1996 (and 2003), Alania Vladikavkaz 1997-2002 (also 2004-05 and 2007-2016), Spartak again 2006 and from 2016; dissolved 2020. Ground Republican Spartak Stadium, capacity 32,464, opening not printed. Russian Premier League winners 1995, runners-up 1992 and 1996; Soviet First League 1969 and 1990; Russian Cup runners-up 2010-11. The table events call the club Spartak-Alania, Alania and Spartak Vladikavkaz (one id).",
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "Spartak Ordzhonikidze",
+        "from": 1937,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+        ]
+      },
+      {
+        "name": "Spartak Vladikavkaz",
+        "from": 1990,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+        ]
+      },
+      {
+        "name": "Spartak-Alania Vladikavkaz",
+        "from": 1995,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+        ]
+      },
+      {
+        "name": "Alania Vladikavkaz",
+        "from": 1997,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nk-zagreb",
+    "name": "NK Zagreb",
+    "fullName": "Nogometni klub Zagreb",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Zagreb"
+    ],
+    "notes": "R-250: page prints founded 1908 as HSK Zagreb (place not printed). Names as printed: Hrvatski sportski klub Zagreb 1908-June 1912; Hrvatski tipografski sportski klub Zagreb June 1912-July 1918; Sportski klub Plamen July 1919-1920; Sportski klub Zagreb 1920-June 1941; Fiskulturno drustvo Zagreb 10 October 1946-1950; NK Zagreb 1950-1960; Graficki NK Zagreb 1960-1961; NK Zagreb from 1961. A different club from Dinamo Zagreb (Croatia Zagreb in 1994-2002) and from Concordia and Gradanski. Croatian First League winners 2001-02, runners-up 1992 and 1993-94; Croatian Cup runners-up 1996-97 (1-2 to Croatia Zagreb). Present ground Nogometni centar ZAGREBello, capacity 1,000, opening not printed (the 1994-2002 ground is not printed). First 100,000 of 144,748 characters read.",
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Hrvatski sportski klub Zagreb",
+        "from": 1908,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      },
+      {
+        "name": "Hrvatski tipografski sportski klub Zagreb",
+        "from": 1912,
+        "to": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      },
+      {
+        "name": "Sportski klub Plamen",
+        "from": 1919,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      },
+      {
+        "name": "Sportski klub Zagreb",
+        "from": 1920,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      },
+      {
+        "name": "Fiskulturno drustvo Zagreb",
+        "from": 1946,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      },
+      {
+        "name": "Graficki nogometni klub Zagreb",
+        "from": 1960,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Zagreb"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-tirol-innsbruck",
+    "name": "Tirol Innsbruck",
+    "fullName": "Fussballclub Tirol Innsbruck",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tirol_Innsbruck"
+    ],
+    "notes": "R-250: page prints founded 1993 (place not printed), at first named FC Innsbruck Tirol (year of change not printed); existed between 1993 and 2002 when bankruptcy was declared. Ground Tivoli-Neu, capacity 17,200, opening not printed. Austrian champions 1999-2000, 2000-01, 2001-02; Austrian Cup runner-up 2000-01 (1-2 to FC Karnten after extra time). A different club from the staged FC Swarovski Tirol (dissolved 1992) per the FC Swarovski Tirol record.",
+    "founded": 1993
+  },
+  {
+    "id": "fc-zenit-saint-petersburg",
+    "name": "Zenit",
+    "fullName": "Football Club Zenit",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Zenit_Saint_Petersburg"
+    ],
+    "notes": "R-250: infobox founding 25 May 1925; the lead says 1925 (or 1914, according to some Russian sources); predecessors Murzinka (1914), Bolshevik (from 1924) and Stalinets (1925); the name Zenit was registered in 1936. Relegated in 1992, back in the top flight in 1996; the honours list prints league titles 1984, 2007, 2010 and later but the season table shows 1996 as 1st, which conflicts and is not staged; Russian Cup winners 1998-99 (3-1 over Dynamo Moscow), runners-up 2001-02 (0-2 to CSKA). Present ground Krestovsky Stadium capacity 67,800 (opening not printed); the 1994-2002 ground is not printed. First 100,000 of 302,260 characters read.",
+    "founded": 1925
+  },
+  {
+    "id": "fc-rotor-volgograd",
+    "name": "Rotor Volgograd",
+    "fullName": "Sportivnyi klub Rotor Volgograd",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+    ],
+    "notes": "R-250: page prints founded 1929. Names as printed: Traktorostroitel Stalingrad 1929-1936, Dzerzhinets-STZ Stalingrad 1936, Traktor Stalingrad 1937-47, Torpedo Stalingrad 1948-57, Traktor Stalingrad 1958-60, Traktor Volgograd 1961-69, Stal Volgograd 1970-71, Barrikady Volgograd 1972-74, Rotor Volgograd 1975-2004. Present ground Volgograd Arena capacity 45,568 (since 2018); the 1994-2002 ground is not printed. Russian Premier League runners-up 1993 and 1997; Russian Cup runners-up 1994-95 (lost on penalties 7-8 to Dynamo Moscow); five successive European seasons 1994-95 to 1998-99; King's Cup (Thailand) 1995. First 100,000 of 112,480 characters read.",
+    "founded": 1929,
+    "nameHistory": [
+      {
+        "name": "Traktorostroitel Stalingrad",
+        "from": 1929,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Dzerzhinets-STZ Stalingrad",
+        "from": 1936,
+        "to": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Traktor Stalingrad",
+        "from": 1937,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Torpedo Stalingrad",
+        "from": 1948,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Traktor Stalingrad",
+        "from": 1958,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Traktor Volgograd",
+        "from": 1961,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Stal Volgograd",
+        "from": 1970,
+        "to": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Barrikady Volgograd",
+        "from": 1972,
+        "to": 1975,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      },
+      {
+        "name": "Rotor Volgograd",
+        "from": 1975,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-utrecht",
+    "name": "Utrecht",
+    "fullName": "Football Club Utrecht",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Utrecht"
+    ],
+    "notes": "R-250: page prints founded 1 July 1970 by the merger of VV DOS, Velox and USV Elinkwijk; founding place and former names not printed. Ground Stadion Galgenwaard, capacity 23,750, opening not printed. National champions 1957-58 are listed under VV DOS; KNVB Cup winners 1984-85, 2002-03, 2003-04 (lost the 2001-02 final 2-3 to Ajax after extra time). Colours not printed. First 100,000 of 234,534 characters read.",
+    "founded": 1970
+  },
+  {
+    "id": "nec-nijmegen",
+    "name": "NEC",
+    "fullName": "Nijmegen Eendracht Combinatie",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+    ],
+    "notes": "R-250: page prints founded 15 November 1900 as Eendracht by August Lodenstijn, Antoon Kuypers and Wouter de Lent; merged in April 1910 with NVV Nijmegen into Nijmegen Eendracht Combinatie. Ground Goffertstadion, capacity 12,650 (infobox), opened 1939, rebuilt in the late 1990s to about 12,500. Red shirt with a green chestband and black trim. Second-tier titles 1928, 1929, 1931, 1934; Eerste Divisie 2015; never won the KNVB Cup: lost finals in 1973, 1983, 1994 (to Feyenoord), 2000 (0-2 to Roda JC), 2024 and 2026. First 100,000 of 226,727 characters read.",
+    "founded": 1900
+  },
+  {
+    "id": "fortuna-sittard",
+    "name": "Fortuna Sittard",
+    "fullName": "Fortuna Sittard",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+    ],
+    "notes": "R-250: page prints founded 1 July 1968 as Fortuna Sittardia Combinatie (FSC), the merger of Fortuna '54 (founded 1 June 1954 in Geleen) and Sittardia; the name was changed to Fortuna Sittard in 1979. Ground Fortuna Sittard Stadion, capacity 12,500, new stadium opened November 1999; earlier Stadion De Baandert. KNVB Cup winners 1957 and 1964 (as printed, before the 1968 merger), runners-up 1984 and 1999; Eerste Divisie 1995. Colours not printed. First 100,000 of 153,963 characters read.",
+    "founded": 1968,
+    "nameHistory": [
+      {
+        "name": "Fortuna Sittardia Combinatie",
+        "from": 1968,
+        "to": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+        ]
+      },
+      {
+        "name": "Fortuna Sittard",
+        "from": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sc-campomaiorense",
+    "name": "Campomaiorense",
+    "fullName": "Sporting Clube Campomaiorense",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.C._Campomaiorense"
+    ],
+    "notes": "R-250: page prints founded 1 July 1926, place and former names not printed. Ground Estadio Capitao Cesar Correia, Campo Maior, capacity 7,500, opening not printed. Segunda Liga winners 1996-97; Taca de Portugal runners-up 1998-99 (0-1 to Beira-Mar at the Estadio Nacional); colours changed from green to bordeaux in a marketing campaign (year not printed).",
+    "founded": 1926
+  },
+  {
+    "id": "sc-braga",
+    "name": "Braga",
+    "fullName": "Sporting Clube de Braga",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.C._Braga"
+    ],
+    "notes": "R-250: page prints founded 19 January 1921; place and former names not printed. Ground Estadio Municipal de Braga, capacity 30,286, in use since 2003. Red and white (kit changed to red and white in 1945-46 and 1946-47, modelled on Arsenal). Taca de Portugal 1965-66, 2015-16, 2020-21; Taca da Liga 2012-13, 2019-20, 2023-24; Intertoto 2008. The honours list read does not mention the 1998 Taca final, which the cup event pages show Braga winning against Porto. First 100,000 of 151,414 characters read.",
+    "founded": 1921
+  },
+  {
+    "id": "kvc-westerlo",
+    "name": "Westerlo",
+    "fullName": "Koninklijke Voetbal Club Westerlo",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+    ],
+    "notes": "R-250: infobox founding 5 September 1933; the history section says a predecessor Sportkring De Bist Westerlo was founded in 1917 (the page contradicts itself); names as printed: Bist Sport (1931), Sportkring Westerlo, Westerlo Sport, V.C. Westerlo; Koninklijke prefix added 1996. Ground Het Kuipje, capacity 8,035, opening not printed. Yellow and blue. Belgian Cup winners 2000-01 (1-0 over Lommel), runners-up 2010-11; Supercup runners-up 2001; Second Division runners-up 1996-97.",
+    "founded": 1933
+  },
+  {
+    "id": "panionios-gss",
+    "name": "Panionios",
+    "fullName": "Panionios Gymnastikos Syllogos Smyrnis",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panionios_F.C."
+    ],
+    "notes": "R-250: infobox founding 14 September 1890 as Orpheus Smyrni (music and sports club) in Smyrna; Orpheus and Gymnasion merged in 1898 into Panionios GSS; renamed Neos Panionios FC in December 2001 and Panionios GSS FC again in 2006. Ground Nea Smyrni Stadium, capacity 11,700, built from 1938, first football matches summer 1940. Greek championship runners-up 1950-51 and 1970-71; Greek Cup winners 1979 and 1997-98 (1-0 over Panathinaikos on 29 April 1998); Balkans Cup 1971. Blue, red and white. First 100,000 of 203,793 characters read.",
+    "founded": 1890,
+    "nameHistory": [
+      {
+        "name": "Orpheus Smyrni",
+        "from": 1890,
+        "to": 1898,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Panionios_F.C."
+        ]
+      },
+      {
+        "name": "Neos Panionios",
+        "from": 2001,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Panionios_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ionikos-nikaia",
+    "name": "Ionikos",
+    "fullName": "Ionikos Nikaias",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ionikos_F.C."
+    ],
+    "notes": "R-250: page prints founded 29 June 1965 in Nikaia, Attica, from the merger of Nikaia Sports Union and Aris Piraeus. Ground Neapolis Public Stadium, Nikaia, completed 1965, redeveloped 2000, capacity 5,500. Blue and white. Super League 2 (second tier) winners 1993-94 and 2020-21; Greek Cup runners-up 1999-2000 (0-3 to AEK Athens). First 100,000 of 139,571 characters read.",
+    "founded": 1965
+  },
+  {
+    "id": "genclerbirligi-sk",
+    "name": "Genclerbirligi",
+    "fullName": "Genclerbirligi Spor Kulubu",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gen%C3%A7lerbirli%C4%9Fi_S.K."
+    ],
+    "notes": "R-250: infobox founding 14 March 1923; the text says founded by pupils of Ankara Sultanisi / Ankara Erkek Lisesi (high school students; the page calls the school side Ankara Sultanisi in the 1922-23 Ankara league). Present ground Eryaman Stadium, capacity 20,560, shared since January 2019 (the 1994-2002 ground is not printed). Red and black. Turkish Football Championship 1941 and 1946; Turkish Cup winners 1986-87 and 2000-01 (2-2 with Fenerbahce, 4-1 on penalties), runners-up 2002-03, 2003-04, 2007-08; 1. Lig 1982-83 and 1988-89. First 100,000 of 217,445 characters read.",
+    "founded": 1923
+  },
+  {
+    "id": "yverdon-sport-fc",
+    "name": "Yverdon-Sport",
+    "fullName": "Yverdon-Sport Football Club",
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yverdon-Sport_FC"
+    ],
+    "notes": "R-250: infobox founding 1897 (FC Yverdon); the history section says the club came about in 1948 through a merger of FC Yverdon, FC Concordia and White Star; place not printed. Ground Stade Municipal, capacity 6,600 (1,000 seated), opening not printed. Challenge League winners 1988-89, 1990-91, 1992-93, 1994-95, 2004-05, 2022-23, runners-up 1998-99; Swiss Cup runners-up 2000-01 (0-3 to Servette). Colours not printed.",
+    "founded": 1897
+  },
+  {
+    "id": "grazer-ak",
+    "name": "GAK",
+    "fullName": "Grazer Athletiksport Klub",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grazer_AK"
+    ],
+    "notes": "R-250: infobox founding 18 August 1902; the history section says it was set up eight years after an 1894 match, on Emperor Franz Joseph's 72nd birthday; original name Grazer Athletik-Sport-Club (year not printed). Ground Merkur-Arena (Liebenauer Stadium), capacity 16,364, opening not printed; the 1994-2002 ground is not printed. Austrian Bundesliga winners 2003-04 (runners-up 2002-03, 2004-05); Austrian Cup winners 1980-81, 1999-2000 (on penalties 4-3 over Austria Salzburg), 2001-02 (3-2 over Sturm Graz), 2003-04; First League winners 1974-75, 1992-93, 1994-95. A fan-founded Grazer AC from 2013-14 was declared a continuation on 14 March 2014. Colours not printed. First 100,000 of 115,679 characters read.",
+    "founded": 1902
+  },
+  {
+    "id": "linzer-ask",
+    "name": "LASK",
+    "fullName": "Linzer Athletik-Sport-Klub",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/LASK"
+    ],
+    "notes": "R-250: infobox founding 7 August 1899 as Athletiksportklub Siegfried; names as printed: Linzer Sportclub (first football name, year not printed), Linzer Athletik Sport-Klub (14 September 1919), LASK Linz (May 1997 after the merger with FC Linz), LASK (2017). Present ground Raiffeisen Arena, capacity 19,080, opened 24 February 2023; the 1994-2002 ground is not printed. Black and white. Austrian League 1964-65 and 2025-26; Austrian Cup 1964-65; Cup runners-up 1962-63, 1966-67, 1969-70, 1998-99 (1-1, lost 2-4 on penalties to Sturm Graz) and 2020-21. First 100,000 of 141,921 characters read.",
+    "founded": 1899,
+    "nameHistory": [
+      {
+        "name": "Athletiksportklub Siegfried",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      },
+      {
+        "name": "LASK Linz",
+        "from": 1997,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      },
+      {
+        "name": "LASK",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/LASK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv-ried",
+    "name": "Ried",
+    "fullName": "Sportvereinigung Ried von 1912",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Ried"
+    ],
+    "notes": "R-250: page prints founded 5 May 1912; place and former names not printed. Present ground BWT X Upper Austrian Arena (named Josko Arena in the text), capacity 7,680, opening not printed; the 1994-2002 ground is not printed. Austrian Cup winners 1997-98 (3-1 over Sturm Graz) and 2010-11; 2. Liga champions 2004-05, 2019-20, 2024-25. Colours not printed.",
+    "founded": 1912
   }
 ]

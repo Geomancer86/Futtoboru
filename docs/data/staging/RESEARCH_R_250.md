@@ -25,3 +25,14 @@ Club pages for the other cup winners and finalists: Dnipro, CSKA Kyiv, Karpaty, 
 
 ## Sources (fetch tool)
 en.wikipedia season cup pages and club pages (URLs in each record's `sources`).
+
+## Fold (R-250, 2026-12-02)
+- `incoming/R-250/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 137 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 16 new, 0 identical, 2 differing, 0 squads unioned
+- `text/en/history.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `orjans-vall-halmstad` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `merkur-arena-graz` differs from the top-level record (top-level kept, sources/notes merged)
