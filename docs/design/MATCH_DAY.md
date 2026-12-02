@@ -91,8 +91,8 @@ button there.
 |---|---|---|---|---|
 | Result only | nothing; straight to the report | none | instant result | exists |
 | Minute by minute | the newsprint ticker: goals and voices as their minute comes | about a minute, Space skips | instant result (stored goal minutes, why codes) | ticker exists (CMP-01); voices are new |
-| Watch: key events | the pitch only for goals, disputed goals, injuries, sendings-off; the clock runs on between | 3 to 5 minutes | ECS world | **needs the freeze lifted** |
-| Watch: extended | key events plus shots, saves and appeals upheld | 8 to 12 minutes | ECS world | **needs the freeze lifted** |
+| Watch: key events | the pitch only for goals, disputed goals, injuries, sendings-off; the clock runs on between | 3 to 5 minutes | ECS world | exists (MD-02d: clips of 8 s before, 4 s after, placeholder) |
+| Watch: extended | key events plus shots, saves and appeals upheld | 8 to 12 minutes | ECS world | exists (MD-02d: clips of 5 s before, 3 s after, placeholder) |
 | Watch: full | every minute (today's Watch, with 1x / 2x / 4x and Skip) | 20+ minutes at 4x | ECS world | exists (beta) |
 
 The three levels already exist as data: `MatchEventLevel.KEY / EXTENDED / FULL` classify every event, but the ticker

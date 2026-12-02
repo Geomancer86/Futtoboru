@@ -94,6 +94,14 @@ public final class ReplayBuffer {
 
     /** Replaces this buffer's frames with a chronological copy of {@code other} (same capacity; arrays allocated once). */
     public void copyFrom(ReplayBuffer other) {
+        copyLast(other, Integer.MAX_VALUE);
+    }
+
+    /**
+     * MD-02d: replaces this buffer's frames with a chronological copy of the last {@code frames} frames of
+     * {@code other} (all it holds when it holds fewer); same capacity.
+     */
+    public void copyLast(ReplayBuffer other, int frames) {
         if (other.capacity != capacity) {
             throw new IllegalArgumentException("capacity differs");
         }
@@ -105,10 +113,11 @@ public final class ReplayBuffer {
             data = new float[capacity * other.entities * 3];
             entities = other.entities;
         }
-        int n = other.size();
+        int n = Math.max(0, Math.min(frames, other.size()));
+        int skip = other.size() - n;
         int stride = entities * 3;
         for (int k = 0; k < n; k++) {
-            int s = other.slotOf(k);
+            int s = other.slotOf(skip + k);
             System.arraycopy(other.data, s * stride, data, k * stride, stride);
             ticks[k] = other.ticks[s];
         }

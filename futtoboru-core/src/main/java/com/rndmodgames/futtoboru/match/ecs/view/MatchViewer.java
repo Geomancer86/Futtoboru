@@ -21,6 +21,8 @@ public final class MatchViewer {
     private final ReplayBuffer recorder = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
     private ReplayBuffer replayClip;
     private double replayAt;
+    /** MD-02d: the replay follows the match speed (a lead-in clip) instead of normal speed (the goal replay) */
+    private boolean replayAtMatchSpeed;
     private PreMatchScene intro;
 
     /** A viewer with the default clock and the shipped quality knobs. */
@@ -76,8 +78,8 @@ public final class MatchViewer {
         if (introOn) {
             this.intro.advance(frameSeconds);
         }
-        if (replayClip != null) {
-            replayAt += frameSeconds / world.tickSeconds();
+        if (replayClip != null && !paused) {
+            replayAt += frameSeconds * (replayAtMatchSpeed ? clock.speed() : 1.0) / world.tickSeconds();
             if (replayAt >= replayClip.size() - 1) {
                 stopReplay();
             }
@@ -85,7 +87,7 @@ public final class MatchViewer {
         boolean replaying = replayClip != null;
         int steps = paused || replaying || introOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
-        frame.setPaused(paused && !replaying);
+        frame.setPaused(paused);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
@@ -119,9 +121,18 @@ public final class MatchViewer {
      * the live match: no ticks run until it ends or {@link #stopReplay()}; the simulation stays on the tick it was.
      */
     public void startReplay(ReplayBuffer clip) {
+        startReplay(clip, false);
+    }
+
+    /**
+     * MD-02d: as {@link #startReplay(ReplayBuffer)}; with {@code atMatchSpeed} the clip plays at the match speed
+     * (1x/2x/4x), as the lead-in of a key or extended clip does. A paused viewer holds any replay on its frame.
+     */
+    public void startReplay(ReplayBuffer clip, boolean atMatchSpeed) {
         if (clip == null || clip.size() < 2 || clip.entities() == 0) {
             return;
         }
+        replayAtMatchSpeed = atMatchSpeed;
         replayClip = clip;
         replayAt = 0;
         interpolation.setReplay(clip, 0);
@@ -146,6 +157,34 @@ public final class MatchViewer {
 
     public boolean replaying() {
         return replayClip != null;
+    }
+
+    /** MD-02d: the simulation tick of the replay frame on screen, or the world's tick when not replaying. */
+    public long shownTick() {
+        if (replayClip == null) {
+            return world.tickCount();
+        }
+        int k = (int) Math.floor(replayAt);
+        return replayClip.tickAt(Math.max(0, Math.min(replayClip.size() - 1, k)));
+    }
+
+    /**
+     * MD-02d: runs up to {@code maxTicks} simulation ticks at once, not drawn (positions are still captured and
+     * recorded, so a lead-in clip can show the last of them), stopping early after any tick for which {@code stop}
+     * answers true. It is the same step the live frames run, so the match is the same either way.
+     *
+     * @return ticks run
+     */
+    public int runAhead(int maxTicks, java.util.function.BooleanSupplier stop) {
+        int run = 0;
+        while (run < maxTicks) {
+            step.run();
+            run++;
+            if (stop.getAsBoolean()) {
+                break;
+            }
+        }
+        return run;
     }
 
     private int ballIndex() {
