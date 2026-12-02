@@ -25,3 +25,14 @@
 1. The remaining leagues of the brief (Eredivisie, Primeira Liga, Belgium, Greece, Turkey, Scandinavia, Eastern Europe) 1998-99 to 2001-02 with tables checked in code, and the national cup finals.
 2. UEFA Cup and Cup Winners' Cup 1998-99 to 2001-02 round by round (non-British ties).
 3. Euro 2000 squads (Wikidata births for the national-team men) and the group-match XIs.
+
+## Fold (R-244, 2026-12-02)
+- `incoming/R-244/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 125 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 85 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1998-99/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1999-00/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2000-01/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2001-02/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002-03/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
