@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| HL-B3a headless layout/flow tests (D46) for B3 screens: Authorities, Personal details, Candidates (+opinions/compare/trial), Shortlist, Registrations, Signing proposal | BOOK3PRO | `b3/HL-B3a` | 2026-12-02 |
 | HL-B3b headless layout/flow tests (D46) for B3 screens: Annual meeting, Season page, Committee (motions, supporters), Training (trainer post), Schedule (gate book, open Saturdays), player page buttons | BOOK3PRO | `b3/HL-B3b` | 2026-12-02 |
 | WS fix: FIX-DEBT club debt grows every season (soak: ~13/35 clubs in debt after season 1, 19-20 after 2, 24-27 after 5; lowest balance −£300/season) → the daily verdict is red until fixed | WORKSTATION | `ws/FIX-DEBT` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
