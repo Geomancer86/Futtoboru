@@ -95,12 +95,15 @@ public class GameData {
     public static final String DISCIPLINE_RULE = "discipline-rule";
     // RET-02b retained-list advice weights
     public static final String ADVICE_RULE = "advice-rule";
+    // DATA-INST founding institutions and patrons of clubs (loading is a no-op until a pack ships the files)
+    public static final String INSTITUTION = "institution";
+    public static final String CLUB_LINK = "club-link";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            ADVICE_RULE);
+            ADVICE_RULE, INSTITUTION, CLUB_LINK);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -119,6 +122,9 @@ public class GameData {
             "readWriteIfSigns" };
     static final int READ_WRITE_LEVELS = 4;
 
+    static final Pattern LINK_ID_RE = Pattern
+            .compile("^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*){2}$");
+    static final Pattern LINK_DATE_RE = Pattern.compile("^\\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))?$");
     static final Pattern ID_RE = Pattern.compile("^([a-z0-9]+(-[a-z0-9]+)*\\.)?[a-z0-9]+(-[a-z0-9]+)*$");
     static final Pattern DATE_RE = Pattern.compile("^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$");
     static final Pattern DATETIME_RE = Pattern.compile("^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}$");
@@ -157,6 +163,13 @@ public class GameData {
                 "cup-final-won", "absence", "band", "hysteresis", "legend-damping", "jitter")));
         // G-09 (same list as tools/data/validate.py)
         ENUMS.put("training_group", new TreeSet<>(Arrays.asList("physical", "technical", "rest")));
+        // DATA-INST (same lists as tools/data/validate.py)
+        ENUMS.put("institution_type", new TreeSet<>(Arrays.asList("church", "cricket", "rugby", "old-boys", "pub",
+                "brewery", "works", "railway", "school", "athletic")));
+        ENUMS.put("link_relation", new TreeSet<>(Arrays.asList("founded-by", "landlord", "patron", "absorbed",
+                "meeting-place", "section-of", "works-team-of")));
+        ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
+        ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
         ENUMS.put("rule_kind", new TreeSet<>(Arrays.asList("registration", "residence", "second-registration-consent",
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
@@ -365,6 +378,13 @@ public class GameData {
                 "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // DATA-INST: a club_link names exactly one of institution | person
+        spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
+                "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
+        spec("club_link", "id", "str!", "club", "ref:club!", "institution", "ref:institution", "person",
+                "ref:person", "relation", "enum:link_relation!", "from", "str!", "until", "str", "channels",
+                "enums:link_channel!", "strength", "int!", "endReason", "enum:link_end_reason", "confidence",
+                "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("fan_rule", "id", "str!", "rule", "enum:fan_rule_kind!", "value", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
@@ -413,6 +433,8 @@ public class GameData {
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
+        PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
+        PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
@@ -1088,7 +1110,8 @@ public class GameData {
         checkRules(v, specName, where);
         if (spec.containsKey("id")) {
             JsonValue id = v.get("id");
-            if (id != null && id.isString() && !ID_RE.matcher(id.asString()).matches()) {
+            Pattern idRe = "club_link".equals(specName) ? LINK_ID_RE : ID_RE;
+            if (id != null && id.isString() && !idRe.matcher(id.asString()).matches()) {
                 report.error(where, "bad id `" + id.asString()
                         + "` (lower-case slug like `preston-north-end`; mods: `author.slug`)");
             }
@@ -1506,6 +1529,13 @@ public class GameData {
             checkSourced(v, where);
             checkFanRule(v, where);
             return;
+        case "institution":
+            checkLinkSources(v, where);
+            return;
+        case "club_link":
+            checkLinkSources(v, where);
+            checkClubLink(v, where);
+            return;
         case "pool_region":
         case "upbringing":
         case "pool_person":
@@ -1722,6 +1752,39 @@ public class GameData {
 
     /** G-02: 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1 (each kind once: validate.py). */
     /** G-10: legend-damping and jitter are shares 0..1, the band positive (the cross-rule checks are validate.py's). */
+    /** DATA-INST: no source, no record (D14), whatever the confidence. */
+    private void checkLinkSources(JsonValue v, String where) {
+        if (countSources(v) == 0) {
+            report.error(where + ".sources", "empty (every institution and link needs a source)");
+        }
+    }
+
+    /** DATA-INST, same checks as validate.py check_club_link: exactly one of institution | person, dates, strength. */
+    private void checkClubLink(JsonValue v, String where) {
+        int held = (v.get("institution") != null && !v.get("institution").isNull() ? 1 : 0)
+                + (v.get("person") != null && !v.get("person").isNull() ? 1 : 0);
+        if (held != 1) {
+            report.error(where, "a club link needs exactly one of `institution` / `person`");
+        }
+        for (String k : new String[] { "from", "until" }) {
+            JsonValue x = v.get(k);
+            if (x != null && x.isString() && !LINK_DATE_RE.matcher(x.asString()).matches()) {
+                report.error(where + "." + k, "`" + x.asString() + "` is not a year (1878) or a date (1878-05-01)");
+            }
+        }
+        JsonValue a = v.get("from");
+        JsonValue b = v.get("until");
+        if (a != null && b != null && a.isString() && b.isString()
+                && LINK_DATE_RE.matcher(a.asString()).matches() && LINK_DATE_RE.matcher(b.asString()).matches()
+                && b.asString().substring(0, 4).compareTo(a.asString().substring(0, 4)) < 0) {
+            report.error(where, "`until` " + b.asString() + " is before `from` " + a.asString());
+        }
+        JsonValue s = v.get("strength");
+        if (s != null && s.isLong() && (s.asLong() < 0 || s.asLong() > 3)) {
+            report.error(where + ".strength", s.asLong() + " is outside 0-3");
+        }
+    }
+
     private void checkFanRule(JsonValue v, String where) {
         String rule = v.getString("rule", "");
         JsonValue x = v.get("value");

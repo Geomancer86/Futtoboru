@@ -282754,5 +282754,19 @@
       "https://en.wikipedia.org/wiki/2002_UEFA_Super_Cup"
     ],
     "notes": "R-244: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: feyenoord); no Wikipedia article read. Country = the nation of his club (nationality not read). Played in the final staged as super-cup-real-madrid-feyenoord."
+  },
+  {
+    "id": "charles-massey",
+    "firstName": "Charles",
+    "lastName": "Massey",
+    "born": "1855-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml",
+      "https://burnley.gov.uk/council-democracy/stocks-massey/",
+      "docs/data/history/clubs/burnley.md"
+    ],
+    "notes": "Not a player: Burnley's early benefactor, the main source of club income in the 1880s (Clarets Mad); staged for the club link burnley--charles-massey--patron (DATA-INST). Brother of Edward Stocks Massey (1850-1909); both became partners in Massey's Brewery, Burnley, in 1883 (Burnley council page, which gives Charles no dates). Birth year NOT found: 1855-01-01 is a placeholder (a guess near his brother Edward, b. 1850), never show it. Some secondary pages call him C. J. Massey; initials unverified."
   }
 ]

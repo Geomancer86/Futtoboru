@@ -322,6 +322,17 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 
 `contracts/advice.json` (pack level, `advice-rule`: `id`, `value`, `confidence`; ids 1112-1150), all `placeholder`: the retained-list advice (RET-02b). Trainer thresholds (`form-*`, `*-share`, `age-*`, `condition-poor-below`, `long-injury-days`, `spirits-low-below`) and weights (`w-<reason>`), his verdict cuts (`trainer-keep-from`, `trainer-cheap-from`, `cheap-wage-share`); committee thresholds (`wage-low-upto`, `wage-high-from`, `crowd-*-tier`) and weights that only order its reasons (its verdict is `CommitteeView`, the 1 May rule). Read by `engine/contracts/RetainedAdvice`.
 
+## Institutions and club links (DATA-INST, D42)
+Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
+`docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files
+(no core pack has them before promotion).
+- `institution`: `id`, `name`, `type` (church, cricket, rugby, old-boys, pub, brewery, works, railway, school, athletic),
+  `founded` (year, optional), `confidence` (verified / unverified / placeholder), `sources` (non-empty), `notes`.
+- `club_link`: `id` (`<club>--<who>--<relation>`), `club`, **exactly one of** `institution` | `person`, `relation`
+  (founded-by, landlord, patron, absorbed, meeting-place, section-of, works-team-of), `from` / `until` (a year or a date,
+  `until` not before `from`), `channels` (ground, members, money, standing, jobs), `strength` 0-3 (a placeholder until
+  tuned), `endReason` (lapsed, quarrel, unknown), `confidence`, `sources` (non-empty), `notes`. Refs must resolve.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|
