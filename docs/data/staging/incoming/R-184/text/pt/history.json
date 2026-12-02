@@ -1,0 +1,25 @@
+{
+ "club": {
+  "gremio-porto-alegre": {
+   "hook": "O clube de Porto Alegre que dominou o Rio Grande do Sul nos anos 1960.",
+   "history": [
+    "O Grêmio foi fundado em 15 de setembro de 1903 no Salão Grau, restaurante de um hotel no centro de Porto Alegre, numa reunião de 32 homens; a página cita Cândido Dias da Silva, que trouxe uma bola de couro à cidade. Veste azul, preto e branco e joga no Olímpico desde 1954.",
+    "Foi campeão gaúcho todos os anos de 1962 a 1968, conquistou invicto o Sul-Brasileiro de 1962 e chegou às semifinais da Taça Brasil em 1963 e 1967. Em 1967 ficou em quarto lugar no quadrangular final do Torneio Roberto Gomes Pedrosa."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Foot-Ball_Porto_Alegrense"
+   ]
+  },
+  "fortaleza-esporte-clube": {
+   "hook": "O clube cearense que chegou à final da Taça Brasil de 1968.",
+   "history": [
+    "O Fortaleza foi fundado em 18 de outubro de 1918 por um grupo liderado por Alcides Santos e adotou o azul, branco e vermelho da bandeira francesa, primeiro em listras verticais e, a partir dos anos 1930, horizontais. Conquistou o Campeonato Cearense 22 vezes até 1969.",
+    "Em 1968 chegou à final da Taça Brasil, eliminando o Náutico na semifinal, mas perdeu para o Botafogo depois de empatar por 2 a 2 em casa. Em 1970 foi campeão do Torneio Norte-Nordeste."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Fortaleza_Esporte_Clube"
+   ]
+  }
+ },
+ "person": {}
+}
