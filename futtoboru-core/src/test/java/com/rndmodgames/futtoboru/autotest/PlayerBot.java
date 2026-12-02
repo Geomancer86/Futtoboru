@@ -198,6 +198,11 @@ public final class PlayerBot {
         return game().getGameDate().toLocalDate();
     }
 
+    /** "seed S, date": where an invariant failed. */
+    String where() {
+        return "seed " + seed + ", " + today();
+    }
+
     private RandomSource dice(String what) {
         return dice.fork(what + ":" + today());
     }
@@ -215,6 +220,8 @@ public final class PlayerBot {
         for (int press = 0; press < 8; press++) {
             readInbox();
             manageClub();
+            // INV-01: every stop the player faces has a legal action that moves the day forward
+            GameInvariants.wayForward(where(), game(), GameInvariants.Stop.of(engine(), game()));
             int action = engine().getNextGameAction();
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
                 presses++;
@@ -233,6 +240,8 @@ public final class PlayerBot {
             if (!game().getGameDate().equals(before)) {
                 return fitBefore;
             }
+            // INV-01: Continue returned without moving the day: something else must
+            GameInvariants.wayForward(where(), game(), GameInvariants.Stop.of(engine(), game()));
         }
         throw new AssertionError("seed " + seed + ", " + before.toLocalDate()
                 + ": the day does not move on after 8 presses (next action " + engine().getNextGameAction() + ")");
