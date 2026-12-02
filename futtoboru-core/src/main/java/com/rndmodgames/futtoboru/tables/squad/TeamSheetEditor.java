@@ -102,8 +102,8 @@ public class TeamSheetEditor extends VisTable {
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
 
-        // U-20: two columns of cards: the eleven on the left; shape, style and captain with the warnings, then the
-        // reserves (the squad men not on the sheet) on the right
+        // U-20: two columns of cards: the eleven and then the reserves (the squad men not on the sheet) on the left;
+        // shape, style and captain with the warnings on the right
         VisTable tactics = card("team_sheet_tactics_heading");
         VisTable head = new VisTable(true);
         head.add(UiTooltips.tip(new VisLabel(LanguageModLoader.getValue("team_sheet_shape")),
@@ -151,10 +151,11 @@ public class TeamSheetEditor extends VisTable {
                     askSameEleven();
                 }
             });
+            // TEST-01: one under the other (in a row they pushed the right column past a 1280x720 window)
             VisTable helpers = new VisTable(true);
-            helpers.add(auto).left();
-            helpers.add(best).left();
-            helpers.add(same).left();
+            helpers.add(auto).left().growX().row();
+            helpers.add(best).left().growX().row();
+            helpers.add(same).left().growX();
             tactics.add(helpers).left().padTop(UiTheme.space("xs"));
             tactics.row();
         }
@@ -251,13 +252,15 @@ public class TeamSheetEditor extends VisTable {
         }
         reserves.add(restRows).left();
 
-        VisTable side = new VisTable(true);
-        side.add(tactics).growX().top();
-        side.row();
-        side.add(reserves).growX().top().padTop(UiTheme.space("sm"));
+        // TEST-01: the eleven with the reserves under it on the left, shape, style and captain on the right (the
+        // reserves beside the tactics ran 160 px past a 1280x720 window)
+        VisTable main = new VisTable(true);
+        main.add(eleven).growX().top().left();
+        main.row();
+        main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
 
-        add(eleven).top().left();
-        add(side).top().left().padLeft(UiTheme.space("sm"));
+        add(main).top().left();
+        add(tactics).top().left().padLeft(UiTheme.space("sm"));
     }
 
     /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
