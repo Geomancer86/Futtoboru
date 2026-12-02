@@ -5157,5 +5157,51 @@
     ],
     "notes": "R-152: no capacity or coordinates are printed on the page; the club first played at East End Field, Bethlehem, before this ground opened in 1913; 1914-15 Challenge Cup final played at Taylor Field, Bethlehem.",
     "opened": 1913
+  },
+  {
+    "id": "estadio-centenario-de-armenia",
+    "name": "Estadio Centenario (Armenia)",
+    "description": "Armenia's stadium, home of Deportes Quindío; the 20,716 capacity is the present-day figure.",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Quind%C3%ADo"
+    ],
+    "notes": "R-156: capacity 20,716 as printed on the Deportes Quindío page; no opening date or coordinates printed.",
+    "capacity": 20716
+  },
+  {
+    "id": "estadio-moises-lucarelli",
+    "name": "Estádio Moisés Lucarelli",
+    "description": "Campinas's stadium, home of Ponte Preta, nicknamed 'Majestoso'.",
+    "ownedByClub": false,
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta"
+    ],
+    "notes": "R-156: capacity 19,728 in the infobox and 17,728 in the text of the Ponte Preta page (both kept as printed here: 19,728); the opening date is not printed.",
+    "capacity": 19728
+  },
+  {
+    "id": "estadio-brinco-de-ouro-da-princesa",
+    "name": "Estádio Brinco de Ouro da Princesa",
+    "description": "Campinas's stadium, home of Guarani; opened on 31 May 1953 with a 3-1 win over Palmeiras.",
+    "ownedByClub": false,
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Guarani_Futebol_Clube"
+    ],
+    "notes": "R-156: opening 31 May 1953 as printed; capacity 20,580 in the infobox and lead, 29,130 'today' in the history section (20,580 kept).",
+    "opened": 1953,
+    "capacity": 20580
+  },
+  {
+    "id": "estadio-general-santander-cucuta",
+    "name": "Estadio General Santander",
+    "description": "Cúcuta's stadium, home of Cúcuta Deportivo; opened on 6 May 1948.",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cuc%C3%BAta_Deportivo"
+    ],
+    "notes": "R-156: opening 6 May 1948 and capacity 42,000 as printed on the Cúcuta Deportivo page (present-day figure); no coordinates.",
+    "opened": 1948,
+    "capacity": 42000
   }
 ]

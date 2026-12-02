@@ -3898,5 +3898,35 @@
       "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
     ],
     "notes": "One Wikidata item (b. 1880-06-12, Aston Villa and Stoke City) fits both ids, but the staged seasons overlap (Stoke 1899-1900..1911-12 vs Aston Villa 1908-09..1910-11), so one of the squads is wrong; check the Stoke seasons first."
+  },
+  {
+    "keep": "victor-ugarte-1926",
+    "drop": "victor-agustin-ugarte-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: both ids are Bolivia's Víctor Ugarte, born 5 May 1926 (Bolívar).",
+    "applied": true
+  },
+  {
+    "keep": "jose-carlos-bauer-1925",
+    "drop": "bauer-1925",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: both ids are Brazil's Bauer (José Carlos Bauer), born 21 November 1925, São Paulo FC.",
+    "applied": true
+  },
+  {
+    "keep": "fernando-roldan-1921",
+    "drop": "fernando-roldan-1930",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1952_Panamerican_Championship_squads",
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: Chile's Fernando Roldán of Universidad Católica; the 1952 Panamerican squads page prints 15 October 1921, the 1953 Copa squads page 24 July 1930; probably one man (not checked on a person page)."
   }
 ]

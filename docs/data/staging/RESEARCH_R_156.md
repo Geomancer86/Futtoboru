@@ -27,3 +27,18 @@ Every league table with W/D/L printed was checked (W+D+L = P, points by the 2-1-
 1. Peru and Chile club depth: Mariscal Sucre, Ferrobádminton, Iberia, Rangers (Talca), Carlos Concha, Unión Callao, Association Chorrillos (club records + es histories) and RSSSF/another source for Paraguay's 1951-54 tables with W/D/L and goals.
 2. Copa América 1955-59 and the 1954 World Cup qualifying (Peru/Chile/Paraguay), 1956 Deportes Quindío title, Colombia's 1955 return of Di Stéfano-era foreigners (Pacto deadline October 1954).
 3. Brazil: Ponte Preta/Guarani 1950s squads, Paulista 1951 and Carioca 1952 tables on pt pages under another title, Brazilian clubs XV de Jaú, Radium, Comercial, Linense, Nacional (SP).
+
+## Fold (R-156, 2026-12-02)
+- `incoming/R-156/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 150 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952/squads.json`: 33 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953/squads.json`: 42 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
