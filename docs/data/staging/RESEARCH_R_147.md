@@ -28,3 +28,36 @@ Same-surname same-club men are one placeholder id across 1940-47 (Español: Teru
 1. Copa 1940-50 rounds before the semi-finals; La Liga fixtures and squads (only top scorers and Zamora winners named); Segunda tables.
 2. Spain internationals 1941-50 with line-ups and scorers (a page that prints them, e.g. a per-match es page or the Spanish federation archive, was not found); Pichichi/Zamora men for clubs outside the six biggest.
 3. Grounds Sarriá, Balaídos, Les Corts (1940s capacity), Metropolitano (1940s), San Mamés (1940s), Atotxa; clubs Granada, Real Gijón, Sabadell (staged as ce-sabadell), Alcoyano, Gimnástico de Tarragona, Castellón, Málaga with histories; births for the placeholders (BDFutbol not tried).
+
+## Fold (R-147, 2026-12-02)
+- `incoming/R-147/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 121 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940-41/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941-42/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942-43/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943-44/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944-45/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945-46/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947-48/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1950/squads.json: `athletic-club` differs from the top-level record (top-level kept, sources/notes merged)

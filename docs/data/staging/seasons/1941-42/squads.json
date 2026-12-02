@@ -53,5 +53,21 @@
       "gustav-carstens-1913"
     ],
     "notes": "R-143: XI of the Tschammerpokal final of 1941-11-02 (https://de.wikipedia.org/wiki/Tschammerpokal_1941). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "edmundo-suarez-1916"
+    ],
+    "ground": "mestalla-valencia",
+    "notes": "R-147: top scorer of 1941-42 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1941%E2%80%9342_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "deportivo-la-coruna",
+    "players": [
+      "juan-acuna-1923"
+    ],
+    "ground": "estadio-riazor-1944",
+    "notes": "R-147: Zamora Trophy of 1941-42 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1941%E2%80%9342_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
   }
 ]

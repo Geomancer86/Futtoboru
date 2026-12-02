@@ -4429,9 +4429,11 @@
     "description": "Valencia CF's ground, inaugurated on 20 May 1923 with a friendly against Levante; host of the 1929 and 1936 Copa finals and of the play-off of 26 November 1939.",
     "sources": [
       "https://en.wikipedia.org/wiki/Valencia_CF",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929",
+      "https://es.wikipedia.org/wiki/Estadio_de_Mestalla"
     ],
-    "notes": "R-133: capacity and coordinates not read. Badly damaged in the Civil War and used as a concentration camp and a junk warehouse (Valencia page)."
+    "notes": "R-133: capacity and coordinates not read. Badly damaged in the Civil War and used as a concentration camp and a junk warehouse (Valencia page). R-147 (es Estadio de Mestalla): opened 20 May 1923, Valencia 1-0 Levante (Montes), capacity 17,000 at the opening, about 25,000 after the works of 23 January 1927, 45,500 seats after the 1950s expansion; after the war the club and the RFEF rebuilt it (architects Manuel and Salvador Pascual Gimeno, no reopening date given) and the page lists Spain 3-2 Switzerland there on 28 December 1941; 1940s capacity not given. Coordinates printed: 39.474722, -0.358333. The 'capacity' field holds the opening figure.",
+    "capacity": 17000
   },
   {
     "id": "mendizorroza-vitoria",
@@ -4461,9 +4463,10 @@
     "description": "Sevilla FC's ground, named Nervión on the La Liga pages of 1934-35 to 1939-40; the 1929 relegation play-off was also played there (R-108).",
     "sources": [
       "https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga",
-      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga",
+      "https://es.wikipedia.org/wiki/Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n"
     ],
-    "notes": "R-133: opening date, capacity and coordinates not read."
+    "notes": "R-133: opening date, capacity and coordinates not read. R-147: the es 'Estadio Ramón Sánchez-Pizjuán' page calls it the 'vetusto Estadio de Nervión' and gives no opening date or capacity for it; the new stadium's first stone was laid on 2 December 1956 and it opened on 7 September 1958. Spain 4-0 France was played at Nervión on 15 March 1942."
   },
   {
     "id": "buenavista-oviedo",
@@ -4718,5 +4721,27 @@
       "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
     ],
     "notes": "R-142: coordinates printed on the page 30°3'42\"S 51°13'38\"W (not staged: no field). Record attendance 22,000, set in the inaugural match. The page's history section has a typo (15 March 15), the infobox says 15 March 1931."
+  },
+  {
+    "id": "nuevo-chamartin-madrid-1947",
+    "name": "Estadio Nuevo Chamartín (1947)",
+    "opened": 1947,
+    "capacity": 75145,
+    "description": "Real Madrid's new ground in the Chamartín district (Paseo de la Castellana 142), opened on 14 December 1947 with a friendly against Os Belenenses (3-1); named Estadio Real Madrid Club de Fútbol at the opening, known as Nuevo Estadio Chamartín, renamed Santiago Bernabéu on 4 January 1955.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u"
+    ],
+    "notes": "R-147: opening capacity 75,145 (27,645 seated, 47,500 standing), uncited on the page. Land blessed 27 October 1944, works from June 1945; architects Manuel Muñoz Monasterio and Luis Alemany Soler, engineer Carlos Fernández Casado. Coordinates the page prints for the present stadium: 40.45306, -3.68835. The league pages list Chamartín for Real Madrid from 1948-49 (1947-48: Metropolitano for the first half)."
+  },
+  {
+    "id": "estadio-riazor-1944",
+    "name": "Estadio Municipal de Riazor",
+    "opened": 1944,
+    "capacity": 37000,
+    "description": "Deportivo La Coruña's ground, inaugurated in October 1944 (Deportivo 2-3 Valencia), designed by Santiago Rey Pedreira; host of the 1947 Copa del Generalísimo final and of Spain 4-2 Portugal on 6 May 1945.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Municipal_de_Riazor"
+    ],
+    "notes": "R-147: the es page gives 28 October 1944 in its infobox and 29 October 1944 in its text. Capacity 37,000 seats at the start, 60,000 with standing. Coordinates the page prints: 43.368667, -8.417372."
   }
 ]

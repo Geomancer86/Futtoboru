@@ -340,5 +340,39 @@
       "serapio-vega-1919"
     ],
     "notes": "R-141: men the en.wikipedia '1946 South American Championship squads' page prints for this club (club printed 'The Strongest'; national-team squads of the Copa América, several countries possible); not a club squad list. Calendar-year season 1946."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-banon-1922",
+      "clemente-fernandez-lopez-1919",
+      "jose-llopis-corona-1918",
+      "moleiro-rmadrid-1865",
+      "juan-antonio-ipina-1912",
+      "felix-huete-pineno-1914",
+      "antonio-alsua-1919",
+      "sabino-barinaga-1922",
+      "pruden-sanchez-1916",
+      "nazario-belmar-1919",
+      "hermenegildo-elices-1914"
+    ],
+    "notes": "R-147: the XI of the 1946 Copa del Generalísimo final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1946 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "ignacio-eizaguirre-1920",
+      "alvaro-perez-vazquez-valencia-1865",
+      "juan-ramon-santiago-1912",
+      "carlos-iturraspe-1910",
+      "higinio-ortuzar-1915",
+      "simon-lecue-1912",
+      "inocencio-bertoli-1911",
+      "vicente-asensi-1919",
+      "edmundo-suarez-1916",
+      "silvestre-igoa-1920",
+      "guillermo-gorostiza-1909"
+    ],
+    "notes": "R-147: the XI of the 1946 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1946 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   }
 ]

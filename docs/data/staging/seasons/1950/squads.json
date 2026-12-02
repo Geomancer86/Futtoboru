@@ -340,9 +340,16 @@
       "agustin-gainza-1922",
       "nando-1921",
       "jose-luis-panizo-1922",
-      "telmo-zarra-1921"
+      "telmo-zarra-1921",
+      "raimundo-perez-lezama-1922",
+      "canito-athletic-1865",
+      "areta-athletic-1865",
+      "anselmo-aramberri-epelde-1921",
+      "manolin-athletic-1865",
+      "rafael-iriondo-1918",
+      "venancio-perez-1921"
     ],
-    "notes": "R-142: the Spain 1950 World Cup squad men printed with this club (printed 'Atlético Bilbao', the 1941-1950s name of Athletic) on the en.wikipedia squads page (FIFA World Cup, Brazil, 24 June-16 July 1950); calendar-year season. No other men of the club read."
+    "notes": "R-142: the Spain 1950 World Cup squad men printed with this club (printed 'Atlético Bilbao', the 1941-1950s name of Athletic) on the en.wikipedia squads page (FIFA World Cup, Brazil, 24 June-16 July 1950); calendar-year season. No other men of the club read. R-147: the XI of the 1950 Copa del Generalísimo final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1950 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   },
   {
     "club": "rcd-espanyol",
@@ -698,5 +705,22 @@
       "julio-perez-1926"
     ],
     "notes": "R-142: the Uruguay 1950 World Cup squad men printed with this club on the en.wikipedia squads page (FIFA World Cup, Brazil, 24 June-16 July 1950); calendar-year season. No other men of the club read."
+  },
+  {
+    "club": "real-valladolid",
+    "players": [
+      "saso-valladolid-1865",
+      "lesmes-i-valladolid-1865",
+      "babot-valladolid-1865",
+      "lesmes-ii-valladolid-1865",
+      "ortega-valladolid-1865",
+      "lasala-valladolid-1865",
+      "revuelta-valladolid-1865",
+      "coque-valladolid-1865",
+      "vaquero-valladolid-1865",
+      "aldecoa-valladolid-1865",
+      "juanco-valladolid-1865"
+    ],
+    "notes": "R-147: the XI of the 1950 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1950 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   }
 ]

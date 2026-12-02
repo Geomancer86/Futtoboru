@@ -21,5 +21,39 @@
       "jaime-cardona-1865"
     ],
     "notes": "R-141: men a fetched page places at this club in the 1948 Colombian championship (top scorer Cardona 14, club printed 'Deportes Caldas'); NOT a squad list. Sources: https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "jose-maria-busto-1923",
+      "joaquin-sevilla-1865",
+      "manuel-belmonte-sevilla-1865",
+      "pedro-alconero-1919",
+      "francisco-antunez-1922",
+      "pedro-eguiluz-1921",
+      "jose-pineda-alvarez-1924",
+      "juan-arza-1923",
+      "mariano-sevilla-1865",
+      "manuel-domenech-pinto-1925",
+      "jose-campos-rodriguez-1923"
+    ],
+    "notes": "R-147: the XI of the 1948 Copa del Generalísimo final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1948 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "rc-celta-de-vigo",
+    "players": [
+      "francisco-simon-calvet-1917",
+      "jose-mesa-celta-1865",
+      "cabino-celta-1865",
+      "gaitos-1924",
+      "gabriel-alonso-1923",
+      "santiago-sanz-celta-1865",
+      "francisco-roig-zamora-1915",
+      "miguel-munoz-1922",
+      "manuel-fernandez-1923",
+      "juan-rodriguez-aretio-1922",
+      "juan-vazquez-tenreiro-1912"
+    ],
+    "notes": "R-147: the XI of the 1948 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1948 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   }
 ]
