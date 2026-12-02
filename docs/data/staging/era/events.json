@@ -251316,5 +251316,3895 @@
       "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
     ],
     "notes": "R-202: neutral note on Argentina 6-0 Peru (Rosario, 21 June 1978): this match decided the second-round Group B ranking. Brazil had finished its group programme with 5 points and a goal difference of +5 (3-1 over Poland earlier that day); Argentina needed a win by four goals to pass them, and the 6-0 gave Argentina 5 points and +8, so Argentina went to the final and Brazil to the third-place match. Derived from the printed second-round Group B table and results; the full line-ups are in press-1978-0621-world-cup-argentina-v-peru."
+  },
+  {
+    "id": "press-1976-0718-olympics-1976-group-a-brazil-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-18",
+    "effective": "1976-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0718-olympics-1976-group-a-brazil-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group A, 1976-07-18: Brazil 0-0 East Germany at Varsity Stadium, Toronto. Att. 21,643. Ref. John Paterson (GBR)."
+  },
+  {
+    "id": "press-1976-0720-olympics-1976-group-a-brazil-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-20",
+    "effective": "1976-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0720-olympics-1976-group-a-brazil-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group A, 1976-07-20: Brazil 2-1 Spain at Olympic Stadium, Montreal. Brazil: Rosemiro 7', Chico Fraga 47' (pen.); Spain: Idigoras 14'. Att. 38,123. Ref. Paul Schiller (AUT)."
+  },
+  {
+    "id": "press-1976-0722-olympics-1976-group-a-east-germany-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-22",
+    "effective": "1976-07-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0722-olympics-1976-group-a-east-germany-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group A, 1976-07-22: East Germany 1-0 Spain at Olympic Stadium, Montreal. Doerner 46'. Att. 36,198. Ref. Werner Winsemann (CAN)."
+  },
+  {
+    "id": "press-1976-0719-olympics-1976-group-b-israel-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-19",
+    "effective": "1976-07-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0719-olympics-1976-group-b-israel-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-19: Israel 0-0 Guatemala at Varsity Stadium, Toronto. Att. 9,500. Ref. Vladimir Rudnev (URS)."
+  },
+  {
+    "id": "press-1976-0719-olympics-1976-group-b-france-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-19",
+    "effective": "1976-07-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0719-olympics-1976-group-b-france-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-19: France 4-1 Mexico at Lansdowne Park, Ottawa. France: Schaer 14', Baronchelli 33', Rubio 78', Amisse 90'; Mexico: Sanchez 81'. Att. 14,286. Ref. Angel Coerezza (ARG)."
+  },
+  {
+    "id": "press-1976-0721-olympics-1976-group-b-france-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-21",
+    "effective": "1976-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0721-olympics-1976-group-b-france-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-21: France 4-1 Guatemala at Municipal Stadium, Sherbrooke. France: Platini 7', 86', Amisse 41', Schaer 82'; Guatemala: Fion 58'. Att. 3,163. Ref. Jafar Namdar (IRN)."
+  },
+  {
+    "id": "press-1976-0721-olympics-1976-group-b-mexico-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-21",
+    "effective": "1976-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0721-olympics-1976-group-b-mexico-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-21: Mexico 2-2 Israel at Olympic Stadium, Montreal. Mexico: Rangel 19', 44'; Israel: Oz 51', Shum 55' (pen.). Att. 36,569. Ref. Alberto Michelotti (ITA)."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-b-mexico-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-b-mexico-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-23: Mexico 1-1 Guatemala at Municipal Stadium, Sherbrooke. Mexico: Rangel 36'; Guatemala: Rergis 18' (own goal). Att. 4,118. Ref. Marian Kuston (POL)."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-b-france-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-b-france-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B, 1976-07-23: France 1-1 Israel at Olympic Stadium, Montreal. France: Platini 80' (pen.); Israel: Peretz 75'. Att. 33,639. Ref. Ramon Barreto (URU)."
+  },
+  {
+    "id": "press-1976-0718-olympics-1976-group-c-poland-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-18",
+    "effective": "1976-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0718-olympics-1976-group-c-poland-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group C, 1976-07-18: Poland 0-0 Cuba at Olympic Stadium, Montreal. Att. 29,417. Ref. Abraham Klein (ISR)."
+  },
+  {
+    "id": "press-1976-0720-olympics-1976-group-c-iran-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-20",
+    "effective": "1976-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0720-olympics-1976-group-c-iran-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group C, 1976-07-20: Iran 1-0 Cuba at Lansdowne Park, Ottawa. Mazloumi 28'. Att. 11,324. Ref. Adolf Prokop (GDR)."
+  },
+  {
+    "id": "press-1976-0722-olympics-1976-group-c-poland-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-22",
+    "effective": "1976-07-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0722-olympics-1976-group-c-poland-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group C, 1976-07-22: Poland 3-2 Iran at Olympic Stadium, Montreal. Poland: Szarmach 48', 75', Deyna 51'; Iran: Parvin 6', Rowshan 79'. Att. 32,309. Ref. Arnaldo Cezar Coelho (BRA)."
+  },
+  {
+    "id": "press-1976-0719-olympics-1976-group-d-canada-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-19",
+    "effective": "1976-07-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0719-olympics-1976-group-d-canada-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group D, 1976-07-19: Canada 1-2 Soviet Union at Olympic Stadium, Montreal. Canada: Douglas 88'; USSR: Onyshchenko 8', 11'. Att. 34,320. Ref. Robert Helies (FRA)."
+  },
+  {
+    "id": "press-1976-0721-olympics-1976-group-d-north-korea-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-21",
+    "effective": "1976-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0721-olympics-1976-group-d-north-korea-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group D, 1976-07-21: North Korea 3-1 Canada at Varsity Stadium, Toronto. North Korea: An Se-uk 18', Hong Song-nam 66', 80'; Canada: Douglas 51'. Att. 12,638. Ref. Marco Antonio Dorantes (MEX)."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-d-soviet-union-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-d-soviet-union-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group D, 1976-07-23: Soviet Union 3-0 North Korea at Lansdowne Park, Ottawa. USSR: Kolotov 16' (pen.), Veremeyev 81', Blokhin 89'. Att. 15,233. Ref. Emilio Guruceta Muro (ESP). The page notes North Korea's An Gil-wan was suspended for a year for attacking the referee."
+  },
+  {
+    "id": "press-1976-0725-olympics-1976-quarter-final-east-germany-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-25",
+    "effective": "1976-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0725-olympics-1976-quarter-final-east-germany-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Quarter-final, 1976-07-25: East Germany 4-0 France at Lansdowne Park, Ottawa. Lowe 27'; Doerner 60' (pen.), 68' (pen.); Riediger 77'. Att. 20,083. Ref. Alberto Michelotti (ITA)."
+  },
+  {
+    "id": "press-1976-0725-olympics-1976-quarter-final-soviet-union-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-25",
+    "effective": "1976-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0725-olympics-1976-quarter-final-soviet-union-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Quarter-final, 1976-07-25: Soviet Union 2-1 Iran at Municipal Stadium, Sherbrooke. USSR: Minayev 40', Zvyahintsev 67'; Iran: Ghelichkhani 82' (pen.). Att. 5,855. Ref. Guillermo Velasquez (COL)."
+  },
+  {
+    "id": "press-1976-0725-olympics-1976-quarter-final-brazil-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-25",
+    "effective": "1976-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0725-olympics-1976-quarter-final-brazil-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Quarter-final, 1976-07-25: Brazil 4-1 Israel at Varsity Stadium, Toronto. Brazil: Jarbas 56', 74', Erivelto 72', Leo Junior 88'; Israel: Peretz 80'. Att. 18,601. Ref. Karoly Palotai (HUN)."
+  },
+  {
+    "id": "press-1976-0725-olympics-1976-quarter-final-poland-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-25",
+    "effective": "1976-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0725-olympics-1976-quarter-final-poland-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Quarter-final, 1976-07-25: Poland 5-0 North Korea at Olympic Stadium, Montreal. Szarmach 13', 49', Lato 59', 79', Szymanowski 64'. Att. 46,885. Ref. Paul Schiller (AUT)."
+  },
+  {
+    "id": "press-1976-0727-olympics-1976-semi-final-soviet-union-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-27",
+    "effective": "1976-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0727-olympics-1976-semi-final-soviet-union-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Semi-final, 1976-07-27: Soviet Union 1-2 East Germany at Olympic Stadium, Montreal. USSR: Kolotov 84' (pen.); GDR: Doerner 59' (pen.), Kurbjuweit 66'. Att. 57,182. Ref. Marco Antonio Dorantes (MEX)."
+  },
+  {
+    "id": "press-1976-0727-olympics-1976-semi-final-poland-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-27",
+    "effective": "1976-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0727-olympics-1976-semi-final-poland-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Semi-final, 1976-07-27: Poland 2-0 Brazil at Varsity Stadium, Toronto. Szarmach 51', 82'. Att. 21,743. Ref. John Paterson (GBR)."
+  },
+  {
+    "id": "press-1976-0729-olympics-1976-bronze-medal-match-soviet-union-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-29",
+    "effective": "1976-07-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0729-olympics-1976-bronze-medal-match-soviet-union-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Bronze medal match, 1976-07-29: Soviet Union 2-0 Brazil at Olympic Stadium, Montreal. Onyshchenko 5', Nazarenko 49'. Att. 55,647. Ref. Abraham Klein (ISR)."
+  },
+  {
+    "id": "press-1976-0731-olympics-1976-gold-medal-match-east-germany-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-31",
+    "effective": "1976-07-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0731-olympics-1976-gold-medal-match-east-germany-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Gold medal match, Olympic Stadium, Montreal, 31 July 1976, att. 71,617, referee Ramon Barreto (Uruguay): East Germany 3-1 Poland (Schade 7', Hoffmann 14', Haefner 84'; Lato 59'). East Germany (coach Georg Buschner): Croy; Lauck, Weise, Doerner, Kurbjuweit; Kische, Schade (booked 44'), Riediger (off 86' for Bransch); Haefner, Loewe (off 68' for Groebner), Hoffmann. Poland (coach Kazimierz Gorski): Tomaszewski (off 19' for Mowlik); Szymanowski, Wieczorek, Zmuda, Wawrowski; Maszczyk, Deyna, Kasperczak; Lato, Szarmach, Kmiecik."
+  },
+  {
+    "id": "press-1976-0731-olympics-1976-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-31",
+    "effective": "1976-07-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "poland",
+        "russia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0731-olympics-1976-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football medals: gold East Germany, silver Poland, bronze Soviet Union, fourth Brazil (per the page infobox). Group stage: A Brazil, East Germany, Spain (Nigeria withdrew); B France, Israel, Mexico, Guatemala; C Poland, Iran, Cuba (Ghana withdrew); D Soviet Union, North Korea, Canada (Zambia withdrew). Top scorers: Andrzej Szarmach (Poland) 6, Hans-Juergen Doerner (East Germany) 4. Positions 5 onward not read (page text truncated)."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group A final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Brazil 2-1-1-0 2:1 3; 2 East Germany 2-1-1-0 1:0 3; 3 Spain 2-0-0-2 1:3 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group B final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 France 3-2-1-0 9:3 5; 2 Israel 3-0-3-0 3:3 3; 3 Mexico 3-0-2-1 4:7 2; 4 Guatemala 3-0-2-1 2:5 2. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group C final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Poland 2-1-1-0 3:2 3; 2 Iran 2-1-0-1 3:3 2; 3 Cuba 2-0-1-1 0:1 1. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0723-olympics-1976-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-23",
+    "effective": "1976-07-23",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0723-olympics-1976-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1976_Summer_Olympics"
+    ],
+    "notes": "R-203: 1976 Montreal Olympic football, Group D final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Soviet Union 2-2-0-0 5:1 4; 2 North Korea 2-1-0-1 3:4 2; 3 Canada 2-0-0-2 2:5 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0229-afcon-1976-group-a-ethiopia-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-02-29",
+    "effective": "1976-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0229-afcon-1976-group-a-ethiopia-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-02-29: Ethiopia 2-0 Uganda at Addis Ababa Stadium, Addis Ababa. Sheferahu 2', Seyoum 83' (Ethiopia). Att. 30,000. Ref. Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1976-0229-afcon-1976-group-a-egypt-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-02-29",
+    "effective": "1976-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0229-afcon-1976-group-a-egypt-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-02-29: Egypt 1-1 Guinea at Addis Ababa Stadium, Addis Ababa. Basri 43' (Egypt); B. Sylla 44' pen. (Guinea). Att. 30,000. Ref. Youssou N'Diaye (Senegal)."
+  },
+  {
+    "id": "press-1976-0303-afcon-1976-group-a-egypt-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-03",
+    "effective": "1976-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0303-afcon-1976-group-a-egypt-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-03-03: Egypt 2-1 Uganda at Addis Ababa Stadium, Addis Ababa. Abdou 26', Basri 32' (Egypt); Obua 21' (Uganda). Ref. Theophile Lawson-Hetcheli (Togo)."
+  },
+  {
+    "id": "press-1976-0303-afcon-1976-group-a-ethiopia-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-03",
+    "effective": "1976-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0303-afcon-1976-group-a-ethiopia-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-03-03: Ethiopia 1-2 Guinea at Addis Ababa Stadium, Addis Ababa. Sheferahu 40' (Ethiopia); N'Jo Lea 15', Petit Sory 85' (Guinea). Ref. Saad Gamar (Libya)."
+  },
+  {
+    "id": "press-1976-0305-afcon-1976-group-a-guinea-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-05",
+    "effective": "1976-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0305-afcon-1976-group-a-guinea-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-03-05: Guinea 2-1 Uganda at Addis Ababa Stadium, Addis Ababa. N'Jo Lea 2', Sylla 20' (Guinea); Muguwa 85' (Uganda). Ref. John Amenghor (Ghana)."
+  },
+  {
+    "id": "press-1976-0305-afcon-1976-group-a-ethiopia-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-05",
+    "effective": "1976-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0305-afcon-1976-group-a-ethiopia-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group A, 1976-03-05: Ethiopia 1-1 Egypt at Addis Ababa Stadium, Addis Ababa. Ali 46' (Ethiopia); Shehata 26' (Egypt). Att. 25,000. Ref. Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1976-0301-afcon-1976-group-b-nigeria-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-01",
+    "effective": "1976-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0301-afcon-1976-group-b-nigeria-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-01: Nigeria 4-2 Zaire at Dire Dawa Stadium, Dire Dawa. Mohammed 28', 44', Ojebode 37' pen., Usiyan 90' (Nigeria); Kabasu 51', Ekofa 58' (Zaire). Ref. Hedi Seoudi (Tunisia)."
+  },
+  {
+    "id": "press-1976-0301-afcon-1976-group-b-morocco-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-01",
+    "effective": "1976-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0301-afcon-1976-group-b-morocco-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-01: Morocco 2-2 Sudan at Dire Dawa Stadium, Dire Dawa. Fetoui 1', Abouali 58' (Morocco); Gagarin 9', 79' pen. (Sudan). Ref. Gratian Matovu (Tanzania)."
+  },
+  {
+    "id": "press-1976-0304-afcon-1976-group-b-nigeria-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-04",
+    "effective": "1976-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0304-afcon-1976-group-b-nigeria-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-04: Nigeria 1-0 Sudan at Dire Dawa Stadium, Dire Dawa. Usiyan 8'. Ref. Nyirenda Chayu (Zambia)."
+  },
+  {
+    "id": "press-1976-0304-afcon-1976-group-b-morocco-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-04",
+    "effective": "1976-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0304-afcon-1976-group-b-morocco-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-04: Morocco 1-0 Zaire at Dire Dawa Stadium, Dire Dawa. Zahraoui 80'. Ref. Yousef Alghoul (Libya)."
+  },
+  {
+    "id": "press-1976-0306-afcon-1976-group-b-morocco-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-06",
+    "effective": "1976-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0306-afcon-1976-group-b-morocco-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-06: Morocco 3-1 Nigeria at Dire Dawa Stadium, Dire Dawa. Faras 8', Tazi 19', Chebbak 81' (Morocco); Ojebode 81' (Nigeria). Att. 4,000. Ref. Bernard Grah (Ivory Coast)."
+  },
+  {
+    "id": "press-1976-0306-afcon-1976-group-b-zaire-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-06",
+    "effective": "1976-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0306-afcon-1976-group-b-zaire-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Group B, 1976-03-06: Zaire 1-1 Sudan at Dire Dawa Stadium, Dire Dawa. Mulamba 41' (Zaire); Gagarin 14' (Sudan). Att. 4,000. Ref. Robert Foiret (Mauritius)."
+  },
+  {
+    "id": "press-1976-0309-afcon-1976-final-round-guinea-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-09",
+    "effective": "1976-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0309-afcon-1976-final-round-guinea-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-09: Guinea 1-1 Nigeria at Addis Ababa Stadium, Addis Ababa. Camara 88' (Guinea); Lawal 55' (Nigeria). Att. 10,000. Ref. Hedi Seoudi (Tunisia)."
+  },
+  {
+    "id": "press-1976-0309-afcon-1976-final-round-morocco-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-09",
+    "effective": "1976-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0309-afcon-1976-final-round-morocco-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-09: Morocco 2-1 Egypt at Addis Ababa Stadium, Addis Ababa. Faras 23', Zahraoui 88' (Morocco); Abou Rehab 34' (Egypt). Att. 10,000. Ref. Yousef Alghoul (Libya)."
+  },
+  {
+    "id": "press-1976-0311-afcon-1976-final-round-morocco-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-11",
+    "effective": "1976-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0311-afcon-1976-final-round-morocco-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-11: Morocco 2-1 Nigeria at Addis Ababa Stadium, Addis Ababa. Faras 82', Guezzar 87' (Morocco); Mohammed 57' (Nigeria). Ref. Youssou N'Diaye (Senegal)."
+  },
+  {
+    "id": "press-1976-0311-afcon-1976-final-round-guinea-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-11",
+    "effective": "1976-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0311-afcon-1976-final-round-guinea-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-11: Guinea 4-2 Egypt at Addis Ababa Stadium, Addis Ababa. N'Jo Lea 24', 65', Sultan 53' (own goal), M. Sylla 62' (Guinea); Abdou 33', El-Seyagui 86' (Egypt). Att. 10,000. Ref. Theophile Lawson-Hetcheli (Togo)."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-final-round-nigeria-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-final-round-nigeria-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-14: Nigeria 3-2 Egypt at Addis Ababa Stadium, Addis Ababa. Ilerika 35', 62', Lawal 82' (Nigeria); El Khatib 7', Khalil 86' (Egypt). Att. 25,000. Ref. Bernard Grah (Ivory Coast)."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-final-round-guinea-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-final-round-guinea-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia), Final round, 1976-03-14: Guinea 1-1 Morocco at Addis Ababa Stadium, Addis Ababa. Souleymane 33' (Guinea); Baba 86' (Morocco). Att. 30,000. Ref. Nyirenda Chayu (Zambia)."
+  },
+  {
+    "id": "press-1978-0305-afcon-1978-group-a-ghana-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-05",
+    "effective": "1978-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0305-afcon-1978-group-a-ghana-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-05: Ghana 2-1 Zambia at Accra Sports Stadium, Accra. Afriyie 21', Abdul Razak 55' (Ghana); Kapita 8' (Zambia). Att. 50,000. Ref. Suleiman El Naim (Sudan)."
+  },
+  {
+    "id": "press-1978-0305-afcon-1978-group-a-nigeria-upper-volta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-05",
+    "effective": "1978-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "burkina-faso"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0305-afcon-1978-group-a-nigeria-upper-volta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-05: Nigeria 4-2 Upper Volta at Accra Sports Stadium, Accra. Chukwu 17', Amiesimaka 31', Odegbami 44', 82' (Nigeria); Hien 50', Koita 52' (Upper Volta). Att. 50,000. Ref. Sylla."
+  },
+  {
+    "id": "press-1978-0308-afcon-1978-group-a-zambia-upper-volta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-08",
+    "effective": "1978-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "burkina-faso"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0308-afcon-1978-group-a-zambia-upper-volta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-08: Zambia 2-0 Upper Volta at Accra Sports Stadium, Accra. P. Phiri 20', B. Phiri 88'. Att. 60,000. Ref. C. Monty."
+  },
+  {
+    "id": "press-1978-0308-afcon-1978-group-a-nigeria-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-08",
+    "effective": "1978-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0308-afcon-1978-group-a-nigeria-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-08: Nigeria 1-1 Ghana at Accra Sports Stadium, Accra. Odegbami 33' (Nigeria); Klutse 76' (Ghana). Att. 60,000."
+  },
+  {
+    "id": "press-1978-0310-afcon-1978-group-a-zambia-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-10",
+    "effective": "1978-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0310-afcon-1978-group-a-zambia-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-10: Zambia 0-0 Nigeria at Accra Sports Stadium, Accra. Att. 25,000."
+  },
+  {
+    "id": "press-1978-0310-afcon-1978-group-a-ghana-upper-volta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-10",
+    "effective": "1978-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "burkina-faso"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0310-afcon-1978-group-a-ghana-upper-volta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group A, 1978-03-10: Ghana 3-0 Upper Volta at Accra Sports Stadium, Accra. Alhassan 3', 59', Polo 52'. Att. 25,000. Ref. Pierre Mutombo (Zaire)."
+  },
+  {
+    "id": "press-1978-0306-afcon-1978-group-b-morocco-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-06",
+    "effective": "1978-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0306-afcon-1978-group-b-morocco-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-06: Morocco 1-1 Tunisia at Kumasi Sports Stadium, Kumasi. Acila 29' (Morocco); Kaabi 63' (Tunisia). Ref. Gebreyesus Tesfaye (Ethiopia)."
+  },
+  {
+    "id": "press-1978-0306-afcon-1978-group-b-uganda-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-06",
+    "effective": "1978-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uganda",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0306-afcon-1978-group-b-uganda-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-06: Uganda 3-1 Congo at Kumasi Sports Stadium, Kumasi. Omondi 1', Semwanga 31', Kisitu 81' (Uganda); Mamounoubala 80' (Congo). Ref. Hussein Fahmy (Egypt)."
+  },
+  {
+    "id": "press-1978-0309-afcon-1978-group-b-tunisia-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-09",
+    "effective": "1978-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "tunisia",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0309-afcon-1978-group-b-tunisia-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-09: Tunisia 3-1 Uganda at Kumasi Sports Stadium, Kumasi. Labidi 36', Ben Aziza 38', 83' (Tunisia); Musenze 71' (Uganda). Att. 50,000. Ref. Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1978-0309-afcon-1978-group-b-morocco-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-09",
+    "effective": "1978-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0309-afcon-1978-group-b-morocco-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-09: Morocco 1-0 Congo at Kumasi Sports Stadium, Kumasi. Acila 28'. Att. 50,000. Ref. Youssou N'Diaye (Senegal)."
+  },
+  {
+    "id": "press-1978-0311-afcon-1978-group-b-congo-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-11",
+    "effective": "1978-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0311-afcon-1978-group-b-congo-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-11: Congo 0-0 Tunisia at Kumasi Sports Stadium, Kumasi. Att. 20,000. Ref. Salem Mohamed Adal (Libya)."
+  },
+  {
+    "id": "press-1978-0311-afcon-1978-group-b-uganda-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-11",
+    "effective": "1978-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uganda",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0311-afcon-1978-group-b-uganda-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Group B, 1978-03-11: Uganda 3-0 Morocco at Kumasi Sports Stadium, Kumasi. Kisitu 13', Nsereko 32', Omondi 36'. Att. 20,000. Ref. Theophile Lawson-Hetcheli (Togo)."
+  },
+  {
+    "id": "press-1978-0314-afcon-1978-semi-final-ghana-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-14",
+    "effective": "1978-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0314-afcon-1978-semi-final-ghana-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Semi-final, 1978-03-14: Ghana 1-0 Tunisia at Accra Sports Stadium, Accra. Abdul Razak 57'. Att. 10,000. Ref. Youssef El Ghoul (Libya)."
+  },
+  {
+    "id": "press-1978-0314-afcon-1978-semi-final-uganda-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-14",
+    "effective": "1978-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uganda",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0314-afcon-1978-semi-final-uganda-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Semi-final, 1978-03-14: Uganda 2-1 Nigeria at Kumasi Sports Stadium, Kumasi. Nasur 11', Omondi 58' (Uganda); Eyo 54' (Nigeria). Att. 10,000. Ref. Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1978-0316-afcon-1978-third-place-match-nigeria-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-16",
+    "effective": "1978-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0316-afcon-1978-third-place-match-nigeria-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Third place match, 1978-03-16: Nigeria 2-0 Tunisia at Accra Sports Stadium, Accra. Awarded 2-0 to Nigeria (printed score line: Nigeria 2-0 Tunisia, Mohammed 42' for Nigeria, Akid 19' for Tunisia); the page says the match was 1-1 when Tunisia walked off in the 42nd minute to protest the officiating, and Tunisia were suspended for two years. Ref. Theophile Lawson-Hetcheli (Togo)."
+  },
+  {
+    "id": "press-1978-0316-afcon-1978-final-ghana-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-16",
+    "effective": "1978-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0316-afcon-1978-final-ghana-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana), Final, 1978-03-16: Ghana 2-0 Uganda at Accra Sports Stadium, Accra. Afriyie 38', 64'. Att. 40,000. Ref. Youssef El Ghoul (Libya)."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations, Group A final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Guinea 3-2-1-0 5:3 5; 2 Egypt 3-1-2-0 4:3 4; 3 Ethiopia 3-1-1-1 4:3 3; 4 Uganda 3-0-0-3 2:6 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations, Group B final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Morocco 3-2-1-0 6:3 5; 2 Nigeria 3-2-0-1 6:5 4; 3 Sudan 3-0-2-1 3:4 2; 4 Zaire 3-0-1-2 3:6 1. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-final-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-final-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations, Final round final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Morocco 3-2-1-0 5:3 5; 2 Guinea 3-1-2-0 6:4 4; 3 Nigeria 3-1-1-1 5:5 3; 4 Egypt 3-0-0-3 5:9 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-0316-afcon-1978-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-16",
+    "effective": "1978-03-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0316-afcon-1978-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations, Group A final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Ghana 3-2-1-0 6:2 5; 2 Nigeria 3-1-2-0 5:3 4; 3 Zambia 3-1-1-1 3:2 3; 4 Upper Volta 3-0-0-3 2:9 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-0316-afcon-1978-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-16",
+    "effective": "1978-03-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0316-afcon-1978-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations, Group B final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Uganda 3-2-0-1 7:4 4; 2 Tunisia 3-1-2-0 4:2 4; 3 Morocco 3-1-1-1 2:4 3; 4 Congo 3-0-1-2 1:4 1. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0314-afcon-1976-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-03-14",
+    "effective": "1976-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "guinea",
+        "nigeria",
+        "egypt",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0314-afcon-1976-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1976 African Cup of Nations (Ethiopia, 29 February-14 March 1976; Addis Ababa and Dire Dawa), no final: the winners of two groups of four played a final-round group of four. Final standings as printed: 1 Morocco 6 matches 4-2-0 11:6 10 pts (champions); 2 Guinea 6 3-3-0 11:7 9; 3 Nigeria 6 3-1-2 11:10 7; 4 Egypt 6 1-2-3 9:12 4; 5 Ethiopia 3 1-1-1 4:3 3; 6 Sudan 3 0-2-1 3:4 2; 7 Zaire 3 0-1-2 3:6 1; 8 Uganda 3 0-0-3 2:6 0. Qualified: Ethiopia (hosts), Zaire (holders), Morocco, Guinea, Nigeria, Egypt, Sudan, Uganda. No starting XIs are printed on the page."
+  },
+  {
+    "id": "press-1978-0316-afcon-1978-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-16",
+    "effective": "1978-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "uganda",
+        "nigeria",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0316-afcon-1978-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Nations"
+    ],
+    "notes": "R-203: 1978 African Cup of Nations (Ghana, 5-16 March 1978; Accra and Kumasi): 1 Ghana (champions, 2-0 v Uganda in the final), 2 Uganda, 3 Nigeria (awarded the third-place match 2-0 after Tunisia walked off at 1-1 in the 42nd minute; Tunisia suspended for two years), 4 Tunisia. Top scorers with 3 goals: Opoku Afriyie (Ghana), Segun Odegbami (Nigeria), Phillip Omondi (Uganda). Uganda ranked first in Group B on goal difference (+3 v +2). No starting XIs are printed on the page."
+  },
+  {
+    "id": "press-1976-0603-asian-cup-1976-group-a-kuwait-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-03",
+    "effective": "1976-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0603-asian-cup-1976-group-a-kuwait-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group A, 1976-06-03: Kuwait 2-0 Malaysia at Reza Pahlavi Stadium, Tabriz. Al-Anberi 10', Al-Dakhil 42'. Att. 25,000. Ref. Alex Wazs (India)."
+  },
+  {
+    "id": "press-1976-0605-asian-cup-1976-group-a-china-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-05",
+    "effective": "1976-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0605-asian-cup-1976-group-a-china-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group A, 1976-06-05: China 1-1 Malaysia at Reza Pahlavi Stadium, Tabriz. Wang Jilian 89' (China); Mokhtar 50' (Malaysia). Att. 10,000. Ref. Talib Sabar (Qatar)."
+  },
+  {
+    "id": "press-1976-0607-asian-cup-1976-group-a-kuwait-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-07",
+    "effective": "1976-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0607-asian-cup-1976-group-a-kuwait-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group A, 1976-06-07: Kuwait 1-0 China at Reza Pahlavi Stadium, Tabriz. Kameel 1'. Att. 15,000. Ref. Adolf Matius (Austria)."
+  },
+  {
+    "id": "press-1976-0604-asian-cup-1976-group-b-iran-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-04",
+    "effective": "1976-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0604-asian-cup-1976-group-b-iran-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group B, 1976-06-04: Iran 2-0 Iraq at Aryamehr Stadium, Tehran. Nouraei 45', Roshan 57'. Att. 50,000. Ref. Marijan Raus (Yugoslavia)."
+  },
+  {
+    "id": "press-1976-0606-asian-cup-1976-group-b-iraq-south-yemen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-06",
+    "effective": "1976-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "yemen"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0606-asian-cup-1976-group-b-iraq-south-yemen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group B, 1976-06-06: Iraq 1-0 South Yemen at Aryamehr Stadium, Tehran. Waal 86'. Att. 1,000. Ref. Ibrahim Aido (Bahrain)."
+  },
+  {
+    "id": "press-1976-0608-asian-cup-1976-group-b-iran-south-yemen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-08",
+    "effective": "1976-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "yemen"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0608-asian-cup-1976-group-b-iran-south-yemen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Group B, 1976-06-08: Iran 8-0 South Yemen at Aryamehr Stadium, Tehran. Azizi 17', 73'; Nouraei 40', 42'; Khorshidi 45'; Mazloumi 63', 74', 80' (Iran). Att. 10,000. Ref. Ikramul Haq (India)."
+  },
+  {
+    "id": "press-1976-0611-asian-cup-1976-semi-final-kuwait-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-11",
+    "effective": "1976-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0611-asian-cup-1976-semi-final-kuwait-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Semi-final, 1976-06-11: Kuwait 3-2 Iraq at Aryamehr Stadium, Tehran. After extra time. Ibrahim 17', Kameel 77', 100' (Kuwait); Abdul-Jalil 41', Hassan 85' (Iraq). Att. 60,000. Ref. Harpajan Singh Dhillon (Singapore)."
+  },
+  {
+    "id": "press-1976-0611-asian-cup-1976-semi-final-iran-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-11",
+    "effective": "1976-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0611-asian-cup-1976-semi-final-iran-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Semi-final, 1976-06-11: Iran 2-0 China at Aryamehr Stadium, Tehran. After extra time. Khorshidi 100', Roshan 119'. Att. 60,000. Ref. Toshio Asami (Japan)."
+  },
+  {
+    "id": "press-1976-0613-asian-cup-1976-third-place-play-off-iraq-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-13",
+    "effective": "1976-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0613-asian-cup-1976-third-place-play-off-iraq-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Third-place play-off, 1976-06-13: Iraq 0-1 China at Aryamehr Stadium, Tehran. He Jia 66' (China). Att. 20,000. Ref. Ruslan Hatta (Indonesia)."
+  },
+  {
+    "id": "press-1976-0613-asian-cup-1976-final-iran-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-13",
+    "effective": "1976-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0613-asian-cup-1976-final-iran-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran), Final, 1976-06-13: Iran 1-0 Kuwait at Aryamehr Stadium, Tehran. Parvin 73'. Att. 112,000. Ref. Jean Dubach (Switzerland)."
+  },
+  {
+    "id": "press-1978-1210-asian-games-1978-group-a-india-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-10",
+    "effective": "1978-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1210-asian-games-1978-group-a-india-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group A, 1978-12-10: India 0-1 Malaysia. Bakar (Malaysia)."
+  },
+  {
+    "id": "press-1978-1212-asian-games-1978-group-a-bangladesh-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-12",
+    "effective": "1978-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bangladesh",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1212-asian-games-1978-group-a-bangladesh-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group A, 1978-12-12: Bangladesh 0-1 Malaysia. Bakar (Malaysia)."
+  },
+  {
+    "id": "press-1978-1214-asian-games-1978-group-a-bangladesh-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-14",
+    "effective": "1978-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bangladesh",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1214-asian-games-1978-group-a-bangladesh-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group A, 1978-12-14: Bangladesh 0-3 India. B. Bose, Harjinder Singh, Xavier Pius (India)."
+  },
+  {
+    "id": "press-1978-1210-asian-games-1978-group-b-iraq-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-10",
+    "effective": "1978-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1210-asian-games-1978-group-b-iraq-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-10: Iraq 2-1 Qatar. Subhi 35', Farhan 90' (Iraq); Muftah (Qatar)."
+  },
+  {
+    "id": "press-1978-1210-asian-games-1978-group-b-china-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-10",
+    "effective": "1978-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1210-asian-games-1978-group-b-china-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-10: China 1-0 Saudi Arabia. Chi Shangbin 9' (China)."
+  },
+  {
+    "id": "press-1978-1212-asian-games-1978-group-b-qatar-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-12",
+    "effective": "1978-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1212-asian-games-1978-group-b-qatar-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-12: Qatar 2-2 Saudi Arabia. Muftah 67', 68' (Qatar); Al-Saqeer 60' and an own goal by Hussain Mohammed 14' (Saudi Arabia, as printed)."
+  },
+  {
+    "id": "press-1978-1212-asian-games-1978-group-b-china-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-12",
+    "effective": "1978-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1212-asian-games-1978-group-b-china-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-12: China 0-2 Iraq. Hussein Saeed 44', Didah 62' (Iraq)."
+  },
+  {
+    "id": "press-1978-1214-asian-games-1978-group-b-china-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-14",
+    "effective": "1978-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1214-asian-games-1978-group-b-china-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-14: China 3-0 Qatar. He Jia, Li Fubao, Ou Weiting (China)."
+  },
+  {
+    "id": "press-1978-1214-asian-games-1978-group-b-iraq-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-14",
+    "effective": "1978-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1214-asian-games-1978-group-b-iraq-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group B, 1978-12-14: Iraq 1-1 Saudi Arabia. Ibrahim Ali 53' pen. (Iraq); Sultan 85' (Saudi Arabia)."
+  },
+  {
+    "id": "press-1978-1211-asian-games-1978-group-c-bahrain-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-11",
+    "effective": "1978-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1211-asian-games-1978-group-c-bahrain-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-11: Bahrain 1-5 South Korea. Cho Kwang-rae 52', 57'; Cha Bum-kun 67'; Oh Seok-jae 87', 88' (South Korea)."
+  },
+  {
+    "id": "press-1978-1211-asian-games-1978-group-c-japan-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-11",
+    "effective": "1978-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1211-asian-games-1978-group-c-japan-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-11: Japan 0-2 Kuwait. Al-Dakhil (Kuwait)."
+  },
+  {
+    "id": "press-1978-1213-asian-games-1978-group-c-bahrain-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-13",
+    "effective": "1978-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1213-asian-games-1978-group-c-bahrain-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-13: Bahrain 0-4 Japan. No scorers printed."
+  },
+  {
+    "id": "press-1978-1213-asian-games-1978-group-c-south-korea-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-13",
+    "effective": "1978-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1213-asian-games-1978-group-c-south-korea-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-13: South Korea 2-0 Kuwait. Oh Seok-jae 57', Huh Jung-moo 59' (South Korea)."
+  },
+  {
+    "id": "press-1978-1215-asian-games-1978-group-c-japan-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-15",
+    "effective": "1978-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1215-asian-games-1978-group-c-japan-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-15: Japan 1-3 South Korea. Kato 87' (Japan); Lee Young-moo 8', Park Sung-hwa 28', Oh Seok-jae 68' (South Korea)."
+  },
+  {
+    "id": "press-1978-1215-asian-games-1978-group-c-bahrain-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-15",
+    "effective": "1978-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1215-asian-games-1978-group-c-bahrain-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group C, 1978-12-15: Bahrain 0-3 Kuwait. No scorers printed."
+  },
+  {
+    "id": "press-1978-1211-asian-games-1978-group-d-burma-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-11",
+    "effective": "1978-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1211-asian-games-1978-group-d-burma-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group D, 1978-12-11: Burma 1-2 Thailand. Niwat Seswasdi 23', Sithipon Pongsri 38' (Thailand)."
+  },
+  {
+    "id": "press-1978-1213-asian-games-1978-group-d-burma-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-13",
+    "effective": "1978-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1213-asian-games-1978-group-d-burma-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group D, 1978-12-13: Burma 0-3 North Korea. Ri Chang Ha 50', An Chang-Nam 54', An Se-uk 72' (North Korea)."
+  },
+  {
+    "id": "press-1978-1215-asian-games-1978-group-d-north-korea-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-15",
+    "effective": "1978-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1215-asian-games-1978-group-d-north-korea-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Group D, 1978-12-15: North Korea 3-0 Thailand. No scorers printed."
+  },
+  {
+    "id": "press-1978-1217-asian-games-1978-second-stage-group-1-india-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-17",
+    "effective": "1978-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1217-asian-games-1978-second-stage-group-1-india-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-17: India 1-6 Kuwait. Sengupta (India); Al-Dakhil (Kuwait)."
+  },
+  {
+    "id": "press-1978-1217-asian-games-1978-second-stage-group-1-iraq-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-17",
+    "effective": "1978-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1217-asian-games-1978-second-stage-group-1-iraq-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-17: Iraq 0-1 North Korea. Lee Chang-ha 39' (North Korea)."
+  },
+  {
+    "id": "press-1978-1218-asian-games-1978-second-stage-group-1-iraq-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-18",
+    "effective": "1978-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1218-asian-games-1978-second-stage-group-1-iraq-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-18: Iraq 3-0 Kuwait. Ali Hussein Mahmoud 40', Hussein Saeed 55', Mahdi Abdul-Sahib 85' (Iraq)."
+  },
+  {
+    "id": "press-1978-1218-asian-games-1978-second-stage-group-1-india-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-18",
+    "effective": "1978-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1218-asian-games-1978-second-stage-group-1-india-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-18: India 1-3 North Korea. Devraj Doraiswamy (India)."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-1-india-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-1-india-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-19: India 0-3 Iraq. Ali Hussein Mahmoud 20', Nadhim Shaker 25', Hussein Saeed 63' (Iraq)."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-1-north-korea-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-1-north-korea-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 1, 1978-12-19: North Korea 2-2 Kuwait. Jasem Yaqoub (Kuwait)."
+  },
+  {
+    "id": "press-1978-1217-asian-games-1978-second-stage-group-2-china-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-17",
+    "effective": "1978-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1217-asian-games-1978-second-stage-group-2-china-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-17: China 0-1 South Korea. Cha Bum-kun 47' (South Korea)."
+  },
+  {
+    "id": "press-1978-1217-asian-games-1978-second-stage-group-2-malaysia-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-17",
+    "effective": "1978-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1217-asian-games-1978-second-stage-group-2-malaysia-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-17: Malaysia 1-2 Thailand. Bakar (Malaysia)."
+  },
+  {
+    "id": "press-1978-1218-asian-games-1978-second-stage-group-2-china-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-18",
+    "effective": "1978-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1218-asian-games-1978-second-stage-group-2-china-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-18: China 4-1 Thailand. No scorers printed."
+  },
+  {
+    "id": "press-1978-1218-asian-games-1978-second-stage-group-2-malaysia-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-18",
+    "effective": "1978-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1218-asian-games-1978-second-stage-group-2-malaysia-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-18: Malaysia 0-1 South Korea. Oh Seok-jae 19' (South Korea)."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-2-china-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-2-china-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-19: China 7-1 Malaysia. Bakar (Malaysia)."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-2-south-korea-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-2-south-korea-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Second stage Group 2, 1978-12-19: South Korea 3-1 Thailand. Chareonchand own goal 27', Oh Seok-jae 33', Kim Sung-nam 82' (South Korea); Chareonchand 83' (Thailand)."
+  },
+  {
+    "id": "press-1978-1220-asian-games-1978-bronze-medal-match-iraq-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-20",
+    "effective": "1978-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1220-asian-games-1978-bronze-medal-match-iraq-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Bronze medal match, 1978-12-20: Iraq 0-1 China. No scorer printed."
+  },
+  {
+    "id": "press-1978-1220-asian-games-1978-gold-medal-match-north-korea-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-20",
+    "effective": "1978-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1220-asian-games-1978-gold-medal-match-north-korea-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok), Gold medal match, 1978-12-20: North Korea 0-0 South Korea. After extra time; the two Koreas shared the gold medal. Att. 60,000. Ref. Ali Al-Banai Abdul-Wahab."
+  },
+  {
+    "id": "press-1976-0608-asian-cup-1976-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-08",
+    "effective": "1976-06-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0608-asian-cup-1976-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup, Group A final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Kuwait 2-2-0-0 3:0 4; 2 China 2-0-1-1 1:2 1; 3 Malaysia 2-0-1-1 1:3 1. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0608-asian-cup-1976-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-08",
+    "effective": "1976-06-08",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0608-asian-cup-1976-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup, Group B final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Iran 2-2-0-0 10:0 4; 2 Iraq 2-1-0-1 1:2 2; 3 South Yemen 2-0-0-2 0:9 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Group A final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Malaysia 2-2-0-0 2:0 4; 2 India 2-1-0-1 3:1 2; 3 Bangladesh 2-0-0-2 0:4 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Group B final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 Iraq 3-2-1-0 5:2 5; 2 China 3-2-0-1 4:2 4; 3 Saudi Arabia 3-0-2-1 3:4 2; 4 Qatar 3-0-1-2 3:7 1. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Group C final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 South Korea 3-3-0-0 10:2 6; 2 Kuwait 3-2-0-1 5:2 4; 3 Japan 3-1-0-2 5:5 2; 4 Bahrain 3-0-0-3 1:12 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Group D final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 North Korea 2-2-0-0 6:0 4; 2 Thailand 2-1-0-1 2:4 2; 3 Burma 2-0-0-2 1:5 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Second stage Group 1 final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 North Korea 3-2-1-0 6:3 5; 2 Iraq 3-2-0-1 6:1 4; 3 Kuwait 3-1-1-1 8:6 3; 4 India 3-0-0-3 2:12 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1978-1219-asian-games-1978-second-stage-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-19",
+    "effective": "1978-12-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1219-asian-games-1978-second-stage-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football, Second stage Group 2 final table recomputed from the staged match scores (2 points a win; pos team W-D-L GF:GA Pts): 1 South Korea 3-3-0-0 5:1 6; 2 China 3-2-0-1 11:3 4; 3 Thailand 3-1-0-2 4:8 2; 4 Malaysia 3-0-0-3 2:10 0. Checked in code against the table printed on the page."
+  },
+  {
+    "id": "press-1976-0613-asian-cup-1976-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-13",
+    "effective": "1976-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "kuwait",
+        "china",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0613-asian-cup-1976-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_AFC_Asian_Cup"
+    ],
+    "notes": "R-203: 1976 AFC Asian Cup (Iran, 3-13 June 1976; Tabriz and Tehran): 1 Iran (champions, third title; 1-0 v Kuwait, Parvin 73', att. 112,000), 2 Kuwait, 3 China, 4 Iraq; Malaysia and South Yemen went out in the group stage (exact places not stated). Scorers: Mazloumi, Nouraei (Iran) and Kameel (Kuwait) 3 each. No starting XIs are printed on the page."
+  },
+  {
+    "id": "press-1978-1220-asian-games-1978-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-20",
+    "effective": "1978-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "south-korea",
+        "china",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1220-asian-games-1978-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1978_Asian_Games"
+    ],
+    "notes": "R-203: 1978 Asian Games football (Bangkok, 10-20 December 1978): gold shared by North Korea and South Korea after the 0-0 gold medal match (after extra time, att. 60,000; no silver awarded); bronze China (1-0 v Iraq), fourth Iraq. Groups: A Malaysia, India, Bangladesh; B Iraq, China, Saudi Arabia, Qatar; C South Korea, Kuwait, Japan, Bahrain; D North Korea, Thailand, Burma; second stage two groups of four (North Korea, Iraq, Kuwait, India; South Korea, China, Thailand, Malaysia). The page gives venues for almost no matches and several scorers without minutes."
+  },
+  {
+    "id": "press-1977-1023-concacaf-championship-1977-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-10-23",
+    "effective": "1977-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti",
+        "el-salvador",
+        "canada",
+        "guatemala",
+        "suriname"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1023-concacaf-championship-1977-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_CONCACAF_Championship"
+    ],
+    "notes": "R-203: 1977 CONCACAF Championship (Mexico, 8-23 October 1977), also the region's 1978 World Cup qualifying round, six teams in one group; staged as one summary line, no matches. Final table as printed (pos team P-W-D-L GF:GA Pts): 1 Mexico 5-5-0-0 20:5 10 (champions, qualified for 1978); 2 Haiti 5-3-1-1 6:6 7; 3 El Salvador 5-2-1-2 8:9 5; 4 Canada 5-2-1-2 7:8 5; 5 Guatemala 5-1-1-3 8:10 3; 6 Suriname 5-0-0-5 6:17 0. Checked in code: W+D+L=P and 2W+D=Pts for every row."
+  },
+  {
+    "id": "press-1975-japan-soccer-league-division-1-1975-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-01",
+    "effective": "1975-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-japan-soccer-league-division-1-1975-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Japan_Soccer_League"
+    ],
+    "notes": "R-203: Japan Soccer League Division 1 1975: 10 clubs. Champion Yanmar Diesel (third title). Top scorer Kunishige Kamamoto, 17 goals. Nippon Kokan (9th) and Toyota Motors (10th) entered a promotion/relegation series with Yomiuri and Tanabe Pharmaceutical (Division 2) and both kept their places. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Yanmar Diesel 18-14-3-1 44:11 31; 2 Mitsubishi Motors 18-13-3-2 30:16 29; 3 Hitachi 18-10-5-3 31:11 25; 4 Nippon Steel 18-9-3-6 28:23 21; 5 Eidai Industries 18-8-2-8 30:29 18; 6 Furukawa Electric 18-6-5-7 34:22 17; 7 Fujita 18-5-3-10 19:31 13; 8 Toyo Industries 18-4-4-10 20:29 12; 9 Nippon Kokan 18-4-3-11 15:32 11; 10 Toyota Motors 18-0-3-15 17:64 3. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 268 = GA 268."
+  },
+  {
+    "id": "press-1976-japan-soccer-league-division-1-1976-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-01",
+    "effective": "1976-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-japan-soccer-league-division-1-1976-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Japan_Soccer_League"
+    ],
+    "notes": "R-203: Japan Soccer League Division 1 1976: 10 clubs. Champion Furukawa Electric (first title). Top scorer Kunishige Kamamoto, 15 goals. Eidai withdrew and folded in March 1977, so Fujitsu was promoted and nobody was relegated; Nissan Motors was promoted from Division 2. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Furukawa Electric 18-11-4-3 37:15 26; 2 Mitsubishi Motors 18-9-4-5 28:16 22; 3 Fujita 18-9-4-5 28:20 22; 4 Yanmar Diesel 18-9-3-6 34:20 21; 5 Hitachi 18-7-7-4 22:14 21; 6 Nippon Kokan 18-6-8-4 22:21 20; 7 Eidai 18-7-4-7 18:24 18; 8 Toyo Industries 18-5-5-8 16:20 15; 9 Nippon Steel 18-5-2-11 23:30 12; 10 Toyota Motors 18-1-1-16 10:58 3. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 238 = GA 238."
+  },
+  {
+    "id": "press-1977-japan-soccer-league-division-1-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-01",
+    "effective": "1977-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-japan-soccer-league-division-1-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Japan_Soccer_League"
+    ],
+    "notes": "R-203: Japan Soccer League Division 1 1977: 10 clubs. Champion Fujita (first title). Top scorer Carvalho (Brazil), 23 goals. The page has no draws column: D is derived as penalty-shootout wins plus losses (drawn matches were decided by shootouts); the points are not 2W+D that year and are quoted as printed. Toyota Motors (10th) lost the promotion/relegation series 0-2 to Yomiuri and was relegated; Fujitsu beat Nissan Motors 6-3 on aggregate to stay up. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Fujita 18-14-3-1 64:15 60; 2 Mitsubishi Motors 18-9-7-2 34:21 47; 3 Hitachi 18-9-6-3 36:25 46; 4 Toyo Industries 18-9-4-5 38:20 42; 5 Yanmar Diesel 18-8-5-5 39:28 40; 6 Furukawa Electric 18-8-2-8 33:31 36; 7 Nippon Steel 18-3-8-7 14:29 22; 8 Nippon Kokan 18-3-5-10 28:27 20; 9 Fujitsu 18-3-6-9 18:38 20; 10 Toyota Motors 18-1-0-17 11:81 4. Checked in code: every row W+D+L = P; total GF 315 = GA 315."
+  },
+  {
+    "id": "press-1978-japan-soccer-league-division-1-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-01",
+    "effective": "1978-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-japan-soccer-league-division-1-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Japan_Soccer_League"
+    ],
+    "notes": "R-203: Japan Soccer League Division 1 1978: 10 clubs. Champion Mitsubishi Motors (third title). Top scorers Carvalho (Brazil) and Kunishige Kamamoto, 15 goals each. D derived from penalty-shootout columns as in 1977; points as printed. Fujitsu lost its promotion/relegation series to Nissan Motors (0-2, 1-2) and was relegated; Nissan Motors promoted; Furukawa Electric beat Honda 1-0 and drew 0-0 to stay up. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Mitsubishi Motors 18-13-1-4 30:13 54; 2 Yanmar Diesel 18-11-2-5 33:26 47; 3 Fujita 18-9-7-2 35:14 46; 4 Yomiuri 18-10-2-6 40:30 43; 5 Hitachi 18-8-1-9 26:30 34; 6 Toyo Industries 18-7-3-8 23:34 34; 7 Nippon Kokan 18-7-2-9 19:21 30; 8 Nippon Steel 18-5-4-9 16:18 26; 9 Fujitsu 18-3-4-11 14:29 17; 10 Furukawa Electric 18-3-2-13 9:30 15. Checked in code: every row W+D+L = P; total GF 245 = GA 245."
+  },
+  {
+    "id": "press-1975-turkey-1-lig-1974-75-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-01",
+    "effective": "1975-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-turkey-1-lig-1974-75-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_1.Lig"
+    ],
+    "notes": "R-203: Turkish 1. Lig 1974-75: 16 clubs. Champion Fenerbahce (8th title); top scorer Omer Kaner, 14 goals; Samsunspor and Kayserispor relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Fenerbahce 30-15-13-2 43:18 43; 2 Galatasaray 30-16-6-8 36:24 38; 3 Eskisehirspor 30-11-13-6 27:19 35; 4 Adanaspor 30-12-9-9 38:25 33; 5 Besiktas 30-11-11-8 29:24 33; 6 MKE Ankaragucu 30-8-16-6 26:23 32; 7 Altay 30-9-13-8 27:28 31; 8 Adana Demirspor 30-8-14-8 29:27 30; 9 Trabzonspor 30-9-12-9 19:17 30; 10 Boluspor 30-10-9-11 29:35 29; 11 Zonguldakspor 30-9-9-12 27:34 27; 12 Giresunspor 30-6-13-11 30:35 25; 13 Bursaspor 30-6-13-11 20:27 25; 14 Goztepe 30-4-17-9 23:37 25; 15 Samsunspor 30-7-10-13 24:31 24; 16 Kayserispor 30-4-12-14 15:38 20. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 442 = GA 442."
+  },
+  {
+    "id": "press-1976-turkey-1-lig-1975-76-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-01",
+    "effective": "1976-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-turkey-1-lig-1975-76-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_1.Lig"
+    ],
+    "notes": "R-203: Turkish 1. Lig 1975-76: 16 clubs. Champion Trabzonspor (first title, the first club from outside Istanbul to win the league, as the page says); top scorer Ali Osman Renklibay, 18 goals; Ankaragucu and Balikesirspor relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Trabzonspor 30-17-9-4 36:14 43; 2 Fenerbahce 30-14-12-4 40:18 40; 3 Galatasaray 30-12-13-5 36:23 37; 4 Adanaspor 30-13-10-7 36:27 36; 5 Altay 30-9-12-9 31:32 30; 6 Giresunspor 30-8-12-10 27:27 28; 7 Boluspor 30-9-10-11 34:38 28; 8 Adana Demirspor 30-10-8-12 28:35 28; 9 Eskisehirspor 30-8-11-11 29:29 27; 10 Bursaspor 30-9-9-12 30:33 27; 11 Besiktas 30-5-17-8 25:32 27; 12 Orduspor 30-7-13-10 20:27 27; 13 Zonguldakspor 30-7-12-11 25:25 26; 14 Goztepe 30-7-12-11 31:32 26; 15 MKE Ankaragucu 30-8-9-13 33:48 25; 16 Balikesirspor 30-9-7-14 18:39 25. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 479 = GA 479."
+  },
+  {
+    "id": "press-1977-turkey-1-lig-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-01",
+    "effective": "1977-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-turkey-1-lig-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_1.Lig"
+    ],
+    "notes": "R-203: Turkish 1. Lig 1976-77: 16 clubs. Champion Trabzonspor (second title); top scorer Necmi Perekli, 18 goals; Goztepe and Giresunspor relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Trabzonspor 30-18-7-5 41:12 43; 2 Fenerbahce 30-12-15-3 31:17 39; 3 Altay 30-11-13-6 31:22 35; 4 Besiktas 30-13-7-10 35:24 33; 5 Galatasaray 30-10-13-7 36:26 33; 6 Bursaspor 30-10-11-9 34:30 31; 7 Mersin Idman Yurdu 30-9-13-8 25:26 31; 8 Boluspor 30-9-13-8 32:34 31; 9 Eskisehirspor 30-10-10-10 25:26 30; 10 Samsunspor 30-8-12-10 19:22 28; 11 Orduspor 30-8-12-10 22:27 28; 12 Adana Demirspor 30-6-14-10 21:32 26; 13 Zonguldakspor 30-11-4-15 21:35 26; 14 Adanaspor 30-8-9-13 30:40 25; 15 Goztepe 30-8-9-13 21:31 25; 16 Giresunspor 30-3-10-17 18:38 16. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 442 = GA 442."
+  },
+  {
+    "id": "press-1978-turkey-1-lig-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-01",
+    "effective": "1978-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-turkey-1-lig-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_1.Lig"
+    ],
+    "notes": "R-203: Turkish 1. Lig 1977-78: 16 clubs. Champion Fenerbahce (9th title); top scorer Cemil Turan, 17 goals; Ankaragucu and Mersin Idman Yurdu relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Fenerbahce 30-17-8-5 48:24 42; 2 Trabzonspor 30-18-5-7 42:16 41; 3 Galatasaray 30-13-12-5 38:26 38; 4 Adanaspor 30-12-11-7 28:31 35; 5 Besiktas 30-12-8-10 33:29 32; 6 Altay 30-9-12-9 29:28 30; 7 Boluspor 30-11-8-11 25:26 30; 8 Zonguldakspor 30-11-8-11 33:35 30; 9 Diyarbakirspor 30-10-10-10 29:31 30; 10 Bursaspor 30-9-10-11 26:24 28; 11 Orduspor 30-10-7-13 30:39 27; 12 Eskisehirspor 30-6-13-11 24:28 25; 13 Adana Demirspor 30-7-11-12 24:36 25; 14 Samsunspor 30-8-8-14 26:36 24; 15 MKE Ankaragucu 30-8-6-16 21:31 22; 16 Mersin Idman Yurdu 30-3-15-12 18:34 21. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 474 = GA 474."
+  },
+  {
+    "id": "press-1975-israel-liga-leumit-1974-75-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-01",
+    "effective": "1975-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-israel-liga-leumit-1974-75-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Liga_Leumit"
+    ],
+    "notes": "R-203: Israeli Liga Leumit 1974-75: 16 clubs. Champion Hapoel Be'er Sheva (first title); top scorer Moshe Romano, 17 goals. The last two clubs were reprieved when the league was enlarged to 18 clubs. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Hapoel Be'er Sheva 30-15-10-5 34:19 40; 2 Maccabi Netanya 30-14-9-7 39:29 37; 3 Hapoel Haifa 30-12-11-7 38:26 35; 4 Maccabi Tel Aviv 30-14-7-9 26:19 35; 5 Hapoel Jerusalem 30-14-5-11 30:25 33; 6 Shimshon Tel Aviv 30-12-7-11 32:25 31; 7 Hapoel Hadera 30-9-13-8 30:26 31; 8 Hapoel Tel Aviv 30-10-9-11 23:23 29; 9 Hapoel Petah Tikva 30-11-7-12 32:33 29; 10 Hapoel Kfar Saba 30-9-11-10 30:34 29; 11 Bnei Yehuda 30-9-10-11 27:29 28; 12 Beitar Tel Aviv 30-9-10-11 33:36 28; 13 Maccabi Jaffa 30-11-6-13 28:34 28; 14 Hakoah Ramat Gan 30-8-12-10 26:33 28; 15 Beitar Jerusalem 30-9-8-13 23:27 26; 16 Maccabi Petah Tikva 30-2-9-19 12:45 13. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 463 = GA 463."
+  },
+  {
+    "id": "press-1976-israel-liga-leumit-1975-76-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-01",
+    "effective": "1976-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-israel-liga-leumit-1975-76-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liga_Leumit"
+    ],
+    "notes": "R-203: Israeli Liga Leumit 1975-76: 18 clubs. Champion Hapoel Be'er Sheva (second title); top scorer Oded Machnes, 21 goals; the last four clubs relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Hapoel Be'er Sheva 34-14-14-6 40:29 42; 2 Beitar Jerusalem 34-12-16-6 48:32 40; 3 Hapoel Haifa 34-13-12-9 30:24 38; 4 Maccabi Netanya 34-14-9-11 58:39 37; 5 Hapoel Kfar Saba 34-11-14-9 35:27 36; 6 Shimshon Tel Aviv 34-10-16-8 44:36 36; 7 Maccabi Tel Aviv 34-13-9-12 38:34 35; 8 Maccabi Petah Tikva 34-12-11-11 37:36 35; 9 Maccabi Haifa 34-10-15-9 28:27 35; 10 Hapoel Tel Aviv 34-12-11-11 28:28 35; 11 Maccabi Jaffa 34-10-15-9 28:30 35; 12 Beitar Tel Aviv 34-12-11-11 28:33 35; 13 Hapoel Jerusalem 34-12-10-12 39:39 34; 14 Hakoah Ramat Gan 34-10-14-10 30:34 34; 15 Hapoel Petah Tikva 34-10-13-11 27:28 33; 16 Hapoel Hadera 34-6-13-15 20:44 25; 17 Bnei Yehuda 34-6-12-16 26:48 24; 18 Maccabi Ramat Amidar 34-6-11-17 24:40 23. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 608 = GA 608."
+  },
+  {
+    "id": "press-1977-israel-liga-leumit-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-01",
+    "effective": "1977-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-israel-liga-leumit-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Liga_Leumit"
+    ],
+    "notes": "R-203: Israeli Liga Leumit 1976-77: 16 clubs. Champion Maccabi Tel Aviv (13th title); top scorer Vicky Peretz, 17 goals; the last three clubs relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Maccabi Tel Aviv 30-16-10-4 47:26 42; 2 Maccabi Jaffa 30-15-9-6 29:17 39; 3 Beitar Jerusalem 30-12-9-9 35:23 33; 4 Beitar Tel Aviv 30-13-7-10 32:26 33; 5 Maccabi Netanya 30-12-9-9 40:34 33; 6 Hapoel Tel Aviv 30-9-14-7 38:30 32; 7 Hapoel Yehud 30-9-14-7 22:22 32; 8 Shimshon Tel Aviv 30-10-11-9 33:32 31; 9 Hapoel Haifa 30-9-11-10 26:24 29; 10 Hapoel Jerusalem 30-8-12-10 24:25 28; 11 Hapoel Acre 30-8-12-10 33:39 28; 12 Hakoah Ramat Gan 30-7-13-10 25:29 27; 13 Hapoel Be'er Sheva 30-9-9-12 26:31 27; 14 Hapoel Kfar Saba 30-6-13-11 37:41 25; 15 Maccabi Haifa 30-7-10-13 25:42 24; 16 Maccabi Petah Tikva 30-5-7-18 20:51 17. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 492 = GA 492."
+  },
+  {
+    "id": "press-1978-israel-liga-leumit-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-01",
+    "effective": "1978-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-israel-liga-leumit-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Liga_Leumit"
+    ],
+    "notes": "R-203: Israeli Liga Leumit 1977-78: 14 clubs. Champion Maccabi Netanya (third title); top scorer David Lavi (Maccabi Netanya), 17 goals; Hakoah Ramat Gan and Hapoel Acre relegated. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win unless noted): 1 Maccabi Netanya 26-15-8-3 50:21 38; 2 Beitar Jerusalem 26-12-9-5 32:14 33; 3 Maccabi Tel Aviv 26-12-8-6 44:29 32; 4 Hapoel Yehud 26-9-11-6 20:17 29; 5 Hapoel Be'er Sheva 26-9-8-9 43:32 26; 6 Hapoel Jerusalem 26-9-8-9 27:22 26; 7 Shimshon Tel Aviv 26-8-10-8 23:25 26; 8 Beitar Tel Aviv 26-7-12-7 23:26 26; 9 Hapoel Tel Aviv 26-8-10-8 26:30 26; 10 Maccabi Jaffa 26-6-12-8 31:38 24; 11 Hapoel Hadera 26-9-6-11 32:41 24; 12 Hapoel Haifa 26-8-7-11 19:29 23; 13 Hakoah Ramat Gan 26-4-11-11 19:32 19; 14 Hapoel Acre 26-2-8-16 15:48 12. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 404 = GA 404."
+  },
+  {
+    "id": "press-1975-mexico-primera-1974-75-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-01",
+    "effective": "1975-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-mexico-primera-1974-75-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1974-75: 20 clubs in groups of five or ten, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 Toluca 38-19-12-7 54:32 50; 2 Cruz Azul 38-17-15-6 71:43 49; 3 Atletico Espanol 38-20-7-11 62:39 47; 4 America 38-17-13-8 65:43 47; 5 UDG 38-13-16-9 63:44 42; 6 Atlas 38-13-14-11 70:66 40; 7 Guadalajara 38-13-12-13 50:52 38; 8 Veracruz 38-12-7-19 41:65 31; 9 Atletico Potosino 38-10-9-19 44:61 29; 10 Atlante 38-7-14-17 43:69 28; Group 2: 1 Leon 38-21-9-8 70:50 51; 2 Union de Curtidores 38-15-16-7 65:44 46; 3 Monterrey 38-15-14-9 72:55 44; 4 Puebla 38-14-12-12 49:48 40; 5 Club Jalisco 38-10-16-12 41:45 36; 6 UANL 38-8-18-12 47:61 34; 7 UNAM 38-11-10-17 56:61 32; 8 Zacatepec 38-12-5-21 59:63 29; 9 Laguna 38-9-8-21 43:69 26; 10 Ciudad Madero 38-5-11-22 31:86 21. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 1096 = GA 1096."
+  },
+  {
+    "id": "press-1975-0629-mexico-primera-1974-75-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-29",
+    "effective": "1975-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0629-mexico-primera-1974-75-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974%E2%80%9375_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1974-75, play-offs and title. Champion Toluca (third title), decided in a four-team round-robin final group (Toluca 6 matches 4-0-2 8-5 8 points; Leon 7; Union de Curtidores 5; Cruz Azul 4). Final-group matches as printed (home first): 12 Jun 1975 Cruz Azul 1-0 Toluca (Lopez Salgado 30') at the Azteca and Union de Curtidores 1-0 Leon (Czentoriky 59'); 15 Jun Toluca 1-0 Cruz Azul (Velazquez 65') and Leon 0-0 Union de Curtidores; 19 Jun Cruz Azul 0-1 Leon (Salomone 49' pen.) and Union de Curtidores 0-3 Toluca (Figueroa 69', 77', Medina 76'); 22 Jun Toluca 2-1 Union de Curtidores (Estupinan 20', Eugui 84' pen.; Maciel 25') and Leon 3-2 Cruz Azul (Chavez 58', Caballero 67', Salomone 72' pen.; Bustos 35', 62'); 26 Jun Union de Curtidores 1-2 Cruz Azul (Vargas 24'; Estrada 27' pen., Vera 29') and Toluca 1-0 Leon (Estupinan 62'); 29 Jun Cruz Azul 1-5 Union de Curtidores (Vera 3'; Vargas 2', 80', 85', Czentoriky 39', Carrillo 75') and Leon 3-1 Toluca (Guillen 5', 44', Caballero 35'; de la Torre 87'). Top scorer Horacio Lopez Salgado (Cruz Azul), 25 goals. Ciudad Madero relegated."
+  },
+  {
+    "id": "press-1976-mexico-primera-1975-76-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-01",
+    "effective": "1976-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-mexico-primera-1975-76-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1975-76: 20 clubs in groups of five or ten, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 America 38-23-7-8 62:40 53; 2 Tecos 38-13-11-14 40:52 37; 3 Guadalajara 38-11-13-14 47:52 35; 4 Puebla 38-9-10-19 42:61 28; 5 Atletico Potosino 38-10-6-22 40:67 26; Group 2: 1 Monterrey 38-16-12-10 47:37 44; 2 Union de Curtidores 38-10-20-8 52:47 40; 3 Atlas 38-13-11-14 59:57 37; 4 UANL 38-12-13-13 50:54 37; 5 Atlante 38-5-17-16 27:53 27; Group 3: 1 Cruz Azul 38-15-14-9 60:38 44; 2 UDG 38-15-13-10 51:36 43; 3 Atletico Espanol 38-10-18-10 51:48 38; 4 Zacatepec 38-12-8-18 41:57 32; 5 Veracruz 38-10-12-16 38:64 32; Group 4: 1 UNAM 38-18-13-7 67:40 49; 2 Leon 38-17-12-9 57:38 46; 3 Toluca 38-14-12-12 47:41 40; 4 Laguna 38-12-15-11 53:46 39; 5 Jalisco 38-10-13-15 59:62 33. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 990 = GA 990."
+  },
+  {
+    "id": "press-1976-0808-mexico-primera-1975-76-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-08-08",
+    "effective": "1976-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0808-mexico-primera-1975-76-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1975-76, play-offs and title. Champion America (third title). Playoffs, two legs each (first leg home side first): quarter-finals Tecos 0-1 America (22 Jul 1976) and America 0-0 Tecos (25 Jul), agg 1-0; Union de Curtidores 3-0 UNAM and UNAM 2-1 Union (24 Jul), agg 4-2; UdeG 5-0 Leon and Leon 0-1 UdeG, agg 6-0; Monterrey 5-1 Cruz Azul and Cruz Azul 1-2 Monterrey (24 Jul), agg 7-2. Semi-finals: Union de Curtidores 0-1 America (29 Jul, Leon) and America 1-0 Union (1 Aug, Azteca), agg 2-0; UdeG 1-1 Monterrey (28 Jul, Jalisco) and Monterrey 1-2 UdeG (31 Jul), agg 3-2. Final: UdeG 0-3 America (4 Aug 1976, Estadio Jalisco) and America 1-0 UdeG (8 Aug 1976, Estadio Azteca, att. 105,000 as printed), agg 4-0. Relegation play-off: Atletico Potosino 2-1 Atlante (25 Jul) and Atlante 0-0 Atletico Potosino (29 Jul); Atlante relegated. Top scorer Cabinho (Pumas UNAM), 29 goals."
+  },
+  {
+    "id": "press-1977-mexico-primera-1976-77-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-01",
+    "effective": "1977-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-mexico-primera-1976-77-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1976-77: 20 clubs in groups of five or ten, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 America 38-16-18-4 56:38 50; 2 Guadalajara 38-15-13-10 44:38 43; 3 Leon 38-14-11-13 50:49 39; 4 Puebla 38-13-11-14 49:49 37; 5 Veracruz 38-11-11-16 45:58 33; Group 2: 1 Pumas UNAM 38-19-12-7 67:43 50; 2 Atletico Potosino 38-16-11-11 54:43 43; 3 UAG Tecos 38-13-10-15 41:45 36; 4 Monterrey 38-10-12-16 51:59 32; 5 Zacatepec 38-7-13-18 28:53 27; Group 3: 1 Cruz Azul 38-17-12-9 51:38 46; 2 San Luis 38-10-19-9 45:46 39; 3 Toluca 38-12-12-14 43:44 36; 4 Atlas 38-11-9-18 53:65 31; 5 UANL 38-9-12-17 39:55 30; Group 4: 1 UDG 38-18-10-10 53:39 46; 2 Atletico Espanol 38-15-13-10 49:33 43; 3 Club Jalisco 38-10-16-12 64:61 36; 4 Union de Curtidores 38-11-10-17 49:57 32; 5 Laguna 38-11-9-18 47:65 31. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 978 = GA 978."
+  },
+  {
+    "id": "press-1977-0703-mexico-primera-1976-77-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-07-03",
+    "effective": "1977-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0703-mexico-primera-1976-77-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1976-77, play-offs and title. Champion Pumas UNAM (first title). Final stage in two groups of four, six matches each: Group A Pumas UNAM 8 pts (3-2-1, 9-6), Cruz Azul 7, San Luis 5, Atletico Espanol 4; Group B UDG 8 pts (3-2-1, 8-3), America 8 (3-2-1, 14-6), Atletico Potosino 5, Guadalajara 3. Final: UDG 0-0 Pumas UNAM (29 Jun 1977, Estadio Jalisco) and Pumas UNAM 1-0 UDG (3 Jul 1977, Estadio Azteca; Cabinho 76'), agg 1-0. Relegation play-off: Zacatepec 2-2 UANL (5 Jun 1977) and UANL 2-1 Zacatepec (11 Jun), agg UANL 4-3; Zacatepec relegated. Top scorer Cabinho (Pumas UNAM, Brazil), 34 goals."
+  },
+  {
+    "id": "press-1978-mexico-primera-1977-78-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-01",
+    "effective": "1978-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-mexico-primera-1977-78-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1977-78: 20 clubs in groups of five or ten, 38 matches each, two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 UNAM 38-20-8-10 81:53 48; 2 Tecos 38-17-12-9 73:46 46; 3 Laguna 38-8-19-11 45:49 35; 4 Atletico Potosino 38-11-10-17 41:64 32; 5 Union de Curtidores 38-8-10-20 42:71 26; Group 2: 1 America 38-19-13-6 55:38 51; 2 UANL 38-18-8-12 50:40 44; 3 Jalisco 38-16-8-14 61:60 40; 4 Monterrey 38-15-8-15 63:56 38; 5 Leon 38-13-10-15 60:61 36; Group 3: 1 Cruz Azul 38-14-15-9 56:44 43; 2 Tampico 38-11-13-14 53:55 35; 3 Guadalajara 38-12-10-16 48:56 34; 4 Atlante 38-11-12-15 44:55 34; 5 Veracruz 38-12-9-17 50:62 33; Group 4: 1 Toluca 38-20-7-11 55:37 47; 2 UDG 38-17-7-14 61:50 41; 3 Atletico Espanol 38-13-15-10 58:51 41; 4 Puebla 38-10-8-20 35:52 28; 5 Atlas 38-10-8-20 36:67 28. Checked in code: every row W+D+L = P, 2W+D = Pts; total GF 1067 = GA 1067."
+  },
+  {
+    "id": "press-1978-0527-mexico-primera-1977-78-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-05-27",
+    "effective": "1978-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0527-mexico-primera-1977-78-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-203: Mexican Primera Division 1977-78, play-offs and title. Champion UANL (first title). Quarter-finals (two legs): Tampico 2-2 America (11 May 1978) and America 1-1 Tampico (14 May, after extra time), Tampico won 4-2 on penalties; UdeG 2-1 UNAM (10 May) and UNAM 2-0 UdeG (13 May), agg 3-2 UNAM; Cruz Azul 1-0 Toluca and Toluca 2-2 Cruz Azul (after extra time), agg 3-2 Cruz Azul (the page dates these 11 and 14 May 1977, evidently a typo for 1978); UANL 1-0 Tecos (10 May) and Tecos 2-3 UANL (13 May), the page prints the aggregate as 3-2 although the scores total 4-2. Semi-finals: Tampico 2-1 UNAM (17 May) and UNAM 4-0 Tampico (20 May), agg 5-2 UNAM; Cruz Azul 1-0 UANL (17 May) and UANL 3-0 Cruz Azul (20 May), agg 3-1 UANL. Final: UANL 2-0 UNAM (24 May 1978, Estadio Universitario, San Nicolas de los Garza) and UNAM 1-1 UANL (27 May 1978, Estadio Olimpico Universitario), agg 3-1. Relegation play-off: Union de Curtidores 0-0 Atlas (14 May) and Atlas 2-4 Union de Curtidores (18 May); Atlas relegated. Top scorers: Cabinho (Pumas UNAM) 33, Carlos Eloir Perucci (Atletico Espanol) 29, Osvaldo Castro (Jalisco) 24."
+  },
+  {
+    "id": "press-1975-mexico-copa-1974-75-pumas-unam",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-01",
+    "effective": "1975-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-mexico-copa-1974-75-pumas-unam",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-203: Copa Mexico 1974-75: champion Pumas UNAM, runner-up Leones Negros UdeG; the page prints the decider as a 'Final group', no score, no venue or date."
+  },
+  {
+    "id": "press-1976-mexico-copa-1975-76-tigres-uanl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-06-01",
+    "effective": "1976-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-mexico-copa-1975-76-tigres-uanl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico",
+      "https://en.wikipedia.org/wiki/Tigres_UANL"
+    ],
+    "notes": "R-203: Copa Mexico 1975-76: champion Tigres UANL, runner-up America; the page lists 2-0 and 1-2 (aggregate 3-2 per the Tigres page), no venue or date; Tigres' first major trophy. The page says the competition was not held 1976-1987."
+  },
+  {
+    "id": "press-1975-nasl-1975-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-01",
+    "effective": "1975-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-nasl-1975-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1975 regular season, final standings as printed (pos team W-L GF:GA, bonus points BP where the page has the column, then points; no draws, shoot-outs decide; points are 6 a win plus bonus-goal points and are not recomputed): Northern Division: 1 Boston Minutemen 13-9 41:29 116; 2 Toronto Metros-Croatia 13-9 39:28 114; 3 New York Cosmos 10-12 39:38 91; 4 Rochester Lancers 6-16 29:49 64; 5 Hartford Bicentennials 6-16 27:51 61 | Eastern Division: 1 Tampa Bay Rowdies 16-6 46:27 135; 2 Miami Toros 14-8 47:30 123; 3 Washington Diplomats 12-10 42:47 112; 4 Philadelphia Atoms 10-12 33:42 90; 5 Baltimore Comets 9-13 34:52 87 | Central Division: 1 St. Louis Stars 13-9 38:34 115; 2 Chicago Sting 12-10 39:33 106; 3 Denver Dynamos 9-13 37:42 85; 4 Dallas Tornado 9-13 33:38 83; 5 San Antonio Thunder 6-16 24:46 59 | Western Division: 1 Portland Timbers 16-6 43:27 138; 2 Seattle Sounders 15-7 42:28 129; 3 Los Angeles Aztecs 12-10 42:33 107; 4 Vancouver Whitecaps 11-11 38:28 99; 5 San Jose Earthquakes 8-14 37:48 83. Checked in code: total GF 750, GA 750 (balance)."
+  },
+  {
+    "id": "press-1976-nasl-1976-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-08-01",
+    "effective": "1976-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-nasl-1976-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1976 regular season, final standings as printed (pos team W-L GF:GA, bonus points BP where the page has the column, then points; no draws, shoot-outs decide; points are 6 a win plus bonus-goal points and are not recomputed): Atlantic Conference, Northern Division: 1 Chicago Sting 15-9 52:32 BP 42 132; 2 Toronto Metros-Croatia 15-9 38:30 BP 33 123; 3 Rochester Lancers 13-11 36:32 BP 36 114; 4 Hartford Bicentennials 12-12 37:56 BP 35 107; 5 Boston Minutemen 7-17 35:64 BP 32 74 | Atlantic Conference, Eastern Division: 1 Tampa Bay Rowdies 18-6 58:30 BP 46 154; 2 New York Cosmos 16-8 65:34 BP 52 148; 3 Washington Diplomats 14-10 46:38 BP 42 126; 4 Philadelphia Atoms 8-16 32:49 BP 32 80; 5 Miami Toros 6-18 29:58 BP 27 63 | Pacific Conference, Western Division: 1 Minnesota Kicks 15-9 54:33 BP 48 138; 2 Seattle Sounders 14-10 40:31 BP 39 123; 3 Vancouver Whitecaps 14-10 38:30 BP 36 120; 4 Portland Timbers 8-16 23:41 BP 23 71; 5 St. Louis Stars 5-19 29:57 BP 28 58 | Pacific Conference, Southern Division: 1 San Jose Earthquakes 14-10 47:30 BP 39 123; 2 Dallas Tornado 13-11 44:45 BP 39 117; 3 Los Angeles Aztecs 12-12 43:44 BP 36 108; 4 San Antonio Thunder 12-12 38:32 BP 35 107; 5 San Diego Jaws 9-15 29:47 BP 28 82. Checked in code: total GF 813, GA 813 (balance)."
+  },
+  {
+    "id": "press-1977-nasl-1977-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-08-01",
+    "effective": "1977-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-nasl-1977-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1977 regular season, final standings as printed (pos team W-L GF:GA, bonus points BP where the page has the column, then points; no draws, shoot-outs decide; points are 6 a win plus bonus-goal points and are not recomputed): Atlantic Conference, Eastern Division: 1 Fort Lauderdale Strikers 19-7 49:29 BP 47 161; 2 New York Cosmos 15-11 60:39 BP 50 140; 3 Tampa Bay Rowdies 14-12 55:45 BP 47 131; 4 Washington Diplomats 10-16 32:49 BP 32 92 | Atlantic Conference, Northern Division: 1 Toronto Metros-Croatia 13-13 42:38 BP 37 115; 2 St. Louis Stars 12-14 33:35 BP 32 104; 3 Rochester Lancers 11-15 34:41 BP 33 99; 4 Chicago Sting 10-16 31:43 BP 28 88; 5 Connecticut Bicentennials 7-19 34:65 BP 30 72 | Pacific Conference, Southern Division: 1 Dallas Tornado 18-8 56:37 BP 53 161; 2 Los Angeles Aztecs 15-11 65:54 BP 57 147; 3 San Jose Earthquakes 14-12 37:44 BP 35 119; 4 Team Hawaii 11-15 45:59 BP 40 106; 5 Las Vegas Quicksilvers 11-15 38:44 BP 37 103 | Pacific Conference, Western Division: 1 Minnesota Kicks 16-10 44:36 BP 41 137; 2 Vancouver Whitecaps 14-12 43:36 BP 40 124; 3 Seattle Sounders 14-12 43:34 BP 39 123; 4 Portland Timbers 10-16 39:42 BP 38 98. Checked in code: total GF 780, GA 770 (do not balance)."
+  },
+  {
+    "id": "press-1978-nasl-1978-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-08-01",
+    "effective": "1978-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-nasl-1978-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1978 regular season, final standings as printed (pos team W-L GF:GA, bonus points BP where the page has the column, then points; no draws, shoot-outs decide; points are 6 a win plus bonus-goal points and are not recomputed): American Conference, Eastern Division: 1 New England Tea Men 19-11 62:39 BP 51 165; 2 Tampa Bay Rowdies 18-12 63:48 BP 57 165; 3 Fort Lauderdale Strikers 16-14 50:59 BP 47 143; 4 Philadelphia Fury 12-18 40:58 BP 39 111 | American Conference, Central Division: 1 Detroit Express 20-10 68:36 BP 56 176; 2 Chicago Sting 12-18 57:64 BP 51 123; 3 Memphis Rogues 10-20 43:58 BP 41 101; 4 Houston Hurricane 10-20 37:61 BP 36 96 | American Conference, Western Division: 1 San Diego Sockers 18-12 63:56 BP 56 164; 2 California Surf 13-17 43:49 BP 37 115; 3 Oakland Stompers 12-18 34:59 BP 31 103; 4 San Jose Earthquakes 8-22 36:81 BP 35 83 | National Conference, Eastern Division: 1 New York Cosmos 24-6 88:39 BP 68 212; 2 Washington Diplomats 16-14 55:47 BP 49 145; 3 Toronto Metros-Croatia 16-14 58:47 BP 48 144; 4 Rochester Lancers 14-16 47:52 BP 47 131 | National Conference, Central Division: 1 Minnesota Kicks 17-13 58:43 BP 54 156; 2 Tulsa Roughnecks 15-15 49:46 BP 42 132; 3 Dallas Tornado 14-16 51:53 BP 47 131; 4 Colorado Caribous 8-22 34:66 BP 33 81 | National Conference, Western Division: 1 Vancouver Whitecaps 24-6 68:29 BP 55 199; 2 Portland Timbers 20-10 50:36 BP 47 167; 3 Seattle Sounders 15-15 50:45 BP 48 138; 4 Los Angeles Aztecs 9-21 36:69 BP 34 88. Checked in code: total GF 1240, GA 1240 (balance)."
+  },
+  {
+    "id": "press-1975-0824-nasl-1975-playoffs-soccer-bowl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-24",
+    "effective": "1975-08-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0824-nasl-1975-playoffs-soccer-bowl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1975 play-offs and Soccer Bowl '75. Quarter-finals: Aug 12 Seattle Sounders 1-2 Portland Timbers (OT, Civic Stadium, 31,523); Aug 13 Miami Toros 2-1 Boston Minutemen (OT, 2,187); Aug 13 Los Angeles Aztecs 1-2 St. Louis Stars (PK 4-5, Francis Field, 6,119); Aug 13 Toronto Metros-Croatia 0-1 Tampa Bay Rowdies (Tampa Stadium, 16,111). Semi-finals: Aug 16 Miami Toros 0-3 Tampa Bay Rowdies (22,710); Aug 17 St. Louis Stars 0-1 Portland Timbers (33,503). Soccer Bowl '75, 24 August 1975, Spartan Stadium, San Jose, att. 17,483, referee Henry Landauer (USA): Tampa Bay Rowdies 2-0 Portland Timbers (Arsene Auguste 66', Clyde Best 87'). Champion Tampa Bay Rowdies; Portland Timbers are listed as premiers (most points). Pele joined the New York Cosmos in 1975 (the page gives no date)."
+  },
+  {
+    "id": "press-1976-0828-nasl-1976-playoffs-soccer-bowl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-08-28",
+    "effective": "1976-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0828-nasl-1976-playoffs-soccer-bowl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1976 play-offs and Soccer Bowl '76. First round: Aug 17 Washington Diplomats 0-2 New York Cosmos (Shea Stadium, 22,698); Aug 18 Los Angeles Aztecs 0-2 Dallas Tornado (9,413); Aug 18 Vancouver Whitecaps 0-1 Seattle Sounders (Kingdome, 30,406); Aug 18 Rochester Lancers 1-2 Toronto Metros-Croatia (Varsity Stadium, 6,852). Conference semi-finals: Aug 20 Toronto Metros-Croatia 3-2 Chicago Sting (PK 3-1, 8,150); Aug 20 New York Cosmos 1-3 Tampa Bay Rowdies (36,863); Aug 20 Dallas Tornado 0-2 San Jose Earthquakes (15,135); Aug 21 Seattle Sounders 0-3 Minnesota Kicks (41,405). Conference championships: Aug 24 Toronto Metros-Croatia 2-0 Tampa Bay Rowdies (Tampa, 28,046); Aug 25 San Jose Earthquakes 1-3 Minnesota Kicks (49,572). Soccer Bowl '76, 28 August 1976, Kingdome, Seattle, att. 25,765, referee Gordon Hill (England): Toronto Metros-Croatia 3-0 Minnesota Kicks (Eusebio 40', Ivan Lukacevic 54', Ivair Ferreira 83'). Champion Toronto Metros-Croatia."
+  },
+  {
+    "id": "press-1977-0828-nasl-1977-playoffs-soccer-bowl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-08-28",
+    "effective": "1977-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0828-nasl-1977-playoffs-soccer-bowl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1977 play-offs and Soccer Bowl '77. First round (Aug 10): San Jose Earthquakes 1-2 Los Angeles Aztecs (OT, 4,038); Tampa Bay Rowdies 0-3 Cosmos (Giants Stadium, 57,828); Rochester Lancers 1-0 St. Louis Stars (shoot-out 4-2, 7,137); Seattle Sounders 2-0 Vancouver Whitecaps (21,915). Division championships, two games: Fort Lauderdale Strikers v Cosmos 3-8 (Aug 14, Giants Stadium, 77,691) and 2-3 (shoot-out 0-3, Aug 17, Lockhart Stadium, 14,152); Dallas Tornado v Los Angeles Aztecs 1-3 and 1-5; Minnesota Kicks v Seattle Sounders 1-2 (OT) and 0-1; Toronto Metros-Croatia v Rochester Lancers 0-1 (shoot-out 2-3) and 0-1. Conference championships: Los Angeles Aztecs v Seattle Sounders 1-3 and 0-1; Cosmos v Rochester Lancers 2-1 (Aug 21) and 4-1 (Aug 24, Giants Stadium, 73,669). Soccer Bowl '77, 28 August 1977, Civic Stadium, Portland, att. 35,548, referee Toros Kibritjan (USA): Cosmos 2-1 Seattle Sounders (Stephen Hunt 19', Giorgio Chinaglia 77'; Tommy Ord 23'). Champion Cosmos (second title); Fort Lauderdale Strikers were premiers."
+  },
+  {
+    "id": "press-1978-0827-nasl-1978-playoffs-soccer-bowl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-08-27",
+    "effective": "1978-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0827-nasl-1978-playoffs-soccer-bowl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: NASL 1978 play-offs and Soccer Bowl '78. Quarter-finals: Detroit Express 1-0 Philadelphia Fury; Fort Lauderdale Strikers 3-1 New England Tea Men; San Diego Sockers 2-1 California Surf; Tampa Bay Rowdies 3-1 Chicago Sting; Cosmos 5-2 Seattle Sounders (Giants Stadium, 47,780); Minnesota Kicks 3-1 Tulsa Roughnecks; Vancouver Whitecaps 4-0 Toronto Metros-Croatia; Portland Timbers 2-1 Washington Diplomats (OT). Semi-finals, two games plus a mini-game: Detroit v Fort Lauderdale 3-4 (shoot-out 2-3), 1-0, mini-game 0-1; Tampa Bay v San Diego 1-0, 1-2, mini-game 1-0; Minnesota Kicks 9-2 Cosmos (Aug 14, Metropolitan Stadium, 45,863 - printed Cosmos 2-9), Cosmos 4-0 Minnesota (Aug 16, 60,199) and the mini-game 1-0 Cosmos (shoot-out 2-1); Vancouver v Portland 0-1 and 1-2. Conference championships: Tampa Bay v Fort Lauderdale 2-3, 3-1 and mini-game 1-0 (shoot-out 2-1); Cosmos v Portland Timbers 1-0 (Aug 18, Civic Stadium, 24,515) and 4-0 (Aug 23, Giants Stadium, 65,287). Soccer Bowl '78, 27 August 1978, Giants Stadium, East Rutherford, att. 74,901, referee Jim Highet (Canada): Cosmos 3-1 Tampa Bay Rowdies (Dennis Tueart twice, Giorgio Chinaglia 44'; Mirandinha 73'). Champion Cosmos (page lists the final goals in the order Tueart, Chinaglia, Tueart)."
+  },
+  {
+    "id": "press-1975-0610-pele-signs-new-york-cosmos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-10",
+    "effective": "1975-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0610-pele-signs-new-york-cosmos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_Cosmos_(1970%E2%80%931985)"
+    ],
+    "notes": "R-203: Pele joined the New York Cosmos on 10 June 1975 on a salary of $1.4 million a year (as printed on the Cosmos page); his official debut followed on 15 June 1975 against the Dallas Tornado (photo caption). Cosmos coach in 1975: Gordon Bradley."
+  },
+  {
+    "id": "press-1976-chinaglia-joins-new-york-cosmos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-04-01",
+    "effective": "1976-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-chinaglia-joins-new-york-cosmos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_Cosmos_(1970%E2%80%931985)"
+    ],
+    "notes": "R-203: Giorgio Chinaglia arrived from S.S. Lazio before the 1976 NASL season (the page gives no signing date; the day is a placeholder). He scored in the 1977 and 1978 Soccer Bowls. Cosmos coaches 1976: Ken Furphy, then Gordon Bradley for the rest of the season."
+  },
+  {
+    "id": "press-1977-beckenbauer-joins-new-york-cosmos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-04-01",
+    "effective": "1977-04-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-beckenbauer-joins-new-york-cosmos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_Cosmos_(1970%E2%80%931985)",
+      "https://en.wikipedia.org/wiki/1977_North_American_Soccer_League_season"
+    ],
+    "notes": "R-203: Franz Beckenbauer signed for the Cosmos in 1977, at the same time as Carlos Alberto (the page gives no date or previous club; the day is a placeholder); the 1977 season page lists him as a Cosmos player and 1977 MVP. The Cosmos moved to Giants Stadium, East Rutherford, before the 1977 season. 1977 coaches: Gordon Bradley, then Eddie Firmani midway through the season."
+  },
+  {
+    "id": "press-1977-1001-pele-farewell-cosmos-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-10-01",
+    "effective": "1977-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1001-pele-farewell-cosmos-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_York_Cosmos_(1970%E2%80%931985)"
+    ],
+    "notes": "R-203: Pele played his last professional match on 1 October 1977 at Giants Stadium before a capacity crowd (no figure on the page): an exhibition Cosmos v Santos in which he played one half for each side; the Cosmos won 2-1 as printed."
+  },
+  {
+    "id": "press-1975-us-open-cup-1975-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-09-01",
+    "effective": "1975-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-us-open-cup-1975-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-203: U.S. Open Cup 1975 final: Maccabee Los Angeles 1-0 New York Inter-Giuliana at Murdock Stadium, Torrance, California, att. 2,152. The page prints the season only, no match date and no scorers (the month is a placeholder)."
+  },
+  {
+    "id": "press-1976-us-open-cup-1976-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-09-01",
+    "effective": "1976-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-us-open-cup-1976-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-203: U.S. Open Cup 1976 final: San Francisco I.A.C. 1-0 New York Inter-Giuliana at Metropolitan Oval, Queens, New York. The page prints the season only, no match date and no scorers (the month is a placeholder)."
+  },
+  {
+    "id": "press-1977-us-open-cup-1977-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-01",
+    "effective": "1977-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-us-open-cup-1977-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-203: U.S. Open Cup 1977 final: Maccabee Los Angeles 5-1 Philadelphia United German-Hungarians at Jackie Robinson Field, Los Angeles, att. 2,125. The page prints the season only, no match date and no scorers (the month is a placeholder)."
+  },
+  {
+    "id": "press-1978-us-open-cup-1978-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-09-01",
+    "effective": "1978-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-us-open-cup-1978-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-203: U.S. Open Cup 1978 final: Maccabee Los Angeles 2-0 (after extra time) Bridgeport Vasco da Gama at Giants Stadium, East Rutherford, New Jersey. The page prints the season only, no match date and no scorers (the month is a placeholder)."
+  },
+  {
+    "id": "press-1975-1220-african-champions-cup-1975-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-20",
+    "effective": "1975-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1220-african-champions-cup-1975-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-203: African Cup of Champions Clubs 1975 final: Hafia FC (Guinea) beat Enugu Rangers (Nigeria) 3-1 on aggregate. First leg 7 December 1975, Stade du 28 Septembre, Conakry: Hafia 1-0 Enugu Rangers (N'Jo Lea 20'). Second leg 20 December 1975, Surulere Stadium, Lagos: Enugu Rangers 1-2 Hafia (Obianika 20' pen.; Petit Sory, Tolo 88' pen. - the page does not tie Petit Sory's goal to a side). Semi-finals: Hafia beat Lome I 4-2 on aggregate, Enugu Rangers beat Ghazl El Mahalla 4-3. Hafia's second title."
+  },
+  {
+    "id": "press-1976-1212-african-champions-cup-1976-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-12",
+    "effective": "1976-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1212-african-champions-cup-1976-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-203: African Cup of Champions Clubs 1976 final: MC Alger (Algeria) beat Hafia FC (Guinea) 3-3 on aggregate, 3-1 on penalties. First leg 5 December 1976, Stade du 28 Septembre, Conakry, att. 30,000: Hafia 3-0 (Morcire Sylla 24', Bengally Sylla 37', N'Jo Lea 65'), referee M. Joyna (Gambia). Second leg 12 December 1976, Stade 5 Juillet 1962, Algiers, att. 80,000: MC Alger 3-0 (Zoubir Bachi 24', Omar Betrouni 76', 90'), referee Taoufik Ghazaya (Tunisia). First Algerian club to win the competition."
+  },
+  {
+    "id": "press-1977-1218-african-champions-cup-1977-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-18",
+    "effective": "1977-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1218-african-champions-cup-1977-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-203: African Cup of Champions Clubs 1977 final: Hafia FC (Guinea) beat Hearts of Oak (Ghana) 4-2 on aggregate. First leg 4 December 1977, Accra Sports Stadium: Hearts of Oak 0-1 Hafia (Toure 26'). Second leg 18 December 1977, Stade du 28 Septembre, Conakry, att. 30,000: Hafia 3-2 (Bangoura, B. Sylla, Camara; Anas Seidu, Hammond for Hearts). Hafia's third title."
+  },
+  {
+    "id": "press-1978-1217-african-champions-cup-1978-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-17",
+    "effective": "1978-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1217-african-champions-cup-1978-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-203: African Cup of Champions Clubs 1978 final: Canon Yaounde (Cameroon) beat Hafia FC (Guinea) 2-0 on aggregate. First leg 3 December 1978, Stade du 28 Septembre, Conakry: Hafia 0-0 Canon. Second leg 17 December 1978, Stade Omnisports Ahmadou Ahidjo, Yaounde: Canon 2-0 Hafia (Manga Onguene pen., Mbida), referee Abdelkader Aouissi (Algeria). Canon's second title."
+  },
+  {
+    "id": "press-1975-african-cup-winners-cup-1975-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-01",
+    "effective": "1975-12-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-african-cup-winners-cup-1975-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_African_Cup_Winners%27_Cup_finals"
+    ],
+    "notes": "R-203: African Cup Winners' Cup 1975 final: Tonnerre Yaounde (Cameroon) beat Stella Club d'Adjame (Ivory Coast) 5-1 on aggregate: Stella 0-1 Tonnerre, then Tonnerre 4-1 Stella at the Stade Omnisport, Yaounde. The first winners of the competition. The page prints the year only, no leg dates and no attendances (the day is a placeholder)."
+  },
+  {
+    "id": "press-1976-african-cup-winners-cup-1976-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-01",
+    "effective": "1976-12-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-african-cup-winners-cup-1976-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_African_Cup_Winners%27_Cup_finals"
+    ],
+    "notes": "R-203: African Cup Winners' Cup 1976 final: Shooting Stars (Nigeria) beat Tonnerre Yaounde 4-2 on aggregate: Shooting Stars 4-1 Tonnerre at Surulere Stadium, Lagos, then Tonnerre 1-0 Shooting Stars at the Stade Omnisport, Yaounde. The page prints the year only, no leg dates and no attendances (the day is a placeholder)."
+  },
+  {
+    "id": "press-1977-african-cup-winners-cup-1977-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-01",
+    "effective": "1977-12-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-african-cup-winners-cup-1977-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_African_Cup_Winners%27_Cup_finals"
+    ],
+    "notes": "R-203: African Cup Winners' Cup 1977 final: Enugu Rangers (Nigeria) beat Canon Yaounde (Cameroon) 5-2 on aggregate: the page prints the first leg as Canon 1-4 Enugu Rangers (Canon listed as home in both legs, which may be a mistake) and the second as Canon 1-1 Enugu Rangers at the Stade Omnisport, Yaounde. The page prints the year only, no leg dates and no attendances (the day is a placeholder)."
+  },
+  {
+    "id": "press-1978-african-cup-winners-cup-1978-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-01",
+    "effective": "1978-12-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-african-cup-winners-cup-1978-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_African_Cup_Winners%27_Cup_finals"
+    ],
+    "notes": "R-203: African Cup Winners' Cup 1978 final: Horoya AC (Guinea) beat MA Hussein Dey (Algeria) 5-2 on aggregate: Hussein Dey 1-3 Horoya at Stade 20 Aout, Algiers, then Horoya 2-1 Hussein Dey at Stade du 28 Septembre, Conakry. The page prints the year only, no leg dates and no attendances (the day is a placeholder)."
   }
 ]

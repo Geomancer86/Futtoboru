@@ -525,3 +525,4 @@
 - 2026-12-02 · MERGE · R-201 @ 6c674fcb, folded; Hoeneß and Zoff duplicates merged · continental Europe 1974-78; validate 0 errors. CLAIM R-203 rest of the world 1974-78.
 - 2026-12-02 · MERGE · R-200 @ 09408b44, folded · Scotland/Wales/Ireland 1974-78; duplicate scan: 16 same-surname same-birthdate groups left (10 judged different men by R-187); validate 0 errors. CLAIM R-204 England 1978-82.
 - 2026-12-02 · MERGE · R-202 @ a81b8934, folded (2 corrections) · 1978 World Cup; validate 0 errors. CLAIM R-205 Scotland/Wales/Ireland 1978-82.
+- 2026-12-02 · MERGE · R-203 @ da5446e2, folded · rest of the world 1974-78; validate 0 errors. CLAIM R-206 South America 1979-82.

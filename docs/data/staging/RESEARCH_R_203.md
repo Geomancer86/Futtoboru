@@ -39,3 +39,12 @@ Dead: en.wikipedia `1974-75_1._Lig` style titles with a space return 404 (the pa
 1. Squads for East Germany and Poland at the 1976 Olympics (squads page already read) and the AFCON 1976/1978 squads pages; NASL 1975-78 rosters of the Cosmos (Pele, Beckenbauer, Chinaglia, Carlos Alberto) with Wikidata births.
 2. Iranian league (Takht Jamshid Cup 1974-78) and Persepolis/Taj, Egyptian league, Ghana and Nigerian leagues 1974-78.
 3. Mexican Segunda 1974-78 and the Copa Mexico finals, JSL Division 2 and Emperor's Cup 1975-78.
+
+## Fold (R-203, 2026-12-02)
+- `incoming/R-203/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 168 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
