@@ -34,3 +34,17 @@
 1. Squads for the 1920-23 champions and finalists from "List of X players" pages and club heritage sites (Crystal Palace 1920-21, Stockport 1921-22, Bristol City 1922-23, Plymouth, Swansea, Cardiff 1920-23, Huddersfield 1920-23); births for the 22 placeholders via the Wikipedia category method.
 2. Third Division North 1921-23 clubs' squads (Darlington, Grimsby, Accrington Stanley, Wigan Borough, Walsall...) and the Football League AGMs of 1920, 1921 and 1922 with vote counts (newspaper-based sources).
 3. England 1923-24 to 1925-26 (Huddersfield's three titles 1923-26, the offside law change of 1925, FA Cup finals 1924 Newcastle and 1925 Sheffield United, Cardiff City's 1923-24 goal-average near miss).
+
+## Fold (R-104, 2026-12-02)
+- `incoming/R-104/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 118 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922-23/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

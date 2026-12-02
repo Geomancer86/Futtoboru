@@ -391,3 +391,4 @@
 - 2026-12-02 · MERGE · MD-02d @ 4ff5034e · watch playback by feed level: Key (8 s before / 4 after) and Extended (5/3) clips with run-ahead and a "minute N" card between, Full as before (placeholders). `ClipPlayback` (no Gdx), `MatchViewer.runAhead/shownTick`, `ReplayBuffer.copyLast`; paused viewer now holds replays. `ClipPlaybackDeterminismTest`: same score/log/hash at every level. PT1-12 watch side done apart from MD-02g/h. Clean merge.
 - 2026-12-02 · CLAIM · ws/MD-02g, ws/MD-02h.
 - 2026-12-02 · MERGE · R-101 @ 791cc92e, folded · Austria/Hungary/Bohemia 1894-1914; validate 0 errors. CLAIM R-105 Scotland 1920-25 + Wales 1892-1920.
+- 2026-12-02 · MERGE · R-103 @ 529a3bb0 (South America 1921-25) and R-104 @ ca8d73b9 (England 1920-23), folded; validate 0 errors. CLAIM R-106 England 1923-26, R-107 Italy 1914-26.

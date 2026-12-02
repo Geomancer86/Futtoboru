@@ -36652,5 +36652,472 @@
       "https://en.wikipedia.org/wiki/1925_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "Racing Club champion of the 1925 AAmF, ninth title, unbeaten (15-9-0 40-10, 39 points from 24 matches), 5 Apr to 22 Nov 1925 (the page text says it ended 25 Oct). Table (Pts): 2 San Lorenzo 36; 3 Sportivo Almagro 32; 4 Platense 32; 5 Estudiantes (LP) 30; 6 Independiente 29; 7 Sportivo Palermo 28; 8 Sportivo Buenos Aires 27; 9 Defensores de Belgrano 27; 10 Lanús 27; 11 Liberal Argentino 26; 12 Gimnasia y Esgrima (LP) 23; 13 Quilmes 22; 14 Excursionistas 22 (promoted); 15 Banfield 21; 16 Tigre 21; 17 River Plate 20; 18 Atlanta 20; 19 Argentino del Sud 20; 20 Vélez Sarsfield 20; 21 Ferro Carril Oeste 19; 22 Barracas Central 18; 23 San Isidro 16; 24 Estudiantil Porteño 14; 25 Estudiantes (BA) 11. Top scorer Francisco (infobox: Alberto) Bellomo (Estudiantes LP) 17 (16 in the infobox)."
+  },
+  {
+    "id": "league-1920-third-division-formed",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1920-08-01",
+    "effective": "1920-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1920-third-division-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division",
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    ],
+    "notes": "The Football League's new Third Division began with 1920-21, taking the League from 44 to 66 member clubs (the page's count). It was built mainly from the Southern League Division One of 1919-20; the exception was Cardiff City, invited straight into the Second Division as Wales's strongest club. Grimsby Town, relegated from the Second Division, took a Third Division place and was the first club relegated to the third tier. Leeds United were elected to the Second Division (31 May 1920 per the Leeds United page) to replace Leeds City; Lincoln City were not re-elected, formalising Port Vale's Second Division place. The 22 Third Division clubs of 1920-21: Crystal Palace, Southampton, Queens Park Rangers, Swindon Town, Swansea Town, Watford, Millwall, Merthyr Town, Luton Town, Bristol Rovers, Plymouth Argyle, Portsmouth, Grimsby Town, Northampton Town, Newport County, Norwich City, Southend United, Brighton & Hove Albion, Exeter City, Reading, Brentford, Gillingham. The League page gives no vote counts. Season certainty: no meeting day is on the pages read except Leeds United's election."
+  },
+  {
+    "id": "press-1921-burnley-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-04-23",
+    "effective": "1921-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-burnley-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+    ],
+    "notes": "Burnley won the 1920-21 First Division with 59 points (23 won, 13 drawn, 6 lost, 79-36), five clear of Manchester City, the title clinched on 23 April 1921 with a 1-1 draw at Everton (Bob Cross equalised). Their league run of 30 matches unbeaten ended with a 0-3 defeat at Manchester City on 26 March 1921; the season page says the run began on 4 September 1920 but its own results table prints a 0-2 defeat at Bradford City on that date, so the start is inconsistent on the page. The run stood as a single-season League record for over 80 years, until Arsenal in 2003-04. Manager John Haworth, captain Tommy Boyle, chairman Harry Windle; Joe Anderson top scorer (33 in all competitions, 25 in the League). Derby County (21st, 26) and Bradford (Park Avenue) (22nd, 24) relegated. Full table (W-D-L GF-GA Pts): 1 Burnley 23-13-6 79-36 59; 2 Manchester City 24-6-12 70-50 54; 3 Bolton Wanderers 19-14-9 77-53 52; 4 Liverpool 18-15-9 63-35 51; 5 Newcastle United 20-10-12 66-45 50; 6 Tottenham Hotspur 19-9-14 70-48 47; 7 Everton 17-13-12 66-55 47; 8 Middlesbrough 17-12-13 53-53 46; 9 Arsenal 15-14-13 59-63 44; 10 Aston Villa 18-7-17 63-70 43; 11 Blackburn Rovers 13-15-14 57-59 41; 12 Sunderland 14-13-15 57-60 41; 13 Manchester United 15-10-17 64-68 40; 14 West Bromwich Albion 13-14-15 54-58 40; 15 Bradford City 12-15-15 61-63 39; 16 Preston North End 15-9-18 61-65 39; 17 Huddersfield Town 15-9-18 42-49 39; 18 Chelsea 13-13-16 48-58 39; 19 Oldham Athletic 9-15-18 49-86 33; 20 Sheffield United 6-18-18 42-68 30; 21 Derby County 5-16-21 32-58 26; 22 Bradford (Park Avenue) 8-8-26 43-76 24."
+  },
+  {
+    "id": "press-1921-birmingham-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-04-01",
+    "effective": "1921-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-birmingham-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Birmingham won the 1920-21 Second Division with 58 points (24-10-8, 79-38) and Cardiff City, in their first League season, were promoted too (58 points, 24-10-8, 59-32; the Cardiff City page says they were second behind Birmingham on goal average). Stockport County (22nd, 30 points) were relegated to the Third Division, the North section of 1921. Full table (W-D-L GF-GA Pts): 1 Birmingham 24-10-8 79-38 58; 2 Cardiff City 24-10-8 59-32 58; 3 Bristol City 19-13-10 49-29 51; 4 Blackpool 20-10-12 54-42 50; 5 West Ham United 19-10-13 51-30 48; 6 Notts County 18-11-13 55-40 47; 7 Clapton Orient 16-13-13 43-42 45; 8 South Shields 17-10-15 61-46 44; 9 Fulham 16-10-16 43-47 42; 10 The Wednesday 15-11-16 48-48 41; 11 Bury 15-10-17 45-49 40; 12 Leicester City 12-16-14 39-46 40; 13 Hull City 10-20-12 43-53 40; 14 Leeds United 14-10-18 40-45 38; 15 Wolverhampton Wanderers 16-6-20 49-66 38; 16 Barnsley 10-16-16 48-50 36; 17 Port Vale 11-14-17 43-49 36; 18 Nottingham Forest 12-12-18 48-55 36; 19 Rotherham County 12-12-18 37-53 36; 20 Stoke 12-11-19 46-56 35; 21 Coventry City 12-11-19 39-70 35; 22 Stockport County 9-12-21 42-75 30. Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1921-crystal-palace-third-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-04-01",
+    "effective": "1921-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-crystal-palace-third-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Crystal Palace won the first Third Division, 1920-21, with 59 points (24-11-7, 70-34) and were promoted to the Second Division; Southampton (54 points) were runners-up; the page marks only Crystal Palace as promoted. Gillingham, bottom (28 points), were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts): 1 Crystal Palace 24-11-7 70-34 59; 2 Southampton 19-16-7 64-28 54; 3 Queens Park Rangers 22-9-11 61-32 53; 4 Swindon Town 21-10-11 73-49 52; 5 Swansea Town 18-15-9 56-45 51; 6 Watford 20-8-14 59-44 48; 7 Millwall 18-11-13 42-30 47; 8 Merthyr Town 15-15-12 60-49 45; 9 Luton Town 16-12-14 61-56 44; 10 Bristol Rovers 18-7-17 68-57 43; 11 Plymouth Argyle 11-21-10 35-34 43; 12 Portsmouth 12-15-15 46-48 39; 13 Grimsby Town 15-9-18 49-59 39; 14 Northampton Town 15-8-19 59-75 38; 15 Newport County 14-9-19 43-64 37; 16 Norwich City 10-16-16 44-53 36; 17 Southend United 14-8-20 44-61 36; 18 Brighton & Hove Albion 14-8-20 42-61 36; 19 Exeter City 10-15-17 39-54 35; 20 Reading 12-7-23 42-59 31; 21 Brentford 9-12-21 42-67 30; 22 Gillingham 8-12-22 34-74 28. Month only."
+  },
+  {
+    "id": "league-1921-third-division-north-formed",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-08-01",
+    "effective": "1921-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1921-third-division-north-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "notes": "For 1921-22 the Third Division became Third Division South and a Third Division North was formed from northern clubs, taking the League from 66 to 86 clubs. Twenty newcomers joined: 18 to the North and 2 to the South (Charlton Athletic and Aberdare Athletic, both from the Southern League). The 18 northern newcomers, with the leagues the page names: Stalybridge Celtic, Nelson, Crewe Alexandra, Southport, Tranmere Rovers and Rochdale (Central League); Ashington, Durham City, Darlington and Hartlepools United (North Eastern League); Accrington Stanley, Barrow and Wigan Borough (Lancashire Combination); Walsall and Wrexham (Birmingham & District League); Chesterfield, Lincoln City and Halifax Town (Midland League). Stockport County (relegated from the Second Division) and Grimsby Town (from the 1920-21 South) completed the 20 of the North table. The page gives no vote counts or meeting date: season certainty. The 1921-22 North played 38 matches each (the South 42)."
+  },
+  {
+    "id": "press-1922-liverpool-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1922-04-01",
+    "effective": "1922-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-liverpool-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool won the 1921-22 First Division with 57 points (22-13-7, 63-36), six ahead of Tottenham Hotspur (21-9-12, 65-39, 51); manager David Ashworth, Harry Chambers top scorer (19 League goals, 21 in all); Andy Wilson top First Division scorer (31 per the League page). Bradford City (21st, 32 points) and Manchester United (22nd, 28) relegated. Full table (W-D-L GF-GA Pts): 1 Liverpool 22-13-7 63-36 57; 2 Tottenham Hotspur 21-9-12 65-39 51; 3 Burnley 22-5-15 72-54 49; 4 Cardiff City 19-10-13 61-53 48; 5 Aston Villa 22-3-17 74-55 47; 6 Bolton Wanderers 20-7-15 68-59 47; 7 Newcastle United 18-10-14 59-45 46; 8 Middlesbrough 16-14-12 79-69 46; 9 Chelsea 17-12-13 40-43 46; 10 Manchester City 18-9-15 65-70 45; 11 Sheffield United 15-10-17 59-54 40; 12 Sunderland 16-8-18 60-62 40; 13 West Bromwich Albion 15-10-17 51-63 40; 14 Huddersfield Town 15-9-18 53-54 39; 15 Blackburn Rovers 13-12-17 54-57 38; 16 Preston North End 13-12-17 42-65 38; 17 Arsenal 15-7-20 47-56 37; 18 Birmingham 15-7-20 48-60 37; 19 Oldham Athletic 13-11-18 38-50 37; 20 Everton 12-12-18 57-55 36; 21 Bradford City 11-10-21 48-72 32; 22 Manchester United 8-12-22 41-73 28. Month only: the title date is not on the pages."
+  },
+  {
+    "id": "press-1922-nottingham-forest-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1922-04-01",
+    "effective": "1922-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-nottingham-forest-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Nottingham Forest won the 1921-22 Second Division with 56 points (22-12-8, 51-30), Stoke second on 52 (18-16-8, 60-44) and also promoted; Barnsley also 52 on goal average. Jimmy Broad (Stoke) top scorer with 25. Bradford (Park Avenue) and Bristol City (both 33 points) relegated. Full table (W-D-L GF-GA Pts): 1 Nottingham Forest 22-12-8 51-30 56; 2 Stoke 18-16-8 60-44 52; 3 Barnsley 22-8-12 67-52 52; 4 West Ham United 20-8-14 52-39 48; 5 Hull City 19-10-13 51-41 48; 6 South Shields 17-12-13 43-38 46; 7 Fulham 18-9-15 57-38 45; 8 Leeds United 16-13-13 48-38 45; 9 Leicester City 14-17-11 39-34 45; 10 The Wednesday 15-14-13 47-50 44; 11 Bury 15-10-17 54-55 40; 12 Derby County 15-9-18 60-64 39; 13 Notts County 12-15-15 47-51 39; 14 Crystal Palace 13-13-16 45-51 39; 15 Clapton Orient 15-9-18 43-50 39; 16 Rotherham County 14-11-17 32-43 39; 17 Wolverhampton Wanderers 13-11-18 44-49 37; 18 Port Vale 14-8-20 43-57 36; 19 Blackpool 15-5-22 44-57 35; 20 Coventry City 12-10-20 51-60 34; 21 Bradford (Park Avenue) 12-9-21 46-62 33; 22 Bristol City 12-9-21 37-58 33. Month only."
+  },
+  {
+    "id": "press-1922-stockport-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1922-04-01",
+    "effective": "1922-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-stockport-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Stockport County, relegated from the Second Division in 1921, won the first Third Division North in 1921-22 with 56 points (24-8-6, 60-21) and were promoted; Darlington and Grimsby Town 50. Jimmy Carmichael (Grimsby Town) top scorer with 37. Rochdale, bottom (26 points), were re-elected; no club failed re-election. Full table, 38 matches (W-D-L GF-GA Pts): 1 Stockport County 24-8-6 60-21 56; 2 Darlington 22-6-10 81-37 50; 3 Grimsby Town 21-8-9 72-47 50; 4 Hartlepools United 17-8-13 52-39 42; 5 Accrington Stanley 19-3-16 73-57 41; 6 Crewe Alexandra 18-5-15 60-56 41; 7 Stalybridge Celtic 18-5-15 62-63 41; 8 Walsall 18-3-17 66-65 39; 9 Southport 14-10-14 55-44 38; 10 Ashington 17-4-17 59-66 38; 11 Durham City 17-3-18 68-67 37; 12 Wrexham 14-9-15 51-56 37; 13 Chesterfield 16-3-19 48-67 35; 14 Lincoln City 14-6-18 48-59 34; 15 Barrow 14-5-19 42-54 33; 16 Nelson 13-7-18 48-66 33; 17 Wigan Borough 11-9-18 46-72 31; 18 Tranmere Rovers 9-11-18 51-61 29; 19 Halifax Town 10-9-19 56-76 29; 20 Rochdale 11-4-23 52-77 26. Month only."
+  },
+  {
+    "id": "press-1922-southampton-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1922-04-01",
+    "effective": "1922-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-southampton-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season"
+    ],
+    "notes": "Southampton won the 1921-22 Third Division South with 61 points (23-15-4, 68-21), level with Plymouth Argyle (25-11-6, 63-24) but ahead on goal average, and were promoted. The Southampton season page: manager Jimmy McIntyre; a club-record 19-game unbeaten run from September 1921 to January 1922; unbeaten at The Dell all season; a record low 21 League goals conceded in a 42-game season (held until 1978-79); 8-0 v Northampton Town on 24 December 1921; Bill Rawlings 30 League goals (33 in all). Frank Richardson (Plymouth) top scorer with 31 per the League page. Southend United, bottom (27 points), were re-elected. Full table (W-D-L GF-GA Pts): 1 Southampton 23-15-4 68-21 61; 2 Plymouth Argyle 25-11-6 63-24 61; 3 Portsmouth 18-17-7 62-39 53; 4 Luton Town 22-8-12 64-35 52; 5 Queens Park Rangers 18-13-11 53-44 49; 6 Swindon Town 16-13-13 72-60 45; 7 Watford 13-18-11 54-48 44; 8 Aberdare Athletic 17-10-15 57-51 44; 9 Brentford 16-11-15 52-43 43; 10 Swansea Town 13-15-14 50-47 41; 11 Merthyr Town 17-6-19 45-56 40; 12 Millwall 10-18-14 38-42 38; 13 Reading 14-10-18 40-47 38; 14 Bristol Rovers 14-10-18 52-67 38; 15 Norwich City 12-13-17 50-62 37; 16 Charlton Athletic 13-11-18 43-56 37; 17 Northampton Town 13-11-18 47-71 37; 18 Gillingham 14-8-20 47-60 36; 19 Brighton & Hove Albion 13-9-20 45-51 35; 20 Newport County 11-12-19 44-61 34; 21 Exeter City 11-12-19 38-59 34; 22 Southend United 8-11-23 34-74 27. Month only."
+  },
+  {
+    "id": "press-1923-liverpool-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1923-04-01",
+    "effective": "1923-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-liverpool-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool won the First Division again in 1922-23 with 60 points (26-8-8, 70-31), six ahead of Sunderland (54); managers David Ashworth and Matt McQueen (per the season page); Harry Chambers 22 League goals; Charlie Buchan (Sunderland) top First Division scorer with 30. Stoke and Oldham Athletic (both 30 points) relegated. Full table (W-D-L GF-GA Pts): 1 Liverpool 26-8-8 70-31 60; 2 Sunderland 22-10-10 72-54 54; 3 Huddersfield Town 21-11-10 60-32 53; 4 Newcastle United 18-12-12 45-37 48; 5 Everton 20-7-15 63-59 47; 6 Aston Villa 18-10-14 64-51 46; 7 West Bromwich Albion 17-11-14 58-49 45; 8 Manchester City 17-11-14 50-49 45; 9 Cardiff City 18-7-17 73-59 43; 10 Sheffield United 16-10-16 68-64 42; 11 Arsenal 16-10-16 61-62 42; 12 Tottenham Hotspur 17-7-18 50-50 41; 13 Bolton Wanderers 14-12-16 50-58 40; 14 Blackburn Rovers 14-12-16 47-62 40; 15 Burnley 16-6-20 58-59 38; 16 Preston North End 13-11-18 60-64 37; 17 Birmingham 13-11-18 41-57 37; 18 Middlesbrough 13-10-19 57-63 36; 19 Chelsea 9-18-15 45-53 36; 20 Nottingham Forest 13-8-21 41-70 34; 21 Stoke 10-10-22 47-67 30; 22 Oldham Athletic 10-10-22 35-65 30. Month only."
+  },
+  {
+    "id": "press-1923-notts-county-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1923-04-01",
+    "effective": "1923-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-notts-county-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Notts County won the 1922-23 Second Division with 53 points (23-7-12, 46-34) and West Ham United (51) were promoted too, ahead of Leicester City (51, on goal average). Harry Bedford (Blackpool) top scorer with 32. Rotherham County (35) and Wolverhampton Wanderers (27) relegated. Full table (W-D-L GF-GA Pts): 1 Notts County 23-7-12 46-34 53; 2 West Ham United 20-11-11 63-38 51; 3 Leicester City 21-9-12 65-44 51; 4 Manchester United 17-14-11 51-36 48; 5 Blackpool 18-11-13 60-43 47; 6 Bury 18-11-13 55-46 47; 7 Leeds United 18-11-13 43-36 47; 8 The Wednesday 17-12-13 54-47 46; 9 Barnsley 17-11-14 62-51 45; 10 Fulham 16-12-14 43-32 44; 11 Southampton 14-14-14 40-40 42; 12 Hull City 14-14-14 43-45 42; 13 South Shields 15-10-17 35-44 40; 14 Derby County 14-11-17 46-50 39; 15 Bradford City 12-13-17 41-45 37; 16 Crystal Palace 13-11-18 54-62 37; 17 Port Vale 14-9-19 39-51 37; 18 Coventry City 15-7-20 46-63 37; 19 Clapton Orient 12-12-18 40-50 36; 20 Stockport County 14-8-20 43-58 36; 21 Rotherham County 13-9-20 44-63 35; 22 Wolverhampton Wanderers 9-9-24 42-77 27. Month only."
+  },
+  {
+    "id": "press-1923-nelson-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1923-04-24",
+    "effective": "1923-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-nelson-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season",
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "Nelson won the Third Division North in 1922-23 with 51 points (24-3-11, 61-41) and were promoted to the Second Division, the only time the club played at that level: promotion clinched on 24 April 1923 with a 2-0 home win over Wrexham (the Nelson page's date; the season page says 24 April). Player-manager David Wilson; Joe Eddleston top scorer (22 League goals). Bradford (Park Avenue) 47. Stalybridge Celtic (11th) are marked 'resigned from league' in the table; Durham City (bottom, 28 points) were re-elected. George Beel (Chesterfield) and Jimmy Carmichael (Grimsby) top scorers with 23 each. Nelson's 1923 pre-season tour of Spain: beat Real Oviedo 2-1 and Real Madrid 4-2 (the page calls them the first English team to win in Madrid; unchecked). Full table, 38 matches (W-D-L GF-GA Pts): 1 Nelson 24-3-11 61-41 51; 2 Bradford (Park Avenue) 19-9-10 67-38 47; 3 Walsall 19-8-11 51-44 46; 4 Chesterfield 19-7-12 68-52 45; 5 Wigan Borough 18-8-12 64-39 44; 6 Crewe Alexandra 17-9-12 48-38 43; 7 Halifax Town 17-7-14 53-46 41; 8 Accrington Stanley 17-7-14 59-65 41; 9 Darlington 15-10-13 59-46 40; 10 Wrexham 14-10-14 38-48 38; 11 Stalybridge Celtic 15-6-17 42-47 36; 12 Rochdale 13-10-15 42-53 36; 13 Lincoln City 13-10-15 39-55 36; 14 Grimsby Town 14-5-19 55-52 33; 15 Hartlepools United 10-12-16 48-54 32; 16 Tranmere Rovers 12-8-18 49-59 32; 17 Southport 12-7-19 32-46 31; 18 Barrow 13-4-21 50-60 30; 19 Ashington 11-8-19 51-77 30; 20 Durham City 9-10-19 43-59 28."
+  },
+  {
+    "id": "press-1923-bristol-city-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1923-04-01",
+    "effective": "1923-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-bristol-city-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Bristol City won the 1922-23 Third Division South with 59 points (24-11-7, 66-40) and were promoted; Plymouth Argyle and Swansea Town (both 53) were second and third on goal average. Fred Pagnam (Watford) top scorer with 30. From 1922-23 the bottom two clubs of each Third Division section applied for re-election; Newport County (bottom, 27 points) were re-elected, none failed. Full table (W-D-L GF-GA Pts): 1 Bristol City 24-11-7 66-40 59; 2 Plymouth Argyle 23-7-12 61-29 53; 3 Swansea Town 22-9-11 78-45 53; 4 Brighton & Hove Albion 20-11-11 52-34 51; 5 Luton Town 21-7-14 68-49 49; 6 Millwall 14-18-10 45-40 46; 7 Portsmouth 19-8-15 58-52 46; 8 Northampton Town 17-11-14 54-44 45; 9 Swindon Town 17-11-14 62-56 45; 10 Watford 17-10-15 57-54 44; 11 Queens Park Rangers 16-10-16 54-49 42; 12 Charlton Athletic 14-14-14 55-51 42; 13 Bristol Rovers 13-16-13 35-36 42; 14 Brentford 13-12-17 41-51 38; 15 Southend United 12-13-17 49-54 37; 16 Gillingham 15-7-20 51-59 37; 17 Merthyr Town 11-14-17 39-48 36; 18 Norwich City 13-10-19 51-71 36; 19 Reading 10-14-18 36-55 34; 20 Exeter City 13-7-22 47-84 33; 21 Aberdare Athletic 9-11-22 42-70 29; 22 Newport County 8-11-23 40-70 27. Month only."
+  },
+  {
+    "id": "league-1923-stalybridge-celtic-resign",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1923-06-01",
+    "effective": "1923-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1923-stalybridge-celtic-resign",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League",
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "Stalybridge Celtic, founder members of the Third Division North in 1921, resigned from the Football League after the 1922-23 season (11th, 36 points; the table marks them 'resigned from league'); the Stalybridge page says they 'could not attract enough support to justify a League side' although their 1922 crowds averaged 5,480. The exact resignation date and the club that replaced them are not on the pages read: June 1923 is a season guess by the usual calendar of the annual meeting, not a source."
+  },
+  {
+    "id": "fa-1921-cup-final-tottenham-wolves",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1921-04-23",
+    "effective": "1921-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1921-cup-final-tottenham-wolves",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+    ],
+    "notes": "1921 FA Cup final, 23 April 1921, Stamford Bridge, London, attendance 72,805, referee J. Davies (Rainhill): Tottenham Hotspur 1-0 Wolverhampton Wanderers, Jimmy Dimmock 53'. King George V presented the Cup. Wolves were a Second Division club. Tottenham (manager Peter McWilliam): Alex Hunter; Tommy Clay, Bob McDonald; Bert Smith, Charlie Walters, Arthur Grimsdell (captain); Jimmy Banks, Jimmy Seed, Jimmy Cantrell, Bert Bliss, Jimmy Dimmock. Wolves (manager Jack Addenbrooke): Noel George; Maurice Woodward, George Marshall; Val Gregory (captain), Joe Hodnett, Alf Riley; Tancy Lea, Frank Burrill, George Edmonds, Arthur Potts, Sammy Brooks. The page's team headings are swapped; the XIs are assigned by the scorer and the clubs' histories (re-check if the page is edited). Tottenham's route: R1 6-2 Bristol Rovers (h), R2 4-0 Bradford City (h), R3 4-1 Southend United (a, the Kursaal), QF 1-0 Aston Villa (h), SF 2-1 Preston North End (Hillsborough). Wolves' route: R1 3-2 Stoke (h), R2 1-1 and 1-0 Derby County (h), R3 1-0 Fulham (a), QF 1-0 Everton (a), SF 0-0 and 3-1 Cardiff City (Anfield, Old Trafford). George Edmonds, the last survivor of the match, died in December 1989 aged 96."
+  },
+  {
+    "id": "fa-1922-cup-final-huddersfield-preston",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1922-04-29",
+    "effective": "1922-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1922-cup-final-huddersfield-preston",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_FA_Cup_final"
+    ],
+    "notes": "1922 FA Cup final, 29 April 1922, 15:00, Stamford Bridge, London, attendance 53,000, referee John W. D. Fowler (Sunderland): Huddersfield Town 1-0 Preston North End, Billy Smith 67' (penalty, after Tom Hamilton tripped him; reporters felt the foul was outside the area and Preston protested). Preston goalkeeper James Mitchell jumped about on the goal line to distract the taker, which led to a later change in the law on goalkeeper movement. The King did not attend (the death of Lord Leopold Mountbatten); the Duke of York was guest of honour with Prince George. The match was widely criticised for poor play and fouling. Huddersfield (manager Herbert Chapman): Sandy Mutch; Sam Wadsworth, James Wood; Charlie Slade, Tom Wilson (captain), Billy Watson; George Richardson, Frank Mann, Ernie Islip, Clem Stephenson, Billy Smith. Preston North End: James Mitchell; Tom Hamilton, Alex Doolan; Tom Duxbury, Joe McCall (captain), Johnny Williamson; Archibald Rawlings, Frank Jefferis, Tommy Roberts, Roland Woodhouse, Peter Quinn. Headings swapped on the page; assigned by the scorer and captain. Huddersfield's route: R1 Burnley 2-2, 3-2 (h), R2 Brighton & Hove Albion 0-0, 2-0 (h), R3 Blackburn Rovers 1-1, 5-0 (h), QF Millwall 3-0 (h), SF Notts County 3-1 (Turf Moor). Preston's route: R1 3-0 Wolverhampton Wanderers (h), R2 3-1 Newcastle United (h), R3 Barnsley 1-1, 3-0 (h), QF Arsenal 1-1, 2-1 (h), SF 2-1 Tottenham Hotspur (Hillsborough)."
+  },
+  {
+    "id": "fa-1923-cup-final-bolton-west-ham",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1923-04-28",
+    "effective": "1923-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1923-cup-final-bolton-west-ham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+    ],
+    "notes": "1923 FA Cup final, 28 April 1923, the first at Wembley (the Empire Stadium), referee D. H. Asson (Birmingham): Bolton Wanderers 2-0 West Ham United, David Jack 2' and Jack Smith 53'. Official attendance 126,047; estimates run from 240,000 to over 300,000. The crowd spilled onto the pitch and mounted police, among them PC George Scorey on the grey horse Billie (white in the black-and-white film, hence the 'White Horse Final'), cleared it; kick-off was about 45 minutes late. King George V attended and presented the Cup to Bolton's captain Joe Smith. Bolton (manager Charles Foweraker): Dick Pym; defence as the page lists it Bob Haworth, Alex Finney, Harry Nuttall, Jimmy Seddon; forwards Billy Jennings, Billy Butler, David Jack, Jack Smith, Joe Smith (captain), Ted Vizard (the page's infobox positions do not always match usual roles). West Ham (manager Syd King, captain George Kay): Ted Hufton; Billy Henderson, Jack Young, Sid Bishop, George Kay; Jack Tresadern, Dick Richards, Billy Brown, Vic Watson, Billy Moore, Jimmy Ruffell. The page's section headings are swapped; assigned by the scorers and the goalkeepers named in the text. Bolton's route: R1 2-0 Norwich City (a), R2 3-1 Leeds United (h), R3 Huddersfield Town 1-1, 1-0, R4 1-0 Charlton Athletic (a), SF 1-0 Sheffield United (Old Trafford). West Ham's route: R1 3-2 Hull City (a), R2 Brighton & Hove Albion 1-1, 1-0, R3 2-0 Plymouth Argyle (h), R4 Southampton 1-1, 1-1, 1-0 (second replay at Villa Park), SF 5-2 Derby County (Stamford Bridge). West Ham were then a Second Division side."
+  },
+  {
+    "id": "press-1923-wembley-stadium-opens",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1923-04-28",
+    "effective": "1923-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-wembley-stadium-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+    ],
+    "notes": "Wembley Stadium (the Empire Stadium) opened to the public on 28 April 1923 with the FA Cup final, after about 300 days of building on Humphry Repton's Wembley Park landscape and the old Watkin's Tower site: built for the British Empire Exhibition of 1924-25 by Sir Robert McAlpine for 750,000 pounds (architects Sir John William Simpson and Maxwell Ayrton, engineer Sir Owen Williams; ground broken 1922). Original standing capacity 125,000. Owner the Wembley Company; Arthur Elvin, hired to sell off the Exhibition's buildings, bought the stadium from James White for 127,000 pounds and later (1927) formed the Wembley Stadium and Greyhound Racecourse Company; greyhound racing from 1927 saved it. The twin towers became its emblem."
   }
 ]

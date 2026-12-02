@@ -69004,6 +69004,55 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vienna_Cricket_and_Football-Club"
     ],
-    "notes": "R-101: founded 23 Aug 1894 in Döbling; ground the Cricketer-Platz on Vorgartenstraße (1904)."
+    "notes": "R-101: founded 23 Aug 1894 in Döbling; ground the Cricketer-Platz on Vorgartenstraße (1904).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "clem-stephenson-1865",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clem_Stephenson"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1890-02-06",
+    "notes": "R-104 Wikidata: Clem Stephenson, clubs Aston Villa and Huddersfield Town (1920 and 1922 FA Cup finals).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "clem-stephenson-1865",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clem_Stephenson"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-104 Wikidata: Clem Stephenson, clubs Aston Villa and Huddersfield Town.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-smith-1865",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Smith_(footballer,_born_1892)"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1892-03-07",
+    "notes": "R-104 Wikidata: Bert Smith, clubs Huddersfield Town then Tottenham Hotspur (1921 FA Cup winner): the staged Huddersfield 1913-15 placeholder is the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-smith-1865",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Smith_(footballer,_born_1892)"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-104 Wikidata: Bert Smith (Huddersfield, Tottenham).",
+    "applied": true
   }
 ]

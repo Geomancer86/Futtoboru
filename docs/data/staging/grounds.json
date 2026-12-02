@@ -3293,5 +3293,195 @@
       "https://en.wikipedia.org/wiki/Magyar_AC"
     ],
     "notes": "Opening date not on the page; the capacity is the present one, not that of 1903."
+  },
+  {
+    "id": "vetch-field",
+    "name": "Vetch Field",
+    "opened": 1912,
+    "ownedByClub": false,
+    "description": "Swansea Town's ground from the club's formation in 1912, home of the club until 2005.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+    ],
+    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated."
+  },
+  {
+    "id": "somerton-park",
+    "name": "Somerton Park",
+    "opened": 1912,
+    "description": "Newport County's ground from the club's start in 1912.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+    ],
+    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated."
+  },
+  {
+    "id": "the-valley-charlton",
+    "name": "The Valley",
+    "opened": 1919,
+    "description": "Charlton Athletic's ground in a former chalk quarry, the Swamps; first match September 1919.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    ],
+    "notes": "R-104: work began after the First World War; the first match there was played in September 1919 and it has been home since, except the 1923-24 season at The Mount, Catford. No capacity on the page."
+  },
+  {
+    "id": "peel-park-accrington",
+    "name": "Peel Park",
+    "description": "Accrington Stanley's ground in the Football League years from 1921.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_Stanley_F.C."
+    ],
+    "notes": "R-104: named in the infobox as the ground; opening year, capacity and landlord not given on the page (Thorneyholme Road and the Crown Ground are listed as other club grounds, undated). Left for a new ground in 1970."
+  },
+  {
+    "id": "portland-park-ashington",
+    "name": "Portland Park",
+    "opened": 1909,
+    "description": "Ashington's ground, opened in 1909 as Station Road and renamed Portland Park in 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C."
+    ],
+    "notes": "R-104: record attendance 13,199 (1950); the page gives no 1920s capacity."
+  },
+  {
+    "id": "kepier-haughs",
+    "name": "Kepier Haughs",
+    "opened": 1920,
+    "description": "Durham City's ground from 1920, far from the city centre; the club moved to Holiday Park in 1923.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-104: first ground Garden House Park (1919-20); record attendance 7,886 (FA Cup 5th qualifying round v Darlington, December 1921). The page spells it 'Kepier Haughs'."
+  },
+  {
+    "id": "springfield-park-wigan",
+    "name": "Springfield Park",
+    "description": "Wigan Borough's ground (later Wigan Athletic's).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "R-104: the page gives an approximate capacity of 30,000 and no opening date (the 1920s capacity is not stated; record 30,443 in the 1928-29 FA Cup, Sheffield Wednesday)."
+  },
+  {
+    "id": "prenton-park",
+    "name": "Prenton Park",
+    "opened": 1912,
+    "description": "Tranmere Rovers' ground in Birkenhead; the present stadium opened on 9 March 1912 with an 800-seat stand.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+    ],
+    "notes": "R-104: the club's earlier fields were Steeles Field and Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the 1912 opening is the present ground. Surrounded by open terraces and a paddock."
+  },
+  {
+    "id": "spotland",
+    "name": "Spotland",
+    "opened": 1920,
+    "description": "Rochdale's ground, officially opened in 1920.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
+    ],
+    "notes": "R-104: the page says Spotland Stadium officially opened in 1920 and has been the home ground since; no capacity."
+  },
+  {
+    "id": "haig-avenue",
+    "name": "Haig Avenue",
+    "opened": 1905,
+    "description": "Southport's ground from the start of 1905-06, then known as Ash Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-104: the page gives no opening date or historical capacity (current 6,008)."
+  },
+  {
+    "id": "bower-fold",
+    "name": "Bower Fold",
+    "opened": 1906,
+    "description": "Stalybridge Celtic's ground; a ground has been on the site since 1906.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-104: no 1920s capacity on the page (current 6,500)."
+  },
+  {
+    "id": "holker-street",
+    "name": "Holker Street",
+    "opened": 1909,
+    "description": "Barrow's ground in Barrow-in-Furness from 1909, on a former rubbish dump that had been home to Hindpool Athletic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "R-104: opening match a 5-2 win over Eccles Borough; no capacity on the page."
+  },
+  {
+    "id": "the-shay",
+    "name": "The Shay",
+    "description": "Halifax Town's ground from 1921, source of the 'Shaymen' nickname.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "R-104: the page says the club moved to The Shay in 1921; it does not give the opening date or earlier use."
+  },
+  {
+    "id": "victoria-ground-hartlepool",
+    "name": "Victoria Ground (Victoria Park)",
+    "opened": 1886,
+    "description": "Hartlepools United's ground, bought in 1886 by West Hartlepool Rugby Club and named for Victoria's Jubilee; first football fixture 2 September 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-104: land bought by the rugby club in 1886 (the page says named for the Diamond Jubilee, which is 1897: not resolved); first Hartlepools United fixture 2 Sep 1908, a 6-0 win over a Newcastle United side. Capacity not on the page."
+  },
+  {
+    "id": "seedhill",
+    "name": "Seedhill",
+    "opened": 1889,
+    "description": "Nelson's football ground; the enclosure opened on 16 March 1889.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "R-104: the club played at the Seedhill Cricket Ground in 1882-84; a 2,000-capacity wooden stand was added in 1922; record 14,979 v Bradford City on 27 April 1929."
+  },
+  {
+    "id": "horsley-hill",
+    "name": "Horsley Hill",
+    "opened": 1908,
+    "description": "South Shields' ground 1908-1930 before the club moved to Gateshead.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_A.F.C."
+    ],
+    "notes": "R-104: dates from the Gateshead A.F.C. page; capacity not given."
+  },
+  {
+    "id": "millmoor",
+    "name": "Millmoor",
+    "opened": 1907,
+    "description": "Rotherham County's ground from 1907 (later Rotherham United's).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_County_F.C."
+    ],
+    "notes": "R-104: earlier grounds Greasbrough Road and the Red House Ground (from 1882); capacity not on the page."
+  },
+  {
+    "id": "wembley-stadium-1923",
+    "name": "Wembley Stadium (Empire Stadium)",
+    "opened": 1923,
+    "capacity": 125000,
+    "ownedByClub": false,
+    "description": "The Empire Stadium, built for the British Empire Exhibition of 1924-25 on the old Watkin's Tower site at Wembley Park; opened on 28 April 1923 with the FA Cup final.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+      "https://en.wikipedia.org/wiki/1923_FA_Cup_final"
+    ],
+    "notes": "R-104: architects Sir John William Simpson and Maxwell Ayrton, head engineer Sir Owen Williams, builder Sir Robert McAlpine; ground broken in 1922, built in about 300 days, cost 750,000 pounds; the twin towers became its trademark. Original standing capacity 125,000 (later 100,000); the official crowd of the 1923 final was 126,047 (estimates 240,000-300,000+). Owner the Wembley Company; Arthur Elvin later bought it (127,000 pounds) and greyhound racing from 1927 saved it. Closed Oct 2000, demolished 2002-03. Coordinates 51.5556 N, 0.2797 W (51 33 20 N, 0 16 47 W)."
+  },
+  {
+    "id": "athletic-ground-aberdare",
+    "name": "Athletic Ground (Ynys), Aberdare",
+    "description": "Aberdare Athletic's ground in Aberdare, linked on the page to the Ynys area.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+    ],
+    "notes": "R-104: the page names it the Athletic Ground and does not call it Ynys Field; opening date and capacity not given. Aberdare Athletic (staged as `aberdare`) were Southern League Welsh section runners-up in 1920-21 and joined the Third Division South in 1921."
   }
 ]
