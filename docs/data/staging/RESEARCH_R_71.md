@@ -27,3 +27,13 @@ The WebFetch summariser reads only the intro: birthplaces are mostly absent and 
 1. Remaining placeholders of Sheffield United, Wednesday, Villa, Derby, Wolves, WBA via full category ranges (this batch used title lookups for them).
 2. Blackburn, Bolton, Burnley, Preston, Sunderland, Forest, Leicester Fosse, Grimsby, Lincoln categories for the same 1893-1900 placeholders.
 3. Heritage-site pass (Vale Park Beautiful, Small Heath Alliance, Toon1892) for the men with pages but no date.
+
+## Fold (R-71, 2026-12-01)
+- `incoming/R-71/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 539 new, 0 identical, 4 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'robert-foyers-1865', 'born', '"1868-06-22"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'robert-foyers-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'tom-holford-1865', 'born', '"1878-02-22"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'tom-holford-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
