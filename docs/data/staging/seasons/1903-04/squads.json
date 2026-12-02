@@ -38,7 +38,7 @@
       "david-smith-1865-2",
       "william-smith-1865-6"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' own matches in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/sea/1903-04.html and the match pages it links."
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' own matches in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/sea/1903-04.html and the match pages it links. R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "celtic",
@@ -59,7 +59,7 @@
       "robert-muir-1865-3",
       "david-hamilton-1865-2"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190310241.html, https://londonhearts.com/scores/games/190404021.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190310241.html, https://londonhearts.com/scores/games/190404021.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "dundee",
@@ -85,7 +85,7 @@
       "arthur-brand-1865",
       "alex-mcaulay-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308291.html, https://londonhearts.com/scores/games/190310171.html, https://londonhearts.com/scores/games/190404111.html, https://londonhearts.com/scores/games/190404181.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308291.html, https://londonhearts.com/scores/games/190310171.html, https://londonhearts.com/scores/games/190404111.html, https://londonhearts.com/scores/games/190404181.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "falkirk",
@@ -153,7 +153,7 @@
       "robert-stalker-1865-2",
       "george-fyfe-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308251.html, https://londonhearts.com/scores/games/190309211.html, https://londonhearts.com/scores/games/190310101.html, https://londonhearts.com/scores/games/190312051.html, https://londonhearts.com/scores/games/190401011.html, https://londonhearts.com/scores/games/190402201.html, https://londonhearts.com/scores/games/190405031.html, https://londonhearts.com/scores/games/190405071.html, https://londonhearts.com/scores/games/190405301.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308251.html, https://londonhearts.com/scores/games/190309211.html, https://londonhearts.com/scores/games/190310101.html, https://londonhearts.com/scores/games/190312051.html, https://londonhearts.com/scores/games/190401011.html, https://londonhearts.com/scores/games/190402201.html, https://londonhearts.com/scores/games/190405031.html, https://londonhearts.com/scores/games/190405071.html, https://londonhearts.com/scores/games/190405301.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "kilmarnock",
@@ -236,9 +236,11 @@
       "jimmy-howie-1865",
       "bill-appleyard-1865",
       "ronald-orr-1865-2",
-      "bobby-templeton-1865"
+      "bobby-templeton-1865",
+      "robert-templeton-1865",
+      "jock-rutherford-1884"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190404251.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190404251.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "partick-thistle",
@@ -307,7 +309,7 @@
       "robert-nisbet-1865",
       "william-davidson-1865-4"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190401021.html, https://londonhearts.com/scores/games/190402061.html, https://londonhearts.com/scores/games/190404161.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190401021.html, https://londonhearts.com/scores/games/190402061.html, https://londonhearts.com/scores/games/190404161.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "rangers",
@@ -330,9 +332,11 @@
       "john-mcdonald-1865",
       "john-watson-1865-3",
       "duncan-campbell-1865",
-      "charles-donaghy-1865"
+      "charles-donaghy-1865",
+      "john-robertson-1865",
+      "johnny-walker-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308171.html, https://londonhearts.com/scores/games/190309191.html, https://londonhearts.com/scores/games/190310031.html, https://londonhearts.com/scores/games/190401231.html, https://londonhearts.com/scores/games/190401301.html, https://londonhearts.com/scores/games/190403191.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308171.html, https://londonhearts.com/scores/games/190309191.html, https://londonhearts.com/scores/games/190310031.html, https://londonhearts.com/scores/games/190401231.html, https://londonhearts.com/scores/games/190401301.html, https://londonhearts.com/scores/games/190403191.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "st-bernards",
@@ -373,9 +377,10 @@
       "donald-greenlees-1865",
       "andrew-swann-1865",
       "james-smith-1865-4",
-      "hugh-macdonald-1865"
+      "hugh-macdonald-1865",
+      "john-cameron-1865-3"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308151.html, https://londonhearts.com/scores/games/190401161.html, https://londonhearts.com/scores/games/190404231.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308151.html, https://londonhearts.com/scores/games/190401161.html, https://londonhearts.com/scores/games/190404231.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "third-lanark",
@@ -395,9 +400,10 @@
       "james-whitehouse-1865",
       "james-comrie-1865",
       "thomas-mcmurdo-1865",
-      "howard-barclay-1865"
+      "howard-barclay-1865",
+      "lalty-wilson-1865"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308221.html, https://londonhearts.com/scores/games/190402131.html, https://londonhearts.com/scores/games/190404091.html"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308221.html, https://londonhearts.com/scores/games/190402131.html, https://londonhearts.com/scores/games/190404091.html R-67: men whose Home Championship cap in 1903-04 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
   },
   {
     "club": "aberdeen",

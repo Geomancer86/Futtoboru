@@ -2103,5 +2103,52 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
     ]
+  },
+  {
+    "kind": "person",
+    "id": "archie-goodall-1865",
+    "field": "notes",
+    "old": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888.",
+    "new": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888. | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (4): 9 Mar 1901 v England (The Dell, Southampton); 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Derby County; 14 Feb 1903 v England (Molineux, Wolverhampton); 12 Mar 1904 v England (Solitude, Belfast).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "ernest-needham-1873",
+    "field": "notes",
+    "old": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9).",
+    "new": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9). | R-67: England caps in the Home Championship 1900-01 to 1905-06 (4): 9 Mar 1901 v Ireland (The Dell, Southampton) for Sheffield United; 18 Mar 1901 v Wales (St James' Park, Newcastle) for Sheffield United; 30 Mar 1901 v Scotland (The Crystal Palace, London) for Sheffield United; 3 Mar 1902 v Wales (Racecourse Ground, Wrexham) for Sheffield United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-milne-1870",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (10): 22 Feb 1902 v Wales (Cardiff Arms Park, Cardiff) for Linfield; 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Linfield; 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 14 Feb 1903 v England (Molineux, Wolverhampton); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Linfield; 12 Mar 1904 v England (Solitude, Belfast); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Linfield; 17 Feb 1906 v England (Solitude, Belfast); 17 Mar 1906 v Scotland (Dalymount Park, Dublin) for Linfield; 2 Apr 1906 v Wales (Racecourse Ground, Wrexham) for Linfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "samuel-torrans-1869",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (1): 23 Feb 1901 v Scotland (Celtic Park, Glasgow) for Linfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    ]
   }
 ]

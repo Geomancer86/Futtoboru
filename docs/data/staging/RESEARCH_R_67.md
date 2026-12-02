@@ -46,3 +46,46 @@ Also: the 24 new men without a birth (Iremonger, Day, Andrew Hunter, McMillan, M
 1. Home Championship 1906-07 to 1913-14 (same method; englandstats mid 89 on, londonhearts, Welsh archive id 85 on, NI blog posts 075 on).
 2. Births for the 43 R-61 placeholders and the 24 new men still without one from Welsh newspapers (Welsh Newspapers Online) or the Welsh Soccer Archive player pages (not fetched here), and for the many staged Scottish and English placeholders in the XIs (Quinn, McMenemy, Howie, McWilliam, Templeton, Walker and others).
 3. Dedupe pass over the Battles/Niblo/Hughes/Campbell/Johnson pairs listed above (`proposed/dedupe.json`).
+
+## Fold (R-67, 2026-12-01)
+- `incoming/R-67/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 124 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 272 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/squads.json`: 0 new, 0 identical, 7 differing, 4 squads unioned
+- `seasons/1901-02/squads.json`: 0 new, 0 identical, 5 differing, 2 squads unioned
+- `seasons/1902-03/squads.json`: 0 new, 0 identical, 8 differing, 4 squads unioned
+- `seasons/1903-04/squads.json`: 0 new, 0 identical, 9 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `harold-hardman-1882` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-smith-1877` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `queens-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `kilmarnock` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1900-01/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1901-02/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1901-02/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1901-02/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1901-02/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1901-02/squads.json: `third-lanark` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `third-lanark` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `dundee` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1902-03/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `hibernian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `third-lanark` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `queens-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `dundee` differs from the top-level record (top-level kept, sources/notes merged)
