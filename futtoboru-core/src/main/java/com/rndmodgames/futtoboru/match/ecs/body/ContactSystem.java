@@ -17,7 +17,8 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  *
  * <ul>
  * <li><b>Detection:</b> every pair in creation order (A before B), swept over the tick (from {@code prev} to the
- * current position), so two sprinters closing at 18 m/s cannot pass through each other.</li>
+ * current position), so two sprinters closing at 18 m/s cannot pass through each other. A sort-and-sweep broad phase
+ * (E-19b-4) skips only pairs it proves apart; the pairs left are resolved in the same order, bit for bit.</li>
  * <li><b>Impulse:</b> along the normal at the time of impact, restitution {@link BodyParams#bodyRestitution}, mass
  * includes kit, so momentum passes from the heavier and faster man. A {@link MoveCommand#charge} adds a shoulder drive
  * scaled by strength. Overlap is then removed, split by inverse mass.</li>
@@ -66,6 +67,22 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     private MoveCommand[] command = new MoveCommand[0];
     private int[] index = new int[0];
 
+    // broad phase (E-19b-4): reused buffers, no allocation per tick
+    /** Extra reach of the broad phase over the largest contact distance, m. */
+    private static final double MARGIN = 0.5;
+    /** Total push (m) this tick above which the masks are dropped for the brute loop; 2x it stays well inside MARGIN. */
+    private static final double DRIFT_LIMIT = 0.24;
+    private static final double FINITE = 1e9;
+    private double[] minX = new double[0];
+    private double[] maxX = new double[0];
+    private double[] minY = new double[0];
+    private double[] maxY = new double[0];
+    private int[] order = new int[0];
+    private long[] rowMask = new long[0];
+    /** Sum of overlap pushes this tick (each moves a body at most its pen on any axis). */
+    private double drift;
+    private boolean bruteForce;
+
     public ContactSystem(MatchWorld world) {
         super(SystemPriority.CONTACT);
         this.world = world;
@@ -94,17 +111,115 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             cache();
         }
         recordCount = 0;
+        drift = 0;
         int n = cached;
+        if (bruteForce || n > Long.SIZE || !broadPhase(n)) {
+            bruteFrom(0, n);
+            return;
+        }
+        // E-19b-4: same rows, same (i, j) order as the brute loop; only pairs the broad phase proves apart are skipped
         for (int i = 0; i < n; i++) {
             if (injury[i].isOff()) {
                 continue;
             }
-            for (int j = i + 1; j < n; j++) {
+            long m = rowMask[i];
+            int j = i;
+            while (true) {
+                if (drift > DRIFT_LIMIT) {
+                    // pushes moved bodies past the margin: the masks no longer prove anything, finish by brute force
+                    bruteRow(i, j + 1, n);
+                    bruteFrom(i + 1, n);
+                    return;
+                }
+                if (m == 0) {
+                    break;
+                }
+                j = Long.numberOfTrailingZeros(m);
+                m &= m - 1;
                 if (!injury[j].isOff()) {
                     pair(i, j);
                 }
             }
         }
+    }
+
+    /** The original all-pairs loop from row {@code from}. */
+    private void bruteFrom(int from, int n) {
+        for (int i = from; i < n; i++) {
+            if (!injury[i].isOff()) {
+                bruteRow(i, i + 1, n);
+            }
+        }
+    }
+
+    private void bruteRow(int i, int fromJ, int n) {
+        for (int j = fromJ; j < n; j++) {
+            if (!injury[j].isOff()) {
+                pair(i, j);
+            }
+        }
+    }
+
+    /**
+     * Sort-and-sweep on x over each body's swept box (prev to now), then a y test: sets bit j of {@code rowMask[i]}
+     * (i &lt; j) for every pair that may touch. A pair left out has a gap above {@code 2 r_max * 1.0001 + MARGIN} on an
+     * axis, so the narrow phase would reject it as long as pushes in this tick moved no body more than
+     * {@link #DRIFT_LIMIT}. False when a position is not finite (the brute loop then runs).
+     */
+    private boolean broadPhase(int n) {
+        double maxR = 0;
+        for (int i = 0; i < n; i++) {
+            BodyComponent b = body[i];
+            double x0 = b.prevX;
+            double x1 = b.x;
+            double y0 = b.prevY;
+            double y1 = b.y;
+            if (!(Math.abs(x0) < FINITE && Math.abs(x1) < FINITE && Math.abs(y0) < FINITE && Math.abs(y1) < FINITE)) {
+                return false;
+            }
+            minX[i] = Math.min(x0, x1);
+            maxX[i] = Math.max(x0, x1);
+            minY[i] = Math.min(y0, y1);
+            maxY[i] = Math.max(y0, y1);
+            maxR = Math.max(maxR, b.radius);
+            rowMask[i] = 0;
+        }
+        double reach = 2 * maxR * 1.0001 + MARGIN;
+        // insertion sort by minX: the order of the last tick is nearly right
+        for (int k = 1; k < n; k++) {
+            int v = order[k];
+            double key = minX[v];
+            int l = k - 1;
+            while (l >= 0 && minX[order[l]] > key) {
+                order[l + 1] = order[l];
+                l--;
+            }
+            order[l + 1] = v;
+        }
+        for (int k = 0; k < n; k++) {
+            int a = order[k];
+            double right = maxX[a];
+            for (int l = k + 1; l < n; l++) {
+                int b = order[l];
+                if (minX[b] - right > reach) {
+                    break;
+                }
+                if (minY[b] - maxY[a] > reach || minY[a] - maxY[b] > reach) {
+                    continue;
+                }
+                if (a < b) {
+                    rowMask[a] |= 1L << b;
+                } else {
+                    rowMask[b] |= 1L << a;
+                }
+            }
+        }
+        return true;
+    }
+
+    /** Test hook: run the original all-pairs loop (the broad phase must give bit-identical results). */
+    void bruteForce(boolean on) {
+        bruteForce = on;
     }
 
     private void cache() {
@@ -115,7 +230,14 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         injury = new InjuryComponent[n];
         command = new MoveCommand[n];
         index = new int[n];
+        minX = new double[n];
+        maxX = new double[n];
+        minY = new double[n];
+        maxY = new double[n];
+        order = new int[n];
+        rowMask = new long[n];
         for (int i = 0; i < n; i++) {
+            order[i] = i;
             Entity e = entities.get(i);
             body[i] = bodyMap.get(e);
             athlete[i] = athleteMap.get(e);
@@ -211,6 +333,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         // remove the overlap at the end of the tick, along the normal, split by inverse mass
         double pen = r - (dx1 * nx + dy1 * ny);
         if (pen > 0) {
+            drift += pen;
             double shareA = invA / (invA + invB);
             a.x -= nx * pen * shareA;
             a.y -= ny * pen * shareA;
