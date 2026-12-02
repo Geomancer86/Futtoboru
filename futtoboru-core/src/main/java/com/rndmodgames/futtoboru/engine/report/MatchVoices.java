@@ -234,6 +234,15 @@ public final class MatchVoices {
                 "full_short", "full_knocks", "full_tired", "full_fit" }) {
             VARIANTS.put("trainer_" + t, 2);
         }
+        // MD-02g: the captain and the crowd of a watched match, on live events (match/watch/LiveVoices)
+        for (String t : new String[] { "order", "goal_pressed", "goal_clear", "goal_against", "pressed", "on_top",
+                "clear_theirs", "clear_ours", "half_better", "half_even", "half_worse", "full_better", "full_even",
+                "full_worse" }) {
+            VARIANTS.put("cap_live_" + t, 2);
+        }
+        VARIANTS.put("crowd_live_roar", 3);
+        VARIANTS.put("crowd_live_angry", 3);
+        VARIANTS.put("crowd_live_ropes", 2);
     }
 
     /** order of the lines inside one minute */
@@ -379,6 +388,16 @@ public final class MatchVoices {
         return hurt;
     }
 
+    /** MD-02g: the surname of a side's captain on its frozen sheet, null with no sheet or no captain. */
+    public static String captainOf(Match match, Club club, boolean home) {
+        TeamSheet sheet = match == null || club == null ? null : home ? match.getHomeSheet() : match.getAwaySheet();
+        if (sheet == null || sheet.getCaptainId() == null) {
+            return null;
+        }
+        Player c = TeamSheets.squadById(club).get(sheet.getCaptainId());
+        return c != null ? surname(c) : null;
+    }
+
     /** a man's surname, his name when he has none, null without a person */
     private static String surname(Player p) {
         if (p.getPerson() == null) {
@@ -464,13 +483,14 @@ public final class MatchVoices {
     private static final class Writer {
         private final Input in;
         private final Function<String, String> text;
-        private final Map<String, Integer> lastVariant = new HashMap<>();
+        private final Picker picker;
         private final List<Line> lines = new ArrayList<>();
         private final List<Integer> order = new ArrayList<>();
 
         Writer(Input in, Function<String, String> text) {
             this.in = in;
             this.text = text;
+            this.picker = new Picker(in.matchKey(), text);
         }
 
         List<Line> write() {
@@ -752,8 +772,29 @@ public final class MatchVoices {
 
         /** the variant for this match, token and minute; never the one used last for the same token */
         private String pick(String token, int salt, Object... args) {
+            return picker.pick(token, salt, args);
+        }
+    }
+
+    /**
+     * Picks the variant of a voices line for one match: a hash of the match key, the token and a salt (the minute),
+     * never the variant used last for the same token. Pure; MD-02g's live voices of a watched match share it.
+     */
+    public static final class Picker {
+        private final String matchKey;
+        private final Function<String, String> text;
+        private final Map<String, Integer> lastVariant = new HashMap<>();
+
+        /** @param text key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
+        public Picker(String matchKey, Function<String, String> text) {
+            this.matchKey = matchKey;
+            this.text = text;
+        }
+
+        /** The line of {@code token} ({@code voices_<token>_<n>}) with its {@code {i}} filled from {@code args}. */
+        public String pick(String token, int salt, Object... args) {
             int n = VARIANTS.getOrDefault(token, 1);
-            int v = Math.floorMod(hash(in.matchKey(), token, salt), n);
+            int v = Math.floorMod(hash(matchKey, token, salt), n);
             Integer last = lastVariant.get(token);
             if (n > 1 && last != null && last == v) {
                 v = (v + 1) % n;
@@ -764,6 +805,11 @@ public final class MatchVoices {
                 result = result.replace("{" + i + "}", String.valueOf(args[i]));
             }
             return result;
+        }
+
+        /** The plain text of a key (the unknown man). */
+        public String text(String key) {
+            return text.apply(key);
         }
     }
 }
