@@ -71,5 +71,39 @@
       "cesar-rodriguez-alvarez-1920"
     ],
     "notes": "R-157: men a fetched page places at this club as league scorers (César Rodríguez 29 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "sean-fallon-1922",
+      "alex-rollo-1926",
+      "bobby-evans-1927",
+      "alec-boden-1925",
+      "joe-baillie-1929",
+      "jock-weir-1923",
+      "bobby-collins-1931",
+      "john-mcphail-1923",
+      "bertie-peacock-1928",
+      "charlie-tully-1924",
+      "george-hunter-1930"
+    ],
+    "notes": "R-158: the XI of the 1951 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1951_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-johnston-1921",
+      "willie-kilmarnock-1922",
+      "archie-shaw-1922",
+      "don-mcleod-1917",
+      "andy-paton-1923",
+      "willie-redpath-1922",
+      "wilson-humphries-1928",
+      "jim-forrest-1927",
+      "archie-kelly-1921",
+      "jimmy-watson-1924",
+      "johnny-aitkenhead-1923"
+    ],
+    "notes": "R-158: the XI of the 1951 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1951_Scottish_Cup_final ; see the final event for scorers and the manager."
   }
 ]

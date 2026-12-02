@@ -55,5 +55,75 @@
       "telmo-zarra-1921"
     ],
     "notes": "R-157: men a fetched page places at this club as league scorers (Zarra 24 goals (top scorer of La Liga; club printed Atlético Bilbao)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "george-niven-1929",
+      "george-young-1922",
+      "john-little-1930",
+      "ian-mccoll-1927",
+      "duncan-stanners-1865",
+      "jim-pryde-1865",
+      "willie-waddell-1865",
+      "derek-grierson-1931",
+      "willie-paton-1925",
+      "john-prentice-1926",
+      "johnny-hubbard-1930",
+      "willie-woodburn-1919",
+      "billy-simpson-1929"
+    ],
+    "notes": "R-158: the XI of the 1953 Scottish Cup final only (marked: not the whole squad; the 1953 replay changes are included). Source: https://en.wikipedia.org/wiki/1953_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "fred-martin-1929",
+      "jimmy-mitchell-1924",
+      "davie-shaw-1917",
+      "tony-harris-1923",
+      "alec-young-1925",
+      "jack-allister-1927",
+      "ian-rodger-1865",
+      "harry-yorston-1929",
+      "paddy-buckley-1925",
+      "george-hamilton-1917",
+      "jack-hather-1926"
+    ],
+    "notes": "R-158: the XI of the 1953 Scottish Cup final only (marked: not the whole squad; the 1953 replay changes are included). Source: https://en.wikipedia.org/wiki/1953_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "john-bonnar-1924",
+      "mike-haughney-1926",
+      "alex-rollo-1926",
+      "bobby-evans-1927",
+      "jock-stein-1922",
+      "john-mcphail-1923",
+      "bobby-collins-1931",
+      "jimmy-walsh-1930",
+      "neil-mochan-1927",
+      "bertie-peacock-1928",
+      "willie-fernie-1928"
+    ],
+    "notes": "R-158: the XI of the Coronation Cup final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/Coronation_Cup_(football) ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "tommy-younger-1930",
+      "jock-govan-1923",
+      "jock-paterson-1926",
+      "archie-buchanan-1928",
+      "hugh-howie-1924",
+      "bobby-combe-1924",
+      "gordon-smith-1924",
+      "bobby-johnstone-1929",
+      "lawrie-reilly-1928",
+      "eddie-turnbull-1923",
+      "willie-ormond-1927"
+    ],
+    "notes": "R-158: the XI of the Coronation Cup final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/Coronation_Cup_(football) ; see the final event for scorers and the manager."
   }
 ]

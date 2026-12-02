@@ -58,5 +58,39 @@
       "cesar-rodriguez-alvarez-1920"
     ],
     "notes": "R-157: men a fetched page places at this club as league scorers (Kubala 26, César Rodríguez 23 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-johnston-1921",
+      "willie-kilmarnock-1922",
+      "archie-shaw-1922",
+      "charlie-cox-1926",
+      "andy-paton-1923",
+      "willie-redpath-1922",
+      "tommy-sloan-1925",
+      "wilson-humphries-1928",
+      "archie-kelly-1921",
+      "jimmy-watson-1924",
+      "johnny-aitkenhead-1923"
+    ],
+    "notes": "R-158: the XI of the 1952 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1952_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "bobby-henderson-1917",
+      "gerry-follon-1919",
+      "jack-cowan-1927",
+      "tommy-gallacher-1922",
+      "doug-cowie-1926",
+      "alfie-boyd-1865",
+      "george-hill-1921",
+      "johnny-pattillo-1923",
+      "bobby-flavell-1921",
+      "billy-steel-1923",
+      "george-christie-1865"
+    ],
+    "notes": "R-158: the XI of the 1952 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1952_Scottish_Cup_final ; see the final event for scorers and the manager."
   }
 ]

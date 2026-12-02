@@ -28,3 +28,14 @@ All 16 tables: W+D+L = games for every row, 2W+D = points, goals for = goals aga
 1. Northern Ireland and Wales line-ups: NI XIs v England (a nifootball source), Welsh Cup finals, the NI friendlies 1950-54.
 2. 1954 World Cup lane: the Scotland squad, Group 3 table, Uruguay's XI men (both Scotland matches already staged with XIs).
 3. Scotland 1954-58: Division A/B, cup finals, the 1958 World Cup squad.
+
+## Fold (R-158, 2026-12-02)
+- `incoming/R-158/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 105 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950-51/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951-52/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
