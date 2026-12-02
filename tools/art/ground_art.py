@@ -507,10 +507,10 @@ def draw_pitch(cv: Canvas, sc: Scene):
         w = 7
         for dy in (-w, w):
             px = gx + (dy * (nx - fx)) // (NEAR_Y - fy)
-            cv.vline(px, gy + dy // 2 - 11, gy + dy // 2, "white")
+            cv.vline(px, gy + dy - 11, gy + dy, "white")  # foot on the goal line, upright
         p0 = gx + (-w * (nx - fx)) // (NEAR_Y - fy)
         p1 = gx + (w * (nx - fx)) // (NEAR_Y - fy)
-        cv.line(p0, gy - w // 2 - 11, p1, gy + w // 2 - 11, "white")
+        cv.line(p0, gy - w - 11, p1, gy + w - 11, "white")  # bar joins the post tops
     # corner flags
     for x, y in ((FAR_L, sc.far_yl), (FAR_R, sc.far_yr), (6, NEAR_Y - 2), (W - 7, NEAR_Y - 2)):
         cv.vline(x, y - 5, y, "ink")
