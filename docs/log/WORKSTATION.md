@@ -326,3 +326,4 @@
 - 2026-12-02 · DECISION · D45 full engine push (producer): D40-2/D41-3 freeze lifted; ECS, viewer, calibration (CAL-01) and instant-result changes allowed toward E-06; instant result stays default until the producer flips it.
 - 2026-12-02 · MERGE · PT1-help @ 327f085c → 201fba8c · PT1-06 help line per setting; PT1-04 candidates' area words strong + 1-5 stars (spread follows the observer's range, `PerceptionStars`). Bundle conflict resolved by union; guards green. Round-2 fixes all merged.
 - 2026-12-02 · CLAIM · ws/CAL-01b, ws/MD-02-viewer1 (D45), ws/RET-02a.
+- 2026-12-02 · BUG · found in the sitting-1c launch log: every generated player is aged 20 at a new game (also in the 4fdd58f6 log); PersonGenerator draws 16-45, so something later overrides or misreads. CLAIM ws/FIX-AGES (Opus).
