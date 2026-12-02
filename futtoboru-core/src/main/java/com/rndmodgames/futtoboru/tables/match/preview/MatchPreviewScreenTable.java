@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
@@ -379,6 +380,8 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String ORDERS_STYLE_NAME = "hub-orders-style";
     public static final String ORDERS_CAPTAIN_NAME = "hub-orders-captain";
     public static final String ORDERS_CONFIRM_NAME = "hub-orders-confirm";
+    /** MATCH-02: the standing order's box */
+    public static final String ORDERS_STANDING_NAME = "hub-orders-standing";
     public static final String ORDERS_ANSWER_NAME = "hub-orders-answer-";
 
     /** MD-01c: step 3's card is open (stays open while its choices rebuild the screen). */
@@ -494,6 +497,34 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             card.add(answer).left().width(UiTheme.size("col.xwide")).row();
         }
+
+        // MATCH-02: the standing order for the change of ends, with the captain's answer
+        VisSelectBox<StandingOrder> standingBox = new VisSelectBox<StandingOrder>() {
+            @Override
+            protected String toString(StandingOrder order) {
+                return LanguageModLoader.getValue(order.labelKey());
+            }
+        };
+        standingBox.setName(ORDERS_STANDING_NAME);
+        standingBox.setItems(StandingOrder.values());
+        standingBox.setSelected(sheet.getStandingOrder());
+        standingBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setStandingOrder(sheet, standingBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+        VisTable standing = new VisTable(true);
+        standing.add(CompetitionUi.dim(LanguageModLoader.getValue("orders_standing"))).left()
+                .width(UiTheme.size("preview.col.pos"));
+        standing.add(standingBox).left().width(UiTheme.size("preview.col.name"));
+        card.add(standing).left();
+        VisLabel standingAnswer = new VisLabel(captain != null
+                ? LanguageModLoader.getValue(CaptainOrders.standingAnswerKey(sheet.getStandingOrder())) : "");
+        standingAnswer.setName(ORDERS_ANSWER_NAME + "standing");
+        standingAnswer.setWrap(true);
+        card.add(standingAnswer).left().width(UiTheme.size("col.xwide")).row();
 
         for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
             VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));

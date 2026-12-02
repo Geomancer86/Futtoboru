@@ -12,6 +12,10 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.IntervalWord;
+import com.rndmodgames.futtoboru.data.StandingOrder;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
@@ -99,11 +103,122 @@ public class MatchResultScreenTable extends VisTable {
         return tickerFlow.running();
     }
 
-    /** CMP-01: one press: the final score and the report. */
+    /** CMP-01: one press: the final score and the report (MATCH-02: a match at the interval keeps its standing order). */
     public void skipTicker() {
         if (tickerFlow.skip()) {
+            com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = game.getGameEngine();
+            if (engine != null) {
+                engine.settleInterval();
+            }
             updateDynamicComponents();
         }
+    }
+
+    // ------------------------------------------------------------------ MATCH-02: the interval panel
+
+    /** Name of the interval panel, and prefix of its word buttons' names (the {@code IntervalWord} name follows). */
+    public static final String INTERVAL_PANEL_NAME = "interval-panel";
+    public static final String INTERVAL_WORD_NAME = "interval-word-";
+
+    private VisTable intervalPanel;
+    private boolean intervalShown;
+    /** MATCH-02: the match the ticker tells */
+    private Match tickerMatch;
+
+    /** @return true while the ticker stands at the change of ends waiting for the word (tests) */
+    public boolean atInterval() {
+        MinuteTicker ticker = tickerFlow.ticker();
+        return ticker != null && ticker.held();
+    }
+
+    /**
+     * MATCH-02: the secretary's word at the interval: the second half is played on it and recorded, and the ticker
+     * goes on from the change of ends with the new second half.
+     */
+    public void chooseIntervalWord(IntervalWord word) {
+        MinuteTicker ticker = tickerFlow.ticker();
+        FuttoboruGameEngine engine = game.getGameEngine();
+        if (ticker == null || !ticker.held() || engine == null) {
+            return;
+        }
+        Log.info(Log.UI_MATCH, "MatchResultScreenTable", "Word at the interval: " + word);
+        tickerFlow.resume(ticker.elapsed());
+        engine.giveIntervalWord(word); // records the match; the menu may rebuild this screen (the resume is taken)
+        if (tickerFlow.pending()) {
+            updateDynamicComponents();
+        }
+    }
+
+    /** MATCH-02: a ticker for the match, holding at the change of ends when it waits there for the word */
+    private MinuteTicker intervalTicker(Match match, List<MinuteTicker.Goal> goals) {
+        MinuteTicker ticker = new MinuteTicker(goals);
+        if (game.getGameEngine() != null && game.getGameEngine().matchAtInterval() == match) {
+            ticker.holdAt(MinuteTicker.HALF);
+        }
+        return ticker;
+    }
+
+    /** MATCH-02: the panel at the change of ends: the score, the captain and the trainer, the standing order, the words */
+    private void fillIntervalPanel(Match match, MinuteTicker ticker) {
+        intervalPanel.clear();
+        intervalPanel.setBackground(CompetitionUi.card());
+        intervalPanel.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("interval_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        intervalPanel.add(title).left().row();
+        Club homeClub = game.getSession().getGame().getClubById(match.getHomeClubId());
+        Club awayClub = game.getSession().getGame().getClubById(match.getAwayClubId());
+        intervalPanel.add(new VisLabel(LanguageModLoader.format("interval_score", homeClub.getName(),
+                ticker.homeScore(), ticker.awayScore(), awayClub.getName()))).left().row();
+        float wrap = cardInner() - 2 * UiTheme.space("sm");
+        for (MatchVoices.Line line : tickerVoices) {
+            if (line.minute() == MinuteTicker.HALF && (line.voice() == MatchVoices.Voice.CAPTAIN
+                    || line.voice() == MatchVoices.Voice.TRAINER)) {
+                VisLabel l = new VisLabel(LanguageModLoader.format("interval_voice",
+                        LanguageModLoader.getValue(line.voice().labelKey), line.text()));
+                l.setWrap(true);
+                intervalPanel.add(l).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+            }
+        }
+        FuttoboruGameEngine engine = game.getGameEngine();
+        boolean home = engine != null && engine.intervalHome();
+        TeamSheet sheet = home ? match.getHomeSheet() : match.getAwaySheet();
+        StandingOrder order = sheet != null ? sheet.getStandingOrder() : StandingOrder.NONE;
+        int mine = home ? ticker.homeScore() : ticker.awayScore();
+        int theirs = home ? ticker.awayScore() : ticker.homeScore();
+        IntervalWord standing = order.resolve(mine, theirs);
+        String orderText;
+        if (standing != null) {
+            orderText = LanguageModLoader.format("interval_standing_applies",
+                    LanguageModLoader.getValue(order.labelKey()), LanguageModLoader.getValue(standing.labelKey()));
+        } else if (order == StandingOrder.NONE) {
+            orderText = LanguageModLoader.getValue("interval_standing_none");
+        } else {
+            orderText = LanguageModLoader.format("interval_standing_idle", LanguageModLoader.getValue(order.labelKey()));
+        }
+        VisLabel orderLine = CompetitionUi.dim(orderText);
+        orderLine.setWrap(true);
+        intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
+        VisTable words = new VisTable(true);
+        IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
+        for (IntervalWord word : IntervalWord.values()) {
+            VisTextButton b = word == suggested
+                    ? new VisTextButton(LanguageModLoader.getValue(word.labelKey()), UiTheme.style("button.primary"))
+                    : new VisTextButton(LanguageModLoader.getValue(word.labelKey()));
+            b.setName(INTERVAL_WORD_NAME + word.name());
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, word.tipKey());
+            b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    chooseIntervalWord(word);
+                }
+            });
+            words.add(b).pad(UiTheme.space("xxs"));
+        }
+        intervalPanel.add(words).center().padTop(UiTheme.space("xs")).row();
+        VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue("interval_note"));
+        note.setWrap(true);
+        intervalPanel.add(note).width(wrap).left().row();
     }
 
     private static List<MinuteTicker.Goal> tickerGoals(MatchReport report) {
@@ -152,6 +267,12 @@ public class MatchResultScreenTable extends VisTable {
         tickerLines.setName("ticker-lines");
         tickerLinesShown = -1;
         card.add(tickerLines).growX().padTop(UiTheme.space("sm")).row();
+        // MATCH-02: the interval panel, filled when the clock stops at the change of ends
+        intervalPanel = new VisTable();
+        intervalPanel.setName(INTERVAL_PANEL_NAME);
+        intervalShown = false;
+        tickerMatch = match;
+        card.add(intervalPanel).growX().padTop(UiTheme.space("sm")).row();
         card.add(tickerControls()).center().padTop(UiTheme.space("md")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
@@ -255,6 +376,10 @@ public class MatchResultScreenTable extends VisTable {
         if (ticker == null || tickerBoard == null) {
             return;
         }
+        if (ticker.held() && !intervalShown && intervalPanel != null && tickerMatch != null) {
+            intervalShown = true;
+            fillIntervalPanel(tickerMatch, ticker);
+        }
         int minute = ticker.minute();
         tickerBoard.set(ticker.homeScore(), ticker.awayScore(), clockLine(minute, ticker.length()));
         List<MatchVoices.Line> feed = tickerFeed();
@@ -337,6 +462,11 @@ public class MatchResultScreenTable extends VisTable {
         if (selectedMatch != null) {
             return selectedMatch;
         }
+        // MATCH-02: the player's match waiting at the interval (written, not yet recorded among the played)
+        Match atInterval = game.getGameEngine() != null ? game.getGameEngine().matchAtInterval() : null;
+        if (atInterval != null) {
+            return atInterval;
+        }
         Club currentClub = game.getSession().getGame().getCurrentClub();
         if (currentClub == null || currentClub.getPlayedMatches() == null || currentClub.getPlayedMatches().isEmpty()) {
             return null;
@@ -374,7 +504,7 @@ public class MatchResultScreenTable extends VisTable {
         // CMP-01: right after Play match the score builds minute by minute first (stored goal minutes only)
         // PT1-11: the ticker no longer ends when the screen is re-parented (the content scroll pane wraps it right
         // after this build, which took the stage away and dropped the ticker: Skip and Space found nothing to skip)
-        if (tickerFlow.build(() -> report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null)) {
+        if (tickerFlow.build(() -> report.isMinutesKnown() ? intervalTicker(match, tickerGoals(report)) : null)) {
             buildTicker(homeClub, awayClub, match);
             return;
         }

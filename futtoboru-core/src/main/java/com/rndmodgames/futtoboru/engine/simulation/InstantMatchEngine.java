@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.training.Training;
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
  * - MATCH-01 (R-FUT-D24): played in two halves ({@link #playHalves}); the second half is computed from the state at
  *   the change of ends ({@link HalfTime}) after the {@link IntervalHook} gives its {@link IntervalDecisions}
+ * - MATCH-02: each side's word at the interval multiplies its second-half goal expectation (placeholder sizes, D30)
  *
  * @author Geomancer86
  */
@@ -92,7 +93,7 @@ public final class InstantMatchEngine implements MatchEngine {
         away.form = awayRandom;
 
         double firstShare = GoalMinutes.FIRST_HALF_SHARE;
-        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, random.fork("half:1"));
+        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, 1.0, 1.0, random.fork("half:1"));
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
                 away.condition);
@@ -100,9 +101,10 @@ public final class InstantMatchEngine implements MatchEngine {
         if (decisions == null) {
             decisions = IntervalDecisions.NONE;
         }
-        // MATCH-02 / MATCH-03 make the decisions act on the second half; MATCH-01 has none to apply
+        // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
+        // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
         Half second = half(fixture, home, away, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
-                random.fork("half:2"));
+                decisions.homeGoalFactor(), decisions.awayGoalFactor(), random.fork("half:2"));
 
         List<Long> homeScorers = new ArrayList<>(first.homeScorers);
         homeScorers.addAll(second.homeScorers);
@@ -110,7 +112,7 @@ public final class InstantMatchEngine implements MatchEngine {
         awayScorers.addAll(second.awayScorers);
         MatchOutcome outcome = new MatchOutcome(first.homeGoals + second.homeGoals, first.awayGoals + second.awayGoals,
                 homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
-                new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals));
+                new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions);
         return new Halves(state, outcome);
     }
 
@@ -143,10 +145,11 @@ public final class InstantMatchEngine implements MatchEngine {
     /**
      * One half, minutes {@code (from, to]}. G-02 (D19-3): a passenger is worth less from his minute on, a man carried
      * off nothing while off, counted inside the half only. A side's goals over the match stay capped at
-     * {@link #MAX_GOALS}.
+     * {@link #MAX_GOALS}. MATCH-02: {@code homeWord} / {@code awayWord} multiply each side's goal expectation (the
+     * words at the interval; 1 in the first half).
      */
     private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
-            int homeBefore, int awayBefore, RandomSource random) {
+            int homeBefore, int awayBefore, double homeWord, double awayWord, RandomSource random) {
         double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
                 * home.condition;
         double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
@@ -156,8 +159,8 @@ public final class InstantMatchEngine implements MatchEngine {
         double awayAttack = away.strength.attack() * awayFactor;
         double awayDefence = away.strength.defence() * awayFactor;
 
-        int homeGoals = generateScore(homeAttack, awayDefence, share, MAX_GOALS - homeBefore, random);
-        int awayGoals = generateScore(awayAttack, homeDefence, share, MAX_GOALS - awayBefore, random);
+        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);
         List<Long> homeScorers = scorers(home.sheet, home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheet, away.club, away.injuries, to, awayGoals, random);
         return new Half(homeGoals, awayGoals, homeScorers, awayScorers);

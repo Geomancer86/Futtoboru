@@ -32,6 +32,12 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12));
     }
 
+    /** MATCH-02: every captain an AI captain, choosing his word at the interval by the score: still inside the bands. */
+    @Test
+    void instantResultWithAiIntervalWordsLandsInsideTheBands() throws Exception {
+        assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(IntervalWords.AI), 1888, 12));
+    }
+
     /** The ECS engine takes about a second a match; a full season once, on Jenkins. */
     @Test
     @Tag("slow")

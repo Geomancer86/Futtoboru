@@ -13,13 +13,24 @@ import java.util.List;
  * MATCH-01: an engine that plays in two halves without timing its goals (the instant result) gives the score at the
  * change of ends ({@code halfTime}; null when it does not), so the drawn goal minutes fall in the half each goal was
  * scored in; its scorers are in goal order across the halves (first half first).
+ *
+ * MATCH-02: such an engine also gives what was decided at the change of ends ({@code interval}: each side's word;
+ * null when it has nothing to say), stored on the match for the captain's full-time line.
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
-        String engineSnapshot, String stats, HalfScore halfTime) {
+        String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval) {
 
     /** MATCH-01: the score at the change of ends. */
     public record HalfScore(int homeGoals, int awayGoals) {
+    }
+
+    /** MATCH-01: with a half-time score and nothing decided at the interval. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, null);
     }
 
     /** Without a half-time score (an engine that times its own goals, or none). */
