@@ -3365,6 +3365,60 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Charley_Football_Club"
       ]
+    },
+    "cardiff-city": {
+      "hook": "Un equipo invernal de un club de críquet que fue el primer club galés de la Liga de Fútbol.",
+      "history": [
+        "El Cardiff City nació en 1899 como Riverside AFC, formado en la casa de Cardiff del litógrafo Bartley Wilson para mantener unidos en invierno a los jugadores del Riverside Cricket Club. Jugó en Sophia Gardens y en la Cardiff & District League desde 1900, adoptó el nombre de Cardiff City en 1908 y, al hacerse profesional en 1910, inauguró Ninian Park el 1 de septiembre con un amistoso contra el Aston Villa.",
+        "El jugador-entrenador Davy McDougall y, desde 1911, Fred Stewart llevaron al club por la Southern League: campeón de la Segunda División en 1912-13 y ganador de la Copa de Gales en 1912 y 1920. En 1920 fue el único club de la Southern League que solicitó el ingreso en la Football League y entró en la Segunda División; venció al Stockport County por 5-2 el 28 de agosto de 1920 y ascendió en 1920-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+        "https://en.wikipedia.org/wiki/Ninian_Park"
+      ]
+    },
+    "swansea-town": {
+      "hook": "El primer club profesional de la ciudad, campeón de la Copa de Gales en su primera temporada.",
+      "history": [
+        "El Swansea Town se fundó en 1912 como el primer club profesional de la ciudad, con el abogado John William Thorpe de presidente y el portero Walter Whittaker como primer jugador-entrenador. Entró en la Segunda División de la Southern League y jugó su primer partido de liga en el Vetch Field el 7 de septiembre de 1912, un empate 1-1 con el Cardiff City.",
+        "En 1912-13 acabó tercero en la Southern League, ganó la Welsh League y, tras un partido de desempate, venció al Pontypridd en la Copa de Gales. Perdió la final de 1915 ante el Wrexham y, acabada la guerra, entró en la Tercera División de la Football League en 1920 (quinto en 1920-21). Fue Swansea Town hasta 1970."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+        "https://en.wikipedia.org/wiki/Vetch_Field"
+      ]
+    },
+    "newport-county": {
+      "hook": "Los Ironsides de Somerton Park, un club de acería que llegó a la Football League en 1920.",
+      "history": [
+        "El Newport County se fundó en 1912 como Newport & Monmouthshire County Association Football Club, apodado The Ironsides por la fábrica Lysaght's Orb Works. Admitido en la Southern League en abril de 1912, jugó en Somerton Park desde el principio y fue décimo de la Segunda División en 1912-13.",
+        "El club se reformó en 1919, cuando Somerton Park, a punto de venderse para viviendas, lo compró un comité de empleados de Lysaght's. Fue elegido por primera vez para la Football League en 1920 y acabó decimoquinto de la Tercera División en 1920-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
+        "https://en.wikipedia.org/wiki/Somerton_Park"
+      ]
+    },
+    "merthyr-town": {
+      "hook": "Un club de Merthyr que subió de la Southern League a la Football League y volvió a caer.",
+      "history": [
+        "El Merthyr Town se fundó en 1908 y jugó siempre en Penydarren Park. Entró en la Segunda División de la Southern League en 1909, fue campeón de la Segunda División en 1912-13 (la página del club dice también tercero y ascendido) y jugó un año en Primera en 1912-13; descendió en 1913-14.",
+        "Tras la guerra fue admitido en 1920 en la nueva Tercera División de la Football League pese a acabar penúltimo de la Southern League, y fue octavo en 1920-21. Los votos de 1930 lo echaron de la Liga, con el Thames en su lugar, y el club cerró en 1934 con deudas de 3.000 libras."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Merthyr_Town_F.C.",
+        "https://en.wikipedia.org/wiki/Penydarren_Park"
+      ]
+    },
+    "aberdare-athletic": {
+      "hook": "Campeón de la Welsh League en 1904-05 que perdió su plaza en la Liga tras una votación empatada.",
+      "history": [
+        "El Aberdare Athletic se fundó en 1893 y jugaba en el Athletic Ground. Fue el primer campeón de la Welsh League en 1904-05, perdió las finales de la Copa de Gales de 1904 y 1905 y entró en la sección galesa de la Southern League en 1920-21, donde acabó segundo.",
+        "Elegido para la Tercera División Sur de la Football League con 38 votos en 1921, fue octavo en 1921-22. Tras fusionarse con el Aberaman Athletic en 1926 acabó último en 1926-27 y perdió la votación de reelección ante el Torquay United, tras un empate 21-21 y una segunda votación de 19-26. El club se disolvió en 1928."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+      ]
     }
   },
   "person": {

@@ -4911,9 +4911,13 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Swansea",
+      "https://en.wikipedia.org/wiki/Vetch_Field"
     ],
-    "notes": "R-104: Swansea Town (1912), Vetch Field. No census or coordinates sourced."
+    "notes": "R-104: Swansea Town (1912), Vetch Field. No census or coordinates sourced. R-105: Swansea Town (Vetch Field, 1912). Coordinates from the Wikipedia header (51.617 N 3.950 W); the 1901/1911 census not in the part of the page read.",
+    "lat": 51.617,
+    "lon": -3.95
   },
   {
     "id": "newport-gwent",
@@ -4959,9 +4963,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
     ],
-    "notes": "R-104: Aberdare Athletic, the Athletic Ground; Third Division South 1921-27. No census or coordinates sourced."
+    "notes": "R-104: Aberdare Athletic, the Athletic Ground; Third Division South 1921-27. No census or coordinates sourced. R-105: Aberdare Athletic (Athletic Ground) and the Welsh League's first champions 1904-05. Coordinates from the header. 1911 figure from the page (area not specified; the 1901 figure 43,365 is for the Aberdare Registration District).",
+    "lat": 51.713,
+    "lon": -3.445,
+    "population": {
+      "count": 53779,
+      "year": 1911
+    }
   },
   {
     "id": "leeds",
@@ -4988,5 +4999,56 @@
     "notes": "R-104: Wembley Park, site of the Empire Stadium (opened 28 April 1923, the first FA Cup final there). Coordinates of the stadium from its page: 51 33 20 N, 0 16 47 W.",
     "lat": 51.5556,
     "lon": -0.2797
+  },
+  {
+    "id": "cardiff",
+    "name": "Cardiff",
+    "kind": "city",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff",
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "notes": "R-105: Cardiff City (Sophia Gardens, then Ninian Park 1910). City status 1905; the largest town in Wales by 1881. Header coordinates and 1901/1911 census not found in the part of the page read."
+  },
+  {
+    "id": "newport-wales",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.58861,
+    "lon": -2.99778,
+    "population": {
+      "count": 79342,
+      "year": 1901
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport,_Wales",
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "notes": "R-105: Newport County (Somerton Park, 1912). Coordinates from the header; 1901 figure as printed on the page (the 1911 figure is not in the part read)."
+  },
+  {
+    "id": "merthyr-tydfil",
+    "name": "Merthyr Tydfil",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.743,
+    "lon": -3.378,
+    "population": {
+      "count": 80990,
+      "year": 1911
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Merthyr_Tydfil",
+      "https://en.wikipedia.org/wiki/Penydarren_Park"
+    ],
+    "notes": "R-105: Merthyr Town (Penydarren Park, 1908-34). Coordinates from the header. 1911 figure: the page gives 81,000 in the introduction, 80,990 in the industrial-decline section and 74,596 in the Welsh-language section (80,990 used; conflict)."
   }
 ]
