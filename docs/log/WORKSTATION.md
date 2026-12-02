@@ -380,3 +380,4 @@
 - 2026-12-02 · CLAIM · ws/RET-02e, ws/MD-01e, ws/MD-01h.
 - 2026-12-02 · MERGE · FIX-RED3 @ 4cb7f03a · load path refills missing or empty committees (same seed, warning logged); `LoadedCommitteeTests`. SeededGameTests + committee + bot-signing tests green on the merge.
 - 2026-12-02 · MERGE · R-97 @ df276445, folded (1069 corrections, 105 merges) · Wikidata births sweep; ~2,600 placeholders left need print sources; validate 0 errors. CLAIM R-101 Austria/Hungary/Bohemia.
+- 2026-12-02 · MERGE · MD-01e @ a07ae3d0 · kick-off follow mode on the hub (Result only / Minute by minute / Watch beta, last choice first, Watch disabled with tooltip on the instant engine), `GameOptions` `game.follow_mode` + Settings row; one press (Match Result, Play match and continue, Space) uses it. `MatchFollowFlowTest`. Clean merge.
