@@ -56,3 +56,15 @@ def test_remove_squad_entries_only_mode(tmp_path):
     sq = get(tmp_path, "seasons/1891-92/squads.json")
     assert sq[0]["players"] == ["k"] and sq[1]["players"] == ["j-1870"]
     assert [p["id"] for p in get(tmp_path, "people.json")] == ["j-1870"]
+
+
+def test_staging_dedupe_subcommand_probable_flag(tmp_path):
+    import staging as st
+    put(tmp_path, "people.json", [{"id": "a-1870"}, {"id": "a-1865"}])
+    put(tmp_path, "seasons/1890-91/squads.json", [{"club": "x", "players": ["a-1865"]}])
+    put(tmp_path, "proposed/dedupe.json", [{"keep": "a-1870", "drop": "a-1865", "confidence": "probable"}])
+    assert st.main(["dedupe", "--staging", str(tmp_path)]) == 0
+    assert len(get(tmp_path, "people.json")) == 2  # probable pairs wait without --probable
+    assert st.main(["dedupe", "--probable", "--staging", str(tmp_path)]) == 0
+    assert [p["id"] for p in get(tmp_path, "people.json")] == ["a-1870"]
+    assert get(tmp_path, "seasons/1890-91/squads.json")[0]["players"] == ["a-1870"]

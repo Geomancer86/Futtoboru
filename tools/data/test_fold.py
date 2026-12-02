@@ -146,3 +146,14 @@ def test_non_json_files_are_kept_with_the_batch_id(staging):
     res = fi.fold(staging, "R-9")
     fi.apply(staging, res)
     assert (staging / "proposed/schema_notes_R-9.md").read_text(encoding="utf-8") == "# notes\n"
+
+
+def test_staging_fold_subcommand_folds_and_deletes(staging):
+    import staging as st
+    put(staging, "incoming/R-1/people.json", [person("cli-man-1860")])
+    assert st.main(["fold", "R-1", "--dry-run", "--staging", str(staging)]) == 0
+    assert (staging / "incoming/R-1").exists()
+    assert st.main(["fold", "R-1", "--staging", str(staging)]) == 0
+    assert [p["id"] for p in get(staging, "people.json")] == ["cli-man-1860"]
+    assert not (staging / "incoming").exists()
+    assert st.main(["fold", "R-1", "--staging", str(staging)]) == 1  # the folder is gone

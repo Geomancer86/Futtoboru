@@ -46,3 +46,15 @@ def test_dry_run_writes_nothing(tmp_path):
     before = (tmp_path / "people.json").read_bytes()
     assert ac.apply(tmp_path, dry_run=True)[0] == 1
     assert (tmp_path / "people.json").read_bytes() == before
+
+
+def test_staging_corrections_subcommand(tmp_path):
+    import staging as st
+    put(tmp_path, "clubs.json", [{"id": "x-club", "sources": []}])
+    put(tmp_path, "proposed/staging_corrections.json", [{"kind": "club", "id": "x-club", "field": "founded",
+                                                         "new": 1880, "sources": ["s"]}])
+    assert st.main(["corrections", "--dry-run", "--staging", str(tmp_path)]) == 0
+    assert "founded" not in get(tmp_path, "clubs.json")[0]
+    assert st.main(["corrections", "--staging", str(tmp_path)]) == 0
+    assert get(tmp_path, "clubs.json")[0] == {"id": "x-club", "sources": ["s"], "founded": 1880}
+    assert get(tmp_path, "proposed/staging_corrections.json")[0]["applied"] is True
