@@ -3015,6 +3015,154 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
       ]
+    },
+    "le-havre-ac": {
+      "hook": "El club de los residentes británicos de la costa del Canal que fue el primer campeón provincial de Francia.",
+      "history": [
+        "Le Havre Athletic Club nació en 1884 como Le Havre Athlétique, un club deportivo de residentes británicos que practicaban la «combination», mezcla de rugby y fútbol asociación; el fútbol propiamente dicho llegó en 1894. Los fundadores eligieron el azul cielo y el azul marino por Oxford y Cambridge. Durante mucho tiempo el club afirmó haber nacido en 1872, algo que su propia página de historia descarta hoy.",
+        "En 1899 la USFSA abrió su campeonato a las provincias y el Havre, campeón de Normandía, fue el primer club ajeno a París en ganar el título, por incomparecencia: el partido contra el Club français nunca se jugó. En 1900 volvieron a enfrentarse en Courbevoie y el Havre ganó 1-0 sobre el campo. En 1901 perdió la final ante el Standard AC, por 6-1 en el partido de repetición jugado en Sanvic, cerca del Havre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Le_Havre_AC",
+        "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+      ]
+    },
+    "racing-club-de-roubaix": {
+      "hook": "El club del norte que ganó cinco títulos franceses en siete años.",
+      "history": [
+        "El Racing Club de Roubaix se fundó en 1895 en la ciudad textil de Roubaix. Ganó el campeonato de la USFSA en 1902, 1903, 1904, 1906 y 1908: venció dos veces al RC France en las finales de 1902 (4-3 en la prórroga) y de 1903 (3-1 en Lille, tras un 2-2 en el Parc des Princes), al United SC en 1904 (4-2), al CA Paris en 1906 (4-1 en Tourcoing) y de nuevo al RC France en 1908 (2-1 en Tourcoing).",
+        "También llegó a las finales de 1905 (perdió 1-0 en la prórroga ante el Gallia Club) y de 1907 (perdió 3-2 ante el RC France tras ir ganando 2-0). Entre sus internacionales figuraron Raymond Dubly, Charles Montagne y André François. Jugaba en el Parc Jean Dubrule; la página no da fechas de sus primeros campos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Racing_Club_de_Roubaix",
+        "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+      ]
+    },
+    "red-star-fc": {
+      "hook": "Fundado en un café de París por Jules Rimet, el club que antes de la guerra llegó a ser el mejor de la capital.",
+      "history": [
+        "El Red Star Club Français se fundó el 21 de febrero de 1897 en un café de París por Jules Rimet y Ernest Weber, y se inauguró el 12 de marzo de 1897, cuando Rimet firmó los estatutos y los envió a la USFSA. Jean de Piessac fue el primer presidente y Rimet lo sustituyó ese mismo año. El club jugó primero en el Campo de Marte, de azul marino y blanco, y luego en Meudon, sobre el Sena.",
+        "En 1907 se fusionó con el Amical Football Club y pasó a llamarse Red Star Amical Club, con sede en Grenelle. El 24 de octubre de 1909 inauguró el Stade de Paris en Saint-Ouen, más tarde Stade Bauer. Cuando la USFSA se negó a unirse al CFI, el Red Star fue uno de los cuatro fundadores de la Ligue de football association (27 de agosto de 1910) y Rimet dejó su presidencia para dirigir el nuevo organismo. Ganó la Coupe Manier en 1908 y el campeonato de la LFA en 1912, y perdió por 3-1 la final del Trophée de France de 1912 ante la Étoile des Deux Lacs."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Star_FC",
+        "https://fr.wikipedia.org/wiki/Stade_Bauer"
+      ]
+    },
+    "club-francais": {
+      "hook": "El club parisino que ganó la liga de 1896 y el primero en jugar en el Parc des Princes.",
+      "history": [
+        "El Club français fue reconocido por decreto prefectoral el 13 de septiembre de 1892 y empezó en el campo llamado «La Ligue», en el Bosque de Bolonia. En 1896 el campeonato de la USFSA se convirtió en una liga de nueve clubes de París, en la que cada pareja se medía una vez, y el Club français ganó los ocho partidos. Jugó en el Haras de Suresnes de 1898 a 1910 y después en el Stade Brancion de Vanves.",
+        "El 26 de diciembre de 1897 disputó el primer partido de fútbol en el Parc des Princes y venció 3-1 a los English Ramblers ante unas 500 personas. Perdió el desempate de 1898 ante el Standard AC, fue el club que se negó a enfrentarse al Havre en la eliminatoria de 1899 y perdió la final de 1900 por 1-0 en Courbevoie, pero ganó la Coupe Dewar en 1900. Fernand Canelle, Georges Garnier y Raymond Gigot jugaron con Francia."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Club_fran%C3%A7ais",
+        "https://en.wikipedia.org/wiki/Parc_des_Princes"
+      ]
+    },
+    "racing-club-de-france": {
+      "hook": "El club de colegiales parisinos que ganó el título de 1907 y tres Coupes Dewar seguidas.",
+      "history": [
+        "El Racing Club se fundó el 20 de abril de 1882 por alumnos del liceo Condorcet y tomó el nombre de Racing Club de France el 21 de noviembre de 1885. En 1886 obtuvo un campo en la Croix-Catelan, en el Bosque de Bolonia; la sección de fútbol se creó oficialmente en 1896. En su primer campeonato, el de 1897, acabó cuarto de nueve.",
+        "Ganó el título de París en 1902 y 1903, pero perdió las finales nacionales ante el Roubaix (4-3 en la prórroga y 3-1 en Lille tras un 2-2). En 1907 venció 5-0 al Saint-Servan y 3-1 al Marsella y, en el Parc des Princes, remontó un 2-0 contra el Roubaix para ganar 3-2 con un triplete del inglés Astley y con Pierre Allemane de capitán. Ganó tres veces seguidas la Coupe Dewar (1905-07) y perdió finales nacionales en 1908 y 1911. André Puget, uno de sus pocos internacionales de antes de la guerra, murió en ella."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Racing_Club_de_France_(football)",
+        "https://en.wikipedia.org/wiki/Racing_Club_de_France"
+      ]
+    },
+    "olympique-de-marseille": {
+      "hook": "Un club de rugby y atletismo de Marsella que se pasó al fútbol en 1902.",
+      "history": [
+        "El club nació en 1892 como Football Club de Marseille, fundado por René Dufaure de Montmirail como club polideportivo, y tomó el nombre de Olympique de Marseille en 1899 (la ficha da el 31 de agosto de 1899). Al principio el rugby era su deporte de equipo principal, lo que le dio el lema «Droit au but» («derecho a la meta»). Se afilió a la USFSA en 1898 y empezó a jugar al fútbol solo en 1902.",
+        "En 1904 ganó el primer Championnat du Littoral, la competición regional de Marsella y sus alrededores, y llegó a las rondas finales del campeonato de Francia. Desde 1904 jugó en el Stade de l'Huveaune, que le pertenecía y tenía unos 15.000 espectadores. No ganó ningún título nacional antes de 1914; el primero importante, la Copa de Francia, llegó en 1924."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+        "https://fr.wikipedia.org/wiki/Stade_de_l%27Huveaune"
+      ]
+    },
+    "stade-rennais": {
+      "hook": "El club bretón de antiguos alumnos, fundado en 1901 y fusionado con su primer rival.",
+      "history": [
+        "El Stade Rennais se fundó el 10 de marzo de 1901 por antiguos alumnos residentes en Bretaña. Dos semanas después perdió su primer partido, 6-0, ante el FC Rennais. En 1902 ingresó en la USFSA y fue miembro fundador de la Liga de Bretaña, que ganó en su segunda temporada al vencer 4-0 al FC Rennais en la final.",
+        "El 4 de mayo de 1904 ambos clubes se fusionaron en el Stade Rennais Université Club, con el rojo y negro del Rennais. Bajo el entrenador galés Arthur Griffith ganó el título bretón en 1908 y 1909, y puso fin al dominio del Saint-Malo (que ganó en 1910). El Stade de la Route de Lorient, hoy Roazhon Park, se abrió el 15 de septiembre de 1912 y se inauguró en octubre contra el Racing Club de France ante 3.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+      ]
+    },
+    "cercle-athletique-de-paris": {
+      "hook": "De sociedad de gimnasia a equipo parisino que ayudó a fundar la liga rebelde de fútbol.",
+      "history": [
+        "El club nació en 1892 como la Nationale de Saint-Mandé, una sociedad de gimnasia y preparación militar. Su sección de fútbol, creada en 1896, disputó el campeonato de la USFSA de 1897 en el campo de Belle-Gabrielle, en el Bosque de Vincennes. Fue Football Club de Paris desde 1903 y Cercle athlétique de Paris desde 1905, tras fusionarse con la Union sportive du XIIe y el Paris Athlétic Club bajo la presidencia de Michel Fontaine; desde 1905 jugó en Charentonneau, en Maisons-Alfort.",
+        "El CA Paris perdió las finales nacionales de 1906 (4-1 en Tourcoing, ante el Roubaix) y de 1909 (3-2 en Colombes, ante el Stade helvétique), y ganó la Coupe Dewar en 1908 y 1910. El 27 de agosto de 1910 abandonó la USFSA y cofundó la Ligue de football association con el Red Star, la Union sportive suisse de Paris y el Paris Star. Ganó el campeonato de la LFA en 1911 y 1913 y el Trophée de France en 1911 (1-0 a la Étoile des Deux Lacs) y 1913 (2-1 al VGA Médoc en Mérignac). Louis Mesnier y Joseph Verlet fueron algunos de sus internacionales."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Cercle_athl%C3%A9tique_de_Paris",
+        "https://en.wikipedia.org/wiki/Cercle_Athl%C3%A9tique_de_Paris",
+        "https://fr.wikipedia.org/wiki/Ligue_de_football_association"
+      ]
+    },
+    "us-tourcoing": {
+      "hook": "El club del norte que ganó el título de 1910 al vencer 7-2 al equipo suizo de Marsella.",
+      "history": [
+        "El US Tourcoing, de blanco y negro, afirma haberse fundado el 12 de mayo de 1898 (su ficha dice 1902, cuando empezó a jugar al fútbol). Su campo lleva el nombre de Albert Fromentin, el vigilante del liceo Gambetta que dirigió el club desde 1902; en 1958 se rebautizó con el nombre del cofundador Charles Van Veegaete.",
+        "El 1 de mayo de 1910 ganó el campeonato de la USFSA al vencer 7-2 al Stade helvétique de Marsella en la final del Parc des Princes. Adrien Filez fue el único jugador de provincias elegido para el primer partido internacional de Francia en 1904; Gabriel Hanot, Victor Denis y Jules Dubly también jugaron en el club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/US_Tourcoing"
+      ]
+    },
+    "olympique-lillois": {
+      "hook": "El campeón de Lille de 1914, el último título antes de la guerra.",
+      "history": [
+        "El Olympique lillois se fundó en 1902 en Lille. Ganó el campeonato del norte en 1911, 1913 y 1914, y en 1907 fue el único club de provincias de la Coupe Dewar, cuya final perdió ante el RC France. En 1914 ganó el último campeonato de la USFSA anterior a la guerra, al vencer 3-0 al Olympique de Cette en París, y después el Trophée de France: 4-1 al FEC Levallois en la semifinal del 19 de abril y 4-1 al VGA Médoc en la final del 26 de abril en Charenton."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympique_lillois",
+        "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_USFSA"
+      ]
+    },
+    "stade-helvetique-marseille": {
+      "hook": "Un club marsellés de la colonia suiza que ganó tres títulos franceses en cinco años.",
+      "history": [
+        "El Stade helvétique se fundó en 1907 por «Les Jeunes», que se separaron del Cercle helvétique de la colonia suiza de Marsella, y se registró el 6 de noviembre de 1907; la Société suisse ya jugaba al fútbol desde 1905. Ganó el campeonato de la USFSA en 1909 (3-2 al CA Paris en Colombes), 1911 (3-2 al RC France en Marsella) y 1913 (1-0 en la prórroga al FC rouennais en Ruan, con gol de Louis Mouren), y perdió la final de 1910 por 7-2 ante el US Tourcoing.",
+        "También ganó seis campeonatos del Litoral seguidos, de 1909 a 1914. La Primera Guerra Mundial acabó con él: en 1915-16 el comité del Litoral limitó el número de extranjeros por equipo, lo que excluía a un club todavía mayoritariamente suizo, y desapareció en 1916; varios jugadores, entre ellos los hermanos Scheibenstock, pasaron al Olympique de Marseille."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Stade_helv%C3%A9tique_de_Marseille"
+      ]
+    },
+    "gallia-club-paris": {
+      "hook": "El club de Charenton que ganó el título de 1905 con un solo gol en la prórroga.",
+      "history": [
+        "Georges Bayrou fundó el club en 1896 como AS Charenton, que jugaba en el Bosque de Vincennes; en 1900 pasó a llamarse Gallia Club de Paris. Con sede en el distrito 12, jugaba de local en los suburbios del sureste (Vincennes, Le Perreux, Bry-sur-Marne) por falta de campos en París.",
+        "El 16 de abril de 1905, en el Parc des Princes, venció 1-0 al RC Roubaix tras dos prórrogas de 30 minutos, con un gol de Raymond Jouve, y ganó el campeonato de Francia. Ganó la Coupe Dewar en 1909 y perdió las finales de 1906, 1910 y 1916. Jean Loubière fue uno de los porteros de Francia en 1914. El club dejó de existir en 1940."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Gallia_Club_(Paris)"
+      ]
+    },
+    "etoile-des-deux-lacs": {
+      "hook": "Un club juvenil parroquial del distrito 16 que dominó el campeonato de los patronatos.",
+      "history": [
+        "La Étoile des Deux Lacs se creó en 1898 en el club juvenil de la parroquia de Saint-Honoré-d'Eylau, en el distrito 16 de París, donde se jugaba al fútbol desde 1895; su líder era el abate Biron, ayudado al principio por Charles Simon y luego por Henri Delaunay. Jugaba en el Bosque de Bolonia y tomó su nombre de dos lagos cercanos.",
+        "Ganó el campeonato de la FGSPF de los patronatos en 1905, 1906, 1907, 1911, 1912 y 1913. En 1907, tras eliminar al SM Puteaux, venció 8-3 al FC Simiotin de Burdeos en el primer Trophée de France, organizado por el nuevo CFI que Simon había fundado; en 1912 venció 3-1 al Red Star. Jean Ducret, Henri Bellocq, Henri Mouton y Auguste Tousset fueron algunos de sus internacionales."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/%C3%89toile_des_deux_lacs",
+        "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_FGSPF"
+      ]
+    },
+    "olympique-de-cette": {
+      "hook": "El club mediterráneo que llegó a la última final de antes de la guerra.",
+      "history": [
+        "El Olympique de Cette se fundó en 1900 por Jean Dugrip y Jean-Louis Julien en el puerto que más tarde se llamó Sète. Georges Bayrou se incorporó hacia 1908-09 y fue después presidente durante casi medio siglo; fichó a jugadores como Gustave Rambaud y Victor Gibson, y el escocés Gibson fue además entrenador desde 1912. El club jugaba en el «terrain des casernes». En 1914 llegó a la final del campeonato de la USFSA y perdió 3-0 ante el Olympique lillois en París."
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Olympique_de_Cette"
+      ]
     }
   },
   "person": {
