@@ -31,3 +31,16 @@
 1. Remaining rounds: UEFA Cup 1971-72 to 1973-74 second round to semi-finals, Fairs Cup 1970-71 quarter/semi-finals (offset pages beyond 200,000 characters).
 2. Taca de Portugal 1971-74 line-ups (other sources), Belgian and Portuguese league tables 1971-74 already staged by R-194? (check), Yugoslav/Czech/Polish cup finals.
 3. Placeholder births for the 34 men from club-history pages.
+
+## Fold (R-197, 2026-12-02)
+- `incoming/R-197/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 60 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1970-71/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971-72/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972-73/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973-74/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jos-volders-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rob-rensenbrink-1947` differs from the top-level record (top-level kept, sources/notes merged)

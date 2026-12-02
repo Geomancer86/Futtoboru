@@ -520,3 +520,4 @@
 - 2026-12-02 · MERGE · R-194 @ 8683b6e0 (continental Europe 1970-74; Anastasi merged) and R-196 @ 606c013b (rest of the world 1970-74), folded; validate 0 errors. CLAIM R-197 continental gaps 1970-74, R-198 England 1974-78.
 - 2026-12-02 · MERGE · R-195 @ 6c1908e8, folded (19 corrections); merged 3 duplicate clubs (Real Madrid, Atlético, Magdeburg); lane brief now lists the early-name club ids; validate 0 errors. CLAIM R-199 South America 1975-78.
 - 2026-12-02 · MERGE · R-198 @ b033e351, folded · England 1974-78; validate 0 errors. CLAIM R-200 Scotland/Wales/Ireland 1974-78.
+- 2026-12-02 · MERGE · R-197 @ e6752ee9 (partial), folded · continental gaps 1970-74; validate 0 errors. CLAIM R-201 continental Europe 1974-78.
