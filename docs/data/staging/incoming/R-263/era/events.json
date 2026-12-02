@@ -2203,5 +2203,373 @@
    "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final"
   ],
   "notes": "R-263: UEFA Euro 2008 final: Germany 0-1 Spain, 29 June 2008, Ernst-Happel-Stadion, Vienna (51,428; referee Roberto Rosetti, Italy). Fernando Torres 33'. Germany (manager Joachim Löw, captain Michael Ballack): Jens Lehmann, Arne Friedrich, Per Mertesacker, Christoph Metzelder, Philipp Lahm, Torsten Frings, Thomas Hitzlsperger, Bastian Schweinsteiger, Michael Ballack, Lukas Podolski, Miroslav Klose; substitutes used Marcell Jansen 46' for Philipp Lahm, Kevin Kurányi 58' for Thomas Hitzlsperger, Mario Gómez 79' for Miroslav Klose Spain (manager Luis Aragonés, captain Iker Casillas): Iker Casillas, Sergio Ramos, Carlos Marchena, Carles Puyol, Joan Capdevila, Marcos Senna, Andrés Iniesta, Xavi, Cesc Fàbregas, David Silva, Fernando Torres; substitutes used Xabi Alonso 63' for Cesc Fàbregas, Santi Cazorla 66' for David Silva, Dani Güiza 78' for Fernando Torres The page does not label the blocks clearly, so the XIs are assigned by the managers (Löw, Aragonés) and the scorer (Torres). The page prints no unused substitutes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-serie-a-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-26",
+  "effective": "2007-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-serie-a-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Serie_A"
+  ],
+  "notes": "R-263: 2006-07 Serie A (20 clubs, 38 matches each): champions Internazionale; relegated Chievo, Ascoli, Messina; top scorer Francesco Totti 26 goals; season 2006-09-09 to 2007-05-26 as printed. Point deductions printed on the page: Juventus:9 (Serie B), Fiorentina:15, Milan:8, Lazio:3, Reggina:11, Siena:1. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 266 = losses 266; goals for 969 = goals against 969; points differ from 3W+D by: Lazio +3, Milan +8, Fiorentina +15, Reggina +11, Siena +1 (printed deductions: Juventus:9 (Serie B), Fiorentina:15, Milan:8, Lazio:3, Reggina:11, Siena:1)): 1 Internazionale 38-30-7-1 80-34 97; 2 Roma 38-22-9-7 74-34 75; 3 Lazio 38-18-11-9 59-33 62; 4 Milan 38-19-12-7 57-36 61; 5 Palermo 38-16-10-12 58-51 58; 6 Fiorentina 38-21-10-7 62-31 58; 7 Empoli 38-14-12-12 42-43 54; 8 Atalanta 38-12-14-12 56-54 50; 9 Sampdoria 38-13-10-15 44-48 49; 10 Udinese 38-12-10-16 49-55 46; 11 Livorno 38-10-13-15 41-54 43; 12 Parma 38-10-12-16 41-56 42; 13 Catania 38-10-11-17 46-68 41; 14 Reggina 38-12-15-11 52-50 40; 15 Siena 38-9-14-15 35-45 40; 16 Torino 38-10-10-18 27-47 40; 17 Cagliari 38-9-13-16 35-46 40; 18 Chievo 38-9-12-17 38-48 39; 19 Ascoli 38-5-12-21 36-67 27; 20 Messina 38-5-11-22 37-69 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-serie-a-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-18",
+  "effective": "2008-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-serie-a-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Serie_A"
+  ],
+  "notes": "R-263: 2007-08 Serie A (20 clubs, 38 matches each): champions Internazionale; relegated Empoli, Parma, Livorno; top scorer Alessandro Del Piero 21 goals; season 2007-08-25 to 2008-05-18 as printed. Point deductions printed on the page: Cagliari:3 (later reversed, per the table note). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 268 = losses 268; goals for 970 = goals against 970; points = 3W+D for every row (page-printed deductions Cagliari:3 (later reversed, per the table note) do not show in the rows)): 1 Internazionale 38-25-10-3 69-26 85; 2 Roma 38-24-10-4 72-37 82; 3 Juventus 38-20-12-6 72-37 72; 4 Fiorentina 38-19-9-10 55-39 66; 5 Milan 38-18-10-10 66-38 64; 6 Sampdoria 38-17-9-12 56-46 60; 7 Udinese 38-16-9-13 48-53 57; 8 Napoli 38-14-8-16 50-53 50; 9 Atalanta 38-12-12-14 52-56 48; 10 Genoa 38-13-9-16 44-52 48; 11 Palermo 38-12-11-15 47-57 47; 12 Lazio 38-11-13-14 47-51 46; 13 Siena 38-9-17-12 40-45 44; 14 Cagliari 38-11-9-18 40-56 42; 15 Torino 38-8-16-14 36-49 40; 16 Reggina 38-9-13-16 37-56 40; 17 Catania 38-8-13-17 33-45 37; 18 Empoli 38-9-9-20 29-52 36; 19 Parma 38-7-13-18 42-62 34; 20 Livorno 38-6-12-20 35-60 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-serie-a-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-31",
+  "effective": "2009-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-serie-a-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Serie_A"
+  ],
+  "notes": "R-263: 2008-09 Serie A (20 clubs, 38 matches each): champions Internazionale; relegated Torino, Reggina, Lecce; top scorer Zlatan Ibrahimović 25 goals; season 2008-08-30 to 2009-05-31 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 285 = losses 285; goals for 988 = goals against 988; points = 3W+D for every row): 1 Internazionale 38-25-9-4 70-32 84; 2 Juventus 38-21-11-6 69-37 74; 3 Milan 38-22-8-8 70-35 74; 4 Fiorentina 38-21-5-12 53-38 68; 5 Genoa 38-19-11-8 56-39 68; 6 Roma 38-18-9-11 64-61 63; 7 Udinese 38-16-10-12 61-50 58; 8 Palermo 38-17-6-15 57-50 57; 9 Cagliari 38-15-8-15 49-50 53; 10 Lazio 38-15-5-18 46-55 50; 11 Atalanta 38-13-8-17 45-48 47; 12 Napoli 38-12-10-16 43-45 46; 13 Sampdoria 38-11-13-14 49-52 46; 14 Siena 38-12-8-18 33-44 44; 15 Catania 38-12-7-19 41-51 43; 16 Chievo 38-8-14-16 35-49 38; 17 Bologna 38-9-10-19 43-62 37; 18 Torino 38-8-10-20 37-61 34; 19 Reggina 38-6-13-19 30-62 31; 20 Lecce 38-5-15-18 37-67 30. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-serie-a-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-16",
+  "effective": "2010-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-serie-a-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Serie_A"
+  ],
+  "notes": "R-263: 2009-10 Serie A (20 clubs, 38 matches each): champions Internazionale; relegated Atalanta, Siena, Livorno; top scorer Antonio Di Natale 29 goals; season 2009-08-22 to 2010-05-16 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 278 = losses 278; goals for 992 = goals against 992; points = 3W+D for every row): 1 Internazionale 38-24-10-4 75-34 82; 2 Roma 38-24-8-6 68-41 80; 3 Milan 38-20-10-8 60-39 70; 4 Sampdoria 38-19-10-9 49-41 67; 5 Palermo 38-18-11-9 59-47 65; 6 Napoli 38-15-14-9 50-43 59; 7 Juventus 38-16-7-15 55-56 55; 8 Parma 38-14-10-14 46-51 52; 9 Genoa 38-14-9-15 57-61 51; 10 Bari 38-13-11-14 49-49 50; 11 Fiorentina 38-13-8-17 48-47 47; 12 Lazio 38-11-13-14 39-43 46; 13 Catania 38-10-15-13 44-45 45; 14 Chievo 38-12-8-18 37-42 44; 15 Udinese 38-11-11-16 54-59 44; 16 Cagliari 38-11-11-16 56-58 44; 17 Bologna 38-10-12-16 42-55 42; 18 Atalanta 38-9-8-21 37-53 35; 19 Siena 38-7-10-21 40-67 31; 20 Livorno 38-7-8-23 27-61 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-la-liga-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-06-17",
+  "effective": "2007-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-la-liga-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_La_Liga"
+  ],
+  "notes": "R-263: 2006-07 La Liga (20 clubs, 38 matches each): champions Real Madrid; relegated Celta Vigo, Real Sociedad, Gimnàstic; top scorer Ruud van Nistelrooy 25 goals; season 2006-08-26 to 2007-06-17 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 282 = losses 282; goals for 941 = goals against 941; points = 3W+D for every row): 1 Real Madrid 38-23-7-8 66-40 76; 2 Barcelona 38-22-10-6 78-33 76; 3 Sevilla 38-21-8-9 64-35 71; 4 Valencia 38-20-6-12 57-42 66; 5 Villarreal 38-18-8-12 48-44 62; 6 Zaragoza 38-16-12-10 55-43 60; 7 Atlético Madrid 38-17-9-12 47-40 60; 8 Recreativo 38-15-9-14 54-52 54; 9 Getafe 38-14-10-14 39-33 52; 10 Racing Santander 38-12-14-12 42-48 50; 11 Espanyol 38-12-13-13 46-53 49; 12 Mallorca 38-14-7-17 41-47 49; 13 Deportivo La Coruña 38-12-11-15 32-45 47; 14 Osasuna 38-13-7-18 51-49 46; 15 Levante 38-10-12-16 38-54 42; 16 Real Betis 38-8-16-14 36-49 40; 17 Athletic Bilbao 38-10-10-18 44-62 40; 18 Celta 38-10-9-19 40-59 39; 19 Real Sociedad 38-8-11-19 30-46 35; 20 Gimnàstic 38-7-7-24 33-67 28. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-la-liga-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-18",
+  "effective": "2008-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-la-liga-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_La_Liga"
+  ],
+  "notes": "R-263: 2007-08 La Liga (20 clubs, 38 matches each): champions Real Madrid; relegated Zaragoza, Murcia, Levante; top scorer Dani Güiza 27 goals; season 2007-08-25 to 2008-05-18 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 293 = losses 293; goals for 1021 = goals against 1021; points = 3W+D for every row): 1 Real Madrid 38-27-4-7 84-36 85; 2 Villarreal 38-24-5-9 63-40 77; 3 Barcelona 38-19-10-9 76-43 67; 4 Atlético Madrid 38-19-7-12 66-47 64; 5 Sevilla 38-20-4-14 75-49 64; 6 Racing Santander 38-17-9-12 42-41 60; 7 Mallorca 38-15-14-9 69-54 59; 8 Almería 38-14-10-14 42-45 52; 9 Deportivo La Coruña 38-15-7-16 46-47 52; 10 Valencia 38-15-6-17 48-62 51; 11 Athletic Bilbao 38-13-11-14 40-43 50; 12 Espanyol 38-13-9-16 43-53 48; 13 Real Betis 38-12-11-15 45-51 47; 14 Getafe 38-12-11-15 44-48 47; 15 Valladolid 38-11-12-15 42-57 45; 16 Recreativo Huelva 38-11-11-16 40-60 44; 17 Osasuna 38-12-7-19 37-44 43; 18 Zaragoza 38-10-12-16 50-61 42; 19 Murcia 38-7-9-22 36-65 30; 20 Levante 38-7-5-26 33-75 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-la-liga-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-31",
+  "effective": "2009-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-la-liga-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_La_Liga"
+  ],
+  "notes": "R-263: 2008-09 La Liga (20 clubs, 38 matches each): champions Barcelona; relegated Real Betis, Numancia, Recreativo Huelva; top scorer Diego Forlán 32 goals; season 2008-08-30 to 2009-05-31 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 297 = losses 297; goals for 1101 = goals against 1101; points = 3W+D for every row): 1 Barcelona 38-27-6-5 105-35 87; 2 Real Madrid 38-25-3-10 83-52 78; 3 Sevilla 38-21-7-10 54-39 70; 4 Atlético Madrid 38-20-7-11 80-57 67; 5 Villarreal 38-18-11-9 61-54 65; 6 Valencia 38-18-8-12 68-54 62; 7 Deportivo La Coruña 38-16-10-12 48-47 58; 8 Málaga 38-15-10-13 55-59 55; 9 Mallorca 38-14-9-15 53-60 51; 10 Espanyol 38-12-11-15 46-49 47; 11 Almería 38-13-7-18 45-61 46; 12 Racing Santander 38-12-10-16 49-48 46; 13 Athletic Bilbao 38-12-8-18 47-62 44; 14 Sporting Gijón 38-14-1-23 47-79 43; 15 Osasuna 38-10-13-15 41-47 43; 16 Valladolid 38-12-7-19 46-58 43; 17 Getafe 38-10-12-16 50-56 42; 18 Real Betis 38-10-12-16 51-58 42; 19 Numancia 38-10-5-23 38-69 35; 20 Recreativo Huelva 38-8-9-21 34-57 33. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-la-liga-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-16",
+  "effective": "2010-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-la-liga-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_La_Liga"
+  ],
+  "notes": "R-263: 2009-10 La Liga (20 clubs, 38 matches each): champions Barcelona; relegated Valladolid, Tenerife, Xerez; top scorer Lionel Messi 34 goals; season 2009-08-29 to 2010-05-16 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 285 = losses 285; goals for 1031 = goals against 1031; points = 3W+D for every row): 1 Barcelona 38-31-6-1 98-24 99; 2 Real Madrid 38-31-3-4 102-35 96; 3 Valencia 38-21-8-9 59-40 71; 4 Sevilla 38-19-6-13 65-49 63; 5 Mallorca 38-18-8-12 59-44 62; 6 Getafe 38-17-7-14 58-48 58; 7 Villarreal 38-16-8-14 58-57 56; 8 Athletic Bilbao 38-15-9-14 50-53 54; 9 Atlético Madrid 38-13-8-17 57-61 47; 10 Deportivo La Coruña 38-13-8-17 35-49 47; 11 Espanyol 38-11-11-16 29-46 44; 12 Osasuna 38-11-10-17 37-46 43; 13 Almería 38-10-12-16 43-55 42; 14 Zaragoza 38-10-11-17 46-64 41; 15 Sporting Gijón 38-9-13-16 36-51 40; 16 Racing Santander 38-9-12-17 42-59 39; 17 Málaga 38-7-16-15 42-48 37; 18 Valladolid 38-7-15-16 37-62 36; 19 Tenerife 38-9-9-20 40-74 36; 20 Xerez 38-8-10-20 38-66 34. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-bundesliga-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-19",
+  "effective": "2007-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-bundesliga-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Bundesliga"
+  ],
+  "notes": "R-263: 2006-07 Bundesliga (18 clubs, 34 matches each): champions VfB Stuttgart; relegated Mainz 05, Alemannia Aachen, Borussia Mönchengladbach; top scorer Theofanis Gekas 20 goals; season 2006-08-11 to 2007-05-19 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 227 = losses 227; goals for 837 = goals against 837; points = 3W+D for every row): 1 VfB Stuttgart 34-21-7-6 61-37 70; 2 Schalke 04 34-21-5-8 53-32 68; 3 Werder Bremen 34-20-6-8 76-40 66; 4 Bayern Munich 34-18-6-10 55-40 60; 5 Bayer Leverkusen 34-15-6-13 54-49 51; 6 1. FC Nürnberg 34-11-15-8 43-32 48; 7 Hamburger SV 34-10-15-9 43-37 45; 8 VfL Bochum 34-13-6-15 49-50 45; 9 Borussia Dortmund 34-12-8-14 41-43 44; 10 Hertha BSC 34-12-8-14 50-55 44; 11 Hannover 96 34-12-8-14 41-50 44; 12 Arminia Bielefeld 34-11-9-14 47-49 42; 13 Energie Cottbus 34-11-8-15 38-49 41; 14 Eintracht Frankfurt 34-9-13-12 46-58 40; 15 VfL Wolfsburg 34-8-13-13 37-45 37; 16 Mainz 05 34-8-10-16 34-57 34; 17 Alemannia Aachen 34-9-7-18 46-70 34; 18 Borussia Mönchengladbach 34-6-8-20 23-44 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-bundesliga-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-17",
+  "effective": "2008-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-bundesliga-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Bundesliga"
+  ],
+  "notes": "R-263: 2007-08 Bundesliga (18 clubs, 34 matches each): champions Bayern Munich; relegated 1. FC Nürnberg, Hansa Rostock, MSV Duisburg; top scorer Luca Toni 24 goals; season 2007-08-10 to 2008-05-17 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 228 = losses 228; goals for 860 = goals against 860; points = 3W+D for every row): 1 Bayern Munich 34-22-10-2 68-21 76; 2 Werder Bremen 34-20-6-8 75-45 66; 3 Schalke 04 34-18-10-6 55-32 64; 4 Hamburger SV 34-14-12-8 47-26 54; 5 VfL Wolfsburg 34-15-9-10 58-46 54; 6 VfB Stuttgart 34-16-4-14 57-57 52; 7 Bayer Leverkusen 34-15-6-13 57-40 51; 8 Hannover 96 34-13-10-11 54-56 49; 9 Eintracht Frankfurt 34-12-10-12 43-50 46; 10 Hertha BSC 34-12-8-14 39-44 44; 11 Karlsruher SC 34-11-10-13 38-53 43; 12 VfL Bochum 34-10-11-13 48-54 41; 13 Borussia Dortmund 34-10-10-14 50-62 40; 14 Energie Cottbus 34-9-9-16 35-56 36; 15 Arminia Bielefeld 34-8-10-16 35-60 34; 16 1. FC Nürnberg 34-7-10-17 35-51 31; 17 Hansa Rostock 34-8-6-20 30-52 30; 18 MSV Duisburg 34-8-5-21 36-55 29. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-bundesliga-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-23",
+  "effective": "2009-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-bundesliga-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Bundesliga"
+  ],
+  "notes": "R-263: 2008-09 Bundesliga (18 clubs, 34 matches each): champions VfL Wolfsburg; relegated Energie Cottbus (via play-off), Karlsruher SC, Arminia Bielefeld; top scorer Grafite 28 goals; season 2008-08-15 to 2009-05-23 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 232 = losses 232; goals for 894 = goals against 894; points = 3W+D for every row): 1 VfL Wolfsburg 34-21-6-7 80-41 69; 2 Bayern Munich 34-20-7-7 71-42 67; 3 VfB Stuttgart 34-19-7-8 63-43 64; 4 Hertha BSC 34-19-6-9 48-41 63; 5 Hamburger SV 34-19-4-11 49-47 61; 6 Borussia Dortmund 34-15-14-5 60-37 59; 7 1899 Hoffenheim 34-15-10-9 63-49 55; 8 Schalke 04 34-14-8-12 47-35 50; 9 Bayer Leverkusen 34-14-7-13 59-46 49; 10 Werder Bremen 34-12-9-13 64-50 45; 11 Hannover 96 34-10-10-14 49-69 40; 12 1. FC Köln 34-11-6-17 35-50 39; 13 Eintracht Frankfurt 34-8-9-17 39-60 33; 14 VfL Bochum 34-7-11-16 39-55 32; 15 Borussia Mönchengladbach 34-8-7-19 39-62 31; 16 Energie Cottbus 34-8-6-20 30-57 30; 17 Karlsruher SC 34-8-5-21 30-54 29; 18 Arminia Bielefeld 34-4-16-14 29-56 28. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-bundesliga-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-08",
+  "effective": "2010-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-bundesliga-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Bundesliga"
+  ],
+  "notes": "R-263: 2009-10 Bundesliga (18 clubs, 34 matches each): champions Bayern Munich; relegated VfL Bochum, Hertha BSC (1. FC Nürnberg lost the relegation play-off, marked O on the page); top scorer Edin Džeko 22 goals; season 2009-08-07 to 2010-05-08 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 18 clubs; W+D+L = 34 for every row; points in table order; wins 220 = losses 220; goals for 866 = goals against 866; points = 3W+D for every row): 1 Bayern Munich 34-20-10-4 72-31 70; 2 Schalke 04 34-19-8-7 53-31 65; 3 Werder Bremen 34-17-10-7 71-40 61; 4 Bayer Leverkusen 34-15-14-5 65-38 59; 5 Borussia Dortmund 34-16-9-9 54-42 57; 6 VfB Stuttgart 34-15-10-9 51-41 55; 7 Hamburger SV 34-13-13-8 56-41 52; 8 VfL Wolfsburg 34-14-8-12 64-58 50; 9 Mainz 05 34-12-11-11 36-42 47; 10 Eintracht Frankfurt 34-12-10-12 47-54 46; 11 1899 Hoffenheim 34-11-9-14 44-42 42; 12 Borussia Mönchengladbach 34-10-9-15 43-60 39; 13 1. FC Köln 34-9-11-14 33-42 38; 14 SC Freiburg 34-9-8-17 35-59 35; 15 Hannover 96 34-9-6-19 43-67 33; 16 1. FC Nürnberg 34-8-7-19 32-58 31; 17 VfL Bochum 34-6-10-18 33-64 28; 18 Hertha BSC 34-5-9-20 34-56 24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-ligue-1-champions-2006-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-26",
+  "effective": "2007-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-ligue-1-champions-2006-07",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_Ligue_1"
+  ],
+  "notes": "R-263: 2006-07 Ligue 1 (20 clubs, 38 matches each): champions Lyon; relegated Troyes, Sedan, Nantes; top scorer Pauleta 15 goals; season 2006-08-04 to 2007-05-26 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 264 = losses 264; goals for 855 = goals against 855; points = 3W+D for every row): 1 Lyon 38-24-9-5 64-27 81; 2 Marseille 38-19-7-12 53-38 64; 3 Toulouse 38-17-7-14 44-43 58; 4 Rennes 38-14-15-9 38-30 57; 5 Lens 38-15-12-11 47-41 57; 6 Bordeaux 38-16-9-13 39-35 57; 7 Sochaux 38-15-12-11 46-48 57; 8 Auxerre 38-13-15-10 41-41 54; 9 Monaco 38-13-12-13 45-38 51; 10 Lille 38-13-11-14 45-43 50; 11 Saint-Étienne 38-14-7-17 52-50 49; 12 Le Mans 38-11-16-11 45-46 49; 13 Nancy 38-13-10-15 37-44 49; 14 Lorient 38-12-13-13 33-40 49; 15 Paris Saint-Germain 38-12-12-14 42-42 48; 16 Nice 38-9-16-13 34-40 43; 17 Valenciennes 38-11-10-17 36-48 43; 18 Troyes 38-9-12-17 39-54 39; 19 Sedan 38-7-14-17 46-58 35; 20 Nantes 38-7-13-18 29-49 34. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-ligue-1-champions-2007-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-17",
+  "effective": "2008-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-ligue-1-champions-2007-08",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_Ligue_1"
+  ],
+  "notes": "R-263: 2007-08 Ligue 1 (20 clubs, 38 matches each): champions Lyon; relegated Lens, Strasbourg, Metz; top scorer Karim Benzema 20 goals; season 2007-08-04 to 2008-05-17 as printed. Point deductions printed on the page: Metz:1 (reversed on 27 March 2008, per the page text). Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 264 = losses 264; goals for 868 = goals against 868; points = 3W+D for every row (page-printed deductions Metz:1 (reversed on 27 March 2008, per the page text) do not show in the rows)): 1 Lyon 38-24-7-7 74-37 79; 2 Bordeaux 38-22-9-7 65-38 75; 3 Marseille 38-17-11-10 58-45 62; 4 Nancy 38-15-15-8 44-30 60; 5 Saint-Étienne 38-16-10-12 47-34 58; 6 Rennes 38-16-10-12 47-44 58; 7 Lille 38-13-18-7 45-32 57; 8 Nice 38-13-16-9 35-30 55; 9 Le Mans 38-14-11-13 46-49 53; 10 Lorient 38-12-16-10 32-35 52; 11 Caen 38-13-12-13 48-53 51; 12 Monaco 38-13-8-17 40-48 47; 13 Valenciennes 38-12-9-17 42-40 45; 14 Sochaux 38-10-14-14 34-43 44; 15 Auxerre 38-12-8-18 33-52 44; 16 Paris Saint-Germain 38-10-13-15 37-45 43; 17 Toulouse 38-9-15-14 36-42 42; 18 Lens 38-9-13-16 43-52 40; 19 Strasbourg 38-9-8-21 34-55 35; 20 Metz 38-5-9-24 28-64 24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-ligue-1-champions-2008-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-30",
+  "effective": "2009-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-ligue-1-champions-2008-09",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_Ligue_1"
+  ],
+  "notes": "R-263: 2008-09 Ligue 1 (20 clubs, 38 matches each): champions Bordeaux; relegated Caen, Nantes, Le Havre; top scorer André-Pierre Gignac 24 goals; season 2008-08-09 to 2009-05-30 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 268 = losses 268; goals for 858 = goals against 858; points = 3W+D for every row): 1 Bordeaux 38-24-8-6 64-34 80; 2 Marseille 38-22-11-5 67-35 77; 3 Lyon 38-20-11-7 52-29 71; 4 Toulouse 38-16-16-6 45-27 64; 5 Lille 38-17-13-8 51-39 64; 6 Paris Saint-Germain 38-19-7-12 49-38 64; 7 Rennes 38-15-16-7 42-34 61; 8 Auxerre 38-16-7-15 35-35 55; 9 Nice 38-13-11-14 40-41 50; 10 Lorient 38-10-15-13 47-47 45; 11 Monaco 38-11-12-15 41-45 45; 12 Valenciennes 38-10-14-14 35-42 44; 13 Grenoble 38-10-14-14 24-37 44; 14 Sochaux 38-10-12-16 40-48 42; 15 Nancy 38-10-12-16 38-47 42; 16 Le Mans 38-10-10-18 43-54 40; 17 Saint-Étienne 38-11-7-20 40-56 40; 18 Caen 38-8-13-17 42-49 37; 19 Nantes 38-9-10-19 33-54 37; 20 Le Havre 38-7-5-26 30-67 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-ligue-1-champions-2009-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-15",
+  "effective": "2010-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-ligue-1-champions-2009-10",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_Ligue_1"
+  ],
+  "notes": "R-263: 2009-10 Ligue 1 (20 clubs, 38 matches each): champions Marseille; relegated Le Mans, Boulogne, Grenoble; top scorer Mamadou Niang 18 goals; season 2009-08-08 to 2010-05-15 as printed. No point deductions printed. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: 20 clubs; W+D+L = 38 for every row; points in table order; wins 283 = losses 283; goals for 916 = goals against 916; points = 3W+D for every row): 1 Marseille 38-23-9-6 69-36 78; 2 Lyon 38-20-12-6 64-38 72; 3 Auxerre 38-20-11-7 42-29 71; 4 Lille 38-21-7-10 72-40 70; 5 Montpellier 38-20-9-9 50-40 69; 6 Bordeaux 38-19-7-12 58-40 64; 7 Lorient 38-16-10-12 54-42 58; 8 Monaco 38-15-10-13 39-45 55; 9 Rennes 38-14-11-13 52-41 53; 10 Valenciennes 38-14-10-14 50-50 52; 11 Lens 38-12-12-14 40-44 48; 12 Nancy 38-13-9-16 46-53 48; 13 Paris Saint-Germain 38-12-11-15 50-46 47; 14 Toulouse 38-12-11-15 36-36 47; 15 Nice 38-11-11-16 41-57 44; 16 Sochaux 38-11-8-19 28-52 41; 17 Saint-Étienne 38-10-10-18 27-45 40; 18 Le Mans 38-8-8-22 36-59 32; 19 Boulogne 38-7-10-21 31-62 31; 20 Grenoble 38-5-8-25 31-61 23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
  }
 ]
