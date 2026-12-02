@@ -29,3 +29,12 @@
 1. Turkey (Süper Lig), Russia, Ukraine, Switzerland, Austria, Scandinavia, Eastern Europe 2002-03 to 2005-06 with tables checked in code, and the national cup finals with XIs.
 2. UEFA Cup rounds 2002-03 to 2005-06 (non-British ties) and the 2003 and 2006 finals' non-British context.
 3. Euro 2004 squads and group-match XIs (Wikidata births for the national-team men).
+
+## Fold (R-254, 2026-12-02)
+- `incoming/R-254/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 115 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 115 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002-03/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2003-04/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2004-05/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
