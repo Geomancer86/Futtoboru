@@ -1,0 +1,209 @@
+[
+  {
+    "id": "league-1894-aston-villa-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-04-01",
+    "effective": "1894-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1894-aston-villa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Aston_Villa_F.C._season"
+    ],
+    "notes": "First Division 1893-94 final table (30 games, 2 points a win; order by points, then goal average as applied by the Wikipedia table): 1 Aston Villa 44 (19-6-5, 84-42), 2 Sunderland 38, 3 Derby County 36, 4 Blackburn Rovers 34, 5 Burnley 34, 6 Everton 33, 7 Nottingham Forest 32, 8 West Bromwich Albion 32, 9 Wolves 31, 10 Sheffield United 31, 11 Stoke 29, 12 The Wednesday 26, 13 Bolton 24, 14 Preston North End 23, 15 Darwen 19, 16 Newton Heath 14. Villa's first League title. Top scorer Jack Southworth (Blackburn) 27. Biggest win Aston Villa 9-0 Darwen (26 Dec 1893); highest attendance 27,500 (Everton 7-1 Sunderland, 30 Sep 1893); average 7,012. The page notes that goal average was only introduced in 1894-95 and is applied to the tables retroactively; Burnley and Blackburn are level on 34 points. The title-clinching date is not given (month placeholder)."
+  },
+  {
+    "id": "league-1894-liverpool-second-division-unbeaten",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-04-01",
+    "effective": "1894-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1894-liverpool-second-division-unbeaten",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "Second Division 1893-94 final table (28 games each, 15 clubs): 1 Liverpool 50 (22-6-0, 77-18, unbeaten), 2 Small Heath 42, 3 Notts County 39, 4 Newcastle United 36, 5 Grimsby Town 32, 6 Burton Swifts 31, 7 Burslem Port Vale 30, 8 Lincoln City 28, 9 Woolwich Arsenal 28, 10 Walsall Town Swifts 23, 11 Middlesbrough Ironopolis 20, 12 Crewe Alexandra 19, 13 Ardwick 18, 14 Rotherham Town 15, 15 Northwich Victoria 9. Liverpool were unbeaten in their 28 games (longest winning run 9). Top scorer Frank Mobley 23. Second Division totals: 210 matches, 861 goals. Small Heath 10-2 Ardwick (17 Mar 1894) and Notts County 9-1 Crewe (17 Feb 1894) were the biggest wins. Liverpool's first league match was at Middlesbrough Ironopolis's Paradise Ground, 2 Sep 1893 (2-0)."
+  },
+  {
+    "id": "press-1894-test-match-liverpool-newton-heath",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-04-28",
+    "effective": "1894-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-test-match-liverpool-newton-heath",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "Test match, 28 April 1894, Ewood Park (Blackburn), 5,000: Liverpool (Second Division champions) 2-0 Newton Heath (16th in the First Division). Liverpool were promoted; Newton Heath went down."
+  },
+  {
+    "id": "press-1894-test-match-small-heath-darwen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-04-28",
+    "effective": "1894-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-test-match-small-heath-darwen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+    ],
+    "notes": "Test match, 28 April 1894, Victoria Ground (Stoke), 3,000: Small Heath (Second Division, 2nd) 3-1 Darwen (15th in the First Division). Small Heath were promoted; Darwen went down."
+  },
+  {
+    "id": "press-1894-test-match-preston-notts-county",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-04-28",
+    "effective": "1894-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-test-match-preston-notts-county",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season"
+    ],
+    "notes": "Test match, 28 April 1894, Olive Grove (Sheffield), 8,000: Preston North End (First Division, 14th) 4-0 Notts County (Second Division, 3rd), the FA Cup holders of four weeks before. Preston stayed up; County stayed in the Second Division. Per the League page the three tests were held on the same day on neutral grounds."
+  },
+  {
+    "id": "league-1894-agm-elections",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-05-01",
+    "effective": "1894-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1894-agm-elections",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "Elections after the 1893-94 season (the Second Division went from 15 to 16 clubs): Bury, Burton Wanderers (Midland League champions 1893-94) and Leicester Fosse elected to the Second Division; Middlesbrough Ironopolis dissolved (liquidated, resigned in May 1894; last match 30 Apr 1894), Northwich Victoria (15th) did not apply for re-election (financial strain) and went back to amateur football in the Combination; Ardwick (13th) and Rotherham Town (14th) re-elected; Liverpool and Small Heath promoted, Darwen and Newton Heath relegated by the tests. From 1894-95 re-election concerned the bottom three of the Second Division, not four. Vote counts, the meeting day and venue are not on any page read (month placeholder, 'AGM' as the usual name for the meeting is an assumption)."
+  },
+  {
+    "id": "league-1894-ironopolis-dissolved",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-05-01",
+    "effective": "1894-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1894-ironopolis-dissolved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "Middlesbrough Ironopolis, in the League for one season (11th of 15, 20 points), lost their ground at the end of 1893-94 (gate receipts did not cover wages and long away trips; the players were given notice in February 1894), played their last match on 30 April 1894 (1-1 v South Bank) and resigned from the League in May. Only they and Bootle played a single League season."
+  },
+  {
+    "id": "fa-1894-cup-semi-finals",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1894-03-10",
+    "effective": "1894-03-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1894-cup-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "FA Cup 1893-94 semi-finals, 10 March 1894: Notts County 1-0 Blackburn Rovers (Bramall Lane, Sheffield) and Bolton Wanderers 2-1 The Wednesday (Fallowfield, Manchester); no replays. Quarter-finals 24 Feb 1894: Notts County 1-1 Nottingham Forest (replay 3 March, County 4-1), The Wednesday 3-2 Aston Villa, Bolton 3-0 Liverpool, Derby County 1-4 Blackburn Rovers. 106 clubs started in the first qualifying round, 32 reached the first round proper. Notts County's route: Burnley 1-0 (h), Burton Wanderers 2-1 (a), Forest 1-1 and 4-1, Blackburn 1-0. Bolton's: Small Heath 4-3 (a), Newcastle United 2-1 (a), Liverpool 3-0 (h), The Wednesday 2-1. Venues from the final-page route table (the FA Cup page gives none)."
+  },
+  {
+    "id": "fa-1894-cup-final-notts-county-bolton",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1894-03-31",
+    "effective": "1894-03-31",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1894-cup-final-notts-county-bolton",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
+    ],
+    "notes": "Notts County 4-1 Bolton Wanderers at Goodison Park, Liverpool, 31 March 1894, 37,000 (official); referee C. J. Hughes (Cheshire). Scorers: Arthur Watson 20', Jimmy Logan 31', 57', 60' (hat-trick, 'Logan's final'; the second FA Cup final hat-trick), Jim Cassidy 89' for Bolton. Notts County (captain David Calderhead; Second Division): George Toone; Fay Harper, Jack Hendry; Charlie Bramley, David Calderhead, Alf Shelton; Arthur Watson, Sam Donnelly, Jimmy Logan, Dan Bruce, Harry Daft. Bolton: John Sutcliffe; John Somerville, Di Jones; Alex Paton, Archie Hughes, Harry Gardiner; Jim Wilson, Robert Tannahill, Jim Cassidy, Joe Dickenson, Handel Bentley (Jimmy Turner withdrawn on the day, Gardiner took his place). First Second Division club to win the Cup (only eight clubs have won it from below the top tier); County's only Cup win, their second final (lost 1891); Bolton's first final."
+  }
+]

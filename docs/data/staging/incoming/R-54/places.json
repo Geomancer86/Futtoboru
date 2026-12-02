@@ -1,0 +1,17 @@
+[
+  {
+    "id": "plumstead",
+    "name": "Plumstead",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plumstead",
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "notes": "South-east London, east of Woolwich (then in Kent; civil parish abolished 1930 into the Borough of Woolwich). Arsenal's Manor Ground and Invicta Ground. No 1891 census figure on the page (the 1921 census gives 49,724).",
+    "lat": 51.49,
+    "lon": 0.09
+  }
+]
