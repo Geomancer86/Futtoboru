@@ -2045,5 +2045,1201 @@
    "https://en.wikipedia.org/wiki/2001%E2%80%9302_Ukrainian_Premier_League"
   ],
   "notes": "R-246: Premier League  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Shakhtar Donetsk 26-20-6-0 49:10 66; 2. Dynamo Kyiv 26-20-5-1 62:9 65; 3. Metalurh Donetsk 26-12-6-8 38:28 42; 4. Metalurh Zaporizhzhia 26-11-7-8 25:22 40; 5. Metalist Kharkiv 26-11-7-8 35:36 40; 6. Dnipro Dnipropetrovsk 26-11-7-8 30:20 40; 7. Tavriya Simferopol 26-8-6-12 27:36 30; 8. Karpaty Lviv 26-7-8-11 19:31 29; 9. Kryvbas Kryvyi Rih 26-6-10-10 28:40 28; 10. Illichivets Mariupol 26-6-8-12 29:42 26; 11. Vorskla Poltava 26-6-7-13 19:33 25; 12. Arsenal Kyiv 26-6-5-15 18:28 23; 13. Polihraftekhnika 26-5-8-13 21:39 23; 14. Zakarpattia Uzhhorod 26-5-6-15 23:49 21 [(R)]. Champions Shakhtar Donetsk (first title; 66 points to Dynamo Kyiv 65); Zakarpattia Uzhhorod relegated; top scorer Serhiy Shyshchenko 12 goals (Metalurh Donetsk). 14 clubs, 26 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-poland-ekstraklasa-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-poland-ekstraklasa-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 2 points a win by the fit of the numbers): 1. Legia Warsaw 34-23-5-6 58:20 51 [(C)]; 2. Widzew Lodz 34-17-11-6 47:25 45; 3. GKS Katowice 34-16-10-8 45:27 42; 4. Zaglebie Lubin 34-16-10-8 48:41 42; 5. Gornik Zabrze 34-12-13-9 48:40 37; 6. Lech Poznan 34-13-8-13 47:40 34; 7. LKS Lodz 34-10-14-10 39:41 34; 8. Pogon Szczecin 34-10-13-11 33:34 33; 9. Hutnik Krakow 34-9-14-11 37:39 32; 10. Miliarder Pniewy 34-9-14-11 33:43 32; 11. Stal Mielec 34-8-15-11 44:50 31; 12. Olimpia Poznan 34-9-13-12 46:41 31; 13. Rakow Czestochowa 34-9-13-12 31:43 31; 14. Stomil Olsztyn 34-7-16-11 35:40 30; 15. Petrochemia Plock 34-8-14-12 35:42 30 [(R)]; 16. Stal Stalowa Wola 34-10-9-15 34:47 29 [(R)]; 17. Ruch Chorzow 34-7-15-12 39:46 29 [(R)]; 18. Warta Poznan 34-7-5-22 35:75 19 [(R)]. Champions Legia Warsaw; Petrochemia Plock, Stal Stalowa Wola, Ruch Chorzow and Warta Poznan relegated; top scorer Boguslaw Cygan 16 goals (Stal Mielec). Season end date not printed. Table checked in code (W+D+L = P, Pts = 2W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-poland-ekstraklasa-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-poland-ekstraklasa-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Widzew Lodz 34-27-7-0 84:22 88; 2. Legia Warsaw 34-27-4-3 95:22 85; 3. Hutnik Krakow 34-15-7-12 48:43 52; 4. LKS Lodz 34-13-10-11 44:38 49; 5. Amica Wronki 34-13-9-12 35:37 48; 6. Stomil Olsztyn 34-13-7-14 32:41 46; 7. Lech Poznan 34-11-12-11 45:40 45; 8. Rakow Czestochowa 34-12-8-14 33:36 44; 9. Sokol Pniewy/Tychy 34-11-11-12 36:40 44; 10. Zaglebie Lubin 34-11-11-12 34:35 44; 11. GKS Katowice 34-11-10-13 36:37 43; 12. Gornik Zabrze 34-10-13-11 45:52 43; 13. GKS Belchatow 34-12-6-16 40:54 42; 14. Slask Wroclaw 34-9-15-10 39:41 42; 15. Pogon Szczecin 34-11-9-14 33:41 42; 16. Olimpia/Lechia Gdansk 34-11-7-16 39:59 40; 17. Stal Mielec 34-8-4-22 33:67 28; 18. Siarka Tarnobrzeg 34-3-6-25 24:70 15. Champions Widzew Lodz; Pogon Szczecin, Olimpia/Lechia Gdansk, Stal Mielec and Siarka Tarnobrzeg relegated; top scorer Marek Koniarek 29 goals (Widzew Lodz). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-poland-ekstraklasa-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-poland-ekstraklasa-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Widzew Lodz 34-25-6-3 74:21 81; 2. Legia Warsaw 34-24-5-5 66:27 77; 3. Odra Wodzislaw 34-16-7-11 51:44 55; 4. GKS Katowice 34-14-11-9 47:40 53; 5. Amica Wronki 34-14-10-10 41:40 52; 6. LKS Lodz 34-13-10-11 55:45 49; 7. Zaglebie Lubin 34-13-10-11 44:38 49; 8. Polonia Warsaw 34-13-9-12 40:44 48; 9. Stomil Olsztyn 34-12-8-14 45:46 44; 10. Rakow Czestochowa 34-11-11-12 35:39 44; 11. Lech Poznan 34-11-11-12 40:40 44; 12. Wisla Krakow 34-11-9-14 33:42 42; 13. Gornik Zabrze 34-11-8-15 40:45 41; 14. Ruch Chorzow 34-9-13-12 41:41 40; 15. GKS Belchatow 34-11-7-16 36:43 40; 16. Hutnik Krakow 34-8-11-15 34:46 35; 17. Slask Wroclaw 34-6-6-22 24:56 24; 18. Sokol Tychy 34-5-6-23 18:67 21. Champions Widzew Lodz (4th title); GKS Belchatow, Hutnik Krakow, Slask Wroclaw and Sokol Tychy relegated; top scorer Miroslaw Trzeciak 18 goals (LKS Lodz). Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-poland-ekstraklasa-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-poland-ekstraklasa-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. LKS Lodz 34-19-9-6 52:23 66; 2. Polonia Warsaw 34-18-9-7 46:30 63; 3. Wisla Krakow 34-18-7-9 50:30 61; 4. Widzew Lodz 34-18-7-9 53:34 61; 5. Legia Warsaw 34-16-11-7 50:32 59; 6. Ruch Chorzow 34-15-10-9 48:39 55; 7. Amica Wronki 34-13-11-10 38:31 50; 8. Gornik Zabrze 34-12-12-10 48:42 48; 9. Odra Wodzislaw 34-14-6-14 51:50 48; 10. Lech Poznan 34-12-10-12 41:37 46; 11. Stomil Olsztyn 34-12-9-13 38:45 45; 12. GKS Katowice 34-10-13-11 37:33 43; 13. Zaglebie Lubin 34-12-7-15 39:40 43; 14. Pogon Szczecin 34-10-13-11 36:40 43; 15. Petrochemia Plock 34-10-8-16 28:54 38; 16. Groclin Grodzisk 34-8-5-21 30:55 29; 17. KSZO Ostrowiec Swietokrzyski 34-6-6-22 24:47 24; 18. Rakow Czestochowa 34-4-5-25 21:68 17. Champions LKS Lodz (2nd title); Petrochemia Plock, Groclin Grodzisk, KSZO Ostrowiec and Rakow Czestochowa relegated; top scorers Arkadiusz Bak (Polonia Warsaw), Sylwester Czereszewski (Legia Warsaw) and Mariusz Srutwa (Ruch Chorzow) 14 goals each. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-poland-ekstraklasa-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-poland-ekstraklasa-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Wisla Krakow 30-23-4-3 75:23 73 [(C)]; 2. Widzew Lodz 30-18-2-10 50:33 56; 3. Legia Warsaw 30-16-8-6 41:25 56; 4. Lech Poznan 30-17-3-10 55:36 54; 5. Polonia Warsaw 30-13-7-10 38:31 46; 6. Ruch Radzionkow 30-10-11-9 40:35 41; 7. Gornik Zabrze 30-9-12-9 34:31 39; 8. Zaglebie Lubin 30-9-11-10 42:44 38; 9. Stomil Olsztyn 30-10-7-13 29:38 37; 10. Ruch Chorzow 30-9-9-12 23:36 36; 11. LKS Lodz 30-8-10-12 33:45 34; 12. Amica Wronki 30-9-7-14 31:39 34; 13. Pogon Szczecin 30-9-6-15 33:54 33; 14. Odra Wodzislaw 30-8-8-14 33:41 32; 15. GKS Belchatow 30-7-7-16 26:48 28 [(R)]; 16. GKS Katowice 30-5-8-17 25:49 23 [(R)]. Champions Wisla Krakow; GKS Belchatow and GKS Katowice relegated; top scorer Tomasz Frankowski 21 goals (Wisla Krakow). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-poland-ekstraklasa-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-poland-ekstraklasa-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Polonia Warsaw 30-20-5-5 56:26 65 [(C)]; 2. Wisla Krakow 30-16-8-6 64:38 56; 3. Ruch Chorzow 30-15-10-5 53:32 55; 4. Legia Warsaw 30-14-10-6 53:34 52; 5. Zaglebie Lubin 30-12-9-9 42:37 45; 6. Amica Wronki 30-11-11-8 43:37 44; 7. Widzew Lodz 30-11-7-12 48:54 40; 8. Stomil Olsztyn 30-8-13-9 33:43 37; 9. Odra Wodzislaw 30-10-7-13 34:38 37; 10. Ruch Radzionkow 30-11-4-15 38:49 37; 11. Groclin Grodzisk 30-11-3-16 29:46 36; 12. Petrochemia Plock 30-9-7-14 35:48 34; 13. Pogon Szczecin 30-8-10-12 41:53 34; 14. Gornik Zabrze 30-8-8-14 42:41 32; 15. LKS Lodz 30-7-7-16 29:42 28 [(R)]; 16. Lech Poznan 30-6-7-17 34:57 25 [(R)]. Champions Polonia Warsaw; LKS Lodz and Lech Poznan relegated; top scorer Adam Kompala 19 goals (Gornik Zabrze). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: sum GF 674 != sum GA 675. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0630-poland-ekstraklasa-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-30",
+  "effective": "2001-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0630-poland-ekstraklasa-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Ekstraklasa"
+  ],
+  "notes": "R-246: Ekstraklasa  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Wisla Krakow 30-19-5-6 66:27 62 [(C)]; 2. Pogon Szczecin 30-16-5-9 43:33 53; 3. Legia Warsaw 30-14-8-8 45:29 50; 4. Polonia Warsaw 30-13-7-10 38:30 46; 5. Zaglebie Lubin 30-14-4-12 43:40 46; 6. Ruch Chorzow 30-13-5-12 50:48 44; 7. Amica Wronki 30-13-5-12 48:44 44; 8. GKS Katowice 30-9-15-6 28:22 42; 9. Odra Wodzislaw 30-10-9-11 39:46 39; 10. Groclin Grodzisk 30-9-10-11 35:38 37; 11. Slask Wroclaw 30-9-9-12 32:38 36; 12. Widzew Lodz 30-9-9-12 33:40 36; 13. Gornik Zabrze 30-9-7-14 29:35 34; 14. Stomil Olsztyn 30-10-4-16 22:41 34 [(O)]; 15. Orlen Plock 30-9-4-17 37:55 31 [(R)]; 16. Ruch Radzionkow 30-9-4-17 29:51 31 [(R)]. Champions Wisla Krakow; Orlen Plock and Ruch Radzionkow relegated, Stomil Olsztyn marked (O) as printed; top scorer Tomasz Frankowski 19 goals (Wisla Krakow; the infobox says 18). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-czech-republic-czech-first-league-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-czech-republic-czech-first-league-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-22-4-4 64:17 70; 2. Slavia Prague 30-19-7-4 52:20 64; 3. Boby Brno 30-15-9-6 52:27 54; 4. Slovan Liberec 30-16-3-11 49:46 51; 5. Viktoria Zizkov 30-15-4-11 61:38 49; 6. Drnovice 30-15-3-12 46:44 48; 7. Ceske Budejovice 30-12-10-8 29:28 46; 8. Sigma Olomouc 30-12-7-11 31:31 43; 9. Viktoria Plzen 30-12-4-14 32:37 40; 10. Jablonec 30-11-6-13 37:33 39; 11. Banik Ostrava 30-10-8-12 36:41 38; 12. Hradec Kralove 30-10-6-14 35:45 36; 13. Union Cheb 30-8-7-15 29:45 31; 14. Svit Zlin 30-8-6-16 21:40 30; 15. Bohemians Prague 30-6-5-19 35:62 23; 16. Svarc Benesov 30-3-3-24 23:78 12. Champions Sparta Prague; Bohemians Prague and Svarc Benesov relegated; top scorer Radek Drulak 15 goals (Drnovice). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-czech-republic-czech-first-league-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-czech-republic-czech-first-league-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Slavia Prague 30-23-1-6 68:28 70 [(C)]; 2. Sigma Olomouc 30-19-4-7 54:33 61; 3. Jablonec 30-16-5-9 45:26 53; 4. Sparta Prague 30-14-7-9 56:35 49; 5. Drnovice 30-14-6-10 53:40 48; 6. Kaucuk Opava 30-13-7-10 40:34 46; 7. Slovan Liberec 30-12-8-10 34:30 44; 8. Boby Brno 30-12-7-11 39:42 43; 9. Viktoria Plzen 30-11-6-13 33:34 39; 10. Viktoria Zizkov 30-9-10-11 38:43 37; 11. Ceske Budejovice 30-10-7-13 35:47 37; 12. Banik Ostrava 30-10-5-15 40:46 35; 13. Union Cheb 30-8-9-13 35:47 33 [(R)]; 14. Hradec Kralove 30-8-5-17 28:46 29; 15. Svit Zlin 30-6-9-15 17:38 27 [(R)]; 16. Uherske Hradiste 30-3-8-19 19:65 17 [(R)]. Champions Slavia Prague; Union Cheb, Svit Zlin and Uherske Hradiste relegated; top scorer Radek Drulak 22 goals (Drnovice). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-czech-republic-czech-first-league-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-czech-republic-czech-first-league-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-19-8-3 61:20 65; 2. Slavia Prague 30-18-7-5 59:24 61; 3. Jablonec 30-17-5-8 40:29 56; 4. Boby Brno 30-14-10-6 44:35 52; 5. Slovan Liberec 30-12-10-8 33:30 46; 6. Ceske Budejovice 30-11-11-8 38:40 44; 7. Drnovice 30-12-7-11 53:44 43; 8. Sigma Olomouc 30-10-10-10 36:30 40; 9. Kaucuk Opava 30-10-10-10 34:35 40; 10. Banik Ostrava 30-8-13-9 33:35 37; 11. Viktoria Plzen 30-7-11-12 33:37 32; 12. Viktoria Zizkov 30-6-11-13 17:33 29; 13. Teplice 30-6-10-14 21:37 28; 14. Hradec Kralove 30-5-13-12 22:39 28; 15. Karvina 30-6-7-17 25:50 25; 16. Bohemians Prague 30-4-7-19 22:53 19. Champions Sparta Prague; Karvina and Bohemians Prague relegated; top scorer Horst Siegl 19 goals (Sparta Prague). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-czech-republic-czech-first-league-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-czech-republic-czech-first-league-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-22-5-3 53:19 71 [(C)]; 2. Slavia Prague 30-17-8-5 42:22 59; 3. Sigma Olomouc 30-16-7-7 38:21 55; 4. Banik Ostrava 30-13-11-6 51:35 50; 5. Slovan Liberec 30-13-8-9 39:32 47; 6. Jablonec 30-12-10-8 47:33 46; 7. Teplice 30-10-10-10 36:30 40; 8. Viktoria Zizkov 30-11-6-13 26:34 39; 9. Drnovice 30-10-8-12 35:43 38; 10. Boby Brno 30-10-7-13 42:42 37; 11. Hradec Kralove 30-8-10-12 25:36 34; 12. Kaucuk Opava 30-8-10-12 33:37 34; 13. Dukla 30-9-6-15 37:50 33; 14. Viktoria Plzen 30-9-6-15 37:47 33; 15. Ceske Budejovice 30-8-7-15 26:43 31 [(R)]; 16. Lazne Bohdanec 30-2-5-23 18:61 11 [(R)]. Champions Sparta Prague; Ceske Budejovice and Lazne Bohdanec relegated; top scorer Horst Siegl 13 goals (Sparta Prague). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-czech-republic-czech-first-league-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-czech-republic-czech-first-league-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-17-9-4 62:23 60; 2. Teplice 30-16-7-7 55:30 55; 3. Slavia Prague 30-15-10-5 51:31 55; 4. Sigma Olomouc 30-12-11-7 42:34 47; 5. Banik Ostrava 30-10-15-5 39:26 45; 6. Blsany 30-12-6-12 48:44 42; 7. Boby Brno 30-11-8-11 37:33 41; 8. Hradec Kralove 30-11-6-13 33:40 39; 9. Slovan Liberec 30-9-11-10 33:34 38; 10. Viktoria Zizkov 30-11-5-14 31:47 38; 11. Drnovice 30-9-10-11 35:44 37; 12. Jablonec 30-9-8-13 37:46 35; 13. Dukla Pribram 30-8-9-13 28:41 33; 14. Opava 30-8-8-14 40:54 32; 15. Viktoria Plzen 30-8-8-14 26:43 32; 16. Karvina 30-6-5-19 28:55 23. Champions Sparta Prague; Viktoria Plzen and Karvina relegated; top scorer Horst Siegl 18 goals (Sparta Prague). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-czech-republic-czech-first-league-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-czech-republic-czech-first-league-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-24-4-2 81:23 76 [(C)]; 2. Slavia Prague 30-21-5-4 53:25 68; 3. Drnovice 30-14-6-10 36:32 48; 4. Brno 30-12-6-12 35:33 42; 5. Teplice 30-10-11-9 38:38 41; 6. Dukla Pribram 30-11-7-12 33:36 40; 7. Bohemians Prague 30-10-10-10 24:28 40; 8. Slovan Liberec 30-9-11-10 21:24 38; 9. Viktoria Zizkov 30-9-10-11 37:41 37; 10. Blsany 30-10-7-13 28:45 37; 11. Banik Ostrava 30-8-11-11 43:45 35; 12. Sigma Olomouc 30-7-13-10 31:38 34; 13. Ceske Budejovice 30-9-5-16 34:49 32; 14. Jablonec 30-7-11-12 24:36 32; 15. Opava 30-6-10-14 31:39 28 [(R)]; 16. Hradec Kralove 30-4-11-15 21:38 23 [(R)]. Champions Sparta Prague; Opava and Hradec Kralove relegated; top scorer Vratislav Lokvenc 22 goals (Sparta Prague). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0630-czech-republic-czech-first-league-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-30",
+  "effective": "2001-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0630-czech-republic-czech-first-league-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Sparta Prague 30-21-5-4 71:31 68; 2. Slavia Prague 30-14-10-6 46:32 52; 3. Sigma Olomouc 30-14-10-6 47:33 52; 4. Marila Pribram 30-14-9-7 40:26 51; 5. Viktoria Zizkov 30-12-10-8 45:40 46; 6. Slovan Liberec 30-12-9-9 39:31 45; 7. Drnovice 30-11-8-11 35:36 41; 8. Teplice 30-12-4-14 45:39 40; 9. Bohemians Prague 30-10-10-10 33:34 40; 10. Blsany 30-10-10-10 35:35 40; 11. Synot 30-9-10-11 37:35 37; 12. Jablonec 30-8-8-14 26:40 32; 13. Brno 30-7-9-14 24:35 30; 14. Banik Ostrava 30-7-9-14 28:45 30; 15. Ceske Budejovice 30-6-8-16 32:56 26; 16. Viktoria Plzen 30-4-9-17 30:65 21. Champions Sparta Prague (Slavia and Sigma level on 52 points, as printed); Ceske Budejovice and Viktoria Plzen relegated; top scorer Vitezslav Tuma 15 goals (Drnovice). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-czech-republic-czech-first-league-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-czech-republic-czech-first-league-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Czech_First_League"
+  ],
+  "notes": "R-246: Czech First League  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Slovan Liberec 30-19-7-4 55:26 64 [(C)]; 2. Sparta Prague 30-20-3-7 55:19 63; 3. Viktoria Zizkov 30-19-6-5 42:20 63; 4. Bohemians Prague 30-14-6-10 40:35 48; 5. Slavia Prague 30-12-11-7 45:34 47; 6. Banik Ostrava 30-12-8-10 43:36 44; 7. Teplice 30-12-5-13 37:41 41; 8. Brno 30-10-10-10 34:42 40; 9. Jablonec 30-10-10-10 35:33 40; 10. Sigma Olomouc 30-9-10-11 29:31 37; 11. Synot 30-10-6-14 31:38 36; 12. Hradec Kralove 30-9-8-13 28:42 35; 13. Marila Pribram 30-9-7-14 27:39 34; 14. Blsany 30-8-5-17 35:51 29; 15. Drnovice 30-7-5-18 31:45 26 [(R)]; 16. Opava 30-5-3-22 23:58 18 [(R)]. Champions Slovan Liberec (first title; Sparta Prague and Viktoria Zizkov level on 63 points behind them, as printed); Drnovice and Opava relegated; top scorer Jiri Stajner 15 goals (Slovan Liberec). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0604-croatia-first-football-league-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-04",
+  "effective": "1995-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0604-croatia-first-football-league-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Hajduk Split 30-19-8-3 68:26 65; 2. Croatia Zagreb 30-19-7-4 53:26 64; 3. Osijek 30-16-11-3 65:30 59; 4. NK Zagreb 30-14-11-5 41:26 53; 5. Marsonia 30-13-8-9 42:32 47; 6. Varteks 30-11-10-9 35:27 43; 7. Inker Zapresic 30-11-6-13 41:41 39; 8. Segesta 30-10-8-12 32:31 38; 9. Sibenik 30-9-10-11 44:46 37; 10. Cibalia 30-9-10-11 26:33 37; 11. Rijeka 30-8-10-12 22:32 34; 12. Istra Pula 30-8-8-14 30:46 32; 13. Zadar 30-7-10-13 33:47 31; 14. Primorac 30-7-10-13 27:49 31; 15. Neretva 30-4-11-15 20:44 23; 16. Belisce 30-4-4-22 26:69 16. Champions Hajduk Split; Zadar, Primorac, Neretva and Belisce relegated; top scorer Robert Spehar 23 goals (NK Zagreb/Osijek). 16 clubs, 30 games; three points for a win as printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0526-croatia-first-football-league-championship-group-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-26",
+  "effective": "1996-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0526-croatia-first-football-league-championship-group-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League championship group 1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Croatia Zagreb 10-7-0-3 28:14 26 [(C)]; 2. Hajduk Split 10-7-1-2 25:14 26; 3. Varteks 10-7-1-2 15:7 24; 4. Osijek 10-4-0-6 13:13 15; 5. Hrvatski Dragovoljac 10-1-3-6 8:23 7; 6. NK Zagreb 10-1-1-8 7:25 5. Only the championship group (final stage, 6 clubs, 10 games) was read; the earlier stage and its table are not staged and the printed points include the carried bonus (the page gives half of the points of the first stage). Champions Croatia Zagreb; no relegation took place; top scorer Igor Cvitanovic 19 goals (Croatia Zagreb). Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0601-croatia-first-football-league-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-01",
+  "effective": "1997-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0601-croatia-first-football-league-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Croatia Zagreb 30-26-3-1 90:23 81 [(C)]; 2. Hajduk Split 30-18-6-6 53:22 60; 3. Hrvatski Dragovoljac 30-13-10-7 51:37 49; 4. Rijeka 30-13-7-10 44:32 46; 5. NK Zagreb 30-13-6-11 43:39 45; 6. Varteks 30-12-6-12 34:35 42; 7. Sibenik 30-11-8-11 35:30 41; 8. Osijek 30-12-5-13 40:38 41; 9. Mladost 127 30-10-10-10 37:36 40; 10. Zadarkomerc 30-11-7-12 39:45 40; 11. Segesta 30-9-12-9 35:34 39 [(R)]; 12. Marsonia 30-11-5-14 38:50 38 [(R)]; 13. Cibalia 30-11-0-19 35:56 33 [(R)]; 14. Orijent 30-5-11-14 28:53 26 [(R)]; 15. Istra Pula 30-6-7-17 25:54 25 [(R)]; 16. Inker Zapresic 30-6-3-21 22:65 21 [(R)]. Champions Croatia Zagreb; Segesta, Marsonia, Cibalia, Orijent, Istra Pula and Inker Zapresic relegated; top scorer Igor Cvitanovic 20 goals (Croatia Zagreb). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0510-croatia-first-football-league-championship-group-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-10",
+  "effective": "1998-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0510-croatia-first-football-league-championship-group-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League championship group 1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Croatia Zagreb 10-7-3-0 28:10 49 [(C)]; 2. Hajduk Split 10-4-2-4 17:16 36; 3. Osijek 10-5-1-4 13:12 32; 4. Hrvatski Dragovoljac 10-4-2-4 7:12 32; 5. NK Zagreb 10-2-3-5 16:16 30; 6. Zadarkomerc 10-2-1-7 11:26 21. Only the final championship group (6 clubs, 10 games) was read; the printed points include a carried bonus from the earlier stage, which is not staged. Champions Croatia Zagreb; Samobor relegated; top scorer Mate Baturina 19 goals (NK Zagreb). Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0526-croatia-first-football-league-championship-group-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-26",
+  "effective": "1999-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0526-croatia-first-football-league-championship-group-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League championship group 1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Croatia Zagreb 10-5-3-2 11:6 45 [(C)]; 2. Rijeka 10-5-3-2 18:15 44; 3. Hajduk Split 10-5-3-2 24:15 39; 4. Osijek 10-3-3-4 14:16 30; 5. Hrvatski Dragovoljac 10-3-1-6 15:21 23; 6. Varteks 10-2-1-7 10:19 22. Only the final championship group (6 clubs, 10 games) was read; the printed points include half of the points of the first stage as a bonus (page: 50 percent of points taken to the next phase), and that stage is not staged. Champions Croatia Zagreb; Zadarkomerc and Mladost 127 relegated; top scorer Josko Popovic 21 goals (Sibenik). Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0513-croatia-first-football-league-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-13",
+  "effective": "2000-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0513-croatia-first-football-league-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dinamo Zagreb 33-23-6-4 83:25 75 [(C)]; 2. Hajduk Split 33-17-10-6 58:30 61; 3. Osijek 33-15-8-10 55:49 53; 4. Rijeka 33-14-7-12 54:39 49; 5. Slaven Belupo 33-12-13-8 34:34 49; 6. Cibalia 33-11-12-10 42:39 45; 7. Varteks 33-10-10-13 32:44 40; 8. NK Zagreb 33-9-12-12 42:49 39; 9. Sibenik 33-8-10-15 33:50 34; 10. Hrvatski Dragovoljac 33-8-9-16 36:58 33; 11. Istra Pula 33-8-6-19 33:61 30 [(R)]; 12. Vukovar 91 33-7-9-17 32:56 30 [(R)]. Champions Dinamo Zagreb; Istra Pula and Vukovar 91 relegated; top scorer Tomo Sokota 21 goals (Dinamo Zagreb). 12 clubs, 33 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0527-croatia-first-football-league-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-27",
+  "effective": "2001-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0527-croatia-first-football-league-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Hajduk Split 32-20-6-6 66:23 66; 2. Dinamo Zagreb 32-19-8-5 70:36 65; 3. Osijek 32-17-6-9 61:47 57; 4. Varteks 32-12-9-11 56:56 45; 5. Slaven Belupo 32-11-11-10 39:37 44; 6. NK Zagreb 32-11-5-16 51:58 38; 7. Sibenik 32-12-7-13 40:40 43; 8. Cakovec 32-10-9-13 28:37 39; 9. Cibalia 32-5-18-9 31:45 33; 10. Rijeka 32-9-6-17 30:44 33; 11. Hrvatski Dragovoljac 32-8-9-15 35:57 33; 12. Marsonia 32-7-8-17 41:68 29. Champions Hajduk Split; no relegation; top scorer Tomislav Sokota 20 goals (Dinamo Zagreb). 12 clubs, 32 games. Order of Varteks to NK Zagreb as printed by the summary; the check below reports where points are out of order. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: points not in order. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0504-croatia-first-football-league-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-04",
+  "effective": "2002-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0504-croatia-first-football-league-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Croatian_First_Football_League"
+  ],
+  "notes": "R-246: First Football League  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. NK Zagreb 30-20-7-3 71:24 67; 2. Hajduk Split 30-20-5-5 61:28 65; 3. Dinamo Zagreb 30-18-5-7 58:30 59; 4. Varteks 30-17-6-7 58:40 57; 5. Rijeka 30-15-6-9 46:37 51; 6. Slaven Belupo 30-11-9-10 34:36 42; 7. Pomorac 30-12-4-14 36:41 40; 8. Osijek 30-11-4-15 45:48 37; 9. Zadar 30-9-9-12 43:47 36; 10. Cibalia 30-9-9-12 34:37 36; 11. Sibenik 30-10-6-14 33:36 36; 12. Kamen Ingrad 30-9-8-13 28:46 35; 13. Hrvatski Dragovoljac 30-9-7-14 34:45 34; 14. Cakovec 30-9-5-16 31:44 32; 15. Marsonia 30-8-6-16 37:46 30; 16. TSK Topolovac 30-4-2-24 31:95 14. Champions NK Zagreb; Cakovec, Hrvatski Dragovoljac, Marsonia and TSK Topolovac relegated; top scorer Ivica Olic 21 goals (NK Zagreb). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-romania-divizia-a-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-romania-divizia-a-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Steaua Bucuresti 34-23-8-3 72:25 77 [(C)]; 2. FC U Craiova 34-21-5-8 83:40 68; 3. Dinamo Bucuresti 34-20-5-9 61:35 65; 4. Rapid Bucuresti 34-16-6-12 55:42 54; 5. Ceahlaul Piatra Neamt 34-16-5-13 56:54 53; 6. National Bucuresti 34-16-4-14 66:60 52; 7. Gloria Bistrita 34-16-4-14 66:59 52; 8. Arges Pitesti 34-16-4-14 47:54 52; 9. Inter Sibiu 34-16-3-15 53:52 51; 10. Petrolul Ploiesti 34-14-7-13 44:41 49; 11. Farul Constanta 34-13-6-15 42:49 45; 12. Universitatea Cluj 34-13-4-17 39:42 43; 13. Otelul Galati 34-11-9-14 47:51 42; 14. FC Brasov 34-10-9-15 40:54 39; 15. Electroputere Craiova 34-11-5-18 42:53 38 [(R)]; 16. Sportul Studentesc Bucuresti 34-8-10-16 26:44 34; 17. Maramures Baia Mare 34-6-9-19 34:69 27 [(R)]; 18. UTA Arad 34-4-9-21 28:77 21 [(R)]. Champions Steaua Bucuresti; Baia Mare and UTA Arad relegated (Electroputere Craiova also marked (R) as printed); top scorer Gheorghe Craioveanu 27 goals (Universitatea Craiova). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-romania-divizia-a-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-romania-divizia-a-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Steaua Bucuresti 34-21-8-5 79:30 71 [(C)]; 2. National Bucuresti 34-18-6-10 60:44 60; 3. Rapid Bucuresti 34-18-5-11 59:33 59; 4. Universitatea Craiova 34-17-6-11 45:30 57; 5. Dinamo Bucuresti 34-15-7-12 40:37 52; 6. Petrolul Ploiesti 34-16-3-15 44:38 51; 7. Politehnica Timisoara 34-14-7-13 58:47 49; 8. Farul Constanta 34-15-4-15 56:49 49; 9. Universitatea Cluj 34-14-6-14 41:40 48; 10. Brasov 34-13-7-14 38:60 46; 11. Bacau 34-15-0-19 40:58 45; 12. Gloria Bistrita 34-14-3-17 41:38 45; 13. Otelul Galati 34-14-3-17 42:46 45; 14. Sportul Studentesc Bucuresti 34-12-7-15 33:35 43; 15. Ceahlaul Piatra Neamt 34-13-4-17 34:46 43; 16. Arges Pitesti 34-12-6-16 39:52 42; 17. Inter Sibiu 34-10-7-17 29:48 37 [(R)]; 18. Politehnica Iasi 34-9-3-22 27:74 30 [(R)]. Champions Steaua Bucuresti; Inter Sibiu and Politehnica Iasi relegated; top scorer Ion Vladoiu 25 goals (Steaua Bucuresti). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-romania-divizia-a-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-romania-divizia-a-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Steaua Bucuresti 34-23-4-7 87:40 73; 2. National Bucuresti 34-21-5-8 69:36 68; 3. Dinamo Bucuresti 34-18-5-11 56:34 59; 4. Otelul Galati 34-17-7-10 54:39 58; 5. Bacau 34-16-5-13 43:41 53; 6. Ceahlaul Piatra Neamt 34-15-7-12 51:50 52; 7. Arges Pitesti 34-14-8-12 46:37 50; 8. Rapid Bucuresti 34-13-9-12 45:41 48; 9. Petrolul Ploiesti 34-13-7-14 48:43 46; 10. Farul Constanta 34-14-4-16 46:52 46; 11. Universitatea Craiova 34-12-7-15 48:52 43; 12. Sportul Studentesc Bucuresti 34-12-6-16 36:52 42; 13. Gloria Bistrita 34-11-8-15 38:45 41; 14. Jiul Petrosani 34-12-5-17 33:61 41; 15. Universitatea Cluj 34-11-6-17 52:67 39; 16. Chindia Targoviste 34-11-5-18 32:55 38; 17. Politehnica Timisoara 34-10-5-19 45:65 35; 18. Brasov 34-9-5-20 42:61 32. Champions Steaua Bucuresti; Politehnica Timisoara and Brasov relegated; top scorer Sabin Ilie 31 goals (Steaua Bucuresti). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-romania-divizia-a-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-romania-divizia-a-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Steaua Bucuresti 34-25-5-4 83:36 80 [(C)]; 2. Rapid Bucuresti 34-24-6-4 70:24 78; 3. Arges Pitesti 34-20-5-9 56:38 65; 4. Otelul Galati 34-20-4-10 54:28 64; 5. National Bucuresti 34-18-6-10 57:40 60; 6. Dinamo Bucuresti 34-17-3-14 66:50 54; 7. Resita 34-15-6-13 55:49 51; 8. Universitatea Craiova 34-15-4-15 65:46 49; 9. Ceahlaul Piatra Neamt 34-14-7-13 46:49 49; 10. Bacau 34-12-9-13 41:42 45; 11. Gloria Bistrita 34-13-5-16 56:63 44; 12. Farul Constanta 34-13-4-17 36:52 43; 13. Universitatea Cluj 34-11-7-16 42:40 40; 14. Petrolul Ploiesti 34-11-7-16 41:45 40; 15. Foresta Suceava 34-10-9-15 32:41 39; 16. Chindia Targoviste 34-10-8-16 40:67 38 [(R)]; 17. Sportul Studentesc Bucuresti 34-5-4-25 32:65 19 [(R)]; 18. Jiul Petrosani 34-3-1-30 19:116 10 [(R)]. Champions Steaua Bucuresti; Chindia Targoviste, Sportul Studentesc and Jiul Petrosani relegated; top scorers Vasile Oana (Gloria Bistrita) and Constantin Barbu (Arges Pitesti) 21 goals each. 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0630-romania-divizia-a-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-30",
+  "effective": "1999-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0630-romania-divizia-a-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Rapid Bucuresti 34-28-5-1 79:18 89 [(C)]; 2. Dinamo Bucuresti 34-26-4-4 95:27 82; 3. Steaua Bucuresti 34-19-9-6 62:33 66; 4. Arges Pitesti 34-20-4-10 57:37 64; 5. Bacau 34-18-8-8 46:35 62; 6. Otelul Galati 34-17-4-13 47:33 55; 7. National Bucuresti 34-18-1-15 61:51 55; 8. Petrolul Ploiesti 34-16-5-13 50:46 53; 9. Ceahlaul Piatra Neamt 34-15-4-15 54:53 49; 10. Astra Ploiesti 34-13-7-14 40:38 46; 11. Gloria Bistrita 34-12-7-15 55:60 43; 12. Farul Constanta 34-12-4-18 37:54 40; 13. Universitatea Craiova 34-11-6-17 43:50 39; 14. FC Onesti 34-12-3-19 56:67 39; 15. Resita 34-8-11-15 34:59 35; 16. Foresta Suceava 34-6-6-22 31:61 24 [(R)]; 17. Universitatea Cluj 34-4-4-26 19:92 16 [(R)]; 18. Olimpia Satu Mare 34-3-4-27 22:74 13 [(R)]. Champions Rapid Bucuresti; Foresta Suceava, Universitatea Cluj and Olimpia Satu Mare relegated; top scorer Ionel Ganea 28 goals (Gloria Bistrita / Rapid Bucuresti as printed). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0630-romania-divizia-a-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-30",
+  "effective": "2000-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0630-romania-divizia-a-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dinamo Bucuresti 34-27-3-4 93:40 84 [(C)]; 2. Rapid Bucuresti 34-22-6-6 65:38 72; 3. Steaua Bucuresti 34-18-3-13 62:56 57; 4. Ceahlaul Piatra Neamt 34-17-6-11 56:48 57; 5. Arges Pitesti 34-16-6-12 45:35 54; 6. Gloria Bistrita 34-17-2-15 54:49 53; 7. Bacau 34-15-6-13 40:39 51; 8. Otelul Galati 34-15-4-15 59:55 49; 9. National Bucuresti 34-15-4-15 61:44 49; 10. Astra Ploiesti 34-13-8-13 43:41 47; 11. Petrolul Ploiesti 34-14-5-15 48:55 47; 12. Rocar Bucuresti 34-15-2-17 52:52 47; 13. Universitatea Craiova 34-13-7-14 45:41 46; 14. Brasov 34-14-4-16 53:43 46; 15. Farul Constanta 34-12-8-14 38:45 44 [(R)]; 16. FC Onesti 34-9-3-22 37:92 30 [(R)]; 17. CSM Resita 34-5-8-21 35:73 23 [(R)]; 18. Extensiv Craiova 34-4-5-25 26:66 17 [(R)]. Champions Dinamo Bucuresti; Farul Constanta, Onesti, Resita and Extensiv Craiova relegated; top scorer Marian Savu 20 goals (National Bucuresti). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0531-romania-divizia-a-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-31",
+  "effective": "2001-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0531-romania-divizia-a-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Steaua Bucuresti 30-17-9-4 56:32 60 [(C)]; 2. Dinamo Bucuresti 30-15-6-9 56:44 51; 3. Brasov 30-15-5-10 33:25 50; 4. Rapid Bucuresti 30-13-10-7 38:25 49; 5. Arges Pitesti 30-12-10-8 42:42 46; 6. Gloria Bistrita 30-13-4-13 44:42 43; 7. National Bucuresti 30-13-4-13 40:40 43; 8. Universitatea Craiova 30-11-8-11 34:38 41; 9. Petrolul Ploiesti 30-12-4-14 34:36 40; 10. Astra Ploiesti 30-11-7-12 41:36 40; 11. Ceahlaul Piatra Neamt 30-9-11-10 36:41 38; 12. Otelul Galati 30-10-8-12 33:39 38; 13. Foresta Falticeni 30-8-12-10 39:43 36 [(R)]; 14. Bacau 30-9-7-14 38:45 34; 15. Rocar Bucuresti 30-10-4-16 41:56 34 [(R)]; 16. Gaz Metan Medias 30-3-9-18 21:42 18 [(R)]. Champions Steaua Bucuresti; the page marks (R) on Foresta Falticeni (relegation play-offs), Rocar Bucuresti and Gaz Metan Medias; top scorer Marius Niculae 20 goals (Dinamo Bucuresti). Season ended May 2001. 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0531-romania-divizia-a-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-31",
+  "effective": "2002-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0531-romania-divizia-a-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Divizia_A"
+  ],
+  "notes": "R-246: Divizia A  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dinamo Bucuresti 30-17-9-4 63:33 60; 2. National Bucuresti 30-16-10-4 44:20 58; 3. Rapid Bucuresti 30-15-6-9 50:31 50; 4. Steaua Bucuresti 30-15-5-10 47:31 50; 5. Otelul Galati 30-14-7-9 34:24 49; 6. Bacau 30-14-4-12 43:40 46; 7. Universitatea Craiova 30-12-8-10 40:35 44; 8. Ceahlaul Piatra Neamt 30-13-4-13 35:37 43; 9. Gloria Bistrita 30-13-2-15 29:41 41; 10. Arges Pitesti 30-11-7-12 36:39 40; 11. Brasov 30-10-9-11 33:34 39; 12. Astra Ploiesti 30-9-10-11 29:28 37; 13. Sportul Studentesc Bucuresti 30-9-7-14 40:53 34; 14. Farul Constanta 30-8-8-14 32:44 32; 15. Petrolul Ploiesti 30-5-10-15 30:48 25; 16. UM Timisoara 30-3-6-21 24:71 15. Champions Dinamo Bucuresti; Petrolul Ploiesti and UM Timisoara relegated; top scorer Catalin Cursaru 17 goals (Bacau). Season ended May 2002. 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Rapid Bucuresti Pts 50 vs 3W+D=51. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-serbia-first-league-of-fr-yugoslavia-final-stage-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-serbia-first-league-of-fr-yugoslavia-final-stage-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia final stage 1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Red Star 18-14-3-1 63:17 42; 2. Partizan 18-13-2-3 43:17 38; 3. Vojvodina 18-10-4-4 37:26 37; 4. Becej 18-7-4-7 17:27 26; 5. Zemun 18-6-5-7 24:25 24; 6. OFK Beograd 18-7-3-8 21:28 24; 7. Rad 18-4-6-8 22:38 22; 8. Borac Cacak 18-3-6-9 15:28 19; 9. Hajduk Kula 18-4-2-12 15:32 15; 10. Radnicki Beograd 18-3-3-12 20:39 15. Only a 10-club, 18-game table was read (the page's final stage: its points are not three per win and carry a bonus from an earlier stage that is not staged). Champions Red Star; the page names Spartak Subotica, Sutjeska Niksic and Rudar Pljevlja as relegated; top scorer Savo Milosevic 30 goals (Partizan). Season end date not printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0630-serbia-first-league-of-fr-yugoslavia-final-stage-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-30",
+  "effective": "1996-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0630-serbia-first-league-of-fr-yugoslavia-final-stage-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia final stage 1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Partizan 18-13-3-2 51:17 60; 2. Red Star 18-9-5-4 27:16 48; 3. Vojvodina 18-8-6-4 33:19 43; 4. Becej 18-9-6-3 18:19 41; 5. Mladost Lucani 18-8-2-8 24:27 32; 6. Cukaricki 18-4-6-8 23:23 29; 7. Rad 18-5-5-8 21:23 28; 8. Proleter Zrenjanin 18-6-3-9 24:28 27; 9. Radnicki Nis 18-4-5-9 19:37 26; 10. Sloboda Uzice 18-2-3-13 10:41 14. Only a 10-club, 18-game table was read (the page's final stage: the points carry a bonus from an earlier stage that is not staged). Champions Partizan; Napredak Krusevac and Radnicki Beograd relegated; top scorer Vojislav Budimirovic 23 goals (Cukaricki). Season end date not printed. Table checked in code (W+D+L = P, Pts include a halved-points bonus carried from the earlier stage so no points rule is checked, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0630-serbia-first-league-of-fr-yugoslavia-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-30",
+  "effective": "1997-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0630-serbia-first-league-of-fr-yugoslavia-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Partizan 33-26-6-1 88:17 84; 2. Red Star 33-25-3-5 79:30 78; 3. Vojvodina 33-15-8-10 49:35 53; 4. Hajduk Kula 33-12-8-13 34:37 44; 5. Proleter Zrenjanin 33-12-6-15 48:46 42; 6. Cukaricki 33-11-8-14 35:46 41; 7. Zemun 33-10-11-12 40:37 41; 8. Mladost Lucani 33-12-5-16 45:59 41; 9. Rad 33-10-10-13 33:38 40; 10. Buducnost Podgorica 33-11-6-16 26:44 39; 11. Becej 33-11-5-17 34:48 38; 12. Borac Cacak 33-4-2-27 22:93 14. Champions Partizan; OFK Kikinda, Sloboda Uzice and Mladost Backi Jarak relegated; top scorer Zoran Jovicic 21 goals (Red Star). 12 clubs, 33 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: sum GF 533 != sum GA 530. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0630-serbia-first-league-of-fr-yugoslavia-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-30",
+  "effective": "1998-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0630-serbia-first-league-of-fr-yugoslavia-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Obilic 33-27-5-1 72:19 86 [(C)]; 2. Red Star 33-27-3-3 86:22 84; 3. Partizan 33-22-4-7 73:38 70; 4. Vojvodina 33-14-7-12 57:63 49; 5. Rad 33-12-6-15 35:39 42; 6. Zemun 33-10-9-14 38:50 39; 7. Hajduk Kula 33-10-5-18 32:51 35; 8. Buducnost Podgorica 33-8-9-16 27:53 33; 9. Proleter Zrenjanin 33-10-2-21 40:64 32; 10. Zeleznik 33-9-5-19 43:62 32; 11. Cukaricki 33-9-4-20 32:45 31 [(R)]; 12. Mladost Lucani 33-9-3-21 25:54 30 [(R)]. Champions Obilic (Belgrade); Mladost Lucani relegated and Cukaricki lost the relegation play-off; top scorer Sasa Markovic 27 goals (Red Star). 12 clubs, 33 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0612-serbia-first-league-of-fr-yugoslavia-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-12",
+  "effective": "1999-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0612-serbia-first-league-of-fr-yugoslavia-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Partizan 24-21-3-0 59:11 66 [(C)]; 2. Obilic 24-20-4-0 61:9 64; 3. Red Star Belgrade 24-15-6-3 54:18 51; 4. Vojvodina 24-13-3-8 45:22 42; 5. Rad 24-11-7-6 26:26 40; 6. Proleter Zrenjanin 24-10-5-9 29:29 35; 7. Hajduk Kula 24-9-5-10 27:28 32; 8. OFK Beograd 24-8-7-9 35:39 31; 9. Sartid 24-7-9-8 24:27 30; 10. Radnicki Kragujevac 24-9-3-12 33:43 30; 11. Milicionar 24-8-5-11 39:39 29; 12. Zemun 24-9-1-14 30:47 28; 13. Zeleznik 24-7-5-12 29:43 26; 14. Buducnost Podgorica 24-7-5-12 28:42 26; 15. Mogren 24-4-8-12 18:42 20; 16. Radnicki Nis 24-4-7-13 21:44 19; 17. Pristina 24-5-3-16 25:49 18; 18. Spartak Subotica 24-6-0-18 33:58 18. Champions Partizan (declared 12 June 1999; the season was shortened to 24 games for 18 clubs); no relegation; top scorer Dejan Osmanovic 16 goals (Hajduk Kula). Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0520-serbia-first-league-of-fr-yugoslavia-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-20",
+  "effective": "2000-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0520-serbia-first-league-of-fr-yugoslavia-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Red Star Belgrade 40-33-6-1 85:19 105 [(C)]; 2. Partizan 40-32-5-3 111:30 101; 3. Obilic 40-28-5-7 71:32 89; 4. Rad 40-17-9-14 56:46 60; 5. Sutjeska 40-17-9-14 50:50 60; 6. Cukaricki 40-15-11-14 42:43 56; 7. OFK Beograd 40-15-10-15 58:62 55; 8. Zeleznik 40-15-9-16 55:47 54; 9. Zemun 40-15-9-16 47:57 54; 10. Vojvodina 40-15-8-17 54:50 53; 11. Radnicki Nis 40-16-4-20 50:49 52; 12. Buducnost Podgorica 40-15-7-18 45:45 52; 13. Radnicki Kragujevac 40-13-13-14 35:41 52; 14. Hajduk Kula 40-15-7-18 39:46 52; 15. Milicionar 40-14-9-17 52:52 51; 16. Sartid 40-14-8-18 42:47 50; 17. Proleter Zrenjanin 40-12-10-18 36:49 46 [(R)]; 18. Hajduk Beograd 40-14-3-23 56:75 45 [(R)]; 19. Mogren 40-13-5-22 40:70 44 [(R)]; 20. Spartak Subotica 40-8-5-27 34:84 29 [(R)]; 21. Borac Cacak 40-6-4-30 36:100 22 [(R)]. Champions Red Star Belgrade (ended 20 May 2000); Proleter Zrenjanin, Hajduk Beograd, Mogren, Spartak Subotica and Borac Cacak relegated (Pristina withdrew); top scorer Mateja Kezman 27 goals (Partizan). 21 clubs, 40 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0620-serbia-first-league-of-fr-yugoslavia-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-20",
+  "effective": "2001-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0620-serbia-first-league-of-fr-yugoslavia-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Red Star Belgrade 34-28-4-2 93:20 88 [(C)]; 2. Partizan 34-28-2-4 94:36 86; 3. Obilic 34-19-6-9 53:37 63; 4. Sartid 34-17-3-14 49:47 54; 5. OFK Beograd 34-15-5-14 52:45 50; 6. Vojvodina 34-13-8-13 51:36 47; 7. Sutjeska 34-14-4-16 52:64 46; 8. Zeleznik 34-12-8-14 49:56 44; 9. Radnicki Kragujevac 34-13-5-16 38:52 44; 10. Cukaricki 34-13-4-17 42:50 43; 11. Zemun 34-11-9-14 38:46 42; 12. Hajduk Kula 34-12-6-16 45:51 42; 13. Zeta 34-11-9-14 38:50 42; 14. Rad 34-12-5-17 49:58 41; 15. Buducnost Podgorica 34-11-5-18 29:48 38 [(R)]; 16. Napredak Krusevac 34-8-10-16 38:63 34 [(R)]; 17. Radnicki Nis 34-9-5-20 30:60 32 [(R)]; 18. Milicionar 34-8-6-20 29:50 30 [(R)]. Champions Red Star Belgrade; Buducnost Podgorica, Napredak Krusevac, Radnicki Nis and Milicionar relegated; top scorer Petar Divic 27 goals (OFK Beograd). 18 clubs, 34 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2002-0630-serbia-first-league-of-fr-yugoslavia-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-06-30",
+  "effective": "2002-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0630-serbia-first-league-of-fr-yugoslavia-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_First_League_of_FR_Yugoslavia"
+  ],
+  "notes": "R-246: First League of FR Yugoslavia  2001-02 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Partizan 34-25-6-3 85:33 81 [(C)]; 2. Red Star Belgrade 34-18-12-4 54:28 66; 3. Sartid 34-17-7-10 46:36 58; 4. Obilic 34-16-8-10 52:41 56; 5. Zeta 34-15-7-12 48:50 52; 6. Zeleznik 34-14-7-13 41:42 49; 7. Rudar Pljevlja 34-13-8-13 35:33 47; 8. Vojvodina 34-10-16-8 34:26 46; 9. OFK Beograd 34-12-10-12 44:37 46; 10. Rad 34-13-7-14 45:41 46; 11. Sutjeska 34-14-4-16 32:45 46; 12. Zemun 34-12-9-13 49:43 45; 13. Hajduk Kula 34-12-9-13 38:42 45; 14. Cukaricki 34-12-7-15 40:40 43; 15. Mladost Lucani 34-12-6-16 42:42 42 [(R)]; 16. Zvezdara 34-7-8-19 35:64 29 [(R)]; 17. Mladost Apatin 34-4-12-18 26:64 24 [(R)]; 18. Radnicki Kragujevac 34-6-5-23 25:64 23 [(R)]. Champions Partizan; Mladost Lucani, Zvezdara, Mladost Apatin and Radnicki Kragujevac relegated; top scorer Zoran Durasković 27 goals (Mladost Lucani). 18 clubs, 34 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0630-hungary-nemzeti-bajnoksag-i-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-30",
+  "effective": "1995-06-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0630-hungary-nemzeti-bajnoksag-i-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Ferencvaros 30-17-8-5 62:41 59; 2. Ujpest 30-15-7-8 57:34 52; 3. Debrecen 30-14-7-9 45:37 49; 4. Kispest Honved 30-14-6-10 60:42 48; 5. Bekescsaba 30-11-15-4 47:32 48; 6. BVSC 30-14-4-12 51:46 46; 7. Pecsi 30-12-6-12 38:43 42; 8. Zalaegerszeg 30-12-6-12 49:56 42; 9. Stadler 30-9-10-11 30:34 37; 10. Vasas 30-10-7-13 38:45 37; 11. Gyor 30-11-5-14 42:40 35; 12. Csepel 30-8-11-11 23:26 35; 13. Vac 30-8-11-11 37:44 35; 14. Parmalat 30-9-7-14 44:50 34; 15. Nagykanizsai Olajbanyasz SE 30-7-6-17 24:57 27; 16. EMDSZ Sopron 30-6-10-14 36:56 28. Champions Ferencvaros; Nagykanizsai Olajbanyasz SE and EMDSZ Sopron relegated; top scorer Sandor Preisinger 21 goals (Zalaegerszegi TE). 16 clubs, 30 games. Season end date not printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Gyor Pts 35 vs 3W+D=38; points not in order. Date is a placeholder at the season end (year certainty). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0624-hungary-nemzeti-bajnoksag-i-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-24",
+  "effective": "1996-06-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0624-hungary-nemzeti-bajnoksag-i-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Ferencvaros 30-21-3-6 56:25 66; 2. BVSC 30-18-7-5 50:29 61; 3. Ujpest 30-12-12-6 43:31 48; 4. Debrecen 30-14-6-10 49:40 48; 5. MTK Hungaria 30-13-7-10 58:43 46; 6. Kispest Honved 30-12-10-8 49:35 46; 7. Vasas 30-12-10-8 44:40 46; 8. Csepel 30-11-9-10 46:45 42; 9. Stadler 30-8-12-10 35:41 36; 10. Zalaegerszeg 30-8-10-12 42:48 34; 11. Vac 30-7-12-11 39:46 33; 12. Haladas 30-8-8-14 30:48 32; 13. Fehervar 30-8-7-15 38:54 31; 14. Bekescsaba 30-6-11-13 33:46 29; 15. Gyor 30-6-9-15 34:54 27; 16. Pecs 30-7-5-18 32:53 23. Champions Ferencvaros; no relegation printed; top scorer Ihor Nichenko 18 goals (Stadler / Ferencvaros as printed). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Pecs Pts 23 vs 3W+D=26. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0528-hungary-nemzeti-bajnoksag-i-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-28",
+  "effective": "1997-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0528-hungary-nemzeti-bajnoksag-i-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. MTK Hungaria 34-26-7-1 87:25 85 [(C)]; 2. Ujpest 34-23-7-4 75:35 76; 3. Ferencvaros 34-22-8-4 69:37 74; 4. Vasas 34-19-7-8 50:33 64; 5. Debrecen 34-14-10-10 55:38 52; 6. BVSC 34-14-7-13 43:36 49; 7. Kispest Honved 34-12-9-13 42:44 45; 8. Videoton 34-10-12-12 45:44 42; 9. Gyor 34-10-12-12 44:51 42; 10. Haladas 34-10-10-14 39:42 40; 11. Vac 34-10-10-14 40:48 40; 12. Siofok 34-10-10-14 36:53 40; 13. Zalaegerszeg 34-11-7-16 34:51 40; 14. Bekescsaba 34-10-6-18 37:62 36; 15. III. Kerulet 34-8-11-15 45:55 35 [(R)]; 16. Stadler 34-7-7-20 27:50 28 [(O)]; 17. Pecs 34-6-8-20 31:68 26 [(R)]; 18. Csepel 34-5-10-19 43:70 25 [(R)]. Champions MTK Hungaria; the page's infobox names Tiszakecske, Bekescsaba and Stadler as relegated while the table marks (R) on III. Kerulet and Pecs and (O) on Stadler, as printed; top scorer Bela Illes 23 goals (MTK Hungaria). 18 clubs, 34 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0606-hungary-nemzeti-bajnoksag-i-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-06",
+  "effective": "1998-06-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0606-hungary-nemzeti-bajnoksag-i-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Ujpest 34-21-10-3 62:26 73; 2. Ferencvaros 34-20-7-7 63:43 67; 3. Vasas 34-19-7-8 66:41 64; 4. Gyor 34-18-9-7 47:31 63; 5. MTK Hungaria 34-17-7-10 60:35 58; 6. Vac 34-15-6-13 45:47 51; 7. Zalaegerszeg 34-15-5-14 58:42 50; 8. Gazszer 34-12-13-9 55:45 49; 9. Debrecen 34-13-9-12 46:48 48; 10. BVSC 34-12-10-12 49:43 46; 11. Diosgyori 34-12-8-14 46:41 44; 12. Siofoki Banyasz 34-11-8-15 38:43 41; 13. Haladas 34-9-9-16 38:47 36; 14. Kispest Honved 34-10-6-18 41:57 36; 15. Tiszakecske 34-8-8-18 36:75 32; 16. Videoton 34-7-10-17 43:58 31; 17. Bekescsaba 34-7-10-17 28:61 31; 18. Stadler 34-4-10-20 29:67 22. Champions Ujpest; Tiszakecske, Bekescsaba and Stadler relegated; top scorer Krisztian Tiber 20 goals (Gazszer FC). 18 clubs, 34 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0616-hungary-nemzeti-bajnoksag-i-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-16",
+  "effective": "1999-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0616-hungary-nemzeti-bajnoksag-i-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. MTK Hungaria 34-27-2-5 77:26 83 [(C)]; 2. Ferencvaros 34-19-7-8 61:40 64; 3. Ujpest 34-20-3-11 58:40 63; 4. Gyor 34-16-11-7 53:39 59; 5. Dunaferr 34-17-6-11 54:46 57; 6. Vasas 34-15-10-9 51:44 55; 7. Zalaegerszeg 34-15-8-11 43:37 53; 8. Diosgyor 34-14-9-11 56:54 51; 9. Debrecen 34-14-7-13 53:39 49; 10. Vac 34-13-10-11 51:49 49; 11. Gazszer 34-11-11-12 37:40 44; 12. Kispest Honved 34-11-9-14 38:50 42; 13. Nyiregyhaza 34-10-9-15 46:52 39; 14. Haladas 34-10-6-18 39:54 36; 15. Siofok 34-7-9-18 32:49 30; 16. Videoton 34-7-9-18 36:54 30 [(R)]; 17. BVSC 34-7-6-21 34:53 27 [(R)]; 18. III. Kerulet 34-4-6-24 40:93 18 [(R)]. Champions MTK Budapest (MTK Hungaria); Videoton, BVSC and III. Kerulet relegated; top scorer Bela Illes 22 goals (MTK Hungaria). 18 clubs, 34 games. The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0527-hungary-nemzeti-bajnoksag-i-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-27",
+  "effective": "2000-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0527-hungary-nemzeti-bajnoksag-i-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "notes": "R-246: Nemzeti Bajnoksag I  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Dunaferr 32-24-7-1 79:23 79; 2. MTK Hungaria 32-18-9-5 64:28 63; 3. Vasas 32-19-4-9 58:32 61; 4. Tatabanya 32-14-13-5 37:34 55; 5. Ferencvaros 32-14-8-10 61:39 50; 6. Debrecen 32-14-8-10 52:41 50; 7. Pecs 32-11-12-9 41:47 45; 8. Gyor 32-12-8-12 52:36 44; 9. Nyiregyhaza 32-12-8-12 32:42 44; 10. Ujpest 32-10-11-11 46:42 41; 11. Zalaegerszeg 32-8-15-9 34:31 39; 12. Kispest Honved 32-10-9-13 27:39 39; 13. Haladas 32-8-8-16 37:53 32; 14. Nagykanizsa 32-7-10-15 27:44 31; 15. Siofok 32-7-7-18 26:51 28; 16. Diosgyor 32-5-9-18 26:56 24; 17. Vac 32-3-6-23 24:85 15. Champions Dunaferr; Siofok, Diosgyor, Vac and Szeged LC relegated (the summary also printed a Szeged LC row with all zeros, not staged); top scorer Attila Tokoli 22 goals (Dunaferr SE). 17 clubs, 32 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1995-0610-bulgaria-a-group-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-10",
+  "effective": "1995-06-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0610-bulgaria-a-group-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_A_Group"
+  ],
+  "notes": "R-246: A Group  1994-95 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Levski Sofia 30-26-1-3 84:15 79 [C]; 2. Lokomotiv Sofia 30-21-5-4 59:30 68; 3. Botev Plovdiv 30-18-6-6 66:31 60; 4. Slavia Sofia 30-16-5-9 63:35 53; 5. CSKA Sofia 30-13-7-10 51:46 46; 6. Spartak Plovdiv 30-12-7-11 33:34 43; 7. Lokomotiv Plovdiv 30-13-3-14 48:38 42; 8. Neftochimic Burgas 30-12-3-15 41:50 39; 9. Etar Veliko Tarnovo 30-10-6-14 31:54 36; 10. Shumen 30-10-6-14 33:50 36; 11. LEX Lovech 30-10-6-14 25:46 36; 12. Dobrudzha Dobrich 30-10-5-15 32:43 35; 13. Montana 30-9-7-14 31:41 34; 14. Lokomotiv G. Oryahovitsa 30-10-3-17 35:53 33 [Relegated]; 15. Pirin Blagoevgrad 30-9-3-18 30:46 30 [Relegated]; 16. Beroe Stara Zagora 30-3-3-24 27:77 12 [Relegated]. Champions Levski Sofia; Lokomotiv Gorna Oryahovitsa, Pirin Blagoevgrad and Beroe Stara Zagora relegated; top scorer Petar Mihtarski 24 goals (CSKA Sofia). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1996-0511-bulgaria-a-group-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-11",
+  "effective": "1996-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0511-bulgaria-a-group-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_A_Group"
+  ],
+  "notes": "R-246: A Group  1995-96 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Slavia Sofia 30-20-7-3 51:14 67 [(C)]; 2. Levski Sofia 30-19-5-6 49:22 62; 3. Lokomotiv Sofia 30-17-7-6 55:24 58; 4. Neftochimic Burgas 30-17-6-7 58:31 57; 5. CSKA Sofia 30-16-8-6 49:26 56; 6. Spartak Varna 30-13-2-15 47:52 41; 7. Dobrudzha Dobrich 30-12-3-15 30:43 39; 8. Levski Kyustendil 30-10-7-13 27:37 37; 9. Montana 30-9-9-12 33:35 36; 10. Botev Plovdiv 30-10-6-14 33:38 36; 11. Lokomotiv Plovdiv 30-10-5-15 25:50 35; 12. Etar Veliko Tarnovo 30-9-6-15 21:37 33; 13. Rakovski Ruse 30-9-5-16 33:41 32; 14. Shumen 30-9-5-16 28:44 32 [(R)]; 15. Lovech 30-7-9-14 29:40 30 [(R)]; 16. Spartak Plovdiv 30-6-4-20 24:58 22 [(R)]. Champions Slavia Sofia; Shumen, Lovech and Spartak Plovdiv relegated; top scorer Ivo Georgiev 21 goals (Spartak Varna). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1997-0601-bulgaria-a-group-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-01",
+  "effective": "1997-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0601-bulgaria-a-group-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_A_Group"
+  ],
+  "notes": "R-246: A Group  1996-97 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. CSKA Sofia 30-22-5-3 65:19 71 [(C)]; 2. Neftochimic Burgas 30-20-7-3 70:20 67; 3. Slavia Sofia 30-17-6-7 61:23 57; 4. Levski Sofia 30-14-11-5 58:30 53; 5. Botev Plovdiv 30-14-3-13 41:41 45; 6. Minyor Pernik 30-12-8-10 28:35 44; 7. Lokomotiv Sofia 30-13-4-13 59:47 43; 8. Levski Kyustendil 30-13-3-14 51:52 42; 9. Spartak Varna 30-13-3-14 40:41 42; 10. Lokomotiv Plovdiv 30-12-5-13 38:41 41; 11. Dobrudzha Dobrich 30-11-6-13 44:48 39; 12. Spartak Pleven 30-12-3-15 35:46 39; 13. Etar Veliko Tarnovo 30-10-5-15 37:53 35; 14. Maritsa Plovdiv 30-8-8-14 38:45 32 [(R)]; 15. Montana 30-8-4-18 32:54 28 [(R)]; 16. Rakovski Ruse 30-0-1-29 8:110 1 [(R)]. Champions CSKA Sofia; Maritsa Plovdiv, Montana and Rakovski Ruse relegated; top scorer Todor Pramatarov 26 goals (Slavia Sofia). 16 clubs, 30 games. Rakovski's 0 wins and 1 point are as printed. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1998-0510-bulgaria-a-group-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-10",
+  "effective": "1998-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0510-bulgaria-a-group-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_A_Group"
+  ],
+  "notes": "R-246: A Group  1997-98 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Litex Lovech 30-21-6-3 73:25 69 [(C)]; 2. Levski Sofia 30-19-7-4 73:27 64; 3. CSKA Sofia 30-18-7-5 71:29 61; 4. Neftochimic Burgas 30-17-4-9 59:31 55; 5. Slavia Sofia 30-15-9-6 51:30 54; 6. Levski Kyustendil 30-15-1-14 45:40 46; 7. Spartak Varna 30-12-6-12 42:36 42; 8. Minyor Pernik 30-12-5-13 32:35 41; 9. Lokomotiv Sofia 30-11-6-13 42:40 39; 10. Metalurg Pernik 30-11-4-15 28:36 37; 11. Botev Plovdiv 30-11-3-16 35:48 36; 12. Dobrudzha Dobrich 30-11-3-16 33:55 36; 13. Lokomotiv Plovdiv 30-11-3-16 31:58 36; 14. Olimpik Galata 30-11-2-17 26:47 35 [(R)]; 15. Spartak Pleven 30-7-0-23 32:75 21 [(R)]; 16. Etar Veliko Tarnovo 30-4-2-24 21:82 14 [(R)]. Champions Litex Lovech; Olimpik Galata, Spartak Pleven and Etar Veliko Tarnovo relegated; top scorers Boncho Genchev (CSKA Sofia) and Anton Spasov (Neftochimic Burgas) 17 goals each. The page's season-end date is given as 10 May 1998. 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-1999-0529-bulgaria-a-group-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-29",
+  "effective": "1999-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0529-bulgaria-a-group-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_A_Group"
+  ],
+  "notes": "R-246: A Group  1998-99 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Litex Lovech 30-24-4-2 83:25 73 [(C)]; 2. Levski Sofia 30-23-5-2 51:11 71; 3. Levski Kyustendil 30-18-4-8 57:29 57; 4. Lokomotiv Sofia 30-17-4-9 46:30 55; 5. CSKA Sofia 30-15-6-9 54:39 50; 6. Neftochimic Burgas 30-15-4-11 52:38 49; 7. Slavia Sofia 30-11-8-11 47:36 41; 8. Minyor Pernik 30-11-7-12 44:46 40; 9. Dobrudzha Dobrich 30-11-3-16 45:55 36; 10. Metalurg Pernik 30-11-2-17 33:46 35 [(R)]; 11. Pirin Blagoevgrad 30-10-4-16 35:58 34; 12. Spartak Varna 30-10-4-16 39:50 34; 13. Botev Plovdiv 30-9-5-16 34:55 32; 14. Shumen 30-8-8-14 36:56 32; 15. Lokomotiv Plovdiv 30-4-5-21 26:73 17 [(R)]; 16. Septemvri Sofia 30-4-5-21 34:73 17 [(R)]. Champions Litex Lovech (2nd title); Metalurg Pernik, Lokomotiv Plovdiv and Septemvri Sofia relegated; top scorer Dimcho Belyakov 21 goals (Litex Lovech). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: Litex Lovech Pts 73 vs 3W+D=76 (flag: (C)); Levski Sofia Pts 71 vs 3W+D=74; Levski Kyustendil Pts 57 vs 3W+D=58; CSKA Sofia Pts 50 vs 3W+D=51; sum GF 716 != sum GA 720. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2000-0609-bulgaria-a-group-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-09",
+  "effective": "2000-06-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0609-bulgaria-a-group-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_A_Group"
+  ],
+  "notes": "R-246: A Group  1999-2000 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Levski Sofia 30-23-5-2 66:17 74 [(C)]; 2. CSKA Sofia 30-20-4-6 60:26 64; 3. Velbazhd Kyustendil 30-17-4-9 52:32 55; 4. Neftochimic Burgas 30-14-11-5 42:21 53; 5. Lovech 30-15-4-11 61:34 49; 6. Slavia Sofia 30-13-6-11 38:40 45; 7. Spartak Varna 30-12-5-13 42:51 41; 8. Botev Plovdiv 30-12-4-14 43:42 40; 9. Lokomotiv Sofia 30-10-9-11 54:37 39; 10. Chernomorets Burgas 30-10-7-13 31:40 37; 11. Minyor Pernik 30-11-3-16 44:58 36; 12. Dobrudzha Dobrich 30-10-5-15 30:43 35 [(R)]; 13. Olimpik-Beroe 30-10-4-16 28:47 34 [(O)]; 14. Belasitsa Petrich 30-9-6-15 28:57 33 [(R)]; 15. Pirin Blagoevgrad 30-10-3-17 31:50 33 [(R)]; 16. Shumen 30-3-2-25 13:68 11 [(R)]. Champions Levski Sofia; Dobrudzha, Belasitsa, Pirin and Shumen relegated (Olimpik-Beroe marked (O) as printed); top scorer Mihail Mihaylov 20 goals (Velbazhd Kyustendil). 16 clubs, 30 games. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+ },
+ {
+  "id": "press-2001-0527-bulgaria-a-group-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-27",
+  "effective": "2001-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0527-bulgaria-a-group-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_A_Group"
+  ],
+  "notes": "R-246: A Group  2000-01 final table as printed (pos club P-W-D-L GF:GA Pts [flag as printed]; 3 points a win by the fit of the numbers): 1. Levski Sofia 26-22-3-1 63:13 69 [(C)]; 2. CSKA Sofia 26-19-5-2 65:16 62; 3. Velbazhd Kyustendil 26-18-3-5 48:29 57; 4. Lovech 26-17-4-5 70:23 55; 5. Neftochimic Burgas 26-12-6-8 47:34 42; 6. Slavia Sofia 26-10-5-11 35:35 35; 7. Spartak Varna 26-10-4-12 38:40 34; 8. Lokomotiv Sofia 26-9-6-11 37:37 33; 9. Hebar Pazardzhik 26-7-5-14 38:55 26; 10. Cherno More 26-7-5-14 20:49 26; 11. Chernomorets Burgas 26-6-4-16 22:48 22; 12. Beroe 26-6-4-16 21:47 22 [(O)]; 13. Botev Plovdiv 26-6-2-18 28:55 20 [(R)]; 14. Minyor Pernik 26-3-4-19 19:71 13 [(R)]. Champions Levski Sofia; Botev Plovdiv and Minyor Pernik relegated (Beroe marked (O) as printed); top scorer Georgi Ivanov 21 goals (Levski Sofia; the page's top-scorer table lists 22). 14 clubs, 26 games. The summary read the first 100,000 characters of the page. Table checked in code (W+D+L = P, Pts = 3W+D, points in order, wins = losses, GF = GA): defects left as printed: sum GF 551 != sum GA 552. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
  }
 ]
