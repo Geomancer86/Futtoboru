@@ -31,3 +31,28 @@ Dead (404): "Republic of Ireland at the 2002 FIFA World Cup", "Scotland national
 1. 2000-01 and 2001-02 domestic seasons (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) for the squad clubs still unstaged (Monaco, Malaga, Perugia, Maribor, Sporting-era Portuguese minor clubs, Korean K-League, Saudi clubs, MLS) so the 2002 squad rows can be completed.
 2. Dated UEFA qualifiers 2000-01 (per national results pages: Germany, Finland, Greece, Albania, Netherlands, Portugal, Denmark, Czech Republic, Sweden, Turkey, Poland, Ukraine) and the CAF/AFC dated matches.
 3. 2002-03 European qualifiers for Euro 2004 and the 2002 aftermath (Keane's return 2004, McCarthy's dismissal on 5 November 2002).
+
+## Fold (R-249, 2026-12-02)
+- `incoming/R-249/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 171 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 449 new, 0 identical, 14 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002/squads.json`: 214 new, 0 identical, 2 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `peter-lovenkrands-1980` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carles-puyol-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-luque-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `xavi-1980` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ricardinho-1976` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vampeta-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tugay-kerimoglu-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `geremi-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joel-epalle-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nicolas-alnoudji-1979` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `patrick-suffo-1978` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-kameni-1984` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johan-mjallby-1971` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `henrik-larsson-1971` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2002/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2002/squads.json: `olimpia-asuncion` differs from the top-level record (top-level kept, sources/notes merged)
