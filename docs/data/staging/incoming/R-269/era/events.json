@@ -1,0 +1,670 @@
+[
+ {
+  "id": "press-20070506-brazil-campeonato-paulista-2007-santos-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-06",
+  "effective": "2007-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070506-brazil-campeonato-paulista-2007-santos-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2007"
+  ],
+  "notes": "R-269: Campeonato Paulista 2007 (Serie A1): champion Santos (17th title, second in a row), runner-up São Caetano; top scorer Somália (São Caetano) 13; Campeão do Interior Guaratinguetá (first title); 17 January to 6 May 2007. Format: single round-robin of 20 clubs, top four to two-legged semi-finals and a two-legged final. Final: first leg 29 April São Caetano 2-0 Santos; second leg 6 May 2007 Santos 2-0 São Caetano at the Morumbi (Adaílton 24', Júnior Moraes 81'); 2-2 on aggregate and the page says Santos won 'por ter melhor campanha na primeira fase'. Relegated: America (São José do Rio Preto), São Bento, Rio Branco, Santo André. No deductions printed. First phase, Serie A1 (printed columns PG, J, V, E, D, GP, GC; columns here: team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Santos 19 16-2-1 45:19 50; 2. São Paulo 19 13-5-1 41:14 44; 3. São Caetano 19 11-3-5 32:22 36; 4. Bragantino 19 10-5-4 35:16 35; 5. Palmeiras 19 10-5-4 39:25 35; 6. Paulista 19 9-4-6 34:31 31; 7. Noroeste 19 9-3-7 38:20 30; 8. Ponte Preta 19 9-3-7 29:24 30; 9. Corinthians 19 8-5-6 35:27 29; 10. Guaratinguetá 19 7-4-8 29:26 25; 11. Ituano 19 7-4-8 22:25 25; 12. Rio Claro 19 5-7-7 23:31 22; 13. Juventus 19 6-2-12 18:31 20; 14. Marília 19 5-5-9 29:30 20; 15. Grêmio Barueri 19 5-5-8 21:31 20; 16. Sertãozinho 19 4-7-8 22:33 19; 17. América de Rio Preto 19 4-5-10 22:36 17; 18. São Bento 19 4-4-11 27:48 16; 19. Rio Branco 19 3-4-12 18:40 13; 20. Santo André 19 2-4-13 21:40 10 [checked in code; flags (kept as printed): Juventus: W+D+L=20, printed played 19; Grêmio Barueri: W+D+L=18, printed played 19; sum GF 580 differs from sum GA 569] The page text was read to 100,000 of 100,735 characters."
+ },
+ {
+  "id": "press-20080504-brazil-campeonato-paulista-2008-palmeiras-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-04",
+  "effective": "2008-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080504-brazil-campeonato-paulista-2008-palmeiras-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2008"
+  ],
+  "notes": "R-269: Campeonato Paulista 2008 (Serie A1, 68th edition per the page): champion Palmeiras (22nd title), runner-up Ponte Preta; top scorer Alex Mineiro (Palmeiras) 15; Campeão do Interior Grêmio Barueri; 16 January to 4 May 2008. Single round-robin of 20, top four to the semi-finals, bottom four relegated (Juventus, Rio Preto, Sertãozinho, Rio Claro). Final: first leg 27 April 2008 Ponte Preta 0-1 Palmeiras (Moisés Lucarelli, Campinas); second leg 4 May 2008 Palmeiras 5-0 Ponte Preta (Palestra Itália, attendance 27,927); aggregate 6-0. No deductions printed. The 'Classificação geral' includes the knock-out matches (Palmeiras, Ponte Preta, São Paulo and Guaratinguetá played 21 to 23). Classificação geral (columns: team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Palmeiras 23 15-4-4 45:18 49; 2. Ponte Preta 23 12-5-6 39:30 41; 3. São Paulo 21 12-5-4 33:25 41; 4. Guaratinguetá 21 13-1-7 28:17 40; 5. Corinthians 19 9-6-4 24:15 33; 6. Grêmio Barueri 19 10-2-7 34:24 32; 7. Santos 19 9-4-6 28:23 31; 8. Mirassol 19 9-2-8 29:28 29; 9. Noroeste 19 8-5-6 29:23 29; 10. Portuguesa 19 7-7-5 21:17 28; 11. Ituano 19 8-2-9 24:32 26; 12. Paulista 19 7-4-8 24:24 25; 13. Bragantino 19 7-4-8 26:27 25; 14. Marília 19 7-1-11 21:20 22; 15. São Caetano 19 5-5-9 16:30 20; 16. Guarani 19 5-4-10 20:31 19; 17. Juventus-SP 19 4-5-10 21:36 17; 18. Rio Preto 19 4-3-12 16:28 15; 19. Sertãozinho 19 4-3-12 16:30 15; 20. Rio Claro 19 3-4-12 16:32 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] First-phase table (19 played each): 1. Guaratinguetá 40; 2. Palmeiras 12-4-3 36:16 40; 3. São Paulo 38; 4. Ponte Preta 10-5-4 36:23 35; the other 16 rows equal the general table; read to 100,000 of 117,700 characters."
+ },
+ {
+  "id": "press-20090503-brazil-campeonato-paulista-2009-corinthians-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-03",
+  "effective": "2009-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090503-brazil-campeonato-paulista-2009-corinthians-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2009"
+  ],
+  "notes": "R-269: Campeonato Paulista 2009 (Serie A1): champion Corinthians (26th title, 'de maneira invicta'), runner-up Santos; top scorer Pedrão (Grêmio Barueri) 16; Campeão do Interior Ponte Preta (first title); 21 January to 3 May 2009. 20 clubs, single round-robin, top four to two-legged semi-finals and final, bottom four relegated (Guaratinguetá, Marília, Guarani, Noroeste). Final: first leg 26 April 2009 Santos 1-3 Corinthians (Vila Belmiro); second leg 3 May 2009 Corinthians 1-1 Santos (Pacaembu); 4-2 aggregate. No deductions printed. First phase, Serie A1 (columns: team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Palmeiras 19 13-5-1 38:17 44; 2. São Paulo 19 12-4-3 33:17 40; 3. Corinthians 19 10-9-0 33:15 39; 4. Santos 19 11-4-4 28:17 37; 5. Portuguesa 19 11-4-4 27:17 37; 6. Santo André 19 10-3-6 31:20 33; 7. Mirassol 19 7-7-5 34:32 28; 8. Barueri 19 7-6-6 29:27 27; 9. Ponte Preta 19 6-6-7 31:31 24; 10. Bragantino 19 6-5-8 34:30 23; 11. São Caetano 19 6-4-9 24:30 22; 12. Paulista 19 5-5-9 26:28 20; 13. Ituano 19 5-5-9 20:30 20; 14. Oeste 19 4-8-7 22:27 20; 15. Botafogo 19 5-4-10 27:35 19; 16. Mogi Mirim 19 5-4-10 22:36 19; 17. Guaratinguetá 19 4-7-8 28:33 19; 18. Marília 19 4-6-9 26:39 18; 19. Guarani 19 3-5-10 12:27 14; 20. Noroeste 19 3-5-11 18:35 14 [checked in code; flags (kept as printed): Guarani: W+D+L=18, printed played 19] Note: Corinthians (third in the first phase) won the title through the knock-out rounds."
+ },
+ {
+  "id": "press-20100502-brazil-campeonato-paulista-2010-santos-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-02",
+  "effective": "2010-05-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20100502-brazil-campeonato-paulista-2010-santos-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2010_-_Série_A1",
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2010"
+  ],
+  "notes": "R-269: Campeonato Paulista 2010 (Serie A1): champion Santos (18th title), runner-up Santo André; top scorer Ricardo Bueno (Oeste) 16; Campeão do Interior Botafogo (Ribeirão Preto); 16 January to 2 May 2010. 20 clubs, single round-robin first phase, top four to knock-out (1st v 4th, 2nd v 3rd), two-legged final; bottom four relegated (Rio Claro, Monte Azul, Sertãozinho, Rio Branco). Semi-finals (aggregates as printed): São Paulo 2-6 Santos (11 April São Paulo 2-3 Santos at the Morumbi; 18 April Santos 3-0 São Paulo at Vila Belmiro); Grêmio Prudente 3-3 Santo André (11 April Prudente 1-2 Santo André; 18 April Santo André 1-2 Grêmio Prudente), Santo André through on the first-phase tiebreaker. Final: first leg 25 April 2010 Santo André 2-3 Santos (Pacaembu); second leg 2 May 2010 Santos 2-3 Santo André (Pacaembu); 5-5 on aggregate and Santos won on the first-phase tiebreaker. No deductions printed (asterisks mark Copa Paulista qualifiers). The page's 'Classificação geral' (printed columns P=points, J, V, E, D, GP, GC) includes the knock-out matches; read to 100,000 of 185,173 characters. Classificação geral (columns: team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Santos 23 18-2-3 72:31 56; 2. Santo André 23 13-4-6 53:35 43; 3. Grêmio Prudente 21 12-4-5 37:31 40; 4. São Paulo 21 11-3-7 43:25 36; 5. Corinthians 19 10-5-4 32:18 35; 6. Portuguesa 19 9-4-6 29:20 31; 7. Botafogo-SP 23 10-6-7 30:28 36; 8. São Caetano 23 10-3-10 34:28 33; 9. Oeste 21 7-8-6 29:29 29; 10. Ponte Preta 21 7-6-8 27:32 27; 11. Palmeiras 19 6-7-6 31:32 25; 12. Mogi Mirim 19 7-3-9 22:35 24; 13. Ituano 19 6-4-9 23:37 22; 14. Mirassol 19 5-7-7 24:27 22; 15. Paulista 19 6-2-11 23:32 20; 16. Bragantino 19 5-5-9 37:42 20; 17. Rio Claro 19 5-4-10 24:34 19; 18. Monte Azul 19 3-6-10 23:41 15; 19. Sertãozinho 19 3-5-11 24:41 14; 20. Rio Branco-SP 19 2-6-11 17:36 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20070506-brazil-campeonato-carioca-2007-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-06",
+  "effective": "2007-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070506-brazil-campeonato-carioca-2007-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2007"
+  ],
+  "notes": "R-269: Campeonato Carioca 2007: champion Flamengo (29th state title per the page), runner-up Botafogo; Taça Guanabara Flamengo (final 4-2 on aggregate over Madureira: 0-1, 4-1), Taça Rio Botafogo (5-3 on aggregate over Cabofriense: 2-2, 3-1); top scorers Dodô (Botafogo) and Marcelo (Madureira) 13 each; 24 January to 6 May 2007; relegated Nova Iguaçu. Final: 29 April Flamengo 2-2 Botafogo (Maracanã, attendance 46,422); 6 May 2007 Botafogo 2-2 Flamengo (Maracanã, attendance 63,614); 4-4 on aggregate, Flamengo won the shoot-out 4-2. No deductions printed. Printed columns Pos, Times, Pts, J, V, E, D, GP, GC; the overall table lists the champion and runner-up first regardless of points (Botafogo 30 points listed second) and carries the matches of every phase. Taça Guanabara, Grupo A (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Madureira 5 3-2-0 9:4 11; 2. Flamengo 5 3-1-1 9:8 10; 3. Botafogo 5 2-2-1 11:8 8; 4. Boavista 5 1-3-1 8:8 6; 5. Americano 5 1-1-3 4:8 4; 6. Cabofriense 5 0-1-4 4:9 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 5 3-1-1 17:8 10; 2. America 5 3-1-1 10:7 10; 3. Friburguense 5 3-0-2 9:10 9; 4. Volta Redonda 5 2-1-2 7:11 7; 5. Fluminense 5 1-2-2 8:10 5; 6. Nova Iguaçu 5 0-1-4 5:10 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 6 5-0-1 19:5 15; 2. Cabofriense 6 4-0-2 13:8 12; 3. Madureira 6 4-0-2 11:7 12; 4. Flamengo 6 3-0-3 10:10 9; 5. Americano 6 2-1-3 3:4 7; 6. Boavista 6 1-1-4 15:23 4 [checked in code; flags (kept as printed): sum GF 71 differs from sum GA 57] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Volta Redonda 6 4-0-2 12:8 12; 2. Vasco da Gama 6 3-1-2 14:7 10; 3. Fluminense 6 3-0-3 9:8 9; 4. Friburguense 6 3-0-3 8:15 9; 5. America 6 2-0-4 6:13 6; 6. Nova Iguaçu 6 0-1-5 8:20 1 [checked in code; flags (kept as printed): sum GF 57 differs from sum GA 71] Classificação geral (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 16 7-4-5 28:25 25; 2. Botafogo 16 8-6-2 43:24 30; 3. Madureira 14 9-2-3 24:16 29; 4. Vasco da Gama 13 6-4-3 36:20 22; 5. Volta Redonda 12 6-2-4 20:20 20; 6. Friburguense 11 6-0-5 17:25 18; 7. America 12 5-1-6 17:22 16; 8. Cabofriense 14 4-3-7 21:23 15; 9. Fluminense 11 4-2-5 17:18 14; 10. Americano 11 3-2-6 7:12 11; 11. Boavista 11 2-4-5 23:31 10; 12. Nova Iguaçu 11 0-2-9 13:30 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Read to 100,000 of 120,556 characters."
+ },
+ {
+  "id": "press-20080504-brazil-campeonato-carioca-2008-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-05-04",
+  "effective": "2008-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080504-brazil-campeonato-carioca-2008-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2008"
+  ],
+  "notes": "R-269: Campeonato Carioca 2008: champion Flamengo (30th title, second in a row; 'venceu o Botafogo na decisao pelo placar de 4-1 no agregado'), runner-up Botafogo; Taça Guanabara Flamengo (18th), Taça Rio Botafogo (4th); top scorer not stated on the page; 19 January to 4 May 2008; 16 clubs; relegated America and Cardoso Moreira. Final matches as printed under the heading 'Taça Guanabara final': 27 April Flamengo 1-0 Botafogo (Maracanã, Obina 80', referee Gutemberg de Paula); 4 May Botafogo 1-3 Flamengo (Maracanã; Lúcio Flávio 22'; Obina 48' and 90+1', Diego Tardelli 81'; referee Luís Antônio Silva Santos). The page has no overall table and the knock-out brackets were not readable. No deductions in any table. Flag: Resende printed with 2 played in Taça Guanabara Grupo B (13 points printed would need more) and 7 in Taça Rio Grupo B, kept as printed. Taça Guanabara, Grupo A (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 7 6-0-1 19:7 18; 2. Fluminense 7 5-2-0 23:8 17; 3. Macaé 7 3-2-2 9:5 11; 4. Boavista 7 3-2-2 11:10 11; 5. Volta Redonda 7 2-1-4 13:14 7; 6. Duque de Caxias 7 2-1-4 12:16 7; 7. Cardoso Moreira 7 2-1-4 9:19 7; 8. America 7 0-1-6 8:25 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 7 5-1-1 20:8 16; 2. Vasco da Gama 7 5-0-2 19:8 15; 3. Madureira 7 4-1-2 15:11 13; 4. Cabofriense 7 3-1-3 13:14 10; 5. Friburguense 7 3-1-3 7:8 10; 6. Resende 2 2-0-0 5:14 6; 7. Mesquita 7 1-3-3 5:14 6; 8. Americano 7 1-1-5 5:12 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 8 6-1-1 23:10 19; 2. Flamengo 8 5-2-1 19:9 17; 3. Boavista 8 3-2-3 15:16 11; 4. Volta Redonda 8 3-1-4 12:16 10; 5. Macaé 8 3-1-4 11:16 10; 6. Duque de Caxias 8 3-0-5 9:15 9; 7. America 8 2-3-3 9:9 9; 8. Cardoso Moreira 8 0-2-6 6:16 2 [checked in code; flags (kept as printed): sum GF 104 differs from sum GA 107] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 8 7-0-1 23:7 21; 2. Vasco da Gama 8 5-1-2 20:7 16; 3. Resende 7 3-4-0 22:19 13; 4. Cabofriense 8 3-2-3 8:8 11; 5. Madureira 8 3-1-4 7:12 10; 6. Americano 8 3-0-5 7:14 9; 7. Friburguense 8 2-1-5 10:18 7; 8. Mesquita 8 1-3-4 10:19 6 [checked in code; flags (kept as printed): sum GF 107 differs from sum GA 104]"
+ },
+ {
+  "id": "press-20090503-brazil-campeonato-carioca-2009-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-03",
+  "effective": "2009-05-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090503-brazil-campeonato-carioca-2009-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2009"
+  ],
+  "notes": "R-269: Campeonato Carioca 2009: champion Flamengo (31st title, 'tricampeonato'), runner-up Botafogo; Taça Guanabara Botafogo (1 March, Maracanã, Botafogo 3-0 Resende), Taça Rio Flamengo (19 April, Maracanã, Botafogo 0-1 Flamengo); top scorer Maicosuel (Botafogo) 12; 24 January to 3 May 2009. State final: first leg 26 April Botafogo 2-2 Flamengo (Maracanã); second leg 3 May 2009 Flamengo 2-2 Botafogo (Maracanã), Flamengo won the shoot-out 4-2. Relegated: the infobox lists Cabofriense and Mesquita; the body says Mesquita went down for poor performance and Cabofriense after the TJD/RJ ruled for Volta Redonda in a writ of mandamus, avoiding a play-off. Deductions: Vasco da Gama lost 6 points (irregular player registration, as printed). Overall table printed columns PG, J, V, E, D, GP, GS, SG; the text lists Mesquita as relegated in advance; read to 100,000 of 138,741 characters. Classificação geral (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 15 10-4-1 31:15 34; 2. Botafogo 15 10-2-3 38:18 32; 3. Vasco da Gama 15 12-2-1 35:9 32 (6 points deducted); 4. Fluminense 15 9-4-2 29:15 31; 5. Macaé 15 6-2-7 24:20 20; 6. Bangu 15 6-2-7 21:27 20; 7. Friburguense 15 6-2-7 17:27 20; 8. Boavista 15 5-5-5 24:24 20; 9. Resende 15 5-2-8 17:28 17; 10. Americano 15 4-5-6 21:22 17; 11. Tigres do Brasil 15 4-4-7 22:29 16; 12. Madureira 15 4-4-7 16:25 16; 13. Duque de Caxias 15 4-4-7 20:32 16; 14. Volta Redonda 15 4-3-8 21:24 15; 15. Cabofriense 15 4-3-8 19:27 15; 16. Mesquita 15 2-2-11 17:31 8 [checked in code; flags (kept as printed): Vasco da Gama: printed 32 points, 3W+D=38 (6 points deducted); sum GF 372 differs from sum GA 373] Taça Guanabara, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 7 3-2-2 12:7 11; 2. Resende 7 3-1-3 12:12 10; 3. Cabofriense 7 2-3-2 12:10 9; 4. Americano 7 2-3-2 9:7 9; 5. Duque de Caxias 7 2-3-2 10:13 9; 6. Vasco da Gama 7 4-2-1 13:4 8 (6 points deducted); 7. Madureira 7 1-4-2 5:9 7; 8. Tigres do Brasil 7 1-2-4 5:16 5 [checked in code; flags (kept as printed): Vasco da Gama: printed 8 points, 3W+D=14 (6 points deducted)] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 7 5-2-0 13:6 17; 2. Botafogo 7 5-1-1 16:6 16; 3. Macaé 7 3-1-3 11:8 10; 4. Mesquita 7 2-2-3 10:12 8; 5. Bangu 7 2-1-4 10:13 7; 6. Volta Redonda 7 2-1-4 7:11 7; 7. Boavista 7 1-4-2 9:10 7; 8. Friburguense 7 1-2-4 8:18 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 8 8-0-0 22:5 24; 2. Fluminense 8 6-2-0 17:8 20; 3. Tigres do Brasil 8 3-2-3 17:13 11; 4. Madureira 8 3-0-5 11:16 9; 5. Americano 8 2-2-4 11:15 8; 6. Duque de Caxias 8 2-1-5 11:19 7; 7. Resende 8 2-1-5 5:16 7; 8. Cabofriense 8 2-0-6 7:17 6 [checked in code; flags (kept as printed): sum GF 101 differs from sum GA 109] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 8 5-2-1 18:9 17; 2. Botafogo 8 5-1-2 22:12 16; 3. Friburguense 8 5-0-3 9:9 15; 4. Boavista 8 4-1-3 15:13 13; 5. Bangu 8 4-1-3 11:14 13; 6. Macaé 8 3-1-4 13:12 10; 7. Volta Redonda 8 2-2-4 14:13 8; 8. Mesquita 8 0-0-8 7:19 0 [checked in code; flags (kept as printed): sum GF 109 differs from sum GA 101]"
+ },
+ {
+  "id": "press-20100418-brazil-campeonato-carioca-2010-botafogo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-04-18",
+  "effective": "2010-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20100418-brazil-campeonato-carioca-2010-botafogo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2010"
+  ],
+  "notes": "R-269: Campeonato Carioca 2010: champion Botafogo (won both Taça Guanabara and Taça Rio, so no final round), runner-up Flamengo (second in the overall table); top scorer Vágner Love (Flamengo) 15; relegated Tigres do Brasil (directly, 9 points) and Friburguense (play-off, 3 points). Taça Guanabara final 21 February, Maracanã, Vasco da Gama 0-2 Botafogo; Taça Rio final 18 April 2010, Maracanã, Botafogo 2-1 Flamengo; Troféu João Ellis Filho final 18 April Maracanã America 4-2 Macaé; Troféu Moisés Mathias de Andrade final 21 February Los Larios Olaria 4-1 Boavista. Flag: the intro gives the dates as 16 January to 28 April, the infobox 16 January to 18 April (18 April used); the page lists Botafogo's title count as 6th in the Taça Guanabara box and 5th in the Taça Rio box, and 19th overall; the page says the champion and runner-up take places 1 and 2 regardless of points (Flamengo has 41 and is listed second). No deductions printed. The overall table excludes semi-final and final points. Classificação geral (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 15 11-2-2 35:22 35; 2. Flamengo 15 13-2-0 42:18 41; 3. Fluminense 15 11-2-2 36:14 35; 4. Vasco da Gama 15 11-1-3 33:12 34; 5. America 15 7-3-5 25:19 24; 6. Bangu 15 7-2-6 22:22 23; 7. Boavista 15 7-1-7 23:21 22; 8. Olaria 15 6-3-6 20:21 21; 9. Madureira 15 6-2-7 18:24 20; 10. Volta Redonda 15 4-3-8 19:21 15; 11. Macaé 15 4-2-9 23:32 14; 12. Americano 15 4-2-9 18:32 14; 13. Duque de Caxias 15 3-3-9 16:27 12; 14. Resende 15 3-3-9 17:34 12; 15. Friburguense 15 3-3-9 13:26 12; 16. Tigres do Brasil 15 3-0-12 16:31 9 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Relegation play-off (Duque de Caxias, Resende, Friburguense) (columns: team, played, W-D-L, GF:GA, points): 1. Duque de Caxias 4 2-2-0 7:4 8; 2. Resende 4 0-3-1 3:4 3; 3. Friburguense 4 0-3-1 1:3 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 7 6-1-0 21:13 19; 2. Fluminense 7 5-1-1 17:5 16; 3. Olaria 7 3-3-1 14:10 12; 4. Boavista 7 3-1-3 9:8 10; 5. Bangu 7 3-0-4 8:11 9; 6. Volta Redonda 7 2-2-3 11:10 8; 7. Americano 7 1-0-6 7:20 3; 8. Duque de Caxias 7 0-2-5 6:16 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 7 6-1-0 19:3 19; 2. Botafogo 7 6-0-1 18:13 18; 3. Madureira 7 4-1-2 12:12 13; 4. America 7 3-1-3 13:11 10; 5. Friburguense 7 2-1-4 6:10 7; 6. Resende 7 1-3-3 12:15 6; 7. Macaé 7 1-1-5 10:17 4; 8. Tigres do Brasil 7 1-0-6 7:16 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 8 7-1-0 21:5 22; 2. Fluminense 8 6-1-1 19:9 19; 3. Bangu 8 4-2-2 14:11 14; 4. Boavista 8 4-0-4 14:13 12; 5. Americano 8 3-2-3 11:12 11; 6. Duque de Caxias 8 3-1-4 10:11 10; 7. Olaria 8 3-0-5 6:11 9; 8. Volta Redonda 8 2-1-5 8:11 7 [checked in code; flags (kept as printed): sum GF 103 differs from sum GA 83] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Botafogo 8 5-2-1 17:9 17; 2. Vasco da Gama 8 5-0-3 14:9 15; 3. America 8 4-2-2 12:8 14; 4. Macaé 8 3-1-4 13:15 10; 5. Madureira 8 2-1-5 6:12 7; 6. Tigres do Brasil 8 2-0-6 9:15 6; 7. Resende 8 2-0-6 5:19 6; 8. Friburguense 8 1-2-5 7:16 5 [checked in code; flags (kept as printed): sum GF 83 differs from sum GA 103]"
+ },
+ {
+  "id": "press-20071231-chile-torneo-apertura-2007-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071231-chile-torneo-apertura-2007-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2007: champion Colo-Colo (26th title as printed), runner-up not printed; top scorer Humberto Suazo (Colo-Colo) 18 (then José Luis Díaz, Cobreloa 16; Lucas Barrios, Cobreloa 14). The page lists no Apertura final; its only dated matches are Copa Sudamericana play-offs (18 July 2007 Universidad Católica 0-3 Audax Italiano at San Carlos de Apoquindo; 19 July 2007 Colo-Colo 2-1 Huachipato at Sausalito). Relegated per the infobox: Puerto Montt, Lota Schwager, Santiago Wanderers, Coquimbo Unido (Puerto Montt lost the relegation play-off; Santiago Morning promoted). Deduction: Santiago Wanderers 3 points for not paying players on time in November 2006 (as printed). Date placeholder (year only). Apertura table (columns: team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 20 14-5-1 47:16 47; 2. Universidad Católica 20 14-4-2 36:14 46; 3. Audax Italiano 20 13-5-2 39:20 44; 4. Huachipato 20 12-4-4 35:21 40; 5. Cobreloa 20 10-5-5 44:23 35; 6. Cobresal 20 9-5-6 31:21 32; 7. Ñublense 20 8-8-4 31:31 32; 8. Unión Española 20 8-4-8 29:25 28; 9. Deportes Melipilla 20 8-4-8 35:34 28; 10. O'Higgins 20 8-3-9 30:38 27; 11. Deportes La Serena 20 7-5-8 31:30 26; 12. Everton 20 6-8-6 24:27 26; 13. Universidad de Chile 20 6-7-7 20:21 25; 14. Deportes Concepción 20 6-5-9 20:34 23; 15. Palestino 20 5-8-7 27:30 23; 16. Deportes Antofagasta 20 5-7-8 24:34 22; 17. Universidad de Concepción 20 4-5-11 25:33 17; 18. Deportes Puerto Montt 20 4-2-14 19:40 14; 19. Coquimbo Unido 20 4-2-14 18:40 14; 20. Santiago Wanderers 20 4-4-12 24:33 13 (3 points deducted); 21. Lota Schwager 20 2-6-12 28:52 12 [checked in code; flags (kept as printed): Santiago Wanderers: printed 13 points, 3W+D=16 (3 points deducted)]"
+ },
+ {
+  "id": "press-20071231-chile-torneo-clausura-2007-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071231-chile-torneo-clausura-2007-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Clausura 2007: champion Colo-Colo (27th title as printed), runner-up not printed; top scorer Carlos Villanueva (Audax Italiano) 20 (Pedro Morales, Universidad de Chile, and Manuel Villalobos, Ñublense, 13). The playoff bracket cells carry no leg or aggregate labels and were not read; a Clausura play-off Cobreloa 3-1 Ñublense is printed without date or venue. The page has no single Clausura aggregate table (four group tables, all marked 'citation needed'; Group 4 updated to matches of 25 November 2007). Santiago Wanderers' 3-point deduction in the relegation table is printed as 'financial issues'. Date placeholder (year only). Group 1 (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 20 11-6-3 40:21 39; 2. Cobresal 20 8-8-4 31:23 32; 3. Palestino 20 6-6-8 27:23 24; 4. Deportes La Serena 20 6-4-10 25:33 22; 5. Santiago Wanderers 20 4-5-11 15:43 17 [checked in code; flags (kept as printed): sum GF 138 differs from sum GA 143] Group 2 (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Concepción 20 9-8-3 30:19 35; 2. Universidad Católica 20 10-4-6 33:21 34; 3. Deportes Melipilla 20 7-6-7 32:34 27; 4. Deportes Concepción 20 7-4-9 30:41 25; 5. Unión Española 20 4-5-11 26:36 17 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Group 3 (columns: team, played, W-D-L, GF:GA, points): 1. Audax Italiano 20 14-5-1 47:20 47; 2. Universidad de Chile 20 13-6-1 42:21 45; 3. Cobreloa 20 8-7-5 35:29 31; 4. Deportes Puerto Montt 20 5-6-9 18:22 21; 5. Everton 20 3-4-13 20:36 13 [checked in code; flags (kept as printed): sum GF 162 differs from sum GA 128] Group 4 (columns: team, played, W-D-L, GF:GA, points): 1. O'Higgins 20 9-7-4 28:23 34; 2. Ñublense 20 7-5-8 32:38 26; 3. Deportes Antofagasta 20 6-7-7 22:21 25; 4. Huachipato 20 7-4-9 30:36 25; 5. Lota Schwager 20 4-7-9 22:28 19; 6. Coquimbo Unido 20 4-1-15 18:37 13 [checked in code; flags (kept as printed): sum GF 152 differs from sum GA 183] Relegation table (as printed, positions 17 to 21 of the 2006-07 two-year table) (columns: team, played, W-D-L, GF:GA, points): 1. Everton 40 9-12-19 44:63 39; 2. Deportes Puerto Montt 40 9-8-23 37:62 35; 3. Lota Schwager 40 6-13-21 50:80 31; 4. Santiago Wanderers 40 8-9-23 39:76 30 (3 points deducted); 5. Coquimbo Unido 40 8-3-29 36:77 27 [checked in code; flags (kept as printed): Santiago Wanderers: printed 30 points, 3W+D=33 (3 points deducted); sum GF 206 differs from sum GA 358]"
+ },
+ {
+  "id": "press-20080603-chile-torneo-apertura-2008-everton-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-03",
+  "effective": "2008-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080603-chile-torneo-apertura-2008-everton-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2008: champion Everton (4th title), runner-up Colo-Colo; finals 28 May 2008 Colo-Colo 2-0 Everton and 3 June 2008 Everton 3-0 Colo-Colo (3-2 on aggregate; venues not printed). Top scorer Lucas Barrios (Colo-Colo) 19; Apertura started 25 January 2008; play-off Cobresal 2-2 Cobreloa (Cobreloa won 4-2 on penalties). Deduction: Deportes Concepción lost 9 points for ineligible players (round 2) in the first-phase table; the Group 4 table footnote says 6 points, and its 7-3-9 record (24 points) and printed 15 do not reconcile with either. Flags: group tables 1-4 (also read, not staged) differ from the first-phase table for Cobresal, Santiago Morning, Ñublense, Universidad de Concepción, Deportes Concepción, Provincial Osorno (GA 28 v 38) and Huachipato; the page flags the relegation-table formula as garbled. Apertura first phase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Ñublense 19 12-5-2 28:14 41; 2. Universidad Católica 19 11-3-5 37:19 36; 3. O'Higgins 19 10-6-3 30:17 36; 4. Audax Italiano 19 11-1-7 35:25 34; 5. Everton 19 10-2-7 34:30 32; 6. Cobresal 19 9-4-6 35:26 31; 7. Universidad de Chile 19 9-3-7 28:23 30; 8. Santiago Morning 19 9-3-7 35:42 30; 9. Colo-Colo 19 7-6-6 35:29 27; 10. Huachipato 19 7-6-6 29:29 27; 11. Deportes La Serena 19 7-5-7 29:29 26; 12. Palestino 19 7-3-9 28:27 24; 13. Unión Española 19 7-3-9 20:27 24; 14. Rangers 19 6-6-7 23:25 24; 15. Cobreloa 19 6-5-8 25:29 23; 16. Universidad de Concepción 19 6-3-10 27:33 21; 17. Deportes Antofagasta 19 4-5-10 16:29 17; 18. Provincial Osorno 19 5-1-13 19:38 16; 19. Deportes Concepción 19 7-3-9 33:37 15 (9 points deducted, ineligible players); 20. Deportes Melipilla 19 3-1-15 22:40 10 [checked in code; flags (kept as printed): Deportes Concepción: printed 15 points, 3W+D=24 (9 points deducted, ineligible players)]"
+ },
+ {
+  "id": "press-20081231-chile-torneo-clausura-2008-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20081231-chile-torneo-clausura-2008-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Clausura 2008: champion Colo-Colo (28th title), runner-up and final scores not readable (the knock-out bracket is garbled; Cobreloa and Colo-Colo are listed in the knock-out rounds); top scorer Lucas Barrios (Colo-Colo) 18 (season 37); Clausura began 21 June 2008; play-off Everton 0-3 Cobreloa. Relegated: Antofagasta, Deportes Concepción, Melipilla, Provincial Osorno; play-offs Coquimbo Unido 1-5 Universidad de Concepción (0-2, 1-3) and Puerto Montt 4-5 Unión Española (1-2, 3-3) kept the university and Unión up. Date placeholder (year only). Flags: Deportes Concepción withdrew from the Clausura (aggregate row 19 played, printed 18 points v 24 from 7-3-9); the aggregate table's relegation tags are misplaced as printed. Clausura first phase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 18 12-2-4 39:21 38; 2. Colo-Colo 18 10-3-5 32:19 33; 3. Palestino 18 10-3-5 29:22 33; 4. Rangers 18 9-3-6 25:25 30; 5. Universidad Católica 18 9-2-7 37:33 29; 6. Everton 18 9-1-8 28:25 28; 7. O'Higgins 18 8-4-6 39:35 28; 8. Huachipato 18 8-3-7 33:25 27; 9. Cobreloa 18 8-3-7 34:32 27; 10. Deportes La Serena 18 7-6-5 37:34 27; 11. Santiago Morning 18 7-5-6 30:32 26; 12. Unión Española 18 7-4-7 27:31 25; 13. Audax Italiano 18 6-6-6 25:25 24; 14. Deportes Antofagasta 18 7-2-9 20:27 23; 15. Universidad de Concepción 18 5-6-7 32:32 21; 16. Cobresal 18 5-6-7 24:26 21; 17. Ñublense 18 3-8-7 21:29 17; 18. Deportes Melipilla 18 3-2-13 19:38 11; 19. Provincial Osorno 18 3-1-14 20:40 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] 2008 aggregate table (Apertura + Clausura) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 37 21-5-11 67:44 68; 2. Universidad Católica 37 20-5-12 74:52 65; 3. O'Higgins 37 18-10-9 69:52 64; 4. Everton 37 19-3-15 62:55 60; 5. Colo-Colo 37 17-9-11 67:48 60; 6. Audax Italiano 37 17-7-13 60:50 58; 7. Ñublense 37 15-13-9 49:43 58; 8. Palestino 37 17-6-14 57:49 57; 9. Santiago Morning 37 16-8-13 65:74 56; 10. Huachipato 37 15-9-13 62:54 54; 11. Rangers 37 15-9-13 48:50 54; 12. Deportes La Serena 37 14-11-12 66:63 53; 13. Cobresal 37 14-10-13 59:52 52; 14. Cobreloa 37 14-8-15 59:61 50; 15. Unión Española 37 14-7-16 48:59 49; 16. Universidad de Concepción 37 11-9-17 59:65 42; 17. Deportes Antofagasta 37 11-7-19 36:56 40; 18. Provincial Osorno 37 8-2-27 38:77 26; 19. Deportes Melipilla 37 6-3-28 41:78 21; 20. Deportes Concepción 19 7-3-9 33:37 18 [checked in code; flags (kept as printed): Deportes Concepción: printed 18 points, 3W+D=24]"
+ },
+ {
+  "id": "press-20090628-chile-torneo-apertura-2009-universidad-de-chile-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-06-28",
+  "effective": "2009-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090628-chile-torneo-apertura-2009-universidad-de-chile-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2009: champion Universidad de Chile (13th title); runner-up not clearly stated (the bracket appears to show Audax Italiano; final 6-5 on aggregate with legs 4-2 and 1-4 as the garbled bracket reads, venues not listed); Apertura 31 January to 28 June 2009 (28 June is the printed end of the tournament and is used as the date); top scorer Esteban Paredes (Santiago Morning) 17. Sudamericana play-off 16 July 2009 at Coquimbo: Universidad de Concepción 1-3 Universidad de Chile. Relegated for the season: Curicó Unido, Rangers, Municipal Iquique. No deductions in the Apertura table. Apertura classification stage (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Unión Española 17 12-2-3 38:17 38; 2. Universidad de Chile 17 9-4-4 33:21 31; 3. Everton 17 7-7-3 24:17 28; 4. Santiago Morning 17 8-3-6 41:29 27; 5. Universidad Católica 17 8-3-6 26:18 27; 6. Municipal Iquique 17 7-5-5 27:23 26; 7. Audax Italiano 17 7-4-6 25:20 25; 8. O'Higgins 17 7-4-6 25:26 25; 9. Huachipato 17 7-4-6 26:29 25; 10. Cobreloa 17 7-3-7 24:25 24; 11. Universidad de Concepción 17 6-5-6 24:25 23; 12. Ñublense 17 5-5-7 16:23 20; 13. Colo-Colo 17 5-4-8 28:28 19; 14. Curicó Unido 17 5-4-8 24:28 19; 15. Cobresal 17 4-7-6 23:34 19; 16. Palestino 17 5-2-10 18:37 17; 17. Rangers 17 3-5-9 20:28 14; 18. Deportes La Serena 17 3-5-9 19:32 14 [checked in code; flags (kept as printed): sum GF 461 differs from sum GA 460]"
+ },
+ {
+  "id": "press-20091216-chile-torneo-clausura-2009-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-16",
+  "effective": "2009-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20091216-chile-torneo-clausura-2009-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_Primera_Divisi%C3%B3n_de_Chile_season"
+  ],
+  "notes": "R-269: Torneo Clausura 2009: champion Colo-Colo (29th title); runner-up not determined (bracket too garbled; Colo-Colo's aggregate printed as 6); Clausura 12 July to 16 December 2009 (16 December is the printed end and is used as the date); top scorer Diego Rivarola (Santiago Morning) 13 (season: Esteban Paredes 25). Deductions: Rangers 3 points (six foreign players against Cobreloa) and Curicó Unido 3 points (excess foreign players against Universidad de Concepción). Relegation/promotion play-offs: Palestino v San Marcos de Arica 2-0, 0-2 (3-3 aggregate, Palestino won 4-2 on penalties); Curicó Unido v San Luis 2-1, 0-3 (3-3 aggregate, San Luis won on goal difference). The table is labelled updated to 8 November 2009. Clausura classification stage (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 17 11-5-1 43:13 38; 2. Deportes La Serena 17 11-0-6 31:19 33; 3. Audax Italiano 17 9-5-3 26:22 32; 4. Colo-Colo 17 8-4-5 28:19 28; 5. Universidad de Concepción 17 8-3-6 23:23 27; 6. Santiago Morning 17 8-2-7 22:25 26; 7. Unión Española 17 7-4-6 30:30 25; 8. Everton 17 7-4-6 19:20 25; 9. Rangers 17 7-3-7 26:27 21 (3 points deducted, six foreign players v Cobreloa); 10. Universidad de Chile 17 5-6-6 23:25 21; 11. Cobresal 17 5-5-7 18:17 20; 12. Palestino 17 5-5-7 16:20 20; 13. Cobreloa 17 6-1-10 21:22 19; 14. Ñublense 17 5-4-8 15:21 19; 15. O'Higgins 17 4-7-6 17:23 19; 16. Huachipato 17 5-2-10 21:29 17; 17. Curicó Unido 17 4-8-5 16:25 17 (3 points deducted, excess foreign players v Universidad de Concepción); 18. Municipal Iquique 17 1-6-10 21:36 9 [checked in code; flags (kept as printed): Rangers: printed 21 points, 3W+D=24 (3 points deducted, six foreign players v Cobreloa); Curicó Unido: printed 17 points, 3W+D=20 (3 points deducted, excess foreign players v Universidad de Concepción)] 2009 aggregate relegation table (Apertura + Clausura) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 34 19-8-7 69:31 65; 2. Unión Española 34 19-5-10 68:47 62; 3. Audax Italiano 34 16-9-9 51:42 57; 4. Santiago Morning 34 16-5-13 63:54 53; 5. Everton 34 14-11-9 43:37 53; 6. Universidad de Chile 34 14-10-10 56:46 52; 7. Universidad de Concepción 34 14-8-12 47:48 50; 8. Deportes La Serena 34 14-5-15 50:51 47; 9. Colo-Colo 34 13-8-13 56:47 47; 10. O'Higgins 34 11-11-12 42:49 44; 11. Cobreloa 34 13-4-17 45:47 43; 12. Huachipato 34 12-6-16 47:58 42; 13. Ñublense 34 10-9-15 31:44 39; 14. Cobresal 34 9-12-13 41:51 39; 15. Palestino 34 10-7-17 34:57 37; 16. Curicó Unido 34 9-12-13 39:53 36 (3 points deducted); 17. Rangers 34 10-8-16 46:55 35 (3 points deducted); 18. Municipal Iquique 34 8-11-15 48:59 35 [checked in code; flags (kept as printed): Curicó Unido: printed 36 points, 3W+D=39 (3 points deducted); Rangers: printed 35 points, 3W+D=38 (3 points deducted)]"
+ },
+ {
+  "id": "press-20070617-colombia-torneo-apertura-2007-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-06-17",
+  "effective": "2007-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070617-colombia-torneo-apertura-2007-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2007 (Categoría Primera A): champion Atlético Nacional, runner-up Atlético Huila; final 13 June 2007 Atlético Huila 0-1 Atlético Nacional (Neiva), 17 June 2007 Atlético Nacional 2-1 Atlético Huila (Medellín), 3-1 on aggregate. Began 4 February 2007, league stage to 12 May. Relegated: Real Cartagena (Envigado promoted). Flags: the standings say 'last updated May 12, 2008'; the Mustang Cup edition numbers conflict (Apertura 65th, Finalización 63rd); Apertura note 4 says a match was played until minute 80 because of rain and declared finished. No deductions printed. Top scorers not on the page read. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 18 9-7-2 33:20 34; 2. Cúcuta Deportivo 18 10-3-5 28:17 33; 3. Atlético Nacional 18 9-5-4 32:20 32; 4. Millonarios 18 8-6-4 26:17 30; 5. Boyacá Chicó 18 9-3-6 20:16 30; 6. Independiente Medellín 18 8-5-5 33:31 29; 7. Santa Fe 18 8-5-5 23:21 29; 8. Atlético Huila 18 9-1-8 24:23 28; 9. Atlético Bucaramanga 18 7-6-5 23:21 27; 10. Deportivo Pasto 18 6-5-7 19:21 23; 11. Atlético Junior 18 5-8-5 22:26 23; 12. Deportes Tolima 18 6-2-10 26:28 20; 13. América de Cali 18 4-7-7 24:33 19; 14. Once Caldas 18 4-6-8 18:25 18; 15. Deportes Quindío 18 4-6-8 14:22 18; 16. Real Cartagena 18 3-8-7 14:22 17; 17. Deportivo Pereira 18 3-6-9 14:21 15; 18. La Equidad 18 2-7-9 21:28 13 [checked in code; flags (kept as printed): sum GF 414 differs from sum GA 412] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 4-1-1 12:4 13; 2. Deportivo Cali 6 3-2-1 8:6 11; 3. Boyacá Chicó 6 2-0-4 10:12 6; 4. Santa Fe 6 1-1-4 4:12 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Huila 6 3-2-1 8:8 11; 2. Cúcuta Deportivo 6 2-3-1 9:5 9; 3. Millonarios 6 3-0-3 7:8 9; 4. Independiente Medellín 6 0-3-3 6:9 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20071219-colombia-torneo-finalizacion-2007-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-19",
+  "effective": "2007-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071219-colombia-torneo-finalizacion-2007-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Finalización 2007 (Categoría Primera A): champion Atlético Nacional, runner-up La Equidad; final 16 December 2007 La Equidad 0-3 Atlético Nacional (Bogotá), 19 December 2007 Atlético Nacional 0-0 La Equidad (Medellín), 3-0 on aggregate. The page gives the start as 15 July 2007 while fixture 1 is dated 22 July; the fixture numbering after fixture 1 is garbled (next label 22). No deductions printed. Zero goal differences are blank in the group tables. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 18 11-5-2 28:12 38; 2. La Equidad 18 10-4-4 27:18 34; 3. América de Cali 18 10-4-4 23:15 34; 4. Deportes Tolima 18 10-3-5 26:17 33; 5. Cúcuta Deportivo 18 9-5-4 30:19 32; 6. Deportivo Pasto 18 8-6-4 28:16 30; 7. Once Caldas 18 8-5-5 29:22 29; 8. Boyacá Chicó 18 7-6-5 20:18 27; 9. Deportes Quindío 18 8-2-8 29:27 26; 10. Independiente Medellín 18 8-1-9 22:25 25; 11. Millonarios 18 5-5-8 18:28 20; 12. Deportivo Cali 18 3-9-6 18:20 18; 13. Atlético Junior 18 5-3-10 17:28 18; 14. Atlético Bucaramanga 18 5-2-11 20:28 17; 15. Atlético Huila 18 3-8-7 17:27 17; 16. Deportivo Pereira 18 3-8-7 15:25 17; 17. Real Cartagena 18 3-5-10 16:25 13; 18. Santa Fe 18 2-7-9 16:30 13 [checked in code; flags (kept as printed): Real Cartagena: printed 13 points, 3W+D=14; sum GF 399 differs from sum GA 400] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 3-2-1 8:5 11; 2. América de Cali 6 3-1-2 6:6 10; 3. Once Caldas 6 2-1-3 4:5 7; 4. Cúcuta Deportivo 6 1-2-3 6:8 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. La Equidad 6 3-3-0 6:3 12; 2. Deportivo Pasto 6 2-2-2 5:3 8; 3. Deportes Tolima 6 1-3-2 6:6 6; 4. Boyacá Chicó 6 0-4-2 2:7 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20080706-colombia-torneo-apertura-2008-boyaca-chico-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-07-06",
+  "effective": "2008-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080706-colombia-torneo-apertura-2008-boyaca-chico-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2008 (Categoría Primera A): champion Boyacá Chicó (first title), runner-up América de Cali; final 2 and 6 July 2008, 1-1 on aggregate, Boyacá Chicó won 4-2 on penalties. Season 1 February to 21 December 2008. Top scorers Iván Velásquez (Quindío) and Miguel Caneo (Chicó) 13 each. Relegated: Atlético Bucaramanga (Envigado stayed up over Deportivo Rionegro, 3-1 on aggregate, in the promotion/relegation play-off). Flag: Deportivo Cali's Group B row prints 5 played against W+D-L of 6. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. La Equidad 18 10-5-3 25:13 35; 2. Boyacá Chicó 18 9-5-4 30:19 32; 3. Santa Fe 18 9-4-5 25:18 31; 4. Independiente Medellín 18 8-5-5 26:14 29; 5. Envigado 18 8-4-6 20:20 28; 6. Deportivo Cali 18 7-6-5 19:21 27; 7. América de Cali 18 8-2-8 34:28 26; 8. Deportes Quindío 18 6-7-5 25:22 25; 9. Cúcuta Deportivo 18 7-4-7 20:17 25; 10. Atlético Bucaramanga 18 8-1-9 20:24 25; 11. Millonarios 18 6-6-6 23:23 24; 12. Junior 18 7-3-8 21:23 24; 13. Atlético Huila 18 5-8-5 25:25 23; 14. Atlético Nacional 18 7-1-10 16:19 22; 15. Once Caldas 18 5-4-9 20:28 19; 16. Pasto 18 5-4-9 15:24 19; 17. Pereira 18 5-4-9 21:33 19; 18. Tolima 18 4-3-11 21:35 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 6 4-1-1 11:4 13; 2. Envigado 6 2-2-2 8:9 8; 3. Santa Fe 6 2-1-3 6:8 7; 4. La Equidad 6 1-2-3 4:8 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. Boyacá Chicó 6 2-4-0 9:7 10; 2. Independiente Medellín 6 2-3-1 10:4 9; 3. Deportes Quindío 6 1-3-2 5:6 6; 4. Deportivo Cali 5 1-2-3 6:13 5 [checked in code; flags (kept as printed): Deportivo Cali: W+D+L=6, printed played 5]"
+ },
+ {
+  "id": "press-20081221-colombia-torneo-finalizacion-2008-america-de-cali-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-21",
+  "effective": "2008-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20081221-colombia-torneo-finalizacion-2008-america-de-cali-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Finalización 2008 (Categoría Primera A): champion América de Cali (13th title), runner-up Independiente Medellín; final 17 December 2008 (0-1) and 21 December 2008 (3-1), 4-1 on aggregate. Top scorer Fredy Montero (Deportivo Cali) 16. The table is noted 'updated to match(es) played on unknown'; the Group B rows are printed in the order 1, 3, 2, 4 (garbled order). No deductions printed. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 10-3-5 22:16 33; 2. Junior 18 10-1-7 27:19 31; 3. Atlético Nacional 18 9-3-6 20:19 30; 4. América de Cali 18 8-5-5 25:17 29; 5. Independiente Medellín 18 9-2-7 24:19 29; 6. Deportivo Pereira 18 8-5-5 23:20 29; 7. La Equidad 18 8-5-5 18:16 29; 8. Deportivo Cali 18 9-1-8 30:21 28; 9. Millonarios 18 8-4-6 26:18 28; 10. Once Caldas 18 7-6-5 20:20 27; 11. Santa Fe 18 7-5-6 18:15 26; 12. Envigado 18 5-6-7 19:19 21; 13. Deportes Quindío 18 5-6-7 16:22 21; 14. Boyacá Chicó 18 6-2-10 17:24 20; 15. Atlético Bucaramanga 18 4-8-6 13:23 20; 16. Deportivo Pasto 18 3-7-8 9:17 16; 17. Atlético Huila 18 3-6-9 17:26 15; 18. Cúcuta Deportivo 18 4-3-11 9:22 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 6 3-2-1 8:8 11; 2. Deportes Tolima 6 3-1-2 11:9 10; 3. La Equidad 6 2-1-3 10:8 7; 4. Atlético Nacional 6 0-4-2 4:8 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 6 3-2-1 10:6 11; 2. Deportivo Pereira 6 3-0-3 9:13 9; 3. Junior 6 2-1-3 9:8 7; 4. Deportivo Cali 6 2-1-3 8:9 7 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20090628-colombia-torneo-apertura-2009-once-caldas-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-06-28",
+  "effective": "2009-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090628-colombia-torneo-apertura-2009-once-caldas-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2009 (Categoría Primera A): champion Once Caldas (3rd title), runner-up Junior; final 24 June 2009 (Palogrande) Once Caldas 2-1 Junior and 28 June 2009 (Metropolitano) Junior 1-3 Once Caldas, 5-2 on aggregate. Apertura 6 February to 28 June 2009. Top scorer Teófilo Gutiérrez (Junior) 16. Relegated for the year: Deportivo Pasto; the Pereira v Bucaramanga relegation play-off (2-1 and 3-2) names no winner in words and is not inferred. No deductions printed. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 10-2-6 21:16 32; 2. Junior 18 9-4-5 30:18 31; 3. Cúcuta Deportivo 18 9-4-5 16:14 31; 4. Boyacá Chicó 18 8-6-4 24:22 30; 5. Deportivo Cali 18 8-5-5 23:17 29; 6. La Equidad 18 8-5-5 20:18 29; 7. Envigado 18 8-5-5 22:24 29; 8. Once Caldas 18 7-7-4 23:14 28; 9. Quindío 18 7-4-7 23:23 25; 10. Real Cartagena 18 7-4-7 23:24 25; 11. América 18 7-3-8 24:21 24; 12. Deportivo Pereira 18 7-3-8 26:25 24; 13. Huila 18 7-3-8 21:26 24; 14. Santa Fe 18 5-6-7 20:25 21; 15. Millonarios 18 3-8-7 16:20 17; 16. Deportivo Pasto 18 4-5-9 12:17 17; 17. Atlético Nacional 18 3-7-8 16:25 16; 18. Independiente Medellín 18 2-5-11 18:29 11 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 6 3-1-2 11:10 10; 2. La Equidad 6 2-3-1 5:4 9; 3. Deportes Tolima 6 2-2-2 4:4 8; 4. Boyacá Chicó 6 1-2-3 4:6 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. Junior 6 2-3-1 11:6 9; 2. Deportivo Cali 6 2-3-1 8:7 9; 3. Cúcuta Deportivo 6 1-3-2 6:9 6; 4. Envigado 6 1-3-2 5:8 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20091220-colombia-torneo-finalizacion-2009-independiente-medellin-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-20",
+  "effective": "2009-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20091220-colombia-torneo-finalizacion-2009-independiente-medellin-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Finalización 2009 (Categoría Primera A): champion Independiente Medellín (5th title), runner-up Atlético Huila; final 16 December 2009 (Plazas Alcid, Neiva) Atlético Huila 0-1 Independiente Medellín and 20 December 2009 (Atanasio Girardot) Independiente Medellín 2-2 Atlético Huila, 3-2 on aggregate. Played 10 June to 20 December 2009. Top scorer Jackson Martínez (Independiente Medellín) 18 (season: Teófilo Gutiérrez 30). No deductions printed. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 18 12-2-4 29:18 38; 2. Santa Fe 18 8-6-4 31:24 30; 3. Huila 18 8-6-4 27:24 30; 4. Deportivo Pereira 18 7-8-3 21:9 29; 5. Deportes Tolima 18 8-5-5 25:23 29; 6. Junior 18 8-3-7 35:25 27; 7. Atlético Nacional 18 6-9-3 21:19 27; 8. Real Cartagena 18 7-6-5 30:30 27; 9. Millonarios 18 6-8-4 24:20 26; 10. Deportivo Pasto 18 7-5-6 24:25 26; 11. Boyacá Chicó 18 6-6-6 32:31 24; 12. Deportivo Cali 18 6-4-8 30:32 22; 13. Quindío 18 6-3-9 22:31 21; 14. Cúcuta Deportivo 18 4-6-8 15:16 18; 15. La Equidad 18 2-11-5 17:24 17; 16. Once Caldas 18 4-5-9 23:35 17; 17. América 18 1-10-7 20:29 13; 18. Envigado 18 1-7-10 32:43 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 6 4-2-0 12:6 14; 2. Junior 6 2-3-1 7:5 9; 3. Deportivo Pereira 6 1-2-3 9:11 5; 4. Real Cartagena 6 1-1-4 5:11 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. Huila 6 3-2-1 8:5 11; 2. Atlético Nacional 6 3-1-2 10:7 10; 3. Santa Fe 6 2-1-3 6:11 7; 4. Deportes Tolima 6 1-2-3 9:10 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20100602-colombia-torneo-apertura-2010-junior-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-06-02",
+  "effective": "2010-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20100602-colombia-torneo-apertura-2010-junior-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Apertura 2010 (Categoría Primera A): champion Junior (6th title), runner-up La Equidad; final 26 May 2010 (Bogotá) La Equidad 1-0 Junior and 2 June 2010 (Barranquilla) Junior 3-1 La Equidad. Top scorers Carlos Rentería and Carlos Bacca 12 each (the page gives Rentería's birth year as 1995 in the infobox and 1986 in the semi-final text). Relegated: Cortuluá (Envigado beat Deportivo Pasto 1-0 and 2-0 in the play-off); the aggregate table marks Envigado 16th and Cortuluá 17th while the relegation table lists them 17th and 18th. No deductions printed; the page was read to 100,000 of 106,808 characters. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 10-4-4 36:22 34; 2. Independiente Medellín 18 9-6-3 29:17 33; 3. Junior 18 9-5-4 28:17 32; 4. La Equidad 18 9-4-5 29:25 31; 5. Deportivo Cali 18 9-3-6 28:20 30; 6. Santa Fe 18 9-3-6 25:23 30; 7. Boyacá Chicó 18 8-5-5 25:24 29; 8. Atlético Nacional 18 9-1-8 28:24 28; 9. Real Cartagena 18 8-4-6 24:26 28; 10. Once Caldas 18 7-4-7 32:28 25; 11. Huila 18 6-6-6 30:26 24; 12. Envigado 18 6-5-7 23:30 23; 13. Cúcuta Deportivo 18 5-5-8 14:21 20; 14. Millonarios 18 5-4-9 22:29 19; 15. Deportivo Pereira 18 4-6-8 23:28 18; 16. América 18 4-4-10 18:28 16; 17. Cortuluá 18 4-3-11 19:32 15; 18. Quindío 18 4-2-12 9:22 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-final A (two matches each) (columns: team, played, W-D-L, GF:GA, points): 1. La Equidad 2 0-2-0 3:3 2; 2. Deportes Tolima 2 0-2-0 3:3 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Semi-final B (columns: team, played, W-D-L, GF:GA, points): 1. Junior 2 1-0-1 3:2 3; 2. Independiente Medellín 2 1-0-1 2:3 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20101219-colombia-torneo-finalizacion-2010-once-caldas-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-12-19",
+  "effective": "2010-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20101219-colombia-torneo-finalizacion-2010-once-caldas-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_Categor%C3%ADa_Primera_A_season"
+  ],
+  "notes": "R-269: Torneo Finalización 2010 (Categoría Primera A): champion Once Caldas (4th title), runner-up Deportes Tolima; final 15 December 2010 (Ibagué) Deportes Tolima 2-1 Once Caldas and 19 December 2010 (Manizales) Once Caldas 3-1 Deportes Tolima. Began 17 July; top scorers Wilder Medina and Dayro Moreno 16 each. The finals table is marked 'citation needed' and the date sentence is garbled. No deductions printed. Primera fase (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 18 11-3-4 35:15 36; 2. Once Caldas 18 11-3-4 34:26 36; 3. Santa Fe 18 10-5-3 26:13 35; 4. Atlético Nacional 18 10-3-5 25:23 33; 5. Quindío 18 9-4-5 25:20 31; 6. Huila 18 8-6-4 28:24 30; 7. Cúcuta Deportivo 18 8-4-6 24:18 28; 8. La Equidad 18 8-4-6 23:23 28; 9. Deportivo Cali 18 6-8-4 31:23 26; 10. América 18 7-4-7 25:23 25; 11. Independiente Medellín 18 5-9-4 22:22 24; 12. Millonarios 18 6-4-8 25:25 22; 13. Boyacá Chicó 18 5-6-7 16:26 21; 14. Junior 18 2-10-6 21:28 16; 15. Real Cartagena 18 3-6-9 17:29 15; 16. Cortuluá 18 3-4-11 14:30 13; 17. Deportivo Pereira 18 0-9-9 12:22 9; 18. Envigado 18 1-6-11 19:32 9 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group A (columns: team, played, W-D-L, GF:GA, points): 1. Deportes Tolima 6 3-2-1 11:9 11; 2. Santa Fe 6 3-1-2 8:6 10; 3. Huila 6 2-1-3 9:10 7; 4. La Equidad 6 1-2-3 4:7 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Cuadrangular Group B (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 6 4-1-1 14:7 13; 2. Cúcuta Deportivo 6 2-3-1 7:6 9; 3. Quindío 6 2-0-4 7:12 6; 4. Atlético Nacional 6 1-2-3 9:12 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20071216-ecuador-serie-a-2007-ldu-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-16",
+  "effective": "2007-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071216-ecuador-serie-a-2007-ldu-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2007"
+  ],
+  "notes": "R-269: Serie A 2007: champion Liga Deportiva Universitaria de Quito (9th title; clinched on 5 December with two rounds to spare after a 2-0 home win over El Nacional), runner-up Deportivo Cuenca, third Olmedo; first stage began 10 February, second stage 13 July, Liguilla Final ended 16 December 2007; top scorer Juan Carlos Ferreyra (Deportivo Cuenca) 17; relegated Imbabura (to Serie B 2008). Bonus points for Liguilla qualification are not included in the printed points of the stage tables (Olmedo 3, Cuenca 2, Liga 1 in the first stage; Liga 3, El Nacional 2, Deportivo Quito 1 in the second); the Liguilla points include the printed bonus (Bonif.: Liga 4, Cuenca 2, Olmedo 3, Azogues 0, El Nacional 2, Deportivo Quito 1). Primera etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Olmedo 18 11-4-3 27:15 37 (bonus +3 not included); 2. Deportivo Cuenca 18 10-2-6 26:19 32 (bonus +2); 3. Liga de Quito 18 8-4-6 36:26 28 (bonus +1); 4. Deportivo Azogues 18 8-4-6 26:26 28; 5. El Nacional 18 8-3-7 37:27 27; 6. Deportivo Quito 18 5-6-7 21:26 21; 7. Barcelona 18 5-5-8 19:28 20; 8. Imbabura 18 5-5-8 21:33 20; 9. Macará 18 5-3-10 25:31 18; 10. Emelec 18 4-6-8 23:30 18 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Liga de Quito 18 10-3-5 28:11 33 (bonus +3); 2. El Nacional 18 9-5-4 24:18 32 (bonus +2); 3. Deportivo Quito 18 9-2-7 22:15 29 (bonus +1); 4. Emelec 18 8-2-8 23:21 26; 5. Deportivo Azogues 18 7-3-8 20:25 24; 6. Barcelona 18 7-3-8 19:25 24; 7. Olmedo 18 5-7-6 13:15 22; 8. Macará 18 5-6-7 21:25 21; 9. Deportivo Cuenca 18 5-4-9 22:25 19; 10. Imbabura 18 4-7-7 18:30 19 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Liga de Quito 36 18-7-11 64:37 61; 2. El Nacional 36 17-8-11 61:45 59; 3. Olmedo 36 16-11-9 40:30 59; 4. Deportivo Azogues 36 15-7-14 46:51 52; 5. Deportivo Cuenca 36 15-6-15 48:44 51; 6. Deportivo Quito 36 14-8-14 43:41 50; 7. Emelec 36 12-8-16 46:51 44; 8. Barcelona 36 12-8-16 38:53 44; 9. Macará 36 10-9-17 46:56 39; 10. Imbabura 36 9-12-15 39:63 39 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Liguilla Final (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Liga de Quito 10 7-2-1 13:4 27 (bonus 4 included); 2. Deportivo Cuenca 10 4-6-0 12:5 20 (bonus 2 included); 3. Olmedo 10 4-4-2 9:5 19 (bonus 3 included); 4. Deportivo Azogues 10 4-2-4 8:8 14 (bonus 0); 5. El Nacional 10 1-3-6 10:18 8 (bonus 2 included); 6. Deportivo Quito 10 1-1-8 6:18 5 (bonus 1 included) [checked in code; flags (kept as printed): Liga de Quito: printed 27 points, 3W+D=23 (bonus 4 included); Deportivo Cuenca: printed 20 points, 3W+D=18 (bonus 2 included); Olmedo: printed 19 points, 3W+D=16 (bonus 3 included); El Nacional: printed 8 points, 3W+D=6 (bonus 2 included); Deportivo Quito: printed 5 points, 3W+D=4 (bonus 1 included)] Liguilla matches (home first, as printed in the grid): Azogues 1-1 Cuenca, Azogues 0-1 Liga, Azogues 2-1 El Nacional, Azogues 1-0 Olmedo, Azogues 1-0 Deportivo Quito; Cuenca 1-0 Azogues, Cuenca 0-0 Liga, Cuenca 3-1 El Nacional, Cuenca 0-0 Olmedo, Cuenca 2-1 Deportivo Quito; Liga 2-0 Azogues, Liga 1-1 Cuenca, Liga 2-0 El Nacional, Liga 1-0 Olmedo, Liga 1-0 Deportivo Quito; El Nacional 0-2 Azogues, 1-1 Cuenca, 0-2 Liga, 2-2 Olmedo, 3-1 Deportivo Quito; Olmedo 1-0 Azogues, 0-0 Cuenca, 2-0 Liga, 1-1 El Nacional, 1-0 Deportivo Quito; Deportivo Quito 1-1 Azogues, 0-3 Cuenca, 1-3 Liga, 2-1 El Nacional, 0-2 Olmedo."
+ },
+ {
+  "id": "press-20081207-ecuador-serie-a-2008-deportivo-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-07",
+  "effective": "2008-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20081207-ecuador-serie-a-2008-deportivo-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2008"
+  ],
+  "notes": "R-269: Serie A 2008: champion Deportivo Quito (3rd title), runner-up Liga de Quito, third and fourth Deportivo Cuenca and El Nacional; 8 February to 7 December 2008; top scorer Pablo Palacios (Barcelona) 20; relegated Universidad Católica and Deportivo Azogues. Liguilla Final matches named for the last matchday: Deportivo Quito 0-1 Deportivo Cuenca, Barcelona 1-1 El Nacional, Liga de Quito 4-3 Macará. Bonus points (Bonif.) are listed beside the rows: in the Liguilla table Deportivo Quito's 20 points equal 6 wins x 3 + 2 draws, so they exclude its +3 bonus, while the others' totals appear to include theirs (the table is inconsistent on this point as printed). Second stage was played in two groups of six (10 matches each). Primera etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 22 13-6-3 39:18 45 (bonus +3); 2. Liga de Quito 22 11-5-6 36:22 38 (bonus +2); 3. Deportivo Cuenca 22 10-7-5 26:16 37 (bonus +1); 4. El Nacional 22 10-7-5 30:21 37; 5. Barcelona 22 9-8-5 34:27 35; 6. Espoli 22 9-4-9 31:29 31; 7. Macará 22 8-6-8 18:19 30; 8. Emelec 22 7-8-7 23:28 29; 9. Técnico Universitario 22 7-2-13 20:40 23; 10. Olmedo 22 3-9-10 15:27 18; 11. Universidad Católica 22 4-6-12 22:38 18; 12. Deportivo Azogues 22 3-8-11 22:31 17 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa, Grupo A (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 10 7-1-2 13:4 22 (bonus +1); 2. Deportivo Quito 10 5-2-3 14:7 17; 3. Olmedo 10 5-2-3 15:9 17; 4. El Nacional 10 4-1-5 7:11 13; 5. Emelec 10 4-1-5 7:15 13; 6. Deportivo Azogues 10 1-1-8 7:17 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa, Grupo B (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Macará 10 5-3-2 17:13 18 (bonus +1); 2. Liga de Quito 10 4-4-2 12:10 16; 3. Técnico Universitario 10 3-6-1 10:9 15; 4. Universidad Católica 10 3-3-4 14:16 12; 5. Deportivo Cuenca 10 2-4-4 12:13 10; 6. Espoli 10 2-2-6 7:11 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Tabla acumulada (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 32 18-8-6 53:25 62; 2. Barcelona 32 16-9-7 47:31 57; 3. Liga de Quito 32 15-9-8 48:32 54; 4. El Nacional 32 14-8-10 37:32 50; 5. Macará 32 13-9-10 35:32 48; 6. Deportivo Cuenca 32 12-11-9 38:29 47; 7. Emelec 32 11-9-12 30:43 42; 8. Espoli 32 11-6-15 38:40 39; 9. Técnico Universitario 32 10-8-14 30:49 38; 10. Olmedo 32 8-11-13 30:36 35; 11. Universidad Católica 32 7-9-16 36:54 30; 12. Deportivo Azogues 32 4-9-19 29:48 21 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Liguilla Final (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 10 6-2-2 12:5 20 (bonus +3, apparently not included); 2. Liga de Quito 10 5-1-4 15:14 18 (bonus +2); 3. Deportivo Cuenca 10 4-2-4 9:10 15 (bonus +1); 4. El Nacional 10 3-5-2 10:9 14; 5. Barcelona 10 2-6-2 10:11 13 (bonus +1); 6. Macará 10 0-4-6 12:19 5 (bonus +1) [checked in code; flags (kept as printed): Liga de Quito: printed 18 points, 3W+D=16 (bonus +2); Deportivo Cuenca: printed 15 points, 3W+D=14 (bonus +1); Barcelona: printed 13 points, 3W+D=12 (bonus +1); Macará: printed 5 points, 3W+D=4 (bonus +1)]"
+ },
+ {
+  "id": "press-20091205-ecuador-serie-a-2009-deportivo-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-05",
+  "effective": "2009-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20091205-ecuador-serie-a-2009-deportivo-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2009"
+  ],
+  "notes": "R-269: Serie A 2009 (Copa Credife, 51st edition): champion Deportivo Quito (4th title, first back-to-back), runner-up Deportivo Cuenca, third Emelec, fourth Liga de Quito; 31 January to 7 December 2009 (12 clubs, 232 matches, 527 goals); final played 29 November and 5 December 2009, Deportivo Quito won 4-3 on aggregate (the per-leg scores are not in the text read); top scorer Claudio Bieler (Liga de Quito) 22; relegated Liga de Portoviejo and Técnico Universitario per the introduction (the accumulated table was not in the 100,000 characters read, so this is not checked); Libertadores 2010 play-off Emelec beat Liga de Quito 2-0 on aggregate. Not read: third stage, accumulated table, finals detail, scorers. Bonus points: first stage Emelec +3, Liga de Quito +2, Macará +1 (the printed points exclude the bonus: Emelec 13 wins x 3 + 4 draws = 43); second stage Liga de Quito +1 in Group 1, Deportivo Quito +1 in Group 2. Both second-stage tables are marked 'Clasifica a la Tercera Etapa' on every row as printed. Primera etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 13-4-5 30:17 43 (bonus +3); 2. Liga de Quito 22 12-6-4 44:20 42 (bonus +2); 3. Macará 22 10-4-8 28:26 34 (bonus +1); 4. Olmedo 22 9-6-7 28:25 33; 5. Espoli 22 10-3-9 29:29 33; 6. El Nacional 22 8-5-9 24:21 29; 7. Deportivo Quito 22 8-4-10 18:21 28; 8. Liga de Portoviejo 22 8-4-10 22:35 28; 9. Barcelona 22 7-5-10 19:21 26; 10. Deportivo Cuenca 22 8-2-12 25:31 26; 11. Técnico Universitario 22 6-6-10 29:41 24; 12. Manta 22 6-5-11 15:24 23 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa, Grupo 1 (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Liga de Quito 12 6-4-2 18:10 22 (bonus +1); 2. Deportivo Cuenca 12 4-6-2 13:11 18; 3. El Nacional 12 4-3-5 17:11 15; 4. Barcelona 12 3-6-3 14:16 15; 5. Macará 12 2-6-4 11:12 12; 6. Liga de Portoviejo 12 3-2-7 8:20 11 [checked in code; flags (kept as printed): sum GF 81 differs from sum GA 80] Segunda etapa, Grupo 2 (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 12 7-2-3 14:8 23 (bonus +1); 2. Manta 12 6-3-3 17:13 21; 3. Emelec 12 5-3-4 17:12 18; 4. Olmedo 12 4-6-2 14:12 18; 5. Espoli 12 4-1-7 13:20 13; 6. Técnico Universitario 12 1-4-7 13:24 7 [checked in code; flags (kept as printed): sum GF 88 differs from sum GA 89]"
+ },
+ {
+  "id": "press-20101212-ecuador-serie-a-2010-ldu-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-12-12",
+  "effective": "2010-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20101212-ecuador-serie-a-2010-ldu-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2010"
+  ],
+  "notes": "R-269: Serie A 2010 (Copa Credife): champion Liga de Quito (10th title), runner-up Emelec, third Deportivo Quito; 5 February to 12 December 2010; final played 5 and 12 December, Liga de Quito won 2-1 on aggregate (individual scores not in the text read); top scorer Jaime Ayoví (Emelec) 23; Libertadores 2011 play-off Deportivo Quito beat Barcelona on away goals after 3-3. Relegation conflict: the text names Universidad Católica and Macará (11th and 12th in the cumulative table) while the 'Ascensos y descensos' table lists Liga de Portoviejo (11th) and Técnico Universitario (12th); the cumulative table, the final and the play-off rows were not in the 100,000 of 157,289 characters read. Printed Primera etapa columns are PTS, PJ, PG, PE, GP (losses), GF, GC; no bonus or deduction flagged. Primera etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 22 14-4-4 37:22 46; 2. Liga de Quito 22 12-8-2 36:10 44; 3. Barcelona 22 12-7-3 26:12 43; 4. Deportivo Quito 22 10-4-8 27:23 34; 5. Deportivo Cuenca 22 6-9-7 21:24 27; 6. El Nacional 22 5-10-7 34:27 25; 7. Independiente 22 5-10-7 26:31 25; 8. Manta 22 5-9-8 23:30 24; 9. Olmedo 22 5-8-9 18:27 23; 10. Espoli 22 6-4-12 22:41 22; 11. Universidad Católica 22 4-8-10 21:32 20; 12. Macará 22 3-9-10 22:34 18 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Segunda etapa (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Liga de Quito 22 14-5-3 42:17 47; 2. Emelec 22 13-7-2 29:12 46; 3. Deportivo Cuenca 22 12-5-5 32:25 41; 4. Deportivo Quito 22 11-4-7 35:22 37; 5. Barcelona 22 8-6-8 25:24 30; 6. El Nacional 22 8-5-9 23:23 29; 7. Manta 22 7-6-9 23:33 27; 8. Espoli 22 5-8-9 22:28 23; 9. Olmedo 22 6-5-11 20:33 23; 10. Macará 22 5-6-11 21:32 21; 11. Universidad Católica 22 5-5-12 27:37 20; 12. Independiente 22 5-4-13 23:36 19 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20071216-peru-campeonato-descentralizado-2007-universidad-san-martin-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-16",
+  "effective": "2007-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071216-peru-campeonato-descentralizado-2007-universidad-san-martin-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_2007"
+  ],
+  "notes": "R-269: Campeonato Descentralizado 2007: champion Universidad San Martín (Apertura winner and national champion on the aggregate table, first title), runner-up Coronel Bolognesi (infobox 'Segundo'; the body text names no runner-up; Bolognesi won the Clausura); 2 February to 16 December 2007 (Apertura 2 February to 10 June, Clausura 21 July to 16 December); top scorer Johan Fano (Universitario) 19; relegated Deportivo Municipal and Total Clean. Deduction: Alianza Lima lost 4 points (ADFP Cámara de Conciliación, debts to former players Gustavo Roverano and Raúl Vera), shown in the Apertura (31) and aggregate (65) rows. Apertura round 14: Coronel Bolognesi refused to play Sport Áncash, which was awarded a 2-0 walkover. Clausura: Municipal fielded its Under-20 squad in the last round after senior players refused to play over unpaid wages. Conflict kept: the infobox lists four promoted clubs (José Gálvez, Universidad César Vallejo, Juan Aurich, Atlético Minero), the body text two; the top-scorer table's 'Total Chalaco' is the club the standings call Total Clean. The final matches are not in the text read. Apertura (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad San Martín 22 13-5-4 44:22 44; 2. Cienciano 22 10-7-5 32:22 37; 3. Sport Áncash 22 9-7-6 30:22 34; 4. Sport Boys 22 9-7-6 33:29 34; 5. Universitario 22 9-5-8 31:31 32; 6. Alianza Lima 22 9-8-5 31:23 31 (4 points deducted); 7. Melgar 22 8-5-9 32:38 29; 8. Alianza Atlético 22 6-10-6 23:23 28; 9. Deportivo Municipal 22 6-6-10 25:30 24; 10. Sporting Cristal 22 5-7-10 25:35 22; 11. Total Clean 22 6-2-14 28:45 20; 12. Coronel Bolognesi 22 4-7-11 22:36 19 [checked in code; flags (kept as printed): Alianza Lima: printed 31 points, 3W+D=35 (4 points deducted)] Clausura (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Coronel Bolognesi 22 10-6-6 28:15 36; 2. Universitario 22 9-8-5 27:22 35; 3. Cienciano 22 10-4-8 35:28 34; 4. Alianza Lima 22 9-7-6 29:25 34; 5. Sport Áncash 22 9-6-7 26:27 33; 6. Sporting Cristal 22 7-9-6 21:23 30; 7. Universidad San Martín 22 7-6-9 25:24 27; 8. Melgar 22 5-11-6 18:17 26; 9. Alianza Atlético 22 6-8-8 17:22 26; 10. Total Clean 22 7-4-11 22:27 25; 11. Deportivo Municipal 22 6-6-10 24:38 24; 12. Sport Boys 22 4-11-7 25:28 23 [checked in code; flags (kept as printed): sum GF 297 differs from sum GA 296] Tabla acumulada (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad San Martín 44 20-11-13 69:44 71; 2. Cienciano 44 20-11-13 67:50 71; 3. Sport Áncash 44 18-13-13 56:49 67; 4. Universitario 44 18-13-13 58:53 67; 5. Alianza Lima 44 18-15-11 60:48 65 (4 points deducted); 6. Sport Boys 44 13-18-13 58:58 57; 7. Coronel Bolognesi 44 14-13-17 50:51 55; 8. Melgar 44 13-16-15 50:55 55; 9. Alianza Atlético 44 12-18-14 40:45 54; 10. Sporting Cristal 44 12-16-16 46:58 52; 11. Deportivo Municipal 44 12-12-20 49:68 48; 12. Total Clean 44 13-6-25 50:72 45 [checked in code; flags (kept as printed): Alianza Lima: printed 65 points, 3W+D=69 (4 points deducted); sum GF 653 differs from sum GA 651]"
+ },
+ {
+  "id": "press-20071212-bolivia-primera-division-2007-san-jose-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-12",
+  "effective": "2007-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20071212-bolivia-primera-division-2007-san-jose-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Bolivia_2007"
+  ],
+  "notes": "R-269: Primera División de Bolivia 2007: Apertura champion Real Potosí (first league title), runner-up Bolívar, third La Paz FC; Clausura champion San José (2nd league title, 3rd first-division title), runner-up La Paz FC, third Blooming; season 6 March to 19 December 2007; Clausura 22 July to 9 December. Format: Apertura a 22-round league of 12; Clausura two groups of six (two rounds plus two 'clásico inter-serie' matches, 12 games), top three of each into a Hexagonal Final (two rounds, 10 matchdays), group winners 1 bonus point, a tie for first decided by play-off. Championship play-off: 9 December 2007 La Paz FC 2-2 San José at the Hernando Siles (San José: Alex Da Rosa 20', Lisandro Moyano 90+1'; La Paz FC: Dayson Gualé 69', Ronald Gutiérrez 79'); 12 December 2007 San José 1-0 La Paz FC at the Jesús Bermúdez, Oruro (Da Rosa 32'); San José won the championship. Runner-up play-off Bolívar 1-2 La Paz FC (16 December, Cochabamba) and La Paz FC 2-1 Bolívar (19 December, La Paz). Relegated Destroyers; Aurora stayed up over Nacional Potosí (3-2, 0-2). Top scorers Diego Cabrera (Aurora) 14 in the Apertura, Juan Maraude (Real Mamoré) 16 in the Clausura. Deductions in the Apertura table as printed: San José lost 1 point and The Strongest gained 2 (fewer than seven national players, 16 May); Oriente Petrolero lost 3 points and Bolívar was credited points (three suspended players, 13 June), the amount added to Bolívar not stated. The Clausura Hexagonal table has no W-D-L or goals (points and goal difference only): 1. San José 10 played 18 points (+2, tied); 2. La Paz FC 10, 18 (+2, with group bonus); 3. Blooming 10, 15 (+4); 4. Real Mamoré 10, 15 (+1); 5. The Strongest 10, 12 (+4, group bonus); 6. Wilstermann 10, 7 (-13). Apertura (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Real Potosí 22 12-3-7 46:25 39; 2. Bolívar 22 10-4-8 32:37 37 (credited points, amount not stated); 3. La Paz FC 22 10-5-7 31:23 35; 4. Wilstermann 22 10-5-7 29:23 35; 5. Oriente Petrolero 22 10-7-5 33:30 34 (3 points deducted); 6. Blooming 22 10-1-11 32:35 31; 7. The Strongest 22 8-5-9 36:40 31 (2 points gained); 8. Aurora 22 8-5-9 37:34 28; 9. San José 22 8-4-10 36:35 27 (1 point deducted); 10. Destroyers 22 7-5-10 28:35 26; 11. Universitario 22 7-4-11 32:32 25; 12. Real Mamoré 22 7-3-12 26:49 24 [checked in code; flags (kept as printed): Bolívar: printed 37 points, 3W+D=34 (credited points, amount not stated); Oriente Petrolero: printed 34 points, 3W+D=37 (3 points deducted); The Strongest: printed 31 points, 3W+D=29 (2 points gained); Aurora: printed 28 points, 3W+D=29; San José: printed 27 points, 3W+D=28 (1 point deducted)] Clausura primera fase, Group A (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. The Strongest 12 6-3-3 23:14 21; 2. Blooming 12 6-3-3 14:10 21; 3. San José 12 4-5-3 18:17 17; 4. Universitario 12 4-3-5 18:18 15; 5. Aurora 12 3-5-4 13:17 14; 6. Destroyers 12 3-2-7 17:26 11 [checked in code; flags (kept as printed): sum GF 103 differs from sum GA 102] Clausura primera fase, Group B (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. La Paz FC 12 7-2-3 12:6 23 (1-point group bonus printed, 3W+D = 23 includes it); 2. Wilstermann 12 5-3-4 19:17 18; 3. Real Mamoré 12 5-2-5 15:13 17; 4. Real Potosí 12 4-4-4 17:14 16; 5. Bolívar 12 4-2-6 16:20 14; 6. Oriente Petrolero 12 4-0-8 10:20 12 [checked in code; flags (kept as printed): sum GF 89 differs from sum GA 90]"
+ },
+ {
+  "id": "press-20070513-venezuela-primera-division-2006-07-caracas-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-13",
+  "effective": "2007-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070513-venezuela-primera-division-2006-07-caracas-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Venezuela_2006-07"
+  ],
+  "notes": "R-269: Primera División de Venezuela 2006-07: champion Caracas FC (9th title), runner-up UA Maracaibo; started 6 August 2006; final first leg 6 May 2007 at the Pachencho Romero, Maracaibo, UA Maracaibo 0-1 Caracas FC (Vargas 64', attendance 30,000, referee Giovanny Perluzzo); second leg 13 May 2007 at the Brígido Iriarte, Caracas, Caracas FC 0-0 UA Maracaibo (attendance 12,000, referee Luis Márquez). Ten clubs, Torneo Apertura 2006, Torneo Clausura 2007 and an aggregate table (winners of the two tournaments to the Libertadores 2008, third of the aggregate to the qualifying round, fourth and fifth to the Sudamericana 2007). No relegation (the federation did not apply it while expanding to 18 clubs). Top scorer Robinson Rentería (Trujillanos) 19, then Alex Sinisterra (Zamora) 11; Daniel Arismendi, Wilson Carpintero and Daniel Delfino 10. No deductions mentioned. Printed columns PTS, JJ, JG, JE, JP, GF, GC, DG. Torneo Apertura 2006 (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 18 10-6-2 27:12 36; 2. UA Maracaibo 18 10-6-2 28:17 36; 3. Mineros de Guayana 18 7-6-5 27:24 27; 4. Deportivo Táchira FC 18 6-7-5 22:19 25; 5. Zamora FC 18 5-8-5 24:22 23; 6. Portuguesa FC 18 5-8-5 23:23 23; 7. Carabobo FC 18 4-9-5 17:22 21; 8. Aragua FC 18 4-7-7 21:24 19; 9. Trujillanos FC 18 3-5-10 21:31 14; 10. Monagas SC 18 1-8-9 14:30 11 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneo Clausura 2007 (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. UA Maracaibo 18 9-5-4 28:19 32; 2. Caracas FC 18 8-8-2 25:16 32; 3. Mineros de Guayana 18 7-6-5 26:24 27; 4. Zamora FC 18 7-5-6 24:18 26; 5. Carabobo FC 18 6-7-5 17:15 25; 6. Monagas SC 18 5-6-7 13:21 21; 7. Aragua FC 18 4-8-6 19:22 20; 8. Deportivo Táchira FC 18 3-10-5 22:25 19; 9. Portuguesa FC 18 5-4-9 19:26 19; 10. Trujillanos FC 18 4-5-9 20:27 17 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Acumulada (team, played, W-D-L, GF:GA, points) (columns: team, played, W-D-L, GF:GA, points): 1. Caracas FC 36 18-14-4 52:28 68; 2. UA Maracaibo 36 19-11-6 56:36 68; 3. Mineros de Guayana 36 14-12-10 53:48 54; 4. Zamora FC 36 12-13-11 48:40 49; 5. Carabobo FC 36 10-16-10 34:37 46; 6. Deportivo Táchira FC 36 9-17-10 44:44 44; 7. Portuguesa FC 36 10-12-14 42:49 42; 8. Aragua FC 36 8-15-13 40:46 39; 9. Monagas SC 36 6-14-16 27:51 32; 10. Trujillanos FC 36 7-10-19 41:58 31 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ }
+]
