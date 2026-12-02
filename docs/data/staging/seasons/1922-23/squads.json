@@ -86,5 +86,39 @@
     ],
     "notes": "R-104: the XI of the 28 April 1923 FA Cup final only (not a squad list); manager Syd King, captain George Kay. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1923_FA_Cup_final",
     "ground": "boleyn-ground-upton-park"
+  },
+  {
+    "club": "sc-union-oberschoeneweide",
+    "players": [
+      "franz-muller-1865",
+      "ernst-standke-1865",
+      "franz-klautzsch-1865",
+      "august-hamann-1865",
+      "otto-splittgerber-1896",
+      "otto-martwig-1903",
+      "albert-dietz-1865",
+      "horst-franke-1865",
+      "hermann-lux-1893",
+      "max-franke-1865",
+      "willi-jachmann-1865"
+    ],
+    "notes": "R-109: XI of the 1923 final (1923-06-10; the English Wikipedia season page https://en.wikipedia.org/wiki/1923_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "hans-martens-1896",
+      "albert-beier-1900",
+      "marcel-speyer-1893",
+      "otto-carlsson-1901",
+      "asbjorn-halvorsen-1898",
+      "hans-krohn-1897",
+      "walter-kolzen-1899",
+      "ludwig-breuel-1897",
+      "otto-harder-1892",
+      "karl-schneider-1865",
+      "hans-rave-1903"
+    ],
+    "notes": "R-109: XI of the 1923 final (1923-06-10; the English Wikipedia season page https://en.wikipedia.org/wiki/1923_German_football_championship). Eleven men of the final only, not a full season squad."
   }
 ]

@@ -38,3 +38,21 @@ English Wikipedia: the seven German football championship pages 1920-1926 (XIs, 
 1. Germany 1926-1933 (Southern, Western and Northern leagues, the 1932 Wiesbaden Bundestag and the Berufsspieler-Satzung, the 1927 to 1933 finals, Otto Nerz era internationals).
 2. German clubs of the Ruhr and Berlin: Schalke 04 1926-34, Dortmund 1926 Rote Erde, Hertha BSC, Arminia Bielefeld, Duisburger SpV, Holstein Kiel 1926 with XIs and births via Wikidata; the placeholder men of this batch (32) via de.wikipedia player pages.
 3. Quarter- and semi-final XIs and the 1925-26 round-of-16 clubs (Fortuna Leipzig, Altonaer FC 93, Breslauer SC 08, Norden-Nordwest) with the 1919 Northern/Central champions.
+
+## Fold (R-109, 2026-12-02)
+- `incoming/R-109/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 145 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922-23/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

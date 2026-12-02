@@ -8233,5 +8233,159 @@
       "https://en.wikipedia.org/wiki/Racing_de_Santander"
     ],
     "notes": "R-108: founded as Santander Racing Club; the page gives 23 February 1913 as the first match and 14 June as the official founding. Won the qualifying tournament over Valencia, Betis and Sevilla for the tenth place of the first Primera División (1929); last of 1929 (9 points) but kept its place by beating Sevilla 3-2 on aggregate in the play-off. Plays at El Sardinero (Campos de Sport, no opening date read)."
+  },
+  {
+    "id": "hamburger-sv",
+    "name": "Hamburger SV",
+    "fullName": "Hamburger Sport-Verein",
+    "founded": 1919,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamburger_SV"
+    ],
+    "notes": "Formed on 2 June 1919 by the merger of SC Germania Hamburg (sc-germania-hamburg, 1887), Hamburger SC 1888 (hamburger-sc-1888) and FC Falke Eppendorf (5 March 1906, students; never successful). Northern champion 1921 to 1925 (1922 disputed on the Northern page); finalist 1922 (abandoned twice, title declined), German champion 1923, finalist 1924. The staged predecessor clubs are not split into this id here (PM: staging.py split-club). Manager Albert Wilhelm Turner (1922-23), Rudi Agte (1924)."
+  },
+  {
+    "id": "fc-bayern-muenchen",
+    "name": "Bayern München",
+    "fullName": "Fußball-Club Bayern München e.V.",
+    "founded": 1900,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+    ],
+    "notes": "Founded 27 February 1900 by eleven members, led by Franz John, who left MTV 1879 after its football department was refused DFB entry. Kreisliga Bavaria champion 1910-11 and 1914; over 700 members by 1920; first Southern German championship 1926 (lost 0-2 to Fortuna Leipzig in the 1926 round of 16). Grounds before 1926 not on the page read."
+  },
+  {
+    "id": "borussia-dortmund",
+    "name": "Borussia Dortmund",
+    "fullName": "Ballspielverein Borussia 09 e.V. Dortmund",
+    "founded": 1909,
+    "country": "germany",
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+    ],
+    "notes": "Founded 19 December 1909 by eighteen young men who left the Catholic Trinity Youth team in the pub 'Zum Wildschütz'; the name comes from a Dortmund brewery's Borussia beer. First black-and-yellow stripes 1913. Only 'modest success' in local leagues to 1926; grounds before 1926 not on the page read."
+  },
+  {
+    "id": "fc-schalke-04",
+    "name": "Schalke 04",
+    "fullName": "Fußball-Club Gelsenkirchen-Schalke 04 e.V.",
+    "founded": 1904,
+    "country": "germany",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Schalke_04"
+    ],
+    "nameHistory": [
+      {
+        "name": "Westfalia Schalke",
+        "from": 1904,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Schalke_04"
+        ]
+      },
+      {
+        "name": "TuS Schalke 1877",
+        "from": 1919,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Schalke_04"
+        ]
+      }
+    ],
+    "notes": "Founded 4 May 1904 as Westfalia Schalke by high school students (red and yellow). 1912 merged with Schalker Turnverein 1877; 1915 SV Westfalia independent again; 1919 reunited as TuS Schalke 1877; 1923 first honours (Schalke Kreisliga); 1924 the footballers left the gymnasts as FC Schalke 04 in blue and white. Name history lists the page's names only; the 1912-15 and 1915-19 spells are simplified. Glückauf-Kampfbahn opened 1928; earlier grounds not on the page."
+  },
+  {
+    "id": "eintracht-frankfurt",
+    "name": "Eintracht Frankfurt",
+    "fullName": "Eintracht Frankfurt e.V.",
+    "founded": 1899,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+    ],
+    "nameHistory": [
+      {
+        "name": "Frankfurter FV",
+        "from": 1911,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+        ]
+      },
+      {
+        "name": "TuS Eintracht Frankfurt von 1861",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+        ]
+      }
+    ],
+    "notes": "Founded 1899 as Frankfurter FC Victoria and Frankfurter FC Kickers (infobox date 8 March 1899); merged May 1911 as Frankfurter FV; 1920 joined Turngemeinde von 1861 to form TuS Eintracht Frankfurt von 1861. Kreisliga Nordmain champions 1919-20 and 1920-21. At the Waldstadion since 1925 (the page names no earlier ground)."
+  },
+  {
+    "id": "fsv-frankfurt",
+    "name": "FSV Frankfurt",
+    "fullName": "Fußballsportverein Frankfurt 1899 e.V.",
+    "founded": 1899,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FSV_Frankfurt",
+      "https://en.wikipedia.org/wiki/1925_German_football_championship"
+    ],
+    "notes": "Founded 20 August 1899. Bezirksliga Main champion 1924, 1925, 1926; beaten 0-1 a.e.t. by 1. FC Nürnberg in the 1925 German final (Waldstadion, 7 June 1925; player-manager Robert Pache). Early grounds not on the page."
+  },
+  {
+    "id": "sc-union-oberschoeneweide",
+    "name": "Union Oberschöneweide",
+    "fullName": "SC Union Oberschöneweide",
+    "founded": 1906,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Union_06_Berlin",
+      "https://en.wikipedia.org/wiki/1923_German_football_championship"
+    ],
+    "notes": "Predecessor of 1. FC Union Berlin / SC Union 06 Berlin, formed 1906 as FC Olympia Oberschöneweide and renamed SC Union Oberschöneweide; Berlin champion 1920; 1920 quarter-finalist; lost the 1923 final 0-3 to Hamburger SV. The page treats the 1950 West Berlin SC Union 06 as the current club. Not the same club as union-92-berlin. Grounds not on the page."
+  },
+  {
+    "id": "bfc-vorwaerts-90",
+    "name": "Vorwärts 90",
+    "fullName": "Berliner Fußball-Club Vorwärts 90",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_German_football_championship"
+    ],
+    "notes": "Brandenburg (Berlin) champion 1921; lost the 1921 German final 0-5 to 1. FC Nürnberg at Düsseldorf; beat Duisburger SpV 2-1 in the semi-final. Founding year and history not on the page read (the club's own Wikipedia page, BFC_Vorwärts_90, returned 404): no founded year."
+  },
+  {
+    "id": "fc-wacker-muenchen",
+    "name": "Wacker München",
+    "fullName": "Fußball-Club Wacker München e.V.",
+    "founded": 1903,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Wacker_M%C3%BCnchen"
+    ],
+    "nameHistory": [
+      {
+        "name": "FC Isaria München",
+        "from": 1903,
+        "to": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Wacker_M%C3%BCnchen"
+        ]
+      }
+    ],
+    "notes": "Formed 1903 as FC Isaria München in Laim (later FC Wittelsbach, FC München-Laim); 1908 football department of RC Monachia, 1913-14 Turnerschaft 1886 München, independent as FC Wacker 1917. Kreisliga Südbayern champion 1921 and 1922, Southern German champion 1922, lost 0-4 to Hamburger SV in the 1922 semi-final. The name-history dates beyond 1903-08 are not on the page."
   }
 ]

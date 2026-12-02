@@ -187,5 +187,39 @@
       "mario-magnozzi-1902"
     ],
     "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "heinrich-stuhlfauth-1896",
+      "gustav-bark-1889",
+      "anton-kugler-1898",
+      "hans-schmidt-1893",
+      "hans-kalb-1899",
+      "carl-riegel-1897",
+      "wolfgang-strobel-1896",
+      "ludwig-wieder-1900",
+      "georg-hochgesang-1897",
+      "heinrich-trag-1893",
+      "hans-sutor-1895"
+    ],
+    "notes": "R-109: XI of the 1924 final (1924-06-09; the English Wikipedia season page https://en.wikipedia.org/wiki/1924_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "hans-martens-1896",
+      "albert-beier-1900",
+      "walter-risse-1893",
+      "hans-lang-1899",
+      "asbjorn-halvorsen-1898",
+      "hans-krohn-1897",
+      "walter-kolzen-1899",
+      "hugo-fick-1891",
+      "otto-harder-1892",
+      "karl-schneider-1865",
+      "hans-rave-1903"
+    ],
+    "notes": "R-109: XI of the 1924 final (1924-06-09; the English Wikipedia season page https://en.wikipedia.org/wiki/1924_German_football_championship). Eleven men of the final only, not a full season squad."
   }
 ]

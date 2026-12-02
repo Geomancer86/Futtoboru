@@ -43214,5 +43214,1201 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=114"
     ],
     "notes": "R-110: Wales 2-1 Ireland (Wales home), British Home Championship 1920-21, Vetch Field, Swansea, referee Jack Howcraft (the Welsh archive prints John Thomas Howcroft, England). Half-time 1-0. Scorers: Wales: Billy Hole 35', Stan Davies (minute not given). Ireland: Chambers 60'. Sources differ: attendance 20,000 (Wikipedia) against 12,000 (Welsh archive). Wales XI: Ted Peers (Wolverhampton Wanderers); Moses Russell (Plymouth Argyle); Harold Millership (Rotherham County); Fred Keenor (Cardiff City); Billy Matthews (Liverpool); Tommy Matthias (Wrexham); Billy Hole (Swansea Town); Ivor Jones (Swansea Town); Stan Davies (Everton); Dick Richards (Wolverhampton Wanderers); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1920-1-fc-nuernberg-german-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-06-13",
+    "effective": "1920-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-1-fc-nuernberg-german-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_German_football_championship",
+      "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg"
+    ],
+    "notes": "Final at the Sportplatz Sandhöfer Wiesen, Frankfurt, 13 June 1920 (about 16:05; 35,000; referee P. Bauwens, Cologne): 1. FC Nürnberg 2-0 SpVgg Fürth (Popp 12, Szabó 73). The first championship after the war: 7 matches, 26 goals, eight clubs (seven regional champions plus the holders Fürth): quarter-finals 16 May (Nürnberg 2-0 VfB Leipzig, Sportfreunde Breslau 3-2 Union Oberschöneweide, Fürth 7-0 VfTuR Mönchengladbach, Titania Stettin 2-1 a.e.t. Arminia Hannover), semi-finals 30 May (Nürnberg 3-0 Stettin, Fürth 4-0 Breslau). Nürnberg's first title. XIs - 1. FC Nürnberg (player-manager Gustav Bark): Stuhlfauth; Bark (c), Steinlein; Kugler, Kalb, Riegel; Strobel, Popp, Böß, Träg, Szabó. SpVgg Fürth (manager Hans Ruff): Gebhardt; Ammerbacher, Wellhöfer; Schuster, Hagen, Löblein; Fiederer, Franz, Seiderer (c), Hierländer, Sutor. The page's region column is inconsistent for Nürnberg and Fürth (listed against the wrong titles); the match results are unaffected."
+  },
+  {
+    "id": "press-1921-1-fc-nuernberg-second-german-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-06-12",
+    "effective": "1921-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-1-fc-nuernberg-second-german-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921_German_football_championship"
+    ],
+    "notes": "Final at the Sport-Club 1899-Platz, Düsseldorf, 12 June 1921 (16:08; 27,000; referee P. Bauwens, Cologne): 1. FC Nürnberg 5-0 BFC Vorwärts 90 (Popp 13, 76, 87; Träg 14, 35). Seven champions entered, Nürnberg had a bye in the quarter-finals (22 May: Duisburger SpV 2-1 Hamburger SV, Sportfreunde Breslau 1-2 Wacker Halle, SC Stettin 1-2 Vorwärts 90); semi-finals 29 May (Wacker Halle 1-5 Nürnberg, Vorwärts 2-1 Duisburg). The Baltic place went to Stettiner SC and the page says the Baltic title was later awarded to VfB Königsberg. XIs - 1. FC Nürnberg (manager Izidor Kürschner): Stuhlfauth; Bark (c), Kugler; Grünerwald, Kalb, Riegel; Strobel, Popp, Böß, Träg, Sutor. BFC Vorwärts 90 (manager Becker): Weber; Probst, Fritzsche; Rotkehl, Hüttig, Puls; Kretschmann, W. Hoffmann, Paul, Wolter, Schumann."
+  },
+  {
+    "id": "press-1922-german-final-abandoned-twice-no-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-06-18",
+    "effective": "1922-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-german-final-abandoned-twice-no-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_German_football_championship",
+      "https://en.wikipedia.org/wiki/Hamburger_SV"
+    ],
+    "notes": "Final at the Deutsches Stadion, Berlin, 18 June 1922 (30,000; referee P. Bauwens, Cologne): Hamburger SV 2-2 1. FC Nürnberg after extra time (Rave 19, Flohr 86; Träg 20, Popp 30), abandoned after 189 minutes because of darkness. Eight clubs; quarter-finals 21 May (SpVgg Leipzig 0-3 Nürnberg, Norden-Nordwest 1-0 Viktoria Forst, HSV 5-0 Titania Stettin, Wacker München 5-0 Arminia Bielefeld), semi-finals 4 June (Nürnberg 1-0 Norden-Nordwest, HSV 4-0 Wacker München). XIs - Hamburger SV (manager Albert Wilhelm Turner): Martens; Beier, Schmerbach; Flohr, Halvorsen, Krohn; Kolzen, Breuel, Harder (c), K. Schneider, Rave. 1. FC Nürnberg (manager Izidor Kürschner): Stuhlfauth; Bark, Grünerwald; Köpplinger, Kugler, Riegel; Strobel, Popp, Böß, Träg (c), Sutor. The replay is in the next event; the championship ended without an official champion, the second such season after 1904."
+  },
+  {
+    "id": "press-1922-german-final-replay-abandoned-seven-men",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-08-06",
+    "effective": "1922-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-german-final-replay-abandoned-seven-men",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922_German_football_championship",
+      "https://en.wikipedia.org/wiki/Hamburger_SV"
+    ],
+    "notes": "Replay of the 1922 final at the Probstheidaer Stadion, Leipzig, 6 August 1922 (50,000; referee P. Bauwens, Cologne): Hamburger SV 1-1 1. FC Nürnberg after extra time (Träg 48; Schneider 69). Böß (18) and Träg (100) were sent off for Nürnberg, and Kugler (75) and Popp (105) left injured, so Nürnberg had seven men and the referee abandoned the match. The title was first awarded to Hamburg; Nürnberg protested successfully, Hamburg counter-protested and was eventually awarded the title, but declined it, so 1921-22 has no official champion. The Hamburger SV page says the DFB awarded HSV the win but urged them to refuse it."
+  },
+  {
+    "id": "press-1923-hamburger-sv-first-german-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-06-10",
+    "effective": "1923-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-hamburger-sv-first-german-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1923_German_football_championship",
+      "https://en.wikipedia.org/wiki/Hamburger_SV"
+    ],
+    "notes": "Final at the Deutsches Stadion, Berlin, 10 June 1923 (about 16:05; 64,000; referee P. Brucker, Stuttgart): Union Oberschöneweide 0-3 Hamburger SV (Harder 34, Breuel 70, Schneider 90). HSV's first title. Quarter-finals 6 and 13 May (HSV 2-0 Guts Muts Dresden, Fürth 4-0 Sportfreunde Breslau, Union 0-0 Arminia Bielefeld; replay 20 May Union 2-1; VfB Königsberg had a bye), semi-finals 27 May (HSV 3-2 Königsberg, Union 2-1 Fürth). XIs - Union Oberschöneweide (no manager listed): F. Müller; Standke (c), Klautzsch; Hamann, Splittgerber, Martwig; Dietz, H. Franke, Lux, M. Franke, Jachmann. Hamburger SV (manager Albert Wilhelm Turner): Martens; Beier, Speyer; Carlsson, Halvorsen, Krohn; Kolzen, Breuel, Harder (c), K. Schneider, Rave. The scorer is listed as Tull Harder while the line-up names Otto Harder; they are one man (Otto 'Tull' Harder)."
+  },
+  {
+    "id": "press-1924-1-fc-nuernberg-third-german-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-06-09",
+    "effective": "1924-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-1-fc-nuernberg-third-german-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924_German_football_championship"
+    ],
+    "notes": "Final at the Deutsches Stadion, Berlin, 9 June 1924 (16:32; 30,000; referee F. Seiler, Mittweida): 1. FC Nürnberg 2-0 Hamburger SV (Hochgesang 30, Strobel 87). Quarter-finals 11 May (Alemannia 90 1-6 Nürnberg, Sportfreunde Breslau 0-3 HSV, SpVgg Leipzig 6-1 VfB Königsberg; Duisburger SpV had a bye), semi-finals 29 May (Nürnberg 3-1 Duisburg, HSV 1-0 SpVgg Leipzig). XIs - 1. FC Nürnberg (player-manager Gustav Bark): Stuhlfauth; Bark (c), Kugler; H. Schmidt, Kalb, Riegel; Strobel, Wieder, Hochgesang, Träg, Sutor. Hamburger SV (manager Rudi Agte): Martens; Beier, Risse; Lang, Halvorsen, Krohn; Kolzen, Fick, Harder (c), K. Schneider, Rave."
+  },
+  {
+    "id": "press-1925-1-fc-nuernberg-fourth-german-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-07",
+    "effective": "1925-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-1-fc-nuernberg-fourth-german-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925_German_football_championship"
+    ],
+    "notes": "Final at the Waldstadion, Frankfurt, 7 June 1925 (about 16:05; 40,000; referee W. Guyenz, Essen): FSV Frankfurt 0-1 1. FC Nürnberg after extra time (Wieder 108). The championship grew to sixteen clubs with a round of 16 (3 May: Nürnberg 2-0 Jena, HSV 1-2 a.e.t. FSV Frankfurt, Altona 93 4-2 Titania Stettin, Duisburger SpV 2-1 Alemannia 90, Hertha 3-2 a.e.t. Königsberg, SC Breslau 08 2-1 VfB Leipzig, SW Essen 2-1 Viktoria Forst, TuRU Düsseldorf 4-1 a second qualifier named as VfR Mannheim), quarter-finals 17 May, semi-finals 24 May (Nürnberg 3-0 Duisburg, FSV 1-0 a.e.t. Hertha). The fetched page's qualifier table for this year is partly garbled (it lists Duisburg both as a Northern runner-up and elsewhere), so only the match results are used. XIs - FSV Frankfurt (player-manager Robert Pache): Koch; Reitz (c), Heinig; Henß, Pache, Völler; R. Strehlke, Gattermann, Klumpp, A. Strehlke, Waldschmidt. 1. FC Nürnberg (manager Dori Kürschner): Stuhlfauth; Popp, Kugler; H. Schmidt, Kalb, Riegel (c); Strobel, Wieder, Hochgesang, Träg, Sutor."
+  },
+  {
+    "id": "press-1926-spvgg-fuerth-second-german-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-13",
+    "effective": "1926-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-spvgg-fuerth-second-german-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_German_football_championship"
+    ],
+    "notes": "Final at the Waldstadion, Frankfurt, 13 June 1926 (17:00; 40,000; referee F. Spranger, Glauchau): SpVgg Fürth 4-1 Hertha BSC (Seiderer 27, Auer 35, Leuschner o.g. 38, Ascherl 68; Ruch 9). Sixteen clubs (round of 16 on 16 May, quarter-finals 30 May: HSV 6-2 Fortuna Leipzig, Hertha 8-2 FSV Frankfurt, Holstein Kiel 4-0 Norden-Nordwest, Fürth 4-0 Breslauer SC 08; semi-finals 6 June: Hertha 4-2 HSV, Fürth 3-1 Kiel). Fürth's second title. XIs - SpVgg Fürth (manager William Townley): Hörgreen; J. Müller, Hagen; Krauß, Leinberger, Kleinlein; Auer, Franz, Seiderer (c), Ascherl, Kießling. Hertha BSC (manager Alexander Popovich, Austria): Götze; Domscheidt, M. Fischer; Leuschner, Tewes, Völker; Ruch, Sobek, Grenzel, Kirsei (c), Gülle. Bayern Munich were the Southern champions of 1926 and lost in the round of 16 (0-2 to Fortuna Leipzig)."
+  },
+  {
+    "id": "press-1920-dfb-amateur-statute",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-01-01",
+    "effective": "1920-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-dfb-amateur-statute",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bpb.de/themen/sport/bundesliga/160779/der-lange-weg-zum-profi/",
+      "https://www.fussball.de/newsdetail/als-alle-fussballer-noch-amateure-waren/-/article-id/110213"
+    ],
+    "notes": "The DFB issued an Amateurstatut in 1920 (bpb article; no content given there; a 1920 resolution at Berlin against admitting professionals is reported by a web search summary of fussball.de's history page, which also quotes a 1919 Eisenach definition: a Berufsspieler is anyone who demands or accepts money or money's worth for playing; neither the 1919 definition nor the Berlin resolution date could be read on the page itself, so both are unverified). In 1933 the DFB's new rules were 'de facto the return to the statute of 1920'. The date is the year only."
+  },
+  {
+    "id": "press-1922-03-26-herberger-banned-berufsspieler-reduced",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-03-26",
+    "effective": "1922-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-03-26-herberger-banned-berufsspieler-reduced",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bpb.de/themen/sport/bundesliga/160779/der-lange-weg-zum-profi/"
+    ],
+    "notes": "Sepp Herberger moved from SV Waldhof to Phoenix 07 Mannheim in late 1921 and received 10,000 marks; after Phoenix reported the payment the DFB declared him a Berufsspieler with a lifetime ban, and on 26 March 1922 an appeal reduced it to one year even though he had returned the money (bpb). The DFB's amateur rules were thus enforced against a future national coach."
+  },
+  {
+    "id": "press-1925-02-dfb-board-rejects-professionalism-hannover",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-02-01",
+    "effective": "1925-02-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-02-dfb-board-rejects-professionalism-hannover",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.bpb.de/themen/sport/bundesliga/160779/der-lange-weg-zum-profi/",
+      "https://www.fussball.de/newsdetail/als-alle-fussballer-noch-amateure-waren/-/article-id/110213",
+      "https://www.hfv-online.de/artikel/news/profifussball-die-wiege-der-bundesliga-stand-in-wiesbaden-7828/"
+    ],
+    "notes": "In February 1925 the DFB board, meeting in Hannover, rejected professional sport 'for all future' and sharply restricted matches against foreign professional teams; foreign players wanting to play in Germany first served a one-year penalty (bpb). Felix Linnemann, DFB president from 1925, called professionalism 'an infallible sign of a people's decline'. The Bundestag of 1925 in Hannover repeated that the DFB 'is and remains a pure amateur association' (fussball.de, via a web search summary). There was no Wiesbaden meeting in 1925: the Wiesbaden Bundestag that took up professionalism was held in October 1932 (see RESEARCH.md)."
+  },
+  {
+    "id": "press-1920-26-southern-german-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-southern-german-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_German_football_championship",
+      "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+    ],
+    "notes": "Southern German championship (Süddeutsche Meisterschaft) 1919-20 to 1925-26: champions 1. FC Nürnberg 1920 (final v Ludwigshafener FC Pfalz) and 1921 (v Phönix Ludwigshafen), Wacker München 1922 (v Borussia Neunkirchen), SpVgg Fürth 1923, 1. FC Nürnberg 1924 and 1925, FC Bayern München 1926 (the German-championship page for 1926 names Bayern Southern champion and Fürth runner-up; the Southern-championship table fetched lists the two the other way, so the Bayern club page and the German-championship page were followed). Format: 1919-20 ten Kreisliga champions in groups then semi-finals and a final; 1922 league winners and runners-up in a knockout round; 1923 winners only, ten teams knocked out and five in a home-and-away round, after which Bezirksligas replaced Kreisligas as the top level; 1924 five Bezirksliga winners and the holder in a home-and-away round, only the champion advanced; 1925 the five winners, three advanced to the German title; 1926 the Southern Cup winner also entered. Runners-up for 1923-26 are not given consistently (the 1925 runner-up appears as FSV Frankfurt and as VfR Mannheim), so they are not staged. The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-26-western-german-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-western-german-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_German_football_championship"
+    ],
+    "notes": "Western German championship 1919-20 to 1925-26: VfTuR München-Gladbach 1920 (knockout, eight clubs), Duisburger SV 1921 (five-team group), Arminia Bielefeld 1922 (six-club group) and 1923 (the page calls the 1923 final 'not an official championship'; the competition ran over two years 1922-24), Duisburger SV 1924 and 1925 (listed as 'declared', Schwarz-Weiß Essen runner-up), VfR Köln 1926 (runner-up BV Altenessen); a seven-club league from 1925 unchanged until 1928. The German-championship pages name Duisburger SpV in 1921 and 1924 and Arminia Bielefeld in 1922 and 1923; for 1925 they list Schwarz-Weiß Essen as the qualifier with Duisburg also in the round of 16, so the 1925 holder is unsure. The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-26-northern-german-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-northern-german-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_German_football_championship"
+    ],
+    "notes": "Northern German championship 1919-20 to 1925-26: Arminia Hannover 1920 (final v Borussia Harburg 2-1, twelve clubs), Hamburger SV 1921 (two ten-club divisions, final v Hannover 96 3-1 and 8-0), 1922 (seven-club league; the page text says no champion that year, its table says HSV, the HSV 1922 matches in the German championship confirm HSV as qualifier), 1923 (knockout, final v Holstein Kiel 2-0), 1924 (championship round of five, runner-up Eintracht Braunschweig), 1925 (six-club league, runner-up Altonaer FC 93); Holstein Kiel 1926 (five-club league, HSV runner-up). The 1919 champion was KV Victoria/Hamburg 88 (final v Bremer SC 2-0). The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-26-central-german-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-central-german-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Central_German_football_championship",
+      "https://en.wikipedia.org/wiki/1921_German_football_championship"
+    ],
+    "notes": "Central German championship 1919-20 to 1925-26: VfB Leipzig 1920 (six-club group), Wacker Halle 1921 (seven clubs; German championship page), SpVgg Leipzig 1922 (seven clubs), Guts Muths Dresden 1923 (knockout, seven clubs, final 1-0 v VfB Leipzig), SpVgg Leipzig 1924 (27 clubs, final 2-1 v Wacker Halle), VfB Leipzig 1925 (2-0 v Jena), Dresdner SC 1926 (3-0 v Fortuna Leipzig); the 27-club system lasted to 1928. The Central page lists Hallescher FC Wacker as 1921 champion, consistent with the German-championship page's 'Wacker Halle'. The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-26-berlin-brandenburg-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-berlin-brandenburg-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_German_football_championship",
+      "https://en.wikipedia.org/wiki/1921_German_football_championship",
+      "https://en.wikipedia.org/wiki/1922_German_football_championship",
+      "https://en.wikipedia.org/wiki/1923_German_football_championship",
+      "https://en.wikipedia.org/wiki/1924_German_football_championship",
+      "https://en.wikipedia.org/wiki/1925_German_football_championship",
+      "https://en.wikipedia.org/wiki/1926_German_football_championship"
+    ],
+    "notes": "Brandenburg (Berlin) champions who entered the German championship: Union Oberschöneweide 1920, BFC Vorwärts 90 1921, SV Norden-Nordwest 1922, Union Oberschöneweide 1923, BFC Alemannia 90 1924, Hertha BSC 1925 and 1926 (Norden-Nordwest runner-up 1926). From the German-championship season pages; the Berlin-Brandenburg association's own page could not be fetched (404). The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-26-baltic-and-south-eastern-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-01",
+    "effective": "1920-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-26-baltic-and-south-eastern-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_German_football_championship",
+      "https://en.wikipedia.org/wiki/1921_German_football_championship",
+      "https://en.wikipedia.org/wiki/1922_German_football_championship",
+      "https://en.wikipedia.org/wiki/1923_German_football_championship",
+      "https://en.wikipedia.org/wiki/1924_German_football_championship",
+      "https://en.wikipedia.org/wiki/1925_German_football_championship",
+      "https://en.wikipedia.org/wiki/1926_German_football_championship"
+    ],
+    "notes": "Baltic champions entering the German championship: Titania Stettin 1920, Stettiner SC 1921 (title later awarded to VfB Königsberg), Titania Stettin 1922 representative (later VfB Königsberg), VfB Königsberg 1923 to 1926. South-Eastern German champions: Sportfreunde Breslau 1920, 1921, 1923 and 1924 (and 1922 after Viktoria Forst's representative place was reassigned), Viktoria Forst 1925, Breslauer SC 08 1926. From the German-championship season pages; the associations' own pages were not read. The event date is the first season's end; one summary event covers the seven seasons."
+  },
+  {
+    "id": "press-1920-06-27-switzerland-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-06-27",
+    "effective": "1920-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-06-27-switzerland-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1920/schweiz-deutschland/aufstellung/"
+    ],
+    "notes": "Switzerland v Germany, Zürich (Utogrund), 4-1 (Meyer 19, 38; Afflerbach 43; Ramseyer 77 - Jäger 79), attendance 8,000, referee László Bálint (Hungary). Germany's first match after the war. Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Höschle, Kalb, Riegel, Hans Schmidt, Georg Schneider, Harder, Jäger, Seiderer, Wolter, Wunderlich. Men: heinrich-stuhlfauth-1896, adolf-hoschle-1899, hans-kalb-1899, carl-riegel-1897, hans-schmidt-1893, georg-schneider-1892, otto-harder-1892, adolf-jager-1889, leonhard-seiderer-1895, karl-wolter-1894, georg-wunderlich-1893."
+  },
+  {
+    "id": "press-1920-09-26-austria-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-09-26",
+    "effective": "1920-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-09-26-austria-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1920/oesterreich-deutschland/aufstellung/"
+    ],
+    "notes": "Austria v Germany, Vienna (Simmeringer Had), 3-2 (Swatosch 64, 83, 86 - Sutor 56, Seiderer 87), 30,000, referee Ákos Fehéry (Hungary). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Hagen, Lohneis, Riegel, Mohns, Tewes, Harder, Jäger, Seiderer, Wunderlich, Sutor. Men: heinrich-stuhlfauth-1896, hans-hagen-1894, hans-lohneis-1895, carl-riegel-1897, arthur-mohns-1896, karl-tewes-1886, otto-harder-1892, adolf-jager-1889, leonhard-seiderer-1895, georg-wunderlich-1893, hans-sutor-1895."
+  },
+  {
+    "id": "press-1920-10-24-germany-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-10-24",
+    "effective": "1920-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-10-24-germany-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1920/deutschland-ungarn/aufstellung/"
+    ],
+    "notes": "Germany v Hungary, Berlin (Deutsches Stadion), 1-0 (Jäger 22 pen.), 55,000, referee Jacques Hirrlé (Switzerland). First win after nine defeats and a draw. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Popp, Riegel, Georg Schneider, Forell, Krause, Mohns, Tewes, Harder, Jäger, Fiederer. Men: theodor-lohrmann-1898, luitpold-popp-1893, carl-riegel-1897, georg-schneider-1892, paul-forell-1892, walter-krause-1896, arthur-mohns-1896, karl-tewes-1886, otto-harder-1892, adolf-jager-1889, leopold-fiederer-1897."
+  },
+  {
+    "id": "press-1921-05-05-germany-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-05-05",
+    "effective": "1921-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-05-05-germany-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1921/deutschland-oesterreich/aufstellung/"
+    ],
+    "notes": "Germany v Austria, Dresden (Stadion am Ostragehege), 3-3 (Popp 7, Träg 14, Seiderer 58 - Kuthan 33 pen., Wondrak 68, Uridil 70), 20,000, referee Willem Eijmers (Netherlands). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Fritzsche, Popp, Mohns, Riegel, Schümmelfeder, Tewes, Seiderer, Sutor, Träg, Wunderlich. Men: heinrich-stuhlfauth-1896, walter-fritzsche-1895, luitpold-popp-1893, arthur-mohns-1896, carl-riegel-1897, josef-schummelfeder-1891, karl-tewes-1886, leonhard-seiderer-1895, hans-sutor-1895, heinrich-trag-1893, georg-wunderlich-1893."
+  },
+  {
+    "id": "press-1921-06-05-hungary-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-06-05",
+    "effective": "1921-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-06-05-hungary-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1921/ungarn-deutschland/aufstellung/"
+    ],
+    "notes": "Hungary v Germany, Budapest (MTK-Stadion), 3-0 (Schlosser 10, Guttmann 29, Braun 47), 30,000, referee Heinrich Retschury (Austria). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Henry Müller, Arthur Marohn, Georg Schneider, Schümmelfeder, Tewes, Emil Gröner, Karl Höger, Jäger, Anton Kreß, Fritz Schnürle. Men: heinrich-stuhlfauth-1896, henry-muller-1896, arthur-marohn-1893, georg-schneider-1892, josef-schummelfeder-1891, karl-tewes-1886, emil-groner-1892, karl-hoger-1897, adolf-jager-1889, anton-kress-1899, fritz-schnurle-1898."
+  },
+  {
+    "id": "press-1921-09-18-finland-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-09-18",
+    "effective": "1921-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-09-18-finland-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1921/finnland-deutschland/aufstellung/"
+    ],
+    "notes": "Finland v Germany, Helsinki (Töölön Pallokenttä), 3-3 (Eklöf 12, Thorn 54, Öhman 88 - Herberger 5, 66; Kalb 7), 8,000, referee Gösta Björk (Sweden). Germany's first match against Finland. Germany's XI as printed on the source page (match squad, positions not recorded): Josef Herberger, Willy Schwedler, Kalb, Mohns, Tewes, Krause, Alfred Au, Josef Müller, Karl Höger, Karl Wolter, Willi Hutter. Men: josef-herberger-1897, willy-schwedler-1894, hans-kalb-1899, arthur-mohns-1896, karl-tewes-1886, walter-krause-1896, alfred-au-1898, josef-muller-1893, karl-hoger-1897, karl-wolter-1894, willi-hutter-1896."
+  },
+  {
+    "id": "press-1922-03-26-germany-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-03-26",
+    "effective": "1922-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-03-26-germany-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1922/deutschland-schweiz/aufstellung/"
+    ],
+    "notes": "Germany v Switzerland, Frankfurt (Riederwaldstadion), 2-2 (Franz 26, Seiderer 34 - Sturzenegger 72, Merkt 86), 35,000, referee Willem Boas (Netherlands). Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Wellhöfer, Hagen, Hans Lang, Josef Müller, Eduard Pendorf, Fritz Retter, Heinrich Altvater, Franz, Willi Hutter, Seiderer. Men: theodor-lohrmann-1898, georg-wellhofer-1893, hans-hagen-1894, hans-lang-1899, josef-muller-1893, eduard-pendorf-1892, fritz-retter-1896, heinrich-altvater-1902, andreas-franz-1897, willi-hutter-1896, leonhard-seiderer-1895."
+  },
+  {
+    "id": "press-1922-04-23-austria-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-04-23",
+    "effective": "1922-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-04-23-austria-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1922/oesterreich-deutschland/aufstellung/"
+    ],
+    "notes": "Austria v Germany, Vienna (Hohe Warte), 0-2 (Weißenbacher 69, Jäger 77), 70,000, referee Ferenc Gerő (Hungary). Germany's XI as printed on the source page (match squad, positions not recorded): Paul Mauch, Henry Müller, Kalb, Eduard Pendorf, Riegel, Fritz Wetzel, Jäger, Strobel, Sutor, Träg, Viktor Weißenbacher. Men: paul-mauch-1897, henry-muller-1896, hans-kalb-1899, eduard-pendorf-1892, carl-riegel-1897, fritz-wetzel-1894, adolf-jager-1889, wolfgang-strobel-1896, hans-sutor-1895, heinrich-trag-1893, viktor-weissenbacher-1897."
+  },
+  {
+    "id": "press-1922-07-02-germany-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-07-02",
+    "effective": "1922-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-07-02-germany-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1922/deutschland-ungarn/aufstellung/"
+    ],
+    "notes": "Germany v Hungary, Bochum (Stadion an der Castroper Straße), 0-0, 35,000, referee Heinrich Retschury (Austria). First goalless match. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Henry Müller, Mohns, Hans Schmidt, Tewes, Franz, Jäger, Strobel, Träg, Franz Esser, Karl Flink. Men: theodor-lohrmann-1898, henry-muller-1896, arthur-mohns-1896, hans-schmidt-1893, karl-tewes-1886, andreas-franz-1897, adolf-jager-1889, wolfgang-strobel-1896, heinrich-trag-1893, franz-esser-1900, karl-flink-1895."
+  },
+  {
+    "id": "press-1924-01-13-germany-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-01-13",
+    "effective": "1924-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-01-13-germany-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://datencenter.dfb.de/datencenter/laenderspiel/1923-1924/saison/2152436"
+    ],
+    "notes": "Germany v Austria, Nuremberg (Club-Stadion im Zabo), 4-3 (Auer 22, Franz 33, 41 pen., 73 - Swatosch 68, Jiszda 78, Horvath 83; the English results page has Auer 24 and Franz 35, 42, 72), 20,000, referee Ernst Hebak (Czechoslovakia); Austria's coach Hugo Meisl, Max Breunig named with Germany on the DFB page. Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Hagen, Kugler, Kalb, Josef Müller, Hans Schmidt, Auer, Franz, Seiderer, Sutor, Wieder. Men: heinrich-stuhlfauth-1896, hans-hagen-1894, anton-kugler-1898, hans-kalb-1899, josef-muller-1893, hans-schmidt-1893, karl-auer-1898, andreas-franz-1897, leonhard-seiderer-1895, hans-sutor-1895, ludwig-wieder-1900."
+  },
+  {
+    "id": "press-1924-04-21-netherlands-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-04-21",
+    "effective": "1924-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-04-21-netherlands-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/niederlande-deutschland/aufstellung/"
+    ],
+    "notes": "Netherlands v Germany, Amsterdam (Altes Stadium), 0-1 (Auer 14), 26,000, referee Félix Herren (Switzerland). Mostly Fürth and Nürnberg players. Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Kugler, Hagen, Ascherl, Kalb, Josef Müller, Hans Schmidt, Auer, Franz, Seiderer, Träg. Men: heinrich-stuhlfauth-1896, anton-kugler-1898, hans-hagen-1894, willy-ascherl-1902, hans-kalb-1899, josef-muller-1893, hans-schmidt-1893, karl-auer-1898, andreas-franz-1897, leonhard-seiderer-1895, heinrich-trag-1893."
+  },
+  {
+    "id": "press-1924-06-15-norway-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-06-15",
+    "effective": "1924-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-06-15-norway-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/norwegen-deutschland/aufstellung/"
+    ],
+    "notes": "Norway v Germany, Oslo (Ullevaal), 0-2 (Sutor 16, Wieder 36), 6,000, referee Artur Björklund (Sweden). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Kugler, Risse, Hochgesang, Kalb, Hans Lang, Hans Schmidt, Harder, Strobel, Sutor, Wieder. Men: heinrich-stuhlfauth-1896, anton-kugler-1898, walter-risse-1893, georg-hochgesang-1897, hans-kalb-1899, hans-lang-1899, hans-schmidt-1893, otto-harder-1892, wolfgang-strobel-1896, hans-sutor-1895, ludwig-wieder-1900."
+  },
+  {
+    "id": "press-1924-08-31-germany-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-08-31",
+    "effective": "1924-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-08-31-germany-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/deutschland-schweden/aufstellung/"
+    ],
+    "notes": "Germany v Sweden, Berlin (Deutsches Stadion), 1-4 (Harder 28 - Wenzel 19, Malm 80, Rydberg 81, Carlsson 89), 20,000, referee Félix Herren (Switzerland). Six debutants; Fürth and Nürnberg players refused to play together. Georg Schumann came on in the 72nd minute. Germany's XI as printed on the source page (match squad, positions not recorded): Werner Kuhnt, Fritz Bache, Risse, Lux, Hans Lang, Rudolf Leip, Albert Eschenlohr, Harder, Carl Hartmann, Willi Kirsei, Paul Pömpner. Men: werner-kuhnt-1893, fritz-bache-1898, walter-risse-1893, hermann-lux-1893, hans-lang-1899, rudolf-leip-1890, albert-eschenlohr-1898, otto-harder-1892, carl-hartmann-1894, willi-kirsei-1902, paul-pompner-1892."
+  },
+  {
+    "id": "press-1924-09-21-hungary-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-09-21",
+    "effective": "1924-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-09-21-hungary-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/ungarn-deutschland/aufstellung/"
+    ],
+    "notes": "Hungary v Germany, Budapest (Ferencváros-Stadion), 4-1 (Szentmiklóssy 33, Lang o.g. 42, Takács 49, 64 - Harder 56), 35,000, referee Heinrich Retschury (Austria). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Popp, Hochgesang, Kalb, Hans Lang, Hans Schmidt, Harder, Strobel, Sutor, Ernst Bantle, Gustav Roller. Men: heinrich-stuhlfauth-1896, luitpold-popp-1893, georg-hochgesang-1897, hans-kalb-1899, hans-lang-1899, hans-schmidt-1893, otto-harder-1892, wolfgang-strobel-1896, hans-sutor-1895, ernst-bantle-1901, gustav-roller-1895."
+  },
+  {
+    "id": "press-1924-11-23-germany-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-11-23",
+    "effective": "1924-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-11-23-germany-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/deutschland-italien/aufstellung/"
+    ],
+    "notes": "Germany v Italy, Duisburg (Wedaustadion), 0-1 (Janni 56), 40,000, referee Theo van Zwieteren (Netherlands). Substitutes: Franz for Herberger (67), H. Müller for Kugler (78). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Kugler, Hagen, Kalb, Josef Müller, Hans Schmidt, Josef Herberger, Karl Höger, Hans Fleischmann, Kurt Meißner, Paul Pömpner. Men: heinrich-stuhlfauth-1896, anton-kugler-1898, hans-hagen-1894, hans-kalb-1899, josef-muller-1893, hans-schmidt-1893, josef-herberger-1897, karl-hoger-1897, hans-fleischmann-1898, kurt-meissner-1897, paul-pompner-1892."
+  },
+  {
+    "id": "press-1924-12-14-germany-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-12-14",
+    "effective": "1924-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-12-14-germany-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1924/deutschland-schweiz/aufstellung/"
+    ],
+    "notes": "Germany v Switzerland, Stuttgart (Stuttgarter Sport Club), 1-1 (Harder 71 - Dietrich 26), 25,000, referee Job Mutters (Netherlands). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Hagen, Kalb, Josef Müller, Hans Schmidt, Franz, Harder, Karl Höger, Jäger, Albert Beier, Paul Pömpner. Men: heinrich-stuhlfauth-1896, hans-hagen-1894, hans-kalb-1899, josef-muller-1893, hans-schmidt-1893, andreas-franz-1897, otto-harder-1892, karl-hoger-1897, adolf-jager-1889, albert-beier-1900, paul-pompner-1892."
+  },
+  {
+    "id": "press-1925-03-29-netherlands-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-03-29",
+    "effective": "1925-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-03-29-netherlands-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1925/niederlande-deutschland/aufstellung/"
+    ],
+    "notes": "Netherlands v Germany, Amsterdam (Altes Stadium), 2-1 (de Haas 34, Volkers 51 - Voß 78), 30,000, referee Félix Herren (Switzerland). Germany's XI as printed on the source page (match squad, positions not recorded): Karl Zolper, Albert Beier, Lux, Hagen, Hans Lang, Josef Müller, Johannes Sobek, Harder, Josef Herberger, Paul Pömpner, Kurt Voß. Men: karl-zolper-1901, albert-beier-1900, hermann-lux-1893, hans-hagen-1894, hans-lang-1899, josef-muller-1893, johannes-sobek-1900, otto-harder-1892, josef-herberger-1897, paul-pompner-1892, kurt-voss-1900."
+  },
+  {
+    "id": "press-1925-06-21-sweden-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-21",
+    "effective": "1925-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-06-21-sweden-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1925/schweden-deutschland/aufstellung/"
+    ],
+    "notes": "Sweden v Germany, Stockholm (Olympic Stadium), 1-0 (Johansson 9), 10,000, referee Lauritz Andersen (Denmark). August Werner came on for Beier in the 22nd minute. Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Albert Beier, Emil Kutterer, Hans Lang, Otto Martwig, Max Niederbacher, Otto Montag, Paul Pömpner, Oskar Ritter, Hans Ruch, Karl Schulz. Men: georg-ertl-1901, albert-beier-1900, emil-kutterer-1898, hans-lang-1899, otto-martwig-1903, max-niederbacher-1899, otto-montag-1897, paul-pompner-1892, oskar-ritter-1901, hans-ruch-1898, karl-schulz-1865."
+  },
+  {
+    "id": "press-1925-06-26-finland-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-26",
+    "effective": "1925-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-06-26-finland-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1925/finnland-deutschland/aufstellung/"
+    ],
+    "notes": "Finland v Germany, Helsinki (Töölön Pallokenttä), 3-5 (Kelin 28, Koponen 50 pen., 83 - Pömpner 52, 71, 79; Ruch 75 pen.; Voß 87), 3,500, referee Sigfrid Benzer (Sweden). Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Emil Kutterer, Lux, August Werner, Hans Lang, Otto Martwig, Otto Montag, Paul Pömpner, Hans Ruch, Karl Schulz, Kurt Voß. Men: georg-ertl-1901, emil-kutterer-1898, hermann-lux-1893, august-werner-1896, hans-lang-1899, otto-martwig-1903, otto-montag-1897, paul-pompner-1892, hans-ruch-1898, karl-schulz-1865, kurt-voss-1900."
+  },
+  {
+    "id": "press-1925-10-25-switzerland-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-10-25",
+    "effective": "1925-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-10-25-switzerland-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1925/schweiz-deutschland/aufstellung/"
+    ],
+    "notes": "Switzerland v Germany, Basel (Rankhof), 0-4 (Harder 7, 42, 52; Hochgesang 74), 15,000, referee Eugen Braun (Austria). Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Emil Kutterer, Hochgesang, Hans Lang, Otto Martwig, Josef Müller, Hans Schmidt, Georg Köhler, Franz, Harder, Sutor. Men: georg-ertl-1901, emil-kutterer-1898, georg-hochgesang-1897, hans-lang-1899, otto-martwig-1903, josef-muller-1893, hans-schmidt-1893, georg-kohler-1900, andreas-franz-1897, otto-harder-1892, hans-sutor-1895."
+  },
+  {
+    "id": "press-1926-04-18-germany-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-04-18",
+    "effective": "1926-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-04-18-germany-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1926/deutschland-niederlande/aufstellung/"
+    ],
+    "notes": "Germany v Netherlands, Düsseldorf (Rheinstadion), 4-2 (Pöttinger 17, 43, 85; Harder 79 - Tap 20, Kuchlin 71), 60,000, referee Lauritz Andersen (Denmark). Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Emil Kutterer, Georg Köhler, Hans Lang, Josef Müller, Ernst Nagelschmitz, Richard Gedlich, Harder, Ludwig Hofmann, Josef Pöttinger, Hans Schröder. Men: georg-ertl-1901, emil-kutterer-1898, georg-kohler-1900, hans-lang-1899, josef-muller-1893, ernst-nagelschmitz-1902, richard-gedlich-1900, otto-harder-1892, ludwig-hofmann-1900, josef-pottinger-1903, hans-schroder-1906."
+  },
+  {
+    "id": "press-1926-06-20-germany-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-20",
+    "effective": "1926-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-06-20-germany-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1926/deutschland-schweden/aufstellung/"
+    ],
+    "notes": "Germany v Sweden, Nuremberg (Zabo), 3-3 (Harder 21, 35, 43 - Hallbäck 26, 82; Olsson 34), 10,000, referee Lauritz Andersen (Denmark). Germany's XI as printed on the source page (match squad, positions not recorded): Stuhlfauth, Emil Kutterer, Popp, Georg Köhler, Otto Martwig, Hans Schmidt, Auer, Franz, Harder, Ludwig Hofmann, Josef Pöttinger. Men: heinrich-stuhlfauth-1896, emil-kutterer-1898, luitpold-popp-1893, georg-kohler-1900, otto-martwig-1903, hans-schmidt-1893, karl-auer-1898, andreas-franz-1897, otto-harder-1892, ludwig-hofmann-1900, josef-pottinger-1903."
+  },
+  {
+    "id": "press-1926-10-31-netherlands-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-31",
+    "effective": "1926-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-10-31-netherlands-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1926/niederlande-deutschland/aufstellung/"
+    ],
+    "notes": "Netherlands v Germany, Amsterdam (Altes Stadium), 2-3 (Tap 16, 89 - Wieder 32, Harder 43, Verlegh o.g. 85), 30,000, referee Albert Prince-Cox (England). First match under Otto Nerz. Hans Geiger came on for Martwig (70). Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Emil Kutterer, Hochgesang, Kalb, Otto Martwig, Josef Müller, Hans Schmidt, Harder, Träg, Wieder, Karl Scherm. Men: georg-ertl-1901, emil-kutterer-1898, georg-hochgesang-1897, hans-kalb-1899, otto-martwig-1903, josef-muller-1893, hans-schmidt-1893, otto-harder-1892, heinrich-trag-1893, ludwig-wieder-1900, karl-scherm-1904."
+  },
+  {
+    "id": "press-1926-12-12-germany-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-12",
+    "effective": "1926-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-12-12-germany-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://www.fussballdaten.de/freundschaftsspiele/1926/deutschland-schweiz/aufstellung/"
+    ],
+    "notes": "Germany v Switzerland, Munich (Sechzgerstadion), 2-3 (Hochgesang 44, Scherm 50 - Brand 7, Weiler 15, Fink 83), 40,000, referee Job Mutters (Netherlands). Germany's XI as printed on the source page (match squad, positions not recorded): Georg Ertl, Albert Beier, Emil Kutterer, Hochgesang, Georg Köhler, Hans Schmidt, Harder, Ludwig Hofmann, Hans Geiger, Karl Scherm, Eduard Wolpers. Men: georg-ertl-1901, albert-beier-1900, emil-kutterer-1898, georg-hochgesang-1897, georg-kohler-1900, hans-schmidt-1893, otto-harder-1892, ludwig-hofmann-1900, hans-geiger-1905, karl-scherm-1904, eduard-wolpers-1900."
+  },
+  {
+    "id": "press-1900-fc-bayern-muenchen-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-02-27",
+    "effective": "1900-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-fc-bayern-muenchen-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+    ],
+    "notes": "FC Bayern München founded on 27 February 1900 by eleven members (led by Franz John) who left the Munich gymnastics club MTV 1879 after its football department was barred from the DFB. By 1920 over 700 members, the largest club in Munich; Southern German champion in 1926."
+  },
+  {
+    "id": "press-1904-schalke-westfalia-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-04",
+    "effective": "1904-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-schalke-westfalia-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Schalke_04"
+    ],
+    "notes": "Westfalia Schalke founded on 4 May 1904 by a group of high school students, colours red and yellow; it could not join the Westdeutscher Spielverband and played in a 'wild' association. 1912 merged into Schalker Turnverein 1877, independent again 1915, reunited 1919 as TuS Schalke 1877; in 1924 the footballers left the gymnasts and became FC Schalke 04 in blue and white."
+  },
+  {
+    "id": "press-1909-borussia-dortmund-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-19",
+    "effective": "1909-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-borussia-dortmund-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+    ],
+    "notes": "Borussia Dortmund founded on 19 December 1909 by eighteen young men (among them Franz and Paul Braun and Henry Cleve) who left the Catholic Trinity Youth football team in a room of the pub 'Zum Wildschütz' while the priest, Father Dewald, was blocked at the door; the name comes from a local Borussia beer. 'Modest success' in local leagues in the 1910s and 1920s."
+  },
+  {
+    "id": "press-1919-hamburger-sv-merger",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-06-02",
+    "effective": "1919-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-hamburger-sv-merger",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamburger_SV"
+    ],
+    "notes": "Hamburger SV formed on 2 June 1919 by the merger of SC Germania Hamburg (1887), Hamburger SC 1888 and FC Falke Eppendorf (1906), all weakened by the war. German champion 1923; the 1922 final against Nürnberg was abandoned twice and the title declined; lost the 1924 final; champions again in 1928."
+  },
+  {
+    "id": "press-1899-eintracht-frankfurt-predecessors-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-03-08",
+    "effective": "1899-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-eintracht-frankfurt-predecessors-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+    ],
+    "notes": "Frankfurter FC Victoria and Frankfurter FC Kickers, both founded in 1899 (the infobox gives 8 March 1899), merged in May 1911 into Frankfurter FV; in 1920 it joined the Frankfurter Turngemeinde von 1861 to form TuS Eintracht Frankfurt von 1861. Kreisliga Nordmain champions 1919-20 and 1920-21; at the Waldstadion since 1925."
+  },
+  {
+    "id": "press-1899-fsv-frankfurt-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-08-20",
+    "effective": "1899-08-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-fsv-frankfurt-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FSV_Frankfurt"
+    ],
+    "notes": "FSV Frankfurt founded on 20 August 1899. Nordkreis-Liga champions 1917, Kreisliga Nordmain 1923, Bezirksliga Main 1924, 1925 and 1926; lost the 1925 German final 0-1 to Nürnberg."
+  },
+  {
+    "id": "press-1925-05-21-waldstadion-frankfurt-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-05-21",
+    "effective": "1925-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-05-21-waldstadion-frankfurt-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deutsche_Bank_Park",
+      "https://en.wikipedia.org/wiki/1926_German_football_championship"
+    ],
+    "notes": "The Waldstadion in Frankfurt opened on 21 May 1925 after four years of construction, with 35,000 places; it staged the 1925 German final (7 June, Nürnberg 1-0 FSV Frankfurt) and the 1926 final."
+  },
+  {
+    "id": "press-1913-06-08-deutsches-stadion-berlin-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-06-08",
+    "effective": "1913-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-06-08-deutsches-stadion-berlin-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsches_Stadion_(Berlin)"
+    ],
+    "notes": "The Deutsches Stadion in Berlin-Grunewald opened on 8 June 1913 (designed by Otto March, official capacity 33,000); after the war it staged six Germany matches and several German finals from 1922 to 1927 (the 1923 and 1924 finals; the 1922 final abandoned there); demolished in 1934 for the Olympiastadion."
+  },
+  {
+    "id": "press-1903-wacker-muenchen-isaria-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-wacker-muenchen-isaria-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Wacker_M%C3%BCnchen"
+    ],
+    "notes": "FC Wacker München has its roots in FC Isaria München (1903, Munich-Laim); in 1917 it became independent as FC Wacker, won the Kreisliga Südbayern in 1921 and 1922, and the 1922 Southern German championship; in the 1922 semi-final lost 0-4 to Hamburger SV."
   }
 ]

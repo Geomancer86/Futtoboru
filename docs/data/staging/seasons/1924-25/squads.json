@@ -64,5 +64,39 @@
     ],
     "ground": "ninian-park",
     "notes": "R-106: the XI of the 25 April 1925 FA Cup final only (not a squad list); captain Fred Keenor; manager Fred Stewart. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1925_FA_Cup_final"
+  },
+  {
+    "club": "fsv-frankfurt",
+    "players": [
+      "jean-koch-1865",
+      "adolf-reitz-1865",
+      "bebe-heinig-1865",
+      "august-henss-1865",
+      "robert-pache-1897",
+      "georg-voller-1865",
+      "reinhold-strehlke-1865",
+      "ludwig-gattermann-1865",
+      "johannes-klumpp-1865",
+      "arno-strehlke-1865",
+      "otto-waldschmidt-1865"
+    ],
+    "notes": "R-109: XI of the 1925 final (1925-06-07; the English Wikipedia season page https://en.wikipedia.org/wiki/1925_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "heinrich-stuhlfauth-1896",
+      "luitpold-popp-1893",
+      "anton-kugler-1898",
+      "hans-schmidt-1893",
+      "hans-kalb-1899",
+      "carl-riegel-1897",
+      "wolfgang-strobel-1896",
+      "ludwig-wieder-1900",
+      "georg-hochgesang-1897",
+      "heinrich-trag-1893",
+      "hans-sutor-1895"
+    ],
+    "notes": "R-109: XI of the 1925 final (1925-06-07; the English Wikipedia season page https://en.wikipedia.org/wiki/1925_German_football_championship). Eleven men of the final only, not a full season squad."
   }
 ]
