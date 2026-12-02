@@ -31,3 +31,8 @@ No Wikipedia page or no birth date for most 1888-95 men of these clubs; about 28
 1. The remaining categories for St Bernard's, Leith Athletic, Clyde, St Mirren, Hibernian, Dundee, Newton Heath, Ardwick and Burslem Port Vale (placeholders there: 20-60 each) by the same method.
 2. Search the Scottish Football Museum / Scottish football sites for the Hearts regulars with no page (Common, Stirling, Moyes, Chambers).
 3. A dedupe pass for the likely pairs above.
+
+## Fold (R-44, 2026-12-01)
+- `incoming/R-44/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `proposed/staging_corrections.json`: 178 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
