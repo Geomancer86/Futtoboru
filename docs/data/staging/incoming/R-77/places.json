@@ -1,0 +1,74 @@
+[
+ {
+  "id": "aberdeen",
+  "name": "Aberdeen",
+  "kind": "city",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aberdeen"
+  ],
+  "notes": "R-77: Pittodrie; Aberdeen FC (1903), formed from Aberdeen, Victoria United and Orion. No census figure or coordinates read."
+ },
+ {
+  "id": "perth",
+  "name": "Perth",
+  "kind": "city",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Perth"
+  ],
+  "notes": "R-77: St Johnstone: South Inch Recreation Grounds, Muirton Park from 1924. No census figure or coordinates read."
+ },
+ {
+  "id": "kirkcaldy",
+  "name": "Kirkcaldy",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kirkcaldy"
+  ],
+  "notes": "R-77: Raith Rovers (Stark's Park), Fife. No census figure or coordinates read."
+ },
+ {
+  "id": "motherwell",
+  "name": "Motherwell",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motherwell"
+  ],
+  "notes": "R-77: Motherwell FC, Fir Park, Lanarkshire. No census figure or coordinates read."
+ },
+ {
+  "id": "coatbridge",
+  "name": "Coatbridge",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coatbridge"
+  ],
+  "notes": "R-77: Albion Rovers, Meadow Park, Lanarkshire. No census figure or coordinates read."
+ },
+ {
+  "id": "barrhead",
+  "name": "Barrhead",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barrhead"
+  ],
+  "notes": "R-77: Arthurlie, Dunterlie Park, Renfrewshire. No census figure or coordinates read."
+ }
+]
