@@ -1,0 +1,207 @@
+[
+  {
+    "id": "villa-cross-wesleyan-chapel",
+    "name": "Villa Cross Wesleyan Chapel, Aston",
+    "type": "church",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/aston-villa.md",
+      "https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._(1874%E2%80%931961)"
+    ],
+    "notes": "Chapel whose cricket team founded Aston Villa on 21 Nov 1874; chapel founding year not found."
+  },
+  {
+    "id": "blackburn-shrewsbury-old-boys",
+    "name": "Shrewsbury School old boys (John Lewis, Arthur Constantine)",
+    "type": "old-boys",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/blackburn-rovers.md",
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Blackburn_Rovers_F.C."
+    ],
+    "notes": "Two old boys of Shrewsbury School called the founding meeting 5 Nov 1875; not a body with its own records."
+  },
+  {
+    "id": "st-leger-hotel-blackburn",
+    "name": "(St) Leger Hotel, King William Street, Blackburn",
+    "type": "pub",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/blackburn-rovers.md",
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Blackburn_Rovers_F.C."
+    ],
+    "notes": "Founding meeting place; name varies by source (Leger / St Leger)."
+  },
+  {
+    "id": "christ-church-bolton",
+    "name": "Christ Church and its school, Deane Road, Bolton",
+    "type": "church",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/bolton-wanderers.md",
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Curate Rev. Joseph Farrall Wright and school master Thomas Ogden founded the club 1874; players left after a dispute with the vicar in 1877."
+  },
+  {
+    "id": "burnley-rovers-rugby-club",
+    "name": "Burnley Rovers rugby club",
+    "type": "rugby",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/burnley.md",
+      "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Burnley_F.C.",
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml"
+    ],
+    "notes": "Members voted at the Bull Hotel on 18 May 1882 to adopt association rules; 'Rovers' dropped. The body became the club."
+  },
+  {
+    "id": "burnley-cricket-club",
+    "name": "Burnley Cricket Club (Turf Moor)",
+    "type": "cricket",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/burnley.md",
+      "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Burnley_F.C.",
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml"
+    ],
+    "notes": "Landlord of Turf Moor, shared from Jan/Feb 1883."
+  },
+  {
+    "id": "derbyshire-ccc",
+    "name": "Derbyshire County Cricket Club",
+    "type": "cricket",
+    "founded": 1870,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/derby-county.md",
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C._(1884%E2%80%931967)",
+      "https://spartacus-educational.com/Fderby.htm"
+    ],
+    "notes": "Founded the football club 1884 for winter income. The body's own founding year 1870 is from memory, not in a repo file or fetched page: unverified."
+  },
+  {
+    "id": "st-domingo-methodist-chapel-liverpool",
+    "name": "St Domingo Methodist New Connexion Chapel, Everton, Liverpool",
+    "type": "church",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/everton.md",
+      "https://en.wikipedia.org/wiki/History_of_Everton_F.C.",
+      "https://spartacus-educational.com/Feverton.htm"
+    ],
+    "notes": "Rev. Ben Swift Chambers started a cricket team 1877; football side 1878 as St Domingo's; renamed Everton Nov 1879 (Spartacus dates the founding meeting Nov 1879)."
+  },
+  {
+    "id": "nottinghamshire-ccc",
+    "name": "Nottinghamshire County Cricket Club (Trent Bridge)",
+    "type": "cricket",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/notts-county.md",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "Owner of the Trent Bridge ground used from 1883; that the cricket club was the landlord is inferred from the ground name, not from a page read."
+  },
+  {
+    "id": "preston-north-end-cricket-club",
+    "name": "Preston North End Cricket Club",
+    "type": "cricket",
+    "founded": 1863,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/preston-north-end.md",
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C.",
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "The club is this cricket club's football side; took 'North End' name on moving to Moor Park; leased Deepdale 1875; football formally adopted May 1880."
+  },
+  {
+    "id": "north-staffordshire-railway-stoke-works",
+    "name": "North Staffordshire Railway works, Stoke",
+    "type": "railway",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/stoke.md",
+      "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "Club's own claim (1863, ex-Charterhouse apprentices as Stoke Ramblers); origin disputed; first documented match 17 Oct 1868 (Henry Almond)."
+  },
+  {
+    "id": "stoke-victoria-athletic-club",
+    "name": "Stoke Victoria Athletic Club",
+    "type": "athletic",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/stoke.md",
+      "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "Merged with Stoke in 1878; brought the Victoria Ground (home from Mar 1878)."
+  },
+  {
+    "id": "salters-spring-works",
+    "name": "George Salter and Co., Spring Works, West Bromwich",
+    "type": "works",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/west-bromwich-albion.md",
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C.",
+      "https://spartacus-educational.com/Fwba.htm"
+    ],
+    "notes": "Workers formed West Bromwich Strollers 1878 (Spartacus: 1879). Works backing not found: men and committee only."
+  },
+  {
+    "id": "st-lukes-church-school-blakenhall",
+    "name": "St Luke's Church School, Blakenhall, Wolverhampton",
+    "type": "school",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Pupils John Baynton and John Brodie founded St Luke's F.C. 1877 after headmaster Harry Barcroft gave them a football; teacher Jack Addenbrooke secretary from 1885."
+  },
+  {
+    "id": "blakenhall-wanderers-cricket-club",
+    "name": "Blakenhall Wanderers cricket club",
+    "type": "cricket",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Football section merged with St Luke's in Aug 1879, giving the name Wolverhampton Wanderers."
+  },
+  {
+    "id": "accrington-cricket-club",
+    "name": "Accrington Cricket Club (Thorneyholme Road)",
+    "type": "cricket",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/accrington.md",
+      "https://en.wikipedia.org/wiki/Accrington_F.C.",
+      "https://en.wikipedia.org/wiki/Thorneyholme_Road"
+    ],
+    "notes": "Landlord of the ground used 1878-96; the founding meeting was in an unnamed public house (name not found)."
+  },
+  {
+    "id": "northampton-brewery-company",
+    "name": "Brewery company owning Molineux (name unverified)",
+    "type": "brewery",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "From 1889 only (after the 1888-89 start); company name and role as landlord are in no repo file or fetched page."
+  }
+]
