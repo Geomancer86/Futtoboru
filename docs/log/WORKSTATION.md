@@ -588,3 +588,4 @@
 - 2026-12-02 · NOTE · **to BOOK3PRO:** (1) FIX-DEBT touched `engine/contracts` (StartingTerms, CommitteeView, AiRetainedList, ContractManager.sign) — crossing, merged. (2) A new `step(...)` in the day needs its line in `futtoboru-core/src/test/resources/day_order.txt` (ORD-01); I added DIS-02's `fa-commission`.
 - 2026-12-02 · MERGE · R-244 @ 3a9beffc (partial), folded · continental Europe 1998-2002; validate 0 errors. CLAIM R-246 Europe's other leagues 1994-2002.
 - 2026-12-02 · MERGE · R-243 @ 659bf226 (partial), folded · South America tables 1999-2002; validate 0 errors. CLAIM R-246 Europe's other leagues 1994-2002, R-247 South American club gap fill.
+- 2026-12-02 · PLAYTEST · Friday build replaced: `futtoboru-playable-sitting2-5b4aecec.jar` (includes FIX-DEBT and the develop red fixes) + `BUGS_sitting2_5b4aecec.txt`; WHATS_NEW updated; the 06f43f9b jar removed.
