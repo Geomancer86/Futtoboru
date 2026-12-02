@@ -40410,5 +40410,1061 @@
       "https://en.wikipedia.org/wiki/1896_FA_Cup_final"
     ],
     "notes": "R-60: name as printed in the 1896 final line-up; no first name, birth or nationality given; no player page found (404); placeholder 1865. Unsure: not matched to charles-henderson-1865 (Leith Athletic, Scottish)."
+  },
+  {
+    "id": "bob-menham-1865",
+    "firstName": "Bob",
+    "lastName": "Menham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-patrick-1865-2",
+    "firstName": "John",
+    "lastName": "Patrick",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-patrick-1865)."
+  },
+  {
+    "id": "john-palmer-1865-2",
+    "firstName": "John",
+    "lastName": "Palmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-palmer-1865)."
+  },
+  {
+    "id": "george-barker-1865",
+    "firstName": "George",
+    "lastName": "Barker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "george-molyneux-1865",
+    "firstName": "George",
+    "lastName": "Molyneux",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "peter-meechan-1865",
+    "firstName": "Peter",
+    "lastName": "Meechan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "george-meiklejohn-1865",
+    "firstName": "George",
+    "lastName": "Meiklejohn",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "jack-taylor-1865",
+    "firstName": "Jack",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (jack-taylor-1872)."
+  },
+  {
+    "id": "william-campbell-1865-3",
+    "firstName": "William",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (william-campbell-1865, william-campbell-1865-2)."
+  },
+  {
+    "id": "william-maley-1865",
+    "firstName": "William",
+    "lastName": "Maley",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (willie-maley-1865, willie-maley-1868)."
+  },
+  {
+    "id": "bert-banks-1865",
+    "firstName": "Bert",
+    "lastName": "Banks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "charlie-jowett-1865",
+    "firstName": "Charlie",
+    "lastName": "Jowett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "bobby-neill-1865",
+    "firstName": "Bobby",
+    "lastName": "Neill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Liverpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (robert-neill-1865)."
+  },
+  {
+    "id": "thomas-stewart-1865-2",
+    "firstName": "Thomas",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (thomas-stewart-1865)."
+  },
+  {
+    "id": "john-white-1865-3",
+    "firstName": "John",
+    "lastName": "White",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-white-1865, john-white-1865-2)."
+  },
+  {
+    "id": "john-auld-1865",
+    "firstName": "John",
+    "lastName": "Auld",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-auld-1862)."
+  },
+  {
+    "id": "jack-ostler-1865",
+    "firstName": "Jack",
+    "lastName": "Ostler",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-connell-1865-2",
+    "firstName": "John",
+    "lastName": "Connell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-connell-1865)."
+  },
+  {
+    "id": "david-smellie-1865",
+    "firstName": "David",
+    "lastName": "Smellie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "charlie-bannister-1865",
+    "firstName": "Charlie",
+    "lastName": "Bannister",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "henry-foster-1865",
+    "firstName": "Henry",
+    "lastName": "Foster",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "billy-gillespie-1865",
+    "firstName": "Billy",
+    "lastName": "Gillespie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-gunn-1865",
+    "firstName": "John",
+    "lastName": "Gunn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "frank-hesham-1865",
+    "firstName": "Frank",
+    "lastName": "Hesham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "billy-holmes-1865",
+    "firstName": "Billy",
+    "lastName": "Holmes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "billy-lewis-1865",
+    "firstName": "Billy",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (bill-lewis-1865, billy-lewis-1864, william-lewis-1865)."
+  },
+  {
+    "id": "tom-mcconnell-1865",
+    "firstName": "Tom",
+    "lastName": "McConnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "william-paterson-1865-3",
+    "firstName": "William",
+    "lastName": "Paterson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used. Unsure: same name staged elsewhere, not merged (william-paterson-1865, william-paterson-1865-2)."
+  },
+  {
+    "id": "jim-platt-1865",
+    "firstName": "Jim",
+    "lastName": "Platt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "dick-ray-1865-2",
+    "firstName": "Dick",
+    "lastName": "Ray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (dick-ray-1865)."
+  },
+  {
+    "id": "george-robinson-1865",
+    "firstName": "George",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "david-tait-1865-3",
+    "firstName": "David",
+    "lastName": "Tait",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (david-tait-1865, david-tait-1865-2)."
+  },
+  {
+    "id": "james-tonge-1865",
+    "firstName": "James",
+    "lastName": "Tonge",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "william-townley-1865",
+    "firstName": "William",
+    "lastName": "Townley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (william-townley-1866)."
+  },
+  {
+    "id": "fred-williams-1865",
+    "firstName": "Fred",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "zeke-johnston-1865",
+    "firstName": "Zeke",
+    "lastName": "Johnston",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "fred-latham-1865",
+    "firstName": "Fred",
+    "lastName": "Latham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "fred-sheldon-1865",
+    "firstName": "Fred",
+    "lastName": "Sheldon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "peter-durber-1865",
+    "firstName": "Peter",
+    "lastName": "Durber",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "lucien-boullemier-1865",
+    "firstName": "Lucien",
+    "lastName": "Boullemier",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "bill-fearns-1865",
+    "firstName": "Bill",
+    "lastName": "Fearns",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "ted-mcdonald-1865-2",
+    "firstName": "Ted",
+    "lastName": "McDonald",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (ted-mcdonald-1865)."
+  },
+  {
+    "id": "jim-peacock-1865",
+    "firstName": "Jim",
+    "lastName": "Peacock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "arthur-rowley-1865",
+    "firstName": "Arthur",
+    "lastName": "Rowley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "billy-baird-1865",
+    "firstName": "Billy",
+    "lastName": "Baird",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "arthur-bentley-1865",
+    "firstName": "Arthur",
+    "lastName": "Bentley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "billy-eardley-1865-2",
+    "firstName": "Billy",
+    "lastName": "Eardley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (billy-eardley-1865)."
+  },
+  {
+    "id": "jimmy-hill-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (james-hill-1865, jimmy-hill-1865)."
+  },
+  {
+    "id": "jim-hingerty-1865",
+    "firstName": "Jim",
+    "lastName": "Hingerty",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "samuel-woods-1865-2",
+    "firstName": "Samuel",
+    "lastName": "Woods",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (samuel-woods-1865)."
+  },
+  {
+    "id": "ernest-pointer-1865",
+    "firstName": "Ernest",
+    "lastName": "Pointer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "harry-williams-1865",
+    "firstName": "Harry",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "michael-good-1865",
+    "firstName": "Michael",
+    "lastName": "Good",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "billy-bennett-1865",
+    "firstName": "Billy",
+    "lastName": "Bennett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "bill-edwards-1865",
+    "firstName": "Bill",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "walter-gadsby-1865",
+    "firstName": "Walter",
+    "lastName": "Gadsby",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "charlie-hare-1865-2",
+    "firstName": "Charlie",
+    "lastName": "Hare",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (charlie-hare-1865)."
+  },
+  {
+    "id": "dennis-hodgetts-1865",
+    "firstName": "Dennis",
+    "lastName": "Hodgetts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (dennis-hodgetts-1863)."
+  },
+  {
+    "id": "jimmy-inglis-1865",
+    "firstName": "Jimmy",
+    "lastName": "Inglis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "john-logan-1865",
+    "firstName": "John",
+    "lastName": "Logan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "thomas-oakes-1865",
+    "firstName": "Thomas",
+    "lastName": "Oakes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "william-douglas-1865-2",
+    "firstName": "William",
+    "lastName": "Douglas",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (william-douglas-1865)."
+  },
+  {
+    "id": "bob-birket-1865",
+    "firstName": "Bob",
+    "lastName": "Birket",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (bob-birket-1866)."
+  },
+  {
+    "id": "harry-parr-1865",
+    "firstName": "Harry",
+    "lastName": "Parr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "tommy-bowman-1865",
+    "firstName": "Tommy",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "george-colville-1865-2",
+    "firstName": "George",
+    "lastName": "Colville",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (george-colville-1865)."
+  },
+  {
+    "id": "bob-norris-1865",
+    "firstName": "Bob",
+    "lastName": "Norris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-scarr-1865",
+    "firstName": "John",
+    "lastName": "Scarr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "harry-stirzaker-1865",
+    "firstName": "Harry",
+    "lastName": "Stirzaker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "alex-stuart-1865",
+    "firstName": "Alex",
+    "lastName": "Stuart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "fred-thompson-1865-2",
+    "firstName": "Fred",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (fred-thompson-1865)."
+  },
+  {
+    "id": "tom-bradshaw-1865",
+    "firstName": "Tom",
+    "lastName": "Bradshaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-clarke-1865",
+    "firstName": "John",
+    "lastName": "Clarke",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "john-clarkin-1865-3",
+    "firstName": "John",
+    "lastName": "Clarkin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (john-clarkin-1865, john-clarkin-1865-2)."
+  },
+  {
+    "id": "sam-donnelly-1865-2",
+    "firstName": "Sam",
+    "lastName": "Donnelly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (sam-donnelly-1865)."
+  },
+  {
+    "id": "nicholas-gillett-1865",
+    "firstName": "Nicholas",
+    "lastName": "Gillett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "jimmy-martin-1865",
+    "firstName": "Jimmy",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used. Unsure: same name staged elsewhere, not merged (james-martin-1865)."
+  },
+  {
+    "id": "charlie-mount-1865",
+    "firstName": "Charlie",
+    "lastName": "Mount",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "peter-o-connor-1865",
+    "firstName": "Peter",
+    "lastName": "O'Connor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "jack-parkinson-1865",
+    "firstName": "Jack",
+    "lastName": "Parkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "bob-parkinson-1865",
+    "firstName": "Bob",
+    "lastName": "Parkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "george-winstanley-1865",
+    "firstName": "George",
+    "lastName": "Winstanley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
+  },
+  {
+    "id": "jimmy-whitehouse-1865",
+    "firstName": "Jimmy",
+    "lastName": "Whitehouse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "albert-evans-1865",
+    "firstName": "Albert",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
+  },
+  {
+    "id": "jimmy-crabtree-1865",
+    "firstName": "Jimmy",
+    "lastName": "Crabtree",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (jimmy-crabtree-1871)."
+  },
+  {
+    "id": "john-campbell-1865",
+    "firstName": "John",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (john-campbell-1869, john-campbell-1872, johnny-campbell-1865)."
+  },
+  {
+    "id": "fred-wheldon-1865",
+    "firstName": "Fred",
+    "lastName": "Wheldon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (fred-wheldon-1869)."
+  },
+  {
+    "id": "john-cowan-1865-3",
+    "firstName": "John",
+    "lastName": "Cowan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (john-cowan-1865, john-cowan-1865-2)."
   }
 ]

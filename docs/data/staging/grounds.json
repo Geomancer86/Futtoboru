@@ -1631,5 +1631,25 @@
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
     "notes": "R-60: opening date, capacity and rent not given; the Fellows Park page says the club moved from West Bromwich Road in 1896, the Walsall page says both 'the start of the 1895 season' and 'from 1896 until 1990': the year is unresolved (R-55 staged Walsall at the Chuckery in 1894-95). Last League game 1 May 1990, 1-1 v Rotherham United; record 25,453 v Newcastle United, 29 August 1961."
+  },
+  {
+    "id": "athletic-grounds-blackpool",
+    "name": "Athletic Grounds",
+    "description": "Blackpool's ground in the present-day Stanley Park, used for all home games of 1897-98 and the first seven home games of 1898-99, before the club returned to Raikes Hall for the other ten.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+      "https://en.wikipedia.org/wiki/Raikes_Hall"
+    ],
+    "notes": "R-62: opening date, capacity, rent and the reason for the move from Raikes Hall are not given on the Blackpool page (the Raikes Hall ground note says it was to be upgraded; that reason was not seen on a page in this batch). The 1896-97 page does not name the ground, so Raikes Hall stays the 1896-97 home. The club merged with South Shore and moved to Bloomfield Road in 1899-1900, after a season out of the League."
+  },
+  {
+    "id": "dunstable-road-luton",
+    "name": "Dunstable Road",
+    "description": "Luton Town's ground from 1897 to 1905, on a site between the railway and Dunstable Road, taken as the club entered the Football League after selling Dallow Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Kenilworth_Road"
+    ],
+    "notes": "R-62: the Luton page says a financial loss in 1896-97 forced the sale of the old stadium and that the club moved to Dunstable Road while entering the League for 1897-98; dates 1897-1905 from the Kenilworth Road page's ground box. Capacity and opening not given. Left in 1905 when the landlord sold the site for housing at short notice; the first match at Kenilworth Road was a 0-0 draw with Plymouth Argyle on 4 September 1905."
   }
 ]

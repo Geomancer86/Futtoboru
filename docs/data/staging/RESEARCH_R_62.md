@@ -41,3 +41,14 @@ Every new man whose name is staged at another club has the other ids in his note
 1. 1896-97 depth: remaining English squads from club heritage sites and player pages (Newton Heath via mufcinfo, Notts County, Sheffield United, Derby, Preston, Sunderland...).
 2. Season 1897-98 structure: Luton in, Burnley and Newcastle back (Match Without a Shot, Burnley/Stoke 0-0), Blackburn reprieve and the First Division expansion to 18 in 1898.
 3. Births for the 88 new men (R-44 method).
+
+## Fold (R-62, 2026-12-01)
+- `incoming/R-62/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 6 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1896-97/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1896-97/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)

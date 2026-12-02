@@ -18920,5 +18920,18 @@
     ],
     "notes": "R-60: appended facts (the Trinity page gives capacity 4,340 and the ground page 4,304).",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1897-fa-cup-final-villa-everton",
+    "field": "notes",
+    "old": "FA Cup final, 10 April 1897, Crystal Palace, attendance 65,891, referee J. Lewis: Aston Villa 3-2 Everton (Campbell, Wheldon, Crabtree; Bell and Boyle for Everton). Villa won the League and Cup double in 1896-97.",
+    "new": "FA Cup final, 10 April 1897, Crystal Palace, attendance 65,891, referee J. Lewis: Aston Villa 3-2 Everton (Campbell, Wheldon, Crabtree; Bell and Boyle for Everton). Villa won the League and Cup double in 1896-97. Aston Villa (First Division champions; secretary-manager George Ramsay, captain John Devey): Jimmy Whitehouse; Howard Spencer, Jack Reynolds; Albert Evans, James Cowan, Jimmy Crabtree; Charlie Athersmith, John Devey, John Campbell, Fred Wheldon, John Cowan. Everton (First Division, 7th; manager Dick Molyneux, captain Billy Stewart): Bob Menham; Peter Meehan, David Storrier; Dickie Boyle, Johnny Holt, Billy Stewart; Jack Taylor, Jack Bell, Abe Hartley, Edgar Chadwick, Alf Milward. Goals: Campbell 18, Bell 23, Boyle 28, Wheldon 35, Crabtree 44. The 1897 final page labels the two XIs the wrong way round (the Villa kit carries the Everton names and the reverse); they were assigned by the scorers and the manager labels, and the Villa season page repeats the same swap. Villa confirmed the League title the same day: the only League and Cup double won on one day.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-62: both XIs added to the event.",
+    "applied": true
   }
 ]
