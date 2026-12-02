@@ -1,7 +1,6 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
-import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import com.rndmodgames.localization.LanguageModLoader;
 import java.util.ArrayList;
@@ -57,7 +56,6 @@ public class CupDrawScreenTable extends VisTable {
     private final VisTable actionBar = new VisTable();
     private VisTextButton nextButton;
     private VisTextButton drawAllButton;
-    private VisTextButton continueButton;
     
     public CupDrawScreenTable(Game parent) {
         super(true);
@@ -266,6 +264,31 @@ public class CupDrawScreenTable extends VisTable {
             Futtoboru.randomOf(game).fork("cup-draw:" + currentCup.getId() + ":" + currentEdition.getId()));
     }
 
+    /**
+     * PT1-08: the bar's one main button ("Make the draw") pressed on this screen: the draw is made when still due
+     * (once, {@link com.rndmodgames.futtoboru.engine.cup.CupDrawGuard}) and every tie comes out of the hat at once.
+     *
+     * @return true when the screen showed the whole draw; false when there is nothing to draw here
+     */
+    public boolean drawAll() {
+        if (currentCup == null || currentEdition == null || allRevealed) {
+            return false;
+        }
+        if (drawOrder == null || drawOrder.isEmpty()) {
+            if (!com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
+                generateCupDraw();
+            }
+            collectRoundFixtures();
+            if (!com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
+                return false; // never skipped: no ties, no Continue
+            }
+        }
+        allRevealed = true;
+        currentRevealedIndex = drawOrder != null ? drawOrder.size() : 0;
+        updateDynamicComponents();
+        return true;
+    }
+
     public void updateDynamicComponents() {
         actionBar.clear();
         contentTable.clear();
@@ -340,21 +363,10 @@ public class CupDrawScreenTable extends VisTable {
             buttonTable.add(generateButton).padRight(UiTheme.space("xs"));
         }
 
+        // PT1-08: the whole draw shown = the draw is made: the bar's one main button turns back into Continue (no
+        // second Continue here beside a Draw button)
         if (allRevealed || (drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex >= drawOrder.size())) {
-            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"), CompetitionUi.PRIMARY);
-            continueButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
-                    markDrawMessageAsComplete();
-                    if (menuManager != null) {
-                        menuManager.setActiveMainScreen(GameScreenId.INBOX);
-                    }
-                    if (game.getGameEngine() != null) {
-                        game.getGameEngine().getNextGameAction();
-                    }
-                }
-            });
-            buttonTable.add(continueButton);
+            markDrawMessageAsComplete();
         }
         actionBar.add(buttonTable).left();
 
