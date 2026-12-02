@@ -6073,5 +6073,825 @@
    "https://en.wikipedia.org/wiki/1997%E2%80%9398_Mexican_Primera_Divisi%C3%B3n_season"
   ],
   "notes": "R-237: Mexican Primera Verano 1998, Final: Leg 1, 1998-05-07: Necaxa 2-1 Toluca at Estadio Azteca (Pineda 56', 87' Necaxa; Ruiz 76' Toluca). Leg 2, 1998-05-10: Toluca 5-2 Necaxa at Estadio Nemesio Diez (Taboada 3', Abundis 35', 52', Cardozo 58', 89' (Toluca, as the 5-2 requires); Montes de Oca 1', Aguinaga 2' listed for Necaxa; the page does not say whether they were own goals). Toluca won 6-4 on aggregate (the page's summary box says 4th title without naming the club; Toluca from the results). Line-ups not printed."
+ },
+ {
+  "id": "press-1994-1112-jleague-1994-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-11-12",
+  "effective": "1994-11-12",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1112-jleague-1994-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_J.League"
+  ],
+  "notes": "R-237: J.League 1994 (Suntory Series and NICOS Series, 12 clubs) tables as printed (column order team P W-L GF:GA, no points column on the page). Checks in code: games add up to P, total GF = total GA per table; flags kept as printed: none. Suntory Series: 1. Sanfrecce Hiroshima 22 17-5 44:26 ; 2. Shimizu S-Pulse 22 16-6 41:25 ; 3. Kashima Antlers 22 16-6 45:32 ; 4. Verdy Kawasaki 22 14-8 43:21 ; 5. Yokohama Flugels 22 13-9 36:27 ; 6. JEF United Ichihara 22 10-12 34:43 ; 7. Jubilo Iwata 22 9-13 27:32 ; 8. Nagoya Grampus Eight 22 9-13 23:28 ; 9. Yokohama Marinos 22 8-14 29:35 ; 10. Gamba Osaka 22 7-15 37:46 ; 11. Bellmare Hiratsuka 22 7-15 27:54 ; 12. Urawa Red Diamonds 22 6-16 26:43 | NICOS Series: 1. Verdy Kawasaki 22 17-5 48:26 ; 2. Bellmare Hiratsuka 22 16-6 48:26 ; 3. Yokohama Marinos 22 14-8 44:26 ; 4. Sanfrecce Hiroshima 22 12-10 27:31 ; 5. Kashima Antlers 22 11-11 44:36 ; 6. Shimizu S-Pulse 22 11-11 28:31 ; 7. Jubilo Iwata 22 11-11 29:37 ; 8. Yokohama Flugels 22 9-13 31:33 ; 9. JEF United Ichihara 22 9-13 35:42 ; 10. Gamba Osaka 22 8-14 29:36 ; 11. Urawa Red Diamonds 22 8-14 33:51 ; 12. Nagoya Grampus Eight 22 6-16 33:54. Stage winners Sanfrecce Hiroshima (Suntory) and Verdy Kawasaki (NICOS). Annual table as printed (P W-L GF:GA): 1 Verdy Kawasaki 44 31-13 91:47; 2 Sanfrecce Hiroshima 44 29-15 71:57; 3 Kashima Antlers 44 27-17 89:68; 4 Shimizu S-Pulse 44 27-17 69:56; 5 Bellmare Hiratsuka 44 23-21 75:80; 6 Yokohama Marinos 44 22-22 73:61; 7 Yokohama Flugels 44 22-22 67:60; 8 Jubilo Iwata 44 20-24 56:69; 9 JEF United Ichihara 44 19-25 69:85; 10 Gamba Osaka 44 15-29 66:82; 11 Nagoya Grampus Eight 44 15-29 56:82; 12 Urawa Red Diamonds 44 14-30 59:94. Top scorers as printed: Frank Ordenewitz (JEF United) 30; Alcindo Sartori (Kashima) 28; Betinho (Bellmare) 24; Ramon Diaz (Yokohama Marinos) 23; Nobuhiro Takeda (Verdy) 23; Toninho (Shimizu) 22; Yoshiyuki Hasegawa (Kashima) 21; Ivan Hasek (Sanfrecce) 19. Awards: MVP Pereira (Verdy), Rookie Kazuaki Tasaka (Bellmare), Manager Yasutaro Matsuki (Verdy). Date is a placeholder inside the season (year certainty)."
+ },
+ {
+  "id": "press-1994-1126-jleague-1994-suntory-championship-leg-1-sanfrecce-verdy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-11-26",
+  "effective": "1994-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1126-jleague-1994-suntory-championship-leg-1-sanfrecce-verdy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_J.League"
+  ],
+  "notes": "R-237: J.League 1994 Suntory Championship, first leg, 1994-11-26: Sanfrecce Hiroshima 0-1 Verdy Kawasaki at Hiroshima Big Arch. Att. 42,316. Goals: Kitazawa 35'. Ref. Alberto Tejada."
+ },
+ {
+  "id": "press-1994-1202-jleague-1994-suntory-championship-leg-2-verdy-sanfrecce",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-02",
+  "effective": "1994-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1202-jleague-1994-suntory-championship-leg-2-verdy-sanfrecce",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_J.League"
+  ],
+  "notes": "R-237: J.League 1994 Suntory Championship, second leg (Verdy Kawasaki champions 2-0 on aggregate), 1994-12-02: Verdy Kawasaki 1-0 Sanfrecce Hiroshima at Tokyo National Stadium. Att. 50,512. Goals: Ramos 80'. Ref. Zoran Petrovic."
+ },
+ {
+  "id": "press-1995-1118-jleague-1995-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-11-18",
+  "effective": "1995-11-18",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1118-jleague-1995-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_J.League"
+  ],
+  "notes": "R-237: J.League 1995 (Suntory Series and NICOS Series, 14 clubs) tables as printed (column order team P W PKL(penalty shoot-out loss) L GF:GA Pts, 3 points a win, 1 for a shoot-out loss). Checks in code: games add up to P, total GF = total GA per table; flags kept as printed: none. Suntory Series: 1. Yokohama Marinos 26 17W 1PKL 8L 47:38 52 ; 2. Verdy Kawasaki 26 16W 1PKL 9L 46:36 49 ; 3. Urawa Red Diamonds 26 15W 3PKL 8L 41:34 48 ; 4. Nagoya Grampus Eight 26 15W 1PKL 10L 50:48 46 ; 5. Jubilo Iwata 26 15W 0PKL 11L 48:40 45 ; 6. JEF United Ichihara 26 14W 3PKL 9L 48:40 45 ; 7. Bellmare Hiratsuka 26 14W 1PKL 11L 60:47 43 ; 8. Kashima Antlers 26 14W 0PKL 12L 38:38 42 ; 9. Cerezo Osaka 26 13W 2PKL 11L 43:44 41 ; 10. Sanfrecce Hiroshima 26 13W 0PKL 13L 38:33 39 ; 11. Gamba Osaka 26 10W 1PKL 15L 49:54 31 ; 12. Shimizu S-Pulse 26 10W 0PKL 16L 35:63 30 ; 13. Yokohama Flugels 26 9W 1PKL 16L 42:54 28 ; 14. Kashiwa Reysol 26 7W 1PKL 18L 30:46 22 | NICOS Series: 1. Verdy Kawasaki 26 19W 2PKL 5L 60:26 59 ; 2. Nagoya Grampus Eight 26 17W 0PKL 9L 49:34 51 ; 3. Yokohama Marinos 26 15W 1PKL 10L 39:37 46 ; 4. Shimizu S-Pulse 26 15W 0PKL 11L 42:34 45 ; 5. Kashiwa Reysol 26 14W 1PKL 11L 57:54 43 ; 6. Kashima Antlers 26 14W 1PKL 11L 44:41 43 ; 7. JEF United Ichihara 26 14W 1PKL 11L 49:51 43 ; 8. Urawa Red Diamonds 26 14W 0PKL 12L 44:38 42 ; 9. Jubilo Iwata 26 13W 1PKL 12L 40:37 40 ; 10. Cerezo Osaka 26 12W 1PKL 13L 36:39 37 ; 11. Yokohama Flugels 26 11W 1PKL 14L 36:57 34 ; 12. Sanfrecce Hiroshima 26 9W 1PKL 16L 31:43 28 ; 13. Gamba Osaka 26 8W 2PKL 16L 38:53 26 ; 14. Bellmare Hiratsuka 26 7W 1PKL 18L 34:55 22. Stage winners Yokohama Marinos (Suntory) and Verdy Kawasaki (NICOS). Top scorer Masahiro Fukuda (Urawa) 32, then Schillaci 31, Bisconti 27, Betinho 25, Miura 23 (rest of the list garbled on the page). Awards: MVP Dragan Stojkovic (Nagoya), Rookie Yoshikatsu Kawaguchi (Marinos), Manager Arsene Wenger (Nagoya). Emperor's Cup winners Nagoya Grampus Eight (runners-up Sanfrecce Hiroshima); XEROX Super Cup Verdy Kawasaki over Bellmare Hiratsuka; no Nabisco Cup (fixture congestion). The page tags the standings citation needed. Date placeholder (year certainty)."
+ },
+ {
+  "id": "press-1995-1130-jleague-1995-suntory-championship-leg-1-marinos-verdy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-11-30",
+  "effective": "1995-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1130-jleague-1995-suntory-championship-leg-1-marinos-verdy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_J.League"
+  ],
+  "notes": "R-237: J.League 1995 Suntory Championship, first leg, 1995-11-30: Yokohama Marinos 1-0 Verdy Kawasaki at Tokyo National Stadium. Att. 47,631. Goals: Bisconti 49'. Ref. Zoran Petrovic."
+ },
+ {
+  "id": "press-1995-1206-jleague-1995-suntory-championship-leg-2-verdy-marinos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-06",
+  "effective": "1995-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1206-jleague-1995-suntory-championship-leg-2-verdy-marinos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_J.League"
+  ],
+  "notes": "R-237: J.League 1995 Suntory Championship, second leg (Yokohama Marinos champions 2-0 on aggregate), 1995-12-06: Verdy Kawasaki 0-1 Yokohama Marinos at Tokyo National Stadium. Att. 48,271. Goals: Ihara 29'. Ref. Shinichiro Obata."
+ },
+ {
+  "id": "press-1996-1201-jleague-1996-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-01",
+  "effective": "1996-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1201-jleague-1996-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_J.League"
+  ],
+  "notes": "R-237: J.League 1996 (single stage, 16 clubs, no Championship; the table leader was declared champion) tables as printed (column order team P W PKL(penalty shoot-out loss) L GF:GA Pts, 3 points a win, 1 for a shoot-out loss). Checks in code: games add up to P, total GF = total GA per table; flags kept as printed: none. League table: 1. Kashima Antlers 30 21W 3PKL 6L 61:34 66 ; 2. Nagoya Grampus Eight 30 21W 0PKL 9L 63:39 63 ; 3. Yokohama Flugels 30 21W 0PKL 9L 58:44 63 ; 4. Jubilo Iwata 30 20W 2PKL 8L 53:38 62 ; 5. Kashiwa Reysol 30 20W 0PKL 10L 67:52 60 ; 6. Urawa Red Diamonds 30 19W 2PKL 9L 51:31 59 ; 7. Verdy Kawasaki 30 19W 0PKL 11L 68:42 57 ; 8. Yokohama Marinos 30 14W 0PKL 16L 39:40 42 ; 9. JEF United Ichihara 30 13W 1PKL 16L 45:47 40 ; 10. Shimizu S-Pulse 30 12W 1PKL 17L 50:60 37 ; 11. Bellmare Hiratsuka 30 12W 0PKL 18L 47:58 36 ; 12. Gamba Osaka 30 11W 0PKL 19L 38:59 33 ; 13. Cerezo Osaka 30 10W 0PKL 20L 38:56 30 ; 14. Sanfrecce Hiroshima 30 10W 0PKL 20L 36:60 30 ; 15. Avispa Fukuoka 30 9W 2PKL 19L 42:64 29 ; 16. Kyoto Purple Sanga 30 8W 0PKL 22L 22:54 24. Champions Kashima Antlers (first title). The page mentions a 'Suntory Final Series' without any detail and the champion is read from the table. Top scorer Kazuyoshi Miura (Verdy) 23; Edilson (Kashiwa) 21; Evair (Flugels) 20; Schillaci (Jubilo) 15; Magrao (Verdy) 13. Awards: MVP Jorginho (Kashima), Rookie Toshihide Saito (Shimizu), Manager Nicanor de Carvalho (Kashiwa). Date placeholder (year certainty)."
+ },
+ {
+  "id": "press-1997-1123-jleague-1997-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-23",
+  "effective": "1997-11-23",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1123-jleague-1997-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_J.League"
+  ],
+  "notes": "R-237: J.League 1997 (first and second stage, 17 clubs) tables as printed (column order team P (W OTW PKW OTL PKL L) GF:GA Pts as printed, the page does not define OTW/PKW/OTL/PKL). Checks in code: games add up to P, total GF = total GA per table; flags kept as printed: none. First stage: 1. Kashima Antlers 16 (12W 0OTW 1PKW 0OTL 0PKL 3L) 32:15 37 ; 2. Yokohama Flugels 16 (11W 1OTW 0PKW 0OTL 0PKL 4L) 35:16 35 ; 3. Kashiwa Reysol 16 (10W 1OTW 0PKW 1OTL 1PKL 3L) 34:18 32 ; 4. Bellmare Hiratsuka 16 (8W 2OTW 0PKW 0OTL 0PKL 6L) 25:20 28 ; 5. Yokohama Marinos 16 (7W 3OTW 1PKW 0OTL 0PKL 5L) 31:31 28 ; 6. Jubilo Iwata 16 (8W 1OTW 0PKW 3OTL 0PKL 4L) 32:21 26 ; 7. Shimizu S-Pulse 16 (7W 2OTW 0PKW 2OTL 0PKL 5L) 25:24 25 ; 8. Gamba Osaka 16 (8W 0OTW 0PKW 0OTL 0PKL 8L) 28:23 24 ; 9. Urawa Red Diamonds 16 (6W 1OTW 1PKW 0OTL 0PKL 8L) 25:24 21 ; 10. Sanfrecce Hiroshima 16 (6W 1OTW 1PKW 2OTL 0PKL 6L) 22:23 21 ; 11. Cerezo Osaka 16 (6W 0OTW 1PKW 2OTL 1PKL 6L) 21:26 19 ; 12. Nagoya Grampus Eight 16 (6W 0OTW 0PKW 1OTL 0PKL 9L) 18:24 18 ; 13. Kyoto Purple Sanga 16 (6W 0OTW 0PKW 1OTL 1PKL 8L) 19:32 18 ; 14. Vissel Kobe 16 (5W 1OTW 0PKW 2OTL 0PKL 8L) 24:34 17 ; 15. JEF United Ichihara 16 (3W 2OTW 0PKW 0OTL 0PKL 11L) 21:34 13 ; 16. Verdy Kawasaki 16 (2W 2OTW 0PKW 1OTL 2PKL 9L) 16:27 10 ; 17. Avispa Fukuoka 16 (3W 0OTW 0PKW 2OTL 0PKL 11L) 11:27 9 | Second stage: 1. Jubilo Iwata 16 (12W 2OTW 0PKW 0OTL 0PKL 2L) 40:14 40 ; 2. Gamba Osaka 16 (10W 2OTW 0PKW 1OTL 0PKL 3L) 38:23 34 ; 3. Yokohama Marinos 16 (8W 4OTW 0PKW 0OTL 0PKL 4L) 42:28 32 ; 4. Kashima Antlers 16 (9W 2OTW 0PKW 1OTL 0PKL 4L) 46:23 31 ; 5. Nagoya Grampus Eight 16 (10W 0OTW 0PKW 0OTL 0PKL 6L) 23:24 30 ; 6. Shimizu S-Pulse 16 (9W 1OTW 0PKW 3OTL 0PKL 3L) 27:16 29 ; 7. Urawa Red Diamonds 16 (8W 1OTW 0PKW 2OTL 0PKL 5L) 26:21 26 ; 8. Cerezo Osaka 16 (7W 1OTW 1PKW 3OTL 0PKL 4L) 32:30 24 ; 9. Bellmare Hiratsuka 16 (6W 1OTW 1PKW 1OTL 1PKL 6L) 30:32 21 ; 10. Kashiwa Reysol 16 (6W 1OTW 0PKW 0OTL 1PKL 8L) 29:31 20 ; 11. Yokohama Flugels 16 (5W 1OTW 1PKW 2OTL 0PKL 7L) 23:27 18 ; 12. Verdy Kawasaki 16 (4W 2OTW 0PKW 0OTL 0PKL 10L) 22:38 16 ; 13. Sanfrecce Hiroshima 16 (5W 0OTW 0PKW 2OTL 0PKL 9L) 21:27 15 ; 14. JEF United Ichihara 16 (3W 3OTW 0PKW 3OTL 1PKL 6L) 22:32 15 ; 15. Avispa Fukuoka 16 (3W 0OTW 1PKW 3OTL 0PKL 9L) 18:31 10 ; 16. Kyoto Purple Sanga 16 (3W 0OTW 0PKW 2OTL 1PKL 10L) 21:38 9 ; 17. Vissel Kobe 16 (1W 2OTW 0PKW 0OTL 0PKL 13L) 19:44 7. Stage winners Kashima Antlers (first) and Jubilo Iwata (second); champions Jubilo Iwata (first J.League title). Top scorer Patrick Mboma (Gamba Osaka) 25. Awards: MVP Dunga (Jubilo), Rookie Atsushi Yanagisawa (Kashima), Manager Joao Carlos (Kashima). Source for the tables per the page: RSSSF. Date placeholder (year certainty)."
+ },
+ {
+  "id": "press-1997-1206-jleague-1997-suntory-championship-leg-1-jubilo-kashima",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-06",
+  "effective": "1997-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1206-jleague-1997-suntory-championship-leg-1-jubilo-kashima",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_J.League"
+  ],
+  "notes": "R-237: J.League 1997 Suntory Championship, first leg (after extra time as the 119th-minute goal shows; no shoot-out listed), 1997-12-06: Jubilo Iwata 3-2 Kashima Antlers at Yamaha Stadium, Iwata. Att. 17,269. Goals: Masashi Nakayama 1', 46', Norihisa Shimizu 119' (Jubilo); Bismarck 62', Mazinho 88' (Kashima). Ref. Masayoshi Okada."
+ },
+ {
+  "id": "press-1997-1213-jleague-1997-suntory-championship-leg-2-kashima-jubilo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-13",
+  "effective": "1997-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1213-jleague-1997-suntory-championship-leg-2-kashima-jubilo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_J.League"
+  ],
+  "notes": "R-237: J.League 1997 Suntory Championship, second leg (Jubilo Iwata champions 4-2 on aggregate, derived), 1997-12-13: Kashima Antlers 0-1 Jubilo Iwata at Kashima Soccer Stadium. Att. 15,276. Goals: Masashi Nakayama 81'. Ref. Leslie Mottram."
+ },
+ {
+  "id": "press-1998-1114-jleague-1998-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-14",
+  "effective": "1998-11-14",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1114-jleague-1998-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_J.League"
+  ],
+  "notes": "R-237: J.League 1998 (first and second stage, 18 clubs) tables as printed (column order team P (W OTW PKW OTL PKL L) GF:GA Pts as printed, the page does not define OTW/PKW/OTL/PKL). Checks in code: games add up to P, total GF = total GA per table; flags kept as printed: none. First stage: 1. Jubilo Iwata 17 (13W 0OTW 0PKW 0OTL 0PKL 4L) 52:18 39 ; 2. Shimizu S-Pulse 17 (13W 0OTW 0PKW 0OTL 0PKL 4L) 32:14 39 ; 3. Nagoya Grampus Eight 17 (9W 3OTW 0PKW 0OTL 1PKL 4L) 37:21 33 ; 4. Yokohama Marinos 17 (10W 1OTW 0PKW 1OTL 0PKL 5L) 39:21 32 ; 5. Kashima Antlers 17 (10W 1OTW 0PKW 0OTL 0PKL 6L) 41:28 32 ; 6. Verdy Kawasaki 17 (10W 0OTW 0PKW 1OTL 1PKL 5L) 34:25 30 ; 7. Urawa Red Diamonds 17 (8W 1OTW 2PKW 1OTL 0PKL 5L) 30:23 28 ; 8. Yokohama Flugels 17 (7W 2OTW 1PKW 0OTL 0PKL 7L) 33:32 26 ; 9. Cerezo Osaka 17 (7W 1OTW 0PKW 1OTL 0PKL 8L) 36:47 23 ; 10. Kashiwa Reysol 17 (6W 1OTW 2PKW 1OTL 0PKL 7L) 32:35 22 ; 11. JEF United Ichihara 17 (7W 0OTW 0PKW 2OTL 0PKL 8L) 31:31 21 ; 12. Bellmare Hiratsuka 17 (5W 2OTW 1PKW 1OTL 0PKL 8L) 27:34 20 ; 13. Sanfrecce Hiroshima 17 (5W 2OTW 0PKW 2OTL 1PKL 7L) 22:33 19 ; 14. Gamba Osaka 17 (4W 2OTW 1PKW 1OTL 0PKL 9L) 27:29 17 ; 15. Kyoto Purple Sanga 17 (4W 2OTW 0PKW 3OTL 0PKL 8L) 20:33 16 ; 16. Consadole Sapporo 17 (3W 1OTW 0PKW 2OTL 3PKL 8L) 28:44 11 ; 17. Vissel Kobe 17 (3W 0OTW 0PKW 1OTL 0PKL 13L) 20:48 9 ; 18. Avispa Fukuoka 17 (2W 0OTW 1PKW 2OTL 2PKL 10L) 22:47 7 | Second stage: 1. Kashima Antlers 17 (12W 3OTW 0PKW 0OTL 0PKL 2L) 38:15 42 ; 2. Jubilo Iwata 17 (13W 0OTW 0PKW 1OTL 0PKL 3L) 55:21 39 ; 3. Urawa Red Diamonds 17 (11W 0OTW 0PKW 2OTL 0PKL 4L) 32:17 33 ; 4. Yokohama Marinos 17 (10W 1OTW 0PKW 3OTL 0PKL 3L) 40:27 32 ; 5. Shimizu S-Pulse 17 (8W 3OTW 1PKW 0OTL 1PKL 4L) 39:21 31 ; 6. Nagoya Grampus Eight 17 (9W 1OTW 1PKW 1OTL 0PKL 5L) 34:26 30 ; 7. Yokohama Flugels 17 (8W 0OTW 1PKW 0OTL 0PKL 8L) 37:32 25 ; 8. Kashiwa Reysol 17 (8W 0OTW 1PKW 1OTL 1PKL 6L) 24:26 25 ; 9. Sanfrecce Hiroshima 17 (7W 1OTW 1PKW 1OTL 1PKL 6L) 23:19 24 ; 10. Consadole Sapporo 17 (8W 0OTW 0PKW 1OTL 1PKL 7L) 29:30 24 ; 11. Kyoto Purple Sanga 17 (6W 2OTW 1PKW 0OTL 0PKL 8L) 27:30 23 ; 12. Bellmare Hiratsuka 17 (7W 0OTW 1PKW 0OTL 0PKL 9L) 26:32 22 ; 13. Cerezo Osaka 17 (7W 0OTW 0PKW 0OTL 1PKL 9L) 20:32 21 ; 14. Vissel Kobe 17 (5W 0OTW 1PKW 1OTL 0PKL 10L) 25:41 16 ; 15. Avispa Fukuoka 17 (4W 1OTW 0PKW 0OTL 0PKL 12L) 11:38 14 ; 16. Gamba Osaka 17 (3W 2OTW 0PKW 0OTL 1PKL 11L) 20:32 13 ; 17. Verdy Kawasaki 17 (3W 0OTW 0PKW 1OTL 1PKL 12L) 13:28 9 ; 18. JEF United Ichihara 17 (1W 0OTW 1PKW 2OTL 1PKL 12L) 18:44 4. Stage winners Jubilo Iwata (first) and Kashima Antlers (second); champions Kashima Antlers (second J.League title) as the page states. Top scorer and MVP Masashi Nakayama (Jubilo) 36 goals; Rookie Shinji Ono (Urawa); Manager Osvaldo Ardiles (Shimizu). Consadole Sapporo played its first J.League season. Date placeholder (year certainty)."
+ },
+ {
+  "id": "press-1998-1121-jleague-1998-suntory-championship-leg-1-jubilo-kashima",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-21",
+  "effective": "1998-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1121-jleague-1998-suntory-championship-leg-1-jubilo-kashima",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_J.League"
+  ],
+  "notes": "R-237: J.League 1998 Suntory Championship, first leg (kick-off 14:04; the 110th-minute goal shows extra time), 1998-11-21: Jubilo Iwata 1-2 Kashima Antlers at Japan National Stadium, Tokyo. Att. 40,263. Goals: Nakayama 7' (Jubilo); Hasegawa 72', Muroi 110' (Kashima). Ref. Masayoshi Okada."
+ },
+ {
+  "id": "press-1998-1128-jleague-1998-suntory-championship-leg-2-kashima-jubilo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-11-28",
+  "effective": "1998-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1128-jleague-1998-suntory-championship-leg-2-kashima-jubilo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_J.League"
+  ],
+  "notes": "R-237: J.League 1998 Suntory Championship, second leg (Kashima Antlers champions 4-2 on aggregate, derived), 1998-11-28: Kashima Antlers 2-1 Jubilo Iwata at Kashima Soccer Stadium. Att. 16,991. Goals: Akita 39', Bismarck 41' (Kashima); Fujita 84' (Jubilo). Ref. Leslie Mottram."
+ },
+ {
+  "id": "press-1995-0528-turkey-1994-95-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-28",
+  "effective": "1995-05-28",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0528-turkey-1994-95-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_1.Lig"
+  ],
+  "notes": "R-237: Turkish 1.Lig 1994-95 (champion Besiktas, 11th title; top scorer Aykut Kocaman of Fenerbahce 27 goals; relegated Zeytinburnuspor, Petrol Ofisi, Adana Demirspor) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Besiktas 34-24-7-3 80:26 79 ; 2. Trabzonspor 34-23-7-4 80:28 76 ; 3. Galatasaray 34-21-6-7 76:38 69 ; 4. Fenerbahce 34-20-7-7 78:35 67 ; 5. Genclerbirligi 34-17-8-9 61:45 59 ; 6. Bursaspor 34-13-12-9 47:39 51 ; 7. Gaziantepspor 34-14-6-14 50:51 48 ; 8. Samsunspor 34-12-9-13 54:60 45 ; 9. Kocaelispor 34-12-8-14 57:60 44 ; 10. Altay 34-11-11-12 44:57 44 ; 11. Kayserispor 34-12-6-16 62:70 42 ; 12. Vanspor 34-11-6-17 38:50 39 ; 13. Antalyaspor 34-10-8-16 39:46 38 ; 14. MKE Ankaragucu 34-10-8-16 39:57 38 ; 15. Denizlispor 34-8-11-15 42:55 35 ; 16. Zeytinburnuspor 34-7-9-18 35:74 30 ; 17. Petrol Ofisi 34-8-5-21 38:73 29 ; 18. Adana Demirspor 34-3-6-25 25:81 15. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1996-0526-turkey-1995-96-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-26",
+  "effective": "1996-05-26",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0526-turkey-1995-96-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_1.Lig"
+  ],
+  "notes": "R-237: Turkish 1.Lig 1995-96 (champion Fenerbahce, 13th title; top scorer Shota Arveladze of Trabzonspor 25 goals; relegated Kayserispor, Eskisehirspor, Karsiyaka) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Fenerbahce 34-26-6-2 68:19 84 ; 2. Trabzonspor 34-26-4-4 79:24 82 ; 3. Besiktas 34-22-3-9 74:46 69 ; 4. Galatasaray 34-21-5-8 67:38 68 ; 5. Kocaelispor 34-16-11-7 61:43 59 ; 6. Gaziantepspor 34-14-7-13 42:43 49 ; 7. Antalyaspor 34-13-6-15 45:55 45 ; 8. Samsunspor 34-12-7-15 46:46 43 ; 9. Bursaspor 34-10-11-13 56:48 41 ; 10. Genclerbirligi 34-10-11-13 41:48 41 ; 11. MKE Ankaragucu 34-10-7-17 36:56 37 ; 12. Altay 34-9-9-16 35:56 36 ; 13. Istanbulspor 34-8-11-15 46:57 35 ; 14. Vanspor 34-8-11-15 32:50 35 ; 15. Denizlispor 34-8-10-16 38:50 34 ; 16. Kayserispor 34-7-11-16 41:61 32 ; 17. Eskisehirspor 34-10-2-22 40:68 32 ; 18. Karsiyaka 34-7-6-21 26:65 27. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1997-0525-turkey-1996-97-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-25",
+  "effective": "1997-05-25",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0525-turkey-1996-97-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_1.Lig"
+  ],
+  "notes": "R-237: Turkish 1.Lig 1996-97 (champion Galatasaray, 11th title; top scorer Hakan Sukur of Galatasaray 38 goals; relegated Sariyer, Denizlispor, Zeytinburnuspor) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Galatasaray 34-25-7-2 90:30 82 ; 2. Besiktas 34-22-8-4 88:26 74 ; 3. Fenerbahce 34-22-7-5 79:25 73 ; 4. Trabzonspor 34-22-6-6 73:33 72 ; 5. Bursaspor 34-17-8-9 55:37 59 ; 6. Istanbulspor 34-16-7-11 56:44 55 ; 7. Kocaelispor 34-12-12-10 37:35 48 ; 8. Gaziantepspor 34-13-8-13 38:50 47 ; 9. Samsunspor 34-12-9-13 49:52 45 ; 10. Antalyaspor 34-13-6-15 38:49 45 ; 11. Genclerbirligi 34-11-6-17 37:49 39 ; 12. MKE Ankaragucu 34-10-8-16 39:52 38 ; 13. Vanspor 34-10-7-17 31:50 37 ; 14. Altay 34-9-10-15 30:60 37 ; 15. Canakkale Dardanelspor 34-10-6-18 35:65 36 ; 16. Sariyer 34-9-7-18 41:54 34 ; 17. Denizlispor 34-5-5-24 36:81 20 ; 18. Zeytinburnuspor 34-2-5-27 26:86 11. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1998-0524-turkey-1997-98-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-24",
+  "effective": "1998-05-24",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0524-turkey-1997-98-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_1.Lig"
+  ],
+  "notes": "R-237: Turkish 1.Lig 1997-98 (champion Galatasaray; top scorer Hakan Sukur of Galatasaray 32 goals; relegated Kayserispor, Sekerspor, Vanspor) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Galatasaray 34-23-6-5 86:43 75 ; 2. Fenerbahce 34-21-8-5 61:25 71 ; 3. Trabzonspor 34-19-9-6 68:42 66 ; 4. Istanbulspor 34-14-12-8 60:42 54 ; 5. Samsunspor 34-14-7-13 42:42 49 ; 6. Besiktas 34-13-9-12 56:40 48 ; 7. Altay 34-12-11-11 45:52 47 ; 8. Bursaspor 34-12-9-13 46:50 45 ; 9. Kardemir Karabukspor 34-13-5-16 34:50 44 ; 10. Kocaelispor 34-12-7-15 46:46 43 ; 11. Canakkale Dardanelspor 34-10-11-13 37:40 41 ; 12. Antalyaspor 34-10-11-13 51:55 41 ; 13. MKE Ankaragucu 34-11-8-15 40:47 41 ; 14. Genclerbirligi 34-9-11-14 41:46 38 ; 15. Gaziantepspor 34-9-11-14 39:44 38 ; 16. Kayserispor 34-11-5-18 42:60 38 ; 17. Sekerspor 34-9-9-16 41:67 36 ; 18. Vanspor 34-5-9-20 26:70 24. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1995-0527-israel-1994-95-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-27",
+  "effective": "1995-05-27",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0527-israel-1994-95-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Liga_Leumit"
+  ],
+  "notes": "R-237: Israeli Liga Leumit 1994-95 (champion Maccabi Tel Aviv, 16th title; top scorers Haim Revivo of Maccabi Haifa and Amir Turgeman of Maccabi Ironi Ashdod 17 each; relegated Maccabi Ironi Ashdod, Maccabi Netanya) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Maccabi Tel Aviv 30-19-6-5 59:27 63 ; 2. Maccabi Haifa 30-17-7-6 68:34 58 ; 3. Hapoel Be'er Sheva 30-14-8-8 54:39 50 ; 4. Hapoel Tel Aviv 30-10-15-5 40:32 45 ; 5. Hapoel Petah Tikva 30-12-8-10 42:36 44 ; 6. Beitar Jerusalem 30-12-8-10 42:36 44 ; 7. Hapoel Tzafririm Holon 30-13-5-12 56:56 44 ; 8. Maccabi Petah Tikva 30-7-14-9 40:41 35 ; 9. Hapoel Ironi Rishon LeZion 30-7-13-10 39:44 34 ; 10. Bnei Yehuda 30-8-10-12 43:49 34 ; 11. Beitar Tel Aviv 30-10-4-16 43:60 34 ; 12. Hapoel Beit She'an 30-8-10-12 30:50 34 ; 13. Hapoel Haifa 30-8-9-13 45:51 33 ; 14. Maccabi Herzliya 30-8-9-13 30:49 33 ; 15. Maccabi Ironi Ashdod 30-7-11-12 42:52 32 ; 16. Maccabi Netanya 30-7-9-14 33:50 30. Hapoel Petah Tikva ranked above Beitar Jerusalem on the tie-break (1-0 home, 0-0 away). Maccabi Haifa, the State Cup winner, was awarded Cup Winners' Cup entry. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1996-0525-israel-1995-96-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-25",
+  "effective": "1996-05-25",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0525-israel-1995-96-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Liga_Leumit"
+  ],
+  "notes": "R-237: Israeli Liga Leumit 1995-96 (champion Maccabi Tel Aviv, 17th title; top scorer Haim Revivo of Maccabi Haifa 26; relegated Maccabi Jaffa, Beitar Tel Aviv) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Maccabi Tel Aviv 30-23-5-2 59:16 74 ; 2. Maccabi Haifa 30-19-9-2 74:31 66 ; 3. Beitar Jerusalem 30-19-7-4 65:31 64 ; 4. Hapoel Haifa 30-19-7-4 66:33 64 ; 5. Hapoel Tel Aviv 30-16-6-8 47:28 54 ; 6. Maccabi Petah Tikva 30-13-10-7 43:37 49 ; 7. Maccabi Herzliya 30-10-6-14 33:37 36 ; 8. Hapoel Petah Tikva 30-7-15-8 31:40 36 ; 9. Hapoel Ironi Rishon LeZion 30-8-7-15 25:40 31 ; 10. Hapoel Be'er Sheva 30-6-11-13 32:36 29 ; 11. Bnei Yehuda 30-7-7-16 46:65 28 ; 12. Hapoel Kfar Saba 30-8-4-18 29:53 28 ; 13. Hapoel Tzafririm Holon 30-7-6-17 32:52 27 ; 14. Hapoel Beit She'an 30-5-11-14 28:49 26 ; 15. Beitar Tel Aviv 30-6-6-18 30:63 24 ; 16. Maccabi Jaffa 30-6-5-19 24:53 23. Hapoel Ironi Rishon LeZion was awarded Cup Winners' Cup entry as State Cup finalist. The page tags its source citation needed. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1997-0524-israel-1996-97-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-24",
+  "effective": "1997-05-24",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0524-israel-1996-97-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Liga_Leumit"
+  ],
+  "notes": "R-237: Israeli Liga Leumit 1996-97 (champion Beitar Jerusalem, 3rd title; top scorer Motti Kakoun of Hapoel Petah Tikva 20; relegated Hapoel Tayibe, Tzafririm Holon) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D, total GF = total GA; flags kept as printed: none): 1. Beitar Jerusalem 30-21-6-3 62:20 69 ; 2. Hapoel Petah Tikva 30-18-6-6 57:37 60 ; 3. Hapoel Be'er Sheva 30-19-3-8 44:25 60 ; 4. Maccabi Petah Tikva 30-14-10-6 39:22 52 ; 5. Maccabi Haifa 30-13-9-8 48:34 48 ; 6. Maccabi Tel Aviv 30-13-7-10 47:34 46 ; 7. Hapoel Haifa 30-12-7-11 34:33 43 ; 8. Hapoel Kfar Saba 30-11-7-12 34:39 40 ; 9. Ironi Rishon LeZion 30-11-7-12 35:47 40 ; 10. Bnei Yehuda 30-10-8-12 32:40 38 ; 11. Hapoel Beit She'an 30-9-7-14 29:34 34 ; 12. Hapoel Jerusalem 30-9-7-14 30:41 34 ; 13. Hapoel Tel Aviv 30-8-9-13 29:32 33 ; 14. Maccabi Herzliya 30-9-5-16 19:28 32 ; 15. Tzafririm Holon 30-4-9-17 17:43 21 ; 16. Hapoel Tayibe 30-4-3-23 19:66 15. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1998-0523-israel-1997-98-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-23",
+  "effective": "1998-05-23",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0523-israel-1997-98-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Liga_Leumit"
+  ],
+  "notes": "R-237: Israeli Liga Leumit 1997-98 (champion Beitar Jerusalem; top scorer Alon Mizrahi of Maccabi Haifa 18; relegated Hapoel Be'er Sheva, Hapoel Ashkelon) final table as printed (team P-W-D-L GF:GA Pts; 3 points a win; checks in code: W+D+L = P, Pts = 3W+D minus listed deductions, total GF = total GA; flags kept as printed: none): 1. Beitar Jerusalem 30-20-9-1 71:33 69 ; 2. Hapoel Tel Aviv 30-21-5-4 44:16 68 ; 3. Hapoel Haifa 30-17-9-4 59:27 60 ; 4. Maccabi Haifa 30-15-7-8 49:34 52 ; 5. Hapoel Petah Tikva 30-12-6-12 41:41 42 ; 6. Maccabi Tel Aviv 30-10-9-11 42:35 39 ; 7. Hapoel Kfar Saba 30-10-8-12 39:39 38 ; 8. Maccabi Herzliya 30-9-9-12 37:40 36 ; 9. Maccabi Petah Tikva 30-8-12-10 27:31 36 ; 10. Ironi Rishon LeZion 30-10-6-14 42:52 36 ; 11. Hapoel Jerusalem 30-8-10-12 35:45 34 ; 12. Maccabi Ironi Ashdod 30-8-9-13 39:57 33 ; 13. Hapoel Beit She'an 30-8-7-15 35:51 31 ; 14. Bnei Yehuda 30-8-7-15 26:42 31 ; 15. Hapoel Be'er Sheva 30-7-9-14 38:57 30 ; 16. Hapoel Ashkelon 30-5-6-19 26:50 19. Hapoel Ashkelon were deducted 2 points. Maccabi Haifa, State Cup winner, was awarded Cup Winners' Cup entry. Date is a placeholder at the season end (year certainty)."
+ },
+ {
+  "id": "press-1994-1231-kleague-1994-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1231-kleague-1994-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-237: K League 1994: champions Ilhwa Chunma, runners-up Yukong Elephants (the K League 1 list page prints the champions table only: no finals, playoff details, scores or top scorer; season articles not read)."
+ },
+ {
+  "id": "press-1995-1231-kleague-1995-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-31",
+  "effective": "1995-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1231-kleague-1995-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-237: K League 1995: champions Ilhwa Chunma, runners-up Pohang Atoms (the K League 1 list page prints the champions table only: no finals, playoff details, scores or top scorer; season articles not read)."
+ },
+ {
+  "id": "press-1996-1231-kleague-1996-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-31",
+  "effective": "1996-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1231-kleague-1996-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-237: K League 1996: champions Ulsan Hyundai Horang-i, runners-up Suwon Samsung Bluewings (the K League 1 list page prints the champions table only: no finals, playoff details, scores or top scorer; season articles not read)."
+ },
+ {
+  "id": "press-1997-1231-kleague-1997-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-31",
+  "effective": "1997-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1231-kleague-1997-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-237: K League 1997: champions Busan Daewoo Royals, runners-up Jeonnam Dragons (the K League 1 list page prints the champions table only: no finals, playoff details, scores or top scorer; season articles not read)."
+ },
+ {
+  "id": "press-1998-1231-kleague-1998-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-31",
+  "effective": "1998-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1231-kleague-1998-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-237: K League 1998: champions Suwon Samsung Bluewings, runners-up Ulsan Hyundai Horang-i (the K League 1 list page prints the champions table only: no finals, playoff details, scores or top scorer; season articles not read)."
+ },
+ {
+  "id": "press-1994-1217-caf-champions-1994-final-esperance-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-17",
+  "effective": "1994-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1217-caf-champions-1994-final-esperance-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-237: 1994 African Cup of Champions Clubs final (page lists the two matches without leg labels; ordered by date): 4 December 1994, Cairo International Stadium: Zamalek 0-0 Esperance de Tunis (att. 90,000; referee Omer Yengo, Congo). 17 December 1994, Stade El Menzah, Tunis: Esperance de Tunis 3-1 Zamalek (Berkhissa 16', 62'; Ben Neji 50' pen.; Nssar 87' as 'Effat Nssar'; Zamalek's goal not named in the read; att. 50,000; referee Lim Kee Chong, Mauritius). Esperance de Tunis champions. Semi-finals (aggregate, legs): Esperance 5-3 MC Oran (3-1, 2-2); Zamalek 2-1 Nkana Red Devils (2-0, 0-1)."
+ },
+ {
+  "id": "press-1995-1216-caf-champions-1995-final-orlando-pirates-asec",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-16",
+  "effective": "1995-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1216-caf-champions-1995-final-orlando-pirates-asec",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-237: 1995 African Cup of Champions Clubs final: 2 December 1995, FNB Stadium, Johannesburg: Orlando Pirates 2-2 ASEC Mimosas (Mkhalele 5', Lane 42'; Zaki 18', Sie 31'). 16 December 1995, Stade Felix Houphouet-Boigny, Abidjan: ASEC Mimosas 0-1 Orlando Pirates (Sikhosana 73'). Orlando Pirates won 3-2 on aggregate. Attendances and referees not printed. Semi-finals (aggregate, legs): Ismaily 2-5 ASEC Mimosas (1-0, 1-5); Orlando Pirates 2-1 Express FC (1-0, 1-1)."
+ },
+ {
+  "id": "press-1996-1213-caf-champions-1996-final-shooting-stars-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-13",
+  "effective": "1996-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1213-caf-champions-1996-final-shooting-stars-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-237: 1996 African Cup of Champions Clubs final: 30 November 1996, Lekan Salami Stadium, Ibadan: Shooting Stars 2-1 Zamalek (Onya 34', Babalade 63'; Mostafa 89'; att. 30,000; referee Ian McLeod, South Africa). 13 December 1996, Cairo International Stadium: Zamalek 2-1 Shooting Stars (Abdel-Hady 29', Mansour 66'; Ademola 89'; att. 75,000; referee Sidi Bekaye Magassa, Mali). Aggregate 3-3; Zamalek won 5-4 on penalties. Semi-finals: JS Kabylie 1-2 Shooting Stars (1-1, 0-1); CS Sfaxien 1-1 Zamalek (1-0, 0-1; Zamalek won 4-3 on penalties)."
+ },
+ {
+  "id": "press-1997-1214-caf-champions-1997-final-obuasi-goldfields-raja",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-14",
+  "effective": "1997-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1214-caf-champions-1997-final-obuasi-goldfields-raja",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_CAF_Champions_League"
+  ],
+  "notes": "R-237: 1997 CAF Champions League final: 30 November 1997, Len Clay Stadium, Obuasi: Obuasi Goldfields 1-0 Raja Casablanca (Adjei 79'; referee Sinko Zeli, Ivory Coast). 14 December 1997, Stade Mohamed V, Casablanca: Raja Casablanca 1-0 Obuasi Goldfields (Nazir 78'; referee Lim Kee Chong, Mauritius). Aggregate 1-1; Raja won 5-4 on penalties (Raja scored through Nejjary, Ereyahi, Jrindou, Zitouni, Fahmi; Obuasi through Okyere, Ansah, Issah, Kone). Attendance and semi-finals not printed."
+ },
+ {
+  "id": "press-1998-1212-caf-champions-1998-final-dynamos-asec",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-12",
+  "effective": "1998-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zimbabwe",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1212-caf-champions-1998-final-dynamos-asec",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CAF_Champions_League"
+  ],
+  "notes": "R-237: 1998 CAF Champions League final: 28 November 1998, National Sports Stadium, Harare: Dynamos Harare 0-0 ASEC Mimosas (att. 45,000; referee Karim Daho, Algeria). 12 December 1998, Stade Felix Houphouet-Boigny, Abidjan: ASEC Mimosas 4-2 Dynamos Harare (Camara 30', 38', Sie 43', Zaki 52'; Phiri 60', Owusu 81'; att. 50,000; referee Mourad Daami, Tunisia). ASEC Mimosas won 4-2 on aggregate. Semi-finals not printed on the page."
+ },
+ {
+  "id": "press-1995-0129-asian-club-1994-95-semi-finals-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-01-29",
+  "effective": "1995-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "thailand",
+    "south-korea",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0129-asian-club-1994-95-semi-finals-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Asian_Club_Championship"
+  ],
+  "notes": "R-237: 1994-95 Asian Club Championship (final round at Supachalasai National Stadium, Bangkok). Semi-finals 27 January 1995: Ilhwa Chunma 0-2 Al-Arabi; Neftchi Fergana 2-2 Thai Farmers Bank after extra time, Thai Farmers Bank won 3-2 on penalties. Third place 29 January 1995: Ilhwa Chunma 0-1 Neftchi Fergana (Ravshan Bozorov 66' pen.). Final 29 January 1995: Al-Arabi 0-1 Thai Farmers Bank (Natipong Sritong-In 82'). Thai Farmers Bank, champions for a second consecutive year. Semi-final scorers and attendances not printed. Al-Arabi's country is not printed in the part read, so it is not tagged."
+ },
+ {
+  "id": "press-1995-1229-asian-club-1995-semi-finals-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-29",
+  "effective": "1995-12-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "saudi-arabia",
+    "iran",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1229-asian-club-1995-semi-finals-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Asian_Club_Championship"
+  ],
+  "notes": "R-237: 1995 Asian Club Championship (Riyadh, King Fahd International Stadium). Semi-finals 27 December 1995: Ilhwa Chunma 1-0 Saipa after extra time, golden goal (Lee Kwang-Hyun 104'); Al-Nassr 1-0 Thai Farmers Bank after extra time, golden goal (Khalid Al Farhan 99'). Third place 29 December 1995: Saipa 1-2 Thai Farmers Bank (scorers not listed). Final 29 December 1995: Ilhwa Chunma 1-0 Al-Nassr after extra time, golden goal (Lee Tae-Hong 110'). Ilhwa Chunma champions (first title). Attendances not given."
+ },
+ {
+  "id": "press-1997-0309-asian-club-1996-97-semi-finals-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-03-09",
+  "effective": "1997-03-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "iran",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0309-asian-club-1996-97-semi-finals-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Asian_Club_Championship"
+  ],
+  "notes": "R-237: 1996-97 Asian Club Championship (Shah Alam Stadium, Shah Alam, Malaysia). Semi-finals 7 March 1997: Pohang Steelers 3-1 Persepolis (Park Tae-Ha 9', 86', Golmohammadi own goal 55'; Azizi 88'); Cheonan Ilhwa Chunma 1-0 Al-Zawraa ('Chang-Won' 42' as printed). Third place 9 March 1997: Persepolis 4-1 Al-Zawraa (Bezik 20', Mahdavikia 30', Bagheri 65', 80'; Fawzi 8'). Final 9 March 1997: Pohang Steelers 2-1 Cheonan Ilhwa Chunma after sudden-death extra time (Park Tae-Ha 78', Park Ji-Ho 117' pen.; Hong Jong-Kyoung 79'). Pohang champions (first Asian title). Attendances not stated."
+ },
+ {
+  "id": "press-1998-0405-asian-club-1997-98-semi-finals-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-04-05",
+  "effective": "1998-04-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "china",
+    "iran",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0405-asian-club-1997-98-semi-finals-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Asian_Club_Championship"
+  ],
+  "notes": "R-237: 1997-98 Asian Club Championship (Hong Kong Stadium). Semi-finals 3 April 1998: Persepolis 0-2 Dalian Wanda (Wang Tao 32', Hao Haidong 63'); Pohang Steelers 1-0 Al-Hilal (Park Tae-ha 45'). Third place 5 April 1998: Persepolis 1-4 Al-Hilal (scorers not listed). Final 5 April 1998: Dalian Wanda 0-0 Pohang Steelers after extra time; Pohang won 6-5 on penalties. Pohang Steelers champions for a second consecutive year. Attendances not listed."
  }
 ]
