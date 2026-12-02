@@ -30,3 +30,12 @@ R-145's 8 same-item pairs were not listed in its notes; the same-name groups wer
 1. Peter/George/Arthur/Walter-type names have no variant; a pass with Wikipedia "List of ... F.C. players" pages for the clubs with the most placeholders (Newcastle, Stoke, Liverpool, Small Heath, Ardwick) would give surnames + dates without relying on Wikidata labels.
 2. 194 Wales/Ireland men and 62 England men have no squad entry: they need a club from a source before any birth query.
 3. Wikidata items without a P54 club (labels found but filtered) are 104+ men in R-145's counts: a query on P106 footballer + birth place could reach part of them.
+
+## Fold (R-148, 2026-12-02)
+- `incoming/R-148/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 47 new, 0 identical, 3 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'joe-bache-1865', 'born', '"1880-02-08"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'joe-bache-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'joseph-cooper-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

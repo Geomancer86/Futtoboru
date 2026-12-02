@@ -518,7 +518,7 @@
     "id": "jack-doughty-1865",
     "firstName": "Jack",
     "lastName": "Doughty",
-    "born": "1865",
+    "born": "1865-10",
     "country": "wales",
     "confidence": "unverified",
     "sources": [
@@ -532,7 +532,8 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.wikidata.org/wiki/Q4155304"
     ],
     "notes": "Born Bilston, Oct 1865; played for Wales. | R-11: Wales caps in the 1888-92 Home Championship (2): 15 Apr 1889 v Scotland (0-0, Wrexham); 15 Mar 1890 v England (1-3, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Apr 1889 (earlier caps not checked)."
   },
@@ -20475,12 +20476,14 @@
     "id": "joseph-kinloch-1865",
     "firstName": "Joseph",
     "lastName": "Kinloch",
-    "born": "1865",
+    "born": "1864-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/kinloch_joseph.html",
-      "https://www.mufcinfo.com/manupag/season/1892-1893"
+      "https://www.mufcinfo.com/manupag/season/1892-1893",
+      "https://www.wikidata.org/wiki/Q6210694",
+      "https://en.wikipedia.org/wiki/Joe_Kinloch"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Outside right, born Blackburn, from St Mirren 11 Oct 1892 to June 1893 (mufcinfo); 1 app."
   },
@@ -26172,11 +26175,13 @@
     "id": "william-williams-1865",
     "firstName": "William",
     "lastName": "Williams",
-    "born": "1865",
+    "born": "1874-01-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189601041.html"
+      "https://londonhearts.com/scores/games/189601041.html",
+      "https://www.wikidata.org/wiki/Q4911378",
+      "https://en.wikipedia.org/wiki/Bill_Williams_(1900s_footballer)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -37810,7 +37815,8 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season",
-      "https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865)"
+      "https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865)",
+      "https://www.wikidata.org/wiki/Q6209233"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
   },
@@ -39852,9 +39858,10 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
     ],
-    "notes": "R-60: name as printed on the 1895-96 Liverpool season page; first name and birth not given there; placeholder 1865."
+    "notes": "R-60: name as printed on the 1895-96 Liverpool season page; first name and birth not given there; placeholder 1865. Merged duplicate bill-keech-1865-2. R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (bill-keech-1865)."
   },
   {
     "id": "john-mclean-1865",
@@ -47980,16 +47987,18 @@
     "id": "david-davies-1865",
     "firstName": "David",
     "lastName": "Davies",
-    "born": "1865",
+    "born": "1888-10-01",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=61",
       "https://nifootball.blogspot.com/",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=65",
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.wikidata.org/wiki/Q10517262",
+      "https://en.wikipedia.org/wiki/David_Davies_(footballer,_born_1888)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). R-61: capped for Wales in the Home Championship 1892-93 to 1899-1900 (2): 4 Mar 1899 v Ireland (Grosvenor Park) for Brecon; 24 Feb 1900 v Ireland (The Oval (Council Field)) for Hereford Town. | R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (2): 12 Mar 1904 v Scotland (Dens Park, Dundee) for Bolton Wanderers; 21 Mar 1904 v Ireland (Penrhyn Park (Cricket Ground), Bangor) for Bolton Wanderers."
   },
@@ -48993,18 +49002,6 @@
     "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality not given on the page, club country used."
   },
   {
-    "id": "bill-keech-1865-2",
-    "firstName": "Bill",
-    "lastName": "Keech",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Blackpool_F.C._season"
-    ],
-    "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (bill-keech-1865)."
-  },
-  {
     "id": "laurence-halsall-1865",
     "firstName": "Laurence",
     "lastName": "Halsall",
@@ -49062,13 +49059,16 @@
     "id": "willie-wragg-1865",
     "firstName": "Willie",
     "lastName": "Wragg",
-    "born": "1865",
+    "born": "1875",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021908",
+      "https://en.wikipedia.org/wiki/Willie_Wragg",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
     ],
-    "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used."
+    "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Merged duplicate willie-wragg-1865-2. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
   {
     "id": "charlie-richards-1865-2",
@@ -51543,11 +51543,13 @@
     "id": "arthur-cartlidge-1865",
     "firstName": "Arthur",
     "lastName": "Cartlidge",
-    "born": "1865",
+    "born": "1880-06-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798214",
+      "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
     ],
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -55479,18 +55481,6 @@
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "willie-wragg-1865-2",
-    "firstName": "Willie",
-    "lastName": "Wragg",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
-    ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
-  },
-  {
     "id": "thomas-fletcher-1865",
     "firstName": "Thomas",
     "lastName": "Fletcher",
@@ -56123,11 +56113,13 @@
     "id": "jack-jones-1865-2",
     "firstName": "Jack",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1874-10-24",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://www.wikidata.org/wiki/Q6113362",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1874)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56735,11 +56727,13 @@
     "id": "sam-meredith-1865",
     "firstName": "Sam",
     "lastName": "Meredith",
-    "born": "1865",
+    "born": "1872-09-05",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7407904",
+      "https://en.wikipedia.org/wiki/Sam_Meredith"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57461,11 +57455,13 @@
     "id": "john-mcmillan-1865",
     "firstName": "John",
     "lastName": "McMillan",
-    "born": "1865",
+    "born": "1871-02-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -87712,11 +87708,13 @@
     "id": "james-macauley-1865",
     "firstName": "James",
     "lastName": "Macauley",
-    "born": "1865",
+    "born": "1889-11-24",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6138673",
+      "https://en.wikipedia.org/wiki/James_Macauley"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Huddersfield_Town_A.F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality as printed on the page."
   },
@@ -88688,14 +88686,16 @@
     "id": "joe-jones-1865",
     "firstName": "Joe",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1887-01-09",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=115",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=116",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=117"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=117",
+      "https://www.wikidata.org/wiki/Q6210576",
+      "https://en.wikipedia.org/wiki/Joe_Jones_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. | R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Feb 1922 v Scotland (The Racecourse, Wrexham) for Crystal Palace; 13 Mar 1922 v England (Anfield, Liverpool) for Crystal Palace; 1 Apr 1922 v Ireland (Windsor Park, Belfast) for Crystal Palace. Name as printed: Joseph T Jones. Clubs named: Crystal Palace."
   },
@@ -89086,11 +89086,13 @@
     "id": "jimmy-birch-1865-2",
     "firstName": "Jimmy",
     "lastName": "Birch",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q6129795",
+      "https://en.wikipedia.org/wiki/James_Birch_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89286,11 +89288,13 @@
     "id": "jimmy-moore-1865",
     "firstName": "Jimmy",
     "lastName": "Moore",
-    "born": "1865",
+    "born": "1891-09-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10429230",
+      "https://en.wikipedia.org/wiki/James_Moore_(footballer,_born_1891)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89832,11 +89836,13 @@
     "id": "harold-leese-1865",
     "firstName": "Harold",
     "lastName": "Leese",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5670537",
+      "https://en.wikipedia.org/wiki/Harry_Leese"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -90512,14 +90518,17 @@
     "id": "charlie-slade-1865",
     "firstName": "Charlie",
     "lastName": "Slade",
-    "born": "1865",
+    "born": "1891-01-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q5085519",
+      "https://en.wikipedia.org/wiki/Charlie_Slade",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
     ],
-    "notes": "R-94: named on 1913%E2%80%9314_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
+    "notes": "R-94: named on 1913%E2%80%9314_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed. Merged duplicate charlie-slade-1865-2. R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
   {
     "id": "ronnie-sewell-1865",
@@ -91413,18 +91422,6 @@
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
   {
-    "id": "charlie-slade-1865-2",
-    "firstName": "Charlie",
-    "lastName": "Slade",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
-    ],
-    "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
-  },
-  {
     "id": "john-connor-1865",
     "firstName": "John",
     "lastName": "Connor",
@@ -91515,11 +91512,13 @@
     "id": "phil-bratley-1865",
     "firstName": "Phil",
     "lastName": "Bratley",
-    "born": "1865",
+    "born": "1880-12-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q7183268",
+      "https://en.wikipedia.org/wiki/Philip_Bratley"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91612,12 +91611,14 @@
     "id": "bill-cook-1865",
     "firstName": "Bill",
     "lastName": "Cook",
-    "born": "1865",
+    "born": "1890-03-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4912382",
+      "https://en.wikipedia.org/wiki/Billy_Cook_(footballer,_born_1890)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91728,12 +91729,14 @@
     "id": "joe-kitchen-1865",
     "firstName": "Joe",
     "lastName": "Kitchen",
-    "born": "1865",
+    "born": "1890-06-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6284624",
+      "https://en.wikipedia.org/wiki/Joseph_Kitchen"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91798,12 +91801,14 @@
     "id": "jimmy-simmons-1865",
     "firstName": "Jimmy",
     "lastName": "Simmons",
-    "born": "1865",
+    "born": "1889-06-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10420411",
+      "https://en.wikipedia.org/wiki/Jim_Simmons_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -94153,11 +94158,13 @@
     "id": "frank-barson-1865",
     "firstName": "Frank",
     "lastName": "Barson",
-    "born": "1865",
+    "born": "1891-04-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q1386222",
+      "https://en.wikipedia.org/wiki/Frank_Barson"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-half, signed from Barnsley for 2,850 pounds."
   },
@@ -98744,11 +98751,13 @@
     "id": "bill-taylor-1865-2",
     "firstName": "Bill",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season",
+      "https://www.wikidata.org/wiki/Q4911112",
+      "https://en.wikipedia.org/wiki/Bill_Taylor_(footballer,_born_1886)"
     ],
     "notes": "R-104: named on https://en.wikipedia.org/wiki/1920%E2%80%9321_Burnley_F.C._season; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
   },
@@ -99974,11 +99983,13 @@
     "id": "tommy-clay-1865",
     "firstName": "Tommy",
     "lastName": "Clay",
-    "born": "1865",
+    "born": "1892-11-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1921_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1921_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7788455",
+      "https://en.wikipedia.org/wiki/Thomas_Clay"
     ],
     "notes": "R-104: named on https://en.wikipedia.org/wiki/1921_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
   },
@@ -105059,13 +105070,15 @@
     "id": "jack-burton-1865",
     "firstName": "Jack",
     "lastName": "Burton",
-    "born": "1865",
+    "born": "1885-07-31",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/1919%E2%80%9320_Cardiff_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Cardiff_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6224051",
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1885)"
     ],
     "notes": "R-110: named on the Cardiff City season pages of Wikipedia (1914-15); no Wikidata birth found by exact name + Cardiff City club. 1865 placeholder birth (Burnley precedent). Nationality from the squad table where printed (england)."
   },
