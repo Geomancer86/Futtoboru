@@ -664,7 +664,7 @@ public final class PlaythroughTour extends Futtoboru {
                 playOneClick();
                 return false;
             }
-            if (Boolean.TRUE.equals(field(topMenu(), "isProcessing")) || Boolean.TRUE.equals(field(topMenu(), "autoAdvancing"))) {
+            if (topMenu().isBusy()) {
                 idleFrames = 0;
                 return false;
             }
@@ -708,7 +708,7 @@ public final class PlaythroughTour extends Futtoboru {
     private boolean playOneAction() {
         if (++idleFrames > 900) {
             problems.add(route + "nothing to click for 15 s on " + screenName() + " (" + game().getGameDate()
-                    + "; dialog " + UiDialogs.isOpen() + ", processing " + field(topMenu(), "isProcessing")
+                    + "; dialog " + UiDialogs.isOpen() + ", processing " + topMenu().isBusy()
                     + ", top bar: continue " + visible(topButton("continueGameButton")) + " draw "
                     + visible(topButton("drawButton")) + " preview " + visible(topButton("matchPreviewButton"))
                     + " result " + visible(topButton("matchResultButton")) + ", next action "
@@ -736,7 +736,7 @@ public final class PlaythroughTour extends Futtoboru {
             cooldown = SETTLE;
             return false;
         }
-        if (Boolean.TRUE.equals(field(topMenu(), "isProcessing"))) {
+        if (topMenu().isBusy()) {
             return false;
         }
         GameScreenId screen = current();

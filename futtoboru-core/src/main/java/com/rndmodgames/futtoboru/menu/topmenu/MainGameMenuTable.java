@@ -79,12 +79,29 @@ public class MainGameMenuTable extends VisTable {
     BusyBar processingBusyBar = new BusyBar();  // Progress indicator during game processing
     
     /**
-     * True from the moment a Continue click is accepted until the day advance has finished and the UI
-     * has been refreshed. Only touched on the render thread (input, libGDX Timer tasks and posted
-     * runnables all run there), so no volatile/synchronized is needed.
+     * Busy from the moment a Continue click is accepted until the day advance has finished and the UI has been
+     * refreshed (PT1-13: presses refused meanwhile, "Working..." after 150 ms, the ECS match outcomes off the render
+     * thread). Only touched on the render thread (input, libGDX Timer tasks and act() all run there).
      */
-    private boolean isProcessing = false;
-    
+    private final BusyWork busy = new BusyWork();
+
+    /** PT1-13: swallows every touch on the stage while busy, except the Stop of a "Continue to next event" run. */
+    private final Actor inputShield = new Actor() {
+        private final com.badlogic.gdx.math.Vector2 point = new com.badlogic.gdx.math.Vector2();
+
+        @Override
+        public Actor hit(float x, float y, boolean touchable) {
+            if (autoAdvancing && continueToEventButton.getStage() != null) {
+                localToStageCoordinates(point.set(x, y));
+                continueToEventButton.stageToLocalCoordinates(point);
+                if (continueToEventButton.hit(point.x, point.y, touchable) != null) {
+                    return null; // the Stop button below the shield takes the press
+                }
+            }
+            return this;
+        }
+    };
+
     /**
      * Fail-safe timeout in milliseconds
      * If processing takes longer than this, we assume it's stuck and reset the state
@@ -170,7 +187,7 @@ public class MainGameMenuTable extends VisTable {
          * See ContinueClickListener.
          */
         continueButtonListener = new ContinueClickListener(
-                () -> isProcessing || continueGameButton.isDisabled(),
+                () -> busy.busy() || continueGameButton.isDisabled(),
                 this::startContinueGame);
         continueGameButton.addListener(continueButtonListener);
         continueToEventButton.addListener(new ClickListener() {
@@ -180,7 +197,7 @@ public class MainGameMenuTable extends VisTable {
                     autoStopRequested = true;
                     continueToEventButton.setDisabled(true);
                     Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: Stop requested");
-                } else if (!isProcessing && !continueToEventButton.isDisabled() && !continueGameButton.isDisabled()) {
+                } else if (!busy.busy() && !continueToEventButton.isDisabled() && !continueGameButton.isDisabled()) {
                     startAutoAdvance();
                 }
             }
@@ -403,7 +420,7 @@ public class MainGameMenuTable extends VisTable {
 
     /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
     public boolean isBusy() {
-        return isProcessing || autoAdvancing;
+        return busy.busy() || autoAdvancing;
     }
     
     /** Options select box entries, in the order they are listed (U-04d). */
@@ -519,14 +536,14 @@ public class MainGameMenuTable extends VisTable {
             
             // Set continue game button
             // Preserve disabled state if processing
-            if (isProcessing) {
+            if (busy.busy()) {
                 continueGameButton.setDisabled(true);
             } else {
                 continueGameButton.setDisabled(false);
             }
             mainButtonContainer.add(continueGameButton).growY();
             continueToEventButton.setText(autoAdvancing ? LanguageModLoader.getValue("continue_to_event_stop") : LanguageModLoader.getValue("continue_to_event"));
-            continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : isProcessing);
+            continueToEventButton.setDisabled(autoAdvancing ? autoStopRequested : busy.busy());
             mainButtonContainer.add(continueToEventButton).growY();
 
             break;
@@ -535,7 +552,7 @@ public class MainGameMenuTable extends VisTable {
 
             // Set match preview button
             mainButtonContainer.add(matchPreviewButton);
-            playAndContinueButton.setDisabled(isProcessing);
+            playAndContinueButton.setDisabled(busy.busy());
             mainButtonContainer.add(playAndContinueButton);
             
             break;
@@ -734,13 +751,51 @@ public class MainGameMenuTable extends VisTable {
         //
         Log.info(Log.UI_MENU, "LOADING MATCH RESULT SCREEN!");
         
-        // Simulate Match and Advance Time
-        ((Futtoboru)(game)).getGameEngine().getMatchResult();
+        if (!beginBusy()) {
+            return; // PT1-13: a match or a day is already being played
+        }
+        matchResultButton.setDisabled(true);
+        startFailsafeTimer();
+        playPlayerMatch(() -> {
+            matchResultButton.setDisabled(false);
+            // CMP-01: the instant result is told minute by minute first (one press skips to the report)
+            mainMenuManager.showLatestMatchResultWithTicker();
+            resetProcessingState("Match result");
+            mainButtonContainer.clear();
+            mainButtonContainer.add(continueGameButton);
+        });
+    }
 
-        // CMP-01: the instant result is told minute by minute first (one press skips to the report)
-        mainMenuManager.showLatestMatchResultWithTicker();
-        mainButtonContainer.clear();
-        mainButtonContainer.add(continueGameButton);
+    /**
+     * PT1-13: plays the player's match (busy already begun): readied on the render thread, its outcome computed off
+     * it on the ECS engine (seconds), applied on the render thread; then {@code then}. Same result either way.
+     */
+    private void playPlayerMatch(Runnable then) {
+        FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
+        FuttoboruGameEngine.PlayerMatch match;
+        try {
+            match = engine.startMatchResult();
+        } catch (RuntimeException e) {
+            Log.error(Log.UI_MENU, "MainGameMenuTable", "Error readying the match", e);
+            resetProcessingState("Error readying the match");
+            return;
+        }
+        if (match == null) {
+            then.run();
+            return;
+        }
+        if (!match.slow()) {
+            engine.finishMatchResult(match, match.compute());
+            then.run();
+            return;
+        }
+        busy.offThread(match::compute, outcome -> {
+            engine.finishMatchResult(match, outcome);
+            then.run();
+        }, error -> {
+            Log.error(Log.UI_MENU, "MainGameMenuTable", "Error playing the match", error);
+            resetProcessingState("Error playing the match");
+        });
     }
 
     /** Shows the result of the match just played (simulated or watched, E-21f) and offers Continue. */
@@ -777,21 +832,22 @@ public class MainGameMenuTable extends VisTable {
      * Continue does, then the result screen tells the match with the minute ticker (CMP-01).
      */
     public void playMatchAndContinue() {
-        if (isProcessing || autoAdvancing || playAndContinueButton.isDisabled()) {
+        if (busy.busy() || autoAdvancing || playAndContinueButton.isDisabled()) {
+            return;
+        }
+        if (!beginBusy()) {
             return;
         }
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Play match and continue");
-        ((Futtoboru) game).getGameEngine().getMatchResult();
-        isProcessing = true;
         playAndContinueButton.setDisabled(true);
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
-        continueGame(() -> {
+        playPlayerMatch(() -> continueGame(() -> {
             if (mainMenuManager != null) {
                 mainMenuManager.showLatestMatchResultWithTicker();
             }
             return false;
-        });
+        }));
     }
 
     /**
@@ -801,7 +857,7 @@ public class MainGameMenuTable extends VisTable {
      * @return true when an action was started
      */
     public boolean pressPrimary() {
-        if (isProcessing || autoAdvancing) {
+        if (busy.busy() || autoAdvancing) {
             return false;
         }
         if (contains(continueGameButton)) {
@@ -835,7 +891,9 @@ public class MainGameMenuTable extends VisTable {
      * (later clicks are ignored until resetProcessingState()) and starts it.
      */
     private void startContinueGame() {
-        isProcessing = true;
+        if (!beginBusy()) {
+            return;
+        }
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
         continueGame();
@@ -843,7 +901,7 @@ public class MainGameMenuTable extends VisTable {
 
     /**
      * Continue game - advances time by one day.
-     * Shows the progress indicator during processing; isProcessing is set by startContinueGame().
+     * The busy state is begun by startContinueGame(); the indicator shows after 150 ms (act()).
      */
     private void continueGame() {
         continueGame(null);
@@ -855,54 +913,99 @@ public class MainGameMenuTable extends VisTable {
      */
     private void continueGame(java.util.function.BooleanSupplier afterDay) {
 
-        // Show BusyBar (animates automatically when visible)
-        processingBusyBar.setVisible(true);
-        
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Starting game engine processing...");
-        
-        // Schedule the actual processing to happen after a short delay
-        // This gives the UI one frame to render the disabled button and busy bar
+
+        // One frame first, so the disabled button is drawn. PT1-13: the day's first part runs on the render thread;
+        // the ECS engine's match outcomes (seconds) on the worker while the window repaints (act() polls), the rest
+        // of the day back on the render thread. The game state only changes on the render thread.
         Timer.schedule(new Timer.Task() {
             @Override
             public void run() {
+                FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
+                FuttoboruGameEngine.DayAdvance day;
                 try {
-                    // Continue the game on the Game Engine (this blocks the thread)
-                    try {
-                        ((Futtoboru)(game)).getGameEngine().continueGame();
-                    } catch (Throwable t) {
-                        Log.error(Log.UI_MENU, "MainGameMenuTable", "CRITICAL ERROR in continueGame()", t);
-                    }
-                    
-                    // After processing completes, update UI on main thread
-                    Gdx.app.postRunnable(new Runnable() {
-                        @Override
-                        public void run() {
-                            // Update the dynamic date widget
-                            dateTimeWidget.updateDynamicComponents();
-
-                            // Handle screen transitions
-                            com.rndmodgames.futtoboru.menu.ScreenNavigation navigation =
-                                    ((Futtoboru) game).getSession().navigation();
-                            if (navigation.current() == GameScreenId.MATCH_RESULT) {
-                                mainMenuManager.setActiveMainScreen(navigation.beforeMatch());
-                            }
-
-                            // Q-02: the next day of a "Continue to next event" run
-                            if (afterDay != null && afterDay.getAsBoolean()) {
-                                return;
-                            }
-
-                            // Reset state
-                            resetProcessingState("Processing complete");
-                        }
-                    });
-                    
-                } catch (Exception e) {
-                    Log.error(Log.UI_MENU, "MainGameMenuTable", "Error during continueGame() timer execution", e);
-                    Gdx.app.postRunnable(() -> resetProcessingState("Error during processing: " + e.getMessage()));
+                    day = engine.startDay();
+                } catch (Throwable t) {
+                    Log.error(Log.UI_MENU, "MainGameMenuTable", "CRITICAL ERROR in continueGame()", t);
+                    dayDone(afterDay);
+                    return;
                 }
+                if (!day.needsCompute()) {
+                    finishDay(engine, day, java.util.List.of(), afterDay);
+                    return;
+                }
+                busy.offThread(day::compute, outcomes -> finishDay(engine, day, outcomes, afterDay), error -> {
+                    Log.error(Log.UI_MENU, "MainGameMenuTable", "CRITICAL ERROR computing the day's matches", error);
+                    resetProcessingState("Error during processing: " + error.getMessage());
+                });
             }
         }, 0.05f);
+    }
+
+    private void finishDay(FuttoboruGameEngine engine, FuttoboruGameEngine.DayAdvance day,
+            java.util.List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes,
+            java.util.function.BooleanSupplier afterDay) {
+        try {
+            engine.finishDay(day, outcomes);
+        } catch (Throwable t) {
+            Log.error(Log.UI_MENU, "MainGameMenuTable", "CRITICAL ERROR in continueGame()", t);
+        }
+        dayDone(afterDay);
+    }
+
+    /** After the engine's day (render thread): the date widget, the screen, the next day of a run or the reset. */
+    private void dayDone(java.util.function.BooleanSupplier afterDay) {
+        try {
+            dateTimeWidget.updateDynamicComponents();
+            com.rndmodgames.futtoboru.menu.ScreenNavigation navigation = ((Futtoboru) game).getSession().navigation();
+            if (navigation.current() == GameScreenId.MATCH_RESULT) {
+                mainMenuManager.setActiveMainScreen(navigation.beforeMatch());
+            }
+            // Q-02: the next day of a "Continue to next event" run
+            if (afterDay != null && afterDay.getAsBoolean()) {
+                return;
+            }
+            resetProcessingState("Processing complete");
+        } catch (Exception e) {
+            Log.error(Log.UI_MENU, "MainGameMenuTable", "Error during continueGame() timer execution", e);
+            resetProcessingState("Error during processing: " + e.getMessage());
+        }
+    }
+
+    /** PT1-13: accepts the press and raises the input shield; false while a press is already being processed. */
+    private boolean beginBusy() {
+        if (!busy.begin(com.badlogic.gdx.utils.TimeUtils.millis())) {
+            return false;
+        }
+        Stage stage = getStage();
+        if (stage != null) {
+            stage.addActor(inputShield);
+        }
+        return true;
+    }
+
+    /**
+     * PT1-13: every frame, the worker's finished match outcomes are taken back (the day goes on here), and past
+     * 150 ms the main button reads "Working..." and the busy bar runs; both clear when the Continue is over.
+     */
+    @Override
+    public void act(float delta) {
+        super.act(delta);
+        busy.poll();
+        boolean show = busy.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis());
+        if (processingBusyBar.isVisible() != show) {
+            processingBusyBar.setVisible(show);
+        }
+        showWorking(continueGameButton, "continue_game", show);
+        showWorking(playAndContinueButton, "play_match_and_continue", show);
+        showWorking(matchResultButton, "match_result", show);
+    }
+
+    private void showWorking(VisTextButton button, String key, boolean show) {
+        String text = show && contains(button) ? LanguageModLoader.getValue("working") : LanguageModLoader.getValue(key);
+        if (!text.contentEquals(button.getText())) {
+            button.setText(text);
+        }
     }
 
     /** Q-02: starts a "Continue to next event" run: the same one-day Continue path, repeated until something needs the player. */
@@ -913,7 +1016,10 @@ public class MainGameMenuTable extends VisTable {
         autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         awayStart = save != null && save.getGameDate() != null ? AwaySummary.start(save) : null; // DESK-01c
-        isProcessing = true;
+        if (!beginBusy()) {
+            autoAdvancing = false;
+            return;
+        }
         continueGameButton.setDisabled(true);
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Continue to next event: started");
         setMainContainerButton();
@@ -993,7 +1099,9 @@ public class MainGameMenuTable extends VisTable {
         failsafeTask = new Timer.Task() {
             @Override
             public void run() {
-                if (isProcessing) {
+                if (busy.working()) {
+                    startFailsafeTimer(); // PT1-13: the worker is still playing the matches; the window is alive
+                } else if (busy.busy()) {
                     Log.error(Log.UI_MENU, "MainGameMenuTable", "FAIL-SAFE TRIGGERED: Processing took too long (" + PROCESSING_FAILSAFE_TIMEOUT_MS + "ms). Resetting state.");
                     Gdx.app.postRunnable(() -> resetProcessingState("Fail-safe timeout"));
                 }
@@ -1005,14 +1113,15 @@ public class MainGameMenuTable extends VisTable {
 
     /**
      * Resets the processing state and re-enables the UI
-     * This is the single place where isProcessing is set back to false
-     */
+     * This is the single place where the busy state ends
+*/
     private void resetProcessingState(String reason) {
-        if (!isProcessing) return;
+        if (!busy.busy()) return;
 
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Resetting processing state. Reason: " + reason);
 
-        isProcessing = false;
+        busy.end();
+        inputShield.remove();
         autoAdvancing = false;
         autoStopRequested = false;
 

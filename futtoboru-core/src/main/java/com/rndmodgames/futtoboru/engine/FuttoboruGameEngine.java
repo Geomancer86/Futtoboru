@@ -543,23 +543,58 @@ public class FuttoboruGameEngine {
 
         Log.info(Log.ENGINE_MATCH, "MATCH RESULT - SIMULATING MATCH");
 
+        PlayerMatch match = startMatchResult();
+        if (match != null) {
+            finishMatchResult(match, match.compute());
+        }
+    }
+
+    /**
+     * PT1-13: the player's match readied (render thread): sheets frozen, injuries rolled. Its outcome comes from
+     * {@link PlayerMatch#compute()} (any thread), then {@link #finishMatchResult}. Null when there is no match to play.
+     * The same steps as {@link MatchResultRecorder#play}, so the result is the same split or not.
+     */
+    public PlayerMatch startMatchResult() {
         Match nextMatch = nextPlayerMatch();
         if (nextMatch == null) {
-            return;
+            return null;
         }
-
-        // Create match simulator
         MatchSimulator simulator = new MatchSimulator(gameInstance);
-        
-        // Simulate and record through the single result path (P2-2): table, cup, lists, message, draw blocker
-        if (!resultRecorder().play(nextMatch, simulator)) {
+        MatchSimulator.Prepared prepared = resultRecorder().isPlayable(nextMatch) ? simulator.prepare(nextMatch) : null;
+        if (prepared == null) {
             Log.error(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Match not played: " + nextMatch.getId());
-            return;
+            return null;
         }
+        return new PlayerMatch(simulator, prepared);
+    }
 
-        // Update UI
+    /** PT1-13: applies and records the player's match (table, cup, lists, message, draw blocker), render thread. */
+    public void finishMatchResult(PlayerMatch match, com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome) {
+        match.simulator.apply(match.prepared, outcome);
+        resultRecorder().record(match.prepared.match());
         if (mainMenuManager != null) {
             mainMenuManager.updateDynamicComponents();
+        }
+    }
+
+    /** PT1-13: the player's match between {@link #startMatchResult()} and {@link #finishMatchResult}. */
+    public static final class PlayerMatch {
+        private final MatchSimulator simulator;
+        private final MatchSimulator.Prepared prepared;
+
+        PlayerMatch(MatchSimulator simulator, MatchSimulator.Prepared prepared) {
+            this.simulator = simulator;
+            this.prepared = prepared;
+        }
+
+        /** True on the ECS engine (seconds a match): worth computing off the render thread. */
+        public boolean slow() {
+            return com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS.equals(simulator.engine().id());
+        }
+
+        /** The outcome; any thread (reads only the fixture and the match's own random stream). */
+        public com.rndmodgames.futtoboru.engine.simulation.MatchOutcome compute() {
+            return simulator.compute(prepared);
         }
     }
     
@@ -573,7 +608,25 @@ public class FuttoboruGameEngine {
      *  TODO: add a loading screen or processing indicator
      */
     public void continueGame() {
-        
+        DayAdvance day = startDay();
+        if (day.blocked()) {
+            return;
+        }
+        List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes = new ArrayList<>();
+        if (day.needsCompute()) {
+            step("matches.compute", () -> outcomes.addAll(day.compute()));
+        }
+        finishDay(day, outcomes);
+    }
+
+    /**
+     * PT1-13: the first part of a day (render thread): the day's letters, the draw check, the day's matches found and,
+     * on the ECS engine, readied (team sheets frozen, injuries rolled) for {@link DayAdvance#compute()}, which may run
+     * on another thread; the instant engine plays them here. Then {@link #finishDay}. {@link #continueGame()} is both
+     * in a row; split or not, the same seed plays the same day.
+     */
+    public DayAdvance startDay() {
+
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
         
@@ -591,7 +644,7 @@ public class FuttoboruGameEngine {
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
         Log.info(Log.ENGINE_GAME, "Scheduled messages before delivery: " + scheduledCountBefore);
         
-        messageManager.deliverScheduledMessages(current);
+        step("messages.deliver", () -> messageManager.deliverScheduledMessages(current));
         
         int scheduledCountAfter = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
@@ -605,7 +658,7 @@ public class FuttoboruGameEngine {
         // We also check scheduledMessages for future mandatory messages to block early
         if (hasMandatoryUnreadDrawMessages()) {
             Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "BLOCKING continueGame() - mandatory unread draw message exists");
-            return; // Do not advance game until draw message is read
+            return DayAdvance.blocked(current); // Do not advance game until draw message is read
         }
         
         /**
@@ -613,9 +666,25 @@ public class FuttoboruGameEngine {
          * This must happen BEFORE advancing the date, so matches scheduled for "today" are simulated on "today"
          */
         Log.info(Log.ENGINE_GAME, "STEP 3.5: Simulating matches for current date: " + current);
-        simulateMatchesForDate(current);
-        
-        /**
+        DayAdvance day = new DayAdvance(current, new MatchSimulator(gameInstance));
+        step("matches.simulate", () -> collectMatches(day));
+        return day;
+    }
+
+    /**
+     * PT1-13: the rest of a day begun by {@link #startDay()} (render thread): the ECS outcomes applied and recorded in
+     * the day's order, then the date moves on and every daily system runs.
+     *
+     * @param outcomes {@link DayAdvance#compute()}'s result, empty when {@link DayAdvance#needsCompute()} is false
+     */
+    public void finishDay(DayAdvance day, List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes) {
+        if (day.blocked()) {
+            return;
+        }
+        LocalDateTime current = day.current;
+        step("matches.apply", () -> finishMatches(day, outcomes));
+
+/**
          * Increment By Required Unit
          * 
          * TODO: make it AM/PM or advance in smaller amount of time depending on time of season/etc as in FM
@@ -624,30 +693,32 @@ public class FuttoboruGameEngine {
         gameInstance.getCurrentGame().setGameDate(newDate);
 
         // G-11: the authorities and the press announce era changes (never twice; ids kept in the save)
-        eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(), newDate.toLocalDate());
+        step("era.announce", () -> eraScheduler().announce(gameInstance.getCurrentGame(), current.toLocalDate(),
+                newDate.toLocalDate()));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
-        com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(gameInstance.getCurrentGame(), newDate,
-                messageManager);
+        step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
-        scriptsManager.checkGameScripts();
+        step("scripts", scriptsManager::checkGameScripts);
 
         // Check Competition Schedules
-        authorityManager.checkCompetitionsSchedule();
+        step("authority.schedule", authorityManager::checkCompetitionsSchedule);
         
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
-        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(gameInstance.getCurrentGame(),
-                Futtoboru.randomOf(gameInstance), gameInstance.getClubStaffManager(), messageManager);
+        step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(
+                gameInstance.getCurrentGame(), Futtoboru.randomOf(gameInstance), gameInstance.getClubStaffManager(),
+                messageManager));
 
         // FS-01: the presented August (the items of the pre-season month, cleared when done)
-        com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(gameInstance.getCurrentGame(), newDate,
-                messageManager);
+        step("preseason", () -> com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
-            gameInstance.getJobManager().updateJobOpenings();
+            step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
         }
 
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
@@ -656,45 +727,49 @@ public class FuttoboruGameEngine {
         }
 
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
-        contractManager.afterDay(newDate);
+        step("contracts", () -> contractManager.afterDay(newDate));
 
         // R-09 + R-03: trainers and secretaries for every club, the candidate pools (close-season refresh, arrivals)
-        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(gameInstance.getCurrentGame(), newDate,
-                gameInstance.random());
+        step("recruitment", () -> com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // R-05: letters, advert replies, tips, agents, "not retained" lists reach every club's shortlist
-        com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.daily(gameInstance.getCurrentGame(), newDate,
-                gameInstance.random());
+        step("recruitment.sources", () -> com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
-        com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(gameInstance.getCurrentGame(), newDate,
-                gameInstance.random());
+        step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
-        com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
-                gameInstance.random(), messageManager);
+        step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random(), messageManager));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
-        com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(gameInstance.getCurrentGame(), newDate,
-                gameInstance.random());
+        step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // MOR-01a: Mondays, every man's spirits take the week gone (picked, results, wage, long injury)
-        com.rndmodgames.futtoboru.engine.morale.Spirits.weekly(gameInstance.getCurrentGame(), newDate);
+        step("spirits", () -> com.rndmodgames.futtoboru.engine.morale.Spirits.weekly(gameInstance.getCurrentGame(),
+                newDate));
         // MOR-04: promises of a place are settled; on Mondays the AI secretaries have a word with their lowest man
-        com.rndmodgames.futtoboru.engine.morale.Words.daily(gameInstance.getCurrentGame(), newDate, messageManager);
-        com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(), newDate);
+        step("words", () -> com.rndmodgames.futtoboru.engine.morale.Words.daily(gameInstance.getCurrentGame(), newDate,
+                messageManager));
+        step("words.ai", () -> com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(),
+                newDate));
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
-        com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(gameInstance.getCurrentGame(), newDate,
-                Futtoboru.randomOf(gameInstance));
+        step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
-        com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(gameInstance.getCurrentGame(), newDate,
-                Futtoboru.randomOf(gameInstance), messageManager);
+        step("discipline", () -> com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
          * This catches messages scheduled for the new date (same day events)
          */
         Log.info(Log.ENGINE_GAME, "STEP 5: Delivering scheduled messages for new date: " + newDate);
-        messageManager.deliverScheduledMessages(newDate);
+        step("messages.deliver", () -> messageManager.deliverScheduledMessages(newDate));
         // F-09: Mondays of the season, the newspaper of the week gone (after the day's authority news arrived)
-        messageManager.deliverWeeklyPaper(newDate);
+        step("messages.paper", () -> messageManager.deliverWeeklyPaper(newDate));
         // BUG-01: the recruitment letters of the day get their "needs a reply" mark
-        com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(gameInstance.getCurrentGame());
+        step("messages.replyMarks", () -> com.rndmodgames.futtoboru.engine.messages.ReplyMarks.markRecruitmentLetters(
+                gameInstance.getCurrentGame()));
 
         int finalScheduledCount = (gameInstance.getCurrentGame().getScheduledMessages() != null) ? 
             gameInstance.getCurrentGame().getScheduledMessages().size() : 0;
@@ -716,19 +791,19 @@ public class FuttoboruGameEngine {
          * Update Player Attributes (v1.0 - Testing)
          * TODO: Replace with proper training system in Phase 3
          */
-        updatePlayerAttributesDaily();
+        step("attributes.daily", this::updatePlayerAttributesDaily);
         
         /**
          * Create Weekly Attribute Snapshots (v1.0)
          * Creates snapshots every 7 days for attribute change tracking
          */
-        createWeeklyAttributeSnapshots();
+        step("attributes.snapshots", this::createWeeklyAttributeSnapshots);
         
         /**
          * Calculate and Deduct Weekly Expenses (v1.0)
          * Calculates expenses every 7 days and deducts from club balance
          */
-        calculateAndDeductWeeklyExpenses();
+        step("expenses.weekly", this::calculateAndDeductWeeklyExpenses);
         
         /**
          * Current Club
@@ -741,41 +816,53 @@ public class FuttoboruGameEngine {
          * load), so this and every other per-club step runs once per club a day.
          */
         // D31 / G-12a: the AI clubs fix their friendlies (Mondays of the playing season), before the clashes check
-        new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance).arrangeAiFriendlies();
+        step("friendlies.ai", () -> new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance)
+                .arrangeAiFriendlies());
 
-        for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {
-
-            //
-            Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "PROCESSING CLUB: " + currentClub.getName());
-            
-            /**
-             * Check Proposed Friendlies
-             */
-            scheduler.checkClubProposedMatches(currentClub);
-            
-            /**
-             * Check Scheduled Matches
-             */
-            scheduler.checkClubSheduledMatches(currentClub);
-
-        }
+        step("clubs.matches", () -> {
+            for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {
+                scheduler.checkClubProposedMatches(currentClub); // proposed friendlies
+                scheduler.checkClubSheduledMatches(currentClub); // scheduled matches
+            }
+        });
 
         // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged)
-        autosave.afterDay(gameInstance.getCurrentGame(),
-                authorityManager != null ? authorityManager.getSeasonRollovers() : 0);
+        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
+                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
 
         /**
          * Update UI
          * NOTE: this will be null on Unit Tests
          */
         if (mainMenuManager != null) {
-            mainMenuManager.updateDynamicComponents();
+            step("ui.refresh", mainMenuManager::updateDynamicComponents);
             Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "UI updated after continueGame()");
         } else {
             Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "WARNING: mainMenuManager is null, UI not updated");
         }
         
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
+    }
+
+    /** PT1-13: told the cost of each step of a day (tests and tools); null in the game, so nothing is measured. */
+    private java.util.function.ObjLongConsumer<String> stepClock;
+
+    /** PT1-13: {@code clock} gets each step's name and its cost in nanoseconds; null to stop measuring. */
+    public void setStepClock(java.util.function.ObjLongConsumer<String> clock) {
+        this.stepClock = clock;
+    }
+
+    private void step(String name, Runnable work) {
+        if (stepClock == null) {
+            work.run();
+            return;
+        }
+        long start = System.nanoTime();
+        try {
+            work.run();
+        } finally {
+            stepClock.accept(name, System.nanoTime() - start);
+        }
     }
 
     public CompetitionScheduler getCompetitionScheduler() {
@@ -1070,31 +1157,73 @@ public class FuttoboruGameEngine {
      * 
      * @param date The date to simulate matches for
      */
-    private void simulateMatchesForDate(LocalDateTime date) {
+    /**
+     * PT1-13: a day begun but not finished: its matches found, and on the ECS engine readied with their outcomes still
+     * to compute. Made by {@link #startDay()}, finished by {@link #finishDay}.
+     */
+    public static final class DayAdvance {
+        final LocalDateTime current;
+        final MatchSimulator simulator;
+        final List<Match> matchesToSimulate = new ArrayList<>();
+        final List<Match> matchesToReschedule = new ArrayList<>();
+        final Set<Match> simulatedToday = new HashSet<>();
+        final List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+        int matchesFound;
+        int matchesSimulated;
+
+        DayAdvance(LocalDateTime current, MatchSimulator simulator) {
+            this.current = current;
+            this.simulator = simulator;
+        }
+
+        static DayAdvance blocked(LocalDateTime current) {
+            return new DayAdvance(current, null);
+        }
+
+        /** True when a mandatory draw letter stops the day: nothing was done, finishDay does nothing. */
+        public boolean blocked() {
+            return simulator == null;
+        }
+
+        /** True when matches wait for {@link #compute()} (the ECS engine's day); false: finishDay at once. */
+        public boolean needsCompute() {
+            return !prepared.isEmpty();
+        }
+
+        /**
+         * The readied matches' outcomes, in order. Any thread (E-19a: reads only each match's fixture and its own
+         * random stream); the game state is not touched until finishDay.
+         */
+        public List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> compute() {
+            return simulator.computeAll(prepared);
+        }
+    }
+
+    private void collectMatches(DayAdvance day) {
+        LocalDateTime date = day.current;
         if (date == null || gameInstance == null || gameInstance.getCurrentGame() == null) {
             Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Cannot simulate matches: date or game instance is null");
             return;
         }
-        
+
         // Note: Mandatory message check is already done in continueGame() before calling this method
         // This redundant check is removed since continueGame() already blocks before calling simulateMatchesForDate()
         
         SaveGame game = gameInstance.getCurrentGame();
-        MatchSimulator simulator = new MatchSimulator(gameInstance);
-        Set<Match> simulatedToday = new HashSet<>(); // Prevent duplicate simulation
-        
+        MatchSimulator simulator = day.simulator;
+        Set<Match> simulatedToday = day.simulatedToday; // Prevent duplicate simulation
+
         LocalDate targetDate = date.toLocalDate();
         int matchesFound = 0;
-        int matchesSimulated = 0;
-        
+
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulating matches for date: " + targetDate);
         
         // First pass: Collect all matches to simulate (avoid ConcurrentModificationException)
         // Also reschedule matches with passed dates that haven't been played
-        List<Match> matchesToSimulate = new ArrayList<>();
+        List<Match> matchesToSimulate = day.matchesToSimulate;
         java.util.Set<Long> matchIdsAdded = new java.util.HashSet<>(); // Use ID-based deduplication
-        java.util.List<Match> matchesToReschedule = new java.util.ArrayList<>(); // Matches with passed dates
-        
+        java.util.List<Match> matchesToReschedule = day.matchesToReschedule; // Matches with passed dates
+
         // Iterate through all clubs to find matches scheduled for this date
         for (Club club : game.getAllClubs()) {
             if (club == null || club.getScheduledMatches() == null) {
@@ -1189,40 +1318,60 @@ public class FuttoboruGameEngine {
             }
         }
         
-        // Second pass: simulate matches and update lists. On the ECS engine the day's outcomes are computed in
-        // parallel (E-19a, pure per match); results are applied one by one in the original order
-        if (matchesToSimulate.size() > 1 && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
+        day.matchesFound = matchesFound;
+
+        // Second pass. On the ECS engine the day's matches are readied here and their outcomes computed by
+        // DayAdvance.compute (in parallel, possibly off the render thread: E-19a, PT1-13, pure per match); finishDay
+        // applies them one by one in the original order. A match readied alone plays as play() would.
+        if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
-            List<MatchSimulator.Prepared> prepared = new ArrayList<>();
             for (Match match : matchesToSimulate) {
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
                 if (p != null) {
-                    prepared.add(p);
+                    day.prepared.add(p);
                 }
-            }
-            List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes = simulator.computeAll(prepared);
-            for (int i = 0; i < prepared.size(); i++) {
-                Match match = prepared.get(i).match();
-                simulator.apply(prepared.get(i), outcomes.get(i));
-                resultRecorder().record(match);
-                simulatedToday.add(match);
-                matchesSimulated++;
-                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
             }
         } else {
             for (Match match : matchesToSimulate) {
                 // Simulate and record through the single result path (P2-2)
                 if (resultRecorder().play(match, simulator)) {
                     simulatedToday.add(match);
-                    matchesSimulated++;
+                    day.matchesSimulated++;
                     Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
                 } else {
                     Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate match " + match.getId());
                 }
             }
         }
+    }
 
-        // Reschedule matches with passed dates that aren't ready (teams not determined)
+    /** PT1-13: the ECS outcomes of the day applied and recorded in order, then the reschedules and the day's summary. */
+    private void finishMatches(DayAdvance day, List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> outcomes) {
+        if (day.current == null || gameInstance == null || gameInstance.getCurrentGame() == null) {
+            return;
+        }
+        LocalDate targetDate = day.current.toLocalDate();
+        MatchSimulator simulator = day.simulator;
+        Set<Match> simulatedToday = day.simulatedToday;
+        List<Match> matchesToSimulate = day.matchesToSimulate;
+        List<Match> matchesToReschedule = day.matchesToReschedule;
+        int matchesFound = day.matchesFound;
+        if (outcomes.size() != day.prepared.size()) {
+            Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Day " + targetDate + ": " + outcomes.size()
+                    + " outcomes for " + day.prepared.size() + " readied matches; none applied");
+        } else {
+            for (int i = 0; i < day.prepared.size(); i++) {
+                Match match = day.prepared.get(i).match();
+                simulator.apply(day.prepared.get(i), outcomes.get(i));
+                resultRecorder().record(match);
+                simulatedToday.add(match);
+                day.matchesSimulated++;
+                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
+            }
+        }
+        int matchesSimulated = day.matchesSimulated;
+
+        // Reschedulematches with passed dates that aren't ready (teams not determined)
         for (Match match : matchesToReschedule) {
             if (match != null && match.getMatchDateTime() != null) {
                 // Reschedule for tomorrow (or next available date)
