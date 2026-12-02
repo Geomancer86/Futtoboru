@@ -71,6 +71,13 @@ public final class InboxDelegate {
 
         /** Applies the chosen answer by the same engine call the human button makes (design §5 "Applying"). */
         void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root);
+
+        /**
+         * DELEG-02: the club this letter belongs to (whose secretary's desk it sits on), so one day step can route
+         * every club's letters through the one chooser (D31). The player's club for his inbox; for an AI club's letter,
+         * that club. Null when it cannot be told.
+         */
+        Long ownerClubId(SaveGame game, Message letter);
     }
 
     // ------------------------------------------------------------------------------------------- public API
@@ -88,6 +95,12 @@ public final class InboxDelegate {
     /** @return true when this letter has a registered chooser (so the delegate controls are offered) */
     public static boolean canDelegate(SaveGame game, Message letter) {
         return letter != null && DelegationCatalog.isDelegable(letter) && scorerFor(game, letter) != null;
+    }
+
+    /** @return the club whose desk this letter sits on (its scorer decides), or null when it cannot be told */
+    public static Long ownerClubOf(SaveGame game, Message letter) {
+        OptionScorer s = scorerFor(game, letter);
+        return s == null ? null : s.ownerClubId(game, letter);
     }
 
     /** @return the eligible delegates for this letter (the club's observers whose role the data allows), in order */
@@ -154,6 +167,34 @@ public final class InboxDelegate {
         return best;
     }
 
+    /**
+     * DELEG-02 (design §6.3, §8): the policy that governs this letter for {@code club} — its own standing policy, or,
+     * for an <b>AI club with none</b>, the data default role from {@code inbox/delegation.json} (so AI clubs run their
+     * desks with no player setup, D31). The <b>player</b> gets no default: delegating is his to opt into, so without a
+     * standing policy his letter stays in the tray.
+     *
+     * @return the governing policy (real or the synthesised AI default), or null when the club keeps the letter
+     */
+    public static DelegationPolicy resolvePolicyOrDefault(SaveGame game, Club club, Message letter) {
+        DelegationPolicy explicit = resolvePolicy(game, club, letter);
+        if (explicit != null) {
+            return explicit;
+        }
+        if (game == null || club == null || club.getId() == null || !DelegationCatalog.isDelegable(letter)) {
+            return null;
+        }
+        Club player = game.getCurrentClub();
+        if (player != null && player.getId() != null && player.getId().equals(club.getId())) {
+            return null; // the player opts in by hand; no silent default for his own desk
+        }
+        String role = DelegationCatalog.defaultRole(letter);
+        com.rndmodgames.futtoboru.system.data.DataRecord rule = DelegationCatalog.ruleFor(letter);
+        if (role == null || rule == null) {
+            return null;
+        }
+        return new DelegationPolicy(club.getId(), rule.str("scope"), rule.str("key"), role, null, game.getGameDate());
+    }
+
     /** @return true when {@code policy} covers {@code letter} (its message-type, or its category) */
     static boolean covers(DelegationPolicy policy, Message letter) {
         if (DelegationPolicy.SCOPE_MESSAGE_TYPE.equals(policy.getScope())) {
@@ -184,38 +225,52 @@ public final class InboxDelegate {
     }
 
     /**
-     * DELEG-01 (design §6.3): the day step. The player's standing policies answer every matching letter awaiting a
-     * reply the day it arrives, by the same chooser the "delegate this one" button uses, so a delegated and a hand
-     * reply are identical (no new draw). Runs after {@code messages.replyMarks}. The player's club only this month
-     * (brief; the AI paths stay as they are).
+     * DELEG-01/DELEG-02 (design §6.3): the day step. Every club's standing policies answer its matching letters
+     * awaiting a reply the day they arrive, by the same chooser the "delegate this one" button uses, so a delegated and
+     * a hand reply are identical (no new draw). Runs after {@code messages.replyMarks}, over
+     * {@link com.rndmodgames.futtoboru.engine.contracts.ContractManager#uniqueClubs} order — the player's club and the
+     * AI clubs alike, on the one path (D31). The player answers by his own standing policy; an AI club with none falls
+     * back to the data default role ({@link #resolvePolicyOrDefault}). A letter is only ever touched by the club whose
+     * desk it belongs to ({@link #ownerClubOf}), so the shared inbox is not cross-answered.
      *
      * @return how many letters were auto-handled
      */
     public static int applyStandingPolicies(SaveGame game, LocalDate today, RandomSource root) {
-        if (game == null || today == null) {
+        if (game == null || today == null || game.getAllMessages() == null) {
             return 0;
         }
-        Club club = game.getCurrentClub();
-        if (club == null) {
-            return 0;
-        }
+        Club player = game.getCurrentClub();
+        Long playerId = player != null ? player.getId() : null;
+        List<Message> letters = new ArrayList<>(game.getAllMessages());
         int handled = 0;
-        for (Message m : new ArrayList<>(game.getAllMessages())) {
-            if (m == null || !ReplyMarks.awaiting(game, m, today) || !canDelegate(game, m)) {
+        for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            if (club == null || club.getId() == null) {
                 continue;
             }
-            DelegationPolicy p = resolvePolicy(game, club, m);
-            if (p == null) {
-                continue;
+            for (Message m : letters) {
+                if (m == null || !ReplyMarks.awaiting(game, m, today) || !canDelegate(game, m)) {
+                    continue;
+                }
+                Long owner = ownerClubOf(game, m);
+                if (owner == null) {
+                    owner = playerId; // a letter in the inbox with no readable owner is the player's desk
+                }
+                if (owner == null || !owner.equals(club.getId())) {
+                    continue;
+                }
+                DelegationPolicy p = resolvePolicyOrDefault(game, club, m);
+                if (p == null) {
+                    continue;
+                }
+                Observer d = resolveDelegate(game, club, p, m, root);
+                if (d == null) {
+                    Log.info(Log.ENGINE_GAME, "InboxDelegate", "policy for \"" + m.getTitle()
+                            + "\" has no live delegate; left for the secretary");
+                    continue;
+                }
+                handleNow(game, club, d, m, root);
+                handled++;
             }
-            Observer d = resolveDelegate(game, club, p, m, root);
-            if (d == null) {
-                Log.info(Log.ENGINE_GAME, "InboxDelegate", "policy for \"" + m.getTitle()
-                        + "\" has no live delegate; left for the secretary");
-                continue;
-            }
-            handleNow(game, club, d, m, root);
-            handled++;
         }
         if (handled > 0) {
             Log.info(Log.ENGINE_GAME, "InboxDelegate", handled + " letters auto-handled by standing policy");
@@ -389,6 +444,19 @@ public final class InboxDelegate {
                 }
             }
         }
+
+        @Override
+        public Long ownerClubId(SaveGame game, Message letter) {
+            if (game == null || letter == null || letter.getId() == null) {
+                return null;
+            }
+            for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
+                if (e != null && e.getClub() != null) {
+                    return e.getClub(); // the club the candidate reached — its desk the letter sits on
+                }
+            }
+            return null;
+        }
     }
 
     /** Friendly invitation (design §5): Accept / Decline, by the opponent's strength stars vs. calendar room. */
@@ -418,7 +486,29 @@ public final class InboxDelegate {
         @Override
         public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root) {
             long matchId = ((Number) letter.getActionData()).longValue();
-            FriendlyArranger.answerInvitation(game, matchId, OPT_ACCEPT.equals(choice.optionId()));
+            // DELEG-02: settle for the invited club itself (the player's or an AI club's), not always the current club
+            FriendlyArranger.answerInvitation(game, club, matchId, OPT_ACCEPT.equals(choice.optionId()));
+        }
+
+        @Override
+        public Long ownerClubId(SaveGame game, Message letter) {
+            if (game == null || letter == null || !(letter.getActionData() instanceof Number)) {
+                return null;
+            }
+            long matchId = ((Number) letter.getActionData()).longValue();
+            Club proposer = proposerOf(game, matchId);
+            Match match = matchOf(game, matchId);
+            if (proposer == null || proposer.getId() == null || match == null) {
+                return null;
+            }
+            // the invited club (the desk the letter sits on) is the side of the match that is not the proposer
+            if (proposer.getId().equals(match.getHomeClubId())) {
+                return match.getAwayClubId();
+            }
+            if (proposer.getId().equals(match.getAwayClubId())) {
+                return match.getHomeClubId();
+            }
+            return null;
         }
 
         /** The delegate's view of the opponent's strength: centred on its mean ability, as wide as his judgement. */

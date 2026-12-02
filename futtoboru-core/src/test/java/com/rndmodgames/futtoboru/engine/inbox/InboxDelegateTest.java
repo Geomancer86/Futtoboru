@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
@@ -31,6 +32,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.recruitment.WatchTrips;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -171,6 +173,72 @@ class InboxDelegateTest extends BaseTest {
         g.getDelegationPolicies().clear();
     }
 
+    // --------------------------------------------------------------------------------------- AI-club path (DELEG-02)
+
+    @Test
+    void anAiClubAnswersItsOwnRecruitmentByItsDefaultTrainer() {
+        g.getDelegationPolicies().clear();
+        StaffRoles.ensure(g, g.getGameDate(), root); // the AI clubs have their trainer (idempotent)
+        Club ai = anAiClubWithObserver(Observers.TRAINER);
+        assertNotNull(ai, "an AI club with a trainer to deputise");
+
+        Message letter = aiCandidateLetter(ai, pick(true));
+        ReplyMarks.mark(letter, g.getGameDate().toLocalDate().plusDays(14));
+        assertTrue(ReplyMarks.awaiting(g, letter, g.getGameDate().toLocalDate()));
+        // no policy was set for the AI club: it falls back to the data default role (design §8)
+        assertEquals(DelegationPolicy.ROLE_TRAINER, DelegationCatalog.defaultRole(letter));
+
+        int handled = InboxDelegate.applyStandingPolicies(g, g.getGameDate().toLocalDate(), root);
+        assertTrue(handled >= 1, "the AI club answered its own letter on the one chooser path (D31)");
+        assertTrue(letter.wasDelegated(), "the thread is stamped");
+        assertEquals(DelegationPolicy.ROLE_TRAINER, letter.getHandledByRole(), "its default trainer answered it");
+        for (ShortlistEntry e : Shortlists.ofLetter(g, letter.getId())) {
+            assertTrue(!ShortlistEntry.OFFERED.equals(e.getStatus()), "the man was added or ignored, not left open");
+        }
+        g.getDelegationPolicies().clear();
+    }
+
+    @Test
+    void anAiClubAnswersAFriendlyInvitationByItsDefaultCommittee() {
+        g.getDelegationPolicies().clear();
+        Club invited = anAiClubWithEleven(null);
+        Club proposer = anAiClubWithEleven(invited);
+        assertNotNull(invited);
+        assertNotNull(proposer);
+        // the invited AI club's default friendly delegate is its committee: give it one with a judgement
+        CommitteeManager.ensure(g, invited, root);
+        StaffRoles.ensure(g, g.getGameDate(), root);
+        boolean hasCommittee = false;
+        for (Observer o : Observers.of(g, invited, root)) {
+            if (Observers.COMMITTEE.equals(o.role())) {
+                hasCommittee = true;
+            }
+        }
+        assertTrue(hasCommittee, "the invited AI club has a committee man to deputise");
+        Message probe = new Message();
+        probe.setMessageType(FriendlyArranger.MESSAGE_INVITATION);
+        assertEquals(DelegationPolicy.ROLE_COMMITTEE, DelegationCatalog.defaultRole(probe),
+                "the data default for friendlies is the committee");
+
+        LocalDateTime day = g.getGameDate().plusDays(14);
+        Message letter = aiFriendlyInvitation(proposer, invited, day);
+        ReplyMarks.mark(letter, ReplyMarks.invitationReplyBy(day.toLocalDate().atStartOfDay()));
+        long matchId = ((Number) letter.getActionData()).longValue();
+        assertTrue(ReplyMarks.awaiting(g, letter, g.getGameDate().toLocalDate()));
+
+        int handled = InboxDelegate.applyStandingPolicies(g, g.getGameDate().toLocalDate(), root);
+        assertTrue(handled >= 1, "the AI club answered the invitation on its own desk, not the player's");
+        assertEquals(DelegationPolicy.ROLE_COMMITTEE, letter.getHandledByRole(), "a committee man answered for it");
+        boolean scheduled = false;
+        for (Match mm : invited.getScheduledMatches()) {
+            if (mm != null && mm.getId() != null && mm.getId() == matchId) {
+                scheduled = true;
+            }
+        }
+        assertTrue(scheduled, "the committee accepted and the friendly is on the AI club's calendar");
+        g.getDelegationPolicies().clear();
+    }
+
     // ------------------------------------------------------------------------------------------- helpers
 
     private static Player pick(boolean strongest) {
@@ -245,5 +313,65 @@ class InboxDelegateTest extends BaseTest {
     private static Observer committeeObserver(int mental) {
         return new Observer("p-test-" + mental, Observers.COMMITTEE, "Test Deputy",
                 new StaffJudgement(12, 12, mental, 10, StaffJudgement.BIAS_LOCAL, List.of()));
+    }
+
+    /** @return the first AI club that has an observer of {@code role}, or null */
+    private static Club anAiClubWithObserver(String role) {
+        for (Club c : ContractManager.uniqueClubs(g)) {
+            if (c.getId() == null || c.getId().equals(mine.getId())) {
+                continue;
+            }
+            for (Observer o : Observers.of(g, c, root)) {
+                if (role.equals(o.role())) {
+                    return c;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** @return the first AI club with an eleven that is not {@code except} */
+    private static Club anAiClubWithEleven(Club except) {
+        for (Club c : ContractManager.uniqueClubs(g)) {
+            if (c.getId() == null || c.getId().equals(mine.getId()) || (except != null && c == except)
+                    || c.getPlayers() == null || c.getPlayers().size() < 11) {
+                continue;
+            }
+            return c;
+        }
+        return null;
+    }
+
+    private static Message aiCandidateLetter(Club club, Player man) {
+        Message letter = new Message();
+        letter.setId(g.getIdAllocator().nextId());
+        letter.setCategory(MessageCategory.RECRUITMENT);
+        letter.setMessageType("RECRUIT_LETTER");
+        letter.setMessageTime(g.getGameDate());
+        ShortlistEntry e = new ShortlistEntry(club.getId(), man.getId(), ShortlistEntry.LETTER,
+                ShortlistEntry.OFFERED, g.getGameDate());
+        e.setLetter(letter.getId());
+        g.getShortlist().add(e);
+        g.getAllMessages().add(letter);
+        return letter;
+    }
+
+    private static Message aiFriendlyInvitation(Club proposer, Club invited, LocalDateTime day) {
+        Match match = new Match();
+        match.setId(g.getIdAllocator().nextId());
+        match.setMatchType(Match.FRIENDLY_MATCH);
+        match.setHomeClubId(proposer.getId());
+        match.setAwayClubId(invited.getId());
+        match.setMatchDateTime(day);
+        match.setIsProposed(true);
+        proposer.getProposedMatches().add(match);
+        Message letter = new Message();
+        letter.setId(g.getIdAllocator().nextId());
+        letter.setCategory(MessageCategory.MATCH);
+        letter.setMessageType(FriendlyArranger.MESSAGE_INVITATION);
+        letter.setActionData(match.getId());
+        letter.setMessageTime(g.getGameDate());
+        g.getAllMessages().add(letter);
+        return letter;
     }
 }
