@@ -1953,5 +1953,1477 @@
       "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ta%C3%A7a_de_Portugal"
     ],
     "notes": "R-256: 2005-06 Taca de Portugal final, single match: Porto 1-0 Vitoria de Setubal (14 May 2006, 17:00 WEST, Estadio Nacional, Oeiras, attendance 38,000 marked as needing a citation, referee Duarte Gomes, Lisbon). Scorer: Adriano 39' (Porto). No extra time or shoot-out shown. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030601-belgian-cup-final-2003-la-louviere-sint-truiden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-01",
+    "effective": "2003-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030601-belgian-cup-final-2003-la-louviere-sint-truiden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_Cup"
+    ],
+    "notes": "R-256: 2002-03 Belgian Cup final, single match: La Louviere 3-1 Sint-Truiden (1 June 2003, 16:00 CEST, King Baudouin Stadium, Brussels, attendance 32,000, referee Johan Verbist). Scorers: Ishiaku 27' and 72', Arts 35' (La Louviere); Buvens 83' (Sint-Truiden). The page does not state whether extra time or penalties were needed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040517-belgian-cup-final-2004-beveren-club-brugge",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-17",
+    "effective": "2004-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040517-belgian-cup-final-2004-beveren-club-brugge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Belgian_Cup"
+    ],
+    "notes": "R-256: 2003-04 Belgian Cup final, single match: Beveren 2-4 Club Brugge (17 May 2004, 16:00 CEST, King Baudouin Stadium, Brussels, attendance 40,000, referee Johny Ver Eecke). Scorers as printed by column: Beveren column Dany Verlinden 38' (o.g.), Birger Maertens 61' (o.g.); Club Brugge column Gert Verheyen 34', Nastja Ceh 46', Andres Mendoza 75', Peter Van Der Heyden 79'. The page marks two goals o.g. but does not state which team's players they were. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050528-belgian-cup-final-2005-club-brugge-beerschot",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-28",
+    "effective": "2005-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050528-belgian-cup-final-2005-club-brugge-beerschot",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Belgian_Cup"
+    ],
+    "notes": "R-256: 2004-05 Belgian Cup final, single match: Club Brugge 1-2 Beerschot (28 May 2005, 20:30 CEST, King Baudouin Stadium, Brussels, attendance 40,000, referee Frank De Bleeckere). Scorers: Gert Verheyen 55' (Club Brugge); Karel Snoeckx 23', Kris De Wree 56' (Beerschot). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060513-belgian-cup-final-2006-zulte-waregem-mouscron",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-belgian-cup-final-2006-zulte-waregem-mouscron",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Belgian_Cup"
+    ],
+    "notes": "R-256: 2005-06 Belgian Cup final, single match: Zulte Waregem 2-1 Mouscron (13 May 2006, 20:30 CEST, King Baudouin Stadium, Brussels, attendance 24,000, referee Paul Allaerts). Scorers: Leleu 11', Matthys 90+1' (Zulte Waregem); Custovic 62' (Mouscron). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030517-greek-cup-final-2003-aris-paok",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-17",
+    "effective": "2003-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030517-greek-cup-final-2003-aris-paok",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Greek_Football_Cup"
+    ],
+    "notes": "R-256: 2002-03 Greek Cup final, single match: Aris 0-1 PAOK (17 May 2003, 21:15 EEST, Toumba Stadium, Thessaloniki, attendance 18,703, referee Giorgos Douros, Corinthia). Scorer: Georgiadis 24' (PAOK); Markos credited with the assist. Managers as printed: Angelos Anastasiadis (PAOK), Georgios Firos (Aris). Extra time and penalties not printed. Line-ups not printed. Read from the page text after offset 100,000 (the page is 221,278 characters). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040508-greek-cup-final-2004-panathinaikos-olympiacos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-08",
+    "effective": "2004-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040508-greek-cup-final-2004-panathinaikos-olympiacos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Greek_Football_Cup"
+    ],
+    "notes": "R-256: 2003-04 Greek Cup final, single match: Panathinaikos 3-1 Olympiacos (8 May 2004, 21:00 EEST, Nea Smyrni Stadium, Nea Smyrni, attendance 7,500, referee Giorgos Kasnaferis, Argolida). Scorers: Dimitrios Papadopoulos 3', Michalis Konstantinou 68' and 80' (Panathinaikos); Giovanni 65' (Olympiacos). Extra time and penalties not printed. Managers and line-ups not printed. The last 11,836 of 211,836 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050521-greek-cup-final-2005-olympiacos-aris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-21",
+    "effective": "2005-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050521-greek-cup-final-2005-olympiacos-aris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Greek_Football_Cup"
+    ],
+    "notes": "R-256: 2004-05 Greek Cup final, single match: Olympiacos 3-0 Aris (21 May 2005, 19:00 EEST, Pampeloponnisiako Stadium, Patras, attendance 15,550, referee Giorgos Kasnaferis, Athens). Scorers: Predrag Djordjevic 56' pen and 90', Rivaldo 70' (all Olympiacos). Extra time and penalties not printed. Managers and line-ups not printed. Read from the page text after offset 200,000 (the page is 251,371 characters). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060510-greek-cup-final-2006-olympiacos-aek-athens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-10",
+    "effective": "2006-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060510-greek-cup-final-2006-olympiacos-aek-athens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Greek_Football_Cup"
+    ],
+    "notes": "R-256: 2005-06 Greek Cup final, single match: Olympiacos 3-0 AEK Athens (10 May 2006, 20:30 EEST, Pankritio Stadium, Heraklion, attendance 22,079, referee Vasilis Terovitsas, Aetoloacarnania). Scorers: Konstantinou 61', Ivic 70' (own goal), Castillo 90'; the page does not label the club of each scorer. Extra time and penalties not mentioned. Managers and line-ups not printed. Read from the page text after offset 100,000 (the page is 192,383 characters). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030423-turkish-cup-final-2003-genclerbirligi-trabzonspor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-04-23",
+    "effective": "2003-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030423-turkish-cup-final-2003-genclerbirligi-trabzonspor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Turkish_Cup"
+    ],
+    "notes": "R-256: 2002-03 Turkish Cup final, single match: Genclerbirligi 1-3 Trabzonspor (23 April 2003, 20:30 EEST, Antalya Ataturk Stadium, Antalya, attendance 10,000, referee Mustafa Culcu). Scorers: Hassan 44' (Genclerbirligi); Mehmet 9', Gokdeniz 31' and 70' (Trabzonspor). No extra time or penalties on the page. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040505-turkish-cup-final-2004-trabzonspor-genclerbirligi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-05",
+    "effective": "2004-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040505-turkish-cup-final-2004-trabzonspor-genclerbirligi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Turkish_Cup"
+    ],
+    "notes": "R-256: 2003-04 Turkish Cup final, single match: Trabzonspor 4-0 Genclerbirligi (5 May 2004, Ataturk Olympic Stadium, Istanbul, attendance 40,000, referee Kuddusi Muftuoglu). Scorers (Trabzonspor): Mehmet 22', Gokdeniz 70' and 77' (penalty), Ahinful 88' (penalty). No extra time or shoot-out listed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050511-turkish-cup-final-2005-galatasaray-fenerbahce",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-11",
+    "effective": "2005-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050511-turkish-cup-final-2005-galatasaray-fenerbahce",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Turkish_Cup"
+    ],
+    "notes": "R-256: 2004-05 Turkish Cup final, single match: Galatasaray 5-1 Fenerbahce (11 May 2005, 21:00 EEST, Ataturk Olympic Stadium, Istanbul, attendance 17,000, referee Serdar Tatli; man of the match Hakan Sukur). Scorers: Ribery 15', Necati 23', Hakan Sukur 36', 71' and 88' (Galatasaray); Luciano 40' (Fenerbahce). No extra time or penalty shoot-out noted. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060503-turkish-cup-final-2006-fenerbahce-besiktas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-03",
+    "effective": "2006-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060503-turkish-cup-final-2006-fenerbahce-besiktas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Turkish_Cup"
+    ],
+    "notes": "R-256: 2005-06 Turkish Cup final, single match: Fenerbahce 2-3 Besiktas after extra time (3 May 2006, Izmir Ataturk Stadium, Izmir, attendance 51,295, referee Bulent Demirlek; man of the match Tumer Metin). Scorers: Alex 54', Mehmet Yozgatli 80' (Fenerbahce); Tumer Metin 31' and 115', Gokhan Gulec 35' (Besiktas). No shoot-out mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030615-russian-cup-final-2003-spartak-moscow-rostov",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-15",
+    "effective": "2003-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030615-russian-cup-final-2003-spartak-moscow-rostov",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Russian_Cup"
+    ],
+    "notes": "R-256: 2002-03 Russian Cup final, single match: Spartak Moscow 1-0 Rostov (15 June 2003, 15:00 UTC+4, Lokomotiv Stadium, Moscow, attendance 25,000, referee Igor Egorov, Nizhny Novgorod). Scorer: Yegor Titov 28' (Spartak Moscow). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040529-russian-cup-final-2004-terek-grozny-krylia-sovetov",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-29",
+    "effective": "2004-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040529-russian-cup-final-2004-terek-grozny-krylia-sovetov",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Russian_Cup"
+    ],
+    "notes": "R-256: 2003-04 Russian Cup final, single match: Terek Grozny 1-0 Krylia Sovetov Samara (29 May 2004, 16:00 UTC+4, Lokomotiv Stadium, Moscow, attendance 17,000, referee Nikolai Ivanov, Saint Petersburg). Scorer: Fedkov 90+2' (Terek Grozny). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-russian-cup-final-2005-cska-moscow-khimki",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-russian-cup-final-2005-cska-moscow-khimki",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Russian_Cup"
+    ],
+    "notes": "R-256: 2004-05 Russian Cup final, single match: CSKA Moscow 1-0 Khimki (29 May 2005, 16:00 UTC+3, Lokomotiv Stadium, Moscow, attendance 24,000, referee Almir Kayumov, Moscow). Scorer: Zhirkov 68' (CSKA Moscow). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060520-russian-cup-final-2006-cska-moscow-spartak-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-20",
+    "effective": "2006-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060520-russian-cup-final-2006-cska-moscow-spartak-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Russian_Cup"
+    ],
+    "notes": "R-256: 2005-06 Russian Cup final, single match: CSKA Moscow 3-0 Spartak Moscow (20 May 2006, 16:00 UTC+3, Luzhniki Stadium, Moscow, attendance 67,000, referee Valentin Ivanov, Moscow). Scorers (CSKA Moscow): Jo 43' and 90+3', Vagner Love 90'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030525-ukrainian-cup-final-2003-dynamo-kyiv-shakhtar-donetsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-25",
+    "effective": "2003-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030525-ukrainian-cup-final-2003-dynamo-kyiv-shakhtar-donetsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Ukrainian_Cup"
+    ],
+    "notes": "R-256: 2002-03 Ukrainian Cup final, single match: Dynamo Kyiv 2-1 Shakhtar Donetsk after extra time (25 May 2003, 17:00, NSC Olimpiyskiy, Kyiv, attendance 71,000, referee Andriy Shandor). Scorers: Alyaksandr Khatskevich 56', Diogo Rincon 191' (the minute is printed as 191) for Dynamo Kyiv; Andriy Vorobey 18' for Shakhtar Donetsk. No shoot-out mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040530-ukrainian-cup-final-2004-shakhtar-donetsk-dnipro-dnipropetrovsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-30",
+    "effective": "2004-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040530-ukrainian-cup-final-2004-shakhtar-donetsk-dnipro-dnipropetrovsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ukrainian_Cup"
+    ],
+    "notes": "R-256: 2003-04 Ukrainian Cup final, single match: Shakhtar Donetsk 2-0 Dnipro Dnipropetrovsk (30 May 2004, 17:00, NSC Olimpiyskiy, Kyiv, attendance 68,000, referee Serhiy Shebek). The match table lists Byelik 1' and Tymoshchuk 88' for Shakhtar with ball icons but does not label them goals explicitly. Red cards: Stoican (Shakhtar) 30', Shelayev (Dnipro) 31'. No extra time or penalties noted. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-ukrainian-cup-final-2005-dynamo-kyiv-shakhtar-donetsk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-ukrainian-cup-final-2005-dynamo-kyiv-shakhtar-donetsk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ukrainian_Cup"
+    ],
+    "notes": "R-256: 2004-05 Ukrainian Cup final, single match: Dynamo Kyiv 1-0 Shakhtar Donetsk (NSC Olimpiyskiy, Kyiv, 17:00, attendance 68,000, referee Terje Hauge). The final section prints 29 May 2004 while the round table and the season context give 29 May 2005; the page is inconsistent and 29 May 2005 is staged. Scorer: Diogo Rincon 11' pen (Dynamo Kyiv); Ciprian Marica (Shakhtar) straight red card 29'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060502-ukrainian-cup-final-2006-dynamo-kyiv-metalurh-zaporizhzhia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-02",
+    "effective": "2006-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060502-ukrainian-cup-final-2006-dynamo-kyiv-metalurh-zaporizhzhia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ukrainian_Cup"
+    ],
+    "notes": "R-256: 2005-06 Ukrainian Cup final, single match: Dynamo Kyiv 1-0 Metalurh Zaporizhia (2 May 2006, 17:00, NSC Olimpiyskiy, Kyiv, attendance 25,000, referee Lucilio Batista). Scorer: Kleber 46' (Dynamo Kyiv). Extra time and penalties not printed. Managers and line-ups not printed. The last 11,448 of 111,448 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030511-swiss-cup-final-2003-basel-neuchatel-xamax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-11",
+    "effective": "2003-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030511-swiss-cup-final-2003-basel-neuchatel-xamax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Swiss_Cup"
+    ],
+    "notes": "R-256: 2002-03 Swiss Cup final, single match: Basel 6-0 Xamax (11 May 2003, 15:00, St. Jakob-Park, Basel, attendance 31,500 sold out, referee Rene Rogalla, Wallisellen). Scorers (Basel): Huggel 13', Gimenez 35' and 43', M. Yakin 65', Smiljanic 77', Barberis 83'. Yellow cards (Xamax): Leandro 57', Buess 87'. No extra time or penalties noted. Managers and line-ups not printed. The last 32,577 of 132,577 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040412-swiss-cup-final-2004-grasshopper-wil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-04-12",
+    "effective": "2004-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040412-swiss-cup-final-2004-grasshopper-wil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Swiss_Cup"
+    ],
+    "notes": "R-256: 2003-04 Swiss Cup final, single match: Grasshoppers 2-3 FC Wil (12 April 2004, St. Jakob-Park, Basel, attendance 22,500, referee Guido Wildhaber, Kerzers). Scorers: Nunez 8', Cabanas 19' (Grasshoppers); Rogerio 5', 30' pen and 79' pen (FC Wil). No extra time or shoot-out printed. Managers and line-ups not printed. The last 5,059 of 105,059 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050516-swiss-cup-final-2005-luzern-zuerich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-16",
+    "effective": "2005-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050516-swiss-cup-final-2005-luzern-zuerich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Swiss_Cup"
+    ],
+    "notes": "R-256: 2004-05 Swiss Cup final, single match: FC Luzern 1-3 FC Zuerich (16 May 2005, 15:00, St. Jakob-Park, Basel, attendance 33,433 sold out, referee Philippe Leuba, Chexbres). Scorers: Andreoli 87' (Luzern); Schneider 19', Keita 62', Tararache 74' (Zuerich). Cards as printed: Andreoli (Luzern) 22', Tararache (Zuerich) 19', Cesar (Zuerich) 67'. Injury substitutions: Pirmin Schwegler (Luzern) 24', Alain Nef (Zuerich) 29'. Only a partial Luzern line-up was visible (GK David Zibung; Christian Schwegler, Pascal Castillo, Genc Mehmeti; Ronny Hodel, Marko Sucic off 69', Pirmin Schwegler) so no XI is staged; the page text was cut at 100,000 of 144,335 characters. Extra time and penalties not printed. Managers not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060417-swiss-cup-final-2006-young-boys-sion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-04-17",
+    "effective": "2006-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060417-swiss-cup-final-2006-young-boys-sion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Swiss_Cup"
+    ],
+    "notes": "R-256: 2005-06 Swiss Cup final, single match: BSC Young Boys 1-1 FC Sion after extra time, Sion won 5-3 on penalties (17 April 2006, 15:00, Stade de Suisse, Wankdorf, Bern, attendance 30,659, referee Reto Rutz). Goals as printed: Varela 16', Obradovic 55' (the page does not name the team of each goal; the layout places Varela with Young Boys and Obradovic with Sion). Penalties (order not printed): Young Boys Joao Paulo missed, H. Yakin, Calvano, Raimondi scored; Sion Obradovic, Di Zenzo, Crettenand, Gaspoz, Regazzoni all scored. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030601-austrian-cup-final-2003-austria-wien-kaernten",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-01",
+    "effective": "2003-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030601-austrian-cup-final-2003-austria-wien-kaernten",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Austrian_Cup"
+    ],
+    "notes": "R-256: 2002-03 Austrian Cup final, single match: Austria Wien 3-0 FC Kaernten (1 June 2003, 16:30, Arnold Schwarzenegger-Stadion also listed as Liebenauer Stadion, Graz, attendance 6,500, referee Thomas Steiner). Scorers (Austria Wien): Vladimir Janocko 15', Sigurd Rushfeldt 47' and 87'. The article's lead says Austria Vienna beat Kaernten 3-2, which conflicts with the 3-0 in the results box and is not resolved. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040523-austrian-cup-final-2004-grazer-ak-austria-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-23",
+    "effective": "2004-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040523-austrian-cup-final-2004-grazer-ak-austria-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Austrian_Cup"
+    ],
+    "notes": "R-256: 2003-04 Austrian Cup final, single match: Grazer AK 3-3 Austria Wien after extra time, Grazer AK won 5-4 on penalties (23 May 2004, 16:30, Stadion Wals-Siezenheim, Salzburg, attendance 6,500, referee Dietmar Drabek). Goals: Gilewicz 28' and 99', Dundee 64' (Grazer AK); Bazina 45', Kollmann 86', Aufhauser 105' (Austria Wien). The page lists 10 penalty kicks without team labels: Muratovic, Standfest, Pogatetz, Kollmann, Milinkovic scored; Verlaat, Floegel, Gilewicz, Janocko scored; Dundee missed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050601-austrian-cup-final-2005-austria-wien-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-01",
+    "effective": "2005-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050601-austrian-cup-final-2005-austria-wien-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Austrian_Cup"
+    ],
+    "notes": "R-256: 2004-05 Austrian Cup final, single match: Austria Wien 3-1 Rapid Wien (1 June 2005, 20:15, Ernst-Happel-Stadion, Vienna, attendance 28,000, referee Wolfgang Sowa). Scorers: Mila 20', Vastic 55', Sionko 65' (Austria Wien); Burgstaller 5' (Rapid Wien). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060509-austrian-cup-final-2006-austria-wien-mattersburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-09",
+    "effective": "2006-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060509-austrian-cup-final-2006-austria-wien-mattersburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Austrian_Cup"
+    ],
+    "notes": "R-256: 2005-06 Austrian Cup final, single match: Austria Wien 3-0 SV Mattersburg (9 May 2006, 20:30, Ernst-Happel-Stadion, Vienna, attendance 20,100, referee Louis Hofmann). Scorers (Austria Wien): Filip Sebo 27', Sigurd Rushfeldt 45', Fernando Ariel Troyansky 82'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030529-danish-cup-final-2003-broendby-midtjylland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-29",
+    "effective": "2003-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030529-danish-cup-final-2003-broendby-midtjylland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Danish_Cup"
+    ],
+    "notes": "R-256: 2002-03 Danish Cup final, single match: Broendby IF 3-0 FC Midtjylland (29 May 2003, 15:00 CEST, Parken Stadium, Copenhagen, attendance 32,660, referee Emil Laursen). Scorers listed in the Broendby cell: Dalgas 38', Bagger 84', Jorgensen 89'. No extra time or shoot-out noted. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040520-danish-cup-final-2004-aab-copenhagen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-20",
+    "effective": "2004-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040520-danish-cup-final-2004-aab-copenhagen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Danish_Cup"
+    ],
+    "notes": "R-256: 2003-04 Danish Cup final, single match: AaB 0-1 F.C. Copenhagen (20 May 2004, 15:00 CEST, Parken Stadium, Copenhagen, attendance 38,095, referee Michael Svendsen). Scorer: Morten Bisgaard 28'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050505-danish-cup-final-2005-broendby-midtjylland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-05",
+    "effective": "2005-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050505-danish-cup-final-2005-broendby-midtjylland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Danish_Cup"
+    ],
+    "notes": "R-256: 2004-05 Danish Cup final, single match: Broendby 3-2 FC Midtjylland after extra time, no penalty shoot-out (5 May 2005, 15:00 CEST, Parken Stadium, Copenhagen, attendance 34,026, referee Knud Erik Fisker). Scorers: Morten Skoubo 41', Kim Daugaard 76', Ruben Bagger 111' (Broendby); Michael Hansen 47', Razak Pimpong 60' (FC Midtjylland). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060511-danish-cup-final-2006-esbjerg-randers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-11",
+    "effective": "2006-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060511-danish-cup-final-2006-esbjerg-randers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Danish_Cup"
+    ],
+    "notes": "R-256: 2005-06 Danish Cup final, single match: Esbjerg fB 0-1 Randers FC after extra time (11 May 2006, 19:00 CEST, Parken Stadium, Copenhagen, attendance 23,825, referee Kim Milton Nielsen). Scorer: Johansen 116' (Randers FC). No shoot-out listed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20021103-norwegian-cup-final-2002-odd-grenland-valerenga",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-11-03",
+    "effective": "2002-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20021103-norwegian-cup-final-2002-odd-grenland-valerenga",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Norwegian_Football_Cup"
+    ],
+    "notes": "R-256: 2002 Norwegian Cup final, single match: Odd Grenland 0-1 Valerenga (3 November 2002, 13:15 CET, Ullevaal Stadion, Oslo, attendance 25,481, referee Tommy Skjerven, Kaupanger). Scorer: Bjorn Arild Levernes 5' (Valerenga). No extra time or shoot-out noted. Managers and line-ups not printed. The last 34,647 of 134,647 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20031109-norwegian-cup-final-2003-bodo-glimt-rosenborg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-11-09",
+    "effective": "2003-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031109-norwegian-cup-final-2003-bodo-glimt-rosenborg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Norwegian_Football_Cup"
+    ],
+    "notes": "R-256: 2003 Norwegian Cup final, single match: Bodo/Glimt 1-3 Rosenborg after extra time (9 November 2003, 13:15 CET, Ullevaal Stadion, Oslo, attendance 25,447, referee Terje Hauge, Olsvik). Scorers: Johansen 28' (Bodo/Glimt); F. Johnsen 35', Solli 105' and 120' (Rosenborg). Managers and line-ups not printed. The last 32,985 of 132,985 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20041107-norwegian-cup-final-2004-brann-lyn",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-11-07",
+    "effective": "2004-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20041107-norwegian-cup-final-2004-brann-lyn",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Norwegian_Football_Cup"
+    ],
+    "notes": "R-256: 2004 Norwegian Cup final, single match: Brann 4-1 Lyn (7 November 2004, 13:15 CET, Ullevaal Stadion, Oslo, attendance 24,458, referee Espen Berntsen, Vang). Scorers: Bengt Saeternes 4', 13' and 34', Robbie Winters 8' (Brann); Peter Markstedt 11' (Lyn). Extra time and penalties not printed. Managers and line-ups not printed. The last 35,869 of 135,869 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20051106-norwegian-cup-final-2005-molde-lillestrom",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-11-06",
+    "effective": "2005-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20051106-norwegian-cup-final-2005-molde-lillestrom",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Norwegian_Football_Cup"
+    ],
+    "notes": "R-256: 2005 Norwegian Cup final, single match: Molde 4-2 Lillestrom after extra time, no shoot-out listed (6 November 2005, 13:15 CET, Ullevaal Stadion, Oslo, attendance 25,182, referee Brage Sandmoen, Kjelsas). Scorers: Friend 25', Konate 65', Berg Hestad 94', Husoy 108' (Molde); Mouelhi 46', Sundgot 90' pen (Lillestrom). Managers and line-ups not printed. The last 21,984 of 121,984 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030514-polish-cup-final-2003-wisla-krakow-wisla-plock",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-14",
+    "effective": "2003-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030514-polish-cup-final-2003-wisla-krakow-wisla-plock",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Polish_Cup"
+    ],
+    "notes": "R-256: 2002-03 Polish Cup final, two legs, Wisla Krakow won 3-1 on aggregate. First leg 7 May 2003, 18:00 CEST, Stadion Miejski im. Henryka Reymana, Krakow, attendance 4,000, referee Robert Malek, Zabrze: Wisla Krakow 0-1 Wisla Plock (Ireneusz Jelen 20'). Second leg (deciding date) 14 May 2003, 18:00 CEST, Stadion Wisly Plock (im. Kazimierza Gorskiego), Plock, attendance 10,000, referee Miroslaw Ryszka, Warsaw: Wisla Plock 0-3 Wisla Krakow (Maciej Zurawski 27'; Marcin Kuzba 59' and 60'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040601-polish-cup-final-2004-lech-poznan-legia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-01",
+    "effective": "2004-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040601-polish-cup-final-2004-lech-poznan-legia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Polish_Cup"
+    ],
+    "notes": "R-256: 2003-04 Polish Cup final, two legs, Lech Poznan won 2-1 on aggregate. First leg 18 May 2004, 19:30 CEST, Stadion Miejski, Poznan, attendance 26,000, referee Krzysztof Slupik, Tarnow: Lech Poznan 2-0 Legia Warsaw (Piotr Reiss 17' and 35'). Second leg (deciding date) 1 June 2004, 20:15 CEST, Stadion Wojska Polskiego, Warsaw, attendance 15,000, referee Antoni Fijarczyk, Stalowa Wola: Legia Warsaw 1-0 Lech Poznan (Piotr Wlodarczyk 68' pen). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050621-polish-cup-final-2005-dyskobolia-grodzisk-zaglebie-lubin",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-21",
+    "effective": "2005-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050621-polish-cup-final-2005-dyskobolia-grodzisk-zaglebie-lubin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Polish_Cup"
+    ],
+    "notes": "R-256: 2004-05 Polish Cup final, two legs, Dyskobolia Grodzisk Wlkp. won 2-1 on aggregate (the page notes that in 2020 the club was deprived of the title and the trophy was not awarded to any team). First leg 18 June 2005, 20:00 CEST, Stadion Dyskobolii, Grodzisk Wielkopolski, attendance 4,000, referee Jacek Granat, Warsaw: Dyskobolia 2-0 Zaglebie Lubin (Piechniak 28', Slusarski 31'). Second leg (deciding date) 21 June 2005, 20:00 CEST, Stadion Zaglebia Lubin, Lubin, attendance 8,000, referee Miroslaw Ryszka, Warsaw: Zaglebie Lubin 1-0 Dyskobolia (Iwanski 22'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060503-polish-cup-final-2006-wisla-plock-zaglebie-lubin",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-03",
+    "effective": "2006-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060503-polish-cup-final-2006-wisla-plock-zaglebie-lubin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Polish_Cup"
+    ],
+    "notes": "R-256: 2005-06 Polish Cup final, two legs, Wisla Plock won 6-3 on aggregate. First leg 26 April 2006, 17:00 CEST, Stadion Zaglebia Lubin, Lubin, attendance 8,000, referee Tomasz Pacuda, Czestochowa: Zaglebie Lubin 2-3 Wisla Plock (Jackiewicz 63', Arboleda 77'; Jelen 1' and 56', Belada 89'). Second leg (deciding date) 3 May 2006, 15:45 CEST, Stadion im. Kazimierza Gorskiego, Plock, attendance 8,520, referee Krzysztof Slupik, Tarnow: Wisla Plock 3-1 Zaglebie Lubin (Magdon 68', Gevorgyan 73', Truszczynski 86'; Piszczek 82'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030527-czech-cup-final-2003-jablonec-teplice",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-27",
+    "effective": "2003-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030527-czech-cup-final-2003-jablonec-teplice",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Czech_Cup"
+    ],
+    "notes": "R-256: 2002-03 Czech Cup final, single match: FK Jablonec 0-1 FK Teplice (27 May 2003, 18:00 CEST, Stadion Evzena Rosickeho, Prague, attendance 5,833, referee Lubomir Pucek). Scorer: Tomas Hunal 56' (Teplice). Extra time and penalties not mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040518-czech-cup-final-2004-sparta-prague-banik-ostrava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-18",
+    "effective": "2004-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040518-czech-cup-final-2004-sparta-prague-banik-ostrava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Czech_Cup"
+    ],
+    "notes": "R-256: 2003-04 Czech Cup final, single match: AC Sparta Prague 2-1 FC Banik Ostrava (18 May 2004, 16:25 CEST, Stadion Evzena Rosickeho, Prague, attendance 6,985, referee Karel Vidlak). Scorers: Jan Rezek 51', Petr Johana 84' (Sparta Prague); Mario Licka 56' (Banik Ostrava). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050531-czech-cup-final-2005-banik-ostrava-slovacko",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-31",
+    "effective": "2005-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050531-czech-cup-final-2005-banik-ostrava-slovacko",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Czech_Cup"
+    ],
+    "notes": "R-256: 2004-05 Czech Cup final: FC Banik Ostrava 2-1 1. FC Slovacko (31 May 2005, 18:00 CEST, Andruv stadion, Olomouc, attendance 11,251, referee Milan Sedivy). Scorers: Metelka 54', Papadopulos 88' (Banik Ostrava); Dostalek 90' (Slovacko). The page does not print the format, extra time or penalties. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060519-czech-cup-final-2006-sparta-prague-banik-ostrava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-19",
+    "effective": "2006-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060519-czech-cup-final-2006-sparta-prague-banik-ostrava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Czech_Cup"
+    ],
+    "notes": "R-256: 2005-06 Czech Cup final: AC Sparta Prague 0-0 FC Banik Ostrava after regular play, Sparta won 4-2 on penalties (19 May 2006, 17:00 CEST, Stadion u Nisy, Liberec, attendance 4,464, referee Dagmar Damkova). No goals listed; extra time not printed. Penalties: Sparta Kadlec, Matusovic, Sivok, Herzan scored and Kona missed; Banik Besta, Klimpl scored and Sloncik, Magera missed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030604-croatian-cup-final-2003-hajduk-split-uljanik-pula",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-04",
+    "effective": "2003-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030604-croatian-cup-final-2003-hajduk-split-uljanik-pula",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Croatian_Football_Cup"
+    ],
+    "notes": "R-256: 2002-03 Croatian Cup final, two legs, Hajduk Split won 5-0 on aggregate. First leg 21 May 2003, 17:00, Stadion Aldo Drosina, Pula, attendance 5,000, referee Zeljko Siric, Osijek: Uljanik Pula 0-1 Hajduk Split (Nino Bule 49'). Second leg (deciding date) 4 June 2003, 17:45, Stadion Poljud, Split, attendance 12,000, referee Goran Maric, Zagreb: Hajduk Split 4-0 Uljanik Pula (Stipe Pletikosa 19' pen, Milan Rapaic 27', Almir Turkovic 36', Zvonimir Deranja 82'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040519-croatian-cup-final-2004-dinamo-zagreb-varteks",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-19",
+    "effective": "2004-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040519-croatian-cup-final-2004-dinamo-zagreb-varteks",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Croatian_Football_Cup"
+    ],
+    "notes": "R-256: 2003-04 Croatian Cup final, two legs, 1-1 on aggregate, Dinamo Zagreb won on the away goals rule. First leg 5 May 2004, 18:15, Stadion Varteks, Varazdin, attendance 5,000, referee Drazenko Kovacic, Krizevci: Varteks 1-1 Dinamo Zagreb (Kastel 86'; Sedloski 33'). Second leg (deciding date) 19 May 2004, 18:15, Stadion Maksimir, Zagreb, attendance 8,000, referee Edo Trivkovic, Split: Dinamo Zagreb 0-0 Varteks. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050525-croatian-cup-final-2005-rijeka-hajduk-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-25",
+    "effective": "2005-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050525-croatian-cup-final-2005-rijeka-hajduk-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Croatian_Football_Cup"
+    ],
+    "notes": "R-256: 2004-05 Croatian Cup final, two legs, Rijeka won 3-1 on aggregate. First leg 11 May 2005, 20:45, Stadion Kantrida, Rijeka, attendance 7,000, referee Ivan Novak, Varazdin: Rijeka 2-1 Hajduk Split (Dumitru Mitu 58', Tomislav Erceg 61'; Vlatko Dolonga 22'). Second leg (deciding date) 25 May 2005, 17:30, Stadion Poljud, Split, attendance 20,000, referee Marijo Strahonja, Zagreb: Hajduk Split 0-1 Rijeka (Dumitru Mitu 80'). The page's summary calls Rijeka the 2004-05 champions with their first title as printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060503-croatian-cup-final-2006-varteks-rijeka",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-03",
+    "effective": "2006-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060503-croatian-cup-final-2006-varteks-rijeka",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Croatian_Football_Cup"
+    ],
+    "notes": "R-256: 2005-06 Croatian Cup final, two legs, 5-5 on aggregate, Rijeka won on the away goals rule as printed. First leg 26 April 2006, 17:30, Stadion Kantrida, Rijeka, attendance 8,000, referee Drazenko Kovacic, Krizevci: Rijeka 4-0 Varteks (Vugrinec 20' and 68', Linic 43', Bobic 81'). Second leg (deciding date) 3 May 2006, 20:15, Stadion Varteks, Varazdin, attendance 7,000, referee Alojzije Supraha, Kolan: Varteks 5-1 Rijeka (Lucic 23', Benko 54', Safaric 84' pen, Novinic 90' and 91'; Vugrinec 77'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030531-romanian-cup-final-2003-dinamo-bucuresti-national-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-romanian-cup-final-2003-dinamo-bucuresti-national-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-256: 2002-03 Cupa Romaniei final, single match: Dinamo Bucuresti 1-0 National Bucuresti (31 May 2003, 20:00 EEST, Stadionul National, Bucharest, attendance 25,000, referee Alain Sars, France). Scorer: Iulian Tames 30' (Dinamo). No extra time or shoot-out shown. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040606-romanian-cup-final-2004-dinamo-bucuresti-otelul-galati",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-06",
+    "effective": "2004-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040606-romanian-cup-final-2004-dinamo-bucuresti-otelul-galati",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-256: 2003-04 Cupa Romaniei final, single match: Dinamo Bucuresti 2-0 Otelul Galati (6 June 2004, 19:00 EEST, Stadionul Cotroceni, Bucharest, attendance 10,000, referee Cristian Balaj). Scorers (Dinamo): Munteanu 66', Niculescu 77'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050511-romanian-cup-final-2005-dinamo-bucuresti-farul-constanta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-11",
+    "effective": "2005-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050511-romanian-cup-final-2005-dinamo-bucuresti-farul-constanta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-256: 2004-05 Cupa Romaniei final, single match: Dinamo Bucuresti 1-0 Farul Constanta (11 May 2005, 20:15 EEST, Stadionul Cotroceni, Bucharest, attendance 15,000, referee Laurent Duhamel, France). Scorer: Stefan Grigorie 6' (Dinamo). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060517-romanian-cup-final-2006-rapid-bucuresti-national-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-17",
+    "effective": "2006-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060517-romanian-cup-final-2006-rapid-bucuresti-national-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Cupa_Rom%C3%A2niei"
+    ],
+    "notes": "R-256: 2005-06 Cupa Romaniei final, single match: Rapid Bucuresti 1-0 National Bucuresti after extra time, no shoot-out (17 May 2006, 20:15 EEST, Stadionul National, Bucharest, attendance 12,000, referee Sorin Corpodean). Scorer: Niculae 91' (Rapid). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030529-serbia-montenegro-cup-final-2003-red-star-sartid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-29",
+    "effective": "2003-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030529-serbia-montenegro-cup-final-2003-red-star-sartid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Serbia_and_Montenegro_Cup"
+    ],
+    "notes": "R-256: 2002-03 Serbia and Montenegro Cup final, single match: Red Star 0-1 Sartid after extra time (29 May 2003, 17:30, Partizan Stadium, Belgrade, attendance 10,000, referee Miroslav Radoman, Lovcenac). Scorer: Pantelic 110' (Sartid). No shoot-out printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040512-serbia-montenegro-cup-final-2004-red-star-buducnost-banatski-dvor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-12",
+    "effective": "2004-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040512-serbia-montenegro-cup-final-2004-red-star-buducnost-banatski-dvor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Serbia_and_Montenegro_Cup"
+    ],
+    "notes": "R-256: 2003-04 Serbia and Montenegro Cup final, single match: Red Star 1-0 Buducnost (BD, as printed; the league table names Buducnost Banatski Dvor) (12 May 2004, 17:30, Partizan Stadium, Belgrade, attendance 10,000, referee Miroslav Radoman, Lovcenac). Scorer: Nikola Zigic 1' (Red Star). Extra time and penalties not mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050524-serbia-montenegro-cup-final-2005-red-star-zeleznik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-24",
+    "effective": "2005-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050524-serbia-montenegro-cup-final-2005-red-star-zeleznik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Serbia_and_Montenegro_Cup"
+    ],
+    "notes": "R-256: 2004-05 Serbia and Montenegro Cup final, single match: Red Star 0-1 Zeleznik (24 May 2005, 17:00, Partizan Stadium, Belgrade, attendance 7,000, referee Darko Stojanovic, Lazarevac). Scorer: Radjenovic 90+1' (Zeleznik; printed Radjenovic with a stroked d, the page links to Dejan Radjenovic). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060510-serbia-montenegro-cup-final-2006-red-star-ofk-beograd",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-10",
+    "effective": "2006-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060510-serbia-montenegro-cup-final-2006-red-star-ofk-beograd",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Serbia_and_Montenegro_Cup"
+    ],
+    "notes": "R-256: 2005-06 Serbia and Montenegro Cup final, single match: Red Star 4-2 OFK Beograd after extra time (10 May 2006, 18:00, Partizan Stadium, Belgrade, attendance 10,757, referee Milenko Vukadinovic, Belgrade). Scorers: Zigic 66' and 101', Purovic 73', Basta 117' (Red Star); Rakic 10', Bisevac 59' own goal (OFK Beograd). Penalty shoot-out not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030506-hungarian-cup-final-2003-debrecen-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-06",
+    "effective": "2003-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030506-hungarian-cup-final-2003-debrecen-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Magyar_Kupa"
+    ],
+    "notes": "R-256: 2002-03 Magyar Kupa final, single match: Debrecen 1-2 Ferencvaros (6 May 2003, 20:00 UTC+2, Puskas Ferenc Stadion, Budapest, attendance 10,000, referee Janos Megyebiro). Goals as printed by column: Lajos Szucs 43' own goal (Debrecen column); Attila Tokoli 68' and 78' (Ferencvaros column). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040505-hungarian-cup-final-2004-budapest-honved-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-05",
+    "effective": "2004-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040505-hungarian-cup-final-2004-budapest-honved-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Magyar_Kupa"
+    ],
+    "notes": "R-256: 2003-04 Magyar Kupa final, single match: Budapest Honved 1-3 Ferencvaros (5 May 2004, 20:00 UTC+2, Puskas Ferenc Stadion, Budapest, attendance 4,500, referee Attila Hanacsek). Scorers: Babik 73' (Budapest Honved); Tokoli 36', Gera 68', Sowunmi 86' (Ferencvaros). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050511-hungarian-cup-final-2005-ferencvaros-sopron",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-11",
+    "effective": "2005-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050511-hungarian-cup-final-2005-ferencvaros-sopron",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Magyar_Kupa"
+    ],
+    "notes": "R-256: 2004-05 Magyar Kupa final, single match: Ferencvaros 1-5 Sopron (11 May 2005, 20:00 UTC+2, Sostoi Stadion, Szekesfehervar, attendance 4,000, referee Edo Trivkovic, Croatia). Scorers: Lipcsei 49' (Ferencvaros); Toth 13', Baranyos 38', Balasko 45' and 57', Horvath 73' (Sopron). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060517-hungarian-cup-final-2006-vasas-videoton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-17",
+    "effective": "2006-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060517-hungarian-cup-final-2006-vasas-videoton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Magyar_Kupa"
+    ],
+    "notes": "R-256: 2005-06 Magyar Kupa final, single match: Vasas v Videoton 2-2 after 90 minutes (extra time not printed), Videoton won 6-5 on penalties and are listed as champions with their first title (17 May 2006, 20:00 UTC+2, Ulloi uti stadion, Budapest, attendance 6,000, referee Janos Megyebiro). Goals: Waltner 25', Balogh 84', Sitku 46', Schwarcz 57' (the page text does not label the club of each scorer). Penalty kickers listed (the Videoton marks total seven, which does not match the printed 5-6, so the kicker list may be incomplete or misrendered): Vasas Baranyos, Csordas, Gyano, Janjic, Toth, Zovath scored and Molnar missed; Videoton Sitku, Horvath, Koller, Dajic, Csizmadia, Kuttor, Bozic marked scored. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030521-bulgarian-cup-final-2003-litex-lovech-levski-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-21",
+    "effective": "2003-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030521-bulgarian-cup-final-2003-litex-lovech-levski-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Bulgarian_Cup"
+    ],
+    "notes": "R-256: 2002-03 Bulgarian Cup final: Litex Lovech 1-2 Levski Sofia (21 May 2003, 19:00 EEST, Vasil Levski National Stadium, Sofia, attendance 10,453, referee Ivan Dobrinov, Sofia). Scorers: Hdiouad 89' (Litex Lovech); Golovskoy 48', Simonovic 82' (Levski Sofia). Extra time and penalties not printed. Managers and line-ups not printed (only kit images). The last 25,275 of 125,275 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040512-bulgarian-cup-final-2004-litex-lovech-cska-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-12",
+    "effective": "2004-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040512-bulgarian-cup-final-2004-litex-lovech-cska-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Bulgarian_Cup"
+    ],
+    "notes": "R-256: 2003-04 Bulgarian Cup final: Litex Lovech 2-2 CSKA Sofia, Litex won 6-5 on penalties (12 May 2004, 17:30 EEST, Vasil Levski Stadium, Sofia, attendance 11,461, referee Hristo Ristoskov, Sandanski). Goals: Zhelev 38', Hdiouad 85' (Litex Lovech); Joao Carlos 57', Gargorov 72' (CSKA Sofia). Extra time not printed. The page lists 14 kicks without labelling which belong to which team (shooters named: Trica, Zhelev, Jelenkovic, Dimitrov, Dzhambazov, Bachev, Hdiouad, Petrov, Dimitrov, Charras, Yanchev, Kolev, Sakaliev, Gueye). Managers and line-ups not printed (only kit images). The last 29,366 of 129,366 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050525-bulgarian-cup-final-2005-levski-sofia-cska-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-25",
+    "effective": "2005-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050525-bulgarian-cup-final-2005-levski-sofia-cska-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Bulgarian_Cup"
+    ],
+    "notes": "R-256: 2004-05 Bulgarian Cup final: Levski Sofia 2-1 CSKA Sofia (25 May 2005, 18:00 EEST, Vasil Levski National Stadium, Sofia, attendance 10,848, referee Anton Genov, Gabrovo). Scorers: Daniel Borimirov 52', Valeri Domovchiyski 76' (Levski Sofia); Hristo Yanev 82' pen (CSKA Sofia). No extra time or shoot-out noted. Managers and line-ups not printed (only kit images). The last 28,267 of 128,267 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060524-bulgarian-cup-final-2006-cska-sofia-cherno-more",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-24",
+    "effective": "2006-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060524-bulgarian-cup-final-2006-cska-sofia-cherno-more",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Bulgarian_Cup"
+    ],
+    "notes": "R-256: 2005-06 Bulgarian Cup final: CSKA Sofia 3-1 Cherno More (24 May 2006, 17:30 EEST, Vasil Levski National Stadium, Sofia, attendance 7,216, referee Santiago Rodriguez, Spain). Scorers: Gargorov 12' and 28', Dah Zadi 34' (CSKA Sofia); Moke 90+3' (Cherno More). No extra time or penalties indicated. Managers and line-ups not printed (only kit images). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
   }
 ]
