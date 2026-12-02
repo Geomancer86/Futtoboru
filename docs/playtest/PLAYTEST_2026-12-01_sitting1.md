@@ -22,3 +22,11 @@ The sitting stopped twice on UI bugs, so the clock (first kick-off) and the "why
 | PT1-10 | Retained list | Offer, retain, release, summer pay: nothing works. Design it properly with PT1-09 | bug, by design | design lane (RET-02), then code |
 | PT1-11 | Match result | "Skip to the report" does nothing | bug (regression, CMP-01) | fix lane |
 | PT1-12 | Watched match (beta engine) | Shows the whole match: wants key events / extended / full; hard to tell teams apart; wants possession, shots, on target, passes and %, tackles, fouls; assistant, captain and fan comments. Design under the vision | design | design lane (MD-01) |
+
+## Round 3 (build d2509a4f re-test)
+Producer: the star rating and words of PT1-04 are well done and become the rating base for the whole game (D46).
+Human testing then paused until the playtest on Fri 4 Dec.
+| Id | Screen | Finding | Class | Plan |
+|---|---|---|---|---|
+| PT1-13 | Any (Continue) | Some Continues have no loading indicator and the game hangs | bug | fix lane `ws/PT1-13-busy` |
+| PT1-14 | Friendly v Chatham Town | A red square shows on the venue | bug | fix lane `ws/PT1-14-venue` |

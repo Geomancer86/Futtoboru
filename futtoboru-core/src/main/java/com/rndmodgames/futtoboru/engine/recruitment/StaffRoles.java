@@ -79,7 +79,9 @@ public final class StaffRoles {
             if (club.getId() == null) {
                 continue;
             }
-            if (holder(game, club, trainer) == null) {
+            // TRN-01: a post the committee is filling (notice given, advertised) is not filled for it meanwhile
+            if (holder(game, club, trainer) == null
+                    && com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.searchOf(game, club) == null) {
                 appoint(game, club, trainer, day, root);
                 appointed++;
             }
@@ -197,7 +199,20 @@ public final class StaffRoles {
     /** A man generated for the post: a name of the club's country (English without names), languages, judgement. */
     private static void appoint(SaveGame game, Club club, Profession post, LocalDateTime today, RandomSource root) {
         String key = (club.getDataId() != null ? club.getDataId() : "id" + club.getId()) + ":" + today.toLocalDate();
-        RandomSource rng = root.fork("staff:" + post.getDataId() + ":" + key);
+        Person person = generate(game, club, post, today, root, "staff:" + post.getDataId() + ":" + key);
+        person.setCurrentClubId(club.getId());
+        club.setStaffId(post.getId(), person.getId());
+    }
+
+    /**
+     * A man made for a post of this club (not yet in it): name, age, languages and judgement from his own streams.
+     * TRN-01: also the applicants for a trainer's post.
+     *
+     * @param stream the fork of the root that draws him ({@code "staff:..."})
+     */
+    public static Person generate(SaveGame game, Club club, Profession post, LocalDateTime today, RandomSource root,
+            String stream) {
+        RandomSource rng = root.fork(stream);
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
@@ -214,11 +229,10 @@ public final class StaffRoles {
         person.setPrimaryProfession(post);
         game.assignId(person);
         game.getAllPersons().add(person);
-        person.setCurrentClubId(club.getId());
-        club.setStaffId(post.getId(), person.getId());
         person.setJudgement(judgementFor(post.getDataId(), networkOf(club), root.fork("judge:" + person.getId())));
         RandomSource languages = DatabaseLoader.getRandom() != null ? DatabaseLoader.getRandom() : root;
         LanguageGenerator.assign(person, DatabaseLoader.getInstance().getLanguageData(), null, languages);
+        return person;
     }
 
     /** @return the pool regions a man at this club knows men in: the club's region, or none */

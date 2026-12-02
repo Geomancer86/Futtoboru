@@ -3,6 +3,8 @@
 Claims, file locks and what is ready to take. **Only the PM of each machine edits this file** (R-FUT-5, D33); lanes report to their PM and never edit it. Events go to the machine logs, appended **at the bottom**: [`log/WORKSTATION.md`](log/WORKSTATION.md), [`log/BOOK3PRO.md`](log/BOOK3PRO.md) (`merge=union`, so they never conflict). Format: `YYYY-MM-DD HH:MM · CLAIM|DONE|HANDOVER|BLOCKED|NOTE · item · note`. Claim before you start; never claim an item with an open claim.
 
 
+**Notice to both PMs (D45 + D46, 2026-12-02):** engine freeze lifted (full engine push). Words + 1-5 stars are the rating form for everything judged. No human testing until the playtest Fri 4 Dec: each lane adds unit + headless screen tests. Develop was red on Jenkins #199/#200 (`MenuEntriesTests.managerMenu` not updated for UI-REG's REGISTRATIONS entry): re-pinned by WORKSTATION. A lane that adds a menu entry or screen updates `MenuEntriesTests`.
+
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
@@ -11,9 +13,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS fix: FIX-AGES every generated player is 20 at a new game (log: 1068/1068 'Age: 20'; sourced squads fine) | WORKSTATION | `ws/FIX-AGES` | 2026-12-02 |
 | WS lane: RET-02b retained-list advice engine (trainer + committee verdicts with reasons; committee keeps its word on 1 May) — PT1-09 | WORKSTATION | `ws/RET-02b` | 2026-12-02 |
 | WS lane (D45): MD-02b sides told apart on the pitch (kit clash, ground marks, labels) — PT1-12 | WORKSTATION | `ws/MD-02b` | 2026-12-02 |
-| WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
-| WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
-| TRN-01 engage and dismiss the trainer: advert, applicants in words, committee votes the wage, a week's notice (+TRN-02 AI side) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/TRN-01` | 2026-12-02 |
+| WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
+| WS fix: PT1-14 red square on the venue (friendly v Chatham Town) | WORKSTATION | `ws/PT1-14-venue` | 2026-12-02 |
+| WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
+| MOR-04 a word with a man: praise, warn, promise a place; promises remembered in the minute book (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-04` | 2026-12-02 |
 | SQD-03 open to offers: a circular names the men you would let go; AI clubs approach each other's men (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SQD-03` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 

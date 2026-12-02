@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.club;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -16,13 +17,16 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.SpecialTrainingWeek;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
+import com.rndmodgames.futtoboru.data.jobs.TrainerSearch;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -48,6 +52,8 @@ public class TrainingScreenTable extends VisTable {
     private final Futtoboru game;
     /** The last booking's answer (shown once after the button). */
     private Training.Booking lastBooking;
+    /** TRN-01: the committee's last answer about an applicant (shown once). */
+    private TrainerHiring.Outcome lastEngage;
 
     public TrainingScreenTable(Game parent) {
         super(true);
@@ -92,6 +98,7 @@ public class TrainingScreenTable extends VisTable {
                 : text("training_trainer_none");
         row(body, text("training_trainer"), trainerText);
         row(body, text("training_squad_condition"), text(Training.conditionKey(Training.meanCondition(club))));
+        trainerPost(body, current, club);
 
         plan(body, club, training, rules, year);
         weekAway(body, current, club, rules);
@@ -200,6 +207,147 @@ public class TrainingScreenTable extends VisTable {
             }
         }
         return -1;
+    }
+
+    // ----------------------------------------------------------------------------------------- the trainer's post
+
+    /** TRN-01: give notice, advertise, read the applicants, engage one (the committee votes his wage). */
+    private void trainerPost(VisTable body, SaveGame current, Club club) {
+        if (lastEngage != null) {
+            int yes = lastEngage.vote() != null ? lastEngage.vote().yes() : 0;
+            int no = lastEngage.vote() != null ? lastEngage.vote().no() : 0;
+            String key;
+            switch (lastEngage.result()) {
+            case ENGAGED:
+                key = "training_trainer_result_engaged";
+                break;
+            case VOTED_DOWN:
+                key = "training_trainer_result_voted_down";
+                break;
+            case NOT_AVAILABLE:
+                key = "training_trainer_result_not_available";
+                break;
+            default:
+                key = "training_trainer_result_no_search";
+                break;
+            }
+            VisLabel answer = new VisLabel(LanguageModLoader.format(key, yes, no));
+            answer.setWrap(true);
+            answer.setColor(UiTheme.color(lastEngage.result() == TrainerHiring.Result.ENGAGED ? "state.positive"
+                    : "state.warning"));
+            body.add(answer).colspan(4).left().width(UiTheme.size("text.wrap"));
+            body.row();
+            lastEngage = null;
+        }
+        Person trainer = StaffRoles.trainerOf(current, club);
+        TrainerSearch search = TrainerHiring.searchOf(current, club);
+        LocalDateTime today = current.getGameDate();
+        if (search == null) {
+            if (trainer != null) {
+                String name = (trainer.getName() + " " + trainer.getLastname()).trim();
+                VisTextButton dismiss = new VisTextButton(text("training_trainer_dismiss"));
+                dismiss.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        SpendConfirm.dismissTrainer(getStage(), name, () -> {
+                            TrainerHiring.dismiss(current, club, today);
+                            updateDynamicComponents();
+                        });
+                    }
+                });
+                body.add(dismiss).colspan(4).left();
+                body.row();
+            } else {
+                advertiseButton(body, current, club, today);
+            }
+            return;
+        }
+        if (search.getOutgoing() != null && search.getNoticeEnds() != null) {
+            Person out = trainerOf(current, search.getOutgoing());
+            wrap(body, LanguageModLoader.format("training_trainer_notice",
+                    out != null ? (out.getName() + " " + out.getLastname()).trim() : "?",
+                    GameFormat.mediumDate(search.getNoticeEnds().toLocalDate())));
+        } else if (trainer == null) {
+            wrap(body, text("training_trainer_vacant"));
+        }
+        if (search.getAdvertised() == null) {
+            advertiseButton(body, current, club, today);
+            return;
+        }
+        if (!search.isApplicantsIn()) {
+            wrap(body, LanguageModLoader.format("training_trainer_applicants_due",
+                    GameFormat.mediumDate(search.getApplicantsDue().toLocalDate())));
+            return;
+        }
+        section(body, text("training_trainer_applicants"));
+        for (int i = 0; i < search.getApplicants().size(); i++) {
+            Long id = search.getApplicants().get(i);
+            Person man = trainerOf(current, id);
+            if (man == null) {
+                continue;
+            }
+            VisTable line = new VisTable(true);
+            String words = TrainerHiring.describe(current, man, search.getAsks().get(i));
+            if (search.getVoted().contains(id)) {
+                words = words + " " + text("training_trainer_voted_down_mark");
+            }
+            VisLabel label = new VisLabel(words);
+            label.setWrap(true);
+            line.add(label).left().width(UiTheme.size("text.wrap"));
+            VisTextButton engage = new VisTextButton(text("training_trainer_engage"));
+            engage.setDisabled(search.getEngaged() != null || search.getVoted().contains(id));
+            engage.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!engage.isDisabled()) {
+                        lastEngage = TrainerHiring.engage(current, club, id, today);
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            line.add(engage).left();
+            body.add(line).colspan(4).left();
+            body.row();
+        }
+        if (search.getEngaged() != null) {
+            Person man = trainerOf(current, search.getEngaged());
+            wrap(body, LanguageModLoader.format("training_trainer_engaged_line",
+                    man != null ? (man.getName() + " " + man.getLastname()).trim() : "?",
+                    GameFormat.mediumDate(search.getStartsOn().toLocalDate()),
+                    Money.format(Shortlists.pounds(search.getEngagedPence()))));
+        }
+    }
+
+    private void advertiseButton(VisTable body, SaveGame current, Club club, LocalDateTime today) {
+        VisTextButton advertise = new VisTextButton(LanguageModLoader.format("training_trainer_advertise",
+                Money.format(Shortlists.pounds(TrainerHiring.ADVERT_PENCE))));
+        String whyNot = SpendConfirm.whyNot(club, TrainerHiring.ADVERT_PENCE);
+        advertise.setDisabled(whyNot != null);
+        advertise.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!advertise.isDisabled()) {
+                    SpendConfirm.spend(getStage(), club, TrainerHiring.ADVERT_PENCE, () -> {
+                        TrainerHiring.advertise(current, club, today);
+                        updateDynamicComponents();
+                    });
+                }
+            }
+        });
+        body.add(advertise).colspan(4).left();
+        body.row();
+        if (whyNot != null) {
+            wrap(body, whyNot);
+        }
+    }
+
+    private static Person trainerOf(SaveGame current, Long id) {
+        for (Person p : current.getAllPersons()) {
+            if (p != null && id != null && id.equals(p.getId())) {
+                return p;
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------ the week away

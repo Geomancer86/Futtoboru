@@ -56,6 +56,13 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("release_yes"), action);
     }
 
+    /** TRN-01: "Give X a week's notice?" then {@code action} on Yes. */
+    public static void dismissTrainer(Stage stage, String man, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("training_trainer_dismiss_title"),
+                LanguageModLoader.format("training_trainer_dismiss_text", man),
+                LanguageModLoader.getValue("training_trainer_dismiss_yes"), action);
+    }
+
     /** SQD-02: "Raise X to 40s a week (was 30s)?" then {@code action} on Yes. */
     public static void betterTerms(Stage stage, String man, int oldPence, int newPence, Runnable action) {
         ask(stage, LanguageModLoader.getValue("terms_title"),

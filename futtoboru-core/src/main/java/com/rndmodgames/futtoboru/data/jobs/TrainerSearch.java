@@ -1,0 +1,178 @@
+package com.rndmodgames.futtoboru.data.jobs;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * TRN-01: a club's trainer in change. It opens when the committee gives the trainer a week's notice (or the post is
+ * empty), runs while the post is advertised and the applicants are read, and ends when the engaged man takes the post
+ * or the deadline passes. The player's club and the AI clubs go through the same record (TRN-02, D31). Saved in
+ * {@code SaveGame.trainerSearches} (optional, saveVersion 3).
+ */
+public class TrainerSearch implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    public static final String OPEN = "open";
+    public static final String FILLED = "filled";
+    public static final String CLOSED = "closed";
+
+    private Long club;
+    private String status;
+    private LocalDateTime opened;
+    /** the day the dismissed trainer leaves, or null while the post is empty */
+    private LocalDateTime noticeEnds;
+    /** the dismissed trainer, until he leaves */
+    private Long outgoing;
+    /** the man dismissed, for good: this club does not take him back */
+    private Long dismissedId;
+    /** the day the advert was placed, or null while the post is not advertised */
+    private LocalDateTime advertised;
+    private LocalDateTime applicantsDue;
+    private Boolean applicantsIn;
+    private List<Long> applicants = new ArrayList<>();
+    /** what each applicant asks, in pence a week, in the order of {@link #applicants} */
+    private List<Integer> asks = new ArrayList<>();
+    /** the applicants the committee would not pay */
+    private List<Long> voted = new ArrayList<>();
+    private LocalDateTime closes;
+    private Long engaged;
+    private Integer engagedPence;
+    private LocalDateTime startsOn;
+    private Long letter;
+
+    public TrainerSearch() {
+    }
+
+    public TrainerSearch(Long club, LocalDateTime opened, LocalDateTime closes) {
+        this.club = club;
+        this.opened = opened;
+        this.closes = closes;
+        this.status = OPEN;
+    }
+
+    public Long getClub() {
+        return club;
+    }
+
+    public String getStatus() {
+        return status != null ? status : OPEN;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public boolean isOpen() {
+        return OPEN.equals(getStatus());
+    }
+
+    public LocalDateTime getOpened() {
+        return opened;
+    }
+
+    public LocalDateTime getNoticeEnds() {
+        return noticeEnds;
+    }
+
+    public void setNoticeEnds(LocalDateTime noticeEnds) {
+        this.noticeEnds = noticeEnds;
+    }
+
+    public Long getOutgoing() {
+        return outgoing;
+    }
+
+    public void setOutgoing(Long outgoing) {
+        this.outgoing = outgoing;
+    }
+
+    public Long getDismissedId() {
+        return dismissedId;
+    }
+
+    public void setDismissedId(Long dismissedId) {
+        this.dismissedId = dismissedId;
+    }
+
+    public LocalDateTime getAdvertised() {
+        return advertised;
+    }
+
+    public void setAdvertised(LocalDateTime advertised) {
+        this.advertised = advertised;
+    }
+
+    public LocalDateTime getApplicantsDue() {
+        return applicantsDue;
+    }
+
+    public void setApplicantsDue(LocalDateTime applicantsDue) {
+        this.applicantsDue = applicantsDue;
+    }
+
+    public boolean isApplicantsIn() {
+        return Boolean.TRUE.equals(applicantsIn);
+    }
+
+    public void setApplicantsIn(boolean in) {
+        this.applicantsIn = in;
+    }
+
+    public List<Long> getApplicants() {
+        if (applicants == null) {
+            applicants = new ArrayList<>();
+        }
+        return applicants;
+    }
+
+    public List<Integer> getAsks() {
+        if (asks == null) {
+            asks = new ArrayList<>();
+        }
+        return asks;
+    }
+
+    public List<Long> getVoted() {
+        if (voted == null) {
+            voted = new ArrayList<>();
+        }
+        return voted;
+    }
+
+    public LocalDateTime getCloses() {
+        return closes;
+    }
+
+    public void setCloses(LocalDateTime closes) {
+        this.closes = closes;
+    }
+
+    public Long getEngaged() {
+        return engaged;
+    }
+
+    public int getEngagedPence() {
+        return engagedPence != null ? engagedPence : 0;
+    }
+
+    public void engage(Long person, int pence, LocalDateTime startsOn) {
+        this.engaged = person;
+        this.engagedPence = pence;
+        this.startsOn = startsOn;
+    }
+
+    public LocalDateTime getStartsOn() {
+        return startsOn;
+    }
+
+    public Long getLetter() {
+        return letter;
+    }
+
+    public void setLetter(Long letter) {
+        this.letter = letter;
+    }
+}
