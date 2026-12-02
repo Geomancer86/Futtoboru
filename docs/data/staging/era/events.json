@@ -7456,5 +7456,168 @@
       "https://en.wikipedia.org/wiki/1914_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "Porteno win the 1914 FAF championship (5 Apr to 29 Nov; eight clubs, 14 matches each): Porteno 24 points (10-4-0, 46-18), Estudiantes (LP) 21, Independiente 19, Kimberley 12, Gimnasia y Esgrima (BA) 11, Hispano Argentino 11, Atlanta 10, Floresta 4. Second title; top scorer Ernesto Colla (Independiente), 12. Tigre ejected after 14 matches and Argentino (Q) disaffiliated after seven. The two leagues were reunified for 1915. Date = end of the tournament."
+  },
+  {
+    "id": "press-1896-scottish-cup-final-hearts-hibernian",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-03-14",
+    "effective": "1896-03-14",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-scottish-cup-final-hearts-hibernian",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896_Scottish_Cup_final"
+    ],
+    "notes": "Scottish Cup final, 14 March 1896, New Logie Green, Edinburgh, attendance 16,034: Heart of Midlothian 3-1 Hibernian. Hearts: Fairbairn; McCartney, Mirk; Begbie, Russell, Hogg; McLaren, Baird, Michael, King, Walker. Hibernian: McColl; Robertson, McFarlane; Breslin, Neil, Murphy; Murray, Kennedy, Groves, Smith, O'Neill (printed names as on the Wikipedia page)."
+  },
+  {
+    "id": "press-1897-hearts-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-02-20",
+    "effective": "1897-02-20",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-hearts-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Scottish_Football_League",
+      "https://londonhearts.com/scores/games/189702201.html"
+    ],
+    "notes": "Heart of Midlothian won the 1896-97 Scottish Division One with 28 points from 18 games (13 won, 2 drawn, 3 lost, 47 goals for, 22 against), two points ahead of Hibernian (26); ten clubs; Abercorn bottom with 3 points. Their second league title (after 1894-95). The title date is not on the page: month certainty, set at Hearts' last league match (a 5-0 win over Clyde on 20 February 1897, London Hearts)."
+  },
+  {
+    "id": "press-1897-scottish-cup-final-rangers-dumbarton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-03-20",
+    "effective": "1897-03-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-scottish-cup-final-rangers-dumbarton",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Scottish_Cup_final"
+    ],
+    "notes": "Scottish Cup final, 20 March 1897, Hampden Park (second Hampden, later Cathkin Park), attendance 15,000: Rangers 5-1 Dumbarton (Jimmy Millar 2, Tommy Hyslop, John McPherson, Alex Smith; William Thomson for Dumbarton). Hearts had lost 2-5 to Third Lanark in round 2 on 6 February."
+  },
+  {
+    "id": "press-1897-fa-cup-final-villa-everton",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1897-04-10",
+    "effective": "1897-04-10",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-fa-cup-final-villa-everton",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 10 April 1897, Crystal Palace, attendance 65,891, referee J. Lewis: Aston Villa 3-2 Everton (Campbell, Wheldon, Crabtree; Bell and Boyle for Everton). Villa won the League and Cup double in 1896-97."
+  },
+  {
+    "id": "press-1897-aston-villa-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1897-04-01",
+    "effective": "1897-04-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-aston-villa-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+    ],
+    "notes": "Aston Villa won the 1896-97 First Division with 47 points (21 won, 5 drawn, 4 lost) from 30 games, 11 points ahead of Sheffield United and Derby County (36, United second on goal average); sixteen clubs; Burnley relegated, Sunderland kept their place by the test matches; Steve Bloomer top scorer with 22. Month only: the last match day is not on the page."
+  },
+  {
+    "id": "press-1898-scottish-cup-final-rangers-kilmarnock",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-03-26",
+    "effective": "1898-03-26",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-scottish-cup-final-rangers-kilmarnock",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_Scottish_Cup_final"
+    ],
+    "notes": "Scottish Cup final, 26 March 1898, Hampden Park (second Hampden), attendance 14,000: Rangers 2-0 Kilmarnock (Alec Smith, Robert Hamilton). Hearts went out 0-3 to Dundee in the quarter-final on 5 February 1898 after beating Lochee United 8-0 and Greenock Morton 4-1."
+  },
+  {
+    "id": "press-1898-fa-cup-final-forest-derby",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1898-04-16",
+    "effective": "1898-04-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-fa-cup-final-forest-derby",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 16 April 1898, Crystal Palace, attendance 62,017, referee John Lewis (Market Drayton): Nottingham Forest 3-1 Derby County (Arthur Capes 2, John McPherson; Steve Bloomer for Derby)."
+  },
+  {
+    "id": "press-1898-celtic-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-celtic-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League"
+    ],
+    "notes": "Celtic won the 1897-98 Scottish Division One without losing a game (15 won, 3 drawn, 56 goals for, 13 against; 33 points), four ahead of Rangers (29); ten clubs; Clyde bottom with 5 points. Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1898-sheffield-united-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-sheffield-united-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+    ],
+    "notes": "Sheffield United won the 1897-98 First Division with 42 points (17 won, 8 drawn, 5 lost, 56 goals for, 31 against), their first English title, five ahead of Sunderland (37); sixteen clubs; Burnley and Newcastle United came up through the test matches and the First Division grew to eighteen clubs for 1898-99 (Blackburn Rovers and Stoke stayed up). Month only: the last match day is not on the page."
   }
 ]

@@ -32,3 +32,15 @@ Validated with `python tools/data/validate_staging.py --incoming R-45`: 0 errors
 1. Hearts 1898-99 to 1900-01 and the unread 1893-95 gaps by the same method (`/scores/sea/1898-99.html`).
 2. Births for the 236 placeholders via Wikipedia category pages (Scottish players of Hibernian, Celtic, Rangers, Third Lanark, Dundee, Leith) and the English Liverpool/Sheffield United men in `List of Liverpool F.C. players`.
 3. Rangers 1896-98 own squads from the 1897 and 1898 Scottish Cup final XIs (Wikipedia) and Dumbarton/Kilmarnock opponents.
+
+## Fold (R-45, 2026-12-01)
+- `incoming/R-45/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 251 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'bernard-battles-1865', 'born', '"1875-01-13"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bernard-battles-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
