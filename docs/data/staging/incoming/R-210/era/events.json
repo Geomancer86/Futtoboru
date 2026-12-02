@@ -1405,5 +1405,651 @@
       "https://en.wikipedia.org/wiki/1978_Mestaruussarja"
     ],
     "notes": "R-210 (en.wikipedia): Finnish Mestaruussarja 1978 (calendar year). Champions HJK Helsinki; Kiffen Helsinki and OTP Oulu relegated; top scorer not on the page read. Final table (pos club W-D-L GF-GA points): 1 HJK Helsinki 13-7-2 52-29 33; 2 KPT Kuopio 12-8-2 35-15 32; 3 Haka Valkeakoski 12-7-3 42-19 31; 4 TPS Turku 12-2-8 57-29 26; 5 OPS Oulu 11-4-7 34-21 26; 6 MiPK Mikkeli 11-3-8 29-22 25; 7 KuPS Kuopio 9-3-10 33-31 21; 8 KPV Kokkola 8-5-9 26-31 21; 9 Reipas Lahti 5-9-8 20-35 19; 10 Pyrkivä Turku 4-9-9 14-28 17; 11 Kiffen Helsinki 2-3-17 13-58 7; 12 OTP Oulu 1-4-17 15-52 6. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-ekstraklasa-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-ekstraklasa-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1978-79. Champions Ruch Chorzow (13th title); Pogon Szczecin and Gwardia Warsaw relegated; top scorer Kazimierz Kmiecik, 17 goals. Final table (pos club W-D-L GF-GA points): 1 Ruch Chorzów 16-7-7 44-27 39; 2 Widzew Łódź 14-11-5 37-26 39; 3 Stal Mielec 14-8-8 43-27 36; 4 Szombierki Bytom 11-13-6 42-27 35; 5 Odra Opole 14-6-10 42-28 34; 6 Legia Warsaw 10-13-7 32-28 33; 7 Lech Poznań 11-8-11 34-38 30; 8 GKS Katowice 10-10-10 28-36 30; 9 Zagłębie Sosnowiec 7-15-8 22-25 29; 10 Śląsk Wrocław 11-7-12 23-27 29; 11 Arka Gdynia 11-7-12 29-35 29; 12 ŁKS Łódź 9-8-13 30-36 26; 13 Wisła Kraków 9-8-13 42-43 26; 14 Polonia Bytom 9-6-15 23-39 24; 15 Pogoń Szczecin 7-8-15 31-41 22; 16 Gwardia Warsaw 5-9-16 22-41 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-nemzeti-bajnoksag-i-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-nemzeti-bajnoksag-i-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1978-79. Champions Ujpesti Dozsa; Csepel, Haladas and Vasas Izzo relegated; top scorer Laszlo Fazekas (Ujpesti Dozsa), 31 goals. Final table (pos club W-D-L GF-GA points): 1 Újpesti Dózsa 21-10-3 84-38 52; 2 Ferencváros 18-11-5 75-44 47; 3 Diósgyőr 19-6-9 60-37 44; 4 Vasas 16-10-8 62-49 42; 5 Budapest Honvéd 16-9-9 57-39 41; 6 Rába ETO Győr 12-11-11 40-33 35; 7 Tatabányai Bányász 12-11-11 50-47 35; 8 Pécsi MSC 10-15-9 38-42 35; 9 Videoton 12-10-12 46-49 34; 10 Zalaegerszeg 10-12-12 46-46 32; 11 Dunaújvárosi Kohász 10-12-12 50-54 32; 12 Békéscsabai Előre 11-9-14 49-52 31; 13 Salgótarján 9-13-12 43-50 31; 14 MTK-VM 11-8-15 42-50 30; 15 Székesfehérvári MÁV Előre 10-9-15 31-54 29; 16 Csepel 5-15-14 35-48 25; 17 Haladás 9-5-20 40-74 23; 18 Vasas Izzó 4-6-24 35-77 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-czechoslovak-first-league-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-czechoslovak-first-league-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1978-79. Champions Dukla Prague (ahead of Banik Ostrava on the printed order, both 41 points); Tatran Presov and Sklo Union Teplice relegated; top scorers Karel Kroupa and Zdenek Nehoda, 17 goals each. Final table (pos club W-D-L GF-GA points): 1 Dukla Prague 18-5-7 65-24 41; 2 Baník Ostrava 16-9-5 44-22 41; 3 Zbrojovka Brno 13-9-8 55-32 35; 4 Bohemians Prague 12-8-10 44-41 32; 5 Sparta Prague 12-7-11 43-37 31; 6 Inter Bratislava 11-8-11 40-34 30; 7 Slavia Prague 12-5-13 40-45 29; 8 Dukla Banská Bystrica 10-9-11 42-49 29; 9 Košice 12-5-13 42-58 29; 10 Slovan Bratislava 8-12-10 35-32 28; 11 Lokomotíva Košice 11-6-13 47-48 28; 12 Spartak Trnava 7-13-10 34-37 27; 13 Jednota Trenčín 10-6-14 38-45 26; 14 Škoda Plzeň 9-8-13 27-47 26; 15 Tatran Prešov 7-11-12 24-51 25; 16 Sklo Union Teplice 8-7-15 30-48 23. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-yugoslav-first-league-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-yugoslav-first-league-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1978-79. Champions Hajduk Split (on goal difference over Dinamo Zagreb, both 50 points); NK Zagreb and OFK Belgrade relegated; top scorer Dusan Savic (Red Star), 24 goals. Final table (pos club W-D-L GF-GA points): 1 Hajduk Split 20-10-4 62-28 50; 2 Dinamo Zagreb 21-8-5 67-38 50; 3 Red Star Belgrade 16-9-9 51-33 41; 4 Sarajevo 17-5-12 56-53 39; 5 Velež 15-8-11 50-41 38; 6 Budućnost 15-8-11 33-36 38; 7 Radnički Niš 11-13-10 38-34 35; 8 Sloboda Tuzla 11-10-13 34-34 32; 9 Željezničar 14-4-16 45-52 32; 10 Rijeka 10-11-13 35-34 31; 11 Borac Banja Luka 11-9-14 45-56 31; 12 Vojvodina 11-7-16 35-38 29; 13 Osijek 8-13-13 32-39 29; 14 Napredak Kruševac 9-11-14 43-51 29; 15 Partizan 9-11-14 39-47 29; 16 Olimpija 11-7-16 34-53 29; 17 NK Zagreb 8-12-14 32-39 28; 18 OFK Belgrade 5-12-17 30-55 22. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-romanian-divizia-a-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-romanian-divizia-a-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1978-79. Champions Arges Pitesti; Corvinul Hunedoara, UTA Arad and Bihor Oradea relegated; top scorer Marin Radu, 22 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Argeș Pitești 20-5-9 54-29 45; 2 Dinamo București 16-9-9 51-28 41; 3 Steaua București 18-4-12 57-32 40; 4 Universitatea Craiova 15-8-11 40-25 38; 5 FC Baia Mare 17-4-13 42-38 38; 6 Sportul Studenţesc București 14-7-13 42-41 35; 7 CS Târgoviște 15-5-14 38-38 35; 8 SC Bacău 14-6-14 37-38 34; 9 ASA Târgu Mureș 13-6-15 49-59 32; 10 Olimpia Satu Mare 14-4-16 38-52 32; 11 Politehnica Timișoara 13-5-16 35-37 31; 12 Politehnica Iași 11-9-14 37-44 31; 13 Gloria Buzău 13-5-16 34-46 31; 14 Jiul Petroșani 13-5-16 38-51 31; 15 Chimia Râmnicu Vâlcea 13-5-16 38-54 31; 16 Corvinul Hunedoara 13-4-17 45-50 30; 17 UTA Arad 11-7-16 45-46 29; 18 Bihor Oradea 10-8-16 37-49 28. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-bulgarian-a-group-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-bulgarian-a-group-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1978-79. Champions Levski Sofia; Akademik Sofia and Haskovo relegated; top scorer Rusi Gochev, 19 goals. Final table (pos club W-D-L GF-GA points): 1 Levski Sofia 18-7-5 54-29 43; 2 CSKA Sofia 14-12-4 49-26 40; 3 Lokomotiv Sofia 14-9-7 35-22 37; 4 Slavia Sofia 16-4-10 52-33 36; 5 Chernomorets Burgas 13-8-9 45-43 34; 6 Marek Dupnitsa 13-7-10 42-39 33; 7 Beroe Stara Zagora 14-5-11 45-47 33; 8 Botev Plovdiv 9-11-10 45-45 29; 9 Pirin Blagoevgrad 9-11-10 37-39 29; 10 Cherno More Varna 8-10-12 29-40 26; 11 Spartak Pleven 9-7-14 25-27 25; 12 Botev Vratsa 9-7-14 36-42 25; 13 Sliven 8-9-13 35-42 25; 14 Lokomotiv Plovdiv 10-4-16 35-43 24; 15 Akademik Sofia 6-10-14 27-50 22; 16 Haskovo 7-5-18 35-59 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-ddr-oberliga-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-ddr-oberliga-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1978-79 (BFC Dynamo's first title). Champions BFC Dynamo (the first of its run of titles); Chemie Bohlen and Hansa Rostock relegated; top scorer Joachim Streich (1. FC Magdeburg), 23 goals; the page marks the table source citation needed. Final table (pos club W-D-L GF-GA points): 1 BFC Dynamo 21-4-1 75-18 46; 2 SG Dynamo Dresden 15-9-2 59-19 39; 3 FC Carl Zeiss Jena 14-6-6 38-21 34; 4 1. FC Magdeburg 14-5-7 63-32 33; 5 1. FC Lokomotive Leipzig 11-7-8 41-40 29; 6 Hallescher FC Chemie 10-7-9 36-32 27; 7 FC Rot-Weiss Erfurt 9-6-11 37-46 24; 8 FC Karl-Marx-Stadt 9-4-13 32-38 22; 9 BSG Stahl Riesa 8-5-13 33-47 21; 10 1. FC Union Berlin 7-7-12 22-39 21; 11 BSG Wismut Aue 8-3-15 34-49 19; 12 BSG Sachsenring Zwickau 7-4-15 23-63 18; 13 BSG Chemie Böhlen 5-6-15 33-66 16; 14 F.C. Hansa Rostock 5-5-16 30-46 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-greek-alpha-ethniki-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-greek-alpha-ethniki-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1978-79. AEK Athens declared champions because Olympiacos did not show up for the play-off match (both 56 points); Kavala, Egaleo and Panserraikos relegated; top scorer Thomas Mavros, 31 goals; Ethnikos v PAOK, first 2-2, was replayed after PAOK's appeal. Final table (pos club W-D-L GF-GA points): 1 AEK Athens 25-6-3 90-30 56; 2 Olympiacos 26-4-4 63-27 56; 3 Aris 22-6-6 63-26 50; 4 PAOK 18-9-7 73-23 45; 5 Panathinaikos 14-10-10 46-37 38; 6 Iraklis 12-10-12 51-46 34; 7 OFI 14-6-14 37-42 34; 8 Ethnikos Piraeus 14-4-16 36-50 32; 9 Kastoria 10-11-13 31-42 31; 10 Apollon Athens 10-9-15 37-42 29; 11 Rodos 13-3-18 50-62 29; 12 AEL 12-5-17 32-53 29; 13 Panionios 9-10-15 31-44 28; 14 PAS Giannina 9-10-15 38-51 28; 15 Panachaiki 9-9-16 27-37 27; 16 Kavala 12-3-19 34-56 27; 17 Egaleo 10-6-18 33-57 26; 18 Panserraikos 4-5-25 16-63 13. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-austrian-bundesliga-1978-79-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-austrian-bundesliga-1978-79-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1978-79. Champions FK Austria Wien; Wacker Innsbruck relegated; top scorer Walter Schachner, 24 goals; Wiener SC v Rapid Wien (second half) is marked match awarded. Final table (pos club W-D-L GF-GA points): 1 FK Austria Wien 25-5-6 88-44 55; 2 Wiener Sportclub 15-11-10 71-54 41; 3 SK Rapid Wien 13-13-10 52-42 39; 4 SK Sturm Graz 14-9-13 43-50 37; 5 VÖEST Linz 11-14-11 41-44 36; 6 SV Austria Salzburg 13-10-13 38-53 36; 7 FC Admira/Wacker 13-8-15 42-43 34; 8 First Vienna FC 9-11-16 48-62 29; 9 Grazer AK 7-15-14 36-53 29; 10 FC Wacker Innsbruck 8-8-20 41-55 24. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-0630-swiss-nationalliga-a-1978-79-qualifying-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-30",
+    "effective": "1979-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0630-swiss-nationalliga-a-1978-79-qualifying-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1978-79, qualifying phase (12 clubs, 22 games). Champions Servette; Nordstern Basel relegated; top scorer Peter Risi (Zurich), 16 goals. The page also prints a championship round of six (points include half the qualifying points as bonus, not checkable here): 1 Servette 10 games 10-0-0 23-5 35; 2 Zurich 6-1-3 19-14 29; 3 Grasshopper 3-3-4 11-13 23; 4 St. Gallen 2-3-5 8-11 20; 5 Young Boys 1-4-5 5-17 19; 6 Basel 2-1-7 18-24 18; and a relegation round of six: 1 Chenois 3-7-0 21-14 24; 2 Sion 5-4-1 15-8 20; 3 Chiasso 5-3-2 16-10 20; 4 Lausanne 5-2-3 20-16 20; 5 Xamax 2-1-7 11-19 17; 6 Nordstern Basel 1-1-8 8-24 9. Qualifying-phase table follows. Final table (pos club W-D-L GF-GA points): 1 FC Zürich 13-6-3 51-19 32; 2 Servette FC 12-6-4 56-23 30; 3 Grasshopper Club Zürich 9-9-4 35-24 27; 4 FC Basel 10-6-6 36-29 26; 5 BSC Young Boys 11-4-7 39-34 26; 6 FC St. Gallen 11-4-7 34-34 26; 7 Neuchâtel Xamax 8-8-6 42-33 24; 8 CS Chênois 9-4-9 30-32 22; 9 Lausanne Sports 6-3-13 28-40 15; 10 FC Chiasso 5-3-14 20-46 13; 11 FC Nordstern Basel 2-8-12 19-44 12; 12 FC Sion 3-5-14 20-52 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-1231-soviet-top-league-1979-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1231-soviet-top-league-1979-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1979 (calendar year). Champions Spartak Moscow; Zarya Voroshilovgrad and Krylya Sovetov Kuibyshev relegated; top scorer Vitali Starukhin (Shakhtar), 26 goals; points deducted for exceeding the draw limit of 8 (as printed): Spartak Moscow 2; Dinamo Tbilisi 4; Lokomotiv Moscow 4; Ararat Yerevan 5; Dynamo Moscow, Pakhtakor, Zenit, Kairat, Torpedo 1 each; Chornomorets 3; Zarya 3; SKA Rostov 6. On 11 August 1979 a mid-air collision killed nearly the whole Pakhtakor Tashkent team; Pakhtakor was exempted from relegation for three years. Final table (pos club W-D-L GF-GA points): 1 Spartak Moscow 21-10-3 66-25 50; 2 Shakhtar Donetsk 20-8-6 57-33 48; 3 Dynamo Kyiv 21-5-8 51-26 47; 4 Dinamo Tbilisi 19-12-3 54-27 46; 5 Dynamo Moscow 17-9-8 41-27 42; 6 Dinamo Minsk 15-6-13 48-38 36; 7 Ararat Yerevan 12-13-9 44-32 32; 8 CSKA Moscow 12-8-14 46-46 32; 9 Pakhtakor Tashkent 11-9-14 42-53 30; 10 Zenit Leningrad 11-9-14 41-45 30; 11 Chornomorets Odesa 10-11-13 32-37 28; 12 Lokomotiv Moscow 8-12-14 44-57 24; 13 Kairat Alma-Ata 8-9-17 29-44 24; 14 Neftchi Baku 8-8-18 29-50 24; 15 SKA Rostov-on-Don 8-14-12 37-50 24; 16 Torpedo Moscow 8-9-17 32-46 24; 17 Zarya Voroshilovgrad 6-11-17 41-62 20; 18 Krylya Sovetov Kuibyshev 7-5-22 24-60 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-1231-allsvenskan-1979-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1231-allsvenskan-1979-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Allsvenskan"
+    ],
+    "notes": "R-210 (en.wikipedia): Allsvenskan 1979 (calendar year). Champions Halmstads BK; AIK and IS Halmia relegated; top scorer Mats Werner (Hammarby IF), 14 goals. Final table (pos club W-D-L GF-GA points): 1 Halmstads BK 12-12-2 38-21 36; 2 IFK Göteborg 13-9-4 44-24 35; 3 IF Elfsborg 14-5-7 35-24 33; 4 Malmö FF 12-8-6 30-24 32; 5 IFK Norrköping 11-9-6 44-28 31; 6 Hammarby IF 11-6-9 46-36 28; 7 Östers IF 9-10-7 32-28 28; 8 Kalmar FF 8-8-10 42-39 24; 9 IFK Sundsvall 8-7-11 31-41 23; 10 Djurgårdens IF 7-8-11 28-35 22; 11 Åtvidabergs FF 7-8-11 20-27 22; 12 Landskrona BoIS 8-5-13 32-41 21; 13 AIK 5-10-11 24-35 20; 14 IS Halmia 2-5-19 15-58 9. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-1231-danish-1st-division-1979-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1231-danish-1st-division-1979-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Danish_1st_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Danish 1st Division 1979 (calendar year). Champions Esbjerg fB; B 1901, IK Skovbakken and Slagelse B&I relegated; top scorer John Eriksen (Odense BK), 20 goals. Final table (pos club W-D-L GF-GA points): 1 Esbjerg fB 18-10-2 59-30 46; 2 KB 16-8-6 58-34 40; 3 B 1903 15-8-7 53-31 38; 4 Kastrup BK 13-11-6 45-30 37; 5 Odense BK 15-7-8 53-40 37; 6 Næstved IF 15-6-9 59-45 36; 7 BK Frem 10-10-10 29-32 30; 8 Vejle BK 12-5-13 45-44 29; 9 Aarhus GF 9-10-11 47-44 28; 10 Ikast FS 10-7-13 48-59 27; 11 Hvidovre IF 9-9-12 43-57 27; 12 Aalborg BK 10-6-14 42-45 26; 13 B 93 8-8-14 30-45 24; 14 B 1901 5-10-15 45-59 20; 15 IK Skovbakken 4-11-15 30-61 19; 16 Slagelse B&I 5-6-19 34-64 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1979-1231-norwegian-first-division-1979-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1231-norwegian-first-division-1979-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Norwegian_First_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Norwegian First Division 1979 (calendar year). Champions Viking; Hamarkameratene, Mjondalen and Brann relegated; top scorer Odd Iversen (Valerenga), 18 goals (the infobox says 16, as printed); ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Viking 13-6-3 31-16 32; 2 Moss 12-6-4 41-25 30; 3 Start 12-3-7 36-21 27; 4 Bryne 11-3-8 37-28 25; 5 Lillestrøm 7-9-6 25-23 23; 6 Rosenborg 9-4-9 31-29 22; 7 Bodø/Glimt 8-5-9 19-26 21; 8 Vålerengen 8-4-10 33-41 20; 9 Skeid 7-5-10 24-27 19; 10 Hamarkameratene 7-4-11 29-33 18; 11 Mjøndalen 6-5-11 28-43 17; 12 Brann 3-4-15 18-40 10. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-ekstraklasa-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-ekstraklasa-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1979-80. Champions Szombierki Bytom (1st title); GKS Katowice and Polonia Bytom relegated; top scorer Kazimierz Kmiecik, 24 goals. Final table (pos club W-D-L GF-GA points): 1 Szombierki Bytom 16-7-7 42-26 39; 2 Widzew Łódź 13-10-7 47-39 36; 3 Legia Warsaw 14-8-8 38-31 36; 4 Śląsk Wrocław 15-6-9 40-34 36; 5 Wisła Kraków 15-4-11 58-37 34; 6 Górnik Zabrze 10-12-8 36-38 32; 7 ŁKS Łódź 11-10-9 38-40 32; 8 Arka Gdynia 13-5-12 35-32 31; 9 Odra Opole 10-11-9 21-26 31; 10 Lech Poznań 12-6-12 34-32 30; 11 Ruch Chorzów 11-7-12 44-42 29; 12 Zagłębie Sosnowiec 10-7-13 36-33 27; 13 Stal Mielec 7-12-11 28-34 26; 14 Zawisza Bydgoszcz 8-8-14 35-52 24; 15 GKS Katowice 7-7-16 32-44 21; 16 Polonia Bytom 3-10-17 23-47 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-nemzeti-bajnoksag-i-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-nemzeti-bajnoksag-i-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1979-80. Champions Budapest Honved; Szekesfehervari MAV Elore, Salgotarjan and Pecsi VSK relegated; top scorer Laszlo Fazekas (Ujpesti Dozsa), 36 goals. Final table (pos club W-D-L GF-GA points): 1 Budapest Honvéd 19-10-5 67-38 48; 2 Újpesti Dózsa 19-7-8 86-64 45; 3 Vasas 17-10-7 75-52 44; 4 Videoton 18-7-9 65-45 43; 5 Tatabányai Bányász 14-12-8 55-40 40; 6 Ferencváros 14-11-9 70-51 39; 7 Pécsi MSC 13-10-11 57-40 36; 8 MTK-VM 12-10-12 48-50 34; 9 Zalaegerszeg 11-12-11 52-56 34; 10 Dunaújvárosi Kohász 11-11-12 60-59 33; 11 Volán 12-9-13 43-57 33; 12 Diósgyőr 12-8-14 47-42 32; 13 Rába ETO Győr 14-4-16 59-62 32; 14 Békéscsaba 10-12-12 54-67 32; 15 Debreceni MVSC 8-14-12 39-45 30; 16 Székesfehérvári MÁV Előre 6-10-18 28-60 22; 17 Salgótarján 5-10-19 35-59 20; 18 Pécsi VSK 4-7-23 25-78 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-czechoslovak-first-league-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-czechoslovak-first-league-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1979-80. Champions Banik Ostrava; Jednota Trencin and Skoda Plzen relegated; top scorer Werner Licka, 18 goals. Final table (pos club W-D-L GF-GA points): 1 Baník Ostrava 16-9-5 47-23 41; 2 Zbrojovka Brno 15-6-9 59-39 36; 3 Bohemians Prague 13-8-9 35-35 34; 4 Dukla Prague 15-3-12 53-25 33; 5 Inter Bratislava 12-9-9 33-23 33; 6 Plastika Nitra 14-4-12 50-46 32; 7 Spartak Trnava 11-10-9 35-35 32; 8 Lokomotíva Košice 12-7-11 40-32 31; 9 Slavia Prague 12-6-12 43-42 30; 10 Sparta Prague 10-10-10 39-42 30; 11 Slovan Bratislava 11-7-12 31-35 29; 12 RH Cheb 9-10-11 36-43 28; 13 Košice 11-4-15 35-42 26; 14 Dukla Banská Bystrica 11-4-15 30-50 26; 15 Jednota Trenčín 8-4-18 27-63 20; 16 Škoda Plzeň 5-9-16 25-43 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-yugoslav-first-league-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-yugoslav-first-league-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1979-80. Champions Red Star Belgrade; Osijek and Celik relegated; top scorers Safet Susic (Sarajevo) and Dragoljub Kostic (Napredak Krusevac), 17 goals each; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 19-10-5 54-26 48; 2 Sarajevo 17-7-10 55-41 41; 3 Radnički Niš 14-11-9 49-32 39; 4 Napredak Kruševac 13-13-8 41-27 39; 5 Hajduk Split 15-8-11 53-44 38; 6 Sloboda Tuzla 13-9-12 44-37 35; 7 Vardar 10-15-9 43-41 35; 8 Velež 13-8-13 44-39 34; 9 Željezničar 9-15-10 41-47 33; 10 Rijeka 12-9-13 34-47 33; 11 Budućnost 10-12-12 34-34 32; 12 Dinamo Zagreb 9-14-11 43-44 32; 13 Partizan 10-12-12 31-37 32; 14 Borac Banja Luka 11-8-15 34-42 30; 15 Olimpija 11-8-15 30-45 30; 16 Vojvodina 12-6-16 33-53 30; 17 Osijek 10-9-15 28-34 29; 18 Čelik 5-12-17 22-43 22. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-romanian-divizia-a-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-romanian-divizia-a-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1979-80. Champions Universitatea Craiova (ahead of Steaua Bucuresti on the printed order, both 44 points); CS Targoviste, Olimpia Satu Mare and Gloria Buzau relegated; top scorer Septimiu Campeanu, 24 goals. Final table (pos club W-D-L GF-GA points): 1 Universitatea Craiova 17-10-7 66-31 44; 2 Steaua București 17-10-7 74-44 44; 3 Argeș Pitești 16-7-11 51-38 39; 4 FC Baia Mare 18-3-13 57-51 39; 5 Dinamo București 14-9-11 50-37 37; 6 Sportul Studențesc București 16-5-13 44-34 37; 7 SC Bacău 12-11-11 40-47 35; 8 Politehnica Iași 16-2-16 47-45 34; 9 Chimia Râmnicu Vâlcea 14-6-14 42-49 34; 10 Politehnica Timișoara 15-3-16 47-50 33; 11 Jiul Petroșani 12-9-13 26-39 33; 12 Universitatea Cluj-Napoca 14-4-16 44-43 32; 13 Olt Scornicești 14-4-16 46-55 32; 14 FCM Galați 12-8-14 50-61 32; 15 ASA Târgu Mureș 13-5-16 45-46 31; 16 CS Târgoviște 12-7-15 48-53 31; 17 Olimpia Satu Mare 11-8-15 35-50 30; 18 Gloria Buzău 4-7-23 22-61 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-bulgarian-a-group-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-bulgarian-a-group-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1979-80. Champions CSKA Sofia (20th title); Lokomotiv Plovdiv and Etar Veliko Tarnovo relegated; top scorer Spas Dzhevizov, 21 goals. Final table (pos club W-D-L GF-GA points): 1 CSKA Sofia 18-10-2 60-30 46; 2 Slavia Sofia 21-3-6 66-27 45; 3 Levski Sofia 15-7-8 45-38 37; 4 Beroe Stara Zagora 13-8-9 49-37 34; 5 Trakia Plovdiv 14-5-11 39-38 33; 6 Marek Dupnitsa 11-9-10 51-42 31; 7 Cherno More Varna 9-13-8 36-33 31; 8 Minyor Pernik 11-6-13 31-46 28; 9 Chernomorets Burgas 12-3-15 39-42 27; 10 Botev Vratsa 10-6-14 35-43 26; 11 Lokomotiv Sofia 7-12-11 32-43 26; 12 Pirin Blagoevgrad 9-7-14 27-34 25; 13 Sliven 8-9-13 32-43 25; 14 Spartak Pleven 7-10-13 26-39 24; 15 Lokomotiv Plovdiv 6-10-14 33-52 22; 16 Etar Veliko Tarnovo 7-6-17 31-45 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-ddr-oberliga-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-ddr-oberliga-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1979-80 (BFC Dynamo's second title). Champions Berliner FC Dynamo; Union Berlin and Chemie Leipzig relegated; top scorer Dieter Kuhn, 21 goals. Final table (pos club W-D-L GF-GA points): 1 Berliner FC Dynamo 20-3-3 72-16 43; 2 SG Dynamo Dresden 20-2-4 65-22 42; 3 FC Carl Zeiss Jena 13-6-7 41-24 32; 4 1. FC Magdeburg 12-6-8 45-37 30; 5 FC Vorwärts Frankfurt 11-8-7 41-40 30; 6 1. FC Lokomotive Leipzig 11-7-8 50-34 29; 7 Hallescher FC Chemie 12-4-10 38-37 28; 8 BSG Sachsenring Zwickau 9-4-13 27-42 22; 9 BSG Wismut Aue 8-4-14 26-42 20; 10 BSG Stahl Riesa 5-10-11 22-53 20; 11 FC Karl-Marx-Stadt 6-7-13 26-38 19; 12 FC Rot-Weiss Erfurt 6-6-14 33-38 18; 13 1. FC Union Berlin 6-4-16 18-44 16; 14 BSG Chemie Leipzig 4-7-15 21-58 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-greek-alpha-ethniki-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-greek-alpha-ethniki-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1979-80. Champions Olympiacos (level on 47 with Aris); Iraklis and Rodos relegated, Iraklis for trying to bribe Filotas Pellios before the second semi-final of the Greek Cup; top scorer Dusan Bajevic (AEK Athens), 25 goals; Kastoria were deducted 1 point; Apollon Athens v Kastoria 0-0 was awarded 2-0 because Kastoria had used an ineligible player. Final table (pos club W-D-L GF-GA points): 1 Olympiacos 20-7-7 49-21 47; 2 Aris 19-9-6 46-20 47; 3 Panathinaikos 15-15-4 38-24 45; 4 AEK Athens 18-9-7 64-39 45; 5 PAOK 17-7-10 53-33 41; 6 PAS Giannina 14-9-11 50-44 37; 7 Ethnikos Piraeus 13-10-11 44-31 36; 8 Iraklis 13-8-13 47-36 34; 9 AEL 13-8-13 33-44 34; 10 Korinthos 13-7-14 38-47 33; 11 OFI 11-10-13 38-45 32; 12 Doxa Drama 9-11-14 31-41 29; 13 Panachaiki 7-14-13 38-51 28; 14 Kastoria 10-8-16 34-41 27; 15 Panionios 9-9-16 36-48 27; 16 Kavala 10-7-17 26-46 27; 17 Apollon Athens 5-13-16 17-37 23; 18 Rodos 5-9-20 26-60 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-austrian-bundesliga-1979-80-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-austrian-bundesliga-1979-80-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1979-80. Champions FK Austria Wien; relegations and top scorer not stated on the page read. Final table (pos club W-D-L GF-GA points): 1 FK Austria Wien 20-10-6 84-39 50; 2 VÖEST Linz 17-9-10 63-41 43; 3 Linzer ASK 13-17-6 51-34 43; 4 Grazer AK 15-12-9 45-40 42; 5 SK Rapid Wien 11-13-12 46-40 35; 6 SV Austria Salzburg 12-8-16 37-61 32; 7 FC Admira/Wacker 9-13-14 34-53 31; 8 Wiener Sportclub 9-11-16 52-59 29; 9 SK Sturm Graz 8-13-15 41-60 29; 10 First Vienna FC 10-6-20 40-66 26. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-0630-swiss-nationalliga-a-1979-80-qualifying-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-30",
+    "effective": "1980-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0630-swiss-nationalliga-a-1979-80-qualifying-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979%E2%80%9380_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1979-80, qualifying phase (14 clubs, 26 games). Champions Basel; La Chaux-de-Fonds and Lugano relegated; top scorer Claudio Sulser (Grasshopper Club), 25 goals. The page also prints a championship round of six (points include halved qualifying points as bonus, not checkable here): 1 Basel 10 games 6-2-2 24-11 33; 2 Grasshopper 5-3-2 21-11 31; 3 Servette 5-1-4 18-11 31; 4 Zurich 5-1-4 17-15 27; 5 Sion 4-2-4 22-20 26; 6 Luzern 0-1-9 4-38 17. Qualifying-phase table follows. Final table (pos club W-D-L GF-GA points): 1 Servette 16-7-3 61-25 39; 2 Basel 15-7-4 67-27 37; 3 Grasshopper Club 14-8-4 61-21 36; 4 Luzern 14-4-8 44-44 32; 5 Zürich 13-5-8 56-42 31; 6 Sion 11-9-6 47-37 31; 7 St. Gallen 11-6-9 48-37 28; 8 Chiasso 6-11-9 27-43 23; 9 Lausanne-Sport 8-6-12 35-38 22; 10 Young Boys 8-5-13 34-49 21; 11 Chênois 4-12-10 32-45 20; 12 Xamax 8-4-14 33-48 20; 13 La Chaux-de-Fonds 5-7-14 24-57 17; 14 Lugano 1-5-20 18-74 7. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-1231-soviet-top-league-1980-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1231-soviet-top-league-1980-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1980 (calendar year). Champions Dynamo Kyiv; Karpaty Lviv and Lokomotiv Moscow relegated; top scorer Sergey Andreyev (SKA Rostov-on-Don), 20 goals; points deducted for exceeding the draw limit of 10 (as printed): CSKA Moscow 2, Dinamo Minsk 2, Ararat Yerevan 1, Torpedo Moscow 1, Kairat Alma-Ata 1, Dynamo Moscow 4. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 21-9-4 63-23 51; 2 Spartak Moscow 18-9-7 49-26 45; 3 Zenit Leningrad 16-10-8 51-42 42; 4 Dinamo Tbilisi 16-7-11 51-32 39; 5 CSKA Moscow 13-12-9 36-32 36; 6 Shakhtar Donetsk 13-9-12 45-40 35; 7 Chornomorets Odesa 13-9-12 37-37 35; 8 Dinamo Minsk 11-12-11 41-42 32; 9 Ararat Yerevan 11-11-12 39-43 32; 10 SKA Rostov-on-Don 11-10-13 41-47 32; 11 Torpedo Moscow 10-11-13 28-32 30; 12 Kairat Alma-Ata 10-11-13 33-44 30; 13 Neftchi Baku 10-9-15 29-41 29; 14 Dynamo Moscow 9-14-11 32-33 28; 15 Kuban Krasnodar 9-10-15 32-43 28; 16 Pakhtakor Tashkent 9-8-17 26-43 26; 17 Karpaty Lviv 9-8-17 23-46 26; 18 Lokomotiv Moscow 8-9-17 34-44 25. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-1231-allsvenskan-1980-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1231-allsvenskan-1980-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Allsvenskan"
+    ],
+    "notes": "R-210 (en.wikipedia): Allsvenskan 1980 (calendar year). Champions Osters IF; Landskrona BoIS and Mjallby AIF relegated; top scorer Billy Ohlsson (Hammarby IF), 19 goals. Final table (pos club W-D-L GF-GA points): 1 Östers IF 13-11-2 41-16 37; 2 Malmö FF 13-9-4 37-22 35; 3 IFK Göteborg 12-10-4 45-26 34; 4 IK Brage 12-9-5 29-18 33; 5 Hammarby IF 11-8-7 49-31 30; 6 IF Elfsborg 8-12-6 32-26 28; 7 IFK Sundsvall 8-10-8 31-37 26; 8 Halmstads BK 8-9-9 32-28 25; 9 Kalmar FF 8-8-10 25-33 24; 10 IFK Norrköping 7-8-11 25-39 22; 11 Åtvidabergs FF 5-11-10 29-37 21; 12 Djurgårdens IF 7-7-12 24-37 21; 13 Landskrona BoIS 5-7-14 26-46 17; 14 Mjällby AIF 3-5-18 18-47 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-1231-danish-1st-division-1980-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1231-danish-1st-division-1980-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Danish_1st_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Danish 1st Division 1980 (calendar year). Champions Kjobenhavns Boldklub (KB; level on 40 with Naestved IF); Fremad Amager, BK Frem and Aalborg BK relegated; top scorer Hans Aabech (KB), 19 goals. Final table (pos club W-D-L GF-GA points): 1 KB 16-8-6 59-35 40; 2 Næstved IF 18-4-8 56-36 40; 3 Odense BK 14-10-6 45-31 38; 4 Aarhus GF 14-8-8 50-40 36; 5 Ikast FS 16-3-11 43-42 35; 6 B 93 13-8-9 60-40 34; 7 B 1903 13-8-9 44-35 34; 8 Vejle BK 14-5-11 63-50 33; 9 Køge BK 12-8-10 39-39 32; 10 Esbjerg fB 10-10-10 41-35 30; 11 Hvidovre IF 11-8-11 47-48 30; 12 Lyngby BK 11-5-14 52-48 27; 13 Kastrup BK 9-9-12 34-35 27; 14 Fremad Amager 9-8-13 36-53 26; 15 BK Frem 4-4-22 25-69 12; 16 Aalborg BK 2-2-26 27-85 6. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1980-1231-norwegian-first-division-1980-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1231-norwegian-first-division-1980-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Norwegian_First_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Norwegian First Division 1980 (calendar year). Champions Start (level on 29 with Bryne); Molde, Skeid and Bodo/Glimt relegated; top scorer Arne Dokken, 14 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Start 13-3-6 52-26 29; 2 Bryne 12-5-5 44-22 29; 3 Lillestrøm 10-7-5 36-25 27; 4 Viking 10-5-7 34-27 25; 5 Rosenborg 9-5-8 42-36 23; 6 Moss 8-7-7 33-27 23; 7 Fredrikstad 9-5-8 35-39 23; 8 Vålerengen 6-8-8 26-26 20; 9 Lyn 8-3-11 26-43 19; 10 Molde 6-6-10 30-39 18; 11 Skeid 4-8-10 21-39 16; 12 Bodø/Glimt 5-2-15 13-43 12. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
   }
 ]
