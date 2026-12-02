@@ -1,0 +1,2385 @@
+[
+  {
+    "id": "albert-lumberg-1865",
+    "firstName": "Albert",
+    "lastName": "Lumberg",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=139",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=140",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Wrexham; 26 Oct 1929 v Scotland (Ninian Park, Cardiff) for Wrexham; 20 Nov 1929 v England (Stamford Bridge, London) for Wrexham; 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Wolverhampton Wanderers. Name as printed: Albert Lumberg. Clubs named: Wrexham, Wolverhampton Wanderers. Nationality: Wales (capped)."
+  },
+  {
+    "id": "albert-mays-1865",
+    "firstName": "Albert",
+    "lastName": "Mays",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Wrexham. Name as printed: Albert Mays. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "albert-pinxton-1865",
+    "firstName": "Albert",
+    "lastName": "Pinxton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "albert-turner-1907",
+    "firstName": "Albert",
+    "lastName": "Turner",
+    "born": "1907-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q15999388"
+    ],
+    "notes": "R-131: birth 1907-09-03 from Wikidata (https://www.wikidata.org/wiki/Q15999388, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Sheffield. Named in the Cardiff City squad table(s) of 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page.",
+    "knownAs": "Bert Turner"
+  },
+  {
+    "id": "alexander-hutchinson-1908",
+    "firstName": "Alexander",
+    "lastName": "Hutchinson",
+    "born": "1908-10-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4719183"
+    ],
+    "notes": "R-131: birth 1908-10-04 from Wikidata (https://www.wikidata.org/wiki/Q4719183, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Musselburgh. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace.",
+    "knownAs": "Alex Hutchinson"
+  },
+  {
+    "id": "alf-day-1907",
+    "firstName": "Alf",
+    "lastName": "Day",
+    "born": "1907-10-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.wikidata.org/wiki/Q4721654"
+    ],
+    "notes": "R-131: birth 1907-10-02 from Wikidata (https://www.wikidata.org/wiki/Q4721654, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ebbw Vale. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Tottenham Hotspur. Name as printed: Alf Day. Clubs named: Tottenham Hotspur. Nationality: Wales (capped)."
+  },
+  {
+    "id": "aneurin-richards-1902",
+    "firstName": "Aneurin",
+    "lastName": "Richards",
+    "born": "1902-08-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.wikidata.org/wiki/Q24007428"
+    ],
+    "notes": "R-131: birth 1902-08-24 from Wikidata (https://www.wikidata.org/wiki/Q24007428, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Barnsley. Name as printed: Aneurin Richards. Clubs named: Barnsley. Nationality: Wales (capped)."
+  },
+  {
+    "id": "arthur-brown-1903",
+    "firstName": "Arthur",
+    "lastName": "Brown",
+    "born": "1903-10-10",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=128",
+      "https://www.wikidata.org/wiki/Q4798110"
+    ],
+    "notes": "R-131: birth 1903-10-10 from Wikidata (https://www.wikidata.org/wiki/Q4798110, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Aberdare. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 13 Feb 1926 v Ireland (Windsor Park, Belfast) for Aberdare Athletic. Name as printed: Arthur I Brown. Clubs named: Aberdare Athletic. Nationality: Wales (capped).",
+    "knownAs": "Arthur I Brown"
+  },
+  {
+    "id": "arthur-granville-1911",
+    "firstName": "Arthur",
+    "lastName": "Granville",
+    "born": "1911-05-08",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798875"
+    ],
+    "notes": "R-131: birth 1911-05-08 from Wikidata (https://www.wikidata.org/wiki/Q4798875, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Llwynypia. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "arthur-rhodes-1865",
+    "firstName": "Arthur",
+    "lastName": "Rhodes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "arthur-welsby-1902",
+    "firstName": "Arthur",
+    "lastName": "Welsby",
+    "born": "1902-11-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4800646"
+    ],
+    "notes": "R-131: birth 1902-11-17 from Wikidata (https://www.wikidata.org/wiki/Q4800646, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ashton-in-Makerfield. Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "ben-williams-1865",
+    "firstName": "Ben",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=134",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=135",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=139",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=140",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 10 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 14 Nov 1927 v England (Turf Moor, Burnley) for Swansea Town; 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Swansea Town; 26 Oct 1929 v Scotland (Ninian Park, Cardiff) for Swansea Town; 20 Nov 1929 v England (Stamford Bridge, London) for Swansea Town; 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Everton; 18 Nov 1931 v England (Anfield, Liverpool) for Everton; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Everton; 16 Nov 1932 v England (The Racecourse, Wrexham) for Everton; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Everton; 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Everton. Name as printed: Ben Williams. Clubs named: Swansea Town, Everton. Nationality: Wales (capped)."
+  },
+  {
+    "id": "bert-gray-1900",
+    "firstName": "Bert",
+    "lastName": "Gray",
+    "born": "1900-09-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=121",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=122",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=123",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=124",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=125",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=126",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=127",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=129",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=130",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=133",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=134",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=136",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=139",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.wikidata.org/wiki/Q10524861"
+    ],
+    "notes": "R-131: birth 1900-09-23 from Wikidata (https://www.wikidata.org/wiki/Q10524861, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Tredegar. R-131: Wales XI in 24 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 16 Feb 1924 v Scotland (Ninian Park, Cardiff) for Oldham Athletic; 3 Mar 1924 v England (Ewood Park, Blackburn) for Oldham Athletic; 15 Mar 1924 v Ireland (Windsor Park, Belfast) for Oldham Athletic; 14 Feb 1925 v Scotland (Tynecastle, Edinburgh) for Oldham Athletic; 28 Feb 1925 v England (Vetch Field, Swansea) for Oldham Athletic; 18 Apr 1925 v Ireland (The Racecourse, Wrexham) for Oldham Athletic; 31 Oct 1925 v Scotland (Ninian Park, Cardiff) for Oldham Athletic; 1 Mar 1926 v England (Selhurst Park, London) for Oldham Athletic; 30 Oct 1926 v Scotland (Ibrox Park, Glasgow) for Oldham Athletic; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Manchester City; 14 Nov 1927 v England (Turf Moor, Burnley) for Manchester City; 27 Oct 1928 v Scotland (Ibrox Park, Glasgow) for Manchester City; 17 Nov 1928 v England (Vetch Field, Swansea) for Manchester City; 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Manchester City; 26 Oct 1929 v Scotland (Ninian Park, Cardiff) for Manchester City; 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Tranmere Rovers; 18 Nov 1931 v England (Anfield, Liverpool) for Tranmere Rovers; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Tranmere Rovers; 17 Oct 1936 v England (Ninian Park, Cardiff) for Chester; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Chester; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Chester; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Chester; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Chester; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Chester. Name as printed: Bert Gray. Clubs named: Oldham Athletic, Manchester City, Tranmere Rovers, Chester. Nationality: Wales (capped)."
+  },
+  {
+    "id": "bert-turner-1909",
+    "firstName": "Bert",
+    "lastName": "Turner",
+    "born": "1909-06-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q4895348"
+    ],
+    "notes": "R-131: birth 1909-06-19 from Wikidata (https://www.wikidata.org/wiki/Q4895348, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Brithdir. R-131: Wales XI in 8 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Oct 1936 v England (Ninian Park, Cardiff) for Charlton Athletic; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Charlton Athletic; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Charlton Athletic; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Charlton Athletic; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Charlton Athletic; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Charlton Athletic; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Charlton Athletic; 20 May 1939 v France (Stade Olympique, Paris) for Charlton Athletic. Name as printed: Bert Turner. Clubs named: Charlton Athletic. Nationality: Wales (capped)."
+  },
+  {
+    "id": "bert-williams-1905",
+    "firstName": "Bert",
+    "lastName": "Williams",
+    "born": "1905-05-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.wikidata.org/wiki/Q20639681"
+    ],
+    "notes": "R-131: birth 1905-05-01 from Wikidata (https://www.wikidata.org/wiki/Q20639681, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Newtown. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Bristol City. Name as printed: Bertie Williams. Clubs named: Bristol City. Nationality: Wales (capped).",
+    "knownAs": "Bertie Williams"
+  },
+  {
+    "id": "bill-corkhill-1910",
+    "firstName": "Bill",
+    "lastName": "Corkhill",
+    "born": "1910-04-23",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q19519968"
+    ],
+    "notes": "R-131: birth 1910-04-23 from Wikidata (https://www.wikidata.org/wiki/Q19519968, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Belfast. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bill-fielding-1915",
+    "firstName": "Bill",
+    "lastName": "Fielding",
+    "born": "1915-06-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4908976"
+    ],
+    "notes": "R-131: birth 1915-06-17 from Wikidata (https://www.wikidata.org/wiki/Q4908976, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Congleton. Named in the Cardiff City squad table(s) of 1936-37, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bill-main-1915",
+    "firstName": "Bill",
+    "lastName": "Main",
+    "born": "1915-11-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q60685950"
+    ],
+    "notes": "R-131: birth 1915-11-30 from Wikidata (https://www.wikidata.org/wiki/Q60685950, exact name, member of the Wales national team or Cardiff City in his club list), birthplace St Monans. Named in the Cardiff City squad table(s) of 1936-37, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bill-marshalsey-1910",
+    "firstName": "Bill",
+    "lastName": "Marshalsey",
+    "born": "1910-04-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q58456645"
+    ],
+    "notes": "R-131: birth 1910-04-18 from Wikidata (https://www.wikidata.org/wiki/Q58456645, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Fife. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "bill-richards-1865",
+    "firstName": "Bill",
+    "lastName": "Richards",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Fulham. Name as printed: Bill Richards. Clubs named: Fulham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "bill-roberts-1865",
+    "firstName": "Bill",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bill-whatley-1912",
+    "firstName": "Bill",
+    "lastName": "Whatley",
+    "born": "1912-10-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.wikidata.org/wiki/Q4911339"
+    ],
+    "notes": "R-131: birth 1912-10-12 from Wikidata (https://www.wikidata.org/wiki/Q4911339, exact name, member of the Wales national team or Cardiff City in his club list). R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Oct 1938 v England (Ninian Park, Cardiff) for Tottenham Hotspur; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Tottenham Hotspur. Name as printed: Bill Whatley. Clubs named: Tottenham Hotspur. Nationality: Wales (capped)."
+  },
+  {
+    "id": "billy-baker-1920",
+    "firstName": "Billy",
+    "lastName": "Baker",
+    "born": "1920-10-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4912140"
+    ],
+    "notes": "R-131: birth 1920-10-03 from Wikidata (https://www.wikidata.org/wiki/Q4912140, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Penrhiwceiber. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "billy-bassett-1912",
+    "firstName": "Billy",
+    "lastName": "Bassett",
+    "born": "1912-06-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4912156"
+    ],
+    "notes": "R-131: birth 1912-06-08 from Wikidata (https://www.wikidata.org/wiki/Q4912156, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Brithdir. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "billy-hughes-1918",
+    "firstName": "Billy",
+    "lastName": "Hughes",
+    "born": "1918-03-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q4912742"
+    ],
+    "notes": "R-131: birth 1918-03-06 from Wikidata (https://www.wikidata.org/wiki/Q4912742, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Llanelli. R-131: Wales XI in 7 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Birmingham City; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Birmingham City; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Birmingham City; 22 Oct 1938 v England (Ninian Park, Cardiff) for Birmingham City; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Birmingham City; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Birmingham City; 20 May 1939 v France (Stade Olympique, Paris) for Birmingham City. Name as printed: Billy M Hughes. Clubs named: Birmingham City. Nationality: Wales (capped).",
+    "knownAs": "Billy M Hughes"
+  },
+  {
+    "id": "billy-rogers-1905",
+    "firstName": "Billy",
+    "lastName": "Rogers",
+    "born": "1905",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143",
+      "https://www.wikidata.org/wiki/Q24007432"
+    ],
+    "notes": "R-131: birth 1905 from Wikidata (https://www.wikidata.org/wiki/Q24007432, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Wrexham; 22 Nov 1930 v England (The Racecourse, Wrexham) for Wrexham. Name as printed: Billy Rogers. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "billy-thomas-1903",
+    "firstName": "Billy",
+    "lastName": "Thomas",
+    "born": "1903-08-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143",
+      "https://www.wikidata.org/wiki/Q10391964"
+    ],
+    "notes": "R-131: birth 1903-08-20 from Wikidata (https://www.wikidata.org/wiki/Q10391964, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Newport County; 22 Nov 1930 v England (The Racecourse, Wrexham) for Newport County. Name as printed: Billy Thomas. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "billy-turnbull-1865",
+    "firstName": "Billy",
+    "lastName": "Turnbull",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1922-23 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bob-adams-1917",
+    "firstName": "Bob",
+    "lastName": "Adams",
+    "born": "1917-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4931626"
+    ],
+    "notes": "R-131: birth 1917-02-28 from Wikidata (https://www.wikidata.org/wiki/Q4931626, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Coleford. Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bob-calder-1865",
+    "firstName": "Bob",
+    "lastName": "Calder",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "bob-jones-1865-2",
+    "firstName": "Bob",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "bob-pollard-1865",
+    "firstName": "Bob",
+    "lastName": "Pollard",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "cecil-mccaughey-1865",
+    "firstName": "Cecil",
+    "lastName": "McCaughey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "cecil-smith-1904",
+    "firstName": "Cecil",
+    "lastName": "Smith",
+    "born": "1904-10-30",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5056310"
+    ],
+    "notes": "R-131: birth 1904-10-30 from Wikidata (https://www.wikidata.org/wiki/Q5056310, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Marchwiel. Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "charles-hill-1865",
+    "firstName": "Charles",
+    "lastName": "Hill",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "charlie-phillips-1910",
+    "firstName": "Charlie",
+    "lastName": "Phillips",
+    "born": "1910-06-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.wikidata.org/wiki/Q5085395"
+    ],
+    "notes": "R-131: birth 1910-06-23 from Wikidata (https://www.wikidata.org/wiki/Q5085395, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Victoria. R-131: Wales XI in 13 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Wolverhampton Wanderers; 18 Nov 1931 v England (Anfield, Liverpool) for Wolverhampton Wanderers; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Wolverhampton Wanderers; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Wolverhampton Wanderers; 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Wolverhampton Wanderers; 15 Nov 1933 v England (St James' Park, Newcastle) for Wolverhampton Wanderers; 29 Sep 1934 v England (Ninian Park, Cardiff) for Wolverhampton Wanderers; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Wolverhampton Wanderers; 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Wolverhampton Wanderers; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Wolverhampton Wanderers; 5 Feb 1936 v England (Molineux, Wolverhampton) for Wolverhampton Wanderers; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Wolverhampton Wanderers; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Wolverhampton Wanderers. Name as printed: Charlie Phillips. Clubs named: Wolverhampton Wanderers. Nationality: Wales (capped)."
+  },
+  {
+    "id": "cliff-godfrey-1909",
+    "firstName": "Cliff",
+    "lastName": "Godfrey",
+    "born": "1909-02-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5132605"
+    ],
+    "notes": "R-131: birth 1909-02-17 from Wikidata (https://www.wikidata.org/wiki/Q5132605, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Baildon. Named in the Cardiff City squad table(s) of 1936-37, 1937-38 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "dai-astley-1909",
+    "firstName": "Dai",
+    "lastName": "Astley",
+    "born": "1909-10-11",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q2280729"
+    ],
+    "notes": "R-131: birth 1909-10-11 from Wikidata (https://www.wikidata.org/wiki/Q2280729, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Dowlais. R-131: Wales XI in 13 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Charlton Athletic; 18 Nov 1931 v England (Anfield, Liverpool) for Aston Villa; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Aston Villa; 16 Nov 1932 v England (The Racecourse, Wrexham) for Aston Villa; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Aston Villa; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Aston Villa; 15 Nov 1933 v England (St James' Park, Newcastle) for Aston Villa; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Aston Villa; 5 Feb 1936 v England (Molineux, Wolverhampton) for Aston Villa; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Aston Villa; 22 Oct 1938 v England (Ninian Park, Cardiff) for Derby County; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Derby County; 20 May 1939 v France (Stade Olympique, Paris) for Blackpool. Name as printed: Dai Astley. Clubs named: Charlton Athletic, Aston Villa, Derby County, Blackpool. Nationality: Wales (capped)."
+  },
+  {
+    "id": "dai-lewis-1865",
+    "firstName": "Dai",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Swansea Town; 16 Nov 1932 v England (The Racecourse, Wrexham) for Swansea Town. Name as printed: Dai Lewis. Clubs named: Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "dai-nicholas-1897",
+    "firstName": "Dai",
+    "lastName": "Nicholas",
+    "born": "1897-08-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=119",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=131",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=132",
+      "https://www.wikidata.org/wiki/Q5209023"
+    ],
+    "notes": "R-131: birth 1897-08-12 from Wikidata (https://www.wikidata.org/wiki/Q5209023, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Aberdare. R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Mar 1923 v Scotland (Love Street, Paisley) for Stoke; 12 Feb 1927 v England (The Racecourse, Wrexham) for Swansea Town; 9 Apr 1927 v Ireland (Ninian Park, Cardiff) for Swansea Town. Name as printed: Dai Nicholas. Clubs named: Stoke, Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "dai-osmond-jones-1865",
+    "firstName": "Dai Osmond",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 7 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Leicester City; 15 Nov 1933 v England (St James' Park, Newcastle) for Leicester City; 29 Sep 1934 v England (Ninian Park, Cardiff) for Leicester City; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Leicester City; 5 Feb 1936 v England (Molineux, Wolverhampton) for Leicester City; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Leicester City; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Leicester City. Name as printed: Dai Osmond Jones. Clubs named: Leicester City. Nationality: Wales (capped)."
+  },
+  {
+    "id": "dai-richards-1906",
+    "firstName": "Dai",
+    "lastName": "Richards",
+    "born": "1906-10-31",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.wikidata.org/wiki/Q5209032"
+    ],
+    "notes": "R-131: birth 1906-10-31 from Wikidata (https://www.wikidata.org/wiki/Q5209032, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Abercanaid. R-131: Wales XI in 21 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Wolverhampton Wanderers; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Wolverhampton Wanderers; 16 Nov 1932 v England (The Racecourse, Wrexham) for Wolverhampton Wanderers; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Wolverhampton Wanderers; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Wolverhampton Wanderers; 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Wolverhampton Wanderers; 15 Nov 1933 v England (St James' Park, Newcastle) for Wolverhampton Wanderers; 29 Sep 1934 v England (Ninian Park, Cardiff) for Wolverhampton Wanderers; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Wolverhampton Wanderers; 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Wolverhampton Wanderers; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Wolverhampton Wanderers; 5 Feb 1936 v England (Molineux, Wolverhampton) for Brentford; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Brentford; 17 Oct 1936 v England (Ninian Park, Cardiff) for Brentford; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Brentford; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Brentford; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Birmingham City; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Birmingham City; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Birmingham City; 22 Oct 1938 v England (Ninian Park, Cardiff) for Birmingham City; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Birmingham City. Name as printed: Dai Richards. Clubs named: Wolverhampton Wanderers, Brentford, Birmingham City. Nationality: Wales (capped)."
+  },
+  {
+    "id": "daniel-williams-1865",
+    "firstName": "Daniel",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "davie-ovenstone-1865",
+    "firstName": "Davie",
+    "lastName": "Ovenstone",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "dick-finnigan-1904",
+    "firstName": "Dick",
+    "lastName": "Finnigan",
+    "born": "1904-05-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.wikidata.org/wiki/Q23991143"
+    ],
+    "notes": "R-131: birth 1904-05-16 from Wikidata (https://www.wikidata.org/wiki/Q23991143, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Wrexham. Name as printed: Dick Finnigan. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "don-dearson-1914",
+    "firstName": "Don",
+    "lastName": "Dearson",
+    "born": "1914-05-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q5292506"
+    ],
+    "notes": "R-131: birth 1914-05-13 from Wikidata (https://www.wikidata.org/wiki/Q5292506, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ynysybwl. R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Birmingham City; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Birmingham City; 20 May 1939 v France (Stade Olympique, Paris) for Birmingham City. Name as printed: Don Dearson. Clubs named: Birmingham City. Nationality: Wales (capped)."
+  },
+  {
+    "id": "doug-redwood-1865",
+    "firstName": "Doug",
+    "lastName": "Redwood",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "ebor-reed-1865",
+    "firstName": "Ebor",
+    "lastName": "Reed",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1925-26 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "eddie-jenkins-1909",
+    "firstName": "Eddie",
+    "lastName": "Jenkins",
+    "born": "1909-07-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q55610492"
+    ],
+    "notes": "R-131: birth 1909-07-16 from Wikidata (https://www.wikidata.org/wiki/Q55610492, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardiff. Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "eddie-lawrence-1907",
+    "firstName": "Eddie",
+    "lastName": "Lawrence",
+    "born": "1907-08-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.wikidata.org/wiki/Q24007358"
+    ],
+    "notes": "R-131: birth 1907-08-24 from Wikidata (https://www.wikidata.org/wiki/Q24007358, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Clapton Orient; 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Notts County. Name as printed: Eddie Lawrence. Clubs named: Clapton Orient, Notts County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "eddie-perry-1909",
+    "firstName": "Eddie",
+    "lastName": "Perry",
+    "born": "1909-01-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.wikidata.org/wiki/Q5336404"
+    ],
+    "notes": "R-131: birth 1909-01-19 from Wikidata (https://www.wikidata.org/wiki/Q5336404, exact name, member of the Wales national team or Cardiff City in his club list). R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Doncaster Rovers; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Doncaster Rovers; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Doncaster Rovers. Name as printed: Eddie Perry. Clubs named: Doncaster Rovers. Nationality: Wales (capped)."
+  },
+  {
+    "id": "edgar-thomas-1895",
+    "firstName": "Edgar",
+    "lastName": "Thomas",
+    "born": "1895",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=125",
+      "https://www.wikidata.org/wiki/Q89130445"
+    ],
+    "notes": "R-131: birth 1895 from Wikidata (https://www.wikidata.org/wiki/Q89130445, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 28 Feb 1925 v England (Vetch Field, Swansea) for Cardiff Corinthians. Name as printed: Edgar Thomas. Clubs named: Cardiff Corinthians. Nationality: Wales (capped)."
+  },
+  {
+    "id": "eli-postin-1908",
+    "firstName": "Eli",
+    "lastName": "Postin",
+    "born": "1908-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5360301"
+    ],
+    "notes": "R-131: birth 1908-06-03 from Wikidata (https://www.wikidata.org/wiki/Q5360301, exact name, member of the Wales national team or Cardiff City in his club list). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "emrys-ellis-1865",
+    "firstName": "Emrys",
+    "lastName": "Ellis",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Oswestry Town; 22 Nov 1930 v England (The Racecourse, Wrexham) for Oswestry Town; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Oswestry Town. Name as printed: Emrys Ellis. Clubs named: Oswestry Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "enoch-mort-1912",
+    "firstName": "Enoch",
+    "lastName": "Mort",
+    "born": "1912-03-05",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q51221808"
+    ],
+    "notes": "R-131: birth 1912-03-05 from Wikidata (https://www.wikidata.org/wiki/Q51221808, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ogmore Vale. Named in the Cardiff City squad table(s) of 1933-34, 1937-38 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "eric-morris-1865",
+    "firstName": "Eric",
+    "lastName": "Morris",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "ernest-lewis-1865",
+    "firstName": "Ernest",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "ernest-morley-1865",
+    "firstName": "Ernest",
+    "lastName": "Morley",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=125",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=136",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 28 Feb 1925 v England (Vetch Field, Swansea) for Swansea Town; 27 Oct 1928 v Scotland (Ibrox Park, Glasgow) for Swansea Town; 17 Nov 1928 v England (Vetch Field, Swansea) for Swansea Town; 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Swansea Town. Name as printed: Ernest Morley. Clubs named: Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "ernie-anderson-1896",
+    "firstName": "Ernie",
+    "lastName": "Anderson",
+    "born": "1896",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q55367977"
+    ],
+    "notes": "R-131: birth 1896 from Wikidata (https://www.wikidata.org/wiki/Q55367977, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Scotland. Named in the Cardiff City squad table(s) of 1921-22 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "ernie-carless-1912",
+    "firstName": "Ernie",
+    "lastName": "Carless",
+    "born": "1912-09-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q16011855"
+    ],
+    "notes": "R-131: birth 1912-09-09 from Wikidata (https://www.wikidata.org/wiki/Q16011855, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cadoxton. Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "eugene-o-callaghan-1865",
+    "firstName": "Eugene",
+    "lastName": "O'Callaghan",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=139",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 11 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Tottenham Hotspur; 26 Oct 1929 v Scotland (Ninian Park, Cardiff) for Tottenham Hotspur; 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Tottenham Hotspur; 18 Nov 1931 v England (Anfield, Liverpool) for Tottenham Hotspur; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Tottenham Hotspur; 16 Nov 1932 v England (The Racecourse, Wrexham) for Tottenham Hotspur; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Tottenham Hotspur; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Tottenham Hotspur; 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Tottenham Hotspur; 15 Nov 1933 v England (St James' Park, Newcastle) for Tottenham Hotspur; 29 Sep 1934 v England (Ninian Park, Cardiff) for Tottenham Hotspur. Name as printed: Eugene O'Callaghan. Clubs named: Tottenham Hotspur. Nationality: Wales (capped)."
+  },
+  {
+    "id": "fergie-aitken-1896",
+    "firstName": "Fergie",
+    "lastName": "Aitken",
+    "born": "1896-06-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5444142"
+    ],
+    "notes": "R-131: birth 1896-06-05 from Wikidata (https://www.wikidata.org/wiki/Q5444142, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Glasgow. Named in the Cardiff City squad table(s) of 1922-23 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "frank-harris-1865",
+    "firstName": "Frank",
+    "lastName": "Harris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "fred-dewy-1865",
+    "firstName": "Fred",
+    "lastName": "Dewy",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Cardiff Corinthians; 22 Nov 1930 v England (The Racecourse, Wrexham) for Cardiff Corinthians. Name as printed: Fred Dewy. Clubs named: Cardiff Corinthians. Nationality: Wales (capped)."
+  },
+  {
+    "id": "fred-mason-1901",
+    "firstName": "Fred",
+    "lastName": "Mason",
+    "born": "1901",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5495876"
+    ],
+    "notes": "R-131: birth 1901 from Wikidata (https://www.wikidata.org/wiki/Q5495876, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January). Named in the Cardiff City squad table(s) of 1922-23 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "freddie-hill-1914",
+    "firstName": "Freddie",
+    "lastName": "Hill",
+    "born": "1914-06-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q40766069"
+    ],
+    "notes": "R-131: birth 1914-06-20 from Wikidata (https://www.wikidata.org/wiki/Q40766069, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardiff. Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "george-ballsom-1912",
+    "firstName": "George",
+    "lastName": "Ballsom",
+    "born": "1912-10-30",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5536664"
+    ],
+    "notes": "R-131: birth 1912-10-30 from Wikidata (https://www.wikidata.org/wiki/Q5536664, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Trealaw. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "george-godding-1896",
+    "firstName": "George",
+    "lastName": "Godding",
+    "born": "1896-05-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=119",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=120",
+      "https://www.wikidata.org/wiki/Q23991147"
+    ],
+    "notes": "R-131: birth 1896-05-03 from Wikidata (https://www.wikidata.org/wiki/Q23991147, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Mar 1923 v Scotland (Love Street, Paisley) for Wrexham; 14 Apr 1923 v Ireland (The Racecourse, Wrexham) for Wrexham. Name as printed: George A Godding. Clubs named: Wrexham. Nationality: Wales (capped).",
+    "knownAs": "George A Godding"
+  },
+  {
+    "id": "george-green-1912",
+    "firstName": "George",
+    "lastName": "Green",
+    "born": "1912-11-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q24007303"
+    ],
+    "notes": "R-131: birth 1912-11-12 from Wikidata (https://www.wikidata.org/wiki/Q24007303, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Barry Docks. R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Charlton Athletic; 22 Oct 1938 v England (Ninian Park, Cardiff) for Charlton Athletic; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Charlton Athletic; 20 May 1939 v France (Stade Olympique, Paris) for Charlton Athletic. Name as printed: George Green, George H Green. Clubs named: Charlton Athletic. Nationality: Wales (capped).",
+    "knownAs": "George H Green"
+  },
+  {
+    "id": "george-nicholson-1905",
+    "firstName": "George",
+    "lastName": "Nicholson",
+    "born": "1905-05-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5542888"
+    ],
+    "notes": "R-131: birth 1905-05-12 from Wikidata (https://www.wikidata.org/wiki/Q5542888, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Pelaw. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "george-poland-1913",
+    "firstName": "George",
+    "lastName": "Poland",
+    "born": "1913-09-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q24565981"
+    ],
+    "notes": "R-131: birth 1913-09-21 from Wikidata (https://www.wikidata.org/wiki/Q24565981, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Wrexham; 20 May 1939 v France (Stade Olympique, Paris) for Wrexham. Name as printed: George Poland. Clubs named: Wrexham. Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: Wales (capped)."
+  },
+  {
+    "id": "george-reid-1896",
+    "firstName": "George",
+    "lastName": "Reid",
+    "born": "1896-01-16",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5543785"
+    ],
+    "notes": "R-131: birth 1896-01-16 from Wikidata (https://www.wikidata.org/wiki/Q5543785, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Belfast. Named in the Cardiff City squad table(s) of 1922-23 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "george-russell-1865-3",
+    "firstName": "George",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "george-walton-1911",
+    "firstName": "George",
+    "lastName": "Walton",
+    "born": "1911",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q28600235"
+    ],
+    "notes": "R-131: birth 1911 from Wikidata (https://www.wikidata.org/wiki/Q28600235, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Burnley. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "harold-friend-1909",
+    "firstName": "Harold",
+    "lastName": "Friend",
+    "born": "1909",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q59655839"
+    ],
+    "notes": "R-131: birth 1909 from Wikidata (https://www.wikidata.org/wiki/Q59655839, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Cardiff. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "harold-smith-1865",
+    "firstName": "Harold",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "harry-egan-1912",
+    "firstName": "Harry",
+    "lastName": "Egan",
+    "born": "1912-02-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q57584883"
+    ],
+    "notes": "R-131: birth 1912-02-23 from Wikidata (https://www.wikidata.org/wiki/Q57584883, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Tibshelf. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "harry-hanford-1907",
+    "firstName": "Harry",
+    "lastName": "Hanford",
+    "born": "1907-10-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q10546480"
+    ],
+    "notes": "R-131: birth 1907-10-09 from Wikidata (https://www.wikidata.org/wiki/Q10546480, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Blaengwynfi. R-131: Wales XI in 7 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Swansea Town; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Swansea Town; 5 Feb 1936 v England (Molineux, Wolverhampton) for Sheffield Wednesday; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Sheffield Wednesday; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Sheffield Wednesday; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Sheffield Wednesday; 20 May 1939 v France (Stade Olympique, Paris) for Sheffield Wednesday. Name as printed: Harry Hanford. Clubs named: Swansea Town, Sheffield Wednesday. Nationality: Wales (capped)."
+  },
+  {
+    "id": "harry-mccracken-1865",
+    "firstName": "Harry",
+    "lastName": "McCracken",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1925-26 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-perks-1865",
+    "firstName": "Harry",
+    "lastName": "Perks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "harry-roper-1910",
+    "firstName": "Harry",
+    "lastName": "Roper",
+    "born": "1910-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q57239209"
+    ],
+    "notes": "R-131: birth 1910-04-13 from Wikidata (https://www.wikidata.org/wiki/Q57239209, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Romiley. Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "harry-thomas-1901",
+    "firstName": "Harry",
+    "lastName": "Thomas",
+    "born": "1901-02-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=131",
+      "https://www.wikidata.org/wiki/Q1586858"
+    ],
+    "notes": "R-131: birth 1901-02-28 from Wikidata (https://www.wikidata.org/wiki/Q1586858, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Swansea. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 12 Feb 1927 v England (The Racecourse, Wrexham) for Manchester United. Name as printed: Harry Thomas. Clubs named: Manchester United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "hugh-foulkes-1909",
+    "firstName": "Hugh",
+    "lastName": "Foulkes",
+    "born": "1909-04-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.wikidata.org/wiki/Q16839740"
+    ],
+    "notes": "R-131: birth 1909-04-13 from Wikidata (https://www.wikidata.org/wiki/Q16839740, exact name, member of the Wales national team or Cardiff City in his club list). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 5 Dec 1931 v Ireland (Windsor Park, Belfast) for West Bromwich Albion. Name as printed: Hugh Foulkes. Clubs named: West Bromwich Albion. Nationality: Wales (capped)."
+  },
+  {
+    "id": "hywel-davies-1902",
+    "firstName": "Hywel",
+    "lastName": "Davies",
+    "born": "1902-11-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=135",
+      "https://www.wikidata.org/wiki/Q24007287"
+    ],
+    "notes": "R-131: birth 1902-11-20 from Wikidata (https://www.wikidata.org/wiki/Q24007287, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Wrexham. Name as printed: Hywel Davies. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "idris-hopkins-1910",
+    "firstName": "Idris",
+    "lastName": "Hopkins",
+    "born": "1910-10-11",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.wikidata.org/wiki/Q5989612"
+    ],
+    "notes": "R-131: birth 1910-10-11 from Wikidata (https://www.wikidata.org/wiki/Q5989612, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Merthyr Tydfil. R-131: Wales XI in 12 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Brentford; 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Brentford; 5 Feb 1936 v England (Molineux, Wolverhampton) for Brentford; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Brentford; 17 Oct 1936 v England (Ninian Park, Cardiff) for Brentford; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Brentford; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Brentford; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Brentford; 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Brentford; 22 Oct 1938 v England (Ninian Park, Cardiff) for Brentford; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Brentford; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Brentford. Name as printed: Idris Hopkins. Clubs named: Brentford. Nationality: Wales (capped)."
+  },
+  {
+    "id": "idwal-davies-1899",
+    "firstName": "Idwal",
+    "lastName": "Davies",
+    "born": "1899-08-17",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=119",
+      "https://www.wikidata.org/wiki/Q10527809"
+    ],
+    "notes": "R-131: birth 1899-08-17 from Wikidata (https://www.wikidata.org/wiki/Q10527809, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ewloe. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Mar 1923 v Scotland (Love Street, Paisley) for Bolton Wanderers. Name as printed: Idwal Davies. Clubs named: Bolton Wanderers. Nationality: Wales (capped)."
+  },
+  {
+    "id": "iorweth-hughes-1865",
+    "firstName": "Iorweth",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Blackburn Rovers. Name as printed: Iorweth Hughes. Clubs named: Blackburn Rovers. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jack-court-1919",
+    "firstName": "Jack",
+    "lastName": "Court",
+    "born": "1919-06-13",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6111849"
+    ],
+    "notes": "R-131: birth 1919-06-13 from Wikidata (https://www.wikidata.org/wiki/Q6111849, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Tir-Phil. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jack-durkan-1915",
+    "firstName": "Jack",
+    "lastName": "Durkan",
+    "born": "1915-07-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q58174192"
+    ],
+    "notes": "R-131: birth 1915-07-14 from Wikidata (https://www.wikidata.org/wiki/Q58174192, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Bannockburn. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "jack-eslor-1865",
+    "firstName": "Jack",
+    "lastName": "Eslor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jack-fowler-1899",
+    "firstName": "Jack",
+    "lastName": "Fowler",
+    "born": "1899-12-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=125",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=128",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=129",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=130",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=133",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.wikidata.org/wiki/Q6112570"
+    ],
+    "notes": "R-131: birth 1899-12-03 from Wikidata (https://www.wikidata.org/wiki/Q6112570, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardiff. R-131: Wales XI in 6 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 28 Feb 1925 v England (Vetch Field, Swansea) for Swansea Town; 13 Feb 1926 v Ireland (Windsor Park, Belfast) for Swansea Town; 1 Mar 1926 v England (Selhurst Park, London) for Swansea Town; 30 Oct 1926 v Scotland (Ibrox Park, Glasgow) for Swansea Town; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Swansea Town; 17 Nov 1928 v England (Vetch Field, Swansea) for Swansea Town. Name as printed: Jack Fowler. Clubs named: Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jack-jenkins-1892",
+    "firstName": "Jack",
+    "lastName": "Jenkins",
+    "born": "1892-03-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=121",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=122",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=123",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=124",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=126",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=127",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=129",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=130",
+      "https://www.wikidata.org/wiki/Q25206973"
+    ],
+    "notes": "R-131: birth 1892-03-20 from Wikidata (https://www.wikidata.org/wiki/Q25206973, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 8 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 16 Feb 1924 v Scotland (Ninian Park, Cardiff) for Brighton & Hove Albion; 3 Mar 1924 v England (Ewood Park, Blackburn) for Brighton & Hove Albion; 15 Mar 1924 v Ireland (Windsor Park, Belfast) for Brighton & Hove Albion; 14 Feb 1925 v Scotland (Tynecastle, Edinburgh) for Brighton & Hove Albion; 18 Apr 1925 v Ireland (The Racecourse, Wrexham) for Brighton & Hove Albion; 31 Oct 1925 v Scotland (Ninian Park, Cardiff) for Brighton & Hove Albion; 1 Mar 1926 v England (Selhurst Park, London) for Brighton & Hove Albion; 30 Oct 1926 v Scotland (Ibrox Park, Glasgow) for Brighton & Hove Albion. Name as printed: Jack Jenkins. Clubs named: Brighton & Hove Albion. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jack-mellor-1906",
+    "firstName": "Jack",
+    "lastName": "Mellor",
+    "born": "1906-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6114077"
+    ],
+    "notes": "R-131: birth 1906-07-01 from Wikidata (https://www.wikidata.org/wiki/Q6114077, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Oldham. Named in the Cardiff City squad table(s) of 1936-37, 1937-38 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jack-newnes-1895",
+    "firstName": "Jack",
+    "lastName": "Newnes",
+    "born": "1895-06-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=128",
+      "https://www.wikidata.org/wiki/Q6114314"
+    ],
+    "notes": "R-131: birth 1895-06-06 from Wikidata (https://www.wikidata.org/wiki/Q6114314, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Trefnant. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 13 Feb 1926 v Ireland (Windsor Park, Belfast) for Nelson. Name as printed: Jack Newnes. Clubs named: Nelson. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jack-nicholls-1898",
+    "firstName": "Jack",
+    "lastName": "Nicholls",
+    "born": "1898-02-14",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=122",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=123",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=124",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=125",
+      "https://www.wikidata.org/wiki/Q6114325"
+    ],
+    "notes": "R-131: birth 1898-02-14 from Wikidata (https://www.wikidata.org/wiki/Q6114325, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardiff. R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 3 Mar 1924 v England (Ewood Park, Blackburn) for Newport County; 15 Mar 1924 v Ireland (Windsor Park, Belfast) for Newport County; 14 Feb 1925 v Scotland (Tynecastle, Edinburgh) for Newport County; 28 Feb 1925 v England (Vetch Field, Swansea) for Newport County. Name as printed: Jack Nicholls. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jack-prescott-1865",
+    "firstName": "Jack",
+    "lastName": "Prescott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jack-warner-1911",
+    "firstName": "Jack",
+    "lastName": "Warner",
+    "born": "1911-09-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q6115670"
+    ],
+    "notes": "R-131: birth 1911-09-21 from Wikidata (https://www.wikidata.org/wiki/Q6115670, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Oct 1936 v England (Ninian Park, Cardiff) for Swansea Town; 20 May 1939 v France (Stade Olympique, Paris) for Manchester United. Name as printed: Jack Warner. Clubs named: Swansea Town, Manchester United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jackie-williams-1911",
+    "firstName": "Jackie",
+    "lastName": "Williams",
+    "born": "1911-03-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q16008819"
+    ],
+    "notes": "R-131: birth 1911-03-29 from Wikidata (https://www.wikidata.org/wiki/Q16008819, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Aberdare. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 20 May 1939 v France (Stade Olympique, Paris) for Wrexham. Name as printed: Jackie Williams. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "james-evans-1865",
+    "firstName": "James H",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=115",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=116",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=117",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=119"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Feb 1922 v Scotland (The Racecourse, Wrexham) for Southend United; 13 Mar 1922 v England (Anfield, Liverpool) for Southend United; 1 Apr 1922 v Ireland (Windsor Park, Belfast) for Southend United; 17 Mar 1923 v Scotland (Love Street, Paisley) for Southend United. Name as printed: James H Evans. Clubs named: Southend United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "james-jones-1865",
+    "firstName": "James",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=126"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 18 Apr 1925 v Ireland (The Racecourse, Wrexham) for Wrexham. Name as printed: James Jones. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "james-mckenzie-1865",
+    "firstName": "James",
+    "lastName": "McKenzie",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "james-melville-1865",
+    "firstName": "James",
+    "lastName": "Melville",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1921-22 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "james-smith-1865-6",
+    "firstName": "James A",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1936-37 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jesse-williams-1865",
+    "firstName": "Jesse",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=126"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 18 Apr 1925 v Ireland (The Racecourse, Wrexham) for Middlesbrough. Name as printed: Jesse Williams. Clubs named: Middlesbrough. Nationality: Wales (capped)."
+  },
+  {
+    "id": "jim-henderson-1865",
+    "firstName": "Jim",
+    "lastName": "Henderson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jim-kelso-1910",
+    "firstName": "Jim",
+    "lastName": "Kelso",
+    "born": "1910-12-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6196078"
+    ],
+    "notes": "R-131: birth 1910-12-08 from Wikidata (https://www.wikidata.org/wiki/Q6196078, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardross. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jim-tennant-1865",
+    "firstName": "Jim",
+    "lastName": "Tennant",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "jimmy-collins-1911",
+    "firstName": "Jimmy",
+    "lastName": "Collins",
+    "born": "1911-01-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6131580"
+    ],
+    "notes": "R-131: birth 1911-01-30 from Wikidata (https://www.wikidata.org/wiki/Q6131580, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Bermondsey. Named in the Cardiff City squad table(s) of 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "joe-cassidy-1894",
+    "firstName": "Joe",
+    "lastName": "Cassidy",
+    "born": "1894-02-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6209035"
+    ],
+    "notes": "R-131: birth 1894-02-14 from Wikidata (https://www.wikidata.org/wiki/Q6209035, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Govan. Named in the Cardiff City squad table(s) of 1925-26 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "joe-hills-1897",
+    "firstName": "Joe",
+    "lastName": "Hills",
+    "born": "1897-10-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6210340"
+    ],
+    "notes": "R-131: birth 1897-10-14 from Wikidata (https://www.wikidata.org/wiki/Q6210340, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Plumstead. Named in the Cardiff City squad table(s) of 1925-26 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "joe-west-1865",
+    "firstName": "Joe",
+    "lastName": "West",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "john-duthie-1865",
+    "firstName": "John",
+    "lastName": "Duthie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "john-edward-parris-1865",
+    "firstName": "John Edward",
+    "lastName": "Parris",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Bradford Park Avenue. Name as printed: John Edward Parris. Clubs named: Bradford Park Avenue. Nationality: Wales (capped)."
+  },
+  {
+    "id": "john-pugsley-1900",
+    "firstName": "John",
+    "lastName": "Pugsley",
+    "born": "1900-04-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.wikidata.org/wiki/Q10519662"
+    ],
+    "notes": "R-131: birth 1900-04-01 from Wikidata (https://www.wikidata.org/wiki/Q10519662, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Grangetown. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Charlton Athletic. Name as printed: Jack Pugsley. Clubs named: Charlton Athletic. Nationality: Wales (capped).",
+    "knownAs": "Jack Pugsley"
+  },
+  {
+    "id": "john-pullen-1901",
+    "firstName": "John",
+    "lastName": "Pullen",
+    "born": "1901-11-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=129",
+      "https://www.wikidata.org/wiki/Q6253539"
+    ],
+    "notes": "R-131: birth 1901-11-01 from Wikidata (https://www.wikidata.org/wiki/Q6253539, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Mar 1926 v England (Selhurst Park, London) for Plymouth Argyle. Name as printed: Jack Pullen. Clubs named: Plymouth Argyle. Nationality: Wales (capped).",
+    "knownAs": "Jack Pullen"
+  },
+  {
+    "id": "johnny-neal-1865",
+    "firstName": "Johnny",
+    "lastName": "Neal",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Colwyn Bay; 22 Nov 1930 v England (The Racecourse, Wrexham) for Colwyn Bay. Name as printed: Johnny Neal. Clubs named: Colwyn Bay. Nationality: Wales (capped)."
+  },
+  {
+    "id": "ken-macdonald-1898",
+    "firstName": "Ken",
+    "lastName": "MacDonald",
+    "born": "1898-04-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6388051"
+    ],
+    "notes": "R-131: birth 1898-04-24 from Wikidata (https://www.wikidata.org/wiki/Q6388051, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. Named in the Cardiff City squad table(s) of 1921-22, 1922-23 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "len-richards-1865-2",
+    "firstName": "Len",
+    "lastName": "Richards",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "les-boulter-1913",
+    "firstName": "Les",
+    "lastName": "Boulter",
+    "born": "1913-08-31",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.wikidata.org/wiki/Q18640326"
+    ],
+    "notes": "R-131: birth 1913-08-31 from Wikidata (https://www.wikidata.org/wiki/Q18640326, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ebbw Vale. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Brentford. Name as printed: Les Boulter. Clubs named: Brentford. Nationality: Wales (capped)."
+  },
+  {
+    "id": "les-talbot-1910",
+    "firstName": "Les",
+    "lastName": "Talbot",
+    "born": "1910-08-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q628299"
+    ],
+    "notes": "R-131: birth 1910-08-03 from Wikidata (https://www.wikidata.org/wiki/Q628299, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Hednesford. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "les-williams-1865",
+    "firstName": "Les",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Nov 1930 v England (The Racecourse, Wrexham) for Wrexham. Name as printed: Les Williams. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "leslie-adlam-1865",
+    "firstName": "Leslie",
+    "lastName": "Adlam",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "louis-ford-1914",
+    "firstName": "Louis",
+    "lastName": "Ford",
+    "born": "1914-05-18",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q28870737"
+    ],
+    "notes": "R-131: birth 1914-05-18 from Wikidata (https://www.wikidata.org/wiki/Q28870737, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Cardiff. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "moulsdale-1865",
+    "firstName": "J R B",
+    "lastName": "Moulsdale",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=126"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 18 Apr 1925 v Ireland (The Racecourse, Wrexham) for Corinthians. Name as printed: J R B Moulsdale. Clubs named: Corinthians. Nationality: Wales (capped)."
+  },
+  {
+    "id": "pat-glover-1910",
+    "firstName": "Pat",
+    "lastName": "Glover",
+    "born": "1910-09-09",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.wikidata.org/wiki/Q3897540"
+    ],
+    "notes": "R-131: birth 1910-09-09 from Wikidata (https://www.wikidata.org/wiki/Q3897540, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Swansea. R-131: Wales XI in 7 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Grimsby Town; 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Grimsby Town; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Grimsby Town; 17 Oct 1936 v England (Ninian Park, Cardiff) for Grimsby Town; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Grimsby Town; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Grimsby Town; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Grimsby Town. Name as printed: Pat Glover. Clubs named: Grimsby Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "peter-molloy-1909",
+    "firstName": "Peter",
+    "lastName": "Molloy",
+    "born": "1909-04-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7175919"
+    ],
+    "notes": "R-131: birth 1909-04-20 from Wikidata (https://www.wikidata.org/wiki/Q7175919, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Rossendale. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "peter-ronan-1911",
+    "firstName": "Peter",
+    "lastName": "Ronan",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q57293401"
+    ],
+    "notes": "R-131: birth 1911 from Wikidata (https://www.wikidata.org/wiki/Q57293401, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Dysart. Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "phil-griffiths-1905",
+    "firstName": "Phil",
+    "lastName": "Griffiths",
+    "born": "1905-10-25",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.wikidata.org/wiki/Q7181939"
+    ],
+    "notes": "R-131: birth 1905-10-25 from Wikidata (https://www.wikidata.org/wiki/Q7181939, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Tylorstown. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Everton. Name as printed: Phil Griffiths. Clubs named: Everton. Nationality: Wales (capped)."
+  },
+  {
+    "id": "ray-bennion-1896",
+    "firstName": "Ray",
+    "lastName": "Bennion",
+    "born": "1896-09-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=127",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=130",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=133",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=134",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=135",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=136",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=139",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.wikidata.org/wiki/Q3436446"
+    ],
+    "notes": "R-131: birth 1896-09-01 from Wikidata (https://www.wikidata.org/wiki/Q3436446, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wrexham. R-131: Wales XI in 10 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 31 Oct 1925 v Scotland (Ninian Park, Cardiff) for Manchester United; 30 Oct 1926 v Scotland (Ibrox Park, Glasgow) for Manchester United; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Manchester United; 14 Nov 1927 v England (Turf Moor, Burnley) for Manchester United; 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Manchester United; 27 Oct 1928 v Scotland (Ibrox Park, Glasgow) for Manchester United; 17 Nov 1928 v England (Vetch Field, Swansea) for Manchester United; 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Manchester United; 26 Oct 1929 v Scotland (Ninian Park, Cardiff) for Manchester United; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Manchester United. Name as printed: Ray Bennion. Clubs named: Manchester United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "reg-anderson-1914",
+    "firstName": "Reg",
+    "lastName": "Anderson",
+    "born": "1914",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q60684522"
+    ],
+    "notes": "R-131: birth 1914 from Wikidata (https://www.wikidata.org/wiki/Q60684522, exact name, member of the Wales national team or Cardiff City in his club list), year only (Wikidata gives 1 January), birthplace Peckham. Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "reg-keating-1904",
+    "firstName": "Reg",
+    "lastName": "Keating",
+    "born": "1904-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7307805"
+    ],
+    "notes": "R-131: birth 1904-05-14 from Wikidata (https://www.wikidata.org/wiki/Q7307805, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Halton. Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality from the Wikidata birthplace."
+  },
+  {
+    "id": "reg-pugh-1917",
+    "firstName": "Reg",
+    "lastName": "Pugh",
+    "born": "1917-07-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7307846"
+    ],
+    "notes": "R-131: birth 1917-07-28 from Wikidata (https://www.wikidata.org/wiki/Q7307846, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Aberaman. Named in the Cardiff City squad table(s) of 1936-37, 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "ritchie-smith-1865",
+    "firstName": "Ritchie",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "ron-hugh-1865",
+    "firstName": "Ron",
+    "lastName": "Hugh",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Newport County. Name as printed: Ron Hugh. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "ronnie-williams-1907",
+    "firstName": "Ronnie",
+    "lastName": "Williams",
+    "born": "1907-01-23",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.wikidata.org/wiki/Q24004698"
+    ],
+    "notes": "R-131: birth 1907-01-23 from Wikidata (https://www.wikidata.org/wiki/Q24004698, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 29 Sep 1934 v England (Ninian Park, Cardiff) for Swansea Town; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Swansea Town. Name as printed: Ronnie Williams. Clubs named: Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "roy-john-1911",
+    "firstName": "Roy",
+    "lastName": "John",
+    "born": "1911-01-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=151",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.wikidata.org/wiki/Q7373003"
+    ],
+    "notes": "R-131: birth 1911-01-29 from Wikidata (https://www.wikidata.org/wiki/Q7373003, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Briton Ferry. R-131: Wales XI in 14 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Walsall; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Stoke City; 16 Nov 1932 v England (The Racecourse, Wrexham) for Stoke City; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Stoke City; 25 May 1933 v France (Stade Olympique, Paris) for Stoke City; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Stoke City; 15 Nov 1933 v England (St James' Park, Newcastle) for Stoke City; 29 Sep 1934 v England (Ninian Park, Cardiff) for Preston North End; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Preston North End; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Sheffield United; 5 Feb 1936 v England (Molineux, Wolverhampton) for Sheffield United; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Sheffield United; 22 Oct 1938 v England (Ninian Park, Cardiff) for Swansea Town; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Swansea Town. Name as printed: Roy John. Clubs named: Walsall, Stoke City, Preston North End, Sheffield United, Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "seymour-morris-1865",
+    "firstName": "Seymour",
+    "lastName": "Morris",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=164",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=165",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 5 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 17 Oct 1936 v England (Ninian Park, Cardiff) for Birmingham City; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Birmingham City; 30 Oct 1937 v Scotland (Ninian Park, Cardiff) for Birmingham City; 17 Nov 1937 v England (Ayresome Park, Middlesbrough) for Birmingham City; 20 May 1939 v France (Stade Olympique, Paris) for Birmingham City. Name as printed: Seymour Morris. Clubs named: Birmingham City. Nationality: Wales (capped)."
+  },
+  {
+    "id": "stan-bowsher-1899",
+    "firstName": "Stan",
+    "lastName": "Bowsher",
+    "born": "1899-10-03",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=138",
+      "https://www.wikidata.org/wiki/Q7597565"
+    ],
+    "notes": "R-131: birth 1899-10-03 from Wikidata (https://www.wikidata.org/wiki/Q7597565, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Newport. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 2 Feb 1929 v Ireland (The Racecourse, Wrexham) for Newport County. Name as printed: Stan Bowsher. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "stan-cribb-1905",
+    "firstName": "Stan",
+    "lastName": "Cribb",
+    "born": "1905-05-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7597599"
+    ],
+    "notes": "R-131: birth 1905-05-11 from Wikidata (https://www.wikidata.org/wiki/Q7597599, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Gosport. Named in the Cardiff City squad table(s) of 1932-33 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "t-g-jones-1917",
+    "firstName": "T. G.",
+    "lastName": "Jones",
+    "born": "1917-10-12",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=166",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=167",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=168",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=169",
+      "https://www.wikidata.org/wiki/Q1438867"
+    ],
+    "notes": "R-131: birth 1917-10-12 from Wikidata (https://www.wikidata.org/wiki/Q1438867, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Connah's Quay. R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 16 Mar 1938 v Ireland (Windsor Park, Belfast) for Everton; 22 Oct 1938 v England (Ninian Park, Cardiff) for Everton; 9 Nov 1938 v Scotland (Tynecastle, Edinburgh) for Everton; 15 Mar 1939 v Ireland (The Racecourse, Wrexham) for Everton. Name as printed: Tommy G Jones. Clubs named: Everton. Nationality: Wales (capped).",
+    "knownAs": "Tommy G Jones"
+  },
+  {
+    "id": "ted-marcroft-1865",
+    "firstName": "Ted",
+    "lastName": "Marcroft",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "ted-melaniphy-1912",
+    "firstName": "Ted",
+    "lastName": "Melaniphy",
+    "born": "1912-02-05",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q10479696"
+    ],
+    "notes": "R-131: birth 1912-02-05 from Wikidata (https://www.wikidata.org/wiki/Q10479696, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Westport. Named in the Cardiff City squad table(s) of 1936-37, 1937-38 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "terry-wood-1865",
+    "firstName": "Terry",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "tex-rickards-1865",
+    "firstName": "Tex",
+    "lastName": "Rickards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "thomas-evans-1865",
+    "firstName": "Thomas J",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=130",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=133",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=134",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=135"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 30 Oct 1926 v Scotland (Ibrox Park, Glasgow) for Clapton Orient; 29 Oct 1927 v Scotland (The Racecourse, Wrexham) for Clapton Orient; 14 Nov 1927 v England (Turf Moor, Burnley) for Clapton Orient; 4 Feb 1928 v Ireland (Windsor Park, Belfast) for Newcastle United. Name as printed: Thomas J Evans, Thomas John Evans. Clubs named: Clapton Orient, Newcastle United. Nationality: Wales (capped).",
+    "knownAs": "Thomas John Evans"
+  },
+  {
+    "id": "thomas-rogers-1865-2",
+    "firstName": "Thomas",
+    "lastName": "Rogers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1933-34 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "thomas-williams-1865",
+    "firstName": "Thomas",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1937-38, 1938-39 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "tom-griffiths-1906",
+    "firstName": "Tom",
+    "lastName": "Griffiths",
+    "born": "1906-02-21",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=131",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=132",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=137",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=140",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=146",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=148",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=149",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=151",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=161",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=162",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=163",
+      "https://www.wikidata.org/wiki/Q3992473"
+    ],
+    "notes": "R-131: birth 1906-02-21 from Wikidata (https://www.wikidata.org/wiki/Q3992473, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wrexham. R-131: Wales XI in 21 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 12 Feb 1927 v England (The Racecourse, Wrexham) for Everton; 9 Apr 1927 v Ireland (Ninian Park, Cardiff) for Everton; 17 Nov 1928 v England (Vetch Field, Swansea) for Everton; 20 Nov 1929 v England (Stamford Bridge, London) for Everton; 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Everton; 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Everton; 18 Nov 1931 v England (Anfield, Liverpool) for Everton; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Bolton Wanderers; 26 Oct 1932 v Scotland (Tynecastle Park, Edinburgh) for Bolton Wanderers; 16 Nov 1932 v England (The Racecourse, Wrexham) for Bolton Wanderers; 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Bolton Wanderers; 25 May 1933 v France (Stade Olympique, Paris) for Middlesbrough; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Middlesbrough; 15 Nov 1933 v England (St James' Park, Newcastle) for Middlesbrough; 29 Sep 1934 v England (Ninian Park, Cardiff) for Middlesbrough; 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Middlesbrough; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Middlesbrough; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Aston Villa; 17 Oct 1936 v England (Ninian Park, Cardiff) for Aston Villa; 2 Dec 1936 v Scotland (Dens Park, Dundee) for Aston Villa; 17 Mar 1937 v Ireland (The Racecourse, Wrexham) for Aston Villa. Name as printed: Tommy Griffiths. Clubs named: Everton, Bolton Wanderers, Middlesbrough, Aston Villa. Nationality: Wales (capped).",
+    "knownAs": "Tommy Griffiths"
+  },
+  {
+    "id": "tom-jones-1899",
+    "firstName": "Tom",
+    "lastName": "Jones",
+    "born": "1899-12-06",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=128",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=131",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=132",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.wikidata.org/wiki/Q1587265"
+    ],
+    "notes": "R-131: birth 1899-12-06 from Wikidata (https://www.wikidata.org/wiki/Q1587265, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wrexham. R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 13 Feb 1926 v Ireland (Windsor Park, Belfast) for Manchester United; 12 Feb 1927 v England (The Racecourse, Wrexham) for Manchester United; 9 Apr 1927 v Ireland (Ninian Park, Cardiff) for Manchester United; 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Manchester United. Name as printed: Tom Jones. Clubs named: Manchester United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "tom-maidment-1905",
+    "firstName": "Tom",
+    "lastName": "Maidment",
+    "born": "1905-11-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7816690"
+    ],
+    "notes": "R-131: birth 1905-11-04 from Wikidata (https://www.wikidata.org/wiki/Q7816690, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Monkwearmouth. Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "tommy-bamford-1905",
+    "firstName": "Tommy",
+    "lastName": "Bamford",
+    "born": "1905-11-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=151",
+      "https://www.wikidata.org/wiki/Q4101408"
+    ],
+    "notes": "R-131: birth 1905-11-02 from Wikidata (https://www.wikidata.org/wiki/Q4101408, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Port Talbot. R-131: Wales XI in 5 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Wrexham; 22 Nov 1930 v England (The Racecourse, Wrexham) for Wrexham; 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Wrexham; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Wrexham; 25 May 1933 v France (Stade Olympique, Paris) for Wrexham. Name as printed: Tommy Bamford. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "tommy-brown-1865",
+    "firstName": "Tommy",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1921-22 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "tommy-edwards-1865",
+    "firstName": "Tommy",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=145"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 31 Oct 1931 v Scotland (The Racecourse, Wrexham) for Linfield. Name as printed: Tommy Edwards. Clubs named: Linfield. Nationality: Wales (capped)."
+  },
+  {
+    "id": "tommy-jones-1865",
+    "firstName": "Tommy J",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=151"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Sheffield Wednesday; 25 May 1933 v France (Stade Olympique, Paris) for Sheffield Wednesday. Name as printed: Tommy J Jones. Clubs named: Sheffield Wednesday. Nationality: Wales (capped)."
+  },
+  {
+    "id": "tommy-mills-1911",
+    "firstName": "Tommy",
+    "lastName": "Mills",
+    "born": "1911-12-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.wikidata.org/wiki/Q24007372"
+    ],
+    "notes": "R-131: birth 1911-12-28 from Wikidata (https://www.wikidata.org/wiki/Q24007372, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 4 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Clapton Orient; 15 Nov 1933 v England (St James' Park, Newcastle) for Clapton Orient; 29 Sep 1934 v England (Ninian Park, Cardiff) for Leicester City; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Clapton Orient. Name as printed: Tommy Mills. Clubs named: Clapton Orient, Leicester City. Nationality: Wales (capped)."
+  },
+  {
+    "id": "tommy-paget-1865",
+    "firstName": "Tommy",
+    "lastName": "Paget",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1932-33, 1933-34 (Wikipedia season pages). Nationality: printed on the season page."
+  },
+  {
+    "id": "tudor-martin-1904",
+    "firstName": "Tudor",
+    "lastName": "Martin",
+    "born": "1904-04-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=141",
+      "https://www.wikidata.org/wiki/Q23991663"
+    ],
+    "notes": "R-131: birth 1904-04-20 from Wikidata (https://www.wikidata.org/wiki/Q23991663, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 1 Feb 1930 v Ireland (Celtic Park, Belfast) for Newport County. Name as printed: Tudor Martin. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "vince-jones-1865",
+    "firstName": "Vince",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). Named in the Cardiff City squad table(s) of 1922-23 (Wikipedia season pages). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "wilf-james-1907",
+    "firstName": "Wilf",
+    "lastName": "James",
+    "born": "1907-02-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.wikidata.org/wiki/Q23991471"
+    ],
+    "notes": "R-131: birth 1907-02-19 from Wikidata (https://www.wikidata.org/wiki/Q23991471, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for West Ham United; 5 Dec 1931 v Ireland (Windsor Park, Belfast) for West Ham United. Name as printed: Wilf James. Clubs named: West Ham United. Nationality: Wales (capped)."
+  },
+  {
+    "id": "wilf-lawrence-1865",
+    "firstName": "Wilf",
+    "lastName": "Lawrence",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=147",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=151",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=153",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=156",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=158"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 8 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 5 Dec 1931 v Ireland (Windsor Park, Belfast) for Swansea Town; 25 May 1933 v France (Stade Olympique, Paris) for Swansea Town; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Swansea Town; 4 Nov 1933 v Ireland (Windsor Park, Belfast) for Swansea Town; 15 Nov 1933 v England (St James' Park, Newcastle) for Swansea Town; 29 Sep 1934 v England (Ninian Park, Cardiff) for Swansea Town; 21 Nov 1934 v Scotland (Pittodrie, Aberdeen) for Swansea Town; 5 Oct 1935 v Scotland (Ninian Park, Cardiff) for Swansea Town. Name as printed: Wilf Lawrence. Clubs named: Swansea Town. Nationality: Wales (capped)."
+  },
+  {
+    "id": "william-collins-1865",
+    "firstName": "William E",
+    "lastName": "Collins",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Llanelly. Name as printed: William E Collins. Clubs named: Llanelly. Nationality: Wales (capped)."
+  },
+  {
+    "id": "william-williams-1865-3",
+    "firstName": "William",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=124"
+    ],
+    "notes": "R-131: no Wikidata birth found by exact name + club; 1865 placeholder birth (Burnley precedent). R-131: Wales XI in 1 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 14 Feb 1925 v Scotland (Tynecastle, Edinburgh) for Newport County. Name as printed: William Williams. Clubs named: Newport County. Nationality: Wales (capped)."
+  },
+  {
+    "id": "willie-evans-1912",
+    "firstName": "Willie",
+    "lastName": "Evans",
+    "born": "1912-11-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=150",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=152",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=154",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=155",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=159",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=160",
+      "https://www.wikidata.org/wiki/Q8021492"
+    ],
+    "notes": "R-131: birth 1912-11-07 from Wikidata (https://www.wikidata.org/wiki/Q8021492, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Ponders End. R-131: Wales XI in 6 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 7 Dec 1932 v Ireland (The Racecourse, Wrexham) for Tottenham Hotspur; 4 Oct 1933 v Scotland (Ninian Park, Cardiff) for Tottenham Hotspur; 15 Nov 1933 v England (St James' Park, Newcastle) for Tottenham Hotspur; 29 Sep 1934 v England (Ninian Park, Cardiff) for Tottenham Hotspur; 5 Feb 1936 v England (Molineux, Wolverhampton) for Tottenham Hotspur; 11 Mar 1936 v Ireland (Celtic Park, Belfast) for Tottenham Hotspur. Name as printed: Willie Evans. Clubs named: Tottenham Hotspur. Nationality: Wales (capped)."
+  },
+  {
+    "id": "wilson-jones-1914",
+    "firstName": "Wilson",
+    "lastName": "Jones",
+    "born": "1914-04-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=157",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=170",
+      "https://www.wikidata.org/wiki/Q8023109"
+    ],
+    "notes": "R-131: birth 1914-04-29 from Wikidata (https://www.wikidata.org/wiki/Q8023109, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wrexham. R-131: Wales XI in 2 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 27 Mar 1935 v Ireland (The Racecourse, Wrexham) for Birmingham City; 20 May 1939 v France (Stade Olympique, Paris) for Birmingham City. Name as printed: Charles Wilson Jones. Clubs named: Birmingham City. Nationality: Wales (capped).",
+    "knownAs": "Charles Wilson Jones"
+  },
+  {
+    "id": "wynne-crompton-1907",
+    "firstName": "Wynne",
+    "lastName": "Crompton",
+    "born": "1907-05-28",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=142",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=143",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=144",
+      "https://www.wikidata.org/wiki/Q24007285"
+    ],
+    "notes": "R-131: birth 1907-05-28 from Wikidata (https://www.wikidata.org/wiki/Q24007285, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Wrexham; 22 Nov 1930 v England (The Racecourse, Wrexham) for Wrexham; 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Wrexham. Name as printed: Wynne Crompton. Clubs named: Wrexham. Nationality: Wales (capped)."
+  }
+]
