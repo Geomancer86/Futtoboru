@@ -2108,5 +2108,258 @@
    "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
   ],
   "notes": "R-232: Brazil won the 1997 Copa América, their fifth title and the first won outside Brazil (and the first time one team held the Copa and the World Cup together), beating hosts Bolivia 3-1 in the final at the Estadio Hernando Siles, La Paz, on 29 June 1997 (11 to 29 June; 12 teams: 10 CONMEBOL members plus invited Costa Rica and Mexico; group winners, runners-up and the two best third-placed teams, Paraguay and Colombia, advanced). Third place Mexico (1-0 over Peru). Top scorer Luis Hernández (Mexico), 6 goals; best player Ronaldo (Brazil). 26 matches, 67 goals (2.58 per match), attendance 456,020. Group tables (3 points a win; recomputed from the match events, columns: team, played, W-D-L, GF:GA, points): Group A: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Ecuador 3 2-1-0 4:1 7; 2. Argentina 3 1-2-0 3:1 5; 3. Paraguay 3 1-1-1 2:3 4; 4. Chile 3 0-0-3 1:5 0. Matches (home first): 11 Jun Paraguay 1-0 Chile; 11 Jun Ecuador 0-0 Argentina; 14 Jun Paraguay 0-2 Ecuador; 14 Jun Argentina 2-0 Chile; 17 Jun Chile 1-2 Ecuador; 17 Jun Paraguay 1-1 Argentina. Group B: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Bolivia 3 3-0-0 4:0 9; 2. Peru 3 2-0-1 3:2 6; 3. Uruguay 3 1-0-2 2:2 3; 4. Venezuela 3 0-0-3 0:5 0. Matches (home first): 12 Jun Peru 1-0 Uruguay; 12 Jun Bolivia 1-0 Venezuela; 15 Jun Uruguay 2-0 Venezuela; 15 Jun Bolivia 2-0 Peru; 18 Jun Peru 2-0 Venezuela; 18 Jun Bolivia 1-0 Uruguay. Group C: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Brazil 3 3-0-0 10:2 9; 2. Mexico 3 1-1-1 5:5 4; 3. Colombia 3 1-0-2 5:5 3; 4. Costa Rica 3 0-1-2 2:10 1. Matches (home first): 13 Jun Mexico 2-1 Colombia; 13 Jun Brazil 5-0 Costa Rica; 16 Jun Colombia 4-1 Costa Rica; 16 Jun Brazil 3-2 Mexico; 19 Jun Mexico 1-1 Costa Rica; 19 Jun Brazil 2-0 Colombia. Quarter-finals: Peru 2-1 Argentina, Bolivia 2-1 Colombia, Mexico 1-1 Ecuador (4-3 pens), Brazil 2-0 Paraguay. Semi-finals: Bolivia 3-1 Mexico, Brazil 7-0 Peru. Third place Mexico 1-0 Peru. Final Brazil 3-1 Bolivia."
+ },
+ {
+  "id": "press-19951231-velez-sarsfield-champions-argentina-apertura-1995",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-31",
+  "effective": "1995-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19951231-velez-sarsfield-champions-argentina-apertura-1995",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: Vélez Sarsfield won the Torneo Apertura 1995 of the Argentine Primera División (their third title; 20 clubs, one round of 19 matches, 3 points a win); Racing second in the table. No play-off or final and no point deduction is mentioned on the page. Top scorers: José Luis Calderón (Estudiantes LP) 13 goals; Claudio Biaggio (San Lorenzo) and Rubén Capria (Racing) 10 each. The end date is not printed (year-end placeholder). Torneo Apertura 1995 (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 13-2-4 29:13 41; 2. Racing 19 10-5-4 35:24 35; 3. Lanús 19 9-6-4 25:16 33; 4. Boca Juniors 19 9-5-5 27:19 32; 5. San Lorenzo 19 9-5-5 30:24 32; 6. Huracán 20 8-6-6 25:22 30; 7. River Plate 19 7-8-4 21:20 29; 8. Gimnasia y Esgrima (J) 19 8-4-7 28:30 28; 9. Estudiantes (LP) 19 6-7-6 29:23 25; 10. Rosario Central 19 5-9-5 18:20 24; 11. Platense 19 5-8-6 25:24 23; 12. Newell's Old Boys 19 5-8-6 26:32 23; 13. Colón 19 5-6-8 22:20 21; 14. Independiente 19 4-9-6 15:18 21; 15. Gimnasia y Esgrima (LP) 19 5-6-8 14:25 21; 16. Argentinos Juniors 19 5-4-10 18:22 19; 17. Ferro Carril Oeste 19 3-8-8 21:29 17; 18. Deportivo Español 19 3-8-8 18:26 17; 19. Banfield 19 2-8-9 17:29 14; 20. Belgrano 19 2-7-10 12:23 13. Check in code: FLAGS as printed (not corrected): sum GF 455 not sum GA 459."
+ },
+ {
+  "id": "press-19961231-velez-sarsfield-champions-argentina-clausura-1996",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-31",
+  "effective": "1996-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19961231-velez-sarsfield-champions-argentina-clausura-1996",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: Vélez Sarsfield won the Torneo Clausura 1996 (their fourth title; 20 clubs, 19 matches each), one point ahead of Gimnasia y Esgrima (La Plata). Belgrano and Argentinos Juniors were relegated; Estudiantes (LP) and Colón promoted from Primera B Nacional. Top scorers: Ariel López (Lanús) 12; Martín Palermo (Estudiantes LP) 11; Claudio Caniggia (Boca Juniors) and Adrián Coria (Platense) 10; Alberto Márcico (Gimnasia LP) listed with no total. The end date is not printed (year-end placeholder). Torneo Clausura 1996 (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 11-7-1 40:18 40; 2. Gimnasia y Esgrima (LP) 19 12-3-4 44:21 39; 3. Lanús 19 10-4-5 35:24 34; 4. Estudiantes (LP) 19 9-7-3 33:22 34; 5. Boca Juniors 19 10-3-6 30:26 33; 6. Rosario Central 19 8-6-5 33:23 30; 7. Huracán 19 7-8-4 32:29 29; 8. Racing 19 8-5-6 26:25 29; 9. Colón 19 7-5-7 20:21 26; 10. Ferro Carril Oeste 19 6-8-5 16:20 26; 11. Deportivo Español 19 5-9-5 19:19 24; 12. Independiente 19 5-8-6 22:26 23; 13. Belgrano 19 6-4-9 23:26 22; 14. River Plate 19 6-3-10 32:33 21; 15. Platense 19 6-3-10 23:29 21; 16. Gimnasia y Esgrima (J) 19 6-3-10 22:37 21; 17. Newell's Old Boys 19 3-9-7 20:28 18; 18. Banfield 19 4-5-10 20:25 17; 19. San Lorenzo 19 4-4-11 15:29 16; 20. Argentinos Juniors 19 3-4-12 12:36 13. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA."
+ },
+ {
+  "id": "press-19961231-river-plate-champions-argentina-apertura-1996",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-31",
+  "effective": "1996-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19961231-river-plate-champions-argentina-apertura-1996",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: River Plate won the Torneo Apertura 1996 (their 27th title; 20 clubs, 19 matches each) with Independiente second in the table (the page names no runner-up). No play-off. Top scorer Gustavo Reggi (Ferro Carril Oeste), 11. Footnote: the Fecha 14 match Huracán (Corrientes) v River Plate was suspended and River Plate declared the winner. \"Huracán (C)\" is Huracán de Corrientes. The end date is not printed (year-end placeholder). Torneo Apertura 1996 (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 15-1-3 52:22 46; 2. Independiente 19 11-4-4 34:22 37; 3. Lanús 19 10-6-3 23:12 36; 4. Racing 19 9-5-5 31:24 32; 5. Rosario Central 19 8-7-4 35:28 31; 6. Gimnasia y Esgrima (LP) 19 7-6-6 21:20 27; 7. San Lorenzo 19 8-3-8 24:24 27; 8. Colón 19 6-8-5 26:24 26; 9. Newell's Old Boys 19 7-5-7 24:26 26; 10. Boca Juniors 19 7-4-8 36:33 25; 11. Estudiantes (LP) 19 7-4-8 27:28 25; 12. Gimnasia y Esgrima (J) 19 6-7-6 18:19 25; 13. Vélez Sarsfield 19 6-5-8 29:33 23; 14. Ferro Carril Oeste 19 5-7-7 32:34 22; 15. Platense 19 5-6-8 25:30 21; 16. Unión 19 5-5-9 24:27 20; 17. Huracán (C) 19 4-7-8 31:40 19; 18. Deportivo Español 19 2-10-7 18:25 16; 19. Huracán 19 3-7-9 21:36 16; 20. Banfield 19 3-4-12 14:38 13. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA."
+ },
+ {
+  "id": "press-19971231-river-plate-champions-argentina-clausura-1997",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-31",
+  "effective": "1997-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19971231-river-plate-champions-argentina-clausura-1997",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: River Plate won the Torneo Clausura 1997 (their 28th title; 20 clubs, 19 matches each), six points ahead of Colón (second in the table; the page names no runner-up). No play-off. Top scorer Sergio Martínez (Boca Juniors), 15. Banfield and Huracán de Corrientes were relegated on the points average. The end date is not printed (year-end placeholder). Torneo Clausura 1997 (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 12-5-2 37:20 41; 2. Colón 19 9-8-2 36:28 35; 3. Newell's Old Boys 19 10-5-4 23:20 35; 4. Independiente 19 9-5-5 38:21 32; 5. Vélez Sarsfield 19 9-3-7 25:18 30; 6. San Lorenzo 19 9-3-7 32:22 30; 7. Racing 19 7-6-6 24:22 27; 8. Platense 19 6-8-5 21:22 26; 9. Boca Juniors 19 6-7-6 34:32 25; 10. Ferro Carril Oeste 19 5-9-5 24:22 24; 11. Lanús 19 6-6-7 22:21 24; 12. Unión 19 6-6-7 31:36 24; 13. Gimnasia y Esgrima (LP) 19 6-5-8 19:25 23; 14. Huracán 19 5-7-7 22:33 22; 15. Huracán (C) 19 4-9-6 21:28 21; 16. Estudiantes (LP) 19 5-4-10 22:26 19; 17. Deportivo Español 19 4-7-8 19:25 19; 18. Rosario Central 19 4-6-9 24:27 18; 19. Banfield 19 4-4-11 20:32 16; 20. Gimnasia y Esgrima (J) 19 2-8-9 21:35 14. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA."
+ },
+ {
+  "id": "press-19971222-river-plate-champions-argentina-apertura-1997",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-22",
+  "effective": "1997-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19971222-river-plate-champions-argentina-apertura-1997",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: River Plate won the Torneo Apertura 1997 (22 August to 22 December 1997; their 29th title) on 45 points from 19 matches; Boca Juniors second on 44, Rosario Central third on 35; bottom: Deportivo Español 17th (17 points), Newell's Old Boys 18th (14), Huracán 19th (12), Gimnasia y Tiro 20th (12). Argentinos Juniors and Gimnasia y Tiro were promoted. Top scorer Rubén Da Silva (Rosario Central), 15. The full 20-row table was not read into this record (the page read gave only these rows)."
+ },
+ {
+  "id": "press-19980608-velez-sarsfield-champions-argentina-clausura-1998",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-06-08",
+  "effective": "1998-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19980608-velez-sarsfield-champions-argentina-clausura-1998",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: Vélez Sarsfield won the Torneo Clausura 1998 (16 February to 8 June 1998; their fifth title) on 46 points from 19 matches; Lanús second on 40, Gimnasia y Esgrima (LP) third on 37; bottom: Gimnasia y Tiro 17th (16 points), Huracán 18th (15), Unión 19th (13), Deportivo Español 20th (13). Gimnasia y Tiro and Deportivo Español were relegated. Top scorer Roberto Sosa (Gimnasia y Esgrima LP), 17. The full 20-row table was not read into this record."
+ },
+ {
+  "id": "press-19981231-boca-juniors-champions-argentina-apertura-1998",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-31",
+  "effective": "1998-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19981231-boca-juniors-champions-argentina-apertura-1998",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-232: Boca Juniors won the Torneo Apertura 1998 (their 23rd title; 19 matches, unbeaten: 13 wins, 6 draws) with Gimnasia y Esgrima (La Plata) second (the page names no runner-up). Top scorer Martín Palermo (Boca Juniors), 20. \"Talleres (C)\" is Talleres de Córdoba. The end date is not printed (year-end placeholder). Torneo Apertura 1998 (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 13-6-0 45:18 45; 2. Gimnasia y Esgrima (LP) 19 10-6-3 31:23 36; 3. Racing 19 9-6-4 39:29 33; 4. Lanús 19 8-6-5 20:20 30; 5. Colón 19 7-5-7 28:27 26; 6. San Lorenzo 19 6-7-6 40:35 25; 7. Argentinos Juniors 19 5-10-4 31:27 25; 8. Newell's Old Boys 19 6-7-6 22:21 25; 9. Unión 19 6-7-6 32:34 25; 10. Rosario Central 19 6-7-6 26:28 25; 11. Vélez Sarsfield 19 6-6-7 26:26 24; 12. Estudiantes (LP) 19 6-6-7 22:23 24; 13. Talleres (C) 19 7-3-9 28:33 24; 14. Gimnasia y Esgrima (J) 19 4-10-5 31:30 22; 15. River Plate 19 5-7-7 27:27 22; 16. Independiente 19 5-5-9 26:26 20; 17. Ferro Carril Oeste 19 5-5-9 24:31 20; 18. Huracán 19 5-5-9 29:42 20; 19. Belgrano 19 4-7-8 22:31 19; 20. Platense 19 3-4-12 21:39 13. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA."
+ },
+ {
+  "id": "press-19951231-botafogo-champions-brazil-serie-a-1995",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-31",
+  "effective": "1995-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19951231-botafogo-champions-brazil-serie-a-1995",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Campeonato_Brasileiro_S%C3%A9rie_A"
+  ],
+  "notes": "R-232: Botafogo won the 1995 Campeonato Brasileiro Série A (39th edition, 24 teams), their second title, over Santos (the runner-up on 50 points; Botafogo finished the table on 51 points, 14 wins, 9 draws, 4 losses in 27 matches). Top scorer Túlio (Botafogo), 23. Relegated: Paysandu and União São João. First stage group qualifiers: A Cruzeiro (25 points), Palmeiras (23); B Fluminense (21), Internacional (21). Second stage qualifiers: A Botafogo (27), Corinthians (23); B Santos (27), Atlético Mineiro (26). Semi-finalists Santos, Fluminense, Botafogo, Cruzeiro; Botafogo and Santos reached the final; the page's bracket text could not be parsed into leg scores, the full group tables were not read into this record. Libertadores 1996: Grêmio (holders), Botafogo, Corinthians (Copa do Brasil). The end date is not printed (year-end placeholder)."
+ },
+ {
+  "id": "press-19961215-gremio-champions-brazil-serie-a-1996",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19961215-gremio-champions-brazil-serie-a-1996",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_Campeonato_Brasileiro_S%C3%A9rie_A"
+  ],
+  "notes": "R-232: Grêmio won the 1996 Campeonato Brasileiro Série A (second title; 8 August to 15 December 1996, 24 teams, 290 matches, 787 goals) over Portuguesa. The final: Portuguesa 2-0 Grêmio (first leg, Morumbi), Grêmio 2-0 Portuguesa (second leg, Estádio Olímpico); aggregate 2-2, Grêmio champions on the first-stage record as the page states. Quarter-finals (pairings as the page lists them, scores not parsed): Cruzeiro v Portuguesa (Portuguesa advanced), Atlético Paranaense v Atlético Mineiro (Atlético Mineiro), Guarani v Goiás (Goiás), Palmeiras v Grêmio (Grêmio); semi-finals: Portuguesa over Atlético Mineiro, Grêmio over Goiás. Fluminense and Bragantino, bottom of the first stage, were kept in Série A by the CBF after a scandal over leaked phone transcripts; the infobox lists no relegated team. Top scorers: Paulo Nunes (Grêmio) 16, Renaldo (Atlético Mineiro) 16, Túlio (Botafogo) 13, Djalminha (Palmeiras) 12, Paulo Rink (Atlético Paranaense) 11. First stage (columns: team, played, W-D-L, GF:GA, points): 1. Cruzeiro 23 13-5-5 31:17 44; 2. Guarani 23 13-4-6 23:14 43; 3. Palmeiras 23 12-7-4 42:20 43; 4. Atlético Paranaense 23 12-3-8 41:28 39; 5. Atlético Mineiro 23 12-3-8 39:32 39; 6. Grêmio 23 11-5-7 42:27 38; 7. Goiás 23 11-4-8 37:27 37; 8. Portuguesa 23 11-3-9 32:29 36; 9. Internacional 23 10-5-8 31:27 35; 10. Sport 23 10-5-8 32:31 35; 11. São Paulo 23 9-8-6 39:32 35; 12. Corinthians 23 7-11-5 20:19 32; 13. Flamengo 23 9-3-11 24:31 30; 14. Coritiba 23 9-3-11 25:30 29; 15. Vitória 23 8-5-10 32:39 29; 16. Paraná 23 8-4-11 26:30 28; 17. Botafogo 23 7-7-9 33:35 28; 18. Vasco da Gama 23 8-3-12 37:43 27; 19. Juventude 23 8-3-12 31:37 27; 20. Santos 23 7-6-10 26:31 27; 21. Criciúma 23 6-5-12 31:39 23; 22. Bahia 23 5-8-10 25:35 23; 23. Fluminense 23 6-4-13 26:50 22; 24. Bragantino 23 5-4-14 26:48 19. Check in code: FLAGS as printed (not corrected): Coritiba points 29 not 3W+D=30. The page footnotes Coritiba (one point deducted? not stated); its printed 29 points are one less than 3W+D = 30."
+ },
+ {
+  "id": "press-19971221-vasco-da-gama-champions-brazil-serie-a-1997",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-21",
+  "effective": "1997-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19971221-vasco-da-gama-champions-brazil-serie-a-1997",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Campeonato_Brasileiro_S%C3%A9rie_A"
+  ],
+  "notes": "R-232: Vasco da Gama won the 1997 Campeonato Brasileiro Série A (41st edition, 26 teams; third title), declared champion on points over Palmeiras after the two-match final ended 0-0 twice: Palmeiras 0-0 Vasco da Gama (14 December, Morumbi), Vasco da Gama 0-0 Palmeiras (21 December, Maracanã). 351 matches, 969 goals (2.76 per match). Relegated: Bahia, Criciúma, Fluminense, União São João. Top scorer Edmundo (Vasco) 29; Christian (Internacional) 24; Dodô (São Paulo) 21; Rodrigo Fabri (Portuguesa) 17; Valdir (Atlético Mineiro) 16. Libertadores 1998: Cruzeiro (holders), Vasco da Gama, Grêmio (Copa do Brasil). First phase (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 25 17-3-5 55:32 54; 2. Internacional 25 15-6-4 52:21 51; 3. Atlético Mineiro 25 14-5-6 42:33 47; 4. Portuguesa 25 12-9-4 45:28 45; 5. Flamengo 25 12-6-7 30:24 42; 6. Santos 25 12-5-8 39:33 41; 7. Palmeiras 25 10-10-5 47:24 40; 8. Juventude 25 9-10-6 24:20 37; 9. Vitória 25 9-9-7 44:40 36; 10. Botafogo 25 8-10-7 32:32 34; 11. Sport 25 9-6-10 34:32 33; 12. São Paulo 25 8-9-8 41:32 33; 13. Paraná 25 8-8-9 30:30 32; 14. Grêmio 25 7-10-8 34:47 31; 15. Coritiba 25 7-9-9 31:32 30; 16. América de Natal 25 7-9-9 31:40 30; 17. Corinthians 25 8-5-12 23:27 29; 18. Atlético Paranaense 25 9-6-10 37:41 28; 19. Goiás 25 8-4-13 30:40 28; 20. Cruzeiro 25 6-10-9 30:35 28; 21. Guarani 25 6-10-9 36:43 28; 22. Bragantino 25 7-5-13 27:46 26; 23. Bahia 25 6-8-11 39:49 26; 24. Criciúma 25 6-7-12 27:35 25; 25. Fluminense 25 4-10-11 26:41 22; 26. União São João 25 2-9-14 18:47 15. Check in code: FLAGS as printed (not corrected): Atlético Paranaense points 28 not 3W+D=33. (Atlético Paranaense 5 points deducted as the page notes, uncited; their printed 28 points are not 3W+D=33.) Second phase, group A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 6 4-2-0 14:5 14; 2. Flamengo 6 2-2-2 7:8 8; 3. Juventude 6 2-1-3 6:11 7; 4. Portuguesa 6 1-1-4 5:8 4. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA. Second phase, group B (columns: team, played, W-D-L, GF:GA, points): 1. Palmeiras 6 5-1-0 10:4 16; 2. Santos 6 2-1-3 9:10 7; 3. Internacional 6 2-0-4 8:10 6; 4. Atlético Mineiro 6 2-0-4 6:9 6. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA. Final standings combine the phases: Vasco da Gama 33 21-7-5 69:37 70; Palmeiras 33 15-13-5 57:28 58; Internacional 31 17-6-8 60:31 57; Atlético Mineiro 31 16-5-10 48:42 53; the page prints teams 9 to 26 with their first-phase records as printed."
+ },
+ {
+  "id": "press-19981223-corinthians-champions-brazil-serie-a-1998",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-23",
+  "effective": "1998-12-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19981223-corinthians-champions-brazil-serie-a-1998",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_Campeonato_Brasileiro_S%C3%A9rie_A"
+  ],
+  "notes": "R-232: Corinthians won the 1998 Campeonato Brasileiro Série A (second title; 24 teams) over Cruzeiro in a three-match final: first leg 3 December 1998 at the Mineirão, Cruzeiro 2-2 Corinthians; second leg 20 December at the Morumbi, Corinthians 1-1 Cruzeiro; replay 23 December at the Morumbi, Corinthians 2-0 Cruzeiro. Relegated: América-MG, Goiás, Bragantino, América-RN. Top scorers: Viola (Santos) 21, Marcelinho Carioca (Corinthians) 19, Fábio Júnior (Cruzeiro) 18, Valdir (Atlético Mineiro) 18, Edílson (Corinthians) 15, Leandro Amaral (Portuguesa) 15, Romário (Flamengo) 14, Dejan Petković (Vitória) 14. Quarter-finals as the page prints them (legs 3 matches): Cruzeiro 6-5 Palmeiras (2-1, 1-2, 3-2); Portuguesa 5-3 Coritiba (3-1, 0-0, 2-2); Santos 6-4 Sport (3-1, 1-2, 0-3 as listed; the legs do not add to 6-4); Corinthians over Grêmio (0-1, 2-0, 0-1 as listed; the page lists 2-2, inconsistent with the legs and with Corinthians advancing). Semi-finals: Cruzeiro 5-3 Portuguesa (3-1, 1-2, 1-0); Corinthians 4-3 Santos (1-2, 2-0, 1-1). First phase (columns: team, played, W-D-L, GF:GA, points): 1. Corinthians 23 14-4-5 46:30 46; 2. Palmeiras 23 14-3-6 46:32 45; 3. Coritiba 23 11-9-3 32:26 42; 4. Santos 23 11-8-4 46:29 41; 5. Sport Recife 23 12-4-7 34:22 40; 6. Portuguesa 23 11-7-5 44:34 40; 7. Cruzeiro 23 10-7-6 42:28 37; 8. Grêmio 23 10-6-7 32:30 36; 9. Atlético Mineiro 23 9-9-5 38:33 36; 10. Vasco da Gama 23 9-7-7 34:24 34; 11. Flamengo 23 9-6-8 37:34 33; 12. Internacional 23 9-5-9 25:25 32; 13. Vitória 23 9-3-11 31:38 30; 14. Botafogo 23 7-8-8 35:37 29; 15. São Paulo 23 8-3-12 34:35 27; 16. Atlético-PR 23 7-6-10 32:32 27; 17. Ponte Preta 23 7-5-11 25:34 26; 18. Juventude 23 6-8-9 24:32 26; 19. Guarani 23 6-7-10 34:39 25; 20. Paraná 23 7-3-13 25:41 24; 21. América-MG 23 6-5-12 26:39 23; 22. Goiás 23 5-7-11 29:37 22; 23. Bragantino 23 5-6-12 20:37 21; 24. América-RN 23 3-6-14 24:47 15. Check in code: all rows W+D+L = P and points = 3W+D, sum GF = sum GA."
  }
 ]
