@@ -61,7 +61,6 @@ class MatchFollowFlowTest {
     private static Graphics previousGraphics;
     private static final HeadlessGl.SizedGraphics graphics = new HeadlessGl.SizedGraphics();
     private static boolean loadedVisUi;
-    private static FollowMode savedMode;
 
     @BeforeAll
     static void setUp() throws IOException {
@@ -83,7 +82,6 @@ class MatchFollowFlowTest {
         game = result.getGame();
         NewGameFixture.bind(application, game);
         application.getSession().navigation().reset();
-        savedMode = application.preferences != null ? application.preferences.getFollowMode() : null;
 
         GdxNativesLoader.load();
         previousGl = Gdx.gl;
@@ -104,9 +102,6 @@ class MatchFollowFlowTest {
     @AfterAll
     static void tearDown() {
         MatchEngines.reset();
-        if (application.preferences != null && savedMode != null) {
-            application.preferences.updateFollowMode(savedMode); // the machine's own setting back
-        }
         GameOptions.reset();
         if (loadedVisUi) {
             VisUI.dispose();
