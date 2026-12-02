@@ -1,0 +1,14 @@
+{
+  "club": {
+    "steaua-bucuresti": {
+      "hook": "El club del ejército de Bucarest que ganó la Copa de Europa en los penaltis en 1986.",
+      "history": [
+        "El Steaua de Bucarest se fundó el 7 de junio de 1947 en Bucarest con el nombre de ASA București, la asociación deportiva del ejército, por iniciativa de oficiales tras un decreto del general Mihail Lascăr. Sus colores son el rojo y el azul y se le conoce como los Roș-albaștrii. Se llamó CSA Steaua București de 1961 a 1998 y hoy es el FCSB.",
+        "El 7 de mayo de 1986 el Steaua ganó la final de la Copa de Europa al Barcelona en Sevilla: el partido terminó 0-0 y el portero Helmut Duckadam paró los cuatro penaltis del Barcelona. En diciembre perdió la Copa Intercontinental en Tokio, 1-0 ante River Plate."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Steaua_Bucure%C8%99ti"
+      ]
+    }
+  }
+}
