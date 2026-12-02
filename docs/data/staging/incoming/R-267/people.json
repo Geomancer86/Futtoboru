@@ -370,5 +370,257 @@
    "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
   ],
   "notes": "R-267: Beijing 2008 Olympic squad of Nigeria (shirt 19, MF; club Boavista as printed); birth date as printed on the squads page, read through the fetch tool (a small model summarised the page)."
+ },
+ {
+  "id": "nick-rimando-1979",
+  "firstName": "Nick",
+  "lastName": "Rimando",
+  "born": "1979-06-17",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Nick_Rimando",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-06-17, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "jamison-olave-1981",
+  "firstName": "Jámison",
+  "lastName": "Olave",
+  "born": "1981-04-21",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/J%C3%A1mison_Olave",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-04-21, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "nat-borchers-1981",
+  "firstName": "Nat",
+  "lastName": "Borchers",
+  "born": "1981-04-13",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Nat_Borchers",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-04-13, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "kyle-beckerman-1982",
+  "firstName": "Kyle",
+  "lastName": "Beckerman",
+  "born": "1982-04-23",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Kyle_Beckerman",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-04-23, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "robbie-findley-1985",
+  "firstName": "Robbie",
+  "lastName": "Findley",
+  "born": "1985-08-04",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Robbie_Findley",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-08-04, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "javier-morales-1980",
+  "firstName": "Javier",
+  "lastName": "Morales",
+  "born": "1980-01-10",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Javier_Morales",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-01-10, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "edson-buddle-1981",
+  "firstName": "Edson",
+  "lastName": "Buddle",
+  "born": "1981-05-21",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Edson_Buddle",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-05-21, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "chris-wingert-1982",
+  "firstName": "Chris",
+  "lastName": "Wingert",
+  "born": "1982-06-16",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Chris_Wingert",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-06-16, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "robbie-russell-1979",
+  "firstName": "Robbie",
+  "lastName": "Russell",
+  "born": "1979-07-16",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Robbie_Russell",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-07-16, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "will-johnson-1987",
+  "firstName": "Will",
+  "lastName": "Johnson",
+  "born": "1987-01-21",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Will_Johnson",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-01-21, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "yura-movsisyan-1987",
+  "firstName": "Yura",
+  "lastName": "Movsisyan",
+  "born": "1987-08-02",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Yura_Movsisyan",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-08-02, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "ned-grabavoy-1983",
+  "firstName": "Ned",
+  "lastName": "Grabavoy",
+  "born": "1983-07-01",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Ned_Grabavoy",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-07-01, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "fabian-espindola-1985",
+  "firstName": "Fabián",
+  "lastName": "Espíndola",
+  "born": "1985-05-04",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Fabi%C3%A1n_Esp%C3%ADndola",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (Real Salt Lake). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-05-04, and the man's club list holds Real Salt Lake, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "todd-dunivant-1980",
+  "firstName": "Todd",
+  "lastName": "Dunivant",
+  "born": "1980-12-26",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Todd_Dunivant",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-26, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "omar-gonzalez-1988",
+  "firstName": "Omar",
+  "lastName": "Gonzalez",
+  "born": "1988-10-11",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Omar_Gonzalez",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-10-11, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "sean-franklin-1985",
+  "firstName": "Sean",
+  "lastName": "Franklin",
+  "born": "1985-03-21",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Sean_Franklin",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-03-21, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "mike-magee-1984",
+  "firstName": "Mike",
+  "lastName": "Magee",
+  "born": "1984-09-02",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Mike_Magee",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-09-02, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
+ },
+ {
+  "id": "chris-klein-1976",
+  "firstName": "Chris",
+  "lastName": "Klein",
+  "born": "1976-01-04",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Chris_Klein",
+   "https://en.wikipedia.org/wiki/MLS_Cup_2009"
+  ],
+  "notes": "R-267: named in the MLS Cup 2009 XI or bench as printed (LA Galaxy). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-01-04, and the man's club list holds LA Galaxy, the club the page places him at. Nationality not printed: country of his club (staged convention)."
  }
 ]
