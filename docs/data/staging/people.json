@@ -116352,11 +116352,13 @@
     "id": "leonidas-1913",
     "firstName": "",
     "lastName": "Leônidas",
-    "born": "1913-11-06",
+    "born": "1913-09-06",
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Le%C3%B4nidas_da_Silva",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
     ],
     "notes": "R-120: 1934 World Cup squad of brazil (club printed 'Vasco da Gama'); birth from the en.wikipedia squads page.",
     "knownAs": "Leônidas"
@@ -117816,9 +117818,11 @@
     "country": "romania",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q791112"
     ],
-    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Crișana Oradea'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of romania (club printed 'Crișana Oradea'); birth from the en.wikipedia squads page. Merged duplicate gyula-baratky-1910. R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q791112 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
   },
   {
     "id": "silviu-bindea-1912",
@@ -127439,19 +127443,6 @@
     "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1246512 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
   },
   {
-    "id": "gyula-baratky-1910",
-    "firstName": "Gyula",
-    "lastName": "Barátky",
-    "born": "1910-05-14",
-    "country": "hungary",
-    "confidence": "unverified",
-    "sources": [
-      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
-      "https://www.wikidata.org/wiki/Q791112"
-    ],
-    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q791112 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
-  },
-  {
     "id": "istvan-jeckl-1907",
     "firstName": "István",
     "lastName": "Jeckl",
@@ -128312,9 +128303,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
-      "https://www.wikidata.org/wiki/Q383383"
+      "https://www.wikidata.org/wiki/Q383383",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
     ],
-    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'São Cristóvão'). Birth date from Wikidata Q383383 (exact name, country brazil).",
+    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'São Cristóvão'). Birth date from Wikidata Q383383 (exact name, country brazil). R-130: 1938 World Cup squad of brazil (MF, club printed 'São Cristóvão'). Birth from the en.wikipedia squads page.",
     "knownAs": "Afonsinho"
   },
   {
@@ -128443,9 +128435,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
-      "https://www.wikidata.org/wiki/Q1365945"
+      "https://www.wikidata.org/wiki/Q1365945",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
     ],
-    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Palestra Itália'). Birth date from Wikidata Q1365945 (exact name, country brazil).",
+    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Palestra Itália'). Birth date from Wikidata Q1365945 (exact name, country brazil). R-130: 1938 World Cup squad of brazil (FW, club printed 'Vasco da Gama'). Birth from the en.wikipedia squads page.",
     "knownAs": "Niginho"
   },
   {
@@ -128483,9 +128476,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
-      "https://www.wikidata.org/wiki/Q2475786"
+      "https://www.wikidata.org/wiki/Q2475786",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
     ],
-    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Fluminense'). Birth date from Wikidata Q2475786 (exact name, country brazil).",
+    "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Fluminense'). Birth date from Wikidata Q2475786 (exact name, country brazil). R-130: 1938 World Cup squad of brazil (FW, club printed 'Fluminense'). Birth from the en.wikipedia squads page.",
     "knownAs": "Tim"
   },
   {
@@ -132497,5 +132491,2408 @@
       "https://www.wikidata.org/wiki/Q24007285"
     ],
     "notes": "R-131: birth 1907-05-28 from Wikidata (https://www.wikidata.org/wiki/Q24007285, exact name, member of the Wales national team or Cardiff City in his club list), birthplace Wales. R-131: Wales XI in 3 match(es) of 1921-22 to 1938-39 (Welsh Soccer Archive line-ups): 25 Oct 1930 v Scotland (Ibrox Park, Glasgow) for Wrexham; 22 Nov 1930 v England (The Racecourse, Wrexham) for Wrexham; 22 Apr 1931 v Ireland (The Racecourse, Wrexham) for Wrexham. Name as printed: Wynne Crompton. Clubs named: Wrexham. Nationality: Wales (capped)."
+  },
+  {
+    "id": "michele-andreolo-1912",
+    "firstName": "Michele",
+    "lastName": "Andreolo",
+    "born": "1912-09-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Bologna'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "amedeo-biavati-1915",
+    "firstName": "Amedeo",
+    "lastName": "Biavati",
+    "born": "1915-04-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (FW, club printed 'Bologna'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bruno-chizzo-1916",
+    "firstName": "Bruno",
+    "lastName": "Chizzo",
+    "born": "1916-04-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Triestina'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gino-colaussi-1914",
+    "firstName": "Gino",
+    "lastName": "Colaussi",
+    "born": "1914-03-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (FW, club printed 'Triestina'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "aldo-donati-1910",
+    "firstName": "Aldo",
+    "lastName": "Donati",
+    "born": "1910-09-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Roma'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pietro-ferraris-1912",
+    "firstName": "Pietro",
+    "lastName": "Ferraris",
+    "born": "1912-02-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (FW, club printed 'Ambrosiana-Inter'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-genta-1912",
+    "firstName": "Mario",
+    "lastName": "Genta",
+    "born": "1912-03-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Genoa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "aldo-olivieri-1910",
+    "firstName": "Aldo",
+    "lastName": "Olivieri",
+    "born": "1910-10-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (GK, club printed 'Lucchese'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "renato-olmi-1914",
+    "firstName": "Renato",
+    "lastName": "Olmi",
+    "born": "1914-07-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Ambrosiana-Inter'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "piero-pasinati-1910",
+    "firstName": "Piero",
+    "lastName": "Pasinati",
+    "born": "1910-07-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (FW, club printed 'Triestina'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mario-perazzolo-1911",
+    "firstName": "Mario",
+    "lastName": "Perazzolo",
+    "born": "1911-06-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of italy (MF, club printed 'Genoa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mihaly-biro-1914",
+    "firstName": "Mihály",
+    "lastName": "Bíró",
+    "born": "1914-07-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (FW, club printed 'Ferencváros FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "laszlo-cseh-1910",
+    "firstName": "László",
+    "lastName": "Cseh",
+    "born": "1910-04-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (FW, club printed 'MTK Hungária FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozsef-palinkas-1912",
+    "firstName": "József",
+    "lastName": "Pálinkás",
+    "born": "1912-03-10",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (GK, club printed 'Szeged FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bela-sarosi-1919",
+    "firstName": "Béla",
+    "lastName": "Sárosi",
+    "born": "1919-05-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (MF, club printed 'Ferencváros FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ferenc-sas-1915",
+    "firstName": "Ferenc",
+    "lastName": "Sas",
+    "born": "1915-03-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (FW, club printed 'MTK Hungária FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pal-titkos-1908",
+    "firstName": "Pál",
+    "lastName": "Titkos",
+    "born": "1908-01-08",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (FW, club printed 'MTK Hungária FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyula-zsengeller-1915",
+    "firstName": "Gyula",
+    "lastName": "Zsengellér",
+    "born": "1915-12-27",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of hungary (FW, club printed 'Újpest FC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "argemiro-1915",
+    "firstName": "",
+    "lastName": "Argemiro",
+    "born": "1915-06-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Argemiro",
+    "notes": "R-130: 1938 World Cup squad of brazil (MF, club printed 'Portuguesa Santista'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "batatais-1910",
+    "firstName": "",
+    "lastName": "Batatais",
+    "born": "1910-05-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Batatais",
+    "notes": "R-130: 1938 World Cup squad of brazil (GK, club printed 'Fluminense'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "brandao-1911",
+    "firstName": "",
+    "lastName": "Brandão",
+    "born": "1911-04-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Brandão",
+    "notes": "R-130: 1938 World Cup squad of brazil (MF, club printed 'Corinthians'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "britto-1914",
+    "firstName": "",
+    "lastName": "Britto",
+    "born": "1914-05-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Britto",
+    "notes": "R-130: 1938 World Cup squad of brazil (MF, club printed 'America-RJ'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hercules-1912",
+    "firstName": "",
+    "lastName": "Hércules",
+    "born": "1912-07-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Hércules",
+    "notes": "R-130: 1938 World Cup squad of brazil (FW, club printed 'Fluminense'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jau-1909",
+    "firstName": "",
+    "lastName": "Jaú",
+    "born": "1909-12-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Jaú",
+    "notes": "R-130: 1938 World Cup squad of brazil (DF, club printed 'Corinthians'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lopes-1910",
+    "firstName": "",
+    "lastName": "Lopes",
+    "born": "1910-11-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Lopes",
+    "notes": "R-130: 1938 World Cup squad of brazil (FW, club printed 'Corinthians'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "machado-1909",
+    "firstName": "",
+    "lastName": "Machado",
+    "born": "1909-01-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Machado",
+    "notes": "R-130: 1938 World Cup squad of brazil (DF, club printed 'Fluminense'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "nariz-1912",
+    "firstName": "",
+    "lastName": "Nariz",
+    "born": "1912-12-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Nariz",
+    "notes": "R-130: 1938 World Cup squad of brazil (DF, club printed 'Botafogo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "peracio-1917",
+    "firstName": "",
+    "lastName": "Perácio",
+    "born": "1917-11-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Perácio",
+    "notes": "R-130: 1938 World Cup squad of brazil (FW, club printed 'Botafogo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roberto-1912",
+    "firstName": "",
+    "lastName": "Roberto",
+    "born": "1912-06-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Roberto",
+    "notes": "R-130: 1938 World Cup squad of brazil (FW, club printed 'São Cristóvão'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walter-1912",
+    "firstName": "",
+    "lastName": "Walter",
+    "born": "1912-07-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Walter",
+    "notes": "R-130: 1938 World Cup squad of brazil (GK, club printed 'Flamengo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "zeze-procopio-1913",
+    "firstName": "Zezé",
+    "lastName": "Procópio",
+    "born": "1913-08-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of brazil (MF, club printed 'Botafogo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henock-abrahamsson-1909",
+    "firstName": "Henock",
+    "lastName": "Abrahamsson",
+    "born": "1909-10-29",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (GK, club printed 'Gårda BK'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erik-almgren-1908",
+    "firstName": "Erik",
+    "lastName": "Almgren",
+    "born": "1908-01-28",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (MF, club printed 'AIK'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ake-andersson-1917",
+    "firstName": "Åke",
+    "lastName": "Andersson",
+    "born": "1917-04-22",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'GAIS'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "harry-andersson-1913",
+    "firstName": "Harry",
+    "lastName": "Andersson",
+    "born": "1913-03-07",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'IK Sleipner'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "curt-bergsten-1915",
+    "firstName": "Curt",
+    "lastName": "Bergsten",
+    "born": "1915-08-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'Landskrona BoIS') listed as a standby. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ivar-eriksson-1909",
+    "firstName": "Ivar",
+    "lastName": "Eriksson",
+    "born": "1909-12-25",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (DF, club printed 'Sandvikens IF'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "karl-erik-grahn-1914",
+    "firstName": "Karl-Erik",
+    "lastName": "Grahn",
+    "born": "1914-11-05",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (MF, club printed 'IF Elfsborg') listed as a standby. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "knut-hansson-1911",
+    "firstName": "Knut",
+    "lastName": "Hansson",
+    "born": "1911-05-09",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'Landskrona BoIS') listed as a standby. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sven-jacobsson-1914",
+    "firstName": "Sven",
+    "lastName": "Jacobsson",
+    "born": "1914-04-17",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (MF, club printed 'GAIS'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "olle-kallgren-1907",
+    "firstName": "Olle",
+    "lastName": "Källgren",
+    "born": "1907-09-07",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (DF, club printed 'Sandvikens IF'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arne-linderholm-1916",
+    "firstName": "Arne",
+    "lastName": "Linderholm",
+    "born": "1916-02-22",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (MF, club printed 'IK Sleipner'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erik-nilsson-1916",
+    "firstName": "Erik",
+    "lastName": "Nilsson",
+    "born": "1916-08-06",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (DF, club printed 'Malmö FF'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "harry-nilsson-1916",
+    "firstName": "Harry",
+    "lastName": "Nilsson",
+    "born": "1916-01-05",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (DF, club printed 'Landskrona BoIS') listed as a standby. Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arne-nyberg-1913",
+    "firstName": "Arne",
+    "lastName": "Nyberg",
+    "born": "1913-06-20",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'IFK Göteborg'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erik-persson-1909",
+    "firstName": "Erik",
+    "lastName": "Persson",
+    "born": "1909-11-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'AIK'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gustav-sjoberg-1913",
+    "firstName": "Gustav",
+    "lastName": "Sjöberg",
+    "born": "1913-03-23",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (GK, club printed 'AIK'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kurt-svanstrom-1915",
+    "firstName": "Kurt",
+    "lastName": "Svanström",
+    "born": "1915-03-24",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (MF, club printed 'Örgryte IS'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sven-unger-1865",
+    "firstName": "Sven",
+    "lastName": "Unger",
+    "born": "1865",
+    "country": "sweden",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'IK Sleipner') listed as a standby. No birth printed: placeholder year."
+  },
+  {
+    "id": "gustav-wetterstrom-1911",
+    "firstName": "Gustav",
+    "lastName": "Wetterström",
+    "born": "1911-10-15",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of sweden (FW, club printed 'IK Sleipner'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vojtech-bradac-1913",
+    "firstName": "Vojtěch",
+    "lastName": "Bradáč",
+    "born": "1913-10-06",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'SK Slavia Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "karel-burkert-1909",
+    "firstName": "Karel",
+    "lastName": "Burkert",
+    "born": "1909-12-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (GK, club printed 'SK Židenice'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "karel-cerny-1910",
+    "firstName": "Karel",
+    "lastName": "Černý",
+    "born": "1910-02-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (DF, club printed 'SK Slavia Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "vaclav-horak-1912",
+    "firstName": "Václav",
+    "lastName": "Horák",
+    "born": "1912-09-27",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'SK Slavia Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "karel-kolsky-1914",
+    "firstName": "Karel",
+    "lastName": "Kolský",
+    "born": "1914-09-21",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (MF, club printed 'AC Sparta Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "arnost-kreuz-1912",
+    "firstName": "Arnošt",
+    "lastName": "Kreuz",
+    "born": "1912-05-09",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'SK Pardubice'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "josef-ludl-1916",
+    "firstName": "Josef",
+    "lastName": "Ludl",
+    "born": "1916-06-03",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'Viktoria Žižkov'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "otakar-nozir-1917",
+    "firstName": "Otakar",
+    "lastName": "Nožíř",
+    "born": "1917-03-12",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (MF, club printed 'SK Slavia Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "josef-orth-1916",
+    "firstName": "Josef",
+    "lastName": "Orth",
+    "born": "1916-05-20",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (DF, club printed 'ŠK Slovan Bratislava'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "jan-riha-1915",
+    "firstName": "Jan",
+    "lastName": "Říha",
+    "born": "1915-11-11",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'AC Sparta Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "oldrich-rulc-1911",
+    "firstName": "Oldřich",
+    "lastName": "Rulc",
+    "born": "1911-03-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'SK Židenice'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "karel-senecky-1919",
+    "firstName": "Karel",
+    "lastName": "Senecký",
+    "born": "1919-03-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'AC Sparta Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "ladislav-simunek-1916",
+    "firstName": "Ladislav",
+    "lastName": "Šimůnek",
+    "born": "1916-10-04",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'SK Slavia Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "josef-zeman-1915",
+    "firstName": "Josef",
+    "lastName": "Zeman",
+    "born": "1915-01-23",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of czech-republic (staged as czech-republic) (FW, club printed 'AC Sparta Prague'). Birth from the en.wikipedia squads page. Czechoslovakia staged as czech-republic (schema proposal 8)."
+  },
+  {
+    "id": "georges-aeby-1910",
+    "firstName": "Georges",
+    "lastName": "Aeby",
+    "born": "1910-09-10",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Servette'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paul-aeby-1910",
+    "firstName": "Paul",
+    "lastName": "Aeby",
+    "born": "1910-09-10",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Young Boys Bern'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lauro-amado-1912",
+    "firstName": "Lauro",
+    "lastName": "Amadò",
+    "born": "1912-03-14",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Lugano'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erwin-ballabio-1918",
+    "firstName": "Erwin",
+    "lastName": "Ballabio",
+    "born": "1918-10-20",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (GK, club printed 'FC Grenchen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfred-bickel-1918",
+    "firstName": "Alfred",
+    "lastName": "Bickel",
+    "born": "1918-05-02",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alessandro-frigerio-1914",
+    "firstName": "Alessandro",
+    "lastName": "Frigerio",
+    "born": "1914-11-15",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Le Havre AC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tullio-grassi-1910",
+    "firstName": "Tullio",
+    "lastName": "Grassi",
+    "born": "1910-02-05",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Lugano'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "august-lehmann-1909",
+    "firstName": "August",
+    "lastName": "Lehmann",
+    "born": "1909-01-26",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (DF, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-lortscher-1913",
+    "firstName": "Ernst",
+    "lastName": "Lörtscher",
+    "born": "1913-03-15",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (MF, club printed 'Servette'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oscar-rauch-1914",
+    "firstName": "Oscar",
+    "lastName": "Rauch",
+    "born": "1914-03-20",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (MF, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eugen-rupf-1914",
+    "firstName": "Eugen",
+    "lastName": "Rupf",
+    "born": "1914-06-16",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hermann-springer-1908",
+    "firstName": "Hermann",
+    "lastName": "Springer",
+    "born": "1908-12-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (MF, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "adolf-stelzer-1908",
+    "firstName": "Adolf",
+    "lastName": "Stelzer",
+    "born": "1908-09-01",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (DF, club printed 'Lausanne Sports'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sirio-vernati-1907",
+    "firstName": "Sirio",
+    "lastName": "Vernati",
+    "born": "1907-05-12",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (MF, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fritz-wagner-1913",
+    "firstName": "Fritz",
+    "lastName": "Wagner",
+    "born": "1913-12-21",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Grasshopper Club Zürich'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "eugen-walaschek-1916",
+    "firstName": "Eugen",
+    "lastName": "Walaschek",
+    "born": "1916-06-20",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of switzerland (FW, club printed 'Servette'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-alonzo-1911",
+    "firstName": "Juan",
+    "lastName": "Alonzo",
+    "born": "1911-06-24",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Centro Gallego'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joaquin-arias-1914",
+    "firstName": "Joaquín",
+    "lastName": "Arias",
+    "born": "1914-11-12",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (MF, club printed 'Juventud Asturiana'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-ayra-1911",
+    "firstName": "Juan",
+    "lastName": "Ayra",
+    "born": "1911-06-23",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (GK, club printed 'Hispano America'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jacinto-barquin-1915",
+    "firstName": "Jacinto",
+    "lastName": "Barquín",
+    "born": "1915-09-03",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (DF, club printed 'Juventud Asturiana'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pedro-berges-1906",
+    "firstName": "Pedro",
+    "lastName": "Bergés",
+    "born": "1906",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (MF, club printed 'Iberia Havana'). Only the year is printed on the squads page."
+  },
+  {
+    "id": "benito-carvajales-1913",
+    "firstName": "Benito",
+    "lastName": "Carvajales",
+    "born": "1913-07-25",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (GK, club printed 'Centro Gallego'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "manuel-chorens-1916",
+    "firstName": "Manuel",
+    "lastName": "Chorens",
+    "born": "1916-01-22",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (DF, club printed 'Centro Gallego'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "tomas-fernandez-1915",
+    "firstName": "Tomás",
+    "lastName": "Fernández",
+    "born": "1915",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Centro Gallego'). Only the year is printed on the squads page."
+  },
+  {
+    "id": "pedro-ferrer-1908",
+    "firstName": "Pedro",
+    "lastName": "Ferrer",
+    "born": "1908",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Iberia Havana'). Only the year is printed on the squads page."
+  },
+  {
+    "id": "jose-magrina-1917",
+    "firstName": "José",
+    "lastName": "Magriñá",
+    "born": "1917-12-14",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Centro Gallego'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "carlos-oliveira-1865",
+    "firstName": "Carlos",
+    "lastName": "Oliveira",
+    "born": "1865",
+    "country": "cuba",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Hispano America'). No birth printed: placeholder year."
+  },
+  {
+    "id": "jose-antonio-rodriguez-1865",
+    "firstName": "José Antonio",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "cuba",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (MF, club printed 'Centro Gallego'). No birth printed: placeholder year."
+  },
+  {
+    "id": "hector-socorro-1912",
+    "firstName": "Héctor",
+    "lastName": "Socorro",
+    "born": "1912-06-26",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Iberia Havana'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "juan-tunas-1917",
+    "firstName": "Juan",
+    "lastName": "Tuñas",
+    "born": "1917-07-17",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of cuba (FW, club printed 'Centro Gallego'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-bastien-1915",
+    "firstName": "Jean",
+    "lastName": "Bastien",
+    "born": "1915-06-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (MF, club printed 'Marseille'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "abdelkader-ben-bouali-1912",
+    "firstName": "Abdelkader",
+    "lastName": "Ben Bouali",
+    "born": "1912-10-25",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (DF, club printed 'Marseille'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "francois-bourbotte-1913",
+    "firstName": "François",
+    "lastName": "Bourbotte",
+    "born": "1913-02-24",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (MF, club printed 'SC Fives'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "michel-brusseaux-1913",
+    "firstName": "Michel",
+    "lastName": "Brusseaux",
+    "born": "1913-03-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (FW, club printed 'FC Sète'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hector-cazenave-1914",
+    "firstName": "Hector",
+    "lastName": "Cazenave",
+    "born": "1914-04-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (DF, club printed 'FC Sochaux-Montbéliard'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "julien-darui-1916",
+    "firstName": "Julien",
+    "lastName": "Darui",
+    "born": "1916-02-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (GK, club printed 'Olympique Lillois'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "raoul-diagne-1910",
+    "firstName": "Raoul",
+    "lastName": "Diagne",
+    "born": "1910-11-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (MF, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oscar-heisserer-1914",
+    "firstName": "Oscar",
+    "lastName": "Heisserer",
+    "born": "1914-07-18",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (FW, club printed 'RC Strasbourg'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "lucien-jasseron-1913",
+    "firstName": "Lucien",
+    "lastName": "Jasseron",
+    "born": "1913-12-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (MF, club printed 'Le Havre AC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "auguste-jordan-1909",
+    "firstName": "Auguste",
+    "lastName": "Jordan",
+    "born": "1909-02-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (MF, club printed 'RC Paris'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ignace-kowalczyk-1913",
+    "firstName": "Ignace",
+    "lastName": "Kowalczyk",
+    "born": "1913-12-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (FW, club printed 'Metz'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "martin-povolny-1914",
+    "firstName": "Martin",
+    "lastName": "Povolny",
+    "born": "1914-07-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of france (DF, club printed 'Le Havre AC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andrei-barbulescu-1917",
+    "firstName": "Andrei",
+    "lastName": "Bărbulescu",
+    "born": "1917-03-25",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (MF, club printed 'Venus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ion-bogdan-1915",
+    "firstName": "Ion",
+    "lastName": "Bogdan",
+    "born": "1915-03-06",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (FW, club printed 'Rapid București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gheorghe-brandabura-1913",
+    "firstName": "Gheorghe",
+    "lastName": "Brandabura",
+    "born": "1913-02-23",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (MF, club printed 'Juventus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vasile-chiroiu-1910",
+    "firstName": "Vasile",
+    "lastName": "Chiroiu",
+    "born": "1910-08-13",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (DF, club printed 'Ripensia Timişoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "vintila-cossini-1913",
+    "firstName": "Vintilă",
+    "lastName": "Cossini",
+    "born": "1913-11-21",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (MF, club printed 'Rapid București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "mircea-david-1914",
+    "firstName": "Mircea",
+    "lastName": "David",
+    "born": "1914-10-16",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (GK, club printed 'Venus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "coloman-braun-bogdan-1905",
+    "firstName": "Coloman",
+    "lastName": "Braun-Bogdan",
+    "born": "1905-10-13",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (FW, club printed 'Juventus București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "iacob-felecan-1914",
+    "firstName": "Iacob",
+    "lastName": "Felecan",
+    "born": "1914-03-01",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (DF, club printed 'Victoria Cluj'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ioachim-moldoveanu-1913",
+    "firstName": "Ioachim",
+    "lastName": "Moldoveanu",
+    "born": "1913-08-17",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (FW, club printed 'Rapid București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "miklos-nagy-1918",
+    "firstName": "Miklós",
+    "lastName": "Nagy",
+    "born": "1918-01-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (FW, club printed 'Crişana Oradea'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dumitru-pavlovici-1912",
+    "firstName": "Dumitru",
+    "lastName": "Pavlovici",
+    "born": "1912-04-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (GK, club printed 'Ripensia Timişoara'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gyula-prassler-1916",
+    "firstName": "Gyula",
+    "lastName": "Prassler",
+    "born": "1916-01-16",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (FW, club printed 'AMEF Arad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gheorghe-rasinaru-1915",
+    "firstName": "Gheorghe",
+    "lastName": "Rășinaru",
+    "born": "1915-02-10",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (MF, club printed 'Rapid București'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-sadowski-1914",
+    "firstName": "Robert",
+    "lastName": "Sadowski",
+    "born": "1914-08-16",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of romania (GK, club printed 'AMEF Arad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wilhelm-hahnemann-1914",
+    "firstName": "Wilhelm",
+    "lastName": "Hahnemann",
+    "born": "1914-04-14",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (FW, club printed 'Admira Wien'). Birth from the en.wikipedia squads page. Vienna club in the 1938 Germany squad after the Anschluss; staged austria as the other Vienna-club men are (no birthplace read)."
+  },
+  {
+    "id": "albin-kitzinger-1912",
+    "firstName": "Albin",
+    "lastName": "Kitzinger",
+    "born": "1912-02-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (MF, club printed '1. FC Schweinfurt 05'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "andreas-kupfer-1914",
+    "firstName": "Andreas",
+    "lastName": "Kupfer",
+    "born": "1914-05-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (MF, club printed '1. FC Schweinfurt 05'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hans-mock-1906",
+    "firstName": "Hans",
+    "lastName": "Mock",
+    "born": "1906-12-09",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (MF, club printed 'SC Ostmark Wien'). Birth from the en.wikipedia squads page. Vienna club in the 1938 Germany squad after the Anschluss; staged austria as the other Vienna-club men are (no birthplace read)."
+  },
+  {
+    "id": "leopold-neumer-1919",
+    "firstName": "Leopold",
+    "lastName": "Neumer",
+    "born": "1919-02-08",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (FW, club printed 'SC Ostmark Wien'). Birth from the en.wikipedia squads page. Vienna club in the 1938 Germany squad after the Anschluss; staged austria as the other Vienna-club men are (no birthplace read)."
+  },
+  {
+    "id": "hans-pesser-1911",
+    "firstName": "Hans",
+    "lastName": "Pesser",
+    "born": "1911-11-07",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (FW, club printed 'Rapid Wien'). Birth from the en.wikipedia squads page. Vienna club in the 1938 Germany squad after the Anschluss; staged austria as the other Vienna-club men are (no birthplace read)."
+  },
+  {
+    "id": "stefan-skoumal-1909",
+    "firstName": "Stefan",
+    "lastName": "Skoumal",
+    "born": "1909-11-29",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (MF, club printed 'Rapid Wien'). Birth from the en.wikipedia squads page. Vienna club in the 1938 Germany squad after the Anschluss; staged austria as the other Vienna-club men are (no birthplace read)."
+  },
+  {
+    "id": "jakob-streitle-1916",
+    "firstName": "Jakob",
+    "lastName": "Streitle",
+    "born": "1916-12-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of germany (DF, club printed 'FC Bayern Munchen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "stanislaw-baran-1920",
+    "firstName": "Stanisław",
+    "lastName": "Baran",
+    "born": "1920-04-26",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Warszawianka Warszawa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "walter-brom-1921",
+    "firstName": "Walter",
+    "lastName": "Brom",
+    "born": "1921-02-14",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (GK, club printed 'Ruch Chorzów'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ewald-cebula-1917",
+    "firstName": "Ewald",
+    "lastName": "Cebula",
+    "born": "1917-03-22",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Śląsk Świętochłowice'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmund-giemsa-1912",
+    "firstName": "Edmund",
+    "lastName": "Giemsa",
+    "born": "1912-10-16",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (DF, club printed 'Ruch Chorzów'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "boleslaw-habowski-1914",
+    "firstName": "Bolesław",
+    "lastName": "Habowski",
+    "born": "1914-09-13",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Wisła Kraków'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jozef-korbas-1914",
+    "firstName": "Józef",
+    "lastName": "Korbas",
+    "born": "1914-11-11",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Cracovia'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kazimierz-lis-1910",
+    "firstName": "Kazimierz",
+    "lastName": "Lis",
+    "born": "1910-04-09",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (MF, club printed 'Warta Poznań'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antoni-lyko-1907",
+    "firstName": "Antoni",
+    "lastName": "Łyko",
+    "born": "1907-05-27",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Wisła Kraków'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edward-madejski-1914",
+    "firstName": "Edward",
+    "lastName": "Madejski",
+    "born": "1914-08-11",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (GK, club printed ''). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "erwin-nyc-1914",
+    "firstName": "Erwin",
+    "lastName": "Nyc",
+    "born": "1914-05-24",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (MF, club printed 'Polonia Warszawa'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "leonard-piatek-1913",
+    "firstName": "Leonard",
+    "lastName": "Piątek",
+    "born": "1913-10-03",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'AKS Chorzów'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "wilhelm-piec-1915",
+    "firstName": "Wilhelm",
+    "lastName": "Piec",
+    "born": "1915-01-07",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (MF, club printed 'Naprzód Lipiny'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "edmund-tworz-1914",
+    "firstName": "Edmund",
+    "lastName": "Twórz",
+    "born": "1914-02-12",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (DF, club printed 'Warta Poznań'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernst-wilimowski-1916",
+    "firstName": "Ernst",
+    "lastName": "Wilimowski",
+    "born": "1916-06-23",
+    "country": "poland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of poland (FW, club printed 'Ruch Chorzów'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "knut-brynildsen-1917",
+    "firstName": "Knut",
+    "lastName": "Brynildsen",
+    "born": "1917-07-23",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (FW, club printed 'Fredrikstad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "kristian-henriksen-1911",
+    "firstName": "Kristian",
+    "lastName": "Henriksen",
+    "born": "1911-03-03",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (MF, club printed 'Lyn'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arne-ileby-1913",
+    "firstName": "Arne",
+    "lastName": "Ileby",
+    "born": "1913-12-02",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (FW, club printed 'Fredrikstad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rolf-johannessen-1910",
+    "firstName": "Rolf",
+    "lastName": "Johannessen",
+    "born": "1910-03-15",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (DF, club printed 'Fredrikstad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sverre-nordby-1910",
+    "firstName": "Sverre",
+    "lastName": "Nordby",
+    "born": "1910-03-13",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (GK, club printed 'Mjøndalen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "roald-amundsen-1913",
+    "firstName": "Roald",
+    "lastName": "Amundsen",
+    "born": "1913-09-18",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (DF, club printed 'Mjøndalen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "oddmund-andersen-1915",
+    "firstName": "Oddmund",
+    "lastName": "Andersen",
+    "born": "1915-12-21",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (DF, club printed 'Mjøndalen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "gunnar-andreassen-1913",
+    "firstName": "Gunnar",
+    "lastName": "Andreassen",
+    "born": "1913-01-05",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (MF, club printed 'Fredrikstad'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hjalmar-andresen-1914",
+    "firstName": "Hjalmar",
+    "lastName": "Andresen",
+    "born": "1914-07-18",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (FW, club printed 'Sarpsborg'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "anker-kihle-1917",
+    "firstName": "Anker",
+    "lastName": "Kihle",
+    "born": "1917-04-19",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (GK, club printed 'Storm'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sverre-berglie-1910",
+    "firstName": "Sverre",
+    "lastName": "Berglie",
+    "born": "1910-10-21",
+    "country": "norway",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of norway (MF, club printed 'Drafn'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-braet-1912",
+    "firstName": "Robert",
+    "lastName": "Braet",
+    "born": "1912-02-11",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (GK, club printed 'Cercle Brugge'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "fernand-buyle-1918",
+    "firstName": "Fernand",
+    "lastName": "Buyle",
+    "born": "1918-03-03",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'Daring Club de Bruxelles'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arthur-ceuleers-1916",
+    "firstName": "Arthur",
+    "lastName": "Ceuleers",
+    "born": "1916-02-28",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "pierre-dalem-1912",
+    "firstName": "Pierre",
+    "lastName": "Dalem",
+    "born": "1912-03-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (MF, club printed 'Standard Liège'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alfons-de-winter-1908",
+    "firstName": "Alfons",
+    "lastName": "De Winter",
+    "born": "1908-09-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (MF, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-fievez-1910",
+    "firstName": "Jean",
+    "lastName": "Fievez",
+    "born": "1910-11-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'White Star Brussels'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frans-gommers-1917",
+    "firstName": "Frans",
+    "lastName": "Gommers",
+    "born": "1917-04-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (DF, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "paul-henry-1912",
+    "firstName": "Paul",
+    "lastName": "Henry",
+    "born": "1912-09-06",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (MF, club printed 'Daring Club de Bruxelles'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hendrik-isemborghs-1914",
+    "firstName": "Hendrik",
+    "lastName": "Isemborghs",
+    "born": "1914-01-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "joseph-nelis-1917",
+    "firstName": "Joseph",
+    "lastName": "Nelis",
+    "born": "1917-04-01",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'Berchem Sport'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "robert-paverick-1912",
+    "firstName": "Robert",
+    "lastName": "Paverick",
+    "born": "1912-11-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (DF, club printed 'Royal Antwerp'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "jean-petit-1914",
+    "firstName": "Jean",
+    "lastName": "Petit",
+    "born": "1914-02-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (DF, club printed 'Standard Liège'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "corneel-seys-1912",
+    "firstName": "Corneel",
+    "lastName": "Seys",
+    "born": "1912-02-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (DF, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "emile-stijnen-1907",
+    "firstName": "Émile",
+    "lastName": "Stijnen",
+    "born": "1907-11-02",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (MF, club printed 'Olympic Charleroi'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "john-van-alphen-1914",
+    "firstName": "John",
+    "lastName": "Van Alphen",
+    "born": "1914-06-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (MF, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "charles-vanden-wouwer-1916",
+    "firstName": "Charles",
+    "lastName": "Vanden Wouwer",
+    "born": "1916-09-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of belgium (FW, club printed 'Beerschot'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "dick-been-1909",
+    "firstName": "Dick",
+    "lastName": "Been",
+    "born": "1909-07-02",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (DF, club printed 'Ajax Amsterdam'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bertus-caldenhove-1914",
+    "firstName": "Bertus",
+    "lastName": "Caldenhove",
+    "born": "1914-01-19",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (DF, club printed 'DWS'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "piet-de-boer-1919",
+    "firstName": "Piet",
+    "lastName": "de Boer",
+    "born": "1919-10-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'KFC'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "bertus-de-harder-1920",
+    "firstName": "Bertus",
+    "lastName": "de Harder",
+    "born": "1920-01-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'VUC Den Haag'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "arie-de-winter-1913",
+    "firstName": "Arie",
+    "lastName": "de Winter",
+    "born": "1913-10-27",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'HFC Haarlem'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "daaf-drok-1914",
+    "firstName": "Daaf",
+    "lastName": "Drok",
+    "born": "1914-05-23",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'RFC Rotterdam'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frans-hogenbirk-1919",
+    "firstName": "Frans",
+    "lastName": "Hogenbirk",
+    "born": "1919-03-18",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (MF, club printed 'Be Quick 1887'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "niek-michel-1912",
+    "firstName": "Niek",
+    "lastName": "Michel",
+    "born": "1912-09-30",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (GK, club printed 'VSV Velsen'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "klaas-ooms-1916",
+    "firstName": "Klaas",
+    "lastName": "Ooms",
+    "born": "1916-06-09",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'DWS'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "rene-pijpers-1917",
+    "firstName": "René",
+    "lastName": "Pijpers",
+    "born": "1917-09-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (MF, club printed 'RFC Roermond'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "hendrikus-plenter-1913",
+    "firstName": "Hendrikus",
+    "lastName": "Plenter",
+    "born": "1913-06-23",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (DF, club printed 'Be Quick 1887'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "piet-punt-1909",
+    "firstName": "Piet",
+    "lastName": "Punt",
+    "born": "1909-02-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'DFC Dordrecht'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frans-van-der-veen-1918",
+    "firstName": "Frans",
+    "lastName": "van der Veen",
+    "born": "1918-03-25",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'Heracles Almelo'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "henk-van-spaandonck-1913",
+    "firstName": "Henk",
+    "lastName": "van Spaandonck",
+    "born": "1913-06-25",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of netherlands (FW, club printed 'Neptunus Rotterdam'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "sutan-anwar-1914",
+    "firstName": "Sutan",
+    "lastName": "Anwar",
+    "born": "1914-03-21",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (MF, club printed 'VIOS Batavia'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "leen-van-beuzekom-1865",
+    "firstName": "Leen",
+    "lastName": "van Beuzekom",
+    "born": "1865",
+    "country": "indonesia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (GK, club printed 'Hercules Batavia'). No birth printed: placeholder year. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "gerrit-faulhaber-1912",
+    "firstName": "Gerrit",
+    "lastName": "Faulhaber",
+    "born": "1912-09-22",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (MF, club printed 'Go Ahead Semarang'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "jan-harting-1865",
+    "firstName": "Jan",
+    "lastName": "Harting",
+    "born": "1865",
+    "country": "indonesia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (DF, club printed 'HBS Soerabaja'). No birth printed: placeholder year. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "frans-g-hukom-1915",
+    "firstName": "Frans G.",
+    "lastName": "Hukom",
+    "born": "1915-09-28",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (DF, club printed 'Sparta Bandung'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "frans-meeng-1910",
+    "firstName": "Frans",
+    "lastName": "Meeng",
+    "born": "1910-01-18",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (MF, club printed 'SVBB Batavia'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "achmad-nawir-1912",
+    "firstName": "Achmad",
+    "lastName": "Nawir",
+    "born": "1912-06-30",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (MF, club printed 'HBS Soerabaja'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "isaak-pattiwael-1914",
+    "firstName": "Isaak",
+    "lastName": "Pattiwael",
+    "born": "1914-02-23",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'Jong Ambon Batavia'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "jack-samuels-1918",
+    "firstName": "Jack",
+    "lastName": "Samuels",
+    "born": "1918-03-29",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (DF, club printed 'Excelsior Soerabaja'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "suvarte-soedarmadji-1915",
+    "firstName": "Suvarte",
+    "lastName": "Soedarmadji",
+    "born": "1915-12-06",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'HBS Soerabaja'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "tan-hong-djien-1916",
+    "firstName": "Hong Djien",
+    "lastName": "Tan",
+    "born": "1916-01-12",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Tan Hong Djien",
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'Tiong Hoa Soerabaja'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read). Name order as printed; family name taken as Tan."
+  },
+  {
+    "id": "tan-mo-heng-1913",
+    "firstName": "Mo Heng",
+    "lastName": "Tan",
+    "born": "1913-02-28",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Tan Mo Heng",
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (GK, club printed 'HCTNH Soerabaja'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read). Name order as printed; family name taken as Tan."
+  },
+  {
+    "id": "tan-see-han-1910",
+    "firstName": "See Han",
+    "lastName": "Tan",
+    "born": "1910",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "knownAs": "Tan See Han",
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'Gie Hoo Soerabaja'). Only the year is printed on the squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read). Name order as printed; family name taken as Tan."
+  },
+  {
+    "id": "rudi-telwe-1865",
+    "firstName": "Rudi",
+    "lastName": "Telwe",
+    "born": "1865",
+    "country": "indonesia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'HBS Soerabaja'). No birth printed: placeholder year. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "g-van-den-burgh-1865",
+    "firstName": "G.",
+    "lastName": "Van Den Burgh",
+    "born": "1865",
+    "country": "indonesia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'SVV Semarang'). No birth printed: placeholder year. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
+  },
+  {
+    "id": "hendrikus-zomers-1912",
+    "firstName": "Hendrikus",
+    "lastName": "Zomers",
+    "born": "1912-11-19",
+    "country": "indonesia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: 1938 World Cup squad of dutch-east-indies (staged as indonesia) (FW, club printed 'Hercules Batavia'). Birth from the en.wikipedia squads page. Dutch East Indies staged as indonesia (core has no Dutch East Indies; nationality as the team, no birthplace read)."
   }
 ]

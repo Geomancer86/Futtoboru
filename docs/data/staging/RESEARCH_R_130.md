@@ -34,3 +34,18 @@ Every row: W+D+L = P and 2W+D = Pts, points non-increasing, 16 clubs x 30 matche
 1. Cuban and Dutch East Indies football clubs/places (needs non-English sources) and the clubs left in the gap list.
 2. Serie A 1938-39 to 1941-42 (Bologna 1938-39, Ambrosiana-Inter 1939-40, Bologna 1940-41, Roma 1941-42) with tables.
 3. 1938 World Cup managers and referees as persons (Pozzo, Dietz, Pimenta, Langenus, Barlassina...).
+
+## Fold (R-130, 2026-12-02)
+- `incoming/R-130/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 199 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938/squads.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `afonsinho-1914` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `niginho-1912` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tim-1915` differs from the top-level record (top-level kept, sources/notes merged)

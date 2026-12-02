@@ -3712,5 +3712,15 @@
     ],
     "notes": "PM (R-124 flag): same goalkeeper; Wikipedia gives 20 Nov 1902.",
     "applied": true
+  },
+  {
+    "keep": "iuliu-baratky-1910",
+    "drop": "gyula-baratky-1910",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM (R-130 flag): same man, born 14 May 1910; the 1938 XIs use the Romanian id.",
+    "applied": true
   }
 ]

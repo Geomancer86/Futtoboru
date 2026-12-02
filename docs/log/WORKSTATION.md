@@ -450,3 +450,4 @@
 - 2026-12-02 · MERGE · R-127 @ 72cdc9da, folded (29 corrections) · Austria XIs confirmed, Austria 1914-30, Hungary squads, Mitropa rounds; 1930 Mitropa final re-dated; validate 0 errors. CLAIM R-130 1938 World Cup. Queued R-132.
 - 2026-12-02 · MERGE · R-129 @ d8ecd5da, folded · South America 1936-40; validate 0 errors. CLAIM R-133 Spain 1929-40.
 - 2026-12-02 · MERGE · R-131 @ de5f3a9d, folded (84 corrections) · Wales 1921-39; validate 0 errors. CLAIM R-134 England 1939-46.
+- 2026-12-02 · MERGE · R-130 @ 2d5437ab, folded; Baratky duplicate merged · 1938 World Cup + Serie A 1935-39; validate 0 errors. CLAIM R-132 Austria 1931-38 + Hungary internationals.

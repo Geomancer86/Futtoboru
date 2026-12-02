@@ -4316,5 +4316,110 @@
       "https://es.wikipedia.org/wiki/Club_Cerro_Porteño"
     ],
     "notes": "R-129: Name from the Cerro Porteño page; the page does not say when the ground opened; capacity and coordinates not read."
+  },
+  {
+    "id": "parc-des-princes-1932",
+    "name": "Parc des Princes (1932 stadium)",
+    "opened": 1932,
+    "capacity": 40000,
+    "ownedByClub": false,
+    "description": "Paris stadium rebuilt on the Parc des Princes velodrome site and opened on 23 April 1932; Red Star, Racing and Stade Français shared it until 1966.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    ],
+    "notes": "R-130: capacity 40,000 including 26,000 seats and owner the Council of Paris (page); tenants Red Star (first game 4-2 v Athletic Bilbao on 9 October 1932), Racing (first league match 23 October 1932) and Stade Français. 1938 World Cup: Switzerland v Germany (4 June, replay 9 June) and the Hungary v Sweden semi-final (16 June). No coordinates on the page; architect not given for 1932. The earlier velodrome is staged as parc-des-princes-velodrome."
+  },
+  {
+    "id": "stade-velodrome-marseille",
+    "name": "Stade Vélodrome (Marseille)",
+    "opened": 1937,
+    "ownedByClub": false,
+    "description": "Marseille stadium opened on 13 June 1937 (architect Henri Ploquin), home of Olympique de Marseille.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_V%C3%A9lodrome"
+    ],
+    "notes": "R-130: owner the city of Marseille; tenant Olympique de Marseille from 1937. Coordinates on the page 43.26972 N, 5.39583 E. Capacity in 1938 not stated; 1938 World Cup matches Italy 2-1 Norway (5 June) and the Italy 2-1 Brazil semi-final (16 June)."
+  },
+  {
+    "id": "parc-lescure-bordeaux",
+    "name": "Parc Lescure (Bordeaux)",
+    "opened": 1938,
+    "capacity": 25000,
+    "ownedByClub": false,
+    "description": "Bordeaux stadium on a cycle track opened on 30 March 1924, rebuilt as a stadium opened on 12 June 1938 (architects Jacques d'Welles and Raoul Jourde).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_Lescure"
+    ],
+    "notes": "R-130: capacity 25,000 originally (1938); owner the city of Bordeaux; tenants Girondins de Bordeaux from 1938. Coordinates on the page 44.82917 N, 0.59778 W. The page lists the 12 June 1938 Brazil v Czechoslovakia quarter-final (22,021) as played there although it gives 12 June as the opening of the rebuilt stadium; the replay (14 June, 18,141) and the third-place match (19 June, 12,000) followed."
+  },
+  {
+    "id": "stade-de-la-meinau",
+    "name": "Stade de la Meinau (Strasbourg)",
+    "opened": 1914,
+    "capacity": 30000,
+    "ownedByClub": false,
+    "description": "Strasbourg stadium opened in 1914 (completed 1921), home of RC Strasbourg from 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    ],
+    "notes": "R-130: owner the town of Strasbourg; 30,000 on completion in 1921 (no 1938 figure); coordinates 48.56000 N, 7.75500 E. 1938 World Cup: Brazil 6-5 Poland a.e.t. on 5 June (13,452 on the knockout page)."
+  },
+  {
+    "id": "stade-chapou-toulouse",
+    "name": "Stade du T.O.E.C. (Stade Chapou), Toulouse",
+    "opened": 1908,
+    "capacity": 15000,
+    "ownedByClub": false,
+    "description": "Toulouse stadium of the T.O.E.C. club, opened in 1908 and renovated in 1922, later named Stade Chapou; demolished in 1965.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Chapou",
+      "https://en.wikipedia.org/wiki/Stadium_Municipal"
+    ],
+    "notes": "R-130: capacity 15,000; tenants Toulouse olympique employes club (rugby, 1912-65) and Toulouse FC (1937-49); coordinates 43.60861 N, 1.41917 E (43 36 31 N, 1 25 9 E on the page). Used in 1938 because the new Stadium Municipal was still unfinished: Cuba v Romania 3-3 (5 June, 7,000) and the replay 2-1 (9 June, 8,000)."
+  },
+  {
+    "id": "stade-jules-deschaseaux-le-havre",
+    "name": "Stade Jules Deschaseaux (Le Havre)",
+    "opened": 1932,
+    "capacity": 16382,
+    "ownedByClub": false,
+    "description": "Le Havre stadium opened in 1932, home of Le Havre AC until 2012 (called Stade municipal in 1938).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Jules_Deschaseaux"
+    ],
+    "notes": "R-130: capacity 16,382 (page infobox, today); tenant Le Havre AC 1932-2012; coordinates 49 30 07 N, 0 10 16 E. 1938 World Cup: Czechoslovakia 3-0 Netherlands a.e.t. on 5 June (11,000)."
+  },
+  {
+    "id": "stade-auguste-delaune-reims",
+    "name": "Vélodrome Municipal (Stade Auguste-Delaune), Reims",
+    "opened": 1935,
+    "ownedByClub": false,
+    "description": "Reims stadium opened on 2 June 1935, called Stade Municipal 1935-45 (the page does not clearly say it is the Vélodrome Municipal of 1938).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Auguste-Delaune"
+    ],
+    "notes": "R-130: owner the city of Reims; tenant Stade de Reims from 1935; capacity today 21,029 (none for 1938); coordinates 49 14 48 N, 4 1 30 E. 1938 World Cup: Hungary 6-0 Dutch East Indies on 5 June (9,000). Match venue name \"Vélodrome Municipal\" as on the knockout page; identification with this ground is the page navbox only."
+  },
+  {
+    "id": "stade-victor-boucquey-lille",
+    "name": "Stade Victor Boucquey (Lille)",
+    "opened": 1902,
+    "capacity": 15000,
+    "description": "Lille stadium opened in 1902, home of Olympique Lillois (1907-44) and Lille OSC (1944-74); demolished in 1975.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Victor_Boucquey"
+    ],
+    "notes": "R-130: capacity 15,000; coordinates 50 38 15 N, 3 2 10 E; owner not stated. 1938 World Cup: Hungary 2-0 Switzerland quarter-final on 12 June (15,000)."
+  },
+  {
+    "id": "stade-du-fort-carre-antibes",
+    "name": "Stade du Fort Carré (Antibes)",
+    "opened": 1935,
+    "capacity": 7000,
+    "description": "Antibes stadium opened in 1935 (renovated 1945), home of FC Antibes.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_du_Fort-Carr%C3%A9"
+    ],
+    "notes": "R-130: capacity 7,000; coordinates 43.59083 N, 7.12556 E; owner not stated. 1938 World Cup: Sweden 8-0 Cuba quarter-final on 12 June (7,000)."
   }
 ]
