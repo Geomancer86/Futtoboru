@@ -1,0 +1,36 @@
+[
+  {
+    "club": "celtic",
+    "players": [
+      "john-bonnar-1924",
+      "mike-haughney-1926",
+      "frank-meechan-1929",
+      "bobby-evans-1927",
+      "jock-stein-1922",
+      "bertie-peacock-1928",
+      "john-higgins-1933",
+      "willie-fernie-1928",
+      "sean-fallon-1922",
+      "charlie-tully-1924",
+      "neil-mochan-1927"
+    ],
+    "notes": "R-158: the XI of the 1954 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1954_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "fred-martin-1929",
+      "jimmy-mitchell-1924",
+      "dave-caldwell-1932",
+      "jack-allister-1927",
+      "alec-young-1925",
+      "archie-glen-1929",
+      "graham-leggat-1934",
+      "george-hamilton-1917",
+      "paddy-buckley-1925",
+      "jim-clunie-1933",
+      "jack-hather-1926"
+    ],
+    "notes": "R-158: the XI of the 1954 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1954_Scottish_Cup_final ; see the final event for scorers and the manager."
+  }
+]
