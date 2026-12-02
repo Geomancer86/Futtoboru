@@ -3260,5 +3260,617 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
     ],
     "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990): gold Iran, silver North Korea, bronze South Korea; Thailand lost the bronze match (fourth place not explicitly printed). Venues: Workers' Stadium (80,000), Fengtai Stadium (30,000), Xiannongtan Stadium (24,000), Shijingshan Stadium (20,000), Haidian Stadium (10,000). Four groups (A South Korea, China, Singapore, Pakistan; B Iran, North Korea, Malaysia; C Kuwait, Thailand, Yemen, Hong Kong; D Saudi Arabia, Japan, Bangladesh). Attendances, line-ups and top scorers not printed."
+  },
+  {
+    "id": "press-1987-mexico-primera-1986-87-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-05-15",
+    "effective": "1987-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-mexico-primera-1986-87-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%9387_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1986-87: Four groups of five (group 4 of six), 40 matches each. two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 Tecos 40-12-15-13 54:55 39 ; 2 Monterrey 40-15-9-16 48:55 39 ; 3 Toluca 40-7-23-10 35:41 37 ; 4 Atlante 40-11-12-17 36:39 34 ; 5 Necaxa 40-8-17-15 33:48 33 | Group 2: 1 Guadalajara 40-21-13-6 63:28 55 ; 2 UANL 40-14-16-10 58:53 44 ; 3 Tampico Madero 40-16-9-15 60:59 41 ; 4 Deportivo Neza 40-14-11-15 40:43 39 ; 5 Leon 40-12-8-20 42:57 32 | Group 3: 1 Morelia 40-18-11-11 52:47 47 ; 2 Puebla 40-15-12-13 61:48 42 ; 3 UNAM 40-14-12-14 39:38 40 ; 4 U. de G. 40-10-16-14 44:50 36 ; 5 Atlas 40-11-11-18 46:57 33 | Group 4: 1 Cruz Azul 40-19-16-5 53:32 54 ; 2 America 40-18-16-6 60:33 52 ; 3 Atletico Potosino 40-13-16-11 40:46 42 ; 4 Irapuato 40-9-18-13 45:49 36 ; 5 Angeles 40-9-16-15 40:49 34 ; 6 Cobras 40-8-15-17 36:58 31. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 985, total GA 985 (equal)."
+  },
+  {
+    "id": "press-1988-mexico-primera-1987-88-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-05-15",
+    "effective": "1988-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-mexico-primera-1987-88-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%9388_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1987-88: Four groups of five, 38 matches each. two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 Guadalajara 38-17-12-9 54:35 46 ; 2 UNAM 38-15-15-8 82:55 45 ; 3 Atlante 38-15-10-13 68:62 40 ; 4 Tampico Madero 38-7-18-13 50:62 32 ; 5 Angeles 38-9-12-17 57:79 30 | Group 2: 1 U. de G. 38-20-10-8 77:48 50 ; 2 Tecos 38-18-10-10 59:41 46 ; 3 Cruz Azul 38-14-12-12 58:56 40 ; 4 Atlas 38-11-12-15 62:71 34 ; 5 Atletico Potosino 38-7-15-16 34:55 29 | Group 3: 1 America 38-24-7-7 86:39 55 ; 2 Puebla 38-13-12-13 58:51 38 ; 3 Necaxa 38-12-13-13 49:64 37 ; 4 Deportivo Neza 38-12-11-15 46:60 35 ; 5 Irapuato 38-12-7-19 40:67 31 | Group 4: 1 Morelia 38-14-13-11 58:43 41 ; 2 Toluca 38-16-7-15 49:50 39 ; 3 UANL 38-12-8-18 51:65 32 ; 4 Monterrey 38-9-13-16 55:65 31 ; 5 Correcaminos 38-10-9-19 39:64 29. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 1132, total GA 1132 (equal)."
+  },
+  {
+    "id": "press-1989-mexico-primera-1988-89-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-05-15",
+    "effective": "1989-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-mexico-primera-1988-89-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%9389_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1988-89: Four groups of five, 38 matches each. two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 America 38-17-9-12 58:39 43 ; 2 Cruz Azul 38-16-11-11 68:59 43 ; 3 Toluca 38-11-10-17 58:67 32 ; 4 Irapuato 38-9-14-15 43:57 32 ; 5 Monterrey 38-7-15-16 44:66 29 | Group 2: 1 Puebla 38-20-13-5 73:31 53 ; 2 Atlante 38-20-9-9 59:41 49 ; 3 U. de G. 38-15-11-12 48:51 41 ; 4 UANL 38-11-11-16 38:60 33 ; 5 Santos 38-7-15-16 31:56 29 | Group 3: 1 Tampico Madero 38-20-7-11 87:56 47 ; 2 Guadalajara 38-19-9-10 66:43 47 ; 3 Necaxa 38-17-11-10 57:38 45 ; 4 Morelia 38-12-17-9 60:53 41 ; 5 Atletico Potosino 38-6-10-22 31:68 22 | Group 4: 1 UNAM 38-13-15-10 42:30 41 ; 2 Tecos 38-13-12-13 51:51 38 ; 3 Cobras 38-8-19-11 44:56 35 ; 4 UAT 38-11-12-15 48:58 34 ; 5 Atlas 38-9-8-21 47:73 26. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 1053, total GA 1053 (equal)."
+  },
+  {
+    "id": "press-1990-mexico-primera-1989-90-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-15",
+    "effective": "1990-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-mexico-primera-1989-90-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1989-90: Four groups of five, 38 matches each. two points a win. Group tables as printed (pos team P-W-D-L GF:GA Pts): Group 1: 1 UNAM 38-15-16-7 59:38 46 ; 2 Puebla 38-17-12-9 57:42 46 ; 3 Monterrey 38-15-12-11 57:51 42 ; 4 Morelia 38-14-11-13 44:42 39 ; 5 Irapuato 38-10-17-11 38:42 37 | Group 2: 1 U. de G. 38-14-12-12 47:45 40 ; 2 Toluca 38-11-16-11 42:33 38 ; 3 Santos 38-11-12-15 38:49 34 ; 4 Cruz Azul 38-8-17-13 47:62 33 ; 5 Atlante 38-9-10-19 36:50 28 | Group 3: 1 America 38-16-16-6 70:45 48 ; 2 Correcaminos 38-14-12-12 34:36 40 ; 3 Atlas 38-10-17-11 32:29 37 ; 4 Tecos 38-9-16-13 45:53 34 ; 5 Tampico Madero 38-9-11-18 29:48 29 | Group 4: 1 UANL 38-14-12-12 62:64 40 ; 2 Necaxa 38-11-17-10 38:34 39 ; 3 Guadalajara 38-10-18-10 41:42 38 ; 4 Cobras 38-12-14-12 43:48 38 ; 5 Veracruz 38-11-12-15 53:59 34. Checked in code: every row W+D+L = P and 2W+D = Pts; total GF 912, total GA 912 (equal)."
+  },
+  {
+    "id": "press-1987-0607-mexico-primera-1986-87-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-06-07",
+    "effective": "1987-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-0607-mexico-primera-1986-87-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986%E2%80%9387_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1986-87"
+    ],
+    "notes": "R-223: Mexican Primera Division 1986-87, title: Guadalajara (9th title as printed), Leon and Cobras relegated. 434 matches, 1,024 goals (2.36 a match). Liguilla (quarter-finals first legs 20-21 May 1987, second legs 23-24 May; semi-finals 28 and 31 May): the Spanish page gives Guadalajara 4-3 Monterrey on aggregate and Cruz Azul 2-2 Tecos UAG on aggregate (Cruz Azul through on penalties); the other ties and every semi-final score could not be read reliably; the English page's bracket is unlabelled. Final: first leg 4 June 1987, Estadio Azteca, Mexico City (100,000): Cruz Azul 2-1 Guadalajara (Ignacio Flores 8' pen., Jose Juan Morales 87'; Luis Antonio Valdez 28'); second leg 7 June 1987, Estadio Jalisco, Guadalajara (56,713): Guadalajara 3-0 Cruz Azul (Fernando Quirarte 29', Eduardo de la Torre 46', 55'); Guadalajara 4-2 on aggregate. Per the infobox Morelia and Cruz Azul entered the CONCACAF Champions' Cup. Top scorer not printed."
+  },
+  {
+    "id": "press-1988-0703-mexico-primera-1987-88-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-07-03",
+    "effective": "1988-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0703-mexico-primera-1987-88-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987%E2%80%9388_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1987-88"
+    ],
+    "notes": "R-223: Mexican Primera Division 1987-88, title: America (7th title as printed); Correcaminos UAT finished last (20th, 29 points) and was relegated but bought the Deportivo Neza franchise to stay up; Angeles was sold, moved to Torreon and became Santos. UNAM and U. de G. went to the CONCACAF Champions' Cup. Liguilla: quarter-finals 15-16 and 18-19 June 1988 (America beat Puebla 6-2 on aggregate, legs 2-2 and 4-0 as the bracket's numbers read; the other ties not reliably read); semi-finals 23 and 26 June (America 5-5 Morelia on aggregate, America through 3-1 on penalties; UNAM the other finalist, legs not clearly printed). Final: first leg 30 June 1988, Estadio Olimpico Universitario (73,000): UNAM 1-0 America (Luis Flores 29'; ref. Marco Antonio Dorantes); second leg 3 July 1988, Estadio Azteca (114,600): America 4-1 UNAM (Gonzalo Farfan 24', 50', Adrian Camacho 51', Antonio Carlos Santos 66'; Luis Flores 35'; ref. Fermin Ramirez); America 4-2 on aggregate. Top scorer not printed."
+  },
+  {
+    "id": "press-1989-0716-mexico-primera-1988-89-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-07-16",
+    "effective": "1989-07-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-0716-mexico-primera-1988-89-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988%E2%80%9389_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1988-89, title: America (8th title as printed); Atletico Potosino relegated. 406 matches, 1,134 goals (2.79 a match); results matrix printed (updated to 18 June 1989). Liguilla semi-final groups of four, six matches each (as printed): Group 1: America 6-3-2-1 12:6 8; Guadalajara 6-4-0-2 9:4 8; Puebla 6-1-3-2 7:10 5; Tecos 6-1-1-4 4:12 3 | Group 2: Cruz Azul 6-4-0-2 10:9 8; Tampico Madero 6-3-1-2 9:10 7; UNAM 6-2-2-2 12:7 6; Atlante 6-0-3-3 9:14 3; leg-by-leg semi-final results not printed. Final: first leg Cruz Azul 2-3 America (Porfirio Jimenez 45', Narciso Cuevas 47'; Luis Roberto Alves 1', Carlos Hermosillo 31', Antonio Carlos Santos 58'; date, stadium not printed); second leg 16 July 1989, Estadio Azteca, Mexico City: America 2-2 Cruz Azul (Juan Hernandez 6', Carlos Hermosillo 77'; Patricio Hernandez 20', Ricardo Mojica 27'; ref. Jose Antonio Garza y Ochoa); America 5-4 on aggregate."
+  },
+  {
+    "id": "press-1990-0526-mexico-primera-1989-90-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-26",
+    "effective": "1990-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0526-mexico-primera-1989-90-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989%E2%80%9390_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-223: Mexican Primera Division 1989-90, title: Puebla (2nd title as printed); Atlante relegated (relocated from Mexico City to Queretaro; Queretaro then bought the Tampico Madero franchise for 1990-91). Playoff teams (names only; the quarter-final and semi-final bracket is flattened on the page): UNAM, Necaxa, Puebla, UAT, Toluca, America, U. de G. and UANL. Final: first leg 23 May 1990, Estadio Jalisco, Guadalajara: U. de G. 1-2 Puebla (Octavio Mora 33'; Jorge Aravena 39', Carlos Poblete 62'); second leg 26 May 1990, Estadio Cuauhtemoc, Puebla: Puebla 4-3 U. de G. (Javier Hernandez 33', Jorge Aravena 39', 72', Carlos Poblete 83'; Roberto Ruiz Esparza 25' own goal, Daniel Guzman 32', Jorge Davalos 85'); Puebla 6-4 on aggregate. Top scorer not printed."
+  },
+  {
+    "id": "press-1988-copa-mexico-1987-88-1989-90-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-06-30",
+    "effective": "1988-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-copa-mexico-1987-88-1989-90-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-223: Copa Mexico revived: the page says the competition was not held 1976 to 1987 and prints finals for three seasons: 1987-88 Puebla (0-0 and 1-1, won on away goals) v Cruz Azul; 1988-89 Toluca (1-1 and 2-1 after extra time) v Leones Negros UdeG; 1989-90 Puebla (4-1 and 0-2) v Tigres UANL. No final dates, stadiums or scorers printed (managers are listed instead). Final order of the 1989-90 legs as printed."
+  },
+  {
+    "id": "press-1988-0704-fifa-awards-1994-world-cup-to-the-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-07-04",
+    "effective": "1988-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "morocco",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0704-fifa-awards-1994-world-cup-to-the-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1988%E2%80%9389)"
+    ],
+    "notes": "R-223: FIFA awarded the 1994 World Cup to the United States at a vote in Zurich on 4 July 1988 (Independence Day in the United States). The United States, Brazil and Morocco bid; the vote took one round and the U.S. bid had 'a little over half of the votes' of the FIFA Executive Committee members (a count is not printed on the page read). Inspection committee: the proposed Brazilian stadiums were found deficient; the Moroccan bid relied on nine new stadiums; all proposed U.S. stadiums already existed. U.S. Soccer put the cost of preparations at $500 million as printed. FIFA required the United States to create a professional league: Major League Soccer was founded in 1993 and began play in 1996; the ASL and WSA merger announced 22 February 1990 was meant to satisfy that condition. Some objected to a country where the game was not nationally popular."
+  },
+  {
+    "id": "press-1985-western-alliance-challenge-series-1985",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1985-07-15",
+    "effective": "1985-07-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1985-western-alliance-challenge-series-1985",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Soccer_League"
+    ],
+    "notes": "R-223: Western Alliance Challenge Series 1985 (the first season of what became the Western Soccer Alliance): F.C. Portland, F.C. Seattle, San Jose Earthquakes and Victoria Riptides, with the Edmonton Brick Men playing outside games that counted in the standings; 16 games each. Champion San Jose Earthquakes, runners-up Victoria Riptides (as printed). Standings, top scorer, MVP and final not printed; no postseason until 1987."
+  },
+  {
+    "id": "press-1986-western-soccer-alliance-1986",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-07-15",
+    "effective": "1986-07-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-western-soccer-alliance-1986",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Soccer_League"
+    ],
+    "notes": "R-223: Western Soccer Alliance 1986: Hollywood Kickers, F.C. Portland, F.C. Seattle, San Jose Earthquakes, San Diego Nomads, Los Angeles Heat and Edmonton Brick Men. Champion Hollywood Kickers, runners-up F.C. Portland (as printed); top scorer Brent Goulet; MVP Paul Caligiuri (San Diego Nomads). Standings not printed; no postseason."
+  },
+  {
+    "id": "press-1987-western-soccer-alliance-1987",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-08-15",
+    "effective": "1987-08-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-western-soccer-alliance-1987",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Soccer_League"
+    ],
+    "notes": "R-223: Western Soccer Alliance 1987: San Diego Nomads, F.C. Seattle, San Jose Earthquakes, F.C. Portland, California Kickers (formerly Hollywood Kickers) and Los Angeles Heat; Edmonton Brick Men left for the Canadian Soccer League. Season shortened to 10 games; top three San Diego Nomads, F.C. Seattle, San Jose Earthquakes (full table not printed). Wild-card game San Jose 3-0 Seattle; championship final San Diego Nomads 3-1 San Jose Earthquakes (date, venue and scorers not printed). The page's champions table lists San Diego as champion with F.C. Seattle as runners-up, which does not match the text's final against San Jose. Top scorer Joe Mihaljevic; MVP Brent Goulet (F.C. Portland). The text also reports Seattle 5-0 San Jose on 30 July 1987 at Memorial Stadium, not identified as a playoff match."
+  },
+  {
+    "id": "press-1988-western-soccer-alliance-1988",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-08-15",
+    "effective": "1988-08-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-western-soccer-alliance-1988",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Soccer_League"
+    ],
+    "notes": "R-223: Western Soccer Alliance 1988 (12 games): F.C. Seattle Storm, F.C. Portland, San Jose Earthquakes, San Diego Nomads, California Kickers and Los Angeles Heat, with Calgary Kickers and Vancouver 86ers also playing. Wild-card game and championship only. Championship: the text says San Jose 1-1 San Diego (6-5 on penalties), while the page's champions table lists Seattle Storm as champion with San Jose runners-up; the two do not agree and are quoted as printed (date, venue and scorers not printed). Top scorer Scott Benedetti; MVP Marcelo Balboa (San Diego Nomads)."
+  },
+  {
+    "id": "press-1988-american-soccer-league-1988-washington-diplomats-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-08-31",
+    "effective": "1988-08-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-american-soccer-league-1988-washington-diplomats-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1988%E2%80%9389)"
+    ],
+    "notes": "R-223: American Soccer League (1988-89), a new East Coast league founded in 1988 as the counterpart of the West Coast Western Soccer Alliance. 1988 champions Washington Diplomats, runners-up Fort Lauderdale Strikers; top scorer Jorge Acosta. Ten clubs listed for 1988-89: Albany Capitals, Boston Bolts, Fort Lauderdale Strikers, Maryland Bays, Miami Sharks, New Jersey Eagles, Orlando Lions, Tampa Bay Rowdies, Washington Diplomats, Washington Stars (per-season lists, standings and playoffs not printed)."
+  },
+  {
+    "id": "press-1989-0909-national-pro-soccer-championship-1989-fort-lauderdale-strikers-san-diego-nomads",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-09-09",
+    "effective": "1989-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-0909-national-pro-soccer-championship-1989-fort-lauderdale-strikers-san-diego-nomads",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Soccer_League",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1988%E2%80%9389)"
+    ],
+    "notes": "R-223: National Pro Soccer Championship 1989 (the ASL champion against the Western Soccer League champion), Spartan Stadium, San Jose, California, 9 September 1989, att. 8,632: Fort Lauderdale Strikers 3-1 San Diego Nomads (Jerome Watson 74' for San Diego; Eric Eichmann about 75', Troy Edwards 85', Marcelo Carrera 90' for Fort Lauderdale; the Eichmann minute is printed as 'about'). The Strikers were 1989 ASL champions (runners-up Boston Bolts; top scorers Ricardo Alonso and Mirko Castillo); the Nomads were Western Soccer League champions, 1-0 over San Francisco Bay Blackhawks in the league final (date, venue, scorer not printed) after semi-finals San Francisco Bay 1-1 Los Angeles (2-1 on penalties) and San Diego 2-1 Portland. Western Soccer League 1989 (renamed from Alliance): North San Francisco Bay Blackhawks, Portland Timbers, Seattle Storm, Sacramento Senators; South San Diego Nomads, Los Angeles Heat, California Kickers, Real Santa Barbara, Arizona Condors; top scorer Steve Corpening, MVP Kasey Keller (Portland)."
+  },
+  {
+    "id": "press-1990-0222-asl-and-wsa-announce-merger-apsl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-02-22",
+    "effective": "1990-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0222-asl-and-wsa-announce-merger-apsl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1988%E2%80%9389)",
+      "https://en.wikipedia.org/wiki/Western_Soccer_League"
+    ],
+    "notes": "R-223: The American Soccer League and the Western Soccer League announced on 22 February 1990 that they would merge into the American Professional Soccer League (APSL), meant to meet FIFA's requirement of a professional league before the 1994 World Cup in the United States. Planned as a Major League Baseball style season: separate East and West schedules and a championship game between the winners. Nearly all 1989 WSL teams folded; only the San Francisco Bay Blackhawks continued into the APSL (as printed)."
+  },
+  {
+    "id": "press-1990-0923-apsl-1990-championship-maryland-bays-san-francisco-bay-blackhawks",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-23",
+    "effective": "1990-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0923-apsl-1990-championship-maryland-bays-san-francisco-bay-blackhawks",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-223: APSL Championship final, Nickerson Field, Boston, 23 September 1990, att. 4,881: Maryland Bays 1-1 San Francisco Bay Blackhawks (Scott Cook 73:36; Eric Wynalda 82:38), Maryland won 4-3 on penalties; referee not printed. Maryland Bays are APSL champions (1st title); premiers Fort Lauderdale Strikers. East Conference: semi-finals Fort Lauderdale beat Albany Capitals 3-2 and 2-0, Maryland beat Tampa Bay Rowdies 2-1 aet and 4-1, conference final Maryland beat Fort Lauderdale 3-2 and 2-0. West Conference: Los Angeles Heat beat Real Santa Barbara, Colorado Foxes beat Salt Lake Sting 2-0 and 4-1, division finals Los Angeles beat California Emperors 2-0 and San Francisco Bay beat Colorado 2-1, conference final San Francisco Bay beat Los Angeles after 0-2, 1-1 (shoot-out 4-2) and a 1-0 decider on 12 September. Awards: best player Philip Gyau (East) and Mark Dodd (West); top scorer Chance Fry (Seattle Storm, 17); Mike Masters (14, East); best goalkeepers Dale Caya and Mark Dodd; coach of the year (East) Thomas Rongen."
+  },
+  {
+    "id": "press-1990-apsl-1990-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-15",
+    "effective": "1990-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-apsl-1990-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-223: APSL 1990, 22 clubs, 20 matches each (points as printed; the West points scale is not stated and runs far higher than the East). East Northern: Maryland Bays 44, Albany Capitals 42, Penn-Jersey Spirit 39, Boston Bolts 28, Washington Stars 21, New Jersey Eagles 17. East Southern: Fort Lauderdale Strikers 45, Tampa Bay Rowdies 29, Orlando Lions 24, Miami Freedom 24, Washington Diplomats 16. West North: San Francisco Bay Blackhawks 104, Salt Lake Sting 104, Colorado Foxes 100, Portland Timbers 99, Seattle Storm 93. West South: California Emperors 89, Real Santa Barbara 87, Los Angeles Heat 85, San Diego Nomads 67, New Mexico Chilies 61, Arizona Condors 59. Not recomputed (no match scores staged)."
+  },
+  {
+    "id": "press-1986-us-open-cup-1986-final-st-louis-kutis-s-c-san-pedro-yugoslavs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1986-09-15",
+    "effective": "1986-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1986-us-open-cup-1986-final-st-louis-kutis-s-c-san-pedro-yugoslavs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-223: U.S. Open Cup 1986 final (exact date and scorers not printed), St. Louis Soccer Park, St. Louis, Missouri: St. Louis Kutis S.C. 1-0 San Pedro Yugoslavs, attendance not printed."
+  },
+  {
+    "id": "press-1987-us-open-cup-1987-final-club-espana-seattle-mitre-eagles",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1987-09-15",
+    "effective": "1987-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1987-us-open-cup-1987-final-club-espana-seattle-mitre-eagles",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-223: U.S. Open Cup 1987 final (exact date and scorers not printed), St. Louis Soccer Park, St. Louis, Missouri: Club Espana 0-0 (3-2 on penalties) Seattle Mitre Eagles, attendance not printed."
+  },
+  {
+    "id": "press-1988-us-open-cup-1988-final-st-louis-busch-seniors-greek-american-a-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-15",
+    "effective": "1988-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-us-open-cup-1988-final-st-louis-busch-seniors-greek-american-a-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-223: U.S. Open Cup 1988 final (exact date and scorers not printed), St. Louis Soccer Park, St. Louis, Missouri: St. Louis Busch Seniors 2-1 after extra time Greek-American A.C., att. 6,200."
+  },
+  {
+    "id": "press-1989-us-open-cup-1989-final-st-petersburg-kickers-greek-american-aa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-09-15",
+    "effective": "1989-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-us-open-cup-1989-final-st-petersburg-kickers-greek-american-aa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-223: U.S. Open Cup 1989 final (exact date and scorers not printed), St. Louis Soccer Park, St. Louis, Missouri: St. Petersburg Kickers 2-1 after extra time Greek American AA, att. 6,200."
+  },
+  {
+    "id": "press-1990-us-open-cup-1990-final-a-a-c-eagles-brooklyn-italians",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-15",
+    "effective": "1990-09-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-us-open-cup-1990-final-a-a-c-eagles-brooklyn-italians",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-223: U.S. Open Cup 1990 final (exact date and scorers not printed), Kuntz Stadium, Indianapolis: A.A.C. Eagles 2-1 Brooklyn Italians, att. 3,116."
+  },
+  {
+    "id": "press-1990-misl-1986-87-to-1989-90-championship-series",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-05-15",
+    "effective": "1990-05-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-misl-1986-87-to-1989-90-championship-series",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Major_Indoor_Soccer_League_(1978%E2%80%931992)"
+    ],
+    "notes": "R-223: Major Indoor Soccer League note: championship series 1986-87 Dallas Sidekicks beat Tacoma Stars 4-3; 1987-88 San Diego Sockers beat Cleveland Force 4-0; 1988-89 San Diego Sockers beat Baltimore Blast 4-3; 1989-90 San Diego Sockers beat Baltimore Blast 4-2. In June 1987 a conditional franchise was granted to Sidney Shlenker for 1988-89 and revoked in November 1987 after the tentative Denver Desperados took deposits for 400 season tickets rather than the 5,000 required within four months. Cleveland Force's seasons end in 1988; the Los Angeles Lazers' end in 1989; the Cleveland Crunch and St. Louis Storm begin in 1989; the league was renamed the Major Soccer League in 1990 and folded in 1992 (as printed)."
+  },
+  {
+    "id": "press-1989-1119-concacaf-championship-1989-world-cup-qualifying-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1989-11-19",
+    "effective": "1989-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "united-states",
+        "trinidad-and-tobago",
+        "guatemala",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1989-1119-concacaf-championship-1989-world-cup-qualifying-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_CONCACAF_Championship"
+    ],
+    "notes": "R-223: 1989 CONCACAF Championship (19 March to 19 November 1989), the qualifying competition for the 1990 World Cup: one summary line, matches not staged here. Five teams reached the final round-robin (after a two-stage process from April 1988): 1 Costa Rica 8-5-1-2 10:6 11; 2 United States 8-4-3-1 6:3 11; 3 Trinidad and Tobago 8-3-3-2 7:5 9; 4 Guatemala 6-1-1-4 4:7 3; 5 El Salvador 6-0-2-4 2:8 2 (as printed; points at two for a win). Costa Rica and the United States qualified for the 1990 World Cup. 18 matches, 29 goals (1.61 a match); top scorers on two goals Evaristo Coronado, Juan Arnoldo Cayasso, Leonidas Flores (Costa Rica), Raul Chacon, Julio Rodas (Guatemala), Leonson Lewis, Kerry Jamerson, Philibert Jones (Trinidad and Tobago)."
   }
 ]
