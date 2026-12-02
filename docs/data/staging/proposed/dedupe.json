@@ -6446,5 +6446,15 @@
     ],
     "notes": "PM (R-194 flag): Pietro Anastasi, Juventus and Italy forward, born 7 Apr 1948; the Euro placeholder is the same man.",
     "applied": true
+  },
+  {
+    "keep": "oscar-mas-1946",
+    "drop": "oscar-mas-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_M%C3%A1s"
+    ],
+    "notes": "PM (R-199 flag): same River Plate forward Oscar Más, born 1946.",
+    "applied": true
   }
 ]

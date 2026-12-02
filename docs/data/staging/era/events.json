@@ -233160,5 +233160,2282 @@
       "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
     ],
     "notes": "R-197 (en.wikipedia 1973-74 UEFA Cup): second round, ties of clubs outside the British Isles and Ireland, as far as the part of the page read (characters 100,000 to 300,000; quarter-finals and semi-finals not read; the page's second-round list may be incomplete). First legs 24 October (Setubal 16 Oct, Marseille 23 Oct), second legs 6-7 November 1973. Admira/Wacker v Fortuna Duesseldorf: 2-4 (2-1, Kaltenbrunner 67' 78', Budde 26'; Duesseldorf 3-0, Brei 10' 17', Geye 25'); Dinamo Tbilisi v OFK Beograd: 8-1 (3-0, Kipiani 26', G. Nodia 35', L. Nodia 60'; OFK 1-5, Stojanovic 85' pen, Chelidze 7', G. Nodia 17', Kipiani 35' 62', Tsereteli 72'); Nice v Fenerbahce: 4-2 (4-0, Molitor 33' 41' 78' 84'; Fenerbahce 2-0, Arpacioglu 44' 60' pen); Panachaiki v Twente: 1-8 (1-1, Davourlis 16' pen, Thijssen 24'; Twente 7-0, Pahlplatz 52' 60' 61' 68', Zuidema 64', Van der Vall 70' pen, Van Ierssel 72'); Vitoria Setubal v Molenbeek: 2-2, Setubal through on away goals (1-0, Belmondo 60'; Molenbeek 2-1, Depireux 20', Veenstra 77', Belmondo 89'); Marseille v Koeln: 2-6 (2-0, Lopez 68', Kuszowski 74'; Koeln 6-0, Flohe 7', Mueller 10' 37', Overath 40' pen, Loehr 47' 55'); Dynamo Kyiv v B 1903: 3-1 (1-0, Buryak 67'; B 1903 1-2, Kristensen 80', Kolotov 51', Troshkin 68'); Lokomotiv Plovdiv v Honved: 5-7 (3-4, Bosakov 39', Ivanov 39', Bonev 90', Kozma 18' 26', Kocsis 44', Pal 63'; Honved 3-2, Kozma 43' 64', Pinter 54', Ivanov 69', Vasilev 89'); Ruch Chorzow v Carl Zeiss Jena: 3-1 (3-0, Benigier 38', Kopicera 64', Bula 80'; Jena 1-0, Bransch 72'); VfB Stuttgart v Tatran Presov: 8-4 (3-1, Mueller 48', Brenninger 62', Ohlicher 83', Skorupa 26'; Tatran 3-5 after extra time, Turcanyi 33' pen 74', Skorupa 66', Ohlicher 40' 117', Handschuh 95' 115', Turcanyi own goal 110'); Feyenoord v Gwardia Warszawa: 3-2 (3-1, Schoenmaker 60' 87', De Jong 72', Szymczak 35'; Gwardia 1-0, Szymczak 42'); Standard Liege v Universitatea Craiova: 3-1 as printed (Liege 2-0, Bukal 21' 65' pen; second leg 1-1 per a summary table). Read through a page summary."
+  },
+  {
+    "id": "press-1975-0618-copa-libertadores-1975-final-first-leg-union-espanola-v-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-18",
+    "effective": "1975-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0618-copa-libertadores-1975-final-first-leg-union-espanola-v-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1975 final, first leg: Unión Española 1-0 Independiente at Estadio Nacional, Santiago. Referee José Martínez Bazán (Uruguay); attendance 43,200. Goals: Ahumada 87' (Unión Española). Unión Española XI (coach Luis Santibáñez): Leopoldo Vallejos, Juan Machuca, Hugo Berly, Mario Soto, Antonio Arias, Rubén Palacios, Francisco Las Heras, Reinaldo Hoffmann, Alejandro Trujillo, Sergio Ahumada, Jorge Spedaletti; substitutes: Eddio Inostroza (on 78'); Luis Miranda (on 82') (Las Heras off 78', Hoffmann off 82'). Independiente XI (coach Pedro Dellacha): José Alberto Pérez, Eduardo Commisso, Francisco Sá, Alejandro Semenewicz, Ricardo Pavoni, Ricardo Bochini, Rubén Galván, Percy Rojas, Agustín Balbuena, Ricardo Ruiz Moreno, Daniel Bertoni; substitutes: Luis Giribet (on 78' for Bertoni). Both XIs assigned by manager and nationality (the page prints the headings out of order)."
+  },
+  {
+    "id": "press-1975-0625-copa-libertadores-1975-final-second-leg-independiente-v-union-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-25",
+    "effective": "1975-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0625-copa-libertadores-1975-final-second-leg-independiente-v-union-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1975 final, second leg: Independiente 3-1 Unión Española at Estadio Libertadores de América (La Doble Visera), Avellaneda. Referee Rubén Barreto (Uruguay); attendance 60,000. Goals: Percy Rojas 1', Ricardo Pavoni 57', Daniel Bertoni 82' (Independiente); Francisco Las Heras 15' (Unión Española). Independiente XI (coach Pedro Dellacha): José Alberto Pérez, Eduardo Commisso, Francisco Sá, Alejandro Semenewicz, Ricardo Pavoni, Ricardo Bochini, Rubén Galván, Agustín Balbuena, Ricardo Ruiz Moreno, Percy Rojas, Daniel Bertoni; substitutes: none listed. Unión Española XI (coach Luis Santibáñez): Leopoldo Vallejos, Juan Machuca, Hugo Berly, Mario Soto, Antonio Arias, Rubén Palacios, Francisco Las Heras, Eddio Inostroza, Leonardo Véliz, Sergio Ahumada, Jorge Spedaletti; substitutes: Mario Maldonado (on 63' for Las Heras); Alejandro Trujillo (on 65' for Véliz). "
+  },
+  {
+    "id": "press-1975-0629-copa-libertadores-1975-final-play-off-independiente-v-union-espanola",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-29",
+    "effective": "1975-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0629-copa-libertadores-1975-final-play-off-independiente-v-union-espanola",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1975 final, play-off: Independiente 2-0 Unión Española at Estadio Defensores del Chaco, Asunción. Referee Edison Pérez (Peru); attendance 55,000. Goals: Ricardo Ruiz Moreno 29', Daniel Bertoni 62' (Independiente). Independiente XI (coach Pedro Dellacha): José Alberto Pérez, Eduardo Commisso, Francisco Sá, Miguel Ángel López, Ricardo Pavoni, Alejandro Semenewicz, Rubén Galván, Ricardo Bochini, Agustín Balbuena, Ricardo Ruiz Moreno, Daniel Bertoni; substitutes: Hugo Saggioratto (on 78' for Bertoni (printed Saggiorato)). Unión Española XI (coach Luis Santibáñez): Leopoldo Vallejos, Juan Machuca, Mario Maldonado, Manuel Gaete, Antonio Arias, Alejandro Trujillo, Rubén Palacios, Eddio Inostroza, Leonardo Véliz, Sergio Ahumada, Jorge Spedaletti; substitutes: Francisco Las Heras (on 46' for Inostroza). Independiente won the title."
+  },
+  {
+    "id": "press-1975-0629-independiente-champions-copa-libertadores-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-06-29",
+    "effective": "1975-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0629-independiente-champions-copa-libertadores-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-199: Copa Libertadores 1975: Independiente won the 1975 Copa Libertadores (its 2nd title, as the page counts): after the two legs of the final finished level on points (Unión Española 1-0 Independiente on 18 June in Santiago, Independiente 3-1 Unión Española on 25 June in Avellaneda) Independiente won the play-off 2-0 on 29 June at the Estadio Defensores del Chaco, Asunción. Five first-round groups, then two semi-final groups (Unión Española first in group 1 with LDU Quito and Universitario; Independiente first in group 2 on goal difference ahead of Rosario Central and Cruzeiro, all on 4 points). The page prints no dates or venues for the group and semi-final matches and gives 76 matches played against the 75 listed. Group tables (each recomputed in code from the printed match results; home team first as the page grids print them): First round group 1: Rosario Central 1-1 Newell's Old Boys; Rosario Central 1-1 Olimpia; Rosario Central 2-1 Cerro Porteño; Newell's Old Boys 1-1 Rosario Central; Newell's Old Boys 3-2 Olimpia; Newell's Old Boys 3-2 Cerro Porteño; Olimpia 0-0 Rosario Central; Olimpia 2-0 Newell's Old Boys; Olimpia 2-1 Cerro Porteño; Cerro Porteño 1-3 Rosario Central; Cerro Porteño 0-1 Newell's Old Boys; Cerro Porteño 0-0 Olimpia [standings as printed: 1 Rosario Central 8 pts GF8 GA5; 2 Newell's Old Boys 8 pts GF9 GA8; 3 Olimpia 7 pts GF7 GA5; 4 Cerro Porteño 1 pts GF5 GA11; recomputed from the printed results (2-1-0 points): equal] | First round group 2: Unión Española 7-2 Huachipato; Unión Española 4-0 The Strongest; Unión Española 4-1 Jorge Wilstermann; Huachipato 0-0 Unión Española; Huachipato 4-2 The Strongest; Huachipato 4-0 Jorge Wilstermann; The Strongest 1-1 Unión Española; The Strongest 1-0 Huachipato; The Strongest 3-1 Jorge Wilstermann; Jorge Wilstermann 1-1 Unión Española; Jorge Wilstermann 0-0 Huachipato; Jorge Wilstermann 1-1 The Strongest [standings as printed: 1 Unión Española 9 pts GF17 GA5; 2 Huachipato 6 pts GF10 GA10; 3 The Strongest 6 pts GF8 GA11; 4 Jorge Wilstermann 3 pts GF4 GA13; recomputed from the printed results (2-1-0 points): equal] | First round group 3: Cruzeiro 2-1 Deportivo Cali; Cruzeiro 2-3 Atlético Nacional; Cruzeiro 3-2 Vasco da Gama; Deportivo Cali 1-0 Cruzeiro; Deportivo Cali 0-0 Atlético Nacional; Deportivo Cali 2-1 Vasco da Gama; Atlético Nacional 1-2 Cruzeiro; Atlético Nacional 2-1 Deportivo Cali; Atlético Nacional 1-1 Vasco da Gama; Vasco da Gama 1-1 Cruzeiro; Vasco da Gama 0-0 Deportivo Cali; Vasco da Gama 2-0 Atlético Nacional [standings as printed: 1 Cruzeiro 7 pts GF10 GA9; 2 Deportivo Cali 6 pts GF5 GA5; 3 Atlético Nacional 6 pts GF7 GA8; 4 Vasco da Gama 5 pts GF7 GA7; recomputed from the printed results (2-1-0 points): equal] | First round group 4: LDU Quito 1-1 Portuguesa; LDU Quito 4-2 Deportivo Galicia; LDU Quito 3-1 El Nacional; Portuguesa 1-1 LDU Quito; Portuguesa 1-1 Deportivo Galicia; Portuguesa 1-0 El Nacional; Deportivo Galicia 0-1 LDU Quito; Deportivo Galicia 0-0 Portuguesa; Deportivo Galicia 4-0 El Nacional; El Nacional 2-2 LDU Quito; El Nacional 5-1 Portuguesa; El Nacional 0-0 Deportivo Galicia [standings as printed: 1 LDU Quito 9 pts GF12 GA7; 2 Portuguesa 6 pts GF5 GA8; 3 Deportivo Galicia 5 pts GF7 GA6; 4 El Nacional 4 pts GF8 GA11; recomputed from the printed results (2-1-0 points): equal] | First round group 5: Universitario 3-2 Peñarol; Universitario 3-1 Montevideo Wanderers; Universitario 2-2 Unión Huaral; Peñarol 0-1 Universitario; Peñarol 1-0 Montevideo Wanderers; Peñarol 5-2 Unión Huaral; Montevideo Wanderers 0-2 Universitario; Montevideo Wanderers 1-2 Peñarol; Montevideo Wanderers 4-0 Unión Huaral; Unión Huaral 1-1 Universitario; Unión Huaral 0-3 Peñarol; Unión Huaral 2-2 Montevideo Wanderers [standings as printed: 1 Universitario 10 pts GF12 GA6; 2 Peñarol 8 pts GF13 GA7; 3 Montevideo Wanderers 3 pts GF8 GA10; 4 Unión Huaral 3 pts GF7 GA17; recomputed from the printed results (2-1-0 points): equal] | Semi-final group 1: Unión Española 2-1 Universitario; Unión Española 2-0 LDU Quito; Universitario 1-1 Unión Española; Universitario 2-1 LDU Quito; LDU Quito 4-2 Unión Española; LDU Quito 0-0 Universitario [standings as printed: 1 Unión Española 5 pts GF7 GA6; 2 Universitario 4 pts GF4 GA4; 3 LDU Quito 3 pts GF5 GA6; recomputed from the printed results (2-1-0 points): equal] | Semi-final group 2: Independiente 2-0 Rosario Central; Independiente 3-0 Cruzeiro; Rosario Central 2-0 Independiente; Rosario Central 3-1 Cruzeiro; Cruzeiro 2-0 Independiente; Cruzeiro 2-0 Rosario Central [standings as printed: 1 Independiente 4 pts GF5 GA4; 2 Rosario Central 4 pts GF5 GA5; 3 Cruzeiro 4 pts GF5 GA6; recomputed from the printed results (2-1-0 points): equal]"
+  },
+  {
+    "id": "press-1975-0717-copa-america-1975-chile-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-17",
+    "effective": "1975-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0717-copa-america-1975-chile-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Chile 1-1 Peru at Estadio Nacional, Santiago. Goals: Crisosto 10' (Chile); Rojas 72' (Peru). Referee Omar Delgado (Colombia); attendance 50,000. Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0720-copa-america-1975-bolivia-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-20",
+    "effective": "1975-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0720-copa-america-1975-bolivia-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Bolivia 2-1 Chile at Estadio Jesús Bermúdez, Oruro. Goals: Mezza 60', 75' (Bolivia; Messa on the es page); Gamboa 41' (Chile). Referee Héctor Ortiz (Paraguay); attendance 18,000. Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0720-copa-america-1975-colombia-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-20",
+    "effective": "1975-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0720-copa-america-1975-colombia-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Colombia 1-0 Paraguay at Estadio El Campín, Bogotá. Goals: Díaz 83' (Colombia). Referee Romualdo Arppi Filho (Brazil); attendance 60,000. Group C. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0724-copa-america-1975-ecuador-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-24",
+    "effective": "1975-07-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0724-copa-america-1975-ecuador-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Ecuador 2-2 Paraguay at Estadio Modelo, Guayaquil. Goals: Lasso 38', Castañeda 47' (Ecuador); Kiese 16', 87' (Paraguay). Referee Mario Fiorenza (Venezuela); attendance 50,000. Group C. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0727-copa-america-1975-bolivia-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-27",
+    "effective": "1975-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0727-copa-america-1975-bolivia-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Bolivia 0-1 Peru at Estadio Jesús Bermúdez, Oruro. Goals: Ramírez 17' (Peru). Referee Alberto Ducatelli (Argentina); attendance 18,000. Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0727-copa-america-1975-ecuador-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-27",
+    "effective": "1975-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0727-copa-america-1975-ecuador-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Ecuador 1-3 Colombia at Estadio Olímpico Atahualpa, Quito. Goals: Carrera 40' (Ecuador); Ortiz 15', Retat 75', Castro 83' (Colombia). Referee Miguel Ángel Comesaña (Argentina); attendance 45,000. Group C. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0730-copa-america-1975-paraguay-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-30",
+    "effective": "1975-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0730-copa-america-1975-paraguay-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Paraguay 0-1 Colombia at Estadio Defensores del Chaco, Asunción. Goals: Díaz 40' (Colombia). Referee Arnaldo Cézar Coelho (Brazil); attendance 50,000. Group C. Abandoned at 43 minutes after incidents following a goal; the es page says the referee ended the match, CONMEBOL awarded the win to Colombia and the score stood. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0731-copa-america-1975-venezuela-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-07-31",
+    "effective": "1975-07-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0731-copa-america-1975-venezuela-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Venezuela 0-4 Brazil at Estadio Olímpico, Caracas. Goals: Romeu 2' (en page; Evangelista on the es page), Danival 50', Palhinha 82' and 88' (Brazil). Referee Carlos Rivero (Peru); attendance 20,000. Group A. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0803-copa-america-1975-venezuela-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-03",
+    "effective": "1975-08-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0803-copa-america-1975-venezuela-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Venezuela 1-5 Argentina at Estadio Olímpico, Caracas. Goals: Iriarte 14' (Venezuela); Luque 12', 34', 66', Kempes 30', Ardiles 86' (Argentina). Referee Rafael Hormazábal (Chile); attendance 15,000. Group A. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0806-copa-america-1975-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-06",
+    "effective": "1975-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0806-copa-america-1975-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Brazil 2-1 Argentina at Mineirão, Belo Horizonte. Goals: Nelinho 31', 55' pen. (Brazil); Asad 11' (Argentina). Referee Ramón Barreto (Uruguay); attendance 80,000. Group A. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0807-copa-america-1975-colombia-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-07",
+    "effective": "1975-08-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0807-copa-america-1975-colombia-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Colombia 2-0 Ecuador at Estadio El Campín, Bogotá. Goals: Díaz 15', Calero 42' (Colombia). Referee Carlos Robles (Chile); attendance 50,000. Group C. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0807-copa-america-1975-peru-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-07",
+    "effective": "1975-08-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0807-copa-america-1975-peru-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru 3-1 Bolivia at Estadio Nacional, Lima (Estadio Alejandro Villanueva on the es page). Goals: Ramírez 7' pen., Cueto 26', Oblitas 52' (Peru); Mezza 58' pen. (Bolivia). Referee Romualdo Arppi Filho (Brazil); attendance 40,000 (30,000 on the es page). Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0810-copa-america-1975-argentina-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-10",
+    "effective": "1975-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0810-copa-america-1975-argentina-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Argentina 11-0 Venezuela at Estadio Cor de León (Gigante de Arroyito), Rosario. Goals: D. Killer 8', 41', 62', Gallego 14', Ardiles 39', Kempes 53', 81', Zanabria 56', 64', Bóveda 80', Luque 85' (Argentina). Referee Pedro Reyes (Peru); attendance 50,000. Group A. Largest win of the tournament. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0810-copa-america-1975-paraguay-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-10",
+    "effective": "1975-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0810-copa-america-1975-paraguay-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Paraguay 3-1 Ecuador at Estadio Defensores del Chaco, Asunción. Goals: Báez 21', Rolón 39', 58' (Paraguay); Castañeda 31' (Ecuador). Referee Armando Marques (Brazil); attendance 10,000. Group C. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0813-copa-america-1975-brazil-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-13",
+    "effective": "1975-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0813-copa-america-1975-brazil-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Brazil 6-0 Venezuela at Mineirão, Belo Horizonte. Goals: Roberto Batata 6', 79', Nelinho 9', Danival 37', Campos 53', Palhinha 65' (Brazil). Referee Carlos Rivero (Peru); attendance 32,000. Group A. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0813-copa-america-1975-chile-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-13",
+    "effective": "1975-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0813-copa-america-1975-chile-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Chile 4-0 Bolivia at Estadio Nacional, Santiago. Goals: Araneda 40', 87', Ahumada 61', Gamboa 71' (Chile). Referee Arturo Ithurralde (Argentina); attendance 15,000. Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0816-copa-america-1975-argentina-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-16",
+    "effective": "1975-08-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0816-copa-america-1975-argentina-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Argentina 0-1 Brazil at Estadio Cor de León (Gigante de Arroyito), Rosario. Goals: Danival 45' (Brazil). Referee Carlos Robles (Chile); attendance 50,000. Group A. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0817-fluminense-champions-carioca-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-17",
+    "effective": "1975-08-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0817-fluminense-champions-carioca-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1975"
+    ],
+    "notes": "R-199: Campeonato Carioca 1975: Fluminense won the title on goal difference over Botafogo, Vasco da Gama third in the final triangular of the three round winners (Taça Guanabara, Taça Augusto Pereira da Motta, Taça Danilo Leal Carneiro; top scorer Zico, Flamengo, 30 goals). Triangular: 10 August Fluminense 4-1 Vasco, 14 August Vasco 2-0 Botafogo, 17 August 1975 Botafogo 1-0 Fluminense (Ademir 22' of the second half, Maracanã, 107,703): Botafogo needed a win by three goals and fell short, all three ending on 2 points. Tables (as printed, in the page order; checked in code: Final triangular clean): Final triangular: 1 Fluminense 2 pts P2 W1 D0 L1 GF4 GA2; 2 Botafogo 2 pts P2 W1 D0 L1 GF1 GA2; 3 Vasco da Gama 2 pts P2 W1 D0 L1 GF3 GA4"
+  },
+  {
+    "id": "press-1975-0817-sao-paulo-champions-paulista-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-17",
+    "effective": "1975-08-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0817-sao-paulo-champions-paulista-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1975"
+    ],
+    "notes": "R-199: Campeonato Paulista 1975 (35th edition): São Paulo won its 11th title, Portuguesa runner-up (19 clubs; top scorer Serginho Chulapa, São Paulo, 22 goals). The first-round winner São Paulo met the second-round winner Portuguesa in two matches at the Morumbi: 14 August 1975 Portuguesa 0-1 São Paulo (Pedro Rocha) and 17 August 1975 São Paulo 0-1 Portuguesa (Enéas); São Paulo won the penalty shoot-out 3-0. Tables (as printed, in the page order; checked in code: Final standings clean): Final standings: 1 São Paulo 59 pts P35 W26 D7 L2 GF60 GA16; 2 Portuguesa 47 pts P34 W19 D9 L6 GF47 GA24; 3 Palmeiras 43 pts P32 W18 D7 L7 GF43 GA25; 4 Corinthians 43 pts P33 W17 D9 L7 GF49 GA30; 5 Santos 36 pts P32 W15 D6 L11 GF42 GA30; 6 Guarani 35 pts P28 W12 D11 L5 GF43 GA26; 7 América-SP 32 pts P33 W14 D4 L15 GF35 GA34; 8 Saad 28 pts P28 W11 D6 L11 GF34 GA36; 9 Ponte Preta 27 pts P28 W9 D9 L10 GF33 GA25; 10 XV de Piracicaba 27 pts P28 W9 D9 L10 GF25 GA31; 11 Juventus-SP 26 pts P28 W9 D8 L11 GF26 GA28; 12 Ferroviária 24 pts P28 W6 D12 L10 GF24 GA34; 13 Marília 23 pts P27 W8 D7 L12 GF31 GA43; 14 Noroeste 23 pts P27 W4 D15 L8 GF16 GA25; 15 Botafogo-SP 18 pts P27 W5 D8 L14 GF27 GA49; 16 Comercial 18 pts P27 W5 D8 L14 GF23 GA37; 17 São Bento 17 pts P27 W1 D15 L11 GF21 GA43; 18 Portuguesa Santista 16 pts P27 W4 D8 L15 GF28 GA44; 19 Paulista 14 pts P27 W4 D6 L17 GF17 GA44"
+  },
+  {
+    "id": "press-1975-0820-copa-america-1975-peru-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-08-20",
+    "effective": "1975-08-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0820-copa-america-1975-peru-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru 3-1 Chile at Estadio Alianza Lima, Lima. Goals: Rojas 3', Oblitas 32', Cubillas 39' (Peru); Reinoso 76' (Chile). Referee Juan José Fortunatto (Uruguay; Fortunato in another section of the es page); attendance 35,000 (30,000 on the es page). Group B. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0921-copa-america-1975-colombia-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-09-21",
+    "effective": "1975-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0921-copa-america-1975-colombia-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Colombia 3-0 Uruguay at Estadio El Campín, Bogotá. Goals: Angulo 53', Ortiz 70', Díaz 90' (Colombia). Referee César Orozco (Peru); attendance 55,000. Semi-final, first leg. Uruguay, the holders, had a bye to the semi-finals. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-0930-copa-america-1975-brazil-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-09-30",
+    "effective": "1975-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-0930-copa-america-1975-brazil-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Brazil 1-3 Peru at Mineirão, Belo Horizonte. Goals: Roberto Batata 54' (Brazil); Casaretto 19', 88', Cubillas 82' (Peru). Referee Miguel Ángel Comesaña (Argentina); attendance 75,000. Semi-final, first leg. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1001-copa-america-1975-uruguay-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-01",
+    "effective": "1975-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1001-copa-america-1975-uruguay-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Uruguay 1-0 Colombia at Estadio Centenario, Montevideo. Goals: Morena 17' pen. (Uruguay). Referee Rafael Hormazábal (Chile); attendance 70,000. Semi-final, second leg. Level at 2-2 on points; Colombia went through 3-1 on aggregate goals. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1004-copa-america-1975-peru-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-04",
+    "effective": "1975-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1004-copa-america-1975-peru-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru 0-2 Brazil at Estadio Alianza Lima, Lima. Goals: Meléndez 10' (own goal, Peru player), Campos 61' (Brazil). Referee Arturo Ithurralde (Argentina); attendance 35,000. Semi-final, second leg. Level at 2-2 on points and 3-3 on goals; Peru went through on a drawing of lots. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1016-copa-america-1975-colombia-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-16",
+    "effective": "1975-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1016-copa-america-1975-colombia-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Colombia 1-0 Peru at Estadio El Campín, Bogotá. Goals: Castro 38' (Colombia). Referee Miguel Comesaña (Argentina); attendance 50,000. Final, first leg. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1022-copa-america-1975-peru-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-22",
+    "effective": "1975-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1022-copa-america-1975-peru-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru 2-0 Colombia at Estadio Nacional, Lima. Goals: Oblitas 18', Ramírez 44' (Peru). Referee Juan Silvagno (Chile); attendance 50,000. Final, second leg. Level at 2-2 on points, so a play-off was needed. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1028-copa-america-1975-peru-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-28",
+    "effective": "1975-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1028-copa-america-1975-peru-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru 1-0 Colombia at Estadio Olímpico, Caracas (neutral). Goals: Sotil 25' (Peru). Referee Ramón Barreto (Uruguay); attendance 30,000. Final play-off. Peru won the title. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1975-1028-peru-champions-copa-america-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-10-28",
+    "effective": "1975-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "peru",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1028-peru-champions-copa-america-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975"
+    ],
+    "notes": "R-199: Copa América 1975: Peru won the title (no title count is printed on the pages read) by beating Colombia 1-0 in a play-off at the Estadio Olímpico, Caracas on 28 October 1975 (Sotil 25'), after the two finals had left them level on points (Colombia 1-0 Peru in Bogotá on 16 October, Peru 2-0 Colombia in Lima on 22 October). The tournament had no single host: the ten sides played home and away in their own countries (25 matches, 79 goals, 1,053,000 spectators in the page totals). Three first-round groups, each side playing four matches, the group winners (Brazil, Peru, Colombia) joining the holders Uruguay, who had a bye, in the semi-finals. Group tables: Group A: 1 Brazil 8 pts P4 W4 D0 L0 GF13 GA1; 2 Argentina 4 pts P4 W2 D0 L2 GF17 GA4; 3 Venezuela 0 pts P4 W0 D0 L4 GF1 GA26 (printed; recomputed from the group matches: equal) | Group B: 1 Peru 7 pts P4 W3 D1 L0 GF8 GA3; 2 Chile 3 pts P4 W1 D1 L2 GF7 GA6; 3 Bolivia 2 pts P4 W1 D0 L3 GF3 GA9 (printed; recomputed from the group matches: equal) | Group C: 1 Colombia 8 pts P4 W4 D0 L0 GF7 GA1; 2 Paraguay 3 pts P4 W1 D1 L2 GF5 GA5; 3 Ecuador 1 pts P4 W0 D1 L3 GF4 GA10 (printed; recomputed from the group matches: equal). Semi-finals over two legs: Colombia 3-0 and 0-1 Uruguay (Colombia through 3-1 on goals after a 2-2 tie on points); Peru 3-1 Brazil in Belo Horizonte and Brazil 2-0 Peru in Lima (2-2 on points and level on goals, Peru through on a drawing of lots). Top scorers: Leopoldo Luque (Argentina) and Ernesto Díaz (Colombia), 4 goals each. The en page prints no line-ups, substitutes or coaches; the es page (read to character 100,000 of 152,048) names only Marcos Calderón as the champion coach."
+  },
+  {
+    "id": "press-1975-1214-internacional-champions-brasileiro-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-14",
+    "effective": "1975-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-1214-internacional-champions-brasileiro-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-199: Campeonato Brasileiro Série A 1975 (I Copa Brasil): Internacional won its first title, Cruzeiro runner-up (42 clubs, top scorer Flávio Minuano, Internacional, 16 goals). Four phases: first phase groups A-D (clubs played only the opposing pairing), second phase groups 1-6, third phase two groups of eight, then one-leg semi-finals and final; a win by two or more goals earned three points (as printed the table points include these bonuses). Semi-finals 7 December 1975: Fluminense 0-2 Internacional (Maracanã, 97,908; Lula 33', Paulo César 74'); Santa Cruz 2-3 Cruzeiro (Arruda, 38,118; Fumanchu 32', 73'; Zé Carlos 43', Palhinha 47', 90'). Final 14 December 1975 at the Beira-Rio, Porto Alegre: Internacional 1-0 Cruzeiro (Figueroa 56'; attendance 82,568). Phase-three winners were Fluminense and Santa Cruz. Tables (as printed, in the page order; checked in code: Final standings flags: points differ from 2W+D (bonus points or as printed)): Final standings: 1 Internacional 58 pts P30 W19 D8 L3 GF51 GA12; 2 Cruzeiro 49 pts P29 W15 D10 L4 GF39 GA15; 3 Fluminense 48 pts P28 W16 D4 L8 GF51 GA26; 4 Santa Cruz 42 pts P29 W13 D10 L6 GF42 GA27; 5 São Paulo 41 pts P28 W11 D14 L3 GF35 GA21; 6 Corinthians 38 pts P27 W13 D9 L5 GF29 GA17; 7 Flamengo 38 pts P28 W13 D5 L10 GF34 GA28; 8 América-RJ 37 pts P27 W11 D9 L7 GF35 GA27; 9 Palmeiras 36 pts P27 W9 D11 L7 GF32 GA27; 10 Guarani 34 pts P27 W8 D12 L7 GF29 GA25; 11 Sport 32 pts P28 W8 D13 L7 GF29 GA28; 12 Portuguesa 30 pts P23 W9 D8 L6 GF28 GA21; 13 Náutico 29 pts P23 W9 D5 L9 GF30 GA28; 14 Grêmio 29 pts P28 W6 D13 L9 GF32 GA30; 15 Botafogo 23 pts P21 W7 D6 L8 GF24 GA25; 16 Nacional-AM 15 pts P21 W3 D8 L10 GF14 GA34; 17 Goiás 27 pts P21 W6 D11 L4 GF24 GA22; 18 Remo 25 pts P20 W7 D8 L5 GF22 GA23; 19 Vasco da Gama 24 pts P21 W7 D7 L7 GF25 GA23; 20 Atlético Mineiro 24 pts P20 W6 D9 L5 GF24 GA24; 21 Figueirense 22 pts P21 W5 D10 L6 GF25 GA25; 22 Coritiba 21 pts P20 W6 D6 L8 GF19 GA20; 23 Tiradentes 19 pts P20 W6 D5 L9 GF17 GA23; 24 América de Natal 19 pts P21 W6 D5 L10 GF28 GA36; 25 Bahia 22 pts P16 W5 D9 L2 GF20 GA12; 26 Santos 20 pts P16 W6 D4 L6 GF20 GA18; 27 Fortaleza 17 pts P14 W5 D6 L3 GF13 GA11; 28 Goiânia 16 pts P16 W6 D3 L7 GF17 GA20; 29 Atlético Paranaense 16 pts P14 W5 D3 L6 GF22 GA21; 30 Comercial-MS 15 pts P14 W5 D4 L5 GF14 GA17; 31 Vitória 15 pts P16 W5 D3 L8 GF13 GA24; 32 CEUB 15 pts P16 W4 D6 L6 GF16 GA20; 33 CSA 14 pts P16 W5 D3 L8 GF12 GA19; 34 Ceará 13 pts P14 W4 D3 L7 GF8 GA15; 35 Desportiva Capixaba 13 pts P16 W4 D4 L8 GF15 GA26; 36 América Mineiro 13 pts P14 W2 D8 L4 GF11 GA15; 37 Paysandu 12 pts P14 W3 D5 L6 GF18 GA21; 38 Americano 11 pts P16 W5 D0 L11 GF12 GA24; 39 Rio Negro 11 pts P14 W2 D6 L6 GF9 GA18; 40 Sergipe 9 pts P16 W2 D4 L10 GF11 GA27; 41 Moto Club 5 pts P14 W1 D3 L10 GF13 GA36; 42 Campinense 4 pts P16 W0 D4 L12 GF13 GA44"
+  },
+  {
+    "id": "press-1975-alianza-lima-champions-peru-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-alianza-lima-champions-peru-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-199: Peruvian Primera División 1975: Alianza Lima won the title, Alfonso Ugarte runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1975-guabira-champions-bolivia-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-guabira-champions-bolivia-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Bolivian Primera División 1975: Guabirá won the title (1st, as numbered in the list), Bolívar runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1975-intercontinental-cup-1975-not-played",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-intercontinental-cup-1975-not-played",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intercontinental_Cup_(1960%E2%80%932004)"
+    ],
+    "notes": "R-199: Intercontinental Cup 1975 was not played: Independiente (Copa Libertadores) and Bayern Munich (European Cup) qualified, 'both teams didn't find a compatible schedule and this time the European Cup runners-up declined to participate' (the page does not name them)."
+  },
+  {
+    "id": "press-1975-ldu-quito-champions-ecuador-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-ldu-quito-champions-ecuador-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1975"
+    ],
+    "notes": "R-199: Campeonato Ecuatoriano 1975: LDU Quito won its 3rd title (first back-to-back), Deportivo Cuenca runner-up. Two double round-robin stages (22 and 18 matches), the top three of each stage into a final pentagonal with bonus points of 3, 2 and 1 (final totals include the bonus; the page's match grids are empty). Top scorer Ángel Liciardi (Deportivo Cuenca), 36 goals. Tables (as printed, in the page order; checked in code: Primera etapa clean; Segunda etapa clean; Pentagonal final flags: points differ from 2W+D (bonus points or as printed)): Primera etapa: 1 LDU Quito 29 pts P22 W12 D5 L5 GF43 GA22; 2 Deportivo Cuenca 29 pts P22 W13 D3 L6 GF44 GA25; 3 Barcelona 27 pts P22 W9 D9 L4 GF40 GA27; 4 El Nacional 26 pts P22 W10 D6 L6 GF33 GA19; 5 Emelec 22 pts P22 W9 D4 L9 GF28 GA30; 6 América de Quito 21 pts P22 W9 D3 L10 GF42 GA44; 7 Aucas 21 pts P22 W7 D7 L8 GF24 GA31; 8 Universidad Católica 20 pts P22 W7 D6 L9 GF22 GA27; 9 Deportivo Quito 19 pts P22 W5 D9 L8 GF22 GA28; 10 LDU Portoviejo 18 pts P22 W4 D10 L8 GF20 GA41; 11 9 de Octubre 17 pts P22 W7 D3 L12 GF28 GA36; 12 Carmen Mora 15 pts P22 W5 D5 L12 GF22 GA38 | Segunda etapa: 1 Deportivo Cuenca 25 pts P18 W11 D3 L4 GF35 GA14; 2 Aucas 21 pts P18 W9 D3 L6 GF25 GA17; 3 Universidad Católica 21 pts P18 W8 D5 L5 GF21 GA20; 4 Emelec 20 pts P18 W8 D4 L6 GF29 GA20; 5 El Nacional 20 pts P18 W7 D6 L5 GF27 GA21; 6 LDU Quito 20 pts P18 W7 D6 L5 GF25 GA19; 7 Barcelona 19 pts P18 W8 D3 L7 GF21 GA25; 8 América de Quito 15 pts P18 W5 D5 L8 GF17 GA26; 9 Deportivo Quito 10 pts P18 W2 D6 L10 GF15 GA31; 10 LDU Portoviejo 9 pts P18 W4 D1 L13 GF16 GA38 | Pentagonal final: 1 LDU Quito 14 pts P8 W4 D3 L1 GF12 GA8; 2 Deportivo Cuenca 11 pts P8 W2 D2 L4 GF5 GA10; 3 Aucas 10 pts P8 W2 D4 L2 GF7 GA10; 4 Barcelona 9 pts P8 W3 D2 L3 GF11 GA8; 5 Universidad Católica 8 pts P8 W2 D3 L3 GF8 GA7"
+  },
+  {
+    "id": "press-1975-olimpia-champions-paraguay-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-olimpia-champions-paraguay-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Paraguayan Primera División 1975: Olimpia won the title (23rd, as numbered in the list), Sportivo Luqueño runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1975-penarol-champions-uruguay-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-penarol-champions-uruguay-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Uruguayan Primera División 1975: Peñarol won the title, unbeaten in 22 matches (16 wins, 6 draws), 9 points clear of second-placed Nacional: 12 clubs, 22 matches each (no season dates, play-offs or relegations on the page). Tables (as printed, in the page order; checked in code: League clean): League: 1 Peñarol 38 pts P22 W16 D6 L0 GF59 GA22; 2 Nacional 29 pts P22 W12 D5 L5 GF44 GA23; 3 Liverpool 28 pts P22 W11 D6 L5 GF36 GA21; 4 River Plate 24 pts P22 W8 D8 L6 GF27 GA32; 5 Huracán Buceo 22 pts P22 W10 D2 L10 GF27 GA34; 6 Cerro 21 pts P22 W8 D5 L9 GF28 GA35; 7 Danubio 20 pts P22 W7 D6 L9 GF32 GA31; 8 Montevideo Wanderers 19 pts P22 W7 D5 L10 GF30 GA30; 9 Defensor 18 pts P22 W6 D6 L10 GF30 GA37; 10 Rentistas 16 pts P22 W5 D6 L11 GF35 GA50; 11 Racing Montevideo 16 pts P22 W7 D2 L13 GF33 GA48; 12 Fénix 13 pts P22 W4 D5 L13 GF24 GA42"
+  },
+  {
+    "id": "press-1975-river-plate-champions-metropolitano-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-river-plate-champions-metropolitano-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Metropolitano 1975: River Plate won its 14th title: single round-robin of 20 clubs, 38 matches each (the page gives no season dates). Huracán finished second. Top scorer Héctor Scotta, 32 goals. Temperley and Unión (Santa Fe) were promoted, no club relegated. River Plate went to the 1976 Copa Libertadores. Tables (as printed, in the page order; checked in code: Metropolitano clean): Metropolitano: 1 River Plate 55 pts P38 W23 D9 L6 GF72 GA38; 2 Huracán 51 pts P38 W21 D9 L8 GF73 GA46; 3 Boca Juniors 50 pts P38 W22 D6 L10 GF80 GA40; 4 Unión 49 pts P38 W20 D9 L9 GF65 GA42; 5 Estudiantes (LP) 47 pts P38 W18 D11 L9 GF68 GA51; 6 Colón 47 pts P38 W16 D15 L7 GF60 GA48; 7 Rosario Central 41 pts P38 W15 D11 L12 GF75 GA51; 8 Ferro Carril Oeste 40 pts P38 W14 D12 L12 GF61 GA58; 9 Vélez Sarsfield 39 pts P38 W13 D13 L12 GF50 GA47; 10 Newell's Old Boys 38 pts P38 W11 D16 L11 GF47 GA43; 11 San Lorenzo 34 pts P38 W11 D12 L15 GF56 GA63; 12 Gimnasia y Esgrima (LP) 34 pts P38 W11 D12 L15 GF55 GA71; 13 Independiente 33 pts P38 W12 D9 L17 GF49 GA55; 14 Atlanta 33 pts P38 W13 D7 L18 GF62 GA69; 15 Chacarita Juniors 32 pts P38 W11 D10 L17 GF47 GA72; 16 Racing 31 pts P38 W7 D17 L14 GF60 GA91; 17 Banfield 28 pts P38 W7 D14 L17 GF57 GA73; 18 All Boys 28 pts P38 W9 D10 L19 GF43 GA65; 19 Argentinos Juniors 25 pts P38 W8 D9 L21 GF46 GA70; 20 Temperley 25 pts P38 W7 D11 L20 GF44 GA77"
+  },
+  {
+    "id": "press-1975-river-plate-champions-nacional-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-river-plate-champions-nacional-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Nacional 1975: River Plate won its 15th title (and with the Metropolitano the double): four groups of eight clubs, then a final tournament of eight (how the qualifiers were chosen is not described). Estudiantes (La Plata) finished second in the final tournament and is listed for the 1976 Copa Libertadores. Top scorer Héctor Scotta, 28 goals; no final match is listed. Tables (as printed, in the page order; checked in code: Group A flags: GF 202 v GA 199 (cross-group matches or as printed); Group B flags: GF 232 v GA 235 (cross-group matches or as printed); Group C flags: GF 170 v GA 169 (cross-group matches or as printed); Group D flags: GF 226 v GA 227 (cross-group matches or as printed); Final tournament clean): Group A: 1 River Plate 25 pts P16 W12 D1 L3 GF41 GA17; 2 Estudiantes (LP) 21 pts P16 W7 D7 L2 GF24 GA18; 3 Huracán 19 pts P16 W9 D1 L6 GF31 GA21; 4 Gimnasia y Esgrima (M) 19 pts P16 W7 D5 L4 GF22 GA16; 5 All Boys 13 pts P16 W5 D3 L8 GF22 GA34; 6 San Martín (T) 12 pts P16 W4 D4 L8 GF23 GA31; 7 Vélez Sarsfield 10 pts P16 W3 D4 L9 GF20 GA30; 8 Cipolletti 8 pts P16 W2 D4 L10 GF19 GA32 | Group B: 1 Atlético Tucumán 23 pts P16 W10 D3 L3 GF29 GA22; 2 San Lorenzo 22 pts P16 W10 D2 L4 GF34 GA22; 3 Argentinos Juniors 20 pts P16 W9 D2 L5 GF35 GA35; 4 Boca Juniors 16 pts P16 W8 D0 L8 GF39 GA31; 5 Aldosivi 14 pts P16 W6 D2 L8 GF23 GA29; 6 Juventud Alianza 12 pts P16 W6 D0 L10 GF24 GA39; 7 Gimnasia y Esgrima (LP) 11 pts P16 W4 D3 L9 GF27 GA31; 8 Ferro Carril Oeste 11 pts P16 W4 D3 L9 GF21 GA26 | Group C: 1 Rosario Central 25 pts P16 W10 D5 L1 GF21 GA8; 2 Gimnasia y Esgrima (J) 21 pts P16 W8 D5 L3 GF20 GA12; 3 Independiente 19 pts P16 W6 D7 L3 GF30 GA20; 4 Belgrano 17 pts P16 W7 D3 L6 GF26 GA23; 5 Unión 16 pts P16 W5 D6 L5 GF23 GA19; 6 Chacarita Juniors 10 pts P16 W3 D4 L9 GF16 GA33; 7 Jorge Newbery 9 pts P16 W3 D3 L10 GF14 GA24; 8 Banfield 9 pts P16 W3 D3 L10 GF20 GA30 | Group D: 1 Talleres (C) 22 pts P16 W9 D4 L3 GF38 GA23; 2 Temperley 22 pts P16 W9 D4 L3 GF31 GA21; 3 Newell's Old Boys 21 pts P16 W9 D3 L4 GF31 GA15; 4 Colón 21 pts P16 W9 D3 L4 GF34 GA27; 5 Racing 17 pts P16 W7 D3 L6 GF36 GA30; 6 Atlanta 15 pts P16 W7 D1 L8 GF29 GA35; 7 Juventud Antoniana 11 pts P16 W2 D7 L7 GF17 GA24; 8 Bartolomé Mitre 1 pts P16 W0 D1 L15 GF10 GA52 | Final tournament: 1 River Plate 12 pts P7 W5 D2 L0 GF13 GA8; 2 Estudiantes (LP) 11 pts P7 W5 D1 L1 GF8 GA2; 3 San Lorenzo 9 pts P7 W3 D3 L1 GF18 GA11; 4 Gimnasia y Esgrima (J) 6 pts P7 W2 D2 L3 GF10 GA13; 5 Rosario Central 5 pts P7 W1 D3 L3 GF8 GA9; 6 Talleres (C) 5 pts P7 W1 D3 L3 GF9 GA11; 7 Atlético Tucumán 5 pts P7 W1 D3 L3 GF7 GA13; 8 Temperley 3 pts P7 W1 D1 L5 GF9 GA15"
+  },
+  {
+    "id": "press-1975-santa-fe-champions-colombia-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1975-12-31",
+    "effective": "1975-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1975-santa-fe-champions-colombia-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1975"
+    ],
+    "notes": "R-199: Campeonato colombiano 1975: Independiente Santa Fe won its 6th star, Millonarios runner-up (14 clubs). Format: Apertura (26 rounds, top two to the final hexagonal), Finalización in two groups of seven (21 rounds), a Reclasificación (cumulative, Millonarios 66, Santa Fe 60, Deportivo Cali 59 ... 14 clubs, not tabulated here) and a final hexagonal (10 rounds). Top scorer Jorge Ramón Cáceres (Deportivo Pereira), 35 goals. Tables (as printed, in the page order; checked in code: Torneo Apertura clean; Finalización Group A flags: GF 177 v GA 184 (cross-group matches or as printed); Finalización Group B flags: GF 168 v GA 161 (cross-group matches or as printed); Hexagonal final clean): Torneo Apertura: 1 Millonarios 41 pts P26 W18 D5 L3 GF48 GA22; 2 Deportivo Cali 38 pts P26 W16 D6 L4 GF47 GA21; 3 Santa Fe 34 pts P26 W12 D10 L4 GF32 GA18; 4 Junior 32 pts P26 W12 D8 L6 GF40 GA24; 5 Independiente Medellín 29 pts P26 W10 D9 L7 GF38 GA32; 6 Unión Magdalena 28 pts P26 W10 D8 L8 GF30 GA30; 7 Deportivo Pereira 27 pts P26 W10 D7 L9 GF40 GA39; 8 Deportes Quindío 24 pts P26 W8 D8 L10 GF26 GA30; 9 Atlético Bucaramanga 24 pts P26 W8 D8 L10 GF34 GA39; 10 Deportes Tolima 22 pts P26 W7 D8 L11 GF26 GA38; 11 América de Cali 21 pts P26 W9 D3 L14 GF29 GA33; 12 Atlético Nacional 20 pts P26 W6 D8 L12 GF32 GA42; 13 Once Caldas 15 pts P26 W5 D5 L16 GF26 GA49; 14 Cúcuta Deportivo 9 pts P26 W1 D7 L18 GF15 GA46 | Finalización Group A: 1 Santa Fe 26 pts P21 W10 D6 L5 GF28 GA18; 2 Millonarios 25 pts P21 W9 D7 L5 GF25 GA20; 3 Junior 22 pts P21 W6 D10 L5 GF27 GA26; 4 Deportivo Cali 21 pts P21 W7 D7 L7 GF35 GA33; 5 Independiente Medellín 20 pts P21 W6 D8 L7 GF22 GA26; 6 Deportivo Pereira 19 pts P21 W6 D7 L8 GF23 GA28; 7 Unión Magdalena 13 pts P21 W2 D9 L10 GF17 GA33 | Finalización Group B: 1 Atlético Bucaramanga 26 pts P21 W10 D6 L5 GF34 GA21; 2 América de Cali 25 pts P21 W10 D5 L6 GF30 GA27; 3 Cúcuta Deportivo 24 pts P21 W10 D4 L7 GF29 GA22; 4 Deportes Quindío 23 pts P21 W9 D5 L7 GF18 GA16; 5 Atlético Nacional 22 pts P21 W6 D10 L5 GF18 GA13; 6 Once Caldas 15 pts P21 W5 D5 L11 GF17 GA33; 7 Deportes Tolima 13 pts P21 W3 D7 L11 GF22 GA29 | Hexagonal final: 1 Santa Fe 16 pts P10 W7 D2 L1 GF20 GA10; 2 Millonarios 13 pts P10 W5 D3 L2 GF15 GA11; 3 Deportivo Cali 13 pts P10 W5 D3 L2 GF15 GA6; 4 Atlético Bucaramanga 7 pts P10 W2 D3 L5 GF9 GA16; 5 Junior 6 pts P10 W2 D2 L6 GF7 GA15; 6 Independiente Medellín 5 pts P10 W2 D1 L7 GF11 GA19"
+  },
+  {
+    "id": "press-1976-0111-union-espanola-champions-chile-1975",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-01-11",
+    "effective": "1976-01-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0111-union-espanola-champions-chile-1975",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1975"
+    ],
+    "notes": "R-199: Primera División de Chile 1975: Unión Española won its 4th title (50 points; runner-up Deportes Concepción 48): 18 clubs, two rounds (34 matches), season 12 April 1975 to 11 January 1976. The clubs placed 2nd to 5th played the Liguilla Pre-Libertadores for the 1976 Copa Libertadores. O'Higgins was relegated directly; Magallanes was relegated after losing the relegation play-off on 14 January 1976 (Deportes Aviación 1-0 Magallanes, Estadio Nacional, goal Luis Rojas 43', attendance 24,780, referee Rafael Hormazábal). Top scorer Víctor Pizarro (Santiago Morning), 27 goals. The page prints no dates or scores for the liguilla matches. Tables (as printed, in the page order; checked in code: League clean; Liguilla Pre-Libertadores clean): League: 1 Unión Española 50 pts P34 W20 D10 L4 GF76 GA36; 2 Deportes Concepción 48 pts P34 W20 D8 L6 GF56 GA30; 3 Huachipato 42 pts P34 W18 D6 L10 GF57 GA40; 4 Green Cross-Temuco 42 pts P34 W15 D12 L7 GF51 GA38; 5 Palestino 39 pts P34 W13 D13 L8 GF66 GA49; 6 Colo-Colo 39 pts P34 W16 D7 L11 GF56 GA44; 7 Lota Schwager 37 pts P34 W14 D9 L11 GF44 GA46; 8 Santiago Morning 33 pts P34 W13 D7 L14 GF59 GA68; 9 Regional Antofagasta 31 pts P34 W9 D13 L12 GF64 GA62; 10 Santiago Wanderers 30 pts P34 W9 D12 L13 GF33 GA43; 11 Deportes La Serena 30 pts P34 W11 D8 L15 GF50 GA61; 12 Everton 29 pts P34 W8 D13 L13 GF57 GA59; 13 Universidad de Chile 29 pts P34 W10 D9 L15 GF50 GA56; 14 Naval 29 pts P34 W9 D11 L14 GF32 GA47; 15 Rangers 27 pts P34 W9 D9 L16 GF50 GA66; 16 Magallanes 26 pts P34 W9 D8 L17 GF45 GA65; 17 Deportes Aviación 26 pts P34 W8 D10 L16 GF40 GA63; 18 O'Higgins 25 pts P34 W8 D9 L17 GF46 GA59 | Liguilla Pre-Libertadores: 1 Palestino 4 pts P3 W1 D2 L0 GF6 GA4; 2 Deportes Concepción 3 pts P3 W1 D1 L1 GF4 GA4; 3 Huachipato 3 pts P3 W1 D1 L1 GF3 GA3; 4 Green Cross-Temuco 2 pts P3 W0 D2 L1 GF3 GA5"
+  },
+  {
+    "id": "press-1976-0721-copa-libertadores-1976-final-first-leg-cruzeiro-v-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-21",
+    "effective": "1976-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0721-copa-libertadores-1976-final-first-leg-cruzeiro-v-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1976 final, first leg: Cruzeiro 4-1 River Plate at Mineirão, Belo Horizonte. Referee Vicente Llobregat (Venezuela); attendance 58,720 (65,000 on the season page). Goals: Nelinho 22', Palhinha 29' and 40', Valdo 80' (Cruzeiro); Más 63' (River Plate). Cruzeiro XI (coach Zezé Moreira): Raul Plassmann, Nelinho, Morais, Darci, Vanderlei, Wilson Piazza, Eduardo, Zé Carlos, Jairzinho, Joãozinho, Palhinha; substitutes: Valdo (on 62' for Piazza); Ronaldo (on 68' for Eduardo). River Plate XI (coach Ángel Labruna): Ubaldo Fillol, Pablo Comelles, Roberto Perfumo, Daniel Lonardi, Héctor López, Juan José López, Reinaldo Merlo, Alejandro Sabella, Pedro Alexis González, Leopoldo Luque, Oscar Más; substitutes: Luís Landaburu (on 35' for Fillol). The page prints the team headings swapped in all three matches; XIs assigned by manager and nationality. Piazza captained Cruzeiro, Perfumo River. The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1976-0728-copa-libertadores-1976-final-second-leg-river-plate-v-cruzeiro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-28",
+    "effective": "1976-07-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0728-copa-libertadores-1976-final-second-leg-river-plate-v-cruzeiro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1976 final, second leg: River Plate 2-1 Cruzeiro at Estadio Monumental, Buenos Aires. Referee José Martínez Bazán (Uruguay in the infobox, Paraguay in the match section); attendance 90,000. Goals: López 10', Pedro Alexis González 76' (River Plate); Palhinha 48' (Cruzeiro). River Plate XI (coach Ángel Labruna): Luís Landaburu, Pablo Comelles, Roberto Perfumo, Daniel Passarella, Héctor López, Juan José López, Reinaldo Merlo, Norberto Alonso, Pedro Alexis González, Leopoldo Luque, Oscar Más; substitutes: Héctor Ártico (on 16' for Héctor López); Alejandro Sabella (on 69' for Más) (Perfumo sent off 56', Juan José López sent off 79'). Cruzeiro XI (coach Zezé Moreira): Raul Plassmann, Nelinho, Morais, Darci, Vanderlei, Wilson Piazza, Eduardo, Zé Carlos, Jairzinho, Joãozinho, Palhinha; substitutes: Ronaldo (on 80' for Eduardo) (Jairzinho sent off 56'). The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1976-0730-copa-libertadores-1976-final-play-off-cruzeiro-v-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-30",
+    "effective": "1976-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0730-copa-libertadores-1976-final-play-off-cruzeiro-v-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1976 final, play-off: Cruzeiro 3-2 River Plate at Estadio Nacional, Santiago (neutral). Referee Alberto Martínez (Chile); attendance 35,182 (40,000 on the season page). Goals: Nelinho 24', Eduardo 55', Joãozinho 88' (Cruzeiro); Más 59', Urquiza 64' (River Plate). Cruzeiro XI (coach Zezé Moreira): Raul Plassmann, Nelinho, Morais, Darci, Vanderlei, Wilson Piazza, Eduardo, Zé Carlos, Ronaldo, Joãozinho, Palhinha; substitutes: Valdo (on 88' for Piazza) (Ronaldo sent off 88'). River Plate XI (coach Ángel Labruna): Luís Landaburu, Pablo Comelles, Héctor Ártico, Daniel Lonardi, Alberto Urquiza, Alejandro Sabella, Reinaldo Merlo, Norberto Alonso, Pedro Alexis González, Leopoldo Luque, Oscar Más; substitutes: Daniel Crespo (on 59' for Más) (Alonso sent off 89'). Cruzeiro won the title on Joãozinho's late goal. Page text read to character 100,000 of 105,974. The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1976-0730-cruzeiro-champions-copa-libertadores-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-07-30",
+    "effective": "1976-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0730-cruzeiro-champions-copa-libertadores-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-199: Copa Libertadores 1976: Cruzeiro won the 1976 Copa Libertadores (its first title): finals Cruzeiro 4-1 River Plate (21 July, Belo Horizonte), River Plate 2-1 Cruzeiro (28 July, Buenos Aires), play-off Cruzeiro 3-2 River Plate (30 July, Estadio Nacional, Santiago). Five first-round groups, two semi-final groups plus a semi-final play-off (River Plate 1-0 Independiente) and a first-place play-off in group 2 (22 April, Guayaquil, after extra time: LDU Quito 2-1 Deportivo Cuenca). The page prints no dates for the group matches and gives the start as 23 February in the text and 25 February in the infobox; it counts 76 matches against the 77 listed. Group tables (each recomputed in code from the printed match results; home team first as the page grids print them): First round group 1: River Plate 1-0 Estudiantes; River Plate 2-1 Portuguesa; River Plate 4-1 Deportivo Galicia; Estudiantes 1-0 River Plate; Estudiantes 3-0 Portuguesa; Estudiantes 4-0 Deportivo Galicia; Portuguesa 0-2 River Plate; Portuguesa 2-2 Estudiantes; Portuguesa 3-1 Deportivo Galicia; Deportivo Galicia 0-1 River Plate; Deportivo Galicia 0-1 Estudiantes; Deportivo Galicia 1-2 Portuguesa [standings as printed: 1 River Plate 10 pts GF10 GA3; 2 Estudiantes 9 pts GF11 GA3; 3 Portuguesa 5 pts GF8 GA11; 4 Deportivo Galicia 0 pts GF3 GA15; recomputed from the printed results (2-1-0 points): equal] | First round group 2: LDU Quito 1-1 Deportivo Cuenca; LDU Quito 2-1 Bolívar; LDU Quito 4-0 Guabirá; Deportivo Cuenca 0-0 LDU Quito; Deportivo Cuenca 3-1 Bolívar; Deportivo Cuenca 1-0 Guabirá; Bolívar 3-2 LDU Quito; Bolívar 4-2 Deportivo Cuenca; Bolívar 7-1 Guabirá; Guabirá 0-1 LDU Quito; Guabirá 0-2 Deportivo Cuenca; Guabirá 1-0 Bolívar [standings as printed: 1 LDU Quito 8 pts GF10 GA5; 2 Deportivo Cuenca 8 pts GF9 GA6; 3 Bolívar 6 pts GF16 GA11; 4 Guabirá 2 pts GF2 GA15; recomputed from the printed results (2-1-0 points): equal] | First round group 3: Cruzeiro 5-4 Internacional; Cruzeiro 4-1 Olimpia; Cruzeiro 4-1 Sportivo Luqueño; Internacional 0-2 Cruzeiro; Internacional 1-0 Olimpia; Internacional 3-0 Sportivo Luqueño; Olimpia 2-2 Cruzeiro; Olimpia 1-1 Internacional; Olimpia 2-3 Sportivo Luqueño; Sportivo Luqueño 1-3 Cruzeiro; Sportivo Luqueño 0-1 Internacional; Sportivo Luqueño 0-1 Olimpia [standings as printed: 1 Cruzeiro 11 pts GF20 GA9; 2 Internacional 7 pts GF10 GA8; 3 Olimpia 4 pts GF7 GA11; 4 Sportivo Luqueño 2 pts GF5 GA14; recomputed from the printed results (2-1-0 points): equal] | First round group 4: Alianza Lima 2-1 Millonarios; Alianza Lima 0-0 Alfonso Ugarte; Alianza Lima 3-0 Santa Fe; Millonarios 1-0 Alianza Lima; Millonarios 4-0 Alfonso Ugarte; Millonarios 1-1 Santa Fe; Alfonso Ugarte 0-0 Alianza Lima; Alfonso Ugarte 1-1 Millonarios; Alfonso Ugarte 2-1 Santa Fe; Santa Fe 2-3 Alianza Lima; Santa Fe 1-0 Millonarios; Santa Fe 2-2 Alfonso Ugarte [standings as printed: 1 Alianza Lima 8 pts GF8 GA4; 2 Millonarios 6 pts GF8 GA5; 3 Alfonso Ugarte 6 pts GF5 GA8; 4 Santa Fe 4 pts GF7 GA11; recomputed from the printed results (2-1-0 points): equal] | First round group 5: Peñarol 2-0 Unión Española; Peñarol 2-1 Palestino; Peñarol 1-1 Nacional; Unión Española 0-0 Peñarol; Unión Española 1-0 Palestino; Unión Española 2-0 Nacional; Palestino 1-0 Peñarol; Palestino 0-1 Unión Española; Palestino 2-1 Nacional; Nacional 1-2 Peñarol; Nacional 1-1 Unión Española; Nacional 1-1 Palestino [standings as printed: 1 Peñarol 8 pts GF7 GA4; 2 Unión Española 8 pts GF5 GA3; 3 Palestino 5 pts GF5 GA6; 4 Nacional 3 pts GF5 GA9; recomputed from the printed results (2-1-0 points): equal] | Semi-final group 1: Cruzeiro 4-1 LDU Quito; Cruzeiro 7-1 Alianza Lima; LDU Quito 1-3 Cruzeiro; LDU Quito 2-1 Alianza Lima; Alianza Lima 0-4 Cruzeiro; Alianza Lima 2-0 LDU Quito [standings as printed: 1 Cruzeiro 8 pts GF18 GA3; 2 LDU Quito 2 pts GF4 GA10; 3 Alianza Lima 2 pts GF4 GA13; recomputed from the printed results (2-1-0 points): equal] | Semi-final group 2: River Plate 0-0 Independiente; River Plate 3-0 Peñarol; Independiente 0-1 River Plate; Independiente 1-0 Peñarol; Peñarol 1-0 River Plate; Peñarol 0-1 Independiente [standings as printed: 1 River Plate 5 pts GF4 GA1; 2 Independiente 5 pts GF2 GA1; 3 Peñarol 2 pts GF1 GA5; recomputed from the printed results (2-1-0 points): equal] | Group 2 first place play-off (22 April, Guayaquil, after extra time): LDU Quito 2-1 Deportivo Cuenca [standings as printed: 1 LDU Quito 2 pts GF2 GA1; 2 Deportivo Cuenca 0 pts GF1 GA2; recomputed from the printed results (2-1-0 points): equal] | Semi-final group 2 play-off: River Plate 1-0 Independiente [standings as printed: 1 River Plate 2 pts GF1 GA0; 2 Independiente 0 pts GF0 GA1; recomputed from the printed results (2-1-0 points): equal]"
+  },
+  {
+    "id": "press-1976-0818-palmeiras-champions-paulista-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-08-18",
+    "effective": "1976-08-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-0818-palmeiras-champions-paulista-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1976"
+    ],
+    "notes": "R-199: Campeonato Paulista 1976 (36th edition): Palmeiras won its 18th title, XV de Piracicaba runner-up (18 clubs in three first-phase groups, the top four of each into a single second-round group, whose winner was champion; Guarani, best in the first round, got a bonus point). The deciding match was on 18 August 1976 at the Parque Antártica: Palmeiras 1-0 XV de Piracicaba (Jorge Mendonça 39'), with one round to spare. Tables (as printed, in the page order; checked in code: Second round (decisive group) flags: points differ from 2W+D (bonus points or as printed)): Second round (decisive group): 1 Palmeiras 19 pts P11 W8 D3 L0 GF15 GA6; 2 XV de Piracicaba 14 pts P11 W5 D4 L2 GF11 GA8; 3 Guarani 13 pts P11 W2 D8 L1 GF9 GA8; 4 Botafogo 12 pts P11 W4 D4 L3 GF12 GA9; 5 América 12 pts P11 W3 D6 L2 GF8 GA6; 6 Ponte Preta 11 pts P11 W4 D3 L4 GF10 GA7; 7 São Paulo 11 pts P11 W3 D5 L3 GF15 GA8; 8 Portuguesa 11 pts P11 W3 D5 L3 GF10 GA12; 9 Noroeste 9 pts P11 W3 D3 L5 GF8 GA13; 10 São Bento 9 pts P11 W3 D3 L5 GF7 GA12; 11 Corinthians 7 pts P11 W3 D1 L7 GF6 GA13; 12 Ferroviária 5 pts P11 W2 D1 L8 GF7 GA16"
+  },
+  {
+    "id": "press-1976-1003-fluminense-champions-carioca-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-10-03",
+    "effective": "1976-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1003-fluminense-champions-carioca-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1976"
+    ],
+    "notes": "R-199: Campeonato Carioca 1976: Fluminense won the title, Vasco da Gama runner-up (15 clubs, three rounds; in the first round, Taça Guanabara, the top eight formed the winners' group and the seven others the losers' group). Round decider 13 June 1976: Vasco da Gama 1-1 Flamengo (penalties 5-4 for Vasco). Title decider 3 October 1976 at the Maracanã: Fluminense 1-0 Vasco da Gama (Doval 119', after extra time). The final phase of four clubs is tabulated as printed (the page has no single overall table). Tables (as printed, in the page order; checked in code: Final phase clean): Final phase: 1 Fluminense 4 pts P3 W1 D2 L0 GF4 GA2; 2 Vasco da Gama 4 pts P3 W1 D2 L0 GF4 GA3; 3 América 3 pts P3 W1 D1 L1 GF4 GA3; 4 Botafogo 1 pts P3 W0 D1 L2 GF0 GA4"
+  },
+  {
+    "id": "press-1976-1123-intercontinental-cup-1976-first-leg-bayern-munich-v-cruzeiro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-11-23",
+    "effective": "1976-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1123-intercontinental-cup-1976-first-leg-bayern-munich-v-cruzeiro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup"
+    ],
+    "notes": "R-199: Intercontinental Cup 1976, first leg: Bayern Munich 2-0 Cruzeiro at Olympiastadion, Munich. Referee Luis Pestarino (Argentina); attendance 22,000 (20,000 in the summary). Goals: Gerd Müller 80', Jupp Kapellmann 82' (Bayern Munich). Bayern Munich XI (coach Dettmar Cramer): Sepp Maier, Björn Andersson, Udo Horsmann, Hans-Georg Schwarzenbeck, Franz Beckenbauer, Bernd Dürnberger, Karl-Heinz Rummenigge, Conny Torstensson, Gerd Müller, Uli Hoeneß, Jupp Kapellmann; substitutes: none listed (no substitutes listed). Cruzeiro XI (coach Zezé Moreira): Raul Plassmann, Ozires, Morais, Nelinho, Wilson Piazza, Vanderlei, Jairzinho, Zé Carlos, Palhinha, Eduardo, Joãozinho; substitutes: Dirceu Lopes (on 80' for Joãozinho). Page headings swapped; XIs assigned by manager and nationality. Beckenbauer captained Bayern, Piazza Cruzeiro."
+  },
+  {
+    "id": "press-1976-1127-el-nacional-champions-ecuador-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-11-27",
+    "effective": "1976-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1127-el-nacional-champions-ecuador-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1976"
+    ],
+    "notes": "R-199: Campeonato Ecuatoriano 1976: El Nacional won its 3rd title, Deportivo Cuenca runner-up. Two stages of 18 rounds (two worst of each relegated), a final quadrangular with bonus points 3, 2, 1 (totals include the bonus). The page text says El Nacional beat Deportivo Cuenca 2-1 in the final on 27 November (the quadrangular grid is empty). A tie-break for the runner-up place: Deportivo Cuenca 2-0 Emelec and 0-0, so Cuenca went to the 1977 Copa Libertadores. Top scorer Ángel Liciardi, 35 goals (Vinicio Ron 30). Tables (as printed, in the page order; checked in code: Primera etapa clean; Segunda etapa clean; Cuadrangular final flags: points differ from 2W+D (bonus points or as printed)): Primera etapa: 1 El Nacional 28 pts P18 W13 D2 L3 GF36 GA21; 2 Emelec 23 pts P18 W9 D5 L4 GF29 GA24; 3 Deportivo Cuenca 21 pts P18 W8 D5 L5 GF34 GA21; 4 Audaz Octubrino 21 pts P18 W8 D5 L5 GF30 GA27; 5 LDU Quito 18 pts P18 W6 D6 L6 GF26 GA22; 6 Barcelona 16 pts P18 W5 D6 L7 GF26 GA20; 7 Universidad Católica 16 pts P18 W6 D4 L8 GF26 GA22; 8 Aucas 16 pts P18 W6 D4 L8 GF18 GA28; 9 América de Quito 12 pts P18 W4 D4 L10 GF23 GA36; 10 9 de Octubre 9 pts P18 W3 D3 L12 GF11 GA38 | Segunda etapa: 1 El Nacional 23 pts P18 W10 D3 L5 GF35 GA19; 2 LDU Quito 21 pts P18 W8 D5 L5 GF27 GA21; 3 Deportivo Cuenca 20 pts P18 W8 D4 L6 GF28 GA20; 4 Emelec 19 pts P18 W6 D7 L5 GF23 GA19; 5 Aucas 19 pts P18 W7 D5 L6 GF22 GA27; 6 Barcelona 18 pts P18 W6 D6 L6 GF24 GA21; 7 Carmen Mora 17 pts P18 W5 D7 L6 GF22 GA27; 8 Universidad Católica 16 pts P18 W5 D6 L7 GF20 GA22; 9 Deportivo Quito 16 pts P18 W5 D6 L7 GF18 GA26; 10 Audaz Octubrino 11 pts P18 W3 D5 L10 GF17 GA34 | Cuadrangular final: 1 El Nacional 14 pts P6 W3 D2 L1 GF8 GA6; 2 Deportivo Cuenca 9 pts P6 W3 D1 L2 GF5 GA4; 3 Emelec 9 pts P6 W3 D1 L2 GF6 GA8; 4 LDU Quito 4 pts P6 W1 D0 L5 GF6 GA7"
+  },
+  {
+    "id": "press-1976-1127-everton-champions-chile-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-11-27",
+    "effective": "1976-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1127-everton-champions-chile-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1976"
+    ],
+    "notes": "R-199: Primera División de Chile 1976: Everton (Viña del Mar) won its 3rd title. Unión Española and Everton both ended on 53 points, so a final was played at the Estadio Nacional: 25 November 1976 Unión Española 0-0 Everton (attendance 68,515), 27 November 1976 Everton 3-1 Unión Española (attendance 44,229). 18 clubs, 34 matches each. Naval and Deportes La Serena relegated; promotion liguilla: Huachipato, Audax Italiano, Trasandino and Rangers (Audax Italiano beat Trasandino 1-0 on 19 December 1976 for the promotion place, Huachipato stayed up, Rangers relegated). The Liguilla Pre-Libertadores was decided by a 2-2 tie-break on 10 December 1976 (Universidad de Chile qualified on goal difference). Top scorer Oscar Fabbiani (Palestino), 23 goals. Tables (as printed, in the page order; checked in code: League clean; Liguilla Pre-Libertadores clean): League: 1 Unión Española 53 pts P34 W21 D11 L2 GF69 GA28; 2 Everton 53 pts P34 W22 D9 L3 GF77 GA44; 3 Universidad de Chile 45 pts P34 W17 D11 L6 GF70 GA41; 4 Colo-Colo 44 pts P34 W16 D12 L6 GF57 GA36; 5 Palestino 42 pts P34 W16 D10 L8 GF67 GA53; 6 Green Cross-Temuco 41 pts P34 W16 D9 L9 GF57 GA38; 7 Universidad Católica 38 pts P34 W14 D10 L10 GF48 GA39; 8 Santiago Wanderers 33 pts P34 W11 D11 L12 GF53 GA61; 9 Deportes Concepción 31 pts P34 W12 D7 L15 GF61 GA59; 10 Deportes Ovalle 30 pts P34 W9 D12 L13 GF46 GA48; 11 Regional Antofagasta 30 pts P34 W12 D6 L16 GF51 GA70; 12 Deportes Aviación 28 pts P34 W9 D10 L15 GF49 GA70; 13 Lota Schwager 27 pts P34 W7 D13 L14 GF48 GA62; 14 Santiago Morning 27 pts P34 W10 D7 L17 GF41 GA57; 15 Huachipato 26 pts P34 W10 D6 L18 GF49 GA64; 16 Rangers 25 pts P34 W7 D11 L16 GF41 GA62; 17 Naval 22 pts P34 W7 D8 L19 GF39 GA56; 18 Deportes La Serena 17 pts P34 W6 D5 L23 GF41 GA76 | Liguilla Pre-Libertadores: 1 Universidad de Chile 4 pts P3 W1 D2 L0 GF8 GA6; 2 Palestino 4 pts P3 W2 D0 L1 GF8 GA7; 3 Unión Española 3 pts P3 W1 D1 L1 GF6 GA5; 4 Colo-Colo 1 pts P3 W0 D1 L2 GF3 GA7"
+  },
+  {
+    "id": "press-1976-1212-internacional-champions-brasileiro-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-12",
+    "effective": "1976-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1212-internacional-champions-brasileiro-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-199: Campeonato Brasileiro Série A 1976 (II Copa Brasil): Internacional won its second title, Corinthians runner-up (54 clubs, top scorer Dario, Internacional, 16 goals; same rules as 1975). Semi-finals 5 December 1976: Fluminense 1-1 Corinthians (Maracanã; Pintinho 18', Ruço 29'; Corinthians through, the page does not print how); Internacional 2-1 Atlético Mineiro (Beira-Rio; Batista 73', Falcão 90'; Vantuir 30'). Final 12 December 1976 at the Beira-Rio: Internacional 2-0 Corinthians (Dario 29', Valdomiro 57'; attendance 84,000). The 54-club table is not reproduced here (18 rows below, as printed); Internacional topped the first phase (group A, 20 points) and both later phases (group G 13, group Q 17). Tables (as printed, in the page order; checked in code: Final standings (first 18 of 54, as printed) flags: points differ from 2W+D (bonus points or as printed); GF 538 v GA 367 (cross-group matches or as printed)): Final standings (first 18 of 54, as printed): 1 Internacional 54 pts P23 W19 D1 L3 GF59 GA13; 2 Corinthians 38 pts P23 W13 D6 L4 GF31 GA17; 3 Atlético Mineiro 37 pts P22 W11 D7 L4 GF40 GA18; 4 Fluminense 35 pts P22 W11 D7 L4 GF34 GA19; 5 Flamengo 41 pts P21 W14 D3 L4 GF48 GA15; 6 Grêmio 33 pts P21 W11 D5 L5 GF31 GA20; 7 Palmeiras 31 pts P21 W10 D7 L4 GF24 GA11; 8 Bahia 31 pts P21 W9 D8 L4 GF27 GA17; 9 Coritiba 29 pts P21 W11 D4 L6 GF22 GA17; 10 Guarani 29 pts P21 W8 D8 L5 GF29 GA19; 11 Santa Cruz 28 pts P21 W9 D5 L7 GF32 GA32; 12 Vasco da Gama 27 pts P20 W11 D2 L7 GF27 GA28; 13 Botafogo-SP 27 pts P21 W9 D4 L8 GF26 GA24; 14 Ponte Preta 26 pts P20 W8 D6 L6 GF23 GA16; 15 Caxias 25 pts P20 W8 D5 L7 GF23 GA18; 16 Náutico 22 pts P20 W6 D6 L8 GF22 GA23; 17 CRB 17 pts P20 W5 D4 L11 GF18 GA32; 18 Portuguesa 17 pts P20 W4 D6 L10 GF22 GA28"
+  },
+  {
+    "id": "press-1976-1221-intercontinental-cup-1976-second-leg-cruzeiro-v-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-21",
+    "effective": "1976-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1221-intercontinental-cup-1976-second-leg-cruzeiro-v-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+    ],
+    "notes": "R-199: Intercontinental Cup 1976, second leg: Cruzeiro 0-0 Bayern Munich at Mineirão, Belo Horizonte. Referee Pat Partridge (England); attendance 123,715 (117,000 in the summary). Goals: none. Cruzeiro XI (coach Zezé Moreira): Raul Plassmann, Ozires, Morais, Nelinho, Vanderlei, Wilson Piazza, Jairzinho, Zé Carlos, Palhinha, Dirceu Lopes, Joãozinho; substitutes: Eduardo (on 30' for Piazza); Pablo Forlán (on 46' for Dirceu Lopes). Bayern Munich XI (coach Dettmar Cramer): Sepp Maier, Björn Andersson, Udo Horsmann, Hans-Georg Schwarzenbeck, Franz Beckenbauer, Sepp Weiß, Karl-Heinz Rummenigge, Conny Torstensson, Gerd Müller, Uli Hoeneß, Jupp Kapellmann; substitutes: Fred Arbinger (on 85' for Rummenigge). Bayern Munich won 2-0 on aggregate."
+  },
+  {
+    "id": "press-1976-1222-boca-juniors-champions-nacional-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-22",
+    "effective": "1976-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1222-boca-juniors-champions-nacional-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Nacional 1976: Boca Juniors won (20th title), beating River Plate 1-0 in the final on 22 December 1976 at the Racing stadium, Avellaneda (Rubén Suñé 72'; attendance 69,090; referee Arturo Ithurralde). Four groups of 8-9 clubs, 1st-place play-offs on 14 December (Boca Juniors 2-1 Quilmes; Talleres 3-1 Newell's Old Boys), quarter-finals 16 December (Boca Juniors 2-1 Banfield; River Plate 2-1 Quilmes; Huracán 2-0 Newell's Old Boys; Talleres 4-0 Unión), semi-finals 19 December (Boca Juniors 1-0 Huracán; River Plate 1-0 Talleres). Platense promoted. Top scorers Norberto Eresuma, Luis Ludueña and Víctor Marchetti, 12 goals each. Tables (as printed, in the page order; checked in code: Group A flags: GF 155 v GA 150 (cross-group matches or as printed); Group B flags: GF 180 v GA 185 (cross-group matches or as printed); Group C flags: GF 224 v GA 229 (cross-group matches or as printed); Group D flags: GF 237 v GA 232 (cross-group matches or as printed)): Group A: 1 Boca Juniors 23 pts P16 W10 D3 L3 GF24 GA10; 2 Quilmes 23 pts P16 W9 D5 L2 GF21 GA12; 3 Independiente 21 pts P16 W8 D5 L3 GF24 GA17; 4 Atlético Tucumán 17 pts P16 W7 D3 L6 GF21 GA17; 5 Gimnasia y Esgrima (J) 15 pts P16 W5 D5 L6 GF17 GA19; 6 Gimnasia y Esgrima (LP) 14 pts P16 W5 D4 L7 GF14 GA20; 7 Chacarita Juniors 9 pts P16 W2 D5 L9 GF17 GA27; 8 Temperley 9 pts P16 W3 D3 L10 GF17 GA28 | Group B: 1 River Plate 24 pts P16 W10 D4 L2 GF31 GA14; 2 Banfield 22 pts P16 W9 D4 L3 GF33 GA18; 3 Estudiantes (LP) 21 pts P16 W8 D5 L3 GF23 GA14; 4 Racing 17 pts P16 W7 D3 L6 GF26 GA25; 5 Atlanta 15 pts P16 W5 D5 L6 GF23 GA23; 6 Ledesma 15 pts P16 W6 D3 L7 GF17 GA18; 7 San Martín (T) 7 pts P16 W2 D3 L11 GF12 GA27; 8 San Telmo 4 pts P16 W1 D2 L13 GF15 GA46 | Group C: 1 Huracán 28 pts P18 W12 D4 L2 GF36 GA15; 2 Unión 25 pts P18 W10 D5 L3 GF32 GA15; 3 Rosario Central 22 pts P18 W7 D8 L3 GF24 GA19; 4 San Martín (M) 17 pts P18 W6 D5 L7 GF27 GA28; 5 Aldosivi 16 pts P18 W6 D4 L8 GF25 GA33; 6 Vélez Sarsfield 15 pts P18 W4 D7 L7 GF21 GA24; 7 Platense 14 pts P18 W5 D4 L9 GF19 GA32; 8 Sportivo Patria 12 pts P18 W4 D4 L10 GF24 GA37; 9 All Boys 12 pts P18 W4 D4 L10 GF16 GA26 | Group D: 1 Talleres (C) 26 pts P18 W11 D4 L3 GF38 GA17; 2 Newell's Old Boys 26 pts P18 W11 D4 L3 GF38 GA19; 3 Ferro Carril Oeste 25 pts P18 W10 D5 L3 GF38 GA21; 4 Argentinos Juniors 17 pts P18 W7 D3 L8 GF26 GA27; 5 Huracán (CR) 17 pts P18 W7 D3 L8 GF20 GA24; 6 Central Norte 16 pts P18 W5 D6 L7 GF17 GA25; 7 Colón 15 pts P18 W4 D7 L7 GF13 GA20; 8 San Lorenzo 14 pts P18 W4 D6 L8 GF23 GA26; 9 San Lorenzo (MdP) 7 pts P18 W2 D3 L13 GF24 GA53"
+  },
+  {
+    "id": "press-1976-atletico-nacional-champions-colombia-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-atletico-nacional-champions-colombia-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+    ],
+    "notes": "R-199: Campeonato colombiano 1976: Atlético Nacional won its 3rd title under Osvaldo Zubeldía, Deportivo Cali runner-up (14 clubs; Apertura 26 rounds, Finalización in two groups of seven, reclasificación, final hexagonal of 10 rounds). Junior and Millonarios tied on points in the Apertura and the Apertura title went to Junior by televised draw after a tie-break. Top scorer Miguel Ángel Converti (Millonarios), 33 goals. Tables (as printed, in the page order; checked in code: Torneo Apertura clean; Finalización Group A flags: GF 229 v GA 201 (cross-group matches or as printed); Finalización Group B flags: GF 177 v GA 205 (cross-group matches or as printed); Hexagonal final clean): Torneo Apertura: 1 Millonarios 37 pts P26 W15 D7 L4 GF49 GA22; 2 Junior 37 pts P26 W16 D5 L5 GF35 GA17; 3 Deportivo Cali 29 pts P26 W11 D7 L8 GF35 GA28; 4 Atlético Nacional 27 pts P26 W11 D5 L10 GF30 GA24; 5 Santa Fe 27 pts P26 W8 D11 L7 GF25 GA26; 6 Once Caldas 26 pts P26 W11 D4 L11 GF34 GA34; 7 Cúcuta Deportivo 26 pts P26 W8 D10 L8 GF24 GA28; 8 Atlético Bucaramanga 25 pts P26 W8 D9 L9 GF26 GA28; 9 Unión Magdalena 24 pts P26 W9 D6 L11 GF27 GA29; 10 Deportivo Pereira 23 pts P26 W7 D9 L10 GF29 GA35; 11 Independiente Medellín 22 pts P26 W7 D8 L11 GF23 GA37; 12 Deportes Tolima 21 pts P26 W6 D9 L11 GF23 GA35; 13 Deportes Quindío 20 pts P24 W4 D12 L8 GF29 GA37; 14 América de Cali 20 pts P26 W9 D2 L15 GF34 GA43 | Finalización Group A: 1 Deportivo Cali 26 pts P21 W11 D4 L6 GF43 GA35; 2 Atlético Nacional 26 pts P21 W10 D6 L5 GF38 GA18; 3 Millonarios 26 pts P21 W8 D10 L3 GF40 GA29; 4 Once Caldas 23 pts P21 W9 D5 L7 GF34 GA28; 5 Santa Fe 21 pts P21 W8 D5 L8 GF24 GA26; 6 Junior 20 pts P21 W6 D8 L7 GF27 GA28; 7 Cúcuta Deportivo 15 pts P21 W4 D7 L10 GF23 GA37 | Finalización Group B: 1 Deportes Quindío 25 pts P21 W7 D11 L3 GF28 GA22; 2 Independiente Medellín 22 pts P21 W8 D6 L7 GF32 GA32; 3 Atlético Bucaramanga 21 pts P21 W7 D7 L7 GF22 GA27; 4 Unión Magdalena 20 pts P21 W4 D12 L5 GF23 GA24; 5 América de Cali 19 pts P21 W6 D7 L8 GF28 GA28; 6 Deportivo Pereira 19 pts P21 W5 D9 L7 GF26 GA33; 7 Deportes Tolima 15 pts P21 W4 D7 L10 GF18 GA39 | Hexagonal final: 1 Atlético Nacional 14 pts P10 W6 D2 L2 GF20 GA7; 2 Deportivo Cali 12 pts P10 W5 D2 L3 GF23 GA15; 3 Millonarios 12 pts P10 W5 D2 L3 GF15 GA11; 4 Junior 11 pts P10 W5 D1 L4 GF15 GA15; 5 Once Caldas 7 pts P10 W3 D1 L6 GF14 GA21; 6 Deportes Quindío 4 pts P10 W1 D2 L7 GF7 GA25"
+  },
+  {
+    "id": "press-1976-boca-juniors-champions-metropolitano-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-boca-juniors-champions-metropolitano-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Metropolitano 1976: Boca Juniors won (the page counts it as its 19th Metropolitano title and calls Boca winner of both 1976 tournaments): groups A and B of 11 clubs (22 matches each), then a Championship Group of 12 (11 matches) and a Relegation Group of 10 (9 matches); the page does not say how the clubs were split. Huracán was second in the Championship Group. San Telmo was relegated; the infobox lists San Telmo as promoted too (page contradiction). Top scorer Mario Kempes, 21 goals. Tables (as printed, in the page order; checked in code: Group A flags: GF 338 v GA 341 (cross-group matches or as printed); Group B flags: GF 359 v GA 356 (cross-group matches or as printed); Championship Group clean; Relegation Group clean): Group A: 1 Huracán 37 pts P22 W15 D7 L0 GF47 GA20; 2 Estudiantes (LP) 29 pts P22 W10 D9 L3 GF33 GA22; 3 Independiente 28 pts P22 W9 D10 L3 GF37 GA24; 4 Boca Juniors 25 pts P22 W9 D7 L6 GF30 GA22; 5 Colón 22 pts P22 W9 D4 L9 GF35 GA35; 6 Rosario Central 21 pts P22 W6 D9 L7 GF38 GA28; 7 Ferro Carril Oeste 20 pts P22 W6 D8 L8 GF28 GA36; 8 Banfield 18 pts P22 W4 D10 L8 GF29 GA40; 9 Atlanta 16 pts P22 W6 D4 L12 GF19 GA39; 10 San Telmo 15 pts P22 W4 D7 L11 GF27 GA37; 11 All Boys 12 pts P22 W2 D8 L12 GF15 GA38 | Group B: 1 River Plate 27 pts P22 W12 D3 L7 GF43 GA26; 2 Gimnasia y Esgrima (LP) 26 pts P22 W9 D8 L5 GF36 GA29; 3 Quilmes 26 pts P22 W10 D6 L6 GF36 GA36; 4 San Lorenzo 25 pts P22 W10 D5 L7 GF31 GA29; 5 Unión 24 pts P22 W10 D4 L8 GF34 GA23; 6 Newell's Old Boys 24 pts P22 W8 D8 L6 GF32 GA28; 7 Vélez Sarsfield 23 pts P22 W10 D3 L9 GF31 GA27; 8 Racing 21 pts P22 W8 D5 L9 GF36 GA37; 9 Chacarita Juniors 18 pts P22 W7 D4 L11 GF32 GA43; 10 Argentinos Juniors 14 pts P22 W5 D4 L13 GF27 GA43; 11 Temperley 13 pts P22 W3 D7 L12 GF21 GA35 | Championship Group: 1 Boca Juniors 19 pts P11 W8 D3 L0 GF18 GA8; 2 Huracán 16 pts P11 W7 D2 L2 GF20 GA12; 3 Estudiantes (LP) 14 pts P11 W5 D4 L2 GF16 GA13; 4 Unión 13 pts P11 W5 D3 L3 GF16 GA13; 5 River Plate 13 pts P11 W3 D7 L1 GF13 GA11; 6 Newell's Old Boys 12 pts P11 W4 D4 L3 GF11 GA12; 7 Quilmes 10 pts P11 W2 D6 L3 GF18 GA18; 8 Rosario Central 9 pts P11 W2 D5 L4 GF14 GA16; 9 Colón 8 pts P11 W2 D4 L5 GF15 GA20; 10 Independiente 6 pts P11 W3 D0 L8 GF17 GA17; 11 Gimnasia y Esgrima (LP) 6 pts P11 W1 D4 L6 GF13 GA21; 12 San Lorenzo 6 pts P11 W1 D4 L6 GF7 GA17 | Relegation Group: 1 Temperley 14 pts P9 W6 D2 L1 GF15 GA6; 2 Atlanta 11 pts P9 W3 D5 L1 GF14 GA13; 3 Ferro Carril Oeste 10 pts P9 W3 D4 L2 GF13 GA11; 4 Banfield 9 pts P9 W2 D5 L2 GF16 GA12; 5 Vélez Sarsfield 9 pts P9 W2 D5 L2 GF11 GA10; 6 Chacarita Juniors 9 pts P9 W3 D3 L3 GF11 GA14; 7 Argentinos Juniors 8 pts P9 W0 D8 L1 GF11 GA15; 8 All Boys 7 pts P9 W2 D3 L4 GF12 GA14; 9 Racing 7 pts P9 W2 D3 L4 GF9 GA12; 10 San Telmo 6 pts P9 W2 D2 L5 GF12 GA17"
+  },
+  {
+    "id": "press-1976-bolivar-champions-bolivia-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-bolivar-champions-bolivia-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Bolivian Primera División 1976: Bolívar won the title (6th, as numbered in the list), Oriente Petrolero runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1976-defensor-champions-uruguay-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-defensor-champions-uruguay-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Uruguayan Primera División 1976: Defensor won the title with 32 points, one ahead of Peñarol (31) and four ahead of Nacional: 12 clubs, 22 matches each (no dates, play-offs or relegations on the page). Tables (as printed, in the page order; checked in code: League clean): League: 1 Defensor 32 pts P22 W13 D6 L3 GF33 GA24; 2 Peñarol 31 pts P22 W13 D5 L4 GF38 GA23; 3 Nacional 28 pts P22 W12 D4 L6 GF43 GA30; 4 Danubio 23 pts P22 W8 D7 L7 GF28 GA26; 5 Huracán Buceo 22 pts P22 W7 D8 L7 GF35 GA36; 6 Montevideo Wanderers 21 pts P22 W7 D7 L8 GF29 GA30; 7 River Plate 19 pts P22 W4 D11 L7 GF26 GA31; 8 Cerro 19 pts P22 W6 D7 L9 GF21 GA29; 9 Fénix 18 pts P22 W5 D8 L9 GF31 GA35; 10 Rentistas 18 pts P22 W5 D8 L9 GF30 GA37; 11 Sud América 18 pts P22 W5 D8 L9 GF21 GA29; 12 Liverpool 15 pts P22 W5 D5 L12 GF25 GA30"
+  },
+  {
+    "id": "press-1976-libertad-champions-paraguay-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-libertad-champions-paraguay-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Paraguayan Primera División 1976: Libertad won the title (8th, as numbered in the list), Cerro Porteño runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1976-union-huaral-champions-peru-1976",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-union-huaral-champions-peru-1976",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-199: Peruvian Primera División 1976: Unión Huaral won the title, Sport Boys runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1977-0906-copa-libertadores-1977-final-first-leg-boca-juniors-v-cruzeiro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-06",
+    "effective": "1977-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0906-copa-libertadores-1977-final-first-leg-boca-juniors-v-cruzeiro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1977 final, first leg: Boca Juniors 1-0 Cruzeiro at La Bombonera (Estadio Alberto J. Armando), Buenos Aires. Referee Roque Cerullo (Uruguay); attendance 60,000. Goals: Veglio 4' (3' on the season page) (Boca Juniors). Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, Francisco Sá, Roberto Mouzo, Alberto Tarantini, Carlos Veglio, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Daniel S. Pavón, Darío Felman; substitutes: José Luis Tesare (on 59' for Sá); Héctor Bernabitti (on 63' for Pavón). Cruzeiro XI (coach Yustrich): Raul Plassmann, Nelinho, Darci, Morais, Vanderlei, Zé Carlos, Eduardo, Eli Carlos, Eli Mendes, Neca, Joãozinho; substitutes: none listed (no numbers or substitutes printed). Team headings swapped on the page; XIs assigned by nationality, manager and scorer. Darci captained Cruzeiro, Suñé Boca. The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1977-0911-copa-libertadores-1977-final-second-leg-cruzeiro-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-11",
+    "effective": "1977-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0911-copa-libertadores-1977-final-second-leg-cruzeiro-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1977 final, second leg: Cruzeiro 1-0 Boca Juniors at Mineirão, Belo Horizonte. Referee César Orozco (Peru); attendance 80,000. Goals: Nelinho 76' (Cruzeiro). Cruzeiro XI (coach Yustrich): Raul Plassmann, Nelinho, Morais, Darci, Vanderlei, Eli Carlos, Eduardo, Zé Carlos, Eli Mendes, Neca, Joãozinho; substitutes: Livio (on 64' for Eli Carlos). Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, José Luis Tesare, Roberto Mouzo, Alberto Tarantini, Jorge Ribolzi, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Carlos Veglio, Darío Felman; substitutes: Daniel S. Pavón (on 80' for Veglio); Carlos Ortíz (on 72' for Felman). The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1977-0914-boca-juniors-champions-copa-libertadores-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-14",
+    "effective": "1977-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0914-boca-juniors-champions-copa-libertadores-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-199: Copa Libertadores 1977: Boca Juniors won the 1977 Copa Libertadores (its first title): finals Boca Juniors 1-0 Cruzeiro (6 September, Buenos Aires), Cruzeiro 1-0 Boca Juniors (11 September, Belo Horizonte), play-off 0-0 after extra time at the Estadio Centenario, Montevideo (14 September), Boca Juniors winning 5-4 on penalties. Five first-round groups and two semi-final groups; the page prints no dates for the group matches. Group 5 first-round order: Unión Huaral and Estudiantes de Mérida both ended on 6 points. Group tables (each recomputed in code from the printed match results; home team first as the page grids print them): First round group 1: Boca Juniors 1-0 River Plate; River Plate 0-0 Boca Juniors; Boca Juniors 2-0 Defensor Sporting; Defensor Sporting 0-0 Boca Juniors; Boca Juniors 1-0 Peñarol; Peñarol 0-1 Boca Juniors; River Plate 1-1 Defensor Sporting; Defensor Sporting 0-0 River Plate; River Plate 2-1 Peñarol; Peñarol 2-2 River Plate; Defensor Sporting 2-4 Peñarol; Peñarol 0-2 Defensor Sporting [standings as printed: 1 Boca Juniors 10 pts GF5 GA0; 2 River Plate 6 pts GF5 GA5; 3 Defensor Sporting 5 pts GF5 GA7; 4 Peñarol 3 pts GF7 GA10; recomputed from the printed results (2-1-0 points): equal] | First round group 2: Deportivo Cali 3-0 Bolívar; Bolívar 3-0 Deportivo Cali; Deportivo Cali 3-0 Oriente Petrolero; Oriente Petrolero 1-0 Deportivo Cali; Deportivo Cali 3-1 Atlético Nacional; Atlético Nacional 0-3 Deportivo Cali; Bolívar 1-0 Oriente Petrolero; Oriente Petrolero 0-0 Bolívar; Bolívar 3-0 Atlético Nacional; Atlético Nacional 1-0 Bolívar; Oriente Petrolero 4-0 Atlético Nacional; Atlético Nacional 3-1 Oriente Petrolero [standings as printed: 1 Deportivo Cali 8 pts GF12 GA5; 2 Bolívar 7 pts GF7 GA4; 3 Oriente Petrolero 5 pts GF6 GA7; 4 Atlético Nacional 4 pts GF5 GA14; recomputed from the printed results (2-1-0 points): equal] | First round group 3: Internacional 2-0 El Nacional; El Nacional 2-0 Internacional; Internacional 1-0 Corinthians; Corinthians 1-1 Internacional; Internacional 3-1 Deportivo Cuenca; Deportivo Cuenca 0-2 Internacional; El Nacional 2-1 Corinthians; Corinthians 3-0 El Nacional; El Nacional 0-0 Deportivo Cuenca; Deportivo Cuenca 0-2 El Nacional; Corinthians 4-0 Deportivo Cuenca; Deportivo Cuenca 2-1 Corinthians [standings as printed: 1 Internacional 9 pts GF9 GA4; 2 El Nacional 7 pts GF6 GA6; 3 Corinthians 5 pts GF10 GA6; 4 Deportivo Cuenca 3 pts GF3 GA12; recomputed from the printed results (2-1-0 points): equal] | First round group 4: Libertad 3-0 Universidad de Chile; Universidad de Chile 1-0 Libertad; Libertad 2-1 Everton; Everton 1-3 Libertad; Libertad 2-2 Olimpia; Olimpia 0-0 Libertad; Universidad de Chile 1-0 Everton; Everton 2-0 Universidad de Chile; Universidad de Chile 1-0 Olimpia; Olimpia 1-0 Universidad de Chile; Everton 1-0 Olimpia; Olimpia 2-2 Everton [standings as printed: 1 Libertad 8 pts GF10 GA5; 2 Universidad de Chile 6 pts GF3 GA6; 3 Everton 5 pts GF7 GA8; 4 Olimpia 5 pts GF5 GA6; recomputed from the printed results (2-1-0 points): equal] | First round group 5: Portuguesa 2-0 Unión Huaral; Unión Huaral 1-1 Portuguesa; Portuguesa 3-0 Estudiantes de Mérida; Estudiantes de Mérida 0-2 Portuguesa; Portuguesa 0-0 Sport Boys; Sport Boys 1-2 Portuguesa; Unión Huaral 2-1 Estudiantes de Mérida; Estudiantes de Mérida 1-0 Unión Huaral; Unión Huaral 1-0 Sport Boys; Sport Boys 1-1 Unión Huaral; Estudiantes de Mérida 1-0 Sport Boys; Sport Boys 1-3 Estudiantes de Mérida [standings as printed: 1 Portuguesa 10 pts GF10 GA2; 2 Unión Huaral 6 pts GF5 GA6; 3 Estudiantes de Mérida 6 pts GF6 GA8; 4 Sport Boys 2 pts GF3 GA8; recomputed from the printed results (2-1-0 points): equal] | Semi-final group A: Boca Juniors 1-1 Deportivo Cali; Deportivo Cali 1-1 Boca Juniors; Boca Juniors 1-0 Libertad; Libertad 0-1 Boca Juniors; Deportivo Cali 0-0 Libertad; Libertad 2-1 Deportivo Cali [standings as printed: 1 Boca Juniors 6 pts GF4 GA2; 2 Deportivo Cali 3 pts GF3 GA4; 3 Libertad 3 pts GF2 GA3; recomputed from the printed results (2-1-0 points): equal] | Semi-final group B: Cruzeiro 0-0 Internacional; Internacional 0-1 Cruzeiro; Cruzeiro 2-1 Portuguesa; Portuguesa 0-4 Cruzeiro; Internacional 2-1 Portuguesa; Portuguesa 3-0 Internacional [standings as printed: 1 Cruzeiro 7 pts GF7 GA1; 2 Internacional 3 pts GF2 GA5; 3 Portuguesa 2 pts GF5 GA8; recomputed from the printed results (2-1-0 points): equal]"
+  },
+  {
+    "id": "press-1977-0914-copa-libertadores-1977-final-play-off-boca-juniors-v-cruzeiro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-14",
+    "effective": "1977-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0914-copa-libertadores-1977-final-play-off-boca-juniors-v-cruzeiro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1977 final, play-off: Boca Juniors 0-0 (after extra time; Boca Juniors won 5-4 on penalties) Cruzeiro at Estadio Centenario, Montevideo. Referee Vicente Llobregat (Venezuela); attendance 60,000. Goals: Penalties: Boca Juniors scored Mouzo, Tesare, Zanabria, Pernía, Felman; Cruzeiro scored Darci, Neca, Morais, Livio; Vanderlei's kick was saved by Gatti. Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, José Luis Tesare, Roberto Mouzo, Alberto Tarantini, Jorge Benítez, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Carlos Veglio, Darío Felman; substitutes: Jorge Ribolzi (on 72' for Benítez, off 90'); Daniel S. Pavón (on 90' for Ribolzi). Cruzeiro XI (coach Yustrich): Raul Plassmann, Nelinho, Darci, Morais, Vanderlei, Zé Carlos, Eduardo, Eli Carlos, Eli Mendes, Neca, Joãozinho; substitutes: Livio (on 46' for Eli Carlos); Mariano (on 60' for Nelinho). Boca Juniors won the title. The Cruzeiro XI names printed \"Raul\" and \"Piazza\" are matched to Raul Plassmann and Wilson Piazza, printed in full in the 1976 Intercontinental Cup XIs (same club, same season)."
+  },
+  {
+    "id": "press-1977-0928-vasco-da-gama-champions-carioca-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-09-28",
+    "effective": "1977-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0928-vasco-da-gama-champions-carioca-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1977"
+    ],
+    "notes": "R-199: Campeonato Carioca 1977: Vasco da Gama won its 14th title, Flamengo runner-up (15 clubs, two rounds: Taça Guanabara and Taça Manoel do Nascimento Vargas Netto; the round winners played off). Vasco won the Taça Guanabara outright and tied the second round with Flamengo; decider 28 September 1977 at the Maracanã: Vasco da Gama 0-0 Flamengo after extra time, Vasco won the penalty shoot-out 5-4 (goalkeeper Mazarópi saved Tita's kick). The page has no combined table; both rounds are shown. Tables (as printed, in the page order; checked in code: 1st round (Taça Guanabara) clean; 2nd round (Taça Manoel do Nascimento Vargas Netto) flags: GF 240 v GA 230 (cross-group matches or as printed)): 1st round (Taça Guanabara): 1 Vasco da Gama 26 pts P14 W13 D0 L1 GF40 GA5; 2 Flamengo 23 pts P14 W11 D1 L2 GF38 GA10; 3 Botafogo 22 pts P14 W10 D2 L2 GF36 GA6; 4 Fluminense 21 pts P14 W10 D1 L3 GF27 GA6; 5 América 20 pts P14 W8 D4 L2 GF18 GA12; 6 Bonsucesso 13 pts P14 W5 D3 L6 GF15 GA18; 7 Bangu 12 pts P14 W1 D10 L3 GF11 GA19; 8 São Cristóvão 11 pts P14 W4 D3 L7 GF14 GA27; 9 Americano 11 pts P14 W3 D5 L6 GF15 GA17; 10 Olaria 11 pts P14 W3 D5 L6 GF14 GA27; 11 Goytacaz 10 pts P14 W2 D6 L6 GF8 GA17; 12 Volta Redonda 8 pts P14 W2 D4 L8 GF8 GA22; 13 Madureira 8 pts P14 W2 D4 L8 GF6 GA27; 14 Portuguesa 7 pts P14 W3 D1 L10 GF7 GA19; 15 Campo Grande 7 pts P14 W2 D3 L9 GF8 GA33 | 2nd round (Taça Manoel do Nascimento Vargas Netto): 1 Vasco da Gama 26 pts P14 W12 D2 L0 GF29 GA0; 2 Flamengo 26 pts P14 W12 D2 L0 GF37 GA2; 3 Fluminense 23 pts P14 W11 D1 L2 GF30 GA7; 4 Botafogo 18 pts P14 W8 D2 L4 GF26 GA10; 5 Bangu 16 pts P14 W8 D0 L6 GF17 GA14; 6 Portuguesa 15 pts P14 W6 D3 L5 GF16 GA16; 7 América 13 pts P14 W4 D5 L5 GF14 GA15; 8 São Cristóvão 13 pts P14 W4 D5 L5 GF12 GA14; 9 Volta Redonda 11 pts P14 W3 D5 L6 GF11 GA17; 10 Bonsucesso 10 pts P14 W3 D4 L7 GF12 GA19; 11 Olaria 10 pts P14 W4 D2 L8 GF12 GA14; 12 Madureira 9 pts P14 W3 D3 L8 GF8 GA29; 13 Americano 7 pts P14 W1 D5 L8 GF5 GA21; 14 Campo Grande 7 pts P14 W3 D1 L10 GF6 GA25; 15 Goytacaz 6 pts P14 W1 D4 L9 GF5 GA27"
+  },
+  {
+    "id": "press-1977-1013-corinthians-champions-paulista-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-10-13",
+    "effective": "1977-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1013-corinthians-champions-paulista-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1977"
+    ],
+    "notes": "R-199: Campeonato Paulista 1977: Corinthians won its 16th title (the page's count), Ponte Preta runner-up. Three rounds (first-round Taça Cidade de São Paulo won by Botafogo, Ribeirão Preto; second-round Taça Governador do Estado won by Corinthians; third round of eight clubs in two groups) and a best-of-three final at the Morumbi: 5 October 1977 Ponte Preta 0-1 Corinthians, 9 October Corinthians 1-2 Ponte Preta, 13 October Corinthians 1-0 Ponte Preta (deciding match). Points: 3 for a win by three goals or more, 2 for a win, 1 for a draw (the printed table lists Palmeiras fourth with 67 points, which the page does not explain). Tables (as printed, in the page order; checked in code: Final standings flags: points differ from 2W+D (bonus points or as printed)): Final standings: 1 Corinthians 73 pts P48 W30 D6 L12 GF73 GA38; 2 Ponte Preta 66 pts P46 W23 D16 L7 GF65 GA35; 3 Botafogo 61 pts P44 W21 D14 L9 GF61 GA34; 4 Palmeiras 67 pts P45 W22 D17 L6 GF78 GA44; 5 São Paulo 66 pts P46 W23 D13 L10 GF73 GA36; 6 Guarani 54 pts P44 W18 D15 L11 GF49 GA37; 7 Portuguesa 50 pts P44 W14 D17 L13 GF56 GA46; 8 Santos 49 pts P43 W17 D12 L14 GF47 GA43; 9 XV de Piracicaba 39 pts P36 W14 D11 L11 GF36 GA42; 10 Juventus-SP 39 pts P36 W12 D11 L13 GF45 GA43; 11 América 37 pts P36 W13 D7 L16 GF41 GA41; 12 Ferroviária 30 pts P36 W11 D7 L18 GF27 GA39; 13 São Bento 30 pts P36 W10 D9 L17 GF33 GA49; 14 Comercial 30 pts P36 W9 D11 L16 GF38 GA51; 15 Paulista 30 pts P36 W8 D11 L17 GF34 GA51; 16 XV de Jaú 28 pts P36 W10 D6 L20 GF32 GA55; 17 Marília 24 pts P36 W8 D8 L20 GF30 GA62; 18 Noroeste 23 pts P36 W8 D7 L21 GF32 GA61; 19 Portuguesa Santista 17 pts P36 W3 D11 L22 GF25 GA68"
+  },
+  {
+    "id": "press-1977-alianza-lima-champions-peru-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-alianza-lima-champions-peru-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-199: Peruvian Primera División 1977: Alianza Lima won the title, Sporting Cristal runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1977-cerro-porteno-champions-paraguay-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-cerro-porteno-champions-paraguay-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Paraguayan Primera División 1977: Cerro Porteño won the title (19th, as numbered in the list), Libertad runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1977-el-nacional-champions-ecuador-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-el-nacional-champions-ecuador-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977"
+    ],
+    "notes": "R-199: Campeonato Ecuatoriano 1977 (Serie A, XIX edition): El Nacional won its 4th title, LDU Quito runner-up; both went to the 1978 Copa Libertadores. Ten clubs, two stages of 18 rounds, top three of each into a final hexagonal with bonus points (totals include the bonus; the page's match grids are empty). Top scorer Fabián Paz y Miño (El Nacional), 27 goals. Tables (as printed, in the page order; checked in code: Primera etapa clean; Segunda etapa clean; Hexagonal final flags: points differ from 2W+D (bonus points or as printed)): Primera etapa: 1 LDU Quito 25 pts P18 W8 D9 L1 GF27 GA13; 2 Universidad Católica 22 pts P18 W8 D6 L4 GF32 GA21; 3 Emelec 22 pts P18 W9 D4 L5 GF25 GA19; 4 Barcelona 21 pts P18 W6 D9 L3 GF24 GA16; 5 Deportivo Cuenca 20 pts P18 W8 D4 L6 GF25 GA25; 6 LDU Portoviejo 19 pts P18 W8 D3 L7 GF30 GA25; 7 El Nacional 16 pts P18 W6 D4 L8 GF20 GA19; 8 Carmen Mora 15 pts P18 W6 D3 L9 GF19 GA27; 9 Aucas 15 pts P18 W5 D5 L8 GF16 GA27; 10 América de Quito 5 pts P18 W1 D3 L14 GF7 GA33 | Segunda etapa: 1 Barcelona 24 pts P18 W11 D2 L5 GF29 GA20; 2 El Nacional 22 pts P18 W9 D4 L5 GF33 GA18; 3 Deportivo Cuenca 20 pts P18 W8 D4 L6 GF28 GA20; 4 LDU Portoviejo 20 pts P18 W8 D4 L6 GF30 GA27; 5 Emelec 19 pts P18 W8 D3 L7 GF28 GA23; 6 Universidad Católica 19 pts P18 W7 D5 L6 GF27 GA24; 7 Manta Sport 18 pts P18 W7 D4 L7 GF30 GA31; 8 LDU Quito 17 pts P18 W5 D7 L6 GF16 GA20; 9 Carmen Mora 14 pts P18 W4 D6 L8 GF14 GA29; 10 LDU Cuenca 7 pts P18 W1 D5 L12 GF17 GA40 | Hexagonal final: 1 El Nacional 18 pts P10 W6 D4 L0 GF17 GA4; 2 LDU Quito 13 pts P10 W4 D2 L4 GF11 GA14; 3 Universidad Católica 12 pts P10 W4 D2 L4 GF14 GA19; 4 Barcelona 11 pts P10 W3 D2 L5 GF16 GA15; 5 Deportivo Cuenca 9 pts P10 W2 D4 L4 GF14 GA17; 6 Emelec 9 pts P10 W2 D4 L4 GF12 GA15"
+  },
+  {
+    "id": "press-1977-independiente-champions-nacional-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-independiente-champions-nacional-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Nacional 1977: Independiente won its 11th title, runner-up Talleres (Córdoba). Four groups of eight (14 matches each), semi-finals over two legs (Talleres 1-1 and 1-0 Newell's Old Boys; Estudiantes (LP) 1-1 and 1-3 Independiente) and a two-legged final Independiente 1-1 Talleres, Talleres 2-2 Independiente (3-3, Independiente on away goals per the page; the leg order is as printed, dates not printed). Estudiantes (Buenos Aires) promoted. Top scorer Alfredo Letanú, 13 goals. Independiente went to the 1978 Copa Libertadores. Tables (as printed, in the page order; checked in code: Group A clean; Group B clean; Group C clean; Group D clean): Group A: 1 Newell's Old Boys 21 pts P14 W8 D5 L1 GF33 GA11; 2 San Lorenzo 17 pts P14 W5 D7 L2 GF20 GA14; 3 Independiente Rivadavia 17 pts P14 W6 D5 L3 GF24 GA20; 4 Gimnasia y Esgrima (LP) 15 pts P14 W4 D7 L3 GF21 GA21; 5 San Martín (T) 14 pts P14 W2 D10 L2 GF18 GA18; 6 Estudiantes (BA) 12 pts P14 W3 D6 L5 GF15 GA22; 7 Banfield 10 pts P14 W3 D4 L7 GF17 GA28; 8 Círculo Deportivo 6 pts P14 W1 D4 L9 GF7 GA21 | Group B: 1 Estudiantes (LP) 22 pts P14 W10 D2 L2 GF32 GA13; 2 Boca Juniors 17 pts P14 W7 D3 L4 GF22 GA16; 3 Rosario Central 16 pts P14 W7 D2 L5 GF20 GA13; 4 Los Andes 16 pts P14 W6 D4 L4 GF22 GA19; 5 Quilmes 14 pts P14 W5 D4 L5 GF10 GA15; 6 Cipolletti 13 pts P14 W6 D1 L7 GF20 GA26; 7 Chacarita Juniors 9 pts P14 W4 D1 L9 GF20 GA26; 8 Central Norte 5 pts P14 W2 D1 L11 GF14 GA32 | Group C: 1 Talleres (C) 20 pts P14 W9 D2 L3 GF27 GA20; 2 Racing 17 pts P14 W6 D5 L3 GF22 GA12; 3 River Plate 15 pts P14 W7 D1 L6 GF32 GA15; 4 Vélez Sarsfield 15 pts P14 W6 D3 L5 GF27 GA24; 5 Platense 14 pts P14 W5 D4 L5 GF25 GA25; 6 Sarmiento (R) 12 pts P14 W4 D4 L6 GF18 GA29; 7 Colón 11 pts P14 W4 D3 L7 GF22 GA29; 8 Gimnasia y Esgrima (J) 8 pts P14 W3 D2 L9 GF7 GA26 | Group D: 1 Independiente 21 pts P14 W10 D1 L3 GF30 GA13; 2 Belgrano 19 pts P14 W8 D3 L3 GF25 GA18; 3 Huracán 15 pts P14 W6 D3 L5 GF25 GA23; 4 Atlanta 13 pts P14 W5 D3 L6 GF14 GA15; 5 Argentinos Juniors 13 pts P14 W5 D3 L6 GF18 GA21; 6 Unión 12 pts P14 W4 D4 L6 GF20 GA23; 7 Ledesma 10 pts P14 W3 D4 L7 GF13 GA21; 8 All Boys 9 pts P14 W3 D3 L8 GF19 GA30"
+  },
+  {
+    "id": "press-1977-junior-champions-colombia-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-junior-champions-colombia-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ],
+    "notes": "R-199: Campeonato colombiano 1977: Junior (Barranquilla) won its first title, Deportivo Cali runner-up; Junior and Deportivo Cali went to the 1978 Copa Libertadores (14 clubs, 359 matches, 896 goals). Apertura of 26 rounds, Finalización in two groups of seven (21 rounds; the top three of group A and the best of group B qualified) and a final hexagonal (10 rounds). Top scorer Oswaldo Marcial Palavecino (Atlético Nacional), 30 goals. Tables (as printed, in the page order; checked in code: Torneo Apertura clean; Finalización Group A flags: GF 204 v GA 177 (cross-group matches or as printed); Finalización Group B flags: GF 151 v GA 178 (cross-group matches or as printed); Hexagonal final clean): Torneo Apertura: 1 Junior 35 pts P26 W12 D11 L3 GF39 GA21; 2 Deportivo Cali 33 pts P26 W13 D7 L6 GF47 GA33; 3 América de Cali 29 pts P26 W11 D7 L8 GF38 GA32; 4 Santa Fe 29 pts P26 W8 D13 L5 GF33 GA30; 5 Millonarios 28 pts P26 W10 D8 L8 GF40 GA33; 6 Atlético Nacional 28 pts P26 W10 D8 L8 GF29 GA24; 7 Once Caldas 28 pts P26 W11 D6 L9 GF36 GA36; 8 Independiente Medellín 28 pts P26 W9 D10 L7 GF31 GA27; 9 Deportes Quindío 27 pts P26 W9 D9 L8 GF29 GA33; 10 Unión Magdalena 23 pts P26 W7 D9 L10 GF22 GA33; 11 Atlético Bucaramanga 22 pts P26 W4 D14 L8 GF26 GA34; 12 Deportivo Pereira 21 pts P26 W7 D7 L12 GF26 GA36; 13 Deportes Tolima 20 pts P26 W6 D8 L12 GF30 GA35; 14 Cúcuta Deportivo 13 pts P26 W3 D7 L16 GF29 GA48 | Finalización Group A: 1 Deportivo Cali 29 pts P21 W12 D5 L4 GF36 GA18; 2 Millonarios 26 pts P21 W9 D8 L4 GF30 GA21; 3 Atlético Nacional 24 pts P21 W8 D8 L5 GF26 GA23; 4 Santa Fe 22 pts P21 W9 D4 L8 GF33 GA26; 5 América de Cali 21 pts P21 W6 D9 L6 GF26 GA25; 6 Once Caldas 20 pts P21 W6 D8 L7 GF35 GA38; 7 Junior 18 pts P21 W5 D8 L8 GF18 GA26 | Finalización Group B: 1 Atlético Bucaramanga 22 pts P21 W6 D10 L5 GF23 GA21; 2 Deportes Quindío 20 pts P21 W7 D6 L8 GF20 GA25; 3 Cúcuta Deportivo 20 pts P21 W6 D8 L7 GF21 GA25; 4 Unión Magdalena 20 pts P21 W6 D8 L7 GF21 GA25; 5 Deportivo Pereira 18 pts P21 W5 D8 L8 GF23 GA27; 6 Independiente Medellín 18 pts P21 W4 D10 L7 GF27 GA29; 7 Deportes Tolima 16 pts P21 W5 D6 L10 GF16 GA26 | Hexagonal final: 1 Junior 15 pts P10 W7 D1 L2 GF14 GA9; 2 Deportivo Cali 12 pts P10 W5 D2 L3 GF20 GA13; 3 Millonarios 12 pts P10 W5 D2 L3 GF15 GA13; 4 Atlético Nacional 10 pts P10 W3 D4 L3 GF12 GA10; 5 Santa Fe 7 pts P10 W2 D3 L5 GF13 GA17; 6 Atlético Bucaramanga 4 pts P10 W2 D0 L8 GF12 GA24"
+  },
+  {
+    "id": "press-1977-nacional-champions-uruguay-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-nacional-champions-uruguay-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Uruguayan Primera División 1977: Nacional won the title with 36 points, one ahead of Peñarol (35): 12 clubs, 22 matches each (no dates, play-offs or relegations on the page). Tables (as printed, in the page order; checked in code: League clean): League: 1 Nacional 36 pts P22 W16 D4 L2 GF54 GA19; 2 Peñarol 35 pts P22 W14 D7 L1 GF47 GA19; 3 Defensor 30 pts P22 W11 D8 L3 GF31 GA19; 4 Danubio 25 pts P22 W8 D9 L5 GF28 GA22; 5 Rentistas 21 pts P22 W6 D9 L7 GF26 GA27; 6 Bella Vista 20 pts P22 W5 D10 L7 GF27 GA27; 7 Montevideo Wanderers 20 pts P22 W6 D8 L8 GF24 GA30; 8 Liverpool 19 pts P22 W5 D9 L8 GF21 GA27; 9 Sud América 17 pts P22 W6 D5 L11 GF19 GA32; 10 Cerro 15 pts P22 W5 D5 L12 GF23 GA40; 11 River Plate 14 pts P22 W5 D4 L13 GF17 GA34; 12 Huracán Buceo 12 pts P22 W2 D8 L12 GF18 GA39"
+  },
+  {
+    "id": "press-1977-river-plate-champions-metropolitano-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-river-plate-champions-metropolitano-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Metropolitano 1977: River Plate won its 17th title: one league of 23 clubs, 44 matches each (double round-robin, inferred from the match count). Independiente second. Lanús, Ferro Carril Oeste and Temperley relegated (the page also lists Lanús as promoted: contradiction). Top scorer Carlos Álvarez, 27 goals. River Plate went to the 1978 Copa Libertadores. Tables (as printed, in the page order; checked in code: Metropolitano clean): Metropolitano: 1 River Plate 63 pts P44 W25 D13 L6 GF83 GA46; 2 Independiente 61 pts P44 W23 D15 L6 GF82 GA47; 3 Vélez Sarsfield 56 pts P44 W19 D18 L7 GF65 GA48; 4 Boca Juniors 53 pts P44 W22 D9 L13 GF67 GA45; 5 Colón 53 pts P44 W20 D13 L11 GF74 GA57; 6 Rosario Central 52 pts P44 W19 D14 L11 GF60 GA35; 7 Newell's Old Boys 46 pts P44 W17 D12 L15 GF69 GA58; 8 Huracán 44 pts P44 W14 D16 L14 GF56 GA59; 9 Argentinos Juniors 43 pts P44 W14 D15 L15 GF61 GA61; 10 Unión 42 pts P44 W12 D18 L14 GF57 GA55; 11 Estudiantes (LP) 42 pts P44 W13 D16 L15 GF60 GA61; 12 Banfield 41 pts P44 W13 D15 L16 GF48 GA50; 13 Racing 41 pts P44 W13 D15 L16 GF43 GA47; 14 San Lorenzo 41 pts P44 W14 D13 L17 GF46 GA56; 15 Gimnasia y Esgrima (LP) 40 pts P44 W15 D10 L19 GF75 GA76; 16 Chacarita Juniors 40 pts P44 W12 D16 L16 GF53 GA62; 17 Atlanta 40 pts P44 W15 D10 L19 GF52 GA65; 18 Quilmes 40 pts P44 W12 D16 L16 GF51 GA64; 19 All Boys 39 pts P44 W11 D17 L16 GF50 GA67; 20 Platense 38 pts P44 W10 D18 L16 GF48 GA66; 21 Lanús 38 pts P44 W11 D16 L17 GF43 GA54; 22 Temperley 36 pts P44 W13 D10 L21 GF56 GA75; 23 Ferro Carril Oeste 23 pts P44 W5 D13 L26 GF50 GA95"
+  },
+  {
+    "id": "press-1977-the-strongest-champions-bolivia-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-the-strongest-champions-bolivia-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Bolivian Primera División 1977: The Strongest won the title (4th, as numbered in the list), Oriente Petrolero runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1977-union-espanola-champions-chile-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-union-espanola-champions-chile-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1977"
+    ],
+    "notes": "R-199: Primera División de Chile 1977: Unión Española won its 5th title (51 points; Everton 49, Palestino 47): 18 clubs, 34 matches each. Deportes Ovalle and Regional Antofagasta were relegated directly (Santiago Morning 2-1 Deportes Ovalle in the relegation tie-break, 21 December 1977, Playa Ancha); the promotion liguilla (Santiago Morning, Cobreloa, Santiago Wanderers, Malleco Unido; 25, 28 and 30 December 1977, Estadio Nacional) went to Santiago Morning, and Santiago Wanderers was relegated. Top scorer Oscar Fabbiani (Palestino), 34 goals; 306 matches, 857 goals. Tables (as printed, in the page order; checked in code: League clean; Liguilla Pre-Libertadores clean): League: 1 Unión Española 51 pts P34 W21 D9 L4 GF72 GA28; 2 Everton 49 pts P34 W20 D9 L5 GF64 GA38; 3 Palestino 47 pts P34 W18 D11 L5 GF70 GA33; 4 Colo-Colo 42 pts P34 W15 D12 L7 GF56 GA43; 5 Universidad de Chile 39 pts P34 W13 D13 L8 GF50 GA35; 6 Lota Schwager 36 pts P34 W11 D14 L9 GF46 GA45; 7 Deportes Concepción 35 pts P34 W14 D7 L13 GF48 GA52; 8 Deportes Aviación 34 pts P34 W12 D10 L12 GF46 GA51; 9 Audax Italiano 33 pts P34 W12 D9 L13 GF48 GA53; 10 O'Higgins 31 pts P34 W10 D11 L13 GF40 GA44; 11 Huachipato 30 pts P34 W9 D12 L13 GF39 GA46; 12 Green Cross-Temuco 30 pts P34 W10 D10 L14 GF46 GA62; 13 Ñublense 28 pts P34 W8 D12 L14 GF38 GA45; 14 Universidad Católica 28 pts P34 W8 D12 L14 GF36 GA48; 15 Santiago Wanderers 28 pts P34 W9 D10 L15 GF50 GA66; 16 Deportes Ovalle 27 pts P34 W6 D15 L13 GF42 GA52; 17 Santiago Morning 27 pts P34 W9 D9 L16 GF37 GA50; 18 Regional Antofagasta 17 pts P34 W5 D7 L22 GF29 GA66 | Liguilla Pre-Libertadores: 1 Palestino 5 pts P3 W2 D1 L0 GF5 GA3; 2 Everton 3 pts P3 W1 D1 L1 GF6 GA5; 3 Colo-Colo 3 pts P3 W1 D1 L1 GF4 GA4; 4 Universidad de Chile 1 pts P3 W0 D1 L2 GF4 GA7"
+  },
+  {
+    "id": "press-1978-0305-sao-paulo-champions-brasileiro-1977",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-05",
+    "effective": "1978-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0305-sao-paulo-champions-brasileiro-1977",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-199: Campeonato Brasileiro Série A 1977 (III Copa Brasil): São Paulo won its first title, beating Atlético Mineiro on penalties (3-2) after 0-0 at the Mineirão on 5 March 1978 (attendance 102,974, referee Arnaldo Cézar Coelho). Atlético Mineiro (top scorer Reinaldo, 28 goals) went unbeaten (17 wins, 4 draws). 62 clubs, 485 matches and 1,204 goals; first phase groups A-F, twelve second-phase groups, four third-phase groups; semi-finals over two legs: Atlético Mineiro 4-2 and 2-2 Londrina (26 February and 1 March 1978), São Paulo 3-0 and 0-1 Operário (MS) (26 February and 1 March). Third-phase winners: Londrina 12, Atlético Mineiro 11, São Paulo 11, Operário (MS) 10. First-phase winners: Internacional, Palmeiras, Ponte Preta, Botafogo, Flamengo, Atlético Mineiro. Final table (top four, as printed with bonus points): São Paulo 39 points (21 matches, 13-4-4, 40-15), Atlético Mineiro 49 (21 matches, 17-4-0, 55-16), Operário (MS) 32, Londrina 28; the page's order is by the final result, not by points."
+  },
+  {
+    "id": "press-1978-0321-intercontinental-cup-1977-first-leg-played-1978-boca-juniors-v-borussia-monchengladbach",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-03-21",
+    "effective": "1978-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0321-intercontinental-cup-1977-first-leg-played-1978-boca-juniors-v-borussia-monchengladbach",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+    ],
+    "notes": "R-199: Intercontinental Cup 1977, first leg (played 1978): Boca Juniors 2-2 Borussia Mönchengladbach at La Bombonera, Buenos Aires. Referee Nikola Milanov Doudine (Bulgaria); attendance 60,000. Goals: Mastrángelo 16', Ribolzi 51' (Boca Juniors); Hannes 24', Bonhof 29' (Borussia Mönchengladbach). Boca Juniors XI (coach Juan Carlos Lorenzo): Santos, Vicente Pernía, Francisco Sá, Roberto Mouzo, Miguel Bordón, Jorge Benítez, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Daniel S. Pavón, Carlos Horacio Salinas; substitutes: Jorge Ribolzi (on 46' for Benítez); Álvarez (on 64' for Pavón) (The page prints surnames only for most of the XI; they are matched to the same-club men of the 1977 and 1978 Libertadores finals). Borussia Mönchengladbach XI (coach Udo Lattek): Kleff, Vogts, Hannes, Wohlers, Bonhof, Schäfer, Del'Haye, Wimmer, Carsten Nielsen, Kulik, Lienen; substitutes: Danner (on 56' for Wimmer) (Vogts captained; surnames only printed). Liverpool, the European Cup winners, declined; Borussia Mönchengladbach (runners-up) took the place. Page headings swapped; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1978-0801-intercontinental-cup-1977-second-leg-played-1978-borussia-monchengladbach-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-08-01",
+    "effective": "1978-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0801-intercontinental-cup-1977-second-leg-played-1978-borussia-monchengladbach-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+    ],
+    "notes": "R-199: Intercontinental Cup 1977, second leg (played 1978): Borussia Mönchengladbach 0-3 Boca Juniors at Wildparkstadion, Karlsruhe (Borussia's ground was being refurbished). Referee Roque Cerullo (Uruguay); attendance 38,000. Goals: Felman 2', Mastrángelo 33', Salinas 37' (Boca Juniors). Borussia Mönchengladbach XI (coach Udo Lattek): Kneib, Vogts, Hannes, Wohlers, Ringels, Bruns, Simonsen, Carsten Nielsen, Lausen, Kulik, Gores; substitutes: Schäfer (on 46' for Wohlers); Lienen (on 72' for Lausen) (surnames only printed). Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, José Luis Tesare, Miguel Bordón, José María Suárez, Carlos Horacio Salinas, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Saldaño, Darío Felman; substitutes: Carlos Veglio (on 46' for Saldaño) (surnames only printed for several). Boca Juniors won 5-2 on aggregate. The article text says the second leg was in October; its match details give 1 August 1978. Lorenzo replaced Sá with the younger Tesare and used three forwards."
+  },
+  {
+    "id": "press-1978-0813-guarani-champions-brasileiro-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-08-13",
+    "effective": "1978-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0813-guarani-champions-brasileiro-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-199: Campeonato Brasileiro Série A 1978 (IV Copa Brasil): Guarani (Campinas) won its first title, Palmeiras runner-up (74 clubs, top scorer Paulinho, Vasco da Gama, 19 goals; 792 matches, 1,771 goals). Quarter-finals (first leg 26 July 1978): Palmeiras 3-2 Bahia (2-1, 1-1), Internacional 3-1 Santa Cruz (1-0, 2-1), Guarani 6-0 Sport (2-0, 4-0), Vasco da Gama 2-2 Grêmio (1-1, 1-1; the page does not say how it was decided). Semi-finals: Guarani 2-0 Vasco da Gama at Brinco de Ouro on 2 August (30,092) and Vasco 1-2 Guarani at the Maracanã on 6 August (101,541; Zenon 7', 65'); Palmeiras 2-0 Internacional at the Morumbi on 3 August (59,459; Toninho 16', 81') and Internacional 1-1 Palmeiras at the Beira-Rio on 6 August (56,611). Final: 10 August 1978 Palmeiras 0-1 Guarani (Morumbi, 99,829; Zenon 76') and 13 August 1978 Guarani 1-0 Palmeiras (Brinco de Ouro, 27,086; Careca 36'). Group winners: first phase Internacional, Santa Cruz, Corinthians, Vasco, Palmeiras, Flamengo; third phase Guarani 15, Santa Cruz 12, Grêmio 16, Bahia 13. Tables (as printed, in the page order; checked in code: Final standings (top 10 as printed) flags: points differ from 2W+D (bonus points or as printed); GF 479 v GA 217 (cross-group matches or as printed)): Final standings (top 10 as printed): 1 Guarani 54 pts P32 W20 D8 L4 GF57 GA22; 2 Palmeiras 44 pts P32 W13 D13 L6 GF42 GA19; 3 Internacional 53 pts P31 W22 D5 L4 GF55 GA26; 4 Vasco da Gama 50 pts P30 W17 D10 L3 GF61 GA22; 5 Santa Cruz 48 pts P29 W16 D11 L2 GF53 GA23; 6 Grêmio 48 pts P29 W16 D11 L2 GF50 GA21; 7 Bahia 40 pts P28 W14 D8 L6 GF43 GA22; 8 Sport 36 pts P29 W12 D9 L8 GF34 GA25; 9 Botafogo 44 pts P26 W15 D10 L1 GF40 GA16; 10 Cruzeiro 41 pts P27 W14 D10 L3 GF44 GA21"
+  },
+  {
+    "id": "press-1978-1123-copa-libertadores-1978-final-first-leg-deportivo-cali-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-11-23",
+    "effective": "1978-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1123-copa-libertadores-1978-final-first-leg-deportivo-cali-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1978 final, first leg: Deportivo Cali 0-0 Boca Juniors at Estadio Olímpico Pascual Guerrero, Cali. Referee Héctor Ortiz (Paraguay); attendance 45,000 (50,000 in the summary box). Goals: none. Deportivo Cali XI (coach Carlos Bilardo): Pedro Zape, William Ospina, Fernando Castro, Henry Caicedo, Miguel Escobar, César Valverde, Rafael Otero, Ángel Landucci, Héctor Achilli, José Fernández, Ángel Torres; substitutes: Heriberto Correa (on 57' for Castro); Héctor Jaramillo (on 68' for Otero). Boca Juniors XI (coach Juan Carlos Lorenzo): Carlos Rodríguez, Vicente Pernía, Francisco Sá, Roberto Mouzo, Miguel Bordón, Jorge Benítez, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Carlos Horacio Salinas, Hugo Perotti; substitutes: none listed. Team headings swapped on the page; XIs assigned by nationality and manager. Escobar captained Deportivo Cali, Suñé Boca."
+  },
+  {
+    "id": "press-1978-1128-boca-juniors-champions-copa-libertadores-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-11-28",
+    "effective": "1978-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1128-boca-juniors-champions-copa-libertadores-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-199: Copa Libertadores 1978: Boca Juniors won the 1978 Copa Libertadores (its second title) 4-0 on aggregate against Deportivo Cali (0-0 at Cali on 23 November, 4-0 at La Bombonera on 28 November), having entered at the semi-final stage as holders. Five first-round groups (River Plate beat Independiente 4-1 in the group 1 tie-break on 2 August 1978 in Buenos Aires), two semi-final groups (group B matches dated 14 September to 18 October 1978: Alianza Lima 3-0 Cerro Porteño in Lima, Deportivo Cali 1-1 Cerro Porteño in Cali, Deportivo Cali 3-2 Alianza Lima, Cerro Porteño 3-1 Alianza Lima in Asunción, Alianza Lima 1-4 Deportivo Cali, Cerro Porteño 0-4 Deportivo Cali). The page lists 75 matches and the count agrees. Group tables (each recomputed in code from the printed match results; home team first as the page grids print them): First round group 1: River Plate 0-0 Independiente; River Plate 4-0 LDU Quito; River Plate 2-0 El Nacional; Independiente 0-0 River Plate; Independiente 2-0 LDU Quito; Independiente 2-0 El Nacional; LDU Quito 0-0 River Plate; LDU Quito 1-0 Independiente; LDU Quito 3-2 El Nacional; El Nacional 1-1 River Plate; El Nacional 1-2 Independiente; El Nacional 2-0 LDU Quito [standings as printed: 1 River Plate 8 pts GF7 GA1; 2 Independiente 8 pts GF6 GA2; 3 LDU Quito 5 pts GF4 GA10; 4 El Nacional 3 pts GF6 GA10; recomputed from the printed results (2-1-0 points): equal] | First round group 1 tie-break (2 August 1978, Buenos Aires): River Plate 4-1 Independiente [standings as printed: 1 River Plate 2 pts GF4 GA1; 2 Independiente 0 pts GF1 GA4; recomputed from the printed results (2-1-0 points): equal] | First round group 2: Alianza Lima 2-2 Sporting Cristal; Alianza Lima 2-0 The Strongest; Alianza Lima 5-1 Oriente Petrolero; Sporting Cristal 1-4 Alianza Lima; Sporting Cristal 3-0 The Strongest; Sporting Cristal 1-0 Oriente Petrolero; The Strongest 1-2 Alianza Lima; The Strongest 3-1 Sporting Cristal; The Strongest 2-0 Oriente Petrolero; Oriente Petrolero 0-4 Alianza Lima; Oriente Petrolero 0-1 Sporting Cristal; Oriente Petrolero 4-1 The Strongest [standings as printed: 1 Alianza Lima 11 pts GF19 GA5; 2 Sporting Cristal 7 pts GF9 GA9; 3 The Strongest 4 pts GF7 GA12; 4 Oriente Petrolero 2 pts GF5 GA14; recomputed from the printed results (2-1-0 points): equal] | First round group 3: Atlético Mineiro 5-1 Unión Española; Atlético Mineiro 1-1 São Paulo; Atlético Mineiro 2-0 Palestino; Unión Española 1-1 Atlético Mineiro; Unión Española 1-1 São Paulo; Unión Española 0-0 Palestino; São Paulo 1-2 Atlético Mineiro; São Paulo 1-1 Unión Española; São Paulo 1-2 Palestino; Palestino 4-5 Atlético Mineiro; Palestino 2-3 Unión Española; Palestino 0-1 São Paulo [standings as printed: 1 Atlético Mineiro 10 pts GF16 GA8; 2 Unión Española 6 pts GF7 GA10; 3 São Paulo 5 pts GF6 GA7; 4 Palestino 3 pts GF8 GA12; recomputed from the printed results (2-1-0 points): equal] | First round group 4: Deportivo Cali 1-0 Peñarol; Deportivo Cali 0-0 Junior; Deportivo Cali 2-0 Danubio; Peñarol 0-2 Deportivo Cali; Peñarol 1-0 Junior; Peñarol 4-2 Danubio; Junior 0-0 Deportivo Cali; Junior 1-0 Peñarol; Junior 0-0 Danubio; Danubio 3-0 Deportivo Cali; Danubio 1-2 Peñarol; Danubio 0-0 Junior [standings as printed: 1 Deportivo Cali 8 pts GF5 GA3; 2 Peñarol 6 pts GF7 GA7; 3 Junior 6 pts GF1 GA1; 4 Danubio 4 pts GF6 GA8; recomputed from the printed results (2-1-0 points): equal] | First round group 5: Cerro Porteño 1-0 Portuguesa; Cerro Porteño 1-1 Estudiantes de Mérida; Cerro Porteño 1-0 Libertad; Portuguesa 1-1 Cerro Porteño; Portuguesa 1-2 Estudiantes de Mérida; Portuguesa 1-0 Libertad; Estudiantes de Mérida 2-3 Cerro Porteño; Estudiantes de Mérida 0-0 Portuguesa; Estudiantes de Mérida 1-1 Libertad; Libertad 0-0 Cerro Porteño; Libertad 1-2 Portuguesa; Libertad 2-1 Estudiantes de Mérida [standings as printed: 1 Cerro Porteño 9 pts GF7 GA4; 2 Portuguesa 6 pts GF5 GA5; 3 Estudiantes de Mérida 5 pts GF7 GA8; 4 Libertad 4 pts GF4 GA6; recomputed from the printed results (2-1-0 points): equal] | Semi-final group A: Boca Juniors 0-0 River Plate; Boca Juniors 3-1 Atlético Mineiro; River Plate 0-2 Boca Juniors; River Plate 1-0 Atlético Mineiro; Atlético Mineiro 1-2 Boca Juniors; Atlético Mineiro 1-0 River Plate [standings as printed: 1 Boca Juniors 7 pts GF7 GA2; 2 River Plate 3 pts GF1 GA3; 3 Atlético Mineiro 2 pts GF3 GA6; recomputed from the printed results (2-1-0 points): equal] | Semi-final group B: Alianza Lima 3-0 Cerro Porteño; Deportivo Cali 1-1 Cerro Porteño; Deportivo Cali 3-2 Alianza Lima; Cerro Porteño 3-1 Alianza Lima; Alianza Lima 1-4 Deportivo Cali; Cerro Porteño 0-4 Deportivo Cali [standings as printed: 1 Deportivo Cali 7 pts GF12 GA4; 2 Cerro Porteño 3 pts GF4 GA9; 3 Alianza Lima 2 pts GF7 GA10; recomputed from the printed results (2-1-0 points): equal]"
+  },
+  {
+    "id": "press-1978-1128-copa-libertadores-1978-final-second-leg-boca-juniors-v-deportivo-cali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-11-28",
+    "effective": "1978-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1128-copa-libertadores-1978-final-second-leg-boca-juniors-v-deportivo-cali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+    ],
+    "notes": "R-199: Copa Libertadores 1978 final, second leg: Boca Juniors 4-0 Deportivo Cali at La Bombonera, Buenos Aires. Referee Edison Pérez (Peru); attendance 55,000 (80,000 in the summary box). Goals: Hugo Perotti 15' and 81', Ernesto Mastrángelo 60', Carlos Horacio Salinas 71' (Boca Juniors). Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, Francisco Sá, Roberto Mouzo, Miguel Bordón, Jorge Benítez, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Carlos Horacio Salinas, Hugo Perotti; substitutes: Carlos Veglio (on 89' for Benítez). Deportivo Cali XI (coach Carlos Bilardo): Pedro Zape, William Ospina, Miguel Escobar, Henry Caicedo, Heriberto Correa, César Valverde, Rafael Otero, Ángel Landucci, Néstor Scotta, Alberto J. Benítez, Ángel Torres; substitutes: Diego Umaña (on 46' for Otero); Fernando Castro (on 52' for Ospina; sent off 89'). Boca Juniors won the title 4-0 on aggregate."
+  },
+  {
+    "id": "press-1978-alianza-lima-champions-peru-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-alianza-lima-champions-peru-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-199: Peruvian Primera División 1978: Alianza Lima won the title, Universitario de Deportes runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1978-bolivar-champions-bolivia-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-bolivar-champions-bolivia-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Bolivian Primera División 1978: Bolívar won the title (7th, as numbered in the list), Jorge Wilstermann runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1978-el-nacional-champions-ecuador-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-el-nacional-champions-ecuador-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ],
+    "notes": "R-199: Campeonato Ecuatoriano 1978: El Nacional won its 5th title (the club's first three-in-a-row), Técnico Universitario runner-up (to the 1979 Copa Libertadores). Ten clubs, two stages of 18 rounds with two relegations each, a tie-break for third (Técnico Universitario 4-1 and 2-0 Emelec) and a final quadrangular (points shown without the bonus points; Barcelona's printed total does not match its bonus column). Top scorer Juan José Pérez (LDU Portoviejo), 25 goals. Tables (as printed, in the page order; checked in code: Primera etapa clean; Segunda etapa clean; Cuadrangular final flags: points differ from 2W+D (bonus points or as printed)): Primera etapa: 1 El Nacional 21 pts P18 W6 D9 L3 GF19 GA14; 2 Técnico Universitario 20 pts P18 W7 D6 L5 GF22 GA21; 3 Emelec 19 pts P18 W6 D7 L5 GF31 GA23; 4 LDU Portoviejo 19 pts P18 W6 D7 L5 GF27 GA24; 5 Deportivo Cuenca 19 pts P18 W5 D9 L4 GF17 GA19; 6 Deportivo Quito 18 pts P18 W6 D6 L6 GF15 GA17; 7 Barcelona 17 pts P18 W6 D5 L7 GF20 GA20; 8 Universidad Católica 17 pts P18 W5 D7 L6 GF21 GA22; 9 LDU Quito 17 pts P18 W5 D7 L6 GF13 GA17; 10 Manta Sport 13 pts P18 W5 D3 L10 GF21 GA29 | Segunda etapa: 1 El Nacional 23 pts P18 W10 D3 L5 GF43 GA16; 2 Barcelona 23 pts P18 W10 D3 L5 GF29 GA20; 3 Técnico Universitario 22 pts P18 W8 D6 L4 GF26 GA20; 4 Emelec 22 pts P18 W9 D4 L5 GF23 GA17; 5 Deportivo Quito 22 pts P18 W10 D2 L6 GF20 GA19; 6 Bonita Banana 16 pts P18 W6 D4 L8 GF19 GA21; 7 Universidad Católica 15 pts P18 W5 D5 L8 GF29 GA29; 8 Deportivo Cuenca 15 pts P18 W5 D5 L8 GF12 GA20; 9 U.D. Valdez 13 pts P18 W5 D3 L10 GF25 GA37; 10 LDU Portoviejo 9 pts P18 W1 D7 L10 GF10 GA37 | Cuadrangular final: 1 El Nacional 13 pts P6 W3 D1 L2 GF9 GA6; 2 Técnico Universitario 9 pts P6 W3 D0 L3 GF7 GA11; 3 Emelec 7 pts P6 W3 D0 L3 GF12 GA10; 4 Barcelona 7 pts P6 W2 D1 L3 GF6 GA7"
+  },
+  {
+    "id": "press-1978-flamengo-champions-carioca-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-flamengo-champions-carioca-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1978"
+    ],
+    "notes": "R-199: Campeonato Carioca 1978: Flamengo topped the 12-club league (Taça Guanabara and Taça Rio de Janeiro, September to December 1978, organised by FERJ; the last championship of the old State of Guanabara), Vasco da Gama runner-up. The table adds the points of both rounds; the page prints no deciding match. Tables (as printed, in the page order; checked in code: Final standings flags: Bangu W+D+L 25 v P 22; points differ from 2W+D (bonus points or as printed)): Final standings: 1 Flamengo 38 pts P22 W17 D4 L1 GF60 GA11; 2 Vasco da Gama 35 pts P22 W15 D5 L2 GF52 GA15; 3 Fluminense 33 pts P22 W15 D3 L4 GF47 GA18; 4 Botafogo 30 pts P22 W12 D6 L4 GF38 GA18; 5 América 27 pts P22 W10 D7 L5 GF32 GA18; 6 São Cristóvão 21 pts P22 W9 D3 L10 GF19 GA38; 7 Bonsucesso 17 pts P22 W4 D9 L9 GF24 GA36; 8 Olaria 15 pts P22 W4 D7 L11 GF9 GA29; 9 Bangu 14 pts P22 W5 D9 L11 GF9 GA29; 10 Portuguesa 13 pts P22 W3 D7 L12 GF19 GA45; 11 Madureira 12 pts P22 W4 D4 L14 GF15 GA34; 12 Campo Grande 9 pts P22 W1 D7 L14 GF15 GA48"
+  },
+  {
+    "id": "press-1978-intercontinental-cup-1978-not-played",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina",
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-intercontinental-cup-1978-not-played",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intercontinental_Cup_(1960%E2%80%932004)"
+    ],
+    "notes": "R-199: Intercontinental Cup 1978 was not played: Liverpool, the European champions, cited scheduling conflicts and Boca Juniors then declined to face Club Brugge, the European Cup runners-up, leaving the year's competition undisputed (the page implies Boca Juniors was the South American side but does not say so outright)."
+  },
+  {
+    "id": "press-1978-millonarios-champions-colombia-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-millonarios-champions-colombia-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1978"
+    ],
+    "notes": "R-199: Campeonato colombiano 1978: Millonarios won its 11th title, Deportivo Cali runner-up; both went to the 1979 Copa Libertadores. Apertura (26 rounds), Finalización in two groups of seven, two semi-final quadrangulars and a final quadrangular (6 matches each). Top scorer Oswaldo Marcial Palavecino (Atlético Nacional), 36 goals. Tables (as printed, in the page order; checked in code: Torneo Apertura clean; Finalización Group A flags: GF 205 v GA 190 (cross-group matches or as printed); Finalización Group B flags: GF 191 v GA 206 (cross-group matches or as printed); Cuadrangular semifinal A clean; Cuadrangular semifinal B clean; Cuadrangular final clean): Torneo Apertura: 1 Atlético Nacional 37 pts P26 W15 D7 L4 GF45 GA25; 2 Deportivo Cali 34 pts P26 W12 D10 L4 GF44 GA26; 3 América de Cali 32 pts P26 W12 D8 L6 GF45 GA31; 4 Atlético Bucaramanga 29 pts P26 W11 D7 L8 GF34 GA29; 5 Santa Fe 28 pts P26 W10 D8 L8 GF37 GA33; 6 Cúcuta Deportivo 28 pts P26 W8 D12 L6 GF34 GA35; 7 Millonarios 27 pts P26 W9 D9 L8 GF52 GA47; 8 Once Caldas 26 pts P26 W9 D8 L9 GF42 GA40; 9 Unión Magdalena 25 pts P26 W8 D9 L9 GF20 GA25; 10 Junior 24 pts P26 W8 D8 L10 GF30 GA35; 11 Deportes Quindío 24 pts P26 W8 D8 L10 GF24 GA31; 12 Deportes Tolima 21 pts P26 W7 D7 L12 GF30 GA38; 13 Independiente Medellín 18 pts P26 W8 D2 L16 GF29 GA42; 14 Deportivo Pereira 11 pts P26 W2 D7 L17 GF13 GA42 | Finalización Group A: 1 América de Cali 27 pts P21 W10 D7 L4 GF32 GA23; 2 Millonarios 26 pts P21 W10 D6 L5 GF32 GA26; 3 Atlético Nacional 23 pts P21 W10 D3 L8 GF25 GA18; 4 Santa Fe 22 pts P21 W8 D6 L7 GF38 GA31; 5 Cúcuta Deportivo 22 pts P21 W7 D8 L6 GF25 GA27; 6 Deportivo Cali 16 pts P21 W5 D6 L10 GF27 GA35; 7 Atlético Bucaramanga 16 pts P21 W4 D8 L9 GF26 GA30 | Finalización Group B: 1 Once Caldas 28 pts P21 W11 D6 L4 GF39 GA25; 2 Junior 25 pts P21 W10 D5 L6 GF37 GA28; 3 Unión Magdalena 24 pts P21 W9 D6 L6 GF28 GA23; 4 Deportivo Pereira 21 pts P21 W8 D5 L8 GF28 GA30; 5 Deportes Tolima 16 pts P21 W4 D8 L9 GF21 GA35; 6 Deportes Quindío 15 pts P21 W5 D5 L11 GF20 GA31; 7 Independiente Medellín 13 pts P21 W2 D9 L10 GF18 GA34 | Cuadrangular semifinal A: 1 Atlético Nacional 7 pts P6 W3 D1 L2 GF6 GA7; 2 Deportivo Cali 7 pts P6 W2 D3 L1 GF7 GA5; 3 Junior 6 pts P6 W1 D4 L1 GF6 GA5; 4 Once Caldas 4 pts P6 W1 D2 L3 GF5 GA7 | Cuadrangular semifinal B: 1 Santa Fe 8 pts P6 W3 D2 L1 GF17 GA12; 2 Millonarios 6 pts P6 W2 D2 L2 GF8 GA9; 3 Cúcuta Deportivo 5 pts P6 W1 D3 L2 GF10 GA12; 4 América de Cali 5 pts P6 W1 D3 L2 GF11 GA13 | Cuadrangular final: 1 Millonarios 9 pts P6 W3 D3 L0 GF8 GA3; 2 Deportivo Cali 7 pts P6 W2 D3 L1 GF6 GA6; 3 Atlético Nacional 5 pts P6 W1 D3 L2 GF8 GA10; 4 Santa Fe 3 pts P6 W1 D1 L4 GF7 GA10"
+  },
+  {
+    "id": "press-1978-olimpia-champions-paraguay-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-olimpia-champions-paraguay-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Paraguayan Primera División 1978: Olimpia won the title (24th, as numbered in the list), Sol de América runner-up (champion list only; the season page and table were not read)."
+  },
+  {
+    "id": "press-1978-palestino-champions-chile-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-palestino-champions-chile-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1978"
+    ],
+    "notes": "R-199: Primera División de Chile 1978: Palestino won its 2nd title (53 points; Cobreloa 49, O'Higgins 42): 18 clubs, 34 matches each. Huachipato and Rangers relegated; promotion liguilla (2-8 December 1978) promoted Coquimbo Unido and Ñublense. Liguilla Pre-Libertadores tie-break 12 December 1978 at the Estadio Nacional: O'Higgins 2-2 Unión Española after extra time (attendance 20,542, referee Mario Lira; goals René Serrano 24', Juvenal Vargas 119', Enzo Escobar 68', Luis Miranda 98'; which side scored which is not clear on the page). Top scorer Oscar Fabbiani (Palestino), 35 goals. Tables (as printed, in the page order; checked in code: League clean; Liguilla Pre-Libertadores clean): League: 1 Palestino 53 pts P34 W23 D7 L4 GF73 GA32; 2 Cobreloa 49 pts P34 W22 D5 L7 GF69 GA37; 3 O'Higgins 42 pts P34 W17 D8 L9 GF64 GA39; 4 Unión Española 41 pts P34 W17 D7 L10 GF52 GA41; 5 Everton 40 pts P34 W14 D12 L8 GF55 GA40; 6 Colo-Colo 37 pts P34 W15 D7 L12 GF62 GA55; 7 Universidad de Chile 36 pts P34 W11 D14 L9 GF41 GA33; 8 Deportes Aviación 34 pts P34 W12 D10 L12 GF51 GA51; 9 Universidad Católica 33 pts P34 W11 D11 L12 GF43 GA37; 10 Deportes Concepción 33 pts P34 W12 D9 L13 GF44 GA47; 11 Lota Schwager 33 pts P34 W9 D15 L10 GF46 GA43; 12 Audax Italiano 32 pts P34 W10 D12 L12 GF36 GA39; 13 Green Cross-Temuco 32 pts P34 W10 D12 L12 GF52 GA57; 14 Santiago Morning 32 pts P34 W10 D12 L12 GF43 GA49; 15 Ñublense 30 pts P34 W10 D10 L14 GF34 GA49; 16 Coquimbo Unido 24 pts P34 W8 D8 L18 GF38 GA56; 17 Huachipato 17 pts P34 W5 D7 L22 GF26 GA55; 18 Rangers 14 pts P34 W5 D4 L25 GF28 GA97 | Liguilla Pre-Libertadores: 1 Unión Española 4 pts P3 W2 D0 L1 GF4 GA2; 2 O'Higgins 4 pts P3 W2 D0 L1 GF3 GA2; 3 Everton 3 pts P3 W1 D1 L1 GF2 GA3; 4 Cobreloa 1 pts P3 W0 D1 L2 GF3 GA5"
+  },
+  {
+    "id": "press-1978-penarol-champions-uruguay-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-penarol-champions-uruguay-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Uruguayan Primera División 1978: Peñarol won the title unbeaten (17 wins, 5 draws, 70 goals) with 39 points, three ahead of Nacional (36): 12 clubs, 22 matches each (no dates, play-offs or relegations on the page). Tables (as printed, in the page order; checked in code: League clean): League: 1 Peñarol 39 pts P22 W17 D5 L0 GF70 GA22; 2 Nacional 36 pts P22 W16 D4 L2 GF50 GA20; 3 Fénix 24 pts P22 W9 D6 L7 GF34 GA31; 4 Defensor 21 pts P22 W7 D7 L8 GF28 GA34; 5 Montevideo Wanderers 20 pts P22 W8 D4 L10 GF29 GA25; 6 Danubio 20 pts P22 W6 D8 L8 GF29 GA38; 7 Sud América 19 pts P22 W6 D7 L9 GF24 GA29; 8 Cerro 19 pts P22 W6 D7 L9 GF24 GA35; 9 Rentistas 18 pts P22 W6 D6 L10 GF27 GA33; 10 Huracán Buceo 18 pts P22 W5 D8 L9 GF24 GA40; 11 Bella Vista 17 pts P22 W3 D11 L8 GF23 GA34; 12 Liverpool 13 pts P22 W3 D7 L12 GF20 GA41"
+  },
+  {
+    "id": "press-1978-quilmes-champions-metropolitano-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-quilmes-champions-metropolitano-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Metropolitano 1978: Quilmes won its 2nd title with 54 points, ahead of Boca Juniors (53) and Unión (52): one league of 21 clubs, 40 matches each. Banfield and Estudiantes (Buenos Aires) relegated (the infobox lists Estudiantes (BA) as promoted too: contradiction). Top scorers Luis Andreuchi and Diego Maradona, 22 goals each. No play-off listed. Tables (as printed, in the page order; checked in code: Metropolitano clean): Metropolitano: 1 Quilmes 54 pts P40 W22 D10 L8 GF53 GA41; 2 Boca Juniors 53 pts P40 W20 D13 L7 GF58 GA45; 3 Unión 52 pts P40 W20 D12 L8 GF58 GA36; 4 San Lorenzo 47 pts P40 W17 D13 L10 GF47 GA41; 5 Argentinos Juniors 46 pts P40 W17 D12 L11 GF66 GA52; 6 River Plate 45 pts P40 W16 D13 L11 GF59 GA47; 7 Newell's Old Boys 44 pts P40 W14 D16 L10 GF52 GA36; 8 Independiente 43 pts P40 W15 D13 L12 GF69 GA54; 9 Racing 42 pts P40 W15 D12 L13 GF58 GA46; 10 Rosario Central 42 pts P40 W13 D16 L11 GF43 GA32; 11 Gimnasia y Esgrima (LP) 40 pts P40 W11 D18 L11 GF41 GA44; 12 Colón 39 pts P40 W14 D11 L15 GF60 GA59; 13 Atlanta 37 pts P40 W10 D17 L13 GF49 GA56; 14 Estudiantes (LP) 36 pts P40 W13 D10 L17 GF59 GA51; 15 Huracán 35 pts P40 W11 D13 L16 GF47 GA46; 16 Vélez Sarsfield 35 pts P40 W10 D15 L15 GF35 GA39; 17 All Boys 31 pts P40 W10 D11 L19 GF34 GA58; 18 Chacarita Juniors 31 pts P40 W11 D9 L20 GF39 GA69; 19 Platense 30 pts P40 W8 D14 L18 GF41 GA63; 20 Banfield 29 pts P40 W7 D15 L18 GF43 GA66; 21 Estudiantes (BA) 29 pts P40 W8 D13 L19 GF43 GA73"
+  },
+  {
+    "id": "press-1979-0110-independiente-champions-nacional-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-01-10",
+    "effective": "1979-01-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0110-independiente-champions-nacional-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-199: Argentine Campeonato Nacional 1978: Independiente won its 12th title, runner-up River Plate. Four groups of eight (14 matches each), quarter-finals over two legs (Colón 2-2, 0-2 Independiente; Huracán 2-1, 0-3 Talleres; River Plate 2-0, 1-2 Vélez Sarsfield; Racing 1-2, 0-1 Unión), semi-finals (Independiente 2-1, 2-1 Talleres; Unión 0-1, 1-1 River Plate) and the final: first leg 7 January 1979 River Plate 0-0 Independiente at the Monumental, second leg 10 January 1979 Independiente 2-0 River Plate at Avellaneda (Ricardo Bochini 19', 54'; attendance 43,422). Top scorer José Reinaldi, 16 goals. Tables (as printed, in the page order; checked in code: Group A clean; Group B clean; Group C clean; Group D clean): Group A: 1 Talleres (C) 21 pts P14 W9 D3 L2 GF37 GA17; 2 Racing 19 pts P14 W8 D3 L3 GF21 GA14; 3 Newell's Old Boys 18 pts P14 W7 D4 L3 GF27 GA19; 4 Ledesma 15 pts P14 W5 D5 L4 GF23 GA22; 5 Ferro Carril Oeste 15 pts P14 W6 D3 L5 GF23 GA22; 6 Estudiantes (LP) 10 pts P14 W5 D0 L9 GF28 GA31; 7 All Boys 10 pts P14 W2 D6 L6 GF16 GA26; 8 Juventud Antoniana 4 pts P14 W0 D4 L10 GF16 GA40 | Group B: 1 Unión 21 pts P14 W9 D3 L2 GF22 GA6; 2 Huracán 19 pts P14 W7 D5 L2 GF31 GA18; 3 Atlético Tucumán 19 pts P14 W8 D3 L3 GF24 GA12; 4 Boca Juniors 15 pts P14 W7 D1 L6 GF19 GA25; 5 Patronato 13 pts P14 W4 D5 L5 GF17 GA21; 6 Chacarita Juniors 12 pts P14 W4 D4 L6 GF20 GA23; 7 Gimnasia y Esgrima (M) 10 pts P14 W4 D2 L8 GF17 GA25; 8 Platense 3 pts P14 W0 D3 L11 GF9 GA29 | Group C: 1 Independiente 21 pts P14 W9 D3 L2 GF31 GA16; 2 Vélez Sarsfield 21 pts P14 W8 D5 L1 GF20 GA14; 3 Gimnasia y Esgrima (LP) 17 pts P14 W6 D5 L3 GF22 GA13; 4 Racing (C) 14 pts P14 W5 D4 L5 GF17 GA16; 5 Deportivo Roca 14 pts P14 W5 D4 L5 GF12 GA14; 6 Rosario Central 10 pts P14 W2 D6 L6 GF9 GA14; 7 Argentinos Juniors 9 pts P14 W4 D1 L9 GF17 GA26; 8 Altos Hornos Zapla 6 pts P14 W1 D4 L9 GF14 GA29 | Group D: 1 River Plate 23 pts P14 W10 D3 L1 GF35 GA13; 2 Colón 17 pts P14 W7 D3 L4 GF23 GA15; 3 San Martín (M) 16 pts P14 W7 D2 L5 GF22 GA22; 4 Atlanta 13 pts P14 W3 D7 L4 GF22 GA23; 5 San Martín (T) 12 pts P14 W4 D4 L6 GF24 GA22; 6 Quilmes 11 pts P14 W4 D3 L7 GF16 GA27; 7 Alvarado 10 pts P14 W3 D4 L7 GF20 GA28; 8 San Lorenzo 10 pts P14 W3 D4 L7 GF13 GA25"
+  },
+  {
+    "id": "press-1979-0628-santos-champions-paulista-1978",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-06-28",
+    "effective": "1979-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0628-santos-champions-paulista-1978",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1978"
+    ],
+    "notes": "R-199: Campeonato Paulista 1978: Santos won its 14th title, São Paulo runner-up (20 clubs, three rounds in an extended calendar because of the 1978 World Cup; top scorer Juary, Santos, 29 goals). First round won by Corinthians (26 November 1978, Corinthians 1-0 Santos), second round by Ponte Preta (27 June 1979, Ponte Preta 1-1 Guarani after extra time, Ponte Preta on the better first-phase record); third-round decider: 20 June 1979 Santos 2-1 São Paulo, 24 June Santos 1-1 São Paulo, 28 June Santos 0-2 São Paulo (the page adds 0-0 after extra time) with the title given to Santos on the goal difference of the third round (the page contradicts itself here; to check elsewhere). Tables (as printed, in the page order; checked in code: Final standings (sum of the rounds) flags: GF 812 v GA 821 (cross-group matches or as printed)): Final standings (sum of the rounds): 1 Ponte Preta 53 pts P38 W20 D13 L5 GF56 GA26; 2 Guarani 50 pts P38 W18 D14 L6 GF57 GA30; 3 Corinthians 48 pts P38 W16 D16 L6 GF49 GA37; 4 Santos 47 pts P38 W17 D13 L8 GF52 GA30; 5 São Paulo 44 pts P38 W18 D8 L12 GF42 GA39; 6 Palmeiras 44 pts P38 W17 D10 L11 GF49 GA33; 7 Botafogo 41 pts P38 W12 D17 L9 GF39 GA32; 8 Juventus 38 pts P38 W15 D8 L15 GF65 GA60; 9 Comercial 38 pts P38 W13 D12 L13 GF33 GA41; 10 XV de Jaú 36 pts P38 W13 D10 L15 GF40 GA40; 11 Francana 36 pts P38 W10 D16 L12 GF41 GA44; 12 XV de Piracicaba 36 pts P38 W10 D16 L12 GF31 GA35; 13 Portuguesa 34 pts P38 W11 D12 L15 GF46 GA52; 14 Ferroviária 32 pts P38 W8 D16 L14 GF30 GA38; 15 Marília 31 pts P38 W9 D13 L16 GF45 GA54; 16 São Bento 32 pts P38 W11 D10 L17 GF39 GA53; 17 América 31 pts P38 W9 D13 L16 GF27 GA49; 18 Noroeste 31 pts P38 W10 D11 L17 GF25 GA44; 19 Paulista 30 pts P38 W6 D18 L14 GF22 GA36; 20 Portuguesa Santista 28 pts P38 W10 D8 L20 GF24 GA48"
   }
 ]

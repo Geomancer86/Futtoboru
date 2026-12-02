@@ -5678,5 +5678,17 @@
     "notes": "R-195: opened 26 September 1954; capacity 60,400 in 1974 after seating was raised for the World Cup (stadium page); tenant Hannover 96 from 1959; coordinates 52 deg 21'36\" N, 9 deg 43'52\" E. 1974 World Cup matches (4): Uruguay 0-2 Netherlands 15 June (55,100; 53,000 on the stadium page); Bulgaria 1-1 Uruguay 19 June (13,400; 12,000 on the stadium page); Brazil 1-0 East Germany 26 June (59,863; 58,463); Argentina 1-2 Brazil 30 June (39,400; 38,000).",
     "capacity": 60400,
     "opened": 1954
+  },
+  {
+    "id": "estadio-mineirao",
+    "name": "Estádio Governador Magalhães Pinto (Mineirão)",
+    "opened": 1965,
+    "capacity": 66658,
+    "description": "Stadium in Pampulha, Belo Horizonte, Minas Gerais (coordinates 19°51′57″S 43°58′15″W, decimal -19.86583, -43.97083), opened 5 September 1965; nicknames Mineirão and Gigante da Pampulha. Home of Cruzeiro from 1965 and of Atlético Mineiro 1965-2023. Capacity 66,658 today, record attendance 132,834 (1997 Campeonato Mineiro final, Cruzeiro v Villa Nova). Staged the first international final held in Minas Gerais, the first leg of the 1976 Copa Libertadores final (Cruzeiro 4-1 River Plate, 21 July 1976), the 1976 Intercontinental Cup second leg (Cruzeiro 0-0 Bayern Munich, 21 December 1976) and the second leg of the 1977 Libertadores final.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+      "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup"
+    ],
+    "notes": "R-199: capacity is today's figure (the page gives none for 1976-77); the stadium page was read to character 100,000 of 123,815."
   }
 ]

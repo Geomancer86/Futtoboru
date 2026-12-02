@@ -32,3 +32,23 @@ Group-match dates and venues of the Libertadores 1975-78 (the en pages print non
 1. Group-match dates, scorers and venues for the Libertadores 1975-78 from es pages, and the Copa América 1975 squads page.
 2. Peru, Paraguay and Bolivia 1975-78 season tables, Brazil Série A 1976-78 phase groups, Argentine Nacional 1975-78 knockout dates.
 3. South America 1979-82 (Copa América 1979, Libertadores 1979-82, Intercontinental Cups 1979-82).
+
+## Fold (R-199, 2026-12-02)
+- `incoming/R-199/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 95 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 100 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1975/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1976-77/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1976/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977-78/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978-79/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `karl-heinz-rummenigge-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sepp-wei-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1975/squads.json: `club-atletico-independiente` differs from the top-level record (top-level kept, sources/notes merged)
