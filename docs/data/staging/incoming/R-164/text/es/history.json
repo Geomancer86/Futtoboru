@@ -1,0 +1,46 @@
+{
+ "club": {
+  "independiente-medellin": {
+   "hook": "El club rojo y azul de Medellín que ganó su primer título en 1955 tras recomprar una plaza profesional.",
+   "history": [
+    "El Medellín Football Club data del 14 de noviembre de 1913 y se convirtió en el Deportivo Independiente Medellín, el DIM, club de colores rojo y azul y del pueblo de la ciudad.",
+    "Fuera del fútbol profesional en 1952-53 por una crisis económica, compró una ficha profesional en 1953 y volvió en 1954 con el entrenador paraguayo Delfín Benítez Cáceres. En 1955 ganó nueve de sus primeros nueve partidos y aseguró su primer campeonato el 23 de octubre en Cúcuta con un 3-1; el argentino Felipe Marino marcó 22 goles.",
+    "En 1957 llegó un segundo título (José Vicente Grecco, goleador; René Seghini, técnico). En 1958 no jugó por problemas económicos y prestó cinco jugadores al Atlético Nacional, que jugó ese año como «Independiente Nacional». Sus partidos de local se jugaban en el estadio Atanasio Girardot, inaugurado el 19 de marzo de 1953."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Independiente_Medell%C3%ADn"
+   ]
+  },
+  "deportivo-pereira": {
+   "hook": "El club rojo, amarillo y negro de Pereira, formado en 1944 para acabar con una rivalidad de la ciudad.",
+   "history": [
+    "El Deportivo Pereira se fundó el 12 de febrero de 1944 por Pedro Patiño, Luis Carlos Marulanda, Rogelio Díaz, Faustino Chiquito y los hermanos Gabriel y Hernando Cardona Rojas, que querían un solo equipo para toda la ciudad y poner fin a la violencia entre Vidriocol y Otún; sus colores son los de la bandera de la ciudad.",
+    "Entró en la Primera A en 1949 con una derrota 1-2 ante la Universidad Nacional y terminó último ese año. Los Matecañas jugaban en el estadio Alberto Mora Mora, «El Fortín de Libaré», con capacidad para unos 10.000 espectadores, y empataron allí 4-4 con Millonarios el 23 de julio de 1953."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportivo_Pereira"
+   ]
+  },
+  "deportes-la-serena": {
+   "hook": "El club granate del norte de Chile, fundado en 1955 y tercero en su primera temporada en Primera.",
+   "history": [
+    "El Club de Deportes La Serena se fundó el 9 de diciembre de 1955 para jugar el Ascenso de 1956, como sucesor profesional del equipo aficionado de la ciudad, campeón amateur de Chile en 1949, 1951 y 1954.",
+    "Ganó la Segunda División dos veces seguidas por puntos: perdió el desempate de ascenso de 1956 ante la Universidad Católica y ganó el siguiente por 1-0 al Santiago Morning en Quillota. En 1958, su primer año en Primera División, terminó tercero, igualado en puntos con Colo-Colo y a un punto de Santiago Wanderers, y con más victorias que el campeón. Juega en el estadio La Portada."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_de_Deportes_La_Serena"
+   ]
+  },
+  "xv-de-novembro-jau": {
+   "hook": "El «Galo da Comarca» verde y amarillo de Jaú, en la primera división paulista entre 1952 y 1958.",
+   "history": [
+    "El Esporte Clube XV de Novembro se fundó el 15 de noviembre de 1924 por José Piragine Sobrinho y Herminio Cappabianca, que lo bautizaron en honor del aniversario de la Proclamación de la República; se le conoce como el Galo da Comarca, «el gallo de la región», y viste de verde y amarillo.",
+    "Aficionado durante dos décadas, se hizo profesional en 1948 y ganó la Segunda División paulista en 1951 al vencer al Jabaquara en la final. Pasó unos ocho años en Primera: en 1955 fue séptimo y en 1958 decimoctavo, y descendió en 1959. En 1953 empató 2-2 en casa y 4-4 en el Maracaná con el Flamengo en amistosos."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Ja%C3%BA)"
+   ]
+  }
+ },
+ "person": {}
+}
