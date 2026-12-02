@@ -21,3 +21,10 @@
 1. 1915-19 wartime club seasons (Chelsea, Leeds City, Liverpool, Everton, Man City season pages) for guest-heavy squads, with RSSSF Midland and Lancashire tables.
 2. Season 1919-20 squads (West Brom, Tottenham, Burnley, Arsenal) and 1920-21 / Third Division formation (Southern League clubs 1920).
 3. Scottish 1919-20 Scottish Cup (Kilmarnock) and Scottish clubs' wartime squads.
+
+## Fold (R-98, 2026-12-02)
+- `incoming/R-98/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

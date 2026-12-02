@@ -374,3 +374,4 @@
 - 2026-12-02 · MERGE · FIX-RED @ b7985d08 · (1) `PlayerBotSigningTests`: real bug exposed by FIX-AGES: a signing on a new game's day one met a committee not yet created (auto 0-1) → `Signings.send` ensures it; root fix (committees at new-game setup) sent back to the lane. (2) `MatchWorldTest` short golden re-pinned for CAL-01b. Develop green locally.
 - 2026-12-02 · MERGE · MD-01c @ e7b09e4b · hub step 3 orders to the captain (`CaptainOrders`: shape/style/captain on the real sheet, period answer lines, warnings; Done only while the sheet matches the recorded orders, `TeamSheet.ordersShape/Style/CaptainId` optional). Lane merged MD-01b in and resolved; clean merge.
 - 2026-12-02 · MERGE · R-96 @ 3c6c3fb3, folded (6 corrections) · Netherlands + Belgium 1889-1914; validate 0 errors. CLAIM R-99 South America 1915-20.
+- 2026-12-02 · MERGE · R-98 @ 51fb8fec, folded · wartime + 1919-20 resumption; validate 0 errors. CLAIM R-100 France 1894-1914.
