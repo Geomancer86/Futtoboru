@@ -1,0 +1,511 @@
+[
+ {
+  "id": "vic-woodley-1910",
+  "firstName": "Vic",
+  "lastName": "Woodley",
+  "born": "1910-02-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3372728",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: goalkeeper; Chelsea; born Slough; RSSSF prints Victor Woodley (England 1938-39 matches). Birth, place and nationality from Wikidata Q3372728 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "bert-sproston-1914",
+  "firstName": "Bert",
+  "lastName": "Sproston",
+  "born": "1914-06-22",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4895318",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: full-back; Leeds United, Tottenham Hotspur, Manchester City 1938-39; born Sandbach. Birth, place and nationality from Wikidata Q4895318 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "don-welsh-1911",
+  "firstName": "Don",
+  "lastName": "Welsh",
+  "born": "1911-02-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q908564",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: Charlton Athletic; born Manchester; Wikidata gives no country (England assumed); RSSSF prints Donald Welsh. Birth, place and nationality from Wikidata Q908564 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "frank-broome-1915",
+  "firstName": "Frank",
+  "lastName": "Broome",
+  "born": "1915-06-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5485504",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: forward; Aston Villa; born Berkhamsted. Birth, place and nationality from Wikidata Q5485504 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "len-goulden-1912",
+  "firstName": "Len",
+  "lastName": "Goulden",
+  "born": "1912-07-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10807438",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: inside-forward; West Ham United; born London; RSSSF prints Leonard Goulden. Birth, place and nationality from Wikidata Q10807438 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "stan-cullis-1916",
+  "firstName": "Stan",
+  "lastName": "Cullis",
+  "born": "1916-10-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q182705",
+   "https://www.rsssf.org/tablese/eng-intres30.html",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: centre-half; Wolverhampton Wanderers captain in the 1939 FA Cup final; born Ellesmere Port. Birth, place and nationality from Wikidata Q182705 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "willie-hall-1912",
+  "firstName": "Willie",
+  "lastName": "Hall",
+  "born": "1912-05-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6613340",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: inside-forward; Tottenham Hotspur; born Newark-on-Trent. Birth, place and nationality from Wikidata Q6613340 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "tommy-lawton-1919",
+  "firstName": "Tommy",
+  "lastName": "Lawton",
+  "born": "1919-10-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q726272",
+   "https://www.rsssf.org/tablese/eng-intres30.html",
+   "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+  ],
+  "notes": "R-126: centre-forward; Everton (35 League goals 1938-39); born Bolton. Birth, place and nationality from Wikidata Q726272 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "eric-stephenson-1914",
+  "firstName": "Eric",
+  "lastName": "Stephenson",
+  "born": "1914-09-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3731527",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: inside-forward; Leeds United; born Bexleyheath. Birth, place and nationality from Wikidata Q3731527 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "joe-mercer-1914",
+  "firstName": "Joe",
+  "lastName": "Mercer",
+  "born": "1914-08-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q359668",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: half-back; Everton; born Ellesmere Port. Birth, place and nationality from Wikidata Q359668 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "bill-morris-1913",
+  "firstName": "Bill",
+  "lastName": "Morris",
+  "born": "1913-03-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4910256",
+   "https://www.rsssf.org/tablese/eng-intres30.html",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: full-back; Wolverhampton Wanderers (1939 FA Cup final and England 1938-39; RSSSF prints William Morris); born Handsworth. Not the 1865 placeholder bill-morris-1865. Birth, place and nationality from Wikidata Q4910256 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "jackie-robinson-1917",
+  "firstName": "Jackie",
+  "lastName": "Robinson",
+  "born": "1917-08-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6116621",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: inside-forward; Sheffield Wednesday (RSSSF prints John Robinson); born Shiremoor; matched by club (Sheffield Wednesday) and England caps, label differs. Birth, place and nationality from Wikidata Q6116621 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "micky-fenton-1913",
+  "firstName": "Micky",
+  "lastName": "Fenton",
+  "born": "1913-10-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6838910",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: centre-forward; Middlesbrough; born Stockton-on-Tees; RSSSF prints Michael Fenton. Birth, place and nationality from Wikidata Q6838910 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "les-smith-1918",
+  "firstName": "Les",
+  "lastName": "Smith",
+  "born": "1918-03-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6531145",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: outside-right; Brentford; born Ealing; RSSSF prints Leslie Smith. Birth, place and nationality from Wikidata Q6531145 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "reg-smith-1912",
+  "firstName": "Reg",
+  "lastName": "Smith",
+  "born": "1912-01-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7307863",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: outside-left; Millwall; born Battersea. Birth, place and nationality from Wikidata Q7307863 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "ronnie-dix-1912",
+  "firstName": "Ronnie",
+  "lastName": "Dix",
+  "born": "1912-09-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1781446",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: forward; Derby County 1938-39; born Bristol; Wikidata also carries 5 September 1912 (first used); RSSSF prints Ronald Dix. Birth, place and nationality from Wikidata Q1781446 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "doug-wright-1917",
+  "firstName": "Doug",
+  "lastName": "Wright",
+  "born": "1917-04-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5301033",
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-126: half-back; Newcastle United; born Rochford. Birth, place and nationality from Wikidata Q5301033 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "harry-walker-1916",
+  "firstName": "Harry",
+  "lastName": "Walker",
+  "born": "1916-05-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Harry_Walker_(footballer)"
+  ],
+  "notes": "R-126: goalkeeper; Portsmouth 1938-47 (1939 FA Cup final); born Aysgarth, North Yorkshire; birth from en.wikipedia Harry_Walker_(footballer) (Wikidata Q5673171 lists Darlington and Nottingham Forest, not Portsmouth)."
+ },
+ {
+  "id": "lew-morgan-1911",
+  "firstName": "Lew",
+  "lastName": "Morgan",
+  "born": "1911-04-30",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Lew_Morgan"
+  ],
+  "notes": "R-126: full-back; Portsmouth 1935-39 (1939 FA Cup final); born Cowdenbeath; died Portsmouth 22 September 1988; en.wikipedia Lew_Morgan (Wikidata Q6536031 lists Dundee only)."
+ },
+ {
+  "id": "bill-rochford-1913",
+  "firstName": "Bill",
+  "lastName": "Rochford",
+  "born": "1913-05-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4910682",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: full-back; Portsmouth; born New House. Birth, place and nationality from Wikidata Q4910682 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "jimmy-guthrie-1912",
+  "firstName": "Jimmy",
+  "lastName": "Guthrie",
+  "born": "1912-06-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Jimmy_Guthrie_(footballer)"
+  ],
+  "notes": "R-126: half-back and captain of Portsmouth in the 1939 FA Cup final (the match page names him captain); born date from en.wikipedia Jimmy_Guthrie_(footballer) (Scottish, Dundee 1932-37, Portsmouth from August 1937, died 10 September 1981; birthplace not given); Wikidata Q6200260 lists Crystal Palace and Dundee only."
+ },
+ {
+  "id": "tommy-rowe-1913",
+  "firstName": "Tommy",
+  "lastName": "Rowe",
+  "born": "1913-08-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7819820",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: centre-half; Portsmouth; Wikidata gives no birthplace or country (England assumed). Birth, place and nationality from Wikidata Q7819820 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "guy-wharton-1916",
+  "firstName": "Guy",
+  "lastName": "Wharton",
+  "born": "1916-12-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Guy_Wharton"
+  ],
+  "notes": "R-126: half-back; Portsmouth from 1937 (1939 FA Cup final), earlier Chester and Wolverhampton Wanderers; en.wikipedia Guy_Wharton (birthplace not given)."
+ },
+ {
+  "id": "jimmy-mcalinden-1917",
+  "firstName": "Jimmy",
+  "lastName": "McAlinden",
+  "born": "1917-12-27",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10405755",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: inside-forward; Portsmouth; born Belfast; Wikidata lists Republic of Ireland and Ireland national teams. Birth, place and nationality from Wikidata Q10405755 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "john-anderson-1915",
+  "firstName": "John",
+  "lastName": "Anderson",
+  "born": "1915-05-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6218968",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: centre-forward; Portsmouth (scored in the 1939 FA Cup final); born Dundee. Birth, place and nationality from Wikidata Q6218968 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "bert-barlow-1916",
+  "firstName": "Bert",
+  "lastName": "Barlow",
+  "born": "1916-07-22",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4078338",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: inside-left; Portsmouth (scored in the 1939 FA Cup final); born Kilnhurst. Birth, place and nationality from Wikidata Q4078338 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "cliff-parker-1913",
+  "firstName": "Cliff",
+  "lastName": "Parker",
+  "born": "1913-11-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5132719",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: outside-left; Portsmouth (two goals in the 1939 FA Cup final); born Denaby. Birth, place and nationality from Wikidata Q5132719 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "alec-scott-1913",
+  "firstName": "Alec",
+  "lastName": "Scott",
+  "born": "1913-10-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4717764",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: goalkeeper; Wolverhampton Wanderers (1939 FA Cup final); born Liverpool; Wikidata label Alex Scott, the match page prints Alec Scott; matched by club. Birth, place and nationality from Wikidata Q4717764 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "frank-taylor-1916",
+  "firstName": "Frank",
+  "lastName": "Taylor",
+  "born": "1916-04-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5489910",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: full-back; Wolverhampton Wanderers; born Hemsworth. Birth, place and nationality from Wikidata Q5489910 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "tom-galley-1915",
+  "firstName": "Tom",
+  "lastName": "Galley",
+  "born": "1915-08-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7815889",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: half-back; Wolverhampton Wanderers; born Hednesford. Birth, place and nationality from Wikidata Q7815889 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "joe-gardiner-1916",
+  "firstName": "Joe",
+  "lastName": "Gardiner",
+  "born": "1916-08-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6209981",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: half-back; Wolverhampton Wanderers; born Bearpark. Birth, place and nationality from Wikidata Q6209981 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "stan-burton-1912",
+  "firstName": "Stan",
+  "lastName": "Burton",
+  "born": "1912-03-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7597576",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: outside-right; Wolverhampton Wanderers; born Wombwell. Birth, place and nationality from Wikidata Q7597576 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "alex-mcintosh-1916",
+  "firstName": "Alex",
+  "lastName": "McIntosh",
+  "born": "1916-04-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4717464",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: inside-forward; Wolverhampton Wanderers; born Dunfermline. Birth, place and nationality from Wikidata Q4717464 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "dennis-westcott-1917",
+  "firstName": "Dennis",
+  "lastName": "Westcott",
+  "born": "1917-07-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q942275",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: centre-forward; Wolverhampton Wanderers; born Wallasey. Birth, place and nationality from Wikidata Q942275 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "dicky-dorsett-1919",
+  "firstName": "Dicky",
+  "lastName": "Dorsett",
+  "born": "1919-12-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3706981",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: inside-left; Wolverhampton Wanderers (scored in the 1939 FA Cup final); born Brownhills. Birth, place and nationality from Wikidata Q3706981 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "teddy-maguire-1917",
+  "firstName": "Teddy",
+  "lastName": "Maguire",
+  "born": "1917-07-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7694047",
+   "https://en.wikipedia.org/wiki/1939_FA_Cup_final"
+  ],
+  "notes": "R-126: outside-left; Wolverhampton Wanderers; born Meadowfield. Birth, place and nationality from Wikidata Q7694047 via the fetch tool (SPARQL, exact en label, footballer, a club of the event in his club list)."
+ },
+ {
+  "id": "george-allison-1883",
+  "firstName": "George",
+  "lastName": "Allison",
+  "born": "1883-10-24",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Allison",
+   "https://www.wikidata.org/wiki/Q722565"
+  ],
+  "notes": "R-126: Arsenal manager 1934-47 (English football journalist, broadcaster and manager; died 13 March 1957, London); born Hurworth-on-Tees, County Durham per en.wikipedia (Wikidata Q722565 says Darlington and carries 24 October and 1 December 1883: 24 October used). Arsenal won the League in 1934-35 and 1937-38 and the 1936 FA Cup under him."
+ },
+ {
+  "id": "johnny-cochrane-1865",
+  "firstName": "Johnny",
+  "lastName": "Cochrane",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Cochrane"
+  ],
+  "notes": "R-126: Scottish football manager, born Paisley (en.wikipedia gives no birth date; Wikidata Q6266490 none): Johnstone 1915, St Mirren 1916-28, Sunderland 1928-39 (the 1937 FA Cup winners), Reading 1939 for about two weeks. Birth year unknown: 1865 is a placeholder (Burnley precedent)."
+ },
+ {
+  "id": "wilf-wild-1893",
+  "firstName": "Wilf",
+  "lastName": "Wild",
+  "born": "1893",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilf_Wild",
+   "https://www.wikidata.org/wiki/Q8001695"
+  ],
+  "notes": "R-126: Wilfred Wild (1893 - 12 December 1950), Manchester City: joined 1920 as assistant to Ernest Mangnall, secretary 1924-32, manager 1932-46 while still secretary, secretary again until his death, caretaker manager in 1947. Birth year only (en.wikipedia gives 1893, no place; Wikidata Q8001695 1 January 1893, Manchester)."
+ }
+]
