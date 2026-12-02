@@ -1,16 +1,26 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.IntervalWord;
+import com.rndmodgames.futtoboru.data.MatchInjury;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
+import com.rndmodgames.futtoboru.engine.training.Training;
 
 /**
  * MATCH-02: who says which word at the change of ends, pure and without draws (D31: one function for every club).
  * The secretary's side says the word he chose at the interval, or else his captain applies the standing order on the
  * sheet ({@link StandingOrder#resolve}); an AI side's captain reads the score ({@link #aiWord}): behind, he throws men
  * forward; ahead, he keeps it tight; level, he says nothing (the two meet halfway, so the goals a game stay inside the
- * CAL-00 bands). The rule is a <b>placeholder</b> (D30).
+ * CAL-00 bands). The rule is a <b>placeholder</b> (D30). MATCH-03: each man hurt in the first half who can stand is
+ * kept on, sent to the wing or taken off by the secretary's call, else by the trainer's advice ({@link #callsFor}).
  */
 public final class IntervalWords {
 
@@ -65,8 +75,58 @@ public final class IntervalWords {
      * @param said         the word he chose at the interval, null for his standing order
      */
     public static IntervalHook hook(Long playerClubId, IntervalWord said) {
+        return hook(playerClubId, said, Map.of());
+    }
+
+    /**
+     * MATCH-03: the hook with the secretary's calls on his hurt men ({@code calls} by person id; a man not named gets
+     * the trainer's advice, as every man of an AI side does, {@link #callsFor}).
+     */
+    public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls) {
         return state -> new IntervalDecisions(wordFor(state, true, playerClubId, said),
-                wordFor(state, false, playerClubId, said));
+                wordFor(state, false, playerClubId, said), callsFor(state, true, playerClubId, calls),
+                callsFor(state, false, playerClubId, calls));
+    }
+
+    /**
+     * MATCH-03: what becomes of each of one side's men hurt in the first half who can still stand
+     * ({@link HurtMen#standingAtInterval}): the secretary's call for a man of his side when he made one, else the
+     * trainer's advice from the man's condition ({@link #trainerCall}); the same function for every club (D31). Empty
+     * when nobody is hurt (the second half is then MATCH-02's bit for bit).
+     */
+    public static Map<Long, HurtCall> callsFor(HalfTime state, boolean home, Long playerClubId,
+            Map<Long, HurtCall> said) {
+        List<MatchInjury> hurt = home ? state.homeHurt() : state.awayHurt();
+        List<MatchInjury> standing = HurtMen.standingAtInterval(hurt);
+        if (standing.isEmpty()) {
+            return Map.of();
+        }
+        Club club = home ? state.fixture().home() : state.fixture().away();
+        boolean mine = playerClubId != null && club != null && playerClubId.equals(club.getId());
+        Map<Long, HurtCall> out = new LinkedHashMap<>();
+        for (MatchInjury i : standing) {
+            HurtCall call = mine && said != null ? said.get(i.getPersonId()) : null;
+            out.put(i.getPersonId(), call != null ? call : trainerCall(club, i.getPersonId()));
+        }
+        return out;
+    }
+
+    /** MATCH-03: the trainer's advice for a man of the club, from his condition ({@link HurtMen#advice}). */
+    public static HurtCall trainerCall(Club club, Long personId) {
+        Player p = playerOf(club, personId);
+        return HurtMen.advice(p != null ? Training.conditionOf(p) : HurtMen.ADVICE_KEEP_FROM);
+    }
+
+    /** The club's man with that person id, or null. */
+    public static Player playerOf(Club club, Long personId) {
+        if (club != null && club.getPlayers() != null && personId != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                    return p;
+                }
+            }
+        }
+        return null;
     }
 
     /**

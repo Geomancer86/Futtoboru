@@ -622,13 +622,35 @@ public class FuttoboruGameEngine {
      * same draw for draw) and the match recorded. A null word leaves it to the standing order.
      */
     public void giveIntervalWord(com.rndmodgames.futtoboru.data.IntervalWord word) {
+        giveIntervalOrders(word, java.util.Map.of());
+    }
+
+    /**
+     * MATCH-03: the word and the calls on the secretary's men hurt in the first half ({@code calls} by person id; a
+     * man not named gets the trainer's advice): the second half is played again on them and the match recorded.
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
         }
         atInterval = null;
-        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word);
-        finishMatchResult(match, match.simulator.computeWithWord(match.prepared, word));
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls);
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls));
+    }
+
+    /**
+     * MATCH-03: the player's men hurt in the first half who can still stand, from the match's kick-off record (what
+     * the interval panel asks about); empty when none or no match waits.
+     */
+    public java.util.List<com.rndmodgames.futtoboru.data.MatchInjury> intervalHurt() {
+        if (atInterval == null) {
+            return java.util.List.of();
+        }
+        com.rndmodgames.futtoboru.engine.simulation.MatchFixture f = atInterval.prepared.fixture();
+        return com.rndmodgames.futtoboru.engine.injuries.HurtMen
+                .standingAtInterval(intervalHome() ? f.homeInjuries() : f.awayInjuries());
     }
 
     /** MATCH-02: a match left at the interval is recorded as it stands (the standing order); nothing when none. */
