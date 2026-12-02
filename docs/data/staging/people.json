@@ -210680,5 +210680,1400 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
     ],
     "notes": "R-189: 1968 Olympic football squad of Bulgaria (shirt 16, forward), club as printed 'Akademik Sofia'; birth date as printed on the en.wikipedia squads page. Played in the 1968 Olympic final, Hungary 4-1 Bulgaria, Mexico City, 26 October 1968 (from the de.wikipedia line-up, names matched to the squads page). Country is the team he played for. No Wikidata query: the squads page prints the birth date; no birthplace staged."
+  },
+  {
+    "id": "kenny-dalglish-1951",
+    "firstName": "Kenny",
+    "lastName": "Dalglish",
+    "born": "1951-03-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q187198",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1951-03-04 per Wikidata Q187198 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1973-0505-scottish-cup-final-rangers-celtic; press-1974-0504-scottish-cup-final-celtic-dundee-united; press-1971-1023-scottish-league-cup-final-partick-thistle-celtic; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "danny-mcgrain-1950",
+    "firstName": "Danny",
+    "lastName": "McGrain",
+    "born": "1950-05-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1164700",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1950-05-01 per Wikidata Q1164700 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1974-0504-scottish-cup-final-celtic-dundee-united; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1973-1215-scottish-league-cup-final-dundee-celtic; press-1973-0512-wales-v-scotland-1973; press-1973-0516-scotland-v-northern-ireland-1973."
+  },
+  {
+    "id": "lou-macari-1949",
+    "firstName": "Lou",
+    "lastName": "Macari",
+    "born": "1949-06-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q964290",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup"
+    ],
+    "notes": "R-192: born 1949-06-07 per Wikidata Q964290 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1972-0506-scottish-cup-final-celtic-hibernian; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1971-1023-scottish-league-cup-final-partick-thistle-celtic; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1972-0913-european-cup-r1-celtic-rosenborg. Birth date conflicts on Wikidata (7 and 4 June 1949): 7 June taken."
+  },
+  {
+    "id": "joe-jordan-1951",
+    "firstName": "Joe",
+    "lastName": "Jordan",
+    "born": "1951-12-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q353506",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730622.html",
+      "https://www.londonhearts.com/scotland/games/19730630.html",
+      "https://www.londonhearts.com/scotland/games/19730926.html"
+    ],
+    "notes": "R-192: born 1951-12-15 per Wikidata Q353506 (exact name; club list includes Leeds United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0622-switzerland-v-scotland; press-1973-0630-scotland-v-brazil; press-1973-0926-scotland-v-czechoslovakia; press-1973-1017-czechoslovakia-v-scotland-1973; press-1973-1114-scotland-v-west-germany; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "jim-holton-1951",
+    "firstName": "Jim",
+    "lastName": "Holton",
+    "born": "1951-04-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2461947",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730512.html",
+      "https://www.londonhearts.com/scotland/games/19730516.html",
+      "https://www.londonhearts.com/scotland/games/19730622.html"
+    ],
+    "notes": "R-192: born 1951-04-11 per Wikidata Q2461947 (exact name; club list includes Manchester United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0512-wales-v-scotland-1973; press-1973-0516-scotland-v-northern-ireland-1973; press-1973-0622-switzerland-v-scotland; press-1973-0630-scotland-v-brazil; press-1973-0926-scotland-v-czechoslovakia; press-1973-1114-scotland-v-west-germany."
+  },
+  {
+    "id": "archie-gemmill-1947",
+    "firstName": "Archie",
+    "lastName": "Gemmill",
+    "born": "1947-03-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q606113",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710203.html",
+      "https://www.londonhearts.com/scotland/games/19711013.html",
+      "https://www.londonhearts.com/scotland/games/19711201.html"
+    ],
+    "notes": "R-192: born 1947-03-24 per Wikidata Q606113 (exact name; club list includes Derby County, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0203-belgium-v-scotland; press-1971-1013-scotland-v-portugal; press-1971-1201-netherlands-v-scotland; press-1972-0426-scotland-v-peru; press-1972-0520-scotland-v-northern-ireland-1972; press-1972-0524-scotland-v-wales-1972."
+  },
+  {
+    "id": "tony-green-1946",
+    "firstName": "Tony",
+    "lastName": "Green",
+    "born": "1946-10-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7822486",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710203.html",
+      "https://www.londonhearts.com/scotland/games/19710421.html",
+      "https://www.londonhearts.com/scotland/games/19710518.html"
+    ],
+    "notes": "R-192: born 1946-10-13 per Wikidata Q7822486 (exact name; club list includes Blackpool, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0203-belgium-v-scotland; press-1971-0421-portugal-v-scotland; press-1971-0518-scotland-v-northern-ireland; press-1972-0524-scotland-v-wales-1972."
+  },
+  {
+    "id": "alan-rough-1951",
+    "firstName": "Alan",
+    "lastName": "Rough",
+    "born": "1951-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1400294",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1951-11-25 per Wikidata Q1400294 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "alex-cropley-1951",
+    "firstName": "Alex",
+    "lastName": "Cropley",
+    "born": "1951-01-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2832927",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19711013.html"
+    ],
+    "notes": "R-192: born 1951-01-16 per Wikidata Q2832927 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1971-1013-scotland-v-portugal; press-1971-1110-scotland-v-belgium."
+  },
+  {
+    "id": "alex-forsyth-1952",
+    "firstName": "Alex",
+    "lastName": "Forsyth",
+    "born": "1952-02-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4491989",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720629.html"
+    ],
+    "notes": "R-192: born 1952-02-05 per Wikidata Q4491989 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic; press-1972-0629-yugoslavia-v-scotland; press-1972-0702-czechoslovakia-v-scotland; press-1972-0705-brazil-v-scotland; press-1972-1018-denmark-v-scotland-1972."
+  },
+  {
+    "id": "willie-donachie-1951",
+    "firstName": "Willie",
+    "lastName": "Donachie",
+    "born": "1951-10-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2634624",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720426.html",
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://www.londonhearts.com/scotland/games/19720629.html"
+    ],
+    "notes": "R-192: born 1951-10-05 per Wikidata Q2634624 (exact name; club list includes Manchester City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0426-scotland-v-peru; press-1972-0520-scotland-v-northern-ireland-1972; press-1972-0629-yugoslavia-v-scotland; press-1972-0702-czechoslovakia-v-scotland; press-1972-0705-brazil-v-scotland; press-1972-1115-scotland-v-denmark-1972."
+  },
+  {
+    "id": "hugh-curran-1943",
+    "firstName": "Hugh",
+    "lastName": "Curran",
+    "born": "1943-09-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5930469",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19710609.html",
+      "https://www.londonhearts.com/scotland/games/19710614.html"
+    ],
+    "notes": "R-192: born 1943-09-25 per Wikidata Q5930469 (exact name; club list includes Wolverhampton Wanderers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0518-scotland-v-northern-ireland; press-1971-0609-denmark-v-scotland; press-1971-0614-soviet-union-v-scotland."
+  },
+  {
+    "id": "jimmy-bone-1949",
+    "firstName": "Jimmy",
+    "lastName": "Bone",
+    "born": "1949-09-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6199641",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720629.html"
+    ],
+    "notes": "R-192: born 1949-09-22 per Wikidata Q6199641 (exact name; club list includes Norwich City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic; press-1972-0629-yugoslavia-v-scotland; press-1972-1018-denmark-v-scotland-1972."
+  },
+  {
+    "id": "tom-forsyth-1949",
+    "firstName": "Tom",
+    "lastName": "Forsyth",
+    "born": "1949-01-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1984621",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710609.html",
+      "https://www.londonhearts.com/scotland/games/19731017.html"
+    ],
+    "notes": "R-192: born 1949-01-23 per Wikidata Q1984621 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1971-0609-denmark-v-scotland; press-1973-1017-czechoslovakia-v-scotland-1973."
+  },
+  {
+    "id": "jocky-scott-1948",
+    "firstName": "Jocky",
+    "lastName": "Scott",
+    "born": "1948-01-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3246378",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710609.html"
+    ],
+    "notes": "R-192: born 1948-01-14 per Wikidata Q3246378 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic; press-1971-0609-denmark-v-scotland; press-1971-0614-soviet-union-v-scotland."
+  },
+  {
+    "id": "ally-hunter-1949",
+    "firstName": "Ally",
+    "lastName": "Hunter",
+    "born": "1949-10-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4733410",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: born 1949-10-04 per Wikidata Q4733410 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1973-1215-scottish-league-cup-final-dundee-celtic; press-1972-0426-scotland-v-peru; press-1972-0629-yugoslavia-v-scotland; press-1973-0926-scotland-v-czechoslovakia."
+  },
+  {
+    "id": "drew-jarvie-1948",
+    "firstName": "Drew",
+    "lastName": "Jarvie",
+    "born": "1948-10-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5307206",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710421.html",
+      "https://www.londonhearts.com/scotland/games/19710518.html"
+    ],
+    "notes": "R-192: born 1948-10-05 per Wikidata Q5307206 (exact name; club list includes Airdrieonians, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0421-portugal-v-scotland; press-1971-0518-scotland-v-northern-ireland."
+  },
+  {
+    "id": "bobby-robinson-1950",
+    "firstName": "Bobby",
+    "lastName": "Robinson",
+    "born": "1950-11-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935521",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740327.html"
+    ],
+    "notes": "R-192: born 1950-11-10 per Wikidata Q4935521 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic; press-1974-0327-west-germany-v-scotland."
+  },
+  {
+    "id": "derek-johnstone-1953",
+    "firstName": "Derek",
+    "lastName": "Johnstone",
+    "born": "1953-11-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q733089",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season"
+    ],
+    "notes": "R-192: born 1953-11-04 per Wikidata Q733089 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1973-0505-scottish-cup-final-rangers-celtic; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow; press-1973-0512-wales-v-scotland-1973; press-1973-0516-scotland-v-northern-ireland-1973."
+  },
+  {
+    "id": "gordon-mcqueen-1952",
+    "firstName": "Gordon",
+    "lastName": "McQueen",
+    "born": "1952-06-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q950967",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740601.html"
+    ],
+    "notes": "R-192: born 1952-06-26 per Wikidata Q950967 (exact name; club list includes Leeds United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0601-belgium-v-scotland-1974."
+  },
+  {
+    "id": "derek-parlane-1953",
+    "firstName": "Derek",
+    "lastName": "Parlane",
+    "born": "1953-05-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5262254",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: born 1953-05-05 per Wikidata Q5262254 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1972-0405-cup-winners-cup-sf-bayern-rangers; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow; press-1973-0512-wales-v-scotland-1973; press-1973-0622-switzerland-v-scotland; press-1973-0630-scotland-v-brazil."
+  },
+  {
+    "id": "tommy-hutchison-1947",
+    "firstName": "Tommy",
+    "lastName": "Hutchison",
+    "born": "1947-09-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2708309",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730926.html",
+      "https://www.londonhearts.com/scotland/games/19731017.html",
+      "https://www.londonhearts.com/scotland/games/19731114.html"
+    ],
+    "notes": "R-192: born 1947-09-22 per Wikidata Q2708309 (exact name; club list includes Coventry City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0926-scotland-v-czechoslovakia; press-1973-1017-czechoslovakia-v-scotland-1973; press-1973-1114-scotland-v-west-germany; press-1974-0327-west-germany-v-scotland; press-1974-0511-scotland-v-northern-ireland-1974; press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "kenny-burns-1953",
+    "firstName": "Kenny",
+    "lastName": "Burns",
+    "born": "1953-09-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1738958",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740327.html"
+    ],
+    "notes": "R-192: born 1953-09-23 per Wikidata Q1738958 (exact name; club list includes Birmingham City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0327-west-germany-v-scotland."
+  },
+  {
+    "id": "colin-jackson-1946",
+    "firstName": "Colin",
+    "lastName": "Jackson",
+    "born": "1946-10-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5145228",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1946-10-08 per Wikidata Q5145228 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1970-1024-scottish-league-cup-final-rangers-celtic."
+  },
+  {
+    "id": "peter-mccloy-1946",
+    "firstName": "Peter",
+    "lastName": "McCloy",
+    "born": "1946-11-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7175758",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season"
+    ],
+    "notes": "R-192: born 1946-11-16 per Wikidata Q7175758 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1973-0505-scottish-cup-final-rangers-celtic; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow; press-1973-0512-wales-v-scotland-1973; press-1973-0516-scotland-v-northern-ireland-1973."
+  },
+  {
+    "id": "erich-schaedler-1949",
+    "firstName": "Erich",
+    "lastName": "Schaedler",
+    "born": "1949-08-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2001987",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: born 1949-08-06 per Wikidata Q2001987 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1974-0327-west-germany-v-scotland."
+  },
+  {
+    "id": "alex-macdonald-1948",
+    "firstName": "Alex",
+    "lastName": "MacDonald",
+    "born": "1948-03-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2746229",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season"
+    ],
+    "notes": "R-192: born 1948-03-17 per Wikidata Q2746229 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1973-0505-scottish-cup-final-rangers-celtic; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1973-1215-scottish-league-cup-final-dundee-celtic; press-1971-0915-cup-winners-cup-r1-rennes-rangers; press-1972-0308-cup-winners-cup-qf-torino-rangers."
+  },
+  {
+    "id": "jim-denny-1950",
+    "firstName": "Jim",
+    "lastName": "Denny",
+    "born": "1950-03-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6194602",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1971_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: born 1950-03-13 per Wikidata Q6194602 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow."
+  },
+  {
+    "id": "quinton-young-1947",
+    "firstName": "Quinton",
+    "lastName": "Young",
+    "born": "1947-09-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7272503",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1947-09-19 per Wikidata Q7272503 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0505-scottish-cup-final-rangers-celtic."
+  },
+  {
+    "id": "pat-mccluskey-1952",
+    "firstName": "Pat",
+    "lastName": "McCluskey",
+    "born": "1952-04-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10469517",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1952-04-13 per Wikidata Q10469517 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "denis-connaghan-1945",
+    "firstName": "Denis",
+    "lastName": "Connaghan",
+    "born": "1945-01-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16106909",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1945-01-09 per Wikidata Q16106909 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "arthur-duncan-1947",
+    "firstName": "Arthur",
+    "lastName": "Duncan",
+    "born": "1947-12-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798514",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1947-12-05 per Wikidata Q4798514 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1972-1209-scottish-league-cup-final-hibernian-celtic."
+  },
+  {
+    "id": "jim-black-1943",
+    "firstName": "Jim",
+    "lastName": "Black",
+    "born": "1943-11-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6193694",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1943-11-13 per Wikidata Q6193694 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1972-1209-scottish-league-cup-final-hibernian-celtic."
+  },
+  {
+    "id": "john-hazel-1952",
+    "firstName": "John",
+    "lastName": "Hazel",
+    "born": "1952-11-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6238432",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1952-11-30 per Wikidata Q6238432 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian."
+  },
+  {
+    "id": "ronnie-glavin-1951",
+    "firstName": "Ronnie",
+    "lastName": "Glavin",
+    "born": "1951-03-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7365875",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1951-03-27 per Wikidata Q7365875 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "sandy-davie-1945",
+    "firstName": "Sandy",
+    "lastName": "Davie",
+    "born": "1945-06-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7417230",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1945-06-10 per Wikidata Q7417230 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "frank-kopel-1949",
+    "firstName": "Frank",
+    "lastName": "Kopel",
+    "born": "1949-03-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5487739",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1949-03-28 per Wikidata Q5487739 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "archie-knox-1947",
+    "firstName": "Archie",
+    "lastName": "Knox",
+    "born": "1947-05-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q357631",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1947-05-01 per Wikidata Q357631 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "graeme-payne-1956",
+    "firstName": "Graeme",
+    "lastName": "Payne",
+    "born": "1956-02-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q798452",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1956-02-13 per Wikidata Q798452 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "jackie-copland-1947",
+    "firstName": "Jackie",
+    "lastName": "Copland",
+    "born": "1947-03-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2970323",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1947-03-21 per Wikidata Q2970323 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "andy-rolland-1943",
+    "firstName": "Andy",
+    "lastName": "Rolland",
+    "born": "1943",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761255",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1943 per Wikidata Q4761255 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united. Wikidata gives 1 January 1943 (probably year-only precision): year staged only."
+  },
+  {
+    "id": "denis-mcquade-1951",
+    "firstName": "Denis",
+    "lastName": "McQuade",
+    "born": "1951-01-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5257387",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1951-01-06 per Wikidata Q5257387 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "frank-coulston-1942",
+    "firstName": "Frank",
+    "lastName": "Coulston",
+    "born": "1942-10-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20740742",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1942-10-05 per Wikidata Q20740742 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "alex-rae-1946",
+    "firstName": "Alex",
+    "lastName": "Rae",
+    "born": "1946-08-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2334987",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1946-08-23 per Wikidata Q2334987 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "bobby-lawrie-1947",
+    "firstName": "Bobby",
+    "lastName": "Lawrie",
+    "born": "1947-11-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20877145",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1947-11-14 per Wikidata Q20877145 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "johnny-gibson-1950",
+    "firstName": "Johnny",
+    "lastName": "Gibson",
+    "born": "1950-12-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21003893",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1950-12-23 per Wikidata Q21003893 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "graham-fyfe-1951",
+    "firstName": "Graham",
+    "lastName": "Fyfe",
+    "born": "1951-08-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5592844",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: born 1951-08-18 per Wikidata Q5592844 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow."
+  },
+  {
+    "id": "bobby-ford-1949",
+    "firstName": "Bobby",
+    "lastName": "Ford",
+    "born": "1949-12-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20631065",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1949-12-14 per Wikidata Q20631065 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "iain-phillip-1951",
+    "firstName": "Iain",
+    "lastName": "Phillip",
+    "born": "1951-02-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10396767",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1951-02-14 per Wikidata Q10396767 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "gordon-wallace-1943",
+    "firstName": "Gordon",
+    "lastName": "Wallace",
+    "born": "1943-06-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3773510",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1943-06-20 per Wikidata Q3773510 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "duncan-lambie-1952",
+    "firstName": "Duncan",
+    "lastName": "Lambie",
+    "born": "1952-04-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1808538",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1952-04-20 per Wikidata Q1808538 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "paul-wilson-1950",
+    "firstName": "Paul",
+    "lastName": "Wilson",
+    "born": "1950-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7154418",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1950-11-23 per Wikidata Q7154418 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "john-roberts-1946",
+    "firstName": "John",
+    "lastName": "Roberts",
+    "born": "1946-09-11",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2913257",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710515.html",
+      "https://www.londonhearts.com/scotland/games/19730512.html",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: born 1946-09-11 per Wikidata Q2913257 (exact name; club list includes Arsenal, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0515-wales-v-scotland; press-1973-0512-wales-v-scotland-1973; press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "terry-yorath-1950",
+    "firstName": "Terry",
+    "lastName": "Yorath",
+    "born": "1950-03-27",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1103503",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710515.html",
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: born 1950-03-27 per Wikidata Q1103503 (exact name; club list includes Leeds United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0515-wales-v-scotland; press-1972-0524-scotland-v-wales-1972; press-1973-0512-wales-v-scotland-1973; press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "leighton-phillips-1949",
+    "firstName": "Leighton",
+    "lastName": "Phillips",
+    "born": "1949-09-26",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3830023",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710515.html",
+      "https://www.londonhearts.com/scotland/games/19720524.html"
+    ],
+    "notes": "R-192: born 1949-09-26 per Wikidata Q3830023 (exact name; club list includes Cardiff City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0515-wales-v-scotland; press-1972-0524-scotland-v-wales-1972."
+  },
+  {
+    "id": "malcolm-page-1947",
+    "firstName": "Malcolm",
+    "lastName": "Page",
+    "born": "1947-02-05",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6742541",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: born 1947-02-05 per Wikidata Q6742541 (exact name; club list includes Birmingham City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0524-scotland-v-wales-1972; press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "leighton-james-1953",
+    "firstName": "Leighton",
+    "lastName": "James",
+    "born": "1953-02-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6519766",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: born 1953-02-16 per Wikidata Q6519766 (exact name; club list includes Burnley, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0524-scotland-v-wales-1972; press-1973-0512-wales-v-scotland-1973; press-1974-0514-scotland-v-wales-1974; press-1973-0328-wales-v-poland."
+  },
+  {
+    "id": "trevor-hockey-1943",
+    "firstName": "Trevor",
+    "lastName": "Hockey",
+    "born": "1943-05-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7839216",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730512.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=306"
+    ],
+    "notes": "R-192: born 1943-05-01 per Wikidata Q7839216 (exact name; club list includes Norwich City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0512-wales-v-scotland-1973; press-1973-0328-wales-v-poland."
+  },
+  {
+    "id": "john-mahoney-1946",
+    "firstName": "John",
+    "lastName": "Mahoney",
+    "born": "1946-09-20",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10392508",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730512.html",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: born 1946-09-20 per Wikidata Q10392508 (exact name; club list includes Stoke City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0512-wales-v-scotland-1973; press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "brian-evans-1942",
+    "firstName": "Brian",
+    "lastName": "Evans",
+    "born": "1942-12-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4963687",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: born 1942-12-02 per Wikidata Q4963687 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0512-wales-v-scotland-1973."
+  },
+  {
+    "id": "peter-o-sullivan-1951",
+    "firstName": "Peter",
+    "lastName": "O'Sullivan",
+    "born": "1951-03-04",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7176193",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: born 1951-03-04 per Wikidata Q7176193 (exact name; club list includes Brighton & Hove Albion, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0512-wales-v-scotland-1973."
+  },
+  {
+    "id": "tony-villars-1952",
+    "firstName": "Tony",
+    "lastName": "Villars",
+    "born": "1952-01-24",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7823625",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: born 1952-01-24 per Wikidata Q7823625 (exact name; club list includes Cardiff City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0514-scotland-v-wales-1974."
+  },
+  {
+    "id": "david-smallman-1953",
+    "firstName": "David",
+    "lastName": "Smallman",
+    "born": "1953-03-22",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23304355",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740514.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=313"
+    ],
+    "notes": "R-192: born 1953-03-22 per Wikidata Q23304355 (exact name; club list includes Wrexham, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0514-scotland-v-wales-1974; press-1974-0518-wales-v-northern-ireland-1974."
+  },
+  {
+    "id": "pat-rice-1949",
+    "firstName": "Pat",
+    "lastName": "Rice",
+    "born": "1949-03-17",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q443124",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://www.londonhearts.com/scotland/games/19730516.html"
+    ],
+    "notes": "R-192: born 1949-03-17 per Wikidata Q443124 (exact name; club list includes Arsenal, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0518-scotland-v-northern-ireland; press-1972-0520-scotland-v-northern-ireland-1972; press-1973-0516-scotland-v-northern-ireland-1973; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "sammy-nelson-1949",
+    "firstName": "Sammy",
+    "lastName": "Nelson",
+    "born": "1949-04-01",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q967706",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: born 1949-04-01 per Wikidata Q967706 (exact name; club list includes Arsenal, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0518-scotland-v-northern-ireland; press-1972-0520-scotland-v-northern-ireland-1972; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "allan-hunter-1946",
+    "firstName": "Allan",
+    "lastName": "Hunter",
+    "born": "1946-06-30",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4730717",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://www.londonhearts.com/scotland/games/19730516.html"
+    ],
+    "notes": "R-192: born 1946-06-30 per Wikidata Q4730717 (exact name; club list includes Ipswich Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0518-scotland-v-northern-ireland; press-1972-0520-scotland-v-northern-ireland-1972; press-1973-0516-scotland-v-northern-ireland-1973; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "bryan-hamilton-1946",
+    "firstName": "Bryan",
+    "lastName": "Hamilton",
+    "born": "1946-12-31",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4980139",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Irish_League",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19730516.html"
+    ],
+    "notes": "R-192: born 1946-12-31 per Wikidata Q4980139 (exact name; club list includes Ipswich Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-linfield-irish-league-champions-1970-71; press-1971-0518-scotland-v-northern-ireland; press-1973-0516-scotland-v-northern-ireland-1973; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "sammy-mcilroy-1954",
+    "firstName": "Sammy",
+    "lastName": "McIlroy",
+    "born": "1954-08-02",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552248",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: born 1954-08-02 per Wikidata Q552248 (exact name; club list includes Manchester United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0520-scotland-v-northern-ireland-1972; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "trevor-anderson-1951",
+    "firstName": "Trevor",
+    "lastName": "Anderson",
+    "born": "1951-03-03",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2451323",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730516.html"
+    ],
+    "notes": "R-192: born 1951-03-03 per Wikidata Q2451323 (exact name; club list includes Manchester United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0516-scotland-v-northern-ireland-1973."
+  },
+  {
+    "id": "martin-o-neill-1952",
+    "firstName": "Martin",
+    "lastName": "O'Neill",
+    "born": "1952-03-01",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q310263",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730516.html"
+    ],
+    "notes": "R-192: born 1952-03-01 per Wikidata Q310263 (exact name; club list includes Nottingham Forest, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0516-scotland-v-northern-ireland-1973."
+  },
+  {
+    "id": "sammy-morgan-1946",
+    "firstName": "Sammy",
+    "lastName": "Morgan",
+    "born": "1946-12-03",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7409811",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19730516.html",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: born 1946-12-03 per Wikidata Q7409811 (exact name; club list includes Aston Villa, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-0516-scotland-v-northern-ireland-1973; press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "tommy-cassidy-1950",
+    "firstName": "Tommy",
+    "lastName": "Cassidy",
+    "born": "1950-11-18",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3992891",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: born 1950-11-18 per Wikidata Q3992891 (exact name; club list includes Newcastle United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0511-scotland-v-northern-ireland-1974."
+  },
+  {
+    "id": "alex-miller-1949",
+    "firstName": "Alex",
+    "lastName": "Miller",
+    "born": "1949-07-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2094448",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1949-07-04 per Wikidata Q2094448 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0508-scottish-cup-final-celtic-rangers; press-1970-1024-scottish-league-cup-final-rangers-celtic."
+  },
+  {
+    "id": "john-brownlie-1952",
+    "firstName": "John",
+    "lastName": "Brownlie",
+    "born": "1952-03-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6223615",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: born 1952-03-11 per Wikidata Q6223615 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1972-1209-scottish-league-cup-final-hibernian-celtic; press-1971-0614-soviet-union-v-scotland; press-1972-0426-scotland-v-peru; press-1972-0520-scotland-v-northern-ireland-1972; press-1972-1018-denmark-v-scotland-1972."
+  },
+  {
+    "id": "john-duncan-1949",
+    "firstName": "John",
+    "lastName": "Duncan",
+    "born": "1949-02-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6230351",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1949-02-22 per Wikidata Q6230351 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic."
+  },
+  {
+    "id": "doug-smith-1937",
+    "firstName": "Doug",
+    "lastName": "Smith",
+    "born": "1937-11-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q500575",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1937-11-18 per Wikidata Q500575 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "walter-smith-1948",
+    "firstName": "Walter",
+    "lastName": "Smith",
+    "born": "1948-02-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q359387",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1948-02-24 per Wikidata Q359387 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "jimmy-quinn-1947",
+    "firstName": "Jimmy",
+    "lastName": "Quinn",
+    "born": "1947-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6201088",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1947-11-23 per Wikidata Q6201088 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1970-1024-scottish-league-cup-final-rangers-celtic."
+  },
+  {
+    "id": "john-hansen-1950",
+    "firstName": "John",
+    "lastName": "Hansen",
+    "born": "1950-02-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6237663",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19711110.html"
+    ],
+    "notes": "R-192: born 1950-02-03 per Wikidata Q6237663 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic; press-1971-1110-scotland-v-belgium; press-1972-0629-yugoslavia-v-scotland."
+  },
+  {
+    "id": "george-fleming-1948",
+    "firstName": "George",
+    "lastName": "Fleming",
+    "born": "1948-09-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5539318",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1948-09-22 per Wikidata Q5539318 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "tommy-traynor-1943",
+    "firstName": "Tommy",
+    "lastName": "Traynor",
+    "born": "1943-09-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819945",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: born 1943-09-27 per Wikidata Q7819945 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united."
+  },
+  {
+    "id": "jackie-campbell-1946",
+    "firstName": "Jackie",
+    "lastName": "Campbell",
+    "born": "1946-02-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6116270",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: born 1946-02-27 per Wikidata Q6116270 (exact name; club list includes Partick Thistle, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-1023-scottish-league-cup-final-partick-thistle-celtic."
+  },
+  {
+    "id": "dixie-deans-1865",
+    "firstName": "Dixie",
+    "lastName": "Deans",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup",
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record by the printed name; listed as the printed name only (Celtic). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1973-0505-scottish-cup-final-rangers-celtic; press-1974-0504-scottish-cup-final-celtic-dundee-united; press-1972-0913-european-cup-r1-celtic-rosenborg. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "andy-gray-1865",
+    "firstName": "Andy",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): Wikidata has Andy Gray (b. 1955, Aston Villa, Everton, Rangers...) but the six clubs returned do not show Dundee United; listed as the printed name only (Dundee United). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "ian-scott-1865",
+    "firstName": "Ian",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): the only Wikidata Ian Scott in Scottish football lists Dundee United, not Dundee; listed as the printed name only (Dundee). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "gerry-neef-1865",
+    "firstName": "Gerry",
+    "lastName": "Neef",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record by the printed name; listed as the printed name only (Rangers). Named in: press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "gareth-sprake-1865",
+    "firstName": "Gareth",
+    "lastName": "Sprake",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710515.html",
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name (the man is usually Gary Sprake); listed as the printed name only (Leeds United). Named in: press-1971-0515-wales-v-scotland; press-1972-0524-scotland-v-wales-1972; press-1973-0512-wales-v-scotland-1973; press-1974-0514-scotland-v-wales-1974. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "harry-england-1865",
+    "firstName": "Harry",
+    "lastName": "England",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://www.londonhearts.com/scotland/games/19730512.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name; listed as the printed name only (Tottenham Hotspur). Named in: press-1972-0524-scotland-v-wales-1972; press-1973-0512-wales-v-scotland-1973. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "david-roberts-1865",
+    "firstName": "David",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record found with a fitting club; listed as the printed name only (Oxford United). Named in: press-1974-0514-scotland-v-wales-1974. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "leslie-cartwright-1865",
+    "firstName": "Leslie",
+    "lastName": "Cartwright",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740514.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name; listed as the printed name only (Coventry City). Named in: press-1974-0514-scotland-v-wales-1974. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "dan-hegan-1865",
+    "firstName": "Dan",
+    "lastName": "Hegan",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19720520.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name; listed as the printed name only (Wolverhampton Wanderers). Named in: press-1972-0520-scotland-v-northern-ireland-1972. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "bill-o-kane-1865",
+    "firstName": "Bill",
+    "lastName": "O'Kane",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name; listed as the printed name only (Nottingham Forest). Named in: press-1971-0518-scotland-v-northern-ireland; press-1974-0511-scotland-v-northern-ireland-1974. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "roy-mcgrath-1865",
+    "firstName": "Roy",
+    "lastName": "McGrath",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19740511.html"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record under the printed name (the page prints 'Roland'); listed as the printed name only (Tottenham Hotspur). Named in: press-1974-0511-scotland-v-northern-ireland-1974. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "alfie-conn-1865-2",
+    "firstName": "Alfie",
+    "lastName": "Conn",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record by the printed name; the older alfie-conn-1865 is Alfie Conn Snr of Hearts; listed as the printed name only (Rangers). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow. Country is the nation of his club or national side in the matches printed."
+  },
+  {
+    "id": "george-stewart-1865-4",
+    "firstName": "George",
+    "lastName": "Stewart",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
+    ],
+    "notes": "R-192: birth not staged (placeholder 1865): two Wikidata George Stewarts list Dundee (b. 1927, b. 1947): not told apart; listed as the printed name only (Dundee). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic. Country is the nation of his club or national side in the matches printed."
   }
 ]

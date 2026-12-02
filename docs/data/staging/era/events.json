@@ -201798,5 +201798,3256 @@
       "https://en.wikipedia.org/wiki/1970%E2%80%9371_Mexican_Primera_Divisi%C3%B3n_season"
     ],
     "notes": "R-189: Mexican Primera Division champions as printed on the season pages: 1966-67 Toluca (first title), 1967-68 Toluca (second), 1968-69 Cruz Azul (first), 1969-70 Guadalajara (eighth), 1970-71 America (second; two group tables and a two-leg final). Full tables are in the separate events per season."
+  },
+  {
+    "id": "press-1971-celtic-scottish-division-one-champions-1970-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-celtic-scottish-division-one-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_One"
+    ],
+    "notes": "R-192: Celtic won the 1970-71 Scottish Division One (the sixth of nine in a row), 25-6-3, 89-23, 56 points, two ahead of Aberdeen (54); the page prints Celtic into the European Cup first round, Aberdeen and Dundee into the UEFA Cup, Rangers into the Cup Winners' Cup. St Mirren and Cowdenbeath were relegated. Martin Buchan (Aberdeen) won the SFWA Footballer of the Year. The page names no top scorer and does not mention the Ibrox disaster. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows; goals scored 889; W+D+L = games for every row; 2W+D = points for every row; FLAG: goals for (889) differ from goals against (881) on the page as printed, the page is internally inconsistent (not corrected); points descending): 1 Celtic 25-6-3 89-23 56; 2 Aberdeen 24-6-4 68-18 54; 3 St Johnstone 19-6-9 59-44 44; 4 Rangers 16-9-9 58-34 41; 5 Dundee 14-10-10 53-45 38; 6 Dundee United 14-8-12 53-54 36; 7 Falkirk 13-9-12 46-53 35; 8 Morton 13-8-13 44-44 34; 9 Airdrieonians 13-8-13 60-65 34; 10 Motherwell 13-8-13 43-47 34; 11 Heart of Midlothian 13-7-14 41-40 33; 12 Hibernian 10-10-14 47-53 30; 13 Kilmarnock 10-8-16 43-67 28; 14 Ayr United 9-8-17 37-54 26; 15 Clyde 8-10-16 33-59 26; 16 Dunfermline Athletic 6-11-17 44-56 23; 17 St Mirren 7-9-18 38-56 23; 18 Cowdenbeath 7-3-24 33-69 17."
+  },
+  {
+    "id": "press-1972-celtic-scottish-division-one-champions-1971-72",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-celtic-scottish-division-one-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One"
+    ],
+    "notes": "R-192: Celtic won the 1971-72 Scottish Division One (seventh in a row), 28-4-2, 96-28, 60 points, ten ahead of Aberdeen (50). Rangers (third) were banned from the 1972-73 European competition after the crowd violence at the 1972 Cup Winners' Cup final; Hibernian took the Cup Winners' Cup place, Aberdeen and Partick Thistle the UEFA Cup. Clyde and Dunfermline Athletic were relegated. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows; goals scored 951; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Celtic 28-4-2 96-28 60; 2 Aberdeen 21-8-5 80-26 50; 3 Rangers 21-2-11 71-38 44; 4 Hibernian 19-6-9 62-34 44; 5 Dundee 14-13-7 59-38 41; 6 Heart of Midlothian 13-13-8 53-49 39; 7 Partick Thistle 12-10-12 53-54 34; 8 St Johnstone 12-8-14 52-58 32; 9 Dundee United 12-7-15 55-70 31; 10 Motherwell 11-7-16 49-69 29; 11 Kilmarnock 11-6-17 49-64 28; 12 Ayr United 9-10-15 40-58 28; 13 Morton 10-7-17 46-52 27; 14 Falkirk 10-7-17 44-60 27; 15 Airdrieonians 7-12-15 44-76 26; 16 East Fife 5-15-14 34-61 25; 17 Clyde 7-10-17 33-66 24; 18 Dunfermline Athletic 7-9-18 31-50 23."
+  },
+  {
+    "id": "press-1973-celtic-scottish-division-one-champions-1972-73",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-celtic-scottish-division-one-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_Division_One"
+    ],
+    "notes": "R-192: Celtic won the 1972-73 Scottish Division One (eighth in a row), 26-5-3, 93-28, 57 points, one ahead of Rangers (56). Celtic into the European Cup, Rangers the Cup Winners' Cup, Hibernian the UEFA Cup. Kilmarnock and Airdrieonians were relegated. The page names no top scorer. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows; goals scored 932; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Celtic 26-5-3 93-28 57; 2 Rangers 26-4-4 74-30 56; 3 Hibernian 19-7-8 74-33 45; 4 Aberdeen 16-11-7 61-34 43; 5 Dundee 17-9-8 68-43 43; 6 Ayr United 16-8-10 50-51 40; 7 Dundee United 17-5-12 56-51 39; 8 Motherwell 11-9-14 38-48 31; 9 East Fife 11-8-15 46-54 30; 10 Heart of Midlothian 12-6-16 39-50 30; 11 St Johnstone 10-9-15 52-67 29; 12 Morton 10-8-16 47-53 28; 13 Partick Thistle 10-8-16 40-53 28; 14 Falkirk 7-12-15 38-56 26; 15 Arbroath 9-8-17 39-63 26; 16 Dumbarton 6-11-17 43-72 23; 17 Kilmarnock 7-8-19 40-71 22; 18 Airdrieonians 4-8-22 34-75 16."
+  },
+  {
+    "id": "press-1974-celtic-scottish-division-one-champions-1973-74",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-celtic-scottish-division-one-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_Division_One"
+    ],
+    "notes": "R-192: Celtic won the 1973-74 Scottish Division One, their ninth consecutive title (completing nine in a row), 23-7-4, 82-27, 53 points, four ahead of Hibernian (49). Celtic into the European Cup, Hibernian and Dundee the UEFA Cup, Dundee United the Cup Winners' Cup. East Fife and Falkirk were relegated. The page names no top scorer. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows; goals scored 872; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Celtic 23-7-4 82-27 53; 2 Hibernian 20-9-5 75-42 49; 3 Rangers 21-6-7 67-34 48; 4 Aberdeen 13-16-5 46-26 42; 5 Dundee 16-7-11 67-48 39; 6 Heart of Midlothian 14-10-10 54-43 38; 7 Ayr United 15-8-11 44-40 38; 8 Dundee United 15-7-12 55-51 37; 9 Motherwell 14-7-13 45-40 35; 10 Dumbarton 11-7-16 43-58 29; 11 Partick Thistle 9-10-15 33-46 28; 12 St Johnstone 9-10-15 41-60 28; 13 Arbroath 10-7-17 52-69 27; 14 Morton 8-10-16 37-49 26; 15 Clyde 8-9-17 29-65 25; 16 Dunfermline Athletic 8-8-18 43-65 24; 17 East Fife 9-6-19 26-51 24; 18 Falkirk 4-14-16 33-58 22."
+  },
+  {
+    "id": "press-1971-partick-thistle-scottish-division-two-champions-1970-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-partick-thistle-scottish-division-two-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_Two"
+    ],
+    "notes": "R-192: Partick Thistle won the 1970-71 Scottish Division Two, 23-10-3, 78-26, 56 points, five clear of East Fife (51); both were promoted (the page table marks only Partick Thistle; the introduction names East Fife too). Brechin City finished bottom. The page lists no relegation. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows; goals scored 1159; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Partick Thistle 23-10-3 78-26 56; 2 East Fife 22-7-7 86-44 51; 3 Arbroath 19-8-9 80-52 46; 4 Dumbarton 19-6-11 87-46 44; 5 Clydebank 17-8-11 57-43 42; 6 Montrose 17-7-12 78-64 41; 7 Albion Rovers 15-9-12 53-52 39; 8 Raith Rovers 15-9-12 62-62 39; 9 Stranraer 14-8-14 54-52 36; 10 Stenhousemuir 14-8-14 64-70 36; 11 Queen of the South 13-9-14 50-56 35; 12 Stirling Albion 12-8-16 61-61 32; 13 Queen's Park 13-4-19 51-72 30; 14 Berwick Rangers 10-10-16 42-60 30; 15 Forfar Athletic 9-11-16 63-75 29; 16 Alloa Athletic 9-11-16 56-86 29; 17 East Stirlingshire 9-9-18 57-86 27; 18 Hamilton Academical 8-7-21 50-79 23; 19 Brechin City 6-7-23 30-73 19."
+  },
+  {
+    "id": "press-1972-dumbarton-scottish-division-two-champions-1971-72",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-dumbarton-scottish-division-two-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_Two"
+    ],
+    "notes": "R-192: Dumbarton won the 1971-72 Scottish Division Two, 24-4-8, 89-51, 52 points, level with Arbroath (52; the page orders Dumbarton first); Arbroath were promoted too (the article text). Hamilton Academical finished bottom. No relegation is printed. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows; goals scored 1085; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Dumbarton 24-4-8 89-51 52; 2 Arbroath 22-8-6 71-41 52; 3 Stirling Albion 21-8-7 75-37 50; 4 St Mirren 24-2-10 84-47 50; 5 Cowdenbeath 19-10-7 69-28 48; 6 Stranraer 18-8-10 70-62 44; 7 Queen of the South 17-9-10 56-38 43; 8 East Stirlingshire 17-7-12 60-58 41; 9 Clydebank 14-11-11 60-52 39; 10 Montrose 15-6-15 73-54 36; 11 Raith Rovers 13-8-15 56-56 34; 12 Queen's Park 12-9-15 47-61 33; 13 Berwick Rangers 14-4-18 53-50 32; 14 Stenhousemuir 10-8-18 41-58 28; 15 Brechin City 8-7-21 41-79 23; 16 Alloa Athletic 9-4-23 41-75 22; 17 Forfar Athletic 6-9-21 32-84 21; 18 Albion Rovers 7-6-23 36-61 20; 19 Hamilton Academical 4-8-24 31-93 16."
+  },
+  {
+    "id": "press-1973-clyde-scottish-division-two-champions-1972-73",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-clyde-scottish-division-two-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_Division_Two"
+    ],
+    "notes": "R-192: Clyde won the 1972-73 Scottish Division Two, 23-10-3, 68-28, 56 points, four ahead of Dunfermline Athletic (52); both were promoted. Brechin City finished bottom. No relegation is printed. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows; goals scored 1089; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Clyde 23-10-3 68-28 56; 2 Dunfermline Athletic 23-6-7 95-32 52; 3 Stirling Albion 19-9-8 70-39 47; 4 Raith Rovers 19-9-8 73-42 47; 5 St Mirren 19-7-10 79-50 45; 6 Montrose 18-8-10 82-58 44; 7 Cowdenbeath 14-10-12 57-53 38; 8 Hamilton Academical 16-6-14 67-63 38; 9 Berwick Rangers 16-5-15 45-54 37; 10 Stenhousemuir 14-8-14 44-41 36; 11 Queen of the South 13-8-15 45-52 34; 12 Alloa Athletic 11-11-14 45-49 33; 13 East Stirlingshire 12-8-16 52-69 32; 14 Queen's Park 9-12-15 44-61 30; 15 Stranraer 13-4-19 56-78 30; 16 Forfar Athletic 10-9-17 38-66 29; 17 Clydebank 9-6-21 48-72 24; 18 Albion Rovers 5-8-23 35-83 18; 19 Brechin City 5-4-27 46-99 14."
+  },
+  {
+    "id": "press-1974-airdrieonians-scottish-division-two-champions-1973-74",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-airdrieonians-scottish-division-two-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_Division_Two"
+    ],
+    "notes": "R-192: Airdrieonians won the 1973-74 Scottish Division Two, 28-4-4, 102-25, 60 points, two ahead of Kilmarnock (58); both were promoted (the table marks Airdrieonians, the introduction names Kilmarnock). Brechin City finished bottom. No relegation is printed. Source: the Wikipedia season page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows; goals scored 1133; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Airdrieonians 28-4-4 102-25 60; 2 Kilmarnock 26-6-4 96-44 58; 3 Hamilton Academical 24-7-5 68-38 55; 4 Queen of the South 20-7-9 73-41 47; 5 Berwick Rangers 16-13-7 53-35 45; 6 Raith Rovers 18-9-9 69-48 45; 7 Stirling Albion 17-6-13 76-50 40; 8 Montrose 15-7-14 71-64 37; 9 Stranraer 14-8-14 64-70 36; 10 Clydebank 13-8-15 47-48 34; 11 St Mirren 12-10-14 62-66 34; 12 Alloa Athletic 15-4-17 47-58 34; 13 Cowdenbeath 11-9-16 59-85 31; 14 Queen's Park 12-4-20 42-64 28; 15 Stenhousemuir 11-5-20 44-59 27; 16 East Stirlingshire 9-5-22 47-73 23; 17 Albion Rovers 7-6-23 38-72 20; 18 Forfar Athletic 5-6-25 42-94 16; 19 Brechin City 5-4-27 33-99 14."
+  },
+  {
+    "id": "press-1971-cork-hibernians-league-of-ireland-champions-1970-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-cork-hibernians-league-of-ireland-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_League_of_Ireland"
+    ],
+    "notes": "R-192: Cork Hibernians won the 1970-71 League of Ireland (first title): level on 35 points with Shamrock Rovers, they won the play-off 3-1 on 25 April 1971 at Dalymount Park, Dublin (Miah Dennehy 2, Dave Wigginton; Mick Leech for Shamrock Rovers; the 28,000 attendance on the page is marked as needing a citation). European Cup first round. The table order puts Cork Hibernians first on the play-off. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 535; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Cork Hibernians 12-11-3 38-17 35; 2 Shamrock Rovers 14-7-5 49-38 35; 3 Waterford 13-8-5 49-34 34; 4 Bohemians 12-9-5 38-25 33; 5 Cork Celtic 11-9-6 44-27 31; 6 Finn Harps 13-4-9 54-42 30; 7 Limerick 10-8-8 36-31 28; 8 Shelbourne 10-7-9 32-30 27; 9 Dundalk 7-11-8 37-33 25; 10 Athlone Town 8-5-13 35-43 21; 11 Sligo Rovers 7-7-12 36-58 21; 12 St Patrick's Athletic 5-7-14 34-55 17; 13 Drogheda 6-4-16 27-46 16; 14 Drumcondra 3-5-18 26-56 11."
+  },
+  {
+    "id": "press-1972-waterford-league-of-ireland-champions-1971-72",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-waterford-league-of-ireland-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_League_of_Ireland"
+    ],
+    "notes": "R-192: Waterford won the 1971-72 League of Ireland (their fifth title), 21-2-3, 66-35, 44 points, four ahead of Cork Hibernians (40); European Cup first round. The Athlone Town 1-0 Shelbourne result was awarded to Shelbourne (both clubs' points differ from 2W+D). Drumcondra merged into Home Farm and were renamed Home Farm Drumcondra for 1972-73. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 590; W+D+L = games for every row; 2W+D = points except Shelbourne pts 20 v 22, Athlone Town pts 23 v 21 (awarded results as the page notes); goals for = goals against; wins = losses; points descending): 1 Waterford 21-2-3 66-35 44; 2 Cork Hibernians 19-2-5 70-17 40; 3 Bohemians 16-5-5 45-24 37; 4 Finn Harps 18-0-8 62-34 36; 5 Shamrock Rovers 12-4-10 52-41 28; 6 St Patrick's Athletic 9-7-10 33-36 25; 7 Dundalk 11-3-12 39-46 25; 8 Cork Celtic 8-7-11 36-46 23; 9 Shelbourne 6-8-12 30-37 22; 10 Athlone Town 8-7-11 40-56 21; 11 Drogheda 6-6-14 30-42 18; 12 Drumcondra 5-6-15 24-52 16; 13 Limerick 5-5-16 29-53 15; 14 Sligo Rovers 5-4-17 34-71 14."
+  },
+  {
+    "id": "press-1973-waterford-league-of-ireland-champions-1972-73",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-waterford-league-of-ireland-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_League_of_Ireland"
+    ],
+    "notes": "R-192: Waterford won the 1972-73 League of Ireland (page: their sixth title), 20-2-4, 67-21, 42 points, one ahead of Finn Harps (41); European Cup first round. Limerick's 2-1 win over Sligo Rovers was awarded to Sligo Rovers on the page, so both show 20 points (2W+D differs). The club changed name to Home Farm for 1973-74. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 551; W+D+L = games for every row; 2W+D = points except Limerick pts 22 v 20, Sligo Rovers pts 18 v 20 (awarded results as the page notes); goals for = goals against; wins = losses; points descending): 1 Waterford 20-2-4 67-21 42; 2 Finn Harps 19-3-4 59-32 41; 3 Bohemians 16-5-5 46-25 37; 4 Cork Hibernians 13-8-5 53-27 34; 5 Shamrock Rovers 12-6-8 45-32 30; 6 Athlone Town 13-4-9 38-31 30; 7 St Patrick's Athletic 7-11-8 37-43 25; 8 Shelbourne 9-6-11 50-40 24; 9 Limerick 8-6-12 32-35 20; 10 Sligo Rovers 8-2-16 25-51 20; 11 Home Farm Drumcondra 6-7-13 29-60 19; 12 Cork Celtic 7-4-15 29-50 18; 13 Dundalk 4-6-16 19-48 14; 14 Drogheda 1-8-17 22-56 10."
+  },
+  {
+    "id": "press-1974-cork-celtic-league-of-ireland-champions-1973-74",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-cork-celtic-league-of-ireland-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_League_of_Ireland"
+    ],
+    "notes": "R-192: Cork Celtic won the 1973-74 League of Ireland, the first league title in the club's history, 18-6-2, 50-25, 42 points, four clear of Bohemians (38); European Cup first round 1974-75. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 534; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Cork Celtic 18-6-2 50-25 42; 2 Bohemians 18-2-6 56-18 38; 3 Cork Hibernians 16-6-4 47-23 38; 4 Finn Harps 15-5-6 51-27 35; 5 Waterford 11-7-8 55-36 29; 6 Dundalk 12-4-10 41-36 28; 7 Shamrock Rovers 11-5-10 31-33 27; 8 St Patrick's Athletic 10-2-14 29-45 22; 9 Limerick 7-6-13 32-45 20; 10 Home Farm 6-8-12 19-40 20; 11 Drogheda 7-5-14 39-59 19; 12 Athlone Town 8-3-15 25-38 19; 13 Sligo Rovers 6-2-18 28-51 14; 14 Shelbourne 4-5-17 31-58 13."
+  },
+  {
+    "id": "press-1971-linfield-irish-league-champions-1970-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-30",
+    "effective": "1971-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-linfield-irish-league-champions-1970-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Irish_League"
+    ],
+    "notes": "R-192: Linfield won the 1970-71 Irish League (page: their 29th title), 18-2-2, 58-16, 38 points, three ahead of Glentoran (35); European Cup first round. Top scorer Bryan Hamilton, 18 goals (the page does not give his club). Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 447; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Linfield 18-2-2 58-16 38; 2 Glentoran 16-3-3 52-17 35; 3 Distillery 13-4-5 51-29 30; 4 Coleraine 12-2-8 43-32 26; 5 Ballymena United 8-7-7 34-28 23; 6 Ards 8-5-9 30-37 21; 7 Crusaders 7-6-9 24-45 20; 8 Bangor 7-5-10 21-34 19; 9 Derry City 7-5-10 45-46 19; 10 Glenavon 5-3-14 39-55 13; 11 Cliftonville 3-6-13 26-53 12; 12 Portadown 2-4-16 24-55 8."
+  },
+  {
+    "id": "press-1972-glentoran-irish-league-champions-1971-72",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-30",
+    "effective": "1972-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-glentoran-irish-league-champions-1971-72",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Irish_League"
+    ],
+    "notes": "R-192: Glentoran won the 1971-72 Irish League (page: their 15th title), 14-5-3, 50-17, 33 points; European Cup first round. 132 matches and 475 goals printed. Top scorers Peter Watson and Des Dickson, 20 each. Derry City's row is marked as having withdrawn. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 475; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Glentoran 14-5-3 50-17 33; 2 Portadown 13-4-5 49-25 30; 3 Ards 12-5-5 49-30 29; 4 Linfield 10-7-5 48-29 27; 5 Crusaders 10-5-7 36-35 25; 6 Coleraine 9-7-6 51-40 25; 7 Ballymena United 8-5-9 34-34 21; 8 Distillery 7-7-8 34-44 21; 9 Glenavon 7-6-9 36-40 20; 10 Derry City 4-8-10 41-55 16; 11 Bangor 2-5-15 28-62 9; 12 Cliftonville 2-4-16 19-64 8."
+  },
+  {
+    "id": "press-1973-crusaders-irish-league-champions-1972-73",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-04-30",
+    "effective": "1973-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-crusaders-irish-league-champions-1972-73",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Irish_League"
+    ],
+    "notes": "R-192: Crusaders won the 1972-73 Irish League, their first title, 14-4-4, 50-22, 32 points, one ahead of Ards (31); European Cup first round; Ards into the UEFA Cup, Glentoran (eighth) the Cup Winners' Cup. Top scorer Des Dickson, 23. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 446; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Crusaders 14-4-4 50-22 32; 2 Ards 13-5-4 49-22 31; 3 Portadown 12-5-5 37-27 29; 4 Coleraine 13-2-7 51-31 28; 5 Linfield 12-3-7 38-29 27; 6 Glenavon 10-3-9 33-28 23; 7 Distillery 9-4-9 40-47 22; 8 Glentoran 9-3-10 48-40 21; 9 Ballymena United 7-5-10 26-35 19; 10 Bangor 5-8-9 28-32 18; 11 Cliftonville 3-1-18 18-66 7; 12 Larne 2-3-17 28-67 7."
+  },
+  {
+    "id": "press-1974-coleraine-irish-league-champions-1973-74",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-30",
+    "effective": "1974-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-coleraine-irish-league-champions-1973-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Irish_League"
+    ],
+    "notes": "R-192: Coleraine won the 1973-74 Irish League, their first title, 16-3-3, 41-20, 35 points, five ahead of Portadown (30); European Cup first round 1974-75. Source: the Wikipedia season page (table from RSSSF). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 438; W+D+L = games for every row; 2W+D = points for every row; goals for = goals against; wins = losses; points descending): 1 Coleraine 16-3-3 41-20 35; 2 Portadown 13-4-5 51-20 30; 3 Crusaders 14-2-6 48-32 30; 4 Linfield 10-6-6 46-25 26; 5 Glenavon 11-2-9 33-35 24; 6 Ballymena United 10-3-9 34-26 23; 7 Bangor 10-3-9 40-28 23; 8 Ards 9-4-9 42-37 22; 9 Glentoran 8-2-12 28-39 18; 10 Larne 7-3-12 31-50 17; 11 Cliftonville 3-3-16 20-56 9; 12 Distillery 2-3-17 24-70 7."
+  },
+  {
+    "id": "press-1971-0102-ibrox-disaster-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-01-02",
+    "effective": "1971-01-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0102-ibrox-disaster-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Ibrox_disaster"
+    ],
+    "notes": "R-192: Ibrox disaster, Saturday 2 January 1971, Ibrox Park, Glasgow: 66 supporters died and more than 200 were injured in a crush on Stairway 13 as the crowd left the Rangers v Celtic Old Firm league match (Celtic led 1-0 through Jimmy Johnstone, Colin Stein equalised in the last moments: 1-1; attendance more than 80,000 on the page, 80,453 on Celtic's season page). Most died of compressive asphyxia, bodies stacked up to 1.8 m deep; the page says someone may have fallen, causing a chain reaction, and the official inquiry rejected the theory that fans who left early turned back. All victims were under 50; 65 men and one woman (Margaret Ferguson, 18); the youngest Nigel Pickup, nine. Aftermath: Lord Wheatley was asked in February 1971 to lead an inquiry into ground safety, findings published May 1972, the basis of the Guide to Safety at Sports Grounds (Green Guide, first published 1973); the fatal accident inquiry opened in Glasgow on 15 February 1971 and lasted seven days (the jury was told not to make safety recommendations); in May 1974 Sheriff Irvine Smith found Rangers at fault in the death of Charles Dougan and Rangers did not dispute 60 further cases, only the damages; manager Willie Waddell led the rebuilding (he visited Dortmund's Westfalenstadion), three sides became all-seater stands over about three years, capacity 44,000 by 1981; memorial unveiled 2 January 2001 topped by a statue of captain John Greig. The page does not mention the Safety of Sports Grounds Act 1975."
+  },
+  {
+    "id": "press-1971-0508-scottish-cup-final-celtic-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-08",
+    "effective": "1971-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0508-scottish-cup-final-celtic-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season"
+    ],
+    "notes": "R-192: Scottish Cup final, Saturday 8 May 1971, Hampden Park, Glasgow, 120,092 (120,027 on Celtic's season page), referee Tiny Wharton: Celtic 1-1 Rangers (Bobby Lennox; Derek Johnstone; the page gives no minutes). Celtic (manager Jock Stein; Billy McNeill captain): Evan Williams; Jim Craig; Billy McNeill; George Connelly; Jim Brogan; Jimmy Johnstone; David Hay; Tommy Callaghan; Bobby Lennox; Harry Hood; Willie Wallace; substitute Lou Macari. Rangers (manager Willie Waddell; Ronnie McKinnon captain): Peter McCloy; Alex Miller; Colin Jackson; Ronnie McKinnon; Willie Mathieson; Willie Henderson; Andy Penman; John Greig; Alex MacDonald; Willie Johnston; Colin Stein; substitute Derek Johnstone (for Penman; minute marked '?'). Replay, Wednesday 12 May 1971, Hampden Park, 103,332 (103,297 on the Celtic page), referee Tiny Wharton: Celtic 2-1 Rangers (Harry Hood, Lou Macari for Celtic; the page prints 'Jim Craig, own goal' as Rangers' goal, i.e. an own goal by the Celtic defender; minutes not given). Celtic: Williams; Craig; McNeill; Connelly; Brogan; Johnstone; Hay; Callaghan; Lennox; Hood; Macari; substitute Willie Wallace. Rangers: McCloy; Jim Denny; Jackson; McKinnon; Mathieson; Henderson; Penman; Greig; MacDonald; Johnston; Stein; substitute Derek Johnstone. The Wikipedia page links the Celtic team in its infobox to the Aberdeen article (a page error)."
+  },
+  {
+    "id": "press-1972-0506-scottish-cup-final-celtic-hibernian",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-06",
+    "effective": "1972-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0506-scottish-cup-final-celtic-hibernian",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Scottish_Cup_final"
+    ],
+    "notes": "R-192: Scottish Cup final, Saturday 6 May 1972, Hampden Park, Glasgow, 106,102, referee Alistair McKenzie: Celtic 6-1 Hibernian (Dixie Deans 3, Lou Macari 2, Billy McNeill; Alan Gordon for Hibernian; minutes not given). Celtic (manager Jock Stein; McNeill captain): Evan Williams; Jim Craig; Billy McNeill; George Connelly; Jim Brogan; Jimmy Johnstone; Kenny Dalglish; Bobby Murdoch; Tommy Callaghan; Lou Macari; Dixie Deans; substitute Bertie Auld (minute not given). Hibernian (manager Eddie Turnbull; Alex Edwards captain): Jim Herriot; John Brownlie; Jim Black; John Blackley; Erich Schaedler; Alex Edwards; Pat Stanton; John Hazel; Arthur Duncan (substituted, replacement not named); Jimmy O'Rourke; Alan Gordon."
+  },
+  {
+    "id": "press-1973-0505-scottish-cup-final-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-05",
+    "effective": "1973-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0505-scottish-cup-final-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Scottish_Cup_final"
+    ],
+    "notes": "R-192: Scottish Cup final, Saturday 5 May 1973, Hampden Park, Glasgow, 122,714, referee John Gordon: Rangers 3-2 Celtic (Derek Parlane 35', Alfie Conn 46', Tom Forsyth 60'; Kenny Dalglish 24', George Connelly 51' pen.). Rangers (manager Jock Wallace; John Greig captain): Peter McCloy; Sandy Jardine; John Greig; Tom Forsyth; Willie Mathieson; Tommy McLean; Alfie Conn; Alex MacDonald; Quinton Young; Derek Johnstone; Derek Parlane (the page lists the substitutes only as '?'). Celtic (manager Jock Stein; Billy McNeill captain): Ally Hunter; Danny McGrain; Billy McNeill; George Connelly; Jim Brogan (substituted, minute '?'); Jimmy Johnstone; David Hay; Bobby Murdoch; Tommy Callaghan; Kenny Dalglish; Dixie Deans; substitute Bobby Lennox."
+  },
+  {
+    "id": "press-1974-0504-scottish-cup-final-celtic-dundee-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-04",
+    "effective": "1974-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0504-scottish-cup-final-celtic-dundee-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
+    ],
+    "notes": "R-192: Scottish Cup final, Saturday 4 May 1974, Hampden Park, Glasgow, 75,959, referee J. W. Paterson: Celtic 3-0 Dundee United (Harry Hood 20', Steve Murray 25', Dixie Deans 89'). Celtic (manager Jock Stein): Denis Connaghan; Danny McGrain; one defender the page leaves unnamed (marked substituted); Billy McNeill (captain); Pat McCluskey; Jim Brogan; Jimmy Johnstone; Steve Murray; David Hay; Kenny Dalglish; Harry Hood; Dixie Deans; substitute Tommy Callaghan. Dundee United (manager Jim McLean): Sandy Davie; Walter Smith; Jackie Copland; Doug Smith (captain); one unnamed defender (marked substituted); Frank Kopel; Pat Gardner; Archie Knox; George Fleming; Doug Houston; Graeme Payne (substituted); Andy Gray; substitutes Tommy Traynor and Andy Rolland. FLAG: the page prints twelve rows for each side and leaves one name blank in each, and gives no substitution minutes, so the XIs are as printed and not a clean eleven."
+  },
+  {
+    "id": "press-1970-1024-scottish-league-cup-final-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-10-24",
+    "effective": "1970-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1024-scottish-league-cup-final-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_League_Cup"
+    ],
+    "notes": "R-192: Scottish League Cup final, Saturday 24 October 1970, Hampden Park, Glasgow, 106,263, referee Tiny Wharton: Rangers 1-0 Celtic (Derek Johnstone, aged 16; minute not given). Rangers (manager Willie Waddell; Ronnie McKinnon captain): Peter McCloy; Sandy Jardine; Alex Miller; Alfie Conn; Ronnie McKinnon; Colin Jackson; Willie Henderson; Alex MacDonald; Derek Johnstone; Colin Stein; Willie Johnston; substitute Graham Fyfe (not used or not stated). Celtic (manager Jock Stein; Billy McNeill captain): Evan Williams; Jim Craig; Jimmy Quinn; Bobby Murdoch; Billy McNeill; David Hay; Jimmy Johnstone; George Connelly; Willie Wallace; Harry Hood (substituted); Lou Macari; substitute Bobby Lennox (for Hood). Semi-finals: Dumbarton 0-0 Celtic (7 October, after extra time), Celtic 4-3 Dumbarton (replay, 12 October), Rangers 2-0 Cowdenbeath (14 October). Note: the brief names 'Partick Thistle 4-1 Celtic' as the 1971 League Cup final; that is the final of the next season (see the 23 October 1971 event); Partick v Queen of the South 4-1 on 12 August 1970 was a section match."
+  },
+  {
+    "id": "press-1971-1023-scottish-league-cup-final-partick-thistle-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-23",
+    "effective": "1971-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1023-scottish-league-cup-final-partick-thistle-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_League_Cup"
+    ],
+    "notes": "R-192: Scottish League Cup final, Saturday 23 October 1971, Hampden Park, Glasgow, 62,470, referee W. J. Mullan (Dalkeith): Partick Thistle 4-1 Celtic (Alex Rae 10', Bobby Lawrie 15', Denis McQuade 28', Jimmy Bone 37'; Kenny Dalglish 70'). Partick Thistle (manager Davie McParland; Alex Rae captain): Alan Rough; John Hansen; Alex Forsyth; Ronnie Glavin; Jackie Campbell; Hugh Strachan; Denis McQuade; Frank Coulston; Jimmy Bone; Alex Rae; Bobby Lawrie; substitute Johnny Gibson (for Glavin). Celtic (manager Jock Stein; Bobby Murdoch captain): Evan Williams; David Hay; Tommy Gemmell; Bobby Murdoch; George Connelly; Jim Brogan; Jimmy Johnstone; Kenny Dalglish; Harry Hood; Tommy Callaghan; Lou Macari; substitute Jim Craig (for Johnstone). Semi-finals: Partick Thistle 2-0 Falkirk (4 October), Celtic 3-0 St Mirren (6 October). Partick Thistle's first major trophy is not printed on the page, so not claimed. The Wikipedia page notes it needs more citations."
+  },
+  {
+    "id": "press-1972-1209-scottish-league-cup-final-hibernian-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-12-09",
+    "effective": "1972-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1209-scottish-league-cup-final-hibernian-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Scottish_League_Cup"
+    ],
+    "notes": "R-192: Scottish League Cup final, Saturday 9 December 1972, Hampden Park, Glasgow, 71,696, referee Alastair MacKenzie (Larbert): Hibernian 2-1 Celtic (Pat Stanton 60', Jimmy O'Rourke 66'; Kenny Dalglish 77'). Hibernian (manager Eddie Turnbull; Alex Edwards captain): Jim Herriot; John Brownlie; Erich Schaedler; Pat Stanton; Jim Black; John Blackley; Alex Edwards; Jimmy O'Rourke; Alan Gordon; Alex Cropley; Arthur Duncan; substitute Johnny Hamilton. Celtic (manager Jock Stein; Billy McNeill captain): Evan Williams; Danny McGrain; Jim Brogan; Pat McCluskey; Billy McNeill; David Hay; Jimmy Johnstone; George Connelly; Kenny Dalglish; Harry Hood; Lou Macari; substitute Tommy Callaghan (for Johnstone). Semi-finals: Hibernian 1-0 Rangers (22 November), Celtic 3-2 Aberdeen (27 November)."
+  },
+  {
+    "id": "press-1973-1215-scottish-league-cup-final-dundee-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-12-15",
+    "effective": "1973-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1215-scottish-league-cup-final-dundee-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup"
+    ],
+    "notes": "R-192: Scottish League Cup final, Saturday 15 December 1973, 13:30, Hampden Park, Glasgow, 27,924, referee Bobby Davidson: Dundee 1-0 Celtic (Gordon Wallace 76'). Dundee (manager David White; Iain Phillip captain): Thomson Allan; Bobby Wilson; Tommy Gemmell; Bobby Ford; George Stewart; Iain Phillip; John Duncan; Bobby Robinson; Gordon Wallace; Jocky Scott; Duncan Lambie (substituted); substitutes Davie Johnston (for Lambie) and Ian Scott. Celtic (manager Jock Stein; Billy McNeill captain): Ally Hunter; Danny McGrain; Jim Brogan; Pat McCluskey; Billy McNeill; Steve Murray; Harry Hood (substituted); David Hay (substituted); Paul Wilson; Tommy Callaghan; Kenny Dalglish; substitutes Jimmy Johnstone and George Connelly (shirt numbers '?'). Semi-finals: Dundee 1-0 Kilmarnock (28 November, Hampden Park, 4,682, referee R. Gordon; Tommy Gemmell), Celtic 3-1 Rangers (5 December, Hampden Park, 54,864; Harry Hood 3, Alex MacDonald)."
+  },
+  {
+    "id": "press-1971-0915-cup-winners-cup-r1-rennes-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-15",
+    "effective": "1971-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0915-cup-winners-cup-r1-rennes-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: European Cup Winners' Cup first round first leg, 15 September 1971: Stade Rennais 1-1 Rangers (Willie Johnston; 13,993 on Rangers' page, 20,000 on the Cup Winners' Cup page). Second leg 28 September 1971, Ibrox Stadium, Glasgow: Rangers 1-0 Rennes (Alex MacDonald; 46,521 on the Rangers page, 41,610 on the competition page); Rangers won 2-1 on aggregate."
+  },
+  {
+    "id": "press-1971-1020-cup-winners-cup-r2-rangers-sporting-lisbon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-20",
+    "effective": "1971-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1020-cup-winners-cup-r2-rangers-sporting-lisbon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: European Cup Winners' Cup second round first leg, 20 October 1971, Ibrox: Rangers 3-2 Sporting Lisbon (Colin Stein 2, Willie Henderson; 50,411). Second leg 3 November 1971, Lisbon: Sporting 4-3 Rangers (Stein 2, Henderson; 60,233); 6-6 on aggregate, Rangers went through on away goals (the pages read do not say how the tie was decided; away goals is inferred from 3-4 away and 6-6 aggregate and is flagged as not printed)."
+  },
+  {
+    "id": "press-1972-0308-cup-winners-cup-qf-torino-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-08",
+    "effective": "1972-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0308-cup-winners-cup-qf-torino-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: European Cup Winners' Cup quarter-final first leg, 8 March 1972, Turin: Torino 1-1 Rangers (Willie Johnston; 40,000). Second leg 22 March 1972, Ibrox: Rangers 1-0 Torino (Alex MacDonald; 75,303); Rangers won 2-1 on aggregate."
+  },
+  {
+    "id": "press-1972-0405-cup-winners-cup-sf-bayern-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-05",
+    "effective": "1972-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0405-cup-winners-cup-sf-bayern-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: European Cup Winners' Cup semi-final first leg, 5 April 1972, Munich: Bayern Munich 1-1 Rangers (Zobel own goal; 44,000). Second leg 19 April 1972, Ibrox: Rangers 2-0 Bayern (Sandy Jardine, Derek Parlane; 80,209); Rangers won 3-1 on aggregate."
+  },
+  {
+    "id": "press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-24",
+    "effective": "1972-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-192: European Cup Winners' Cup final, Wednesday 24 May 1972, 20:30, Camp Nou, Barcelona, referee Jose Maria Ortiz de Mendibil (Spain); attendance 35,000 in the final article, 'almost 25,000' in its summary, 45,101 on Rangers' season page: Rangers 3-2 Dynamo Moscow (Colin Stein 23', Willie Johnston 40', 49'; Vladimir Eshtrekov 60', Aleksandr Makhovikov 87'). Rangers (manager Willie Waddell; John Greig captain): Peter McCloy; Sandy Jardine; Willie Mathieson; John Greig; Derek Johnstone; Dave Smith; Tommy McLean; Alfie Conn; Colin Stein; Alex MacDonald; Willie Johnston; substitutes Gerry Neef, Andy Penman, Derek Parlane, Jim Denny, Graham Fyfe (none used on the page). Dynamo Moscow (manager Konstantin Beskov; Valeri Zykov captain): Vladimir Pilguy; Vladimir Basalayev; Oleg Dolmatov; Valeri Zykov; Vladimir Dolbonosov (off 69'); Yevgeni Zhukov; Anatoly Baidachny; Andrei Yakubik (off 56'); Yozhef Sabo; Aleksandr Makhovikov; Gennady Yevryuzhikhin; substitutes Nikolai Gontar, Sergei Nikulin, Vladimir Eshtrekov (on 56'), Mikhail Gershkovich (on 69'), Anatoliy Kozhemyakin, Vladimir Kozlov (the page says Kozlov and Kozhemyakin were injured). Hundreds of Rangers fans invaded the pitch about a minute before the end, delaying play; a larger invasion followed the whistle, so the trophy was presented to Greig inside the stadium; Dynamo and the Soviet FA demanded a replay and none was held. UEFA banned Rangers from Europe for two years, later reduced to one; the team became known as the 'Barcelona Bears'. Rangers' first European trophy is not printed on the pages read, so not claimed."
+  },
+  {
+    "id": "press-1970-0916-european-cup-r1-celtic-kpv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-09-16",
+    "effective": "1970-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0916-european-cup-r1-celtic-kpv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 16 September 1970, Celtic Park: Celtic 9-0 KPV Kokkola (39,744). Second leg 30 September 1970, Kokkola Keskuskentta (5,096): KPV 0-5 Celtic; 14-0 on aggregate. The page gives no scorers."
+  },
+  {
+    "id": "press-1970-1021-european-cup-r2-waterford-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-10-21",
+    "effective": "1970-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1021-european-cup-r2-waterford-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup"
+    ],
+    "notes": "R-192: European Cup second round first leg, 21 October 1970, Lansdowne Road, Dublin (41,486): Waterford 0-7 Celtic. Second leg 4 November 1970, Celtic Park (16,160): Celtic 3-2 Waterford; 10-2 on aggregate. Waterford had beaten Glentoran in the first round (Glentoran 1-3 Waterford at The Oval on 16 September 1970, second leg 0-1; the competition page prints 1-4 on aggregate)."
+  },
+  {
+    "id": "press-1971-0310-european-cup-qf-ajax-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-03-10",
+    "effective": "1971-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0310-european-cup-qf-ajax-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup quarter-final first leg, 10 March 1971, Olympisch Stadion, Amsterdam (54,862): Ajax 3-0 Celtic. Second leg 24 March 1971, Hampden Park (85,744): Celtic 1-0 Ajax; Ajax won 3-1 on aggregate. The page names no scorers."
+  },
+  {
+    "id": "press-1971-0915-european-cup-r1-b1903-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-15",
+    "effective": "1971-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0915-european-cup-r1-b1903-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 15 September 1971, Idraetsparken, Copenhagen (6,600): B1903 2-1 Celtic. Second leg 29 September 1971, Celtic Park (53,000): Celtic 3-0 B1903; Celtic won 4-2 on aggregate."
+  },
+  {
+    "id": "press-1971-1020-european-cup-r2-celtic-sliema",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-20",
+    "effective": "1971-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1020-european-cup-r2-celtic-sliema",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup second round first leg, 20 October 1971, Celtic Park (29,000): Celtic 5-0 Sliema Wanderers. Second leg 3 November 1971, Empire Stadium, Gzira (10,416): Sliema 1-2 Celtic; Celtic won 7-1 on aggregate."
+  },
+  {
+    "id": "press-1972-0308-european-cup-qf-ujpest-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-08",
+    "effective": "1972-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0308-european-cup-qf-ujpest-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup quarter-final first leg, 8 March 1972, Megyeri uti stadion, Budapest (25,064): Ujpest Dozsa 1-2 Celtic. Second leg 22 March 1972, Celtic Park (70,559): Celtic 1-1 Ujpest; Celtic won 3-2 on aggregate."
+  },
+  {
+    "id": "press-1972-0405-european-cup-sf-inter-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-05",
+    "effective": "1972-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0405-european-cup-sf-inter-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup semi-final first leg, 5 April 1972, San Siro, Milan (85,000): Inter Milan 0-0 Celtic. Second leg 19 April 1972, Celtic Park (73,724): Celtic 0-0 Inter; level 0-0 on aggregate, Inter won 5-4 on penalties."
+  },
+  {
+    "id": "press-1972-0913-european-cup-r1-celtic-rosenborg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-13",
+    "effective": "1972-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0913-european-cup-r1-celtic-rosenborg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 13 September 1972, Hampden Park (18,703 on Celtic's page, 18,489 on the competition page): Celtic 2-1 Rosenborg (Lou Macari 15', Dixie Deans 45'; Wirkola 55'). Second leg 27 September 1972, Lerkendal Stadion, Trondheim (16,153): Rosenborg 1-3 Celtic; Celtic won 5-2 on aggregate."
+  },
+  {
+    "id": "press-1972-1025-european-cup-r2-celtic-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-10-25",
+    "effective": "1972-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1025-european-cup-r2-celtic-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup second round first leg, 25 October 1972, Celtic Park (51,515): Celtic 2-1 Ujpest Dozsa. Second leg 8 November 1972, Megyeri uti Stadium (13,012): Ujpest Dozsa 3-0 Celtic; Ujpest won 4-2 on aggregate."
+  },
+  {
+    "id": "press-1972-0913-european-cup-r1-waterford-omonia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-13",
+    "effective": "1972-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0913-european-cup-r1-waterford-omonia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 13 September 1972, Kilcohan Park, Waterford (2,544): Waterford 2-1 Omonia (Hale 5', 10'; Rotsidis 79'). Second leg 27 September 1972, GSP Stadium, Nicosia (5,095): Omonia 2-0 Waterford (Chelebis 18', 63'); Omonia won 3-2 on aggregate. The page says Northern Ireland did not send its champions that year."
+  },
+  {
+    "id": "press-1973-0919-european-cup-r1-tps-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-19",
+    "effective": "1973-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0919-european-cup-r1-tps-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Celtic_F.C._season",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 19 September 1973, Turku (3,143): TPS 1-6 Celtic. Second leg 3 October 1973, Celtic Park (19,969): Celtic 3-0 TPS; 9-1 on aggregate."
+  },
+  {
+    "id": "press-1973-1024-european-cup-r2-celtic-vejle",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-10-24",
+    "effective": "1973-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1024-european-cup-r2-celtic-vejle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup second round first leg, 24 October 1973, Celtic Park (30,000): Celtic 0-0 Vejle BK. Second leg 6 November 1973, Vejle Stadion (18,600): Vejle 0-1 Celtic; Celtic won 1-0 on aggregate."
+  },
+  {
+    "id": "press-1974-0227-european-cup-qf-basel-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-02-27",
+    "effective": "1974-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0227-european-cup-qf-basel-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup quarter-final first leg, 27 February 1974, St. Jakob Stadium, Basel (25,000): Basel 3-2 Celtic. Second leg 20 March 1974, Celtic Park (71,000): Celtic 4-2 Basel; Celtic won 6-5 on aggregate."
+  },
+  {
+    "id": "press-1974-0410-european-cup-sf-celtic-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-10",
+    "effective": "1974-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0410-european-cup-sf-celtic-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Celtic_F.C._season"
+    ],
+    "notes": "R-192: European Cup semi-final first leg, 10 April 1974, Celtic Park (72,461): Celtic 0-0 Atletico Madrid. Second leg 24 April 1974, Vicente Calderon, Madrid (64,000): Atletico 2-0 Celtic; Atletico won 2-0 on aggregate. Celtic's page names no scorers for any of its 1973-74 ties."
+  },
+  {
+    "id": "press-1973-0919-european-cup-r1-waterford-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-19",
+    "effective": "1973-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0919-european-cup-r1-waterford-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 19 September 1973, Lansdowne Road, Dublin (5,621): Waterford 2-3 Ujpest (Kirby 13', O'Neill 90' for Waterford). Second leg 3 October 1973: Ujpest 3-0 Waterford; Ujpest won 6-2 on aggregate. The page lists the club as Waterford United in one place; the league-champion club is Waterford."
+  },
+  {
+    "id": "press-1973-0919-european-cup-r1-crusaders-dinamo-bucharest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-19",
+    "effective": "1973-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0919-european-cup-r1-crusaders-dinamo-bucharest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 19 September 1973, Windsor Park, Belfast (2,500): Crusaders 0-1 Dinamo Bucuresti (Salceanu 1'). Second leg: Dinamo 11-0 Crusaders; Dinamo won 12-0 on aggregate (the second-leg date and venue are not in the part of the page read)."
+  },
+  {
+    "id": "press-1971-0915-european-cup-r1-cork-hibernians-gladbach",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-15",
+    "effective": "1971-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0915-european-cup-r1-cork-hibernians-gladbach",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round first leg, 15 September 1971, Flower Lodge, Cork (8,513; referee Robert Schaut, Belgium): Cork Hibernians 0-5 Borussia Monchengladbach. Second leg: Cork Hibernians 1-2 Gladbach (date and venue not in the part read); 1-7 on aggregate."
+  },
+  {
+    "id": "press-1971-0915-european-cup-r1-standard-liege-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-15",
+    "effective": "1971-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0915-european-cup-r1-standard-liege-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup"
+    ],
+    "notes": "R-192: European Cup first round 1971-72: Standard Liege 2-0 Linfield (first leg) and Linfield 2-3 Standard Liege (second leg); Standard won 5-2 on aggregate. Dates and venues of both legs are not in the part of the page read (round-level date used)."
+  },
+  {
+    "id": "press-1970-0915-fairs-cup-r1-hibernian-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-09-15",
+    "effective": "1970-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0915-fairs-cup-r1-hibernian-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-192: Inter-Cities Fairs Cup first round 1970-71 (first legs 2-23 September, second legs 8-30 September; leg dates not read): Hibernian 6-0 Malmo FF, then 3-2; Hibernian won 9-2 on aggregate. Same round: Dundee United 3-2 Grasshopper then 0-0 (3-2 on aggregate); Bayern Munich 1-0 Rangers then 1-1 (Bayern won 2-1 on aggregate); Coleraine 1-1 Kilmarnock then 3-2 (Coleraine won 4-3 on aggregate; the first leg falls on 15 September 1970); Cork Hibernians 0-3 Valencia then 1-3 (Valencia won 6-1 on aggregate). The page says Dundee were ineligible under the one-city-one-team rule. Leg order and venues are not printed in the part read; this event uses the round date."
+  },
+  {
+    "id": "press-1970-0916-cup-winners-cup-r1-cardiff-pezoporikos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-09-16",
+    "effective": "1970-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0916-cup-winners-cup-r1-cardiff-pezoporikos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-192: European Cup Winners' Cup first round, Cardiff City v Pezoporikos Larnaca: first leg 16 September 1970, Ninian Park (12,984): Cardiff 8-0; second leg Pezoporikos 0-0 Cardiff (date and venue not read); 8-0 on aggregate. Same season: Aberdeen 3-1 Budapest Honved (first leg, 16 September 1970, Pittodrie) then Honved 3-1 Aberdeen after extra time, 4-4 on aggregate, Honved won on penalties 5-4; Bohemian (Ireland) v TJ Gottwaldov preliminary round, 26 August 1970 Dalymount Park 1-2 and 2 September 1970 Zlin 2-2 (Gottwaldov 4-3 on the legs read; the page note says 6-5, a conflict flagged)."
+  },
+  {
+    "id": "press-1970-1021-cup-winners-cup-r2-cardiff-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-10-21",
+    "effective": "1970-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1021-cup-winners-cup-r2-cardiff-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-192: European Cup Winners' Cup second round, Cardiff City v Nantes: first leg 21 October 1970, Ninian Park (17,905): Cardiff 5-1 Nantes (John Toshack 2, Gibson, King, Phillips; Gondet); second leg 4 November 1970, Stade Marcel Saupin (10,000; listed as Stade Malakoff): Nantes 1-2 Cardiff (Toshack, Clark; Blanchet for Nantes); Cardiff won 7-2 on aggregate."
+  },
+  {
+    "id": "press-1971-0310-cup-winners-cup-qf-cardiff-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-03-10",
+    "effective": "1971-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0310-cup-winners-cup-qf-cardiff-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Cardiff_City_F.C._season"
+    ],
+    "notes": "R-192: European Cup Winners' Cup quarter-final, Cardiff City v Real Madrid: first leg 10 March 1971, Ninian Park: Cardiff 1-0 Real Madrid (Brian Clark). Real Madrid won the tie 2-1 on aggregate (the page's introduction), so the second leg in Madrid was 2-0 to Real Madrid; the second-leg date, venue and attendance are not in the part of the page read."
+  },
+  {
+    "id": "press-1973-0919-uefa-cup-r1-hibernian-keflavik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-19",
+    "effective": "1973-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0919-uefa-cup-r1-hibernian-keflavik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+    ],
+    "notes": "R-192: UEFA Cup first round 1973-74, Hibernian v Keflavik (Iceland): first leg 19 September 1973, Easter Road: Hibernian 2-0; second leg 1-1; Hibernian won 3-1 on aggregate. Same round (leg dates and venues not read): Aberdeen 4-1 Finn Harps then 3-1 (Aberdeen won 7-2 on aggregate); Dundee 1-3 Twente then 2-4 (Twente won 7-3); Ards (Northern Ireland) 3-2 Standard Liege then 1-6 (Standard won 8-4)."
+  },
+  {
+    "id": "press-1972-0920-uefa-cup-r1-bohemians-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-20",
+    "effective": "1972-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0920-uefa-cup-r1-bohemians-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_UEFA_Cup"
+    ],
+    "notes": "R-192: UEFA Cup first round 1972-73, Bohemians (Ireland) v Koln: Bohemians 1-0 and 0-9 on the two legs as the bracket reads (first leg 12-20 September 1972, second leg 26 September-4 October); Koln won 9-1 on aggregate (the page bracket shows 1 and 0 for Bohemians). Venues not read; this event uses a mid-round date. Aberdeen's 1972-73 tie (2 and 3 goals across two legs) could not be read reliably: not staged."
+  },
+  {
+    "id": "press-1971-0921-uefa-cup-r1-1971-72-irish-scottish",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-21",
+    "effective": "1971-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0921-uefa-cup-r1-1971-72-irish-scottish",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_UEFA_Cup"
+    ],
+    "notes": "R-192: UEFA Cup first round 1971-72 (first legs 14-22 September, second legs 28 September-6 October): the bracket read lists Shelbourne against St Johnstone, Glentoran against Eintracht Braunschweig and Aberdeen against Juventus, but the flattened bracket does not say which score belongs to which leg, so no scores are staged. Dundee qualified (fifth in 1970-71) and the page read shows no tie for them; Partick Thistle and Hibernian are not in the part read. No Welsh club entered."
+  },
+  {
+    "id": "press-1971-welsh-cup-final-cardiff-city-wrexham",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-01",
+    "effective": "1971-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-welsh-cup-final-cardiff-city-wrexham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-192: Welsh Cup final 1970-71 (two legs; the page prints no dates, season placeholder): Wrexham 0-1 Cardiff City at the Racecourse Ground (14,101); Cardiff City 3-1 Wrexham at Ninian Park (7,000); Cardiff City won 4-1 on aggregate."
+  },
+  {
+    "id": "press-1972-welsh-cup-final-wrexham-cardiff-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-01",
+    "effective": "1972-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-welsh-cup-final-wrexham-cardiff-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-192: Welsh Cup final 1971-72 (two legs; no dates printed): Wrexham 2-1 Cardiff City at the Racecourse Ground (6,984); Cardiff City 1-1 Wrexham at Ninian Park (6,508); Wrexham won 3-2 on aggregate."
+  },
+  {
+    "id": "press-1973-welsh-cup-final-cardiff-city-bangor-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-01",
+    "effective": "1973-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-welsh-cup-final-cardiff-city-bangor-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-192: Welsh Cup final 1972-73 (two legs; no dates printed): Bangor City 1-0 Cardiff City at Farrar Road, Bangor (5,005); Cardiff City 5-0 Bangor City at Ninian Park (4,679); Cardiff City won 5-1 on aggregate."
+  },
+  {
+    "id": "press-1974-welsh-cup-final-cardiff-city-stourbridge",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-01",
+    "effective": "1974-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-welsh-cup-final-cardiff-city-stourbridge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-192: Welsh Cup final 1973-74 (two legs; no dates printed): Stourbridge (England) 0-1 Cardiff City at the War Memorial Athletic Ground, Amblecote (5,726); Cardiff City 1-0 Stourbridge at Ninian Park (4,000); Cardiff City won 2-0 on aggregate. (A club from England is the opponent; the match itself is a Welsh Cup tie.)"
+  },
+  {
+    "id": "press-1971-fai-cup-final-limerick-drogheda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-01",
+    "effective": "1971-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-fai-cup-final-limerick-drogheda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-192: FAI Cup final 1970-71 (the page prints seasons, not dates): Limerick 0-0 Drogheda, Dalymount Park (16,000); replay Limerick 3-0 Drogheda, Dalymount Park (15,000)."
+  },
+  {
+    "id": "press-1972-fai-cup-final-cork-hibernians-waterford",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-01",
+    "effective": "1972-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-fai-cup-final-cork-hibernians-waterford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-192: FAI Cup final 1971-72 (season placeholder): Cork Hibernians 3-0 Waterford, Dalymount Park (22,500)."
+  },
+  {
+    "id": "press-1973-fai-cup-final-cork-hibernians-shelbourne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-01",
+    "effective": "1973-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-fai-cup-final-cork-hibernians-shelbourne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-192: FAI Cup final 1972-73 (season placeholder): Cork Hibernians 0-0 Shelbourne, Dalymount Park (12,500); replay Cork Hibernians 1-0 Shelbourne at Flower Lodge, Cork (11,000)."
+  },
+  {
+    "id": "press-1974-fai-cup-final-finn-harps-st-patricks",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-01",
+    "effective": "1974-05-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-fai-cup-final-finn-harps-st-patricks",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-192: FAI Cup final 1973-74 (season placeholder): Finn Harps 3-1 St Patrick's Athletic, Dalymount Park (14,000)."
+  },
+  {
+    "id": "press-1971-0403-irish-cup-final-distillery-derry-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-03",
+    "effective": "1971-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0403-irish-cup-final-distillery-derry-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-192: Irish Cup final, 3 April 1971, Windsor Park, Belfast (6,000): Distillery 3-0 Derry City (page: Distillery's 12th title)."
+  },
+  {
+    "id": "press-1972-0422-irish-cup-final-coleraine-portadown",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-22",
+    "effective": "1972-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0422-irish-cup-final-coleraine-portadown",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-192: Irish Cup final, 22 April 1972 (8,000; venue not listed): Coleraine 2-1 Portadown (page: Coleraine's 2nd title)."
+  },
+  {
+    "id": "press-1973-0428-irish-cup-final-glentoran-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-04-28",
+    "effective": "1973-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0428-irish-cup-final-glentoran-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-192: Irish Cup final, 28 April 1973 (12,000; venue not listed): Glentoran 3-2 Linfield (page: Glentoran's 9th title)."
+  },
+  {
+    "id": "press-1974-0427-irish-cup-final-ards-ballymena-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-04-27",
+    "effective": "1974-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0427-irish-cup-final-ards-ballymena-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-192: Irish Cup final, 27 April 1974 (7,000; venue not listed): Ards 2-1 Ballymena United (page: Ards' 4th title)."
+  },
+  {
+    "id": "press-1970-1111-scotland-v-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-11-11",
+    "effective": "1970-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1111-scotland-v-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19701111.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 11 November 1970, Hampden Park (24,783), referee Erich Linemayr (Austria): Scotland 1-0 Denmark (John O'Hare 14'); half-time 1-0. Scotland (manager Bobby Brown): Jim Cruickshank (Hearts); Davie Hay (Celtic); John Greig (Rangers); Pat Stanton (Hibernian); Ronnie McKinnon (Rangers); Bobby Moncur (Newcastle United); Jimmy Johnstone (Celtic); Willie Carr (Coventry City); Colin Stein (Rangers); John O'Hare (Derby County); Willie Johnston (Rangers); substitutes Sandy Jardine (Rangers, for Hay 77') and Peter Cormack (Nottingham Forest, for O'Hare 75'). Denmark: Kaj Poulsen (Aalborg); Torben Nielsen (B1903); Poul Henning Frederiksen (Hvidovre); Erik Sandvad (AB); Flemming Pedersen (KB); Jens Jorgen Hansen (Esbjerg); Bent Outzen (B1909); Kristen Nygaard (Fuglebakken); Morten Olsen (B1901 Nykobing); Keld Pedersen (Koge); Benny Nielsen (AB); substitute Poul Erik Thygesen (B1903; time not stated)."
+  },
+  {
+    "id": "press-1971-0203-belgium-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-02-03",
+    "effective": "1971-02-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0203-belgium-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710203.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 3 February 1971, Stade Sclessin, Liege (13,931), referee Antonio Sbardella (Italy): Belgium 3-0 Scotland (Ronnie McKinnon o.g. 34', Paul Van Himst 55', 83' pen.); half-time 0-1 as printed (the goal times give 1-0, flagged). Scotland (manager Bobby Brown; Bobby Moncur captain): Jim Cruickshank; Davie Hay; Tommy Gemmell (Celtic); Pat Stanton; Ronnie McKinnon; Bobby Moncur; Archie Gemmill (Derby County); John Greig; Colin Stein; John O'Hare; Charlie Cooke (Chelsea); substitutes Tony Green (Blackpool, for Stanton 46') and Jim Forrest (Aberdeen, for Stein 46'; the page layout around him is garbled). Belgium: Christian Piot (Standard Liege); Jean Plaskie (Anderlecht); Georges Heylens (Anderlecht); Nicolas Dewalque (Standard); Jean Thissen (Standard); Wilfried Van Moer (Standard); Erwin Van Den Daele (Brugge); Leon Semmeling (Standard); Henri Depireux (Standard); Paul Van Himst (Anderlecht, captain); Andre Denul (Lierse)."
+  },
+  {
+    "id": "press-1971-0421-portugal-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-21",
+    "effective": "1971-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0421-portugal-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710421.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 21 April 1971, Estadio da Luz, Lisbon (35,463), referee Michael Kitabdjian (France): Portugal 2-0 Scotland (Pat Stanton o.g. 33', Eusebio 82'); half-time 1-0. Scotland (manager Bobby Brown; Bobby Moncur captain): Bobby Clark (Aberdeen); Davie Hay; Jim Brogan (Celtic); Pat Stanton; Ronnie McKinnon; Bobby Moncur; Willie Henderson (Rangers); Jim McCalliog (Wolves); Davie Robb (Aberdeen); Peter Cormack; Alan Gilzean (Tottenham); substitutes Tony Green (for Stanton 75') and Drew Jarvie (Airdrieonians, for McCalliog 63'). Portugal: Vitor Damas (Sporting); Malta da Silva (Benfica); Humberto Coelho (Benfica); Jose Carlos (Sporting); Adolfo Calisto (Benfica, captain); Rui Rodrigues (Academica); Fernando Peres (Sporting); Antonio Simoes (Benfica); Nene (Benfica); Vitor Baptista (Setubal); Eusebio (Benfica); substitutes Pavao (Porto) and Artur Jorge (Benfica)."
+  },
+  {
+    "id": "press-1971-0515-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-15",
+    "effective": "1971-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0515-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710515.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 15 May 1971, Ninian Park, Cardiff (19,068; 19,882 is the Romania match), referee John Keith Taylor (England): Wales 0-0 Scotland. Scotland (manager Bobby Brown; Bobby Moncur captain): Bobby Clark; Davie Hay; Jim Brogan; Billy Bremner (Leeds); Frank McLintock (Arsenal); Bobby Moncur; Peter Lorimer (Leeds); Davie Robb; John O'Hare; Peter Cormack; Eddie Gray (Leeds); substitute John Greig (for Bremner 72'). Wales: Gareth Sprake (Leeds); Peter Rodrigues (Sheffield Wednesday); Glyn James (Blackpool); John Roberts (Arsenal); Terry Yorath (Leeds); Leighton Phillips (Cardiff); Willie Durban (Derby, i.e. Alan Durban); John Toshack (Liverpool); Gil Reece (Sheffield United); Rod Thomas (Swindon); Ron Davies (Southampton)."
+  },
+  {
+    "id": "press-1971-0518-scotland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-18",
+    "effective": "1971-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0518-scotland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710518.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Tuesday 18 May 1971, Hampden Park (31,643), referee Clive Thomas (Wales): Scotland 0-1 Northern Ireland (John Greig o.g. 14'); half-time 0-1. Scotland (manager Bobby Brown; Moncur captain): Bobby Clark; Davie Hay; Jim Brogan; John Greig; Frank McLintock (off 71'); Bobby Moncur; Peter Lorimer; Tony Green; John O'Hare (off 46'); Hugh Curran (Wolves); Eddie Gray; substitutes Frank Munro (Wolves, for McLintock 71') and Drew Jarvie (for O'Hare 46'). Northern Ireland: Pat Jennings (Tottenham); Pat Rice (Arsenal); Sammy Nelson (Arsenal); Bill O'Kane (Nottingham Forest); Allan Hunter (Ipswich); Jimmy Nicholson (Huddersfield); Bryan Hamilton (Ipswich); Eric McMordie (Middlesbrough, off 9'); Derek Dougan (Wolves); David Clements (Sheffield Wednesday); George Best (Manchester United); substitute David Craig (Newcastle, for McMordie 9')."
+  },
+  {
+    "id": "press-1971-0609-denmark-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-09",
+    "effective": "1971-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0609-denmark-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710609.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 9 June 1971, Idraetsparken, Copenhagen (37,682), referee Wolfgang Riedel (East Germany): Denmark 1-0 Scotland (Finn Laudrup 43'). Scotland (manager Bobby Brown; Moncur captain): Bobby Clark; Frank Munro; Billy Dickson (Kilmarnock); Pat Stanton; Ronnie McKinnon; Bobby Moncur; Tommy McLean (Kilmarnock); Tom Forsyth (Motherwell); Colin Stein; Hugh Curran; Jim Forrest (Aberdeen); substitutes Davie Robb (for Forsyth 46') and Jocky Scott (Dundee, for Forrest 75'). Denmark: Erik Lykke Sorensen (Greenock Morton); Torben Nielsen; Mogens Berg; Preben Arentoft (Newcastle); Jorgen Rasmussen; Kresten Bjerre; Finn Laudrup (captain); Ole Bjornmose; Ulrik Le Fevre; Benny Nielsen; Jorgen Kristensen; substitutes Bent Outzen and Keld Pedersen (minutes not given). The page's club entry for Sorensen is inconsistent (marked SCO)."
+  },
+  {
+    "id": "press-1971-0614-soviet-union-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-14",
+    "effective": "1971-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0614-soviet-union-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19710614.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Monday 14 June 1971, Lenin Stadium, Moscow (20,000), referee Ferdinand Marschall (Austria): Soviet Union 1-0 Scotland (Gennady Yevryuzhikhin 25'); half-time 1-0. Scotland (manager Bobby Brown; Pat Stanton captain): Bobby Clark; John Brownlie (Hibernian); Billy Dickson; Frank Munro; Ronnie McKinnon; Pat Stanton; Jim Forrest; Bobby Watson (Motherwell); Colin Stein; and the page's rows for shirts 10 and 11 are garbled (Hugh Curran, Davie Robb or Jocky Scott; the page lists Curran as a substitute for Stein at 71'): flagged. Soviet Union: Yevgeny Rudakov; Yuri Istomin; Albert Shesternyov; Viktor Matvienko (captain); Vladimir Kaplichny; Viktor Kolotov; Anatoly Konkov; Givi Nodia; Vladimir Fedotov; Vitaly Shevchenko; Gennady Yevryuzhikhin; substitutes Nikolai Dolgov and Vitaly Khmelnitsky."
+  },
+  {
+    "id": "press-1971-1013-scotland-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-13",
+    "effective": "1971-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1013-scotland-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19711013.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 13 October 1971, Hampden Park (58,472), referee Brunon Piotrowicz (Poland): Scotland 2-1 Portugal (John O'Hare 23', Archie Gemmill 58'; Rui Rodrigues 57'); half-time 1-0. Scotland (manager Tommy Docherty; Billy Bremner captain): Bob Wilson (Arsenal); Sandy Jardine; Eddie Colquhoun (Sheffield United, off 71'); Pat Stanton; Davie Hay; Billy Bremner; Alex Cropley (Hibernian); George Graham (Arsenal); Jimmy Johnstone; John O'Hare; Archie Gemmill; substitute Martin Buchan (Aberdeen, for Colquhoun 71'). Portugal: Vitor Damas; Malta da Silva; Francisco Calo; Rui Rodrigues (Benfica); Adolfo Calisto; Jaime Graca; Rolando (Porto); Antonio Simoes; Nene; Vitor Baptista; Eusebio (captain); substitutes Fernando Peres and Artur Jorge."
+  },
+  {
+    "id": "press-1971-1110-scotland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-10",
+    "effective": "1971-11-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1110-scotland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19711110.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 10 November 1971, Pittodrie, Aberdeen (36,500), referee Einar Bostrom (Sweden): Scotland 1-0 Belgium (John O'Hare 5'); half-time 1-0. Scotland (manager Tommy Docherty; Bremner captain marker): Bobby Clark; Sandy Jardine; Davie Hay; Billy Bremner; Martin Buchan; Pat Stanton; Jimmy Johnstone (off 79'); Steve Murray (Aberdeen); John O'Hare; Eddie Gray; Alex Cropley (off 46'); substitutes John Hansen (Partick Thistle, for Johnstone 79') and Kenny Dalglish (Celtic, for Cropley 46'). Belgium: Christian Piot; Andre Stassart; Georges Heylens; Nicolas Dewalque; Leon Dolmans; Wilfried Van Moer (replaced by Maurice Martens); Erwin Van Den Daele; Paul Van Himst (captain); Leon Semmeling; Johan Devrindt; Wilfried Puis (replaced by Raoul Lambert)."
+  },
+  {
+    "id": "press-1971-1201-netherlands-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-01",
+    "effective": "1971-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1201-netherlands-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19711201.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Wednesday 1 December 1971, Olympisch Stadion, Amsterdam (18,000), referee Ferdinand Biwersi (West Germany): Netherlands 2-1 Scotland (Johan Cruyff 5', Barry Hulshoff 88'; George Graham 58'); half-time 0-1 as printed (the goal times give 1-0 Netherlands: flagged). Scotland (manager Tommy Docherty; Bremner captain): Bob Wilson; Sandy Jardine; Davie Hay; Billy Bremner; Eddie Colquhoun; Pat Stanton; Jimmy Johnstone (off 56'); Archie Gemmill; Kenny Dalglish; George Graham; Eddie Gray (off 84'); substitutes John O'Hare (for Johnstone 56') and Peter Cormack (for Gray 84'). Netherlands: Piet Schrijvers; Hans Venneker; Barry Hulshoff; Rinus Israel; Ruud Krol; Johan Neeskens; Willem van Hanegem; Henk Wery; Theo Pahlplatz; Johan Cruyff; Piet Keizer; substitutes Wim Jansen and Gerrie Muhren."
+  },
+  {
+    "id": "press-1972-0426-scotland-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-04-26",
+    "effective": "1972-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0426-scotland-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720426.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Wednesday 26 April 1972, Hampden Park (21,073), referee Patrick Partridge (England): Scotland 2-0 Peru (John O'Hare 47', Denis Law 65'); half-time 0-0. Scotland (manager Tommy Docherty; Law captain): Ally Hunter (Kilmarnock); John Brownlie; Willie Donachie (Manchester City); Willie Carr; Eddie Colquhoun; Bobby Moncur; Willie Morgan (Manchester United); Asa Hartford (West Bromwich Albion); John O'Hare; Denis Law (Manchester United); Archie Gemmill. Peru: Angel Uribe; Antonio Trigueros; Hector Chumpitaz; Jose Velasquez; Rodulfo Manzo; Alfredo Quesada; Ramon Mifflin; Teofilo Cubillas; Juan Jose Munante; Percy Rojas; Jose Orbegozo; substitute Hugo Sotil."
+  },
+  {
+    "id": "press-1972-0520-scotland-v-northern-ireland-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-20",
+    "effective": "1972-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0520-scotland-v-northern-ireland-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720520.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 20 May 1972, Hampden Park (39,652), referee Clive Thomas (Wales): Scotland 2-0 Northern Ireland (Denis Law 86', Peter Lorimer 89'); half-time 0-0. Scotland (manager Tommy Docherty; Bremner captain): Bobby Clark; John Brownlie; Willie Donachie; Billy Bremner; Billy McNeill (Celtic); Bobby Moncur; Jimmy Johnstone (off 60'); Archie Gemmill; John O'Hare; Denis Law; George Graham; substitute Peter Lorimer (for Johnstone 60'). Northern Ireland: Pat Jennings; Pat Rice; Sammy Nelson; Terry Neill (Hull); Allan Hunter; David Clements (replaced by David Craig); Dan Hegan (Wolves); Eric McMordie (replaced by Sammy McIlroy); Derek Dougan; Billy Irvine (Halifax); Tommy Jackson (Nottingham Forest); substitution minutes not given."
+  },
+  {
+    "id": "press-1972-0524-scotland-v-wales-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-24",
+    "effective": "1972-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0524-scotland-v-wales-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720524.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Wednesday 24 May 1972, Hampden Park (21,332), referee James Lawther (Northern Ireland): Scotland 1-0 Wales (Peter Lorimer 72'); half-time 0-0. Scotland (manager Tommy Docherty; Bremner captain): Bobby Clark; Pat Stanton; Martin Buchan (Manchester United); Billy Bremner; Billy McNeill; Bobby Moncur; Peter Lorimer; Tony Green (Newcastle); John O'Hare; Denis Law; Archie Gemmill; substitutes Lou Macari (Celtic, for O'Hare 56') and Asa Hartford (for Gemmill 35'). Wales: Gareth Sprake; Malcolm Page (Birmingham); Rod Thomas; Terry Hennessey (Derby); Harry England (Tottenham); Terry Yorath; Alan Durban; Ron Davies (the page lists two Ron Davies: Manchester City and Southampton); Gil Reece; Leighton Phillips; substitute Leighton James (Burnley; time blank)."
+  },
+  {
+    "id": "press-1972-0629-yugoslavia-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-29",
+    "effective": "1972-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "serbia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0629-yugoslavia-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720629.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, Thursday 29 June 1972, Mineirao, Belo Horizonte (4,000), referee Angel Coerezza (Argentina): Scotland 2-2 Yugoslavia (Lou Macari 40', 67'; Dusan Bajevic 60', Jure Jerkovic 86'); half-time 1-0. Scotland (manager Tommy Docherty; Bremner captain): Ally Hunter; Alex Forsyth; Martin Buchan; Eddie Colquhoun; Willie Donachie; Billy Bremner; Asa Hartford; George Graham; Willie Morgan; Denis Law; Lou Macari; substitutes John Hansen (for Forsyth 46') and Jimmy Bone (for Law 76'). Yugoslavia: Rizah Meskovic; Petar Krivokuca; Miroslav Boskovic; Miroslav Pavlovic; Josip Katalinski; Blagoje Paunovic; Danilo Popivoda; Branko Oblak; Dusan Bajevic; Jovan Acimovic; Dragan Dzajic; substitutes Slobodan Santrac (for Boskovic) and Jure Jerkovic (for Popivoda)."
+  },
+  {
+    "id": "press-1972-0702-czechoslovakia-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-07-02",
+    "effective": "1972-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "czech-republic",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0702-czechoslovakia-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720702.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, Sunday 2 July 1972, Beira-Rio, Porto Alegre (5,000), referee Armando Marques (Brazil): Scotland 0-0 Czechoslovakia. Scotland (manager Tommy Docherty; Bremner captain): Bobby Clark; Alex Forsyth; Eddie Colquhoun; Martin Buchan; Willie Donachie; Billy Bremner; George Graham; Denis Law; Asa Hartford; Willie Morgan; Lou Macari; substitute Colin Stein (for Law 76'). Czechoslovakia: Ivo Viktor (captain); Karol Dobias; Ludovit Zlocha; Vladimir Hagara; Jan Pivarnik; Jan Medvid; Ladislav Kuna; Jaroslav Pollak; Vladimir Terneny; Jozef Adamec; Dusan Kabat; substitutes Anton Hrusecky (for Terneny 70') and Jan Capkovic (for Kabat 60')."
+  },
+  {
+    "id": "press-1972-0705-brazil-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-07-05",
+    "effective": "1972-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0705-brazil-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19720705.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, Wednesday 5 July 1972, Maracana, Rio de Janeiro (130,000), referee Abraham Klein (Israel): Brazil 1-0 Scotland (Jairzinho 80'); half-time 0-0. Scotland (manager Tommy Docherty; Bremner captain): Bobby Clark; Alex Forsyth; Eddie Colquhoun; Martin Buchan; Willie Donachie; Billy Bremner; George Graham; Asa Hartford; Willie Morgan; Denis Law; Lou Macari; no substitute listed. Brazil: Emerson Leao; Ze Maria; Brito; Vantuir; Clodoaldo; Marco Antonio; Jairzinho; Gerson; Tostao; Leivinha; Rivelino; substitute Dario (minute not given)."
+  },
+  {
+    "id": "press-1972-1018-denmark-v-scotland-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-10-18",
+    "effective": "1972-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1018-denmark-v-scotland-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19721018.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 18 October 1972, Idraetsparken, Copenhagen (31,200), referee Tofik Bakhramov (Soviet Union): Denmark 1-4 Scotland (Lou Macari 17', Jimmy Bone 19', Joe Harper 66', Willie Morgan 67'; Finn Laudrup 28'); half-time 2-1 as printed (the goal times give Scotland 2-1). Scotland (manager Tommy Docherty; Bremner captain): Bobby Clark; John Brownlie; Alex Forsyth (Partick Thistle); Billy Bremner; Eddie Colquhoun; Martin Buchan (booked); Peter Lorimer; Lou Macari; Jimmy Bone (Norwich); George Graham; Willie Morgan (booked); substitutes Kenny Dalglish (for Macari 87') and Joe Harper (Aberdeen, for Bone 64'). Denmark: Mogens Therkildsen; Torben Nielsen; Henning Munk Jensen; Per Rontved (captain); Flemming Ahlberg; John Steen Olsen; Jack Hansen; Ole Bjornmose; Finn Laudrup; Eigil Nielsen; Henning Jensen; substitute Bent Jensen."
+  },
+  {
+    "id": "press-1972-1115-scotland-v-denmark-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-11-15",
+    "effective": "1972-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1115-scotland-v-denmark-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19721115.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 15 November 1972, Hampden Park (47,099), referee Charles Corver (Netherlands): Scotland 2-0 Denmark (Kenny Dalglish 2', Peter Lorimer 47'); half-time 1-0. Peter Lorimer and Per Rontved were sent off; Joe Harper (67') and Munk Jensen (77') were booked; Willie Morgan missed a penalty. Scotland (manager Tommy Docherty; Bremner captain): David Harvey (Leeds); John Brownlie; Willie Donachie; Billy Bremner; Eddie Colquhoun; Martin Buchan; Peter Lorimer; Kenny Dalglish; Joe Harper; George Graham; Willie Morgan; substitute Willie Carr (for Dalglish 70'). Denmark: Mogens Therkildsen; Flemming Ahlberg; Henning Munk Jensen; Per Rontved; Johnny Hansen (Bayern); John Steen Olsen; Allan Michaelsen; Kresten Bjerre (captain); Bent Jensen; Jorgen Kristensen; Ulrik Le Fevre; substitutes Heinz Hildebrandt and Finn Laudrup."
+  },
+  {
+    "id": "press-1973-0512-wales-v-scotland-1973",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-12",
+    "effective": "1973-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0512-wales-v-scotland-1973",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19730512.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 12 May 1973, Racecourse Ground, Wrexham (16,682), referee James Lawther (Northern Ireland): Wales 0-2 Scotland (George Graham 60', 70'); half-time 0-0; Jim Holton booked. Scotland (manager Willie Ormond; Pat Stanton captain; seven changes): Peter McCloy (Rangers); Danny McGrain; Willie Donachie; George Graham (Manchester United); Jim Holton; Derek Johnstone (Rangers); Kenny Dalglish; Pat Stanton; Derek Parlane (Rangers); Davie Hay; Willie Morgan; substitutes Lou Macari (for Dalglish 84') and Colin Stein (Coventry, for Parlane 80'). Wales: Gareth Sprake; Peter Rodrigues; Rod Thomas; Trevor Hockey (Norwich); Harry England; John Roberts (Birmingham); Leighton James; John Mahoney (Stoke); John Toshack; Terry Yorath; Brian Evans (Swansea); substitutes Ron Davies (Manchester United) and Peter O'Sullivan (Brighton), times not given."
+  },
+  {
+    "id": "press-1973-0516-scotland-v-northern-ireland-1973",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-16",
+    "effective": "1973-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0516-scotland-v-northern-ireland-1973",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19730516.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Wednesday 16 May 1973, Hampden Park (38,852), referee Kenneth Burns (England): Scotland 1-2 Northern Ireland (Martin O'Neill 3', Trevor Anderson 16'; Kenny Dalglish 89'); half-time 0-2. Scotland (manager Willie Ormond; Stanton captain): Peter McCloy; Danny McGrain; Willie Donachie; George Graham (off 86'); Jim Holton; Derek Johnstone; Kenny Dalglish; Pat Stanton (off 48'); Colin Stein; Davie Hay; Willie Morgan; substitutes Lou Macari (for Graham 86') and Billy Bremner (for Stanton 48'). Northern Ireland: Pat Jennings; Pat Rice; David Craig; Terry Neill; Allan Hunter; David Clements (Everton); Bryan Hamilton; Tommy Jackson; Sammy Morgan (Aston Villa); Martin O'Neill (Nottingham Forest); Trevor Anderson (Manchester United); substitute Bobby Lutton (West Ham; minute not shown)."
+  },
+  {
+    "id": "press-1973-0622-switzerland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-22",
+    "effective": "1973-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0622-switzerland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19730622.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Friday 22 June 1973, Wankdorf, Bern (10,000), referee Achille Verbecke (France): Switzerland 1-0 Scotland (Walter Mundschin 62'); half-time 0-0. Scotland (manager Willie Ormond; Bremner captain): Peter McCloy; Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton; Derek Johnstone; Kenny Dalglish (off 80'); Davie Hay; Derek Parlane; John Connolly (Everton, off 70'); Willie Morgan; substitutes George Graham (for Dalglish 80') and Joe Jordan (for Connolly 70'). Switzerland: Erich Burgener; Walter Mundschin; Jean-Yves Valentini; Peter Ramseier (replaced by Ueli Wegmann 5'); Rene Hasler; Karl Odermatt (captain); Jakob Kuhn; Rolf Blaettler (replaced by Rene Quentin 9'); Walter Balmer; Fernand Luisier; Otto Demarmels."
+  },
+  {
+    "id": "press-1973-0630-scotland-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0630-scotland-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19730630.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: SFA centenary match, Saturday 30 June 1973, Hampden Park (78,089), referee Kenneth Burns (England): Scotland 0-1 Brazil (Derek Johnstone o.g. 33'); half-time 0-1. Scotland (manager Willie Ormond; Bremner captain): Peter McCloy; Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton; Derek Johnstone; Willie Morgan; Davie Hay; Derek Parlane; Joe Jordan; Kenny Dalglish; substitute George Graham (for Dalglish 84'). Brazil: Emerson Leao; Ze Maria; Luis; Clodoaldo; Wilson Piazza; Marco Antonio; Valdomiro; Rivelino; Jairzinho; Paulo Cesar; Dirceu; no substitutes listed (the page tags Ze Maria and Rivelino 'ENG', a data error)."
+  },
+  {
+    "id": "press-1973-0926-scotland-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-26",
+    "effective": "1973-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0926-scotland-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19730926.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 26 September 1973, Hampden Park (89,028), referee Henry Oberg (Norway): Scotland 2-1 Czechoslovakia (Jim Holton 41', Joe Jordan 75'; Zdenek Nehoda 33'); half-time 1-1. Scotland (manager Willie Ormond): Ally Hunter (Celtic); Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton (captain); George Connelly; Davie Hay; Denis Law (Manchester City); Willie Morgan; Kenny Dalglish (off 64'); Tommy Hutchison (Coventry); substitute Joe Jordan (for Dalglish 64'). Czechoslovakia: Ivo Viktor; Jan Pivarnik (took over the captaincy after 21 minutes); Vaclav Samek (booked 9'); Ludovit Zlocha; Jaroslav Bendl; Premysl Bicovsky; Antonin Panenka (booked 55'); Ladislav Kuna; Jozef Adamec; Zdenek Nehoda; Pavel Stratil; substitutes Jan Capkovic and Karol Dobias (times unclear). Denis Law became the second Scotland player to 50 caps."
+  },
+  {
+    "id": "press-1973-1017-czechoslovakia-v-scotland-1973",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-10-17",
+    "effective": "1973-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1017-czechoslovakia-v-scotland-1973",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19731017.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 17 October 1973, Tehelne Pole, Bratislava (13,668), referee Ferdinand Biwersi (West Germany): Czechoslovakia 1-0 Scotland (Zdenek Nehoda pen. 17'); half-time 1-0. Scotland (manager Willie Ormond; Davie Hay captain): David Harvey; Sandy Jardine; Danny McGrain; Tom Forsyth (Rangers); John Blackley (Hibernian); Davie Hay; Willie Morgan; Joe Jordan; Denis Law (off 58'); Kenny Dalglish; Tommy Hutchison; substitute Donald Ford (Hearts, for Law 58'). Czechoslovakia: Ivo Viktor (captain); Jan Pivarnik; Vaclav Samek; Karel Dvorak; Vladimir Hagara; Premysl Bicovsky; Jaroslav Pollak; Miroslav Gajdusek; Frantisek Vesely (replaced by Jiri Klement); Zdenek Nehoda; Jan Capkovic (replaced by Antonin Panenka); substitution minutes not given."
+  },
+  {
+    "id": "press-1973-1114-scotland-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-11-14",
+    "effective": "1973-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1114-scotland-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19731114.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Wednesday 14 November 1973, Hampden Park (58,250), referee John Keith Taylor (England): Scotland 1-1 West Germany (Jim Holton 5'; Uli Hoeness 82'); half-time 1-0. Scotland (manager Willie Ormond; Holton captain): David Harvey; Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton; George Connelly; Willie Morgan; Jimmy Smith (Newcastle); Denis Law; Kenny Dalglish; Tommy Hutchison; substitutes Joe Jordan (for Law 81') and Peter Lorimer (for Smith 87'). West Germany: Wolfgang Kleff (replaced by Sepp Maier); Berti Vogts; Horst-Dieter Hoettges; Wolfgang Weber; Franz Beckenbauer (captain); Herbert Wimmer (replaced by Heinz Flohe); Juergen Grabowski; Uli Hoeness; Siegfried Held (replaced by Bernd Cullmann); Guenter Netzer (Real Madrid); Erwin Kremers (replaced by Jupp Heynckes); West German substitution times not given."
+  },
+  {
+    "id": "press-1974-0327-west-germany-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-27",
+    "effective": "1974-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0327-west-germany-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740327.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Wednesday 27 March 1974, Waldstadion, Frankfurt (60,000), referee Paul Schiller (Austria): West Germany 2-1 Scotland (Paul Breitner pen. 33', Juergen Grabowski 35'; Kenny Dalglish 77'); half-time 2-0 (printed as 0-2 in Scotland-first order). Scotland (manager Willie Ormond; Martin Buchan captain): Thomson Allan (Dundee); Sandy Jardine; Erich Schaedler (Hibernian); Davie Hay; Martin Buchan; Pat Stanton; Willie Morgan; Kenny Dalglish; Denis Law (off 30'); Tommy Hutchison; Kenny Burns (Birmingham, off 57'); substitutes Donald Ford (for Law 30') and Bobby Robinson (Dundee, for Burns 57'). West Germany: Sepp Maier; Berti Vogts; Paul Breitner; Georg Schwarzenbeck; Franz Beckenbauer (captain); Bernd Cullmann; Juergen Grabowski; Uli Hoeness; Gerd Mueller; Herbert Wimmer; Dieter Herzog."
+  },
+  {
+    "id": "press-1974-0511-scotland-v-northern-ireland-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-11",
+    "effective": "1974-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0511-scotland-v-northern-ireland-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740511.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 11 May 1974, Hampden Park (53,778), referee I. P. Jones (Wales): Scotland 0-1 Northern Ireland (Tommy Cassidy 40'); half-time 0-1. Scotland (manager Willie Ormond; Bremner captain): David Harvey; Sandy Jardine; Willie Donachie; Billy Bremner; Jim Holton; Martin Buchan; Willie Morgan; Davie Hay; Denis Law; Kenny Dalglish; Tommy Hutchison; substitutes Jimmy Smith (for Donachie 46') and Joe Jordan (for Law 65'). Northern Ireland: Pat Jennings; Pat Rice; Sammy Nelson; Bill O'Kane; Allan Hunter; David Clements; Bryan Hamilton (replaced by Tommy Jackson); Tommy Cassidy (Newcastle); Sammy Morgan; Sammy McIlroy; Roy McGrath (Tottenham; the page prints 'Roland')."
+  },
+  {
+    "id": "press-1974-0514-scotland-v-wales-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-14",
+    "effective": "1974-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0514-scotland-v-wales-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740514.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Tuesday 14 May 1974, Hampden Park (41,969), referee Malcolm Wright (Northern Ireland): Scotland 2-0 Wales (Kenny Dalglish 25', Sandy Jardine pen. 44'); half-time 2-0. Scotland (manager Willie Ormond; Bremner captain): David Harvey; Sandy Jardine; Davie Hay; Billy Bremner; Jim Holton; Martin Buchan; Jimmy Johnstone; Kenny Dalglish; Donald Ford; Joe Jordan; Tommy Hutchison; substitutes Danny McGrain (for Buchan 80') and Jimmy Smith (time unclear). Wales: Gareth Sprake; Rod Thomas; Malcolm Page; John Mahoney; John Roberts; David Roberts (Oxford); Gil Reece; Tony Villars (Cardiff); Terry Yorath; Leslie Cartwright (Coventry); Leighton James; substitute David Smallman (time unclear)."
+  },
+  {
+    "id": "press-1974-0601-belgium-v-scotland-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-01",
+    "effective": "1974-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0601-belgium-v-scotland-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740601.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Saturday 1 June 1974, Klokke Stadion, Bruges (7,769), referee Klaus Ohmsen (West Germany): Belgium 2-1 Scotland (Roger Henrotay 22', Raoul Lambert pen. 78'; Jimmy Johnstone 39'); half-time 1-1. Scotland (manager Willie Ormond): David Harvey; Sandy Jardine; Danny McGrain; Billy Bremner; Gordon McQueen (Leeds); John Blackley; Jimmy Johnstone; Kenny Dalglish; Joe Jordan; Davie Hay; Peter Lorimer; substitutes Willie Morgan (for Johnstone 69') and Tommy Hutchison (for Dalglish 80'). Belgium: Christian Piot; Erwin Van Den Daele; Gilbert van Binst; Nicolas Dewalque; Maurice Martens; Wilfried Van Moer; Jan Verheyen; Paul Van Himst (captain); Yvo Van Herp; Raoul Lambert; Roger Henrotay; substitutes Jean Thissen and Julien Cools (minutes not shown)."
+  },
+  {
+    "id": "press-1974-0606-norway-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-06",
+    "effective": "1974-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0606-norway-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740606.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, Thursday 6 June 1974, Ullevaal, Oslo (18,432), referee Arne Axelsson (Sweden): Norway 1-2 Scotland (Tom Lund 19'; Joe Jordan 74', Kenny Dalglish 86'); half-time 0-1. Jim Holton and Joe Jordan were booked. Scotland (manager Willie Ormond; Bremner captain): Thomson Allan; Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton; Martin Buchan; Jimmy Johnstone; Peter Lorimer; Joe Jordan; Davie Hay; Tommy Hutchison; substitute Kenny Dalglish (for Johnstone 68'). Norway: Geir Karlsen (Dunfermline); Oystein Wormdahl; Jan Birkelund; Tore Kordahl; Svein Grondalen; Harald Berg; Tor Egil Johansen; Svein Kvia (captain); Helge Skuseth; Tom Lund; Harry Hestad; substitute Stein Thunberg."
+  },
+  {
+    "id": "press-1974-0614-scotland-v-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-14",
+    "effective": "1974-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0614-scotland-v-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740614.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup finals first round, Friday 14 June 1974, Westfalenstadion, Dortmund (25,800), referee Gerhard Schulenburg (West Germany): Scotland 2-0 Zaire (Peter Lorimer 27', Joe Jordan 33'); half-time 2-0; Jim Holton booked. Scotland (manager Willie Ormond): David Harvey (Leeds); Sandy Jardine; Danny McGrain; Billy Bremner; Jim Holton; John Blackley; Kenny Dalglish (off 75'); Davie Hay; Peter Lorimer; Joe Jordan; Denis Law (Manchester City); substitute Tommy Hutchison (for Dalglish 75'). Zaire: Muamba Kazadi; Ilunga Mwepu; Mwanza Mukombo; Tshimen Buhanga; Boba Lobilo; Massamba Kilasu; Mabwene Mana; Mantantu Kiduma (replaced by Mafu Kibonge); Mulamba N'Daye; Etepe Kakoko; Maku Mayanga (replaced by Uba Kembo Kembo); Zaire substitution minutes not given."
+  },
+  {
+    "id": "press-1974-0618-scotland-v-brazil-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-18",
+    "effective": "1974-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0618-scotland-v-brazil-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740618.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup finals first round, Tuesday 18 June 1974, Waldstadion, Frankfurt (62,000), referee Arie van Gemert (Netherlands): Scotland 0-0 Brazil; half-time 0-0; no cards. Bremner became the third Scotland player to 50 caps. Scotland (manager Willie Ormond; Bremner captain): David Harvey; Sandy Jardine; Danny McGrain; Jim Holton; Martin Buchan; Billy Bremner; Davie Hay; Kenny Dalglish; Willie Morgan; Joe Jordan; Peter Lorimer; no substitutes. Brazil: Emerson Leao; Nelinho; Luis; Marinho Peres; Wilson Piazza; Marinho Chagas; Jairzinho; Paulo Cesar; Leivinha; Rivelino (replaced by Carpegiani); Mirandinha; substitution minute not recorded."
+  },
+  {
+    "id": "press-1974-0622-scotland-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-22",
+    "effective": "1974-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany",
+        "serbia",
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0622-scotland-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19740622.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup finals first round, Saturday 22 June 1974, Waldstadion, Frankfurt (56,000), referee Alfonso Gonzalez Archundia (Mexico): Scotland 1-1 Yugoslavia (Stanislav Karasi 81'; Joe Jordan 89'); half-time 0-0. Davie Hay and Joe Jordan were booked. The group table is not printed on the page read, so no group result is claimed. Scotland: David Harvey; Sandy Jardine; Danny McGrain; Jim Holton; Martin Buchan; Billy Bremner; Kenny Dalglish (off 65'); Davie Hay; Willie Morgan; Joe Jordan; Peter Lorimer; substitute Tommy Hutchison (for Dalglish 65'). Yugoslavia: Enver Maric; Ivan Buljan; Enver Hadziabdic; Branko Oblak; Josip Katalinski; Vladislav Bogicevic; Ilija Petkovic; Jovan Acimovic; Dusan Bajevic (replaced by Stanislav Karasi); Ivica Surjak; Dragan Dzajic."
+  },
+  {
+    "id": "press-1970-1111-wales-v-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-11-11",
+    "effective": "1970-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1111-wales-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=292",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 11 November 1970, Ninian Park, Cardiff (19,882): Wales 0-0 Romania; half-time 0-0. The Welsh Soccer Archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-0421-wales-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-04-21",
+    "effective": "1971-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0421-wales-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=293",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 21 April 1971, Vetch Field, Swansea (12,767): Wales 1-3 Czechoslovakia (Ron Davies for Wales per the Wikipedia results page); half-time 0-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-0522-northern-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-22",
+    "effective": "1971-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0522-northern-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=296",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 22 May 1971, Windsor Park, Belfast (20,000): Northern Ireland 1-0 Wales; half-time 1-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-0526-finland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-26",
+    "effective": "1971-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0526-finland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=297",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 26 May 1971, Olympic Stadium, Helsinki (5,410): Finland 0-1 Wales (John Toshack per the Wikipedia results page); half-time 0-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-1013-wales-v-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-13",
+    "effective": "1971-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1013-wales-v-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=298",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 13 October 1971, Ninian Park, Cardiff (10,430): Wales 3-0 Finland (Alan Durban, John Toshack, Gil Reece per the Wikipedia results page; the venue is Vetch Field, Swansea on the Wikipedia list: venue conflict flagged); half-time 1-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-1027-czechoslovakia-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-27",
+    "effective": "1971-10-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1027-czechoslovakia-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=299",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 27 October 1971, Prague (20,051): Czechoslovakia 1-0 Wales; half-time 0-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1971-1124-romania-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-24",
+    "effective": "1971-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1124-romania-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=300",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, Wednesday 24 November 1971, Stadionul National (23 August), Bucharest (35,251): Romania 2-0 Wales; half-time 1-0 to Romania. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1972-0527-wales-v-northern-ireland-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-27",
+    "effective": "1972-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0527-wales-v-northern-ireland-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=303",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 27 May 1972, Racecourse Ground, Wrexham (15,647): Wales 0-0 Northern Ireland; half-time 0-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1973-0328-wales-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-03-28",
+    "effective": "1973-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0328-wales-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=306",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 28 March 1973, Ninian Park, Cardiff (12,753): Wales 2-0 Poland (Leighton James, Trevor Hockey per the Wikipedia results page); half-time 0-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1973-0519-northern-ireland-v-wales-1973",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-19",
+    "effective": "1973-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0519-northern-ireland-v-wales-1973",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=309",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 19 May 1973, Goodison Park, Liverpool (neutral venue, 4,946): Northern Ireland 1-0 Wales; half-time 1-0. The archive page prints no referee, scorers, line-ups or substitutes. (The venue is in England; the match is not against England.)"
+  },
+  {
+    "id": "press-1973-0926-poland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-09-26",
+    "effective": "1973-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0926-poland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=310",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, Wednesday 26 September 1973, Slaski Stadium, Chorzow (70,181): Poland 3-0 Wales; half-time 2-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1974-0518-wales-v-northern-ireland-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-18",
+    "effective": "1974-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0518-wales-v-northern-ireland-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=313",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-192: British Home Championship, Saturday 18 May 1974, Racecourse Ground, Wrexham (9,311): Wales 1-0 Northern Ireland (David Smallman per the Wikipedia results page); half-time 1-0. The archive page prints no referee, scorers, line-ups or substitutes."
+  },
+  {
+    "id": "press-1970-0923-poland-v-ireland-1970",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-09-23",
+    "effective": "1970-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0923-poland-v-ireland-1970",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 23 September 1970 (the page lists the venue as Dalymount Park, Dublin, with Poland as the away side: a printing flag): Republic of Ireland 0-2 Poland (Stachurski 26', Szoltysik 36'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1970-1014-ireland-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-10-14",
+    "effective": "1970-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1014-ireland-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 14 October 1970, Dalymount Park, Dublin: Republic of Ireland 1-1 Sweden (Carroll pen. 43'; Brzokoupil 61'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1970-1028-sweden-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-10-28",
+    "effective": "1970-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1028-sweden-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 28 October 1970, Rasunda, Solna: Sweden 1-0 Republic of Ireland (Turesson 74'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1970-1208-italy-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-08",
+    "effective": "1970-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1208-italy-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 8 December 1970, Stadio Artemio Franchi, Florence: Italy 3-0 Republic of Ireland (De Sisti pen. 22', Boninsegna 42', Prati 84'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1971-0510-ireland-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-10",
+    "effective": "1971-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0510-ireland-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 10 May 1971, Lansdowne Road, Dublin: Republic of Ireland 1-2 Italy (Conway 23'; Boninsegna 15', Prati 59'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1971-0530-ireland-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-30",
+    "effective": "1971-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0530-ireland-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 30 May 1971, Dalymount Park, Dublin: Republic of Ireland 1-4 Austria (Rogers pen. 50'; Schmidradner pen. 4', Kodat 11', Dunne o.g. 30', Starek 72'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1971-1010-austria-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-10-10",
+    "effective": "1971-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1010-austria-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Euro 1972 qualifying, 10 October 1971, Linzer Stadion, Linz: Austria 6-0 Republic of Ireland (Jara 12', 85', Pirkner pen. 40', Parits 45', 52', 90'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-0611-ireland-v-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-11",
+    "effective": "1972-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "iran",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0611-ireland-v-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, 11 June 1972, Santa Cruz Stadium, Recife: Republic of Ireland 2-1 Iran (Leech 63', Givens 67'; Ghelichkhani 13'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-0618-ireland-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-18",
+    "effective": "1972-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "ecuador",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0618-ireland-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, 18 June 1972, New Lake Stadium, Natal: Republic of Ireland 3-2 Ecuador (Rogers 12', Martin 61', O'Connor 86'; Coronel 37', Lasso 78'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-0621-ireland-v-chile-1972",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-21",
+    "effective": "1972-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "chile",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0621-ireland-v-chile-1972",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, 21 June 1972, Isle of Retiro Stadium, Recife: Republic of Ireland 1-2 Chile (Rogers 79'; Caszely 60', Fouilloux 68'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-0625-ireland-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-25",
+    "effective": "1972-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "portugal",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0625-ireland-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Brazil Independence Cup, 25 June 1972, Isle of Retiro Stadium, Recife: Republic of Ireland 1-2 Portugal (Leech 38'; Peres 25', Nene 37'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-1018-ireland-v-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-10-18",
+    "effective": "1972-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1018-ireland-v-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, 18 October 1972, Lansdowne Road, Dublin: Republic of Ireland 1-2 Soviet Union (Conroy 83'; Fedotov 55', Kolotov 65'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-1115-ireland-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-11-15",
+    "effective": "1972-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1115-ireland-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, 15 November 1972, Dalymount Park, Dublin: Republic of Ireland 2-1 France (Conroy 27', Treacy 76'; Larque 66'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1973-0513-soviet-union-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-13",
+    "effective": "1973-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0513-soviet-union-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, 13 May 1973, Lenin Stadium, Moscow: Soviet Union 1-0 Republic of Ireland (Onishchenko 58'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1973-0516-poland-v-ireland-1973",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-16",
+    "effective": "1973-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0516-poland-v-ireland-1973",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 16 May 1973, Olympic Stadium, Wroclaw: Poland 2-0 Republic of Ireland (Lubanski 44', 83'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1973-0519-france-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-19",
+    "effective": "1973-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0519-france-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: World Cup qualifying, 19 May 1973, Parc des Princes, Paris: France 1-1 Republic of Ireland (Martin 83'; Chiesa 78'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1973-0606-norway-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-06",
+    "effective": "1973-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0606-norway-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 6 June 1973, Ullevaal, Oslo: Norway 1-1 Republic of Ireland (Dennehy 69'; Paulsen 69'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1973-1021-ireland-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-10-21",
+    "effective": "1973-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1021-ireland-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 21 October 1973, Dalymount Park, Dublin: Republic of Ireland 1-0 Poland (Dennehy 32'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1974-0505-brazil-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-05",
+    "effective": "1974-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0505-brazil-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 5 May 1974, Maracana, Rio de Janeiro: Brazil 2-1 Republic of Ireland (Mancini 70'; Leivinha 50', Rivelino 56'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1974-0508-uruguay-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-08",
+    "effective": "1974-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0508-uruguay-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 8 May 1974, Estadio Centenario, Montevideo: Uruguay 2-0 Republic of Ireland (Morena 16', 26'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1974-0512-chile-v-ireland-1974",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-12",
+    "effective": "1974-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0512-chile-v-ireland-1974",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Friendly, 12 May 1974, Estadio Nacional, Santiago: Chile 1-2 Republic of Ireland (Valdes 57'; Hand 43', Conway 76'). Source: the Wikipedia results page (scores and scorers; no line-ups, referees or attendances printed there)."
+  },
+  {
+    "id": "press-1972-0104-west-german-olympic-xi-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-01-04",
+    "effective": "1972-01-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0104-west-german-olympic-xi-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)"
+    ],
+    "notes": "R-192: Unofficial friendly, 4 January 1972 (venue not stated): Republic of Ireland 3-0 West German Olympic XI (Martin, Herrick, Fairclough; no minutes given). Source: the Wikipedia results page."
   }
 ]

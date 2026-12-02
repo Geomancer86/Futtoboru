@@ -33,3 +33,9 @@ All 16 tables: W+D+L = games, 2W+D = points, goals for = goals against, wins = l
 1. European ties 1970-74 for Aberdeen, Hibernian, Dundee, Dundee United, Kilmarnock, Dunfermline, Ards, Glentoran, Coleraine from the season pages beyond offset 100,000.
 2. Northern Ireland and Wales internationals 1970-74 with XIs from a source that prints them (nifootball blog; Wales programmes).
 3. Scotland squads 1971-74 from club history pages (Celtic, Rangers, Hibernian, Dundee United).
+
+## Fold (R-192, 2026-12-02)
+- `incoming/R-192/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 134 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 95 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
