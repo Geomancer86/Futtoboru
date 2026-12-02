@@ -1,0 +1,288 @@
+[
+ {
+  "id": "georgy-glazkov-1911",
+  "firstName": "Georgy",
+  "lastName": "Glazkov",
+  "born": "1911-12-01",
+  "country": "russia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgy_Glazkov",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Spartak Moscow; top scorer of the autumn 1936 Soviet championship (7 goals). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "sergei-solovyov-1915",
+  "firstName": "Sergei",
+  "lastName": "Solovyov",
+  "born": "1915-03-09",
+  "country": "russia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sergey_Solovyov_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Dynamo Moscow; top scorer of the 1940 (21, shared) and 1948 (25) Soviet seasons. Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "grigory-fedotov-1916",
+  "firstName": "Grigory",
+  "lastName": "Fedotov",
+  "born": "1916-04-24",
+  "country": "russia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grigory_Fedotov",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; CDKA Moscow; top scorer of 1939 (21) and 1940 (21, shared). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "mikhail-semichastny-1910",
+  "firstName": "Mikhail",
+  "lastName": "Semichastny",
+  "born": "1910-12-05",
+  "country": "russia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikhail_Semichastny",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Dynamo Moscow; top scorer of the spring 1936 Soviet championship (6 goals). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "nikita-simonyan-1926",
+  "firstName": "Nikita",
+  "lastName": "Simonyan",
+  "born": "1926-10-12",
+  "country": "russia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nikita_Simonyan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Spartak Moscow; top scorer of 1949 (26) and 1950 (34). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "boris-paichadze-1915",
+  "firstName": "Boris",
+  "lastName": "Paichadze",
+  "born": "1915-02-04",
+  "country": "georgia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boris_Paichadze",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Dinamo Tbilisi; joint top scorer of 1937 (8). Staged under the club country. Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "marko-valok-1927",
+  "firstName": "Marko",
+  "lastName": "Valok",
+  "born": "1927-03-05",
+  "country": "serbia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marko_Valok",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Partizan; top scorer of the 1950 Yugoslav season (17). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "leo-lemesic-1908",
+  "firstName": "Leo",
+  "lastName": "Lemešić",
+  "born": "1908-06-08",
+  "country": "croatia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leo_Leme%C5%A1i%C4%87",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Hajduk Split; top scorer of the 1935 Yugoslav season (18). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "vladimir-kragic-1910",
+  "firstName": "Vladimir",
+  "lastName": "Kragić",
+  "born": "1910-06-08",
+  "country": "croatia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vladimir_Kragi%C4%87",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Hajduk Split; top scorer of the 1933 Yugoslav season (21). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "ljubo-bencic-1905",
+  "firstName": "Ljubo",
+  "lastName": "Benčić",
+  "born": "1905-01-02",
+  "country": "croatia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ljubo_Ben%C4%8Di%C4%87",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Hajduk Split; top scorer of the 1928 Yugoslav season (8). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "august-lesnik-1914",
+  "firstName": "August",
+  "lastName": "Lešnik",
+  "born": "1914-07-16",
+  "country": "croatia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/August_Le%C5%A1nik",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Građanski Zagreb; top scorer of 1937-38 (17) and 1938-39 (22). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "kuzman-sotirovic-1908",
+  "firstName": "Kuzman",
+  "lastName": "Sotirović",
+  "born": "1908-10-16",
+  "country": "serbia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuzman_Sotirovi%C4%87",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; BSK; top scorer of the 1927 Yugoslav league (6). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "dragan-jovanovic-1903",
+  "firstName": "Dragan",
+  "lastName": "Jovanović",
+  "born": "1903-09-29",
+  "country": "serbia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dragan_Jovanovi%C4%87_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; SK Jugoslavija; top scorer of the Yugoslav championship 1923, 1924 and 1925. Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "henryk-reyman-1897",
+  "firstName": "Henryk",
+  "lastName": "Reyman",
+  "born": "1897-07-28",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Henryk_Reyman",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Wisła Kraków; top scorer of the first Ekstraklasa season, 1927 (37). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "ludwik-gintel-1899",
+  "firstName": "Ludwik",
+  "lastName": "Gintel",
+  "born": "1899-09-26",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ludwik_Gintel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Cracovia; top scorer of 1928 (28). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "karol-kossok-1907",
+  "firstName": "Karol",
+  "lastName": "Kossok",
+  "born": "1907-01-28",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karol_Kossok",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Top scorer of the 1930 Ekstraklasa (24). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "mieczysaw-gracz-1919",
+  "firstName": "Mieczysław",
+  "lastName": "Gracz",
+  "born": "1919-08-03",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mieczys%C5%82aw_Gracz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Wisła Kraków; top scorer of the 1947 championship final group (4). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "teodor-anioa-1925",
+  "firstName": "Teodor",
+  "lastName": "Anioła",
+  "born": "1925-11-04",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Teodor_Anio%C5%82a",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Lech Poznań; top scorer of 1949 and 1950 (20 each). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "adalbert-marksteiner-1919",
+  "firstName": "Adalbert",
+  "lastName": "Marksteiner",
+  "born": "1919-01-07",
+  "country": "romania",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adalbert_Marksteiner",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Ripensia Timișoara; top scorer of 1938-39 (21). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "ladislau-bonyhadi-1923",
+  "firstName": "Ladislau",
+  "lastName": "Bonyhádi",
+  "born": "1923-03-25",
+  "country": "romania",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ladislau_Bonyh%C3%A1di",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; ITA Arad; top scorer of 1946-47 (26) and 1947-48 (49). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "jaroslav-cejp-1924",
+  "firstName": "Jaroslav",
+  "lastName": "Cejp",
+  "born": "1924-04-07",
+  "country": "czech-republic",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaroslav_Cejp",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Joint top scorer of the 1947-48 Czechoslovak league (21). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ },
+ {
+  "id": "frantisek-kloz-1905",
+  "firstName": "František",
+  "lastName": "Kloz",
+  "born": "1905-05-19",
+  "country": "czech-republic",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Kloz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-153: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; Top scorer of the 1936-37 Czechoslovak league (28). Nationality not read: country is the club country (Yugoslavia staged as serbia/croatia by club, USSR as russia, Czechoslovakia as czech-republic; proposal 8)."
+ }
+]

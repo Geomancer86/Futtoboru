@@ -1,0 +1,67 @@
+[
+ {
+  "id": "stadion-koturaska",
+  "name": "Stadion Koturaška",
+  "opened": 1924,
+  "description": "Home of Građanski Zagreb from 1924 to 1945, opened by Stjepan Radić.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/H%C5%A0K_Gra%C4%91anski_Zagreb"
+  ],
+  "notes": "R-153: used 1924-1945; the page gives no capacity. Dinamo Zagreb played there first after 1945."
+ },
+ {
+  "id": "stadion-concordije",
+  "name": "Stadion Concordije",
+  "opened": 1921,
+  "capacity": 12000,
+  "description": "Home of Concordia Zagreb (Kranjčevićeva street, Tratinska cesta), opened in 1921.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HSK_Concordia_Zagreb"
+  ],
+  "notes": "R-153: opened 1921, capacity 12,000 as printed; the ground is now used by NK Zagreb."
+ },
+ {
+  "id": "stadion-sk-jugoslavija",
+  "name": "Stadion SK Jugoslavija",
+  "opened": 1927,
+  "capacity": 30000,
+  "description": "Belgrade stadium of SK Jugoslavija, opened on 24 April 1927.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Jugoslavija"
+  ],
+  "notes": "R-153: used 1927-1945; afterwards renamed Red Star Stadium."
+ },
+ {
+  "id": "banatul-stadium-timisoara",
+  "name": "Banatul Stadium (Timișoara)",
+  "opened": 1913,
+  "capacity": 7000,
+  "description": "Timișoara ground of Chinezul, opened on 13 October 1913.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chinezul_Timi%C8%99oara"
+  ],
+  "notes": "R-153: opened 13 October 1913, capacity 7,000 as printed on the club page."
+ },
+ {
+  "id": "tehelne-pole-1940",
+  "name": "Tehelné pole (1940)",
+  "opened": 1940,
+  "capacity": 25000,
+  "description": "Bratislava stadium of ŠK Bratislava, opened in September 1940.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%A0K_Slovan_Bratislava"
+  ],
+  "notes": "R-153: construction 1939-1944, opened September 1940 with 25,000 places; the present Tehelné pole (22,500) opened in 2019 and is a different ground."
+ },
+ {
+  "id": "dinamo-stadium-tbilisi",
+  "name": "Dinamo Stadium (Tbilisi)",
+  "opened": 1935,
+  "capacity": 23000,
+  "description": "Tbilisi stadium of Dinamo, completed on 12 October 1935.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Dinamo_Tbilisi"
+  ],
+  "notes": "R-153: completed 12 October 1935 for 23,000; rebuilt 1960-62 and reopened 27 July 1962; today the Boris Paichadze national stadium (54,202)."
+ }
+]
