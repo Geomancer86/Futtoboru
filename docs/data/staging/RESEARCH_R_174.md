@@ -31,3 +31,12 @@ Dead (404): "1959 Turkish National Division" and "1959-60 Turkish Football Champ
 1. Squads articles: CCCF 1960/1961, 1962 Asian Games; XIs from match reports where a page prints them (RSSSF tournament pages).
 2. Egypt Cup, Ghana FA Cup and Mexican Segunda 1958-62; clubs Tampico, Irapuato, Ismaily, Kwangaku, Hapoel Haifa, Maccabi Haifa.
 3. 1962-64: Turkey 1962-63, Mexican title Oro 1962-63, AFCON 1963, first CONCACAF Championship 1963, Japan 1964 Olympics.
+
+## Fold (R-174, 2026-12-02)
+- `incoming/R-174/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 98 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
