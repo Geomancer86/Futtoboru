@@ -115,9 +115,7 @@ class MatchResultTickerLayoutTest extends BaseTest {
 
     @BeforeEach
     void world() {
-        machinePreferences = application.preferences;
-        application.preferences = null;
-        GameOptions.reset(); // create() loaded the machine's options: the defaults here
+        GameOptions.reset(); // the defaults (tests keep the preferences in memory, FIX-PREFS)
         application.setSeed(1888L);
         world = new EngineTestWorld(application, 2);
         world.game.setSeed(1888L);
@@ -143,13 +141,9 @@ class MatchResultTickerLayoutTest extends BaseTest {
         away.getPlayedMatches().add(match);
     }
 
-    /** MD-01i: the machine's saved preferences, kept out of the test (a press of a toggle would save to them) */
-    private com.rndmodgames.PreferencesManager machinePreferences;
-
     @AfterEach
     void options() {
         GameOptions.reset();
-        application.preferences = machinePreferences;
     }
 
     private static void name(Club club, String... surnames) {

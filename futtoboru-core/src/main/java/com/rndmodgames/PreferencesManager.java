@@ -1,5 +1,6 @@
 package com.rndmodgames;
 
+import java.io.File;
 import java.util.Locale;
 
 import com.badlogic.gdx.Gdx;
@@ -25,6 +26,18 @@ public class PreferencesManager {
 	
 	// This is the Preferences File Name on User Filesystem 
 	public static final String PREFERENCES_NAME = "Futtuboru Preferences";
+	/** The folder of the preferences file, under the user's home (libGDX external files) */
+	public static final String PREFERENCES_DIR = ".prefs/";
+
+	/**
+	 * FIX-PREFS: "true" keeps every preference of this JVM in memory ({@link MemoryPreferences}), starting from the
+	 * game's defaults; set by the test run (surefire and a JUnit extension), so tests never read or write the
+	 * machine's saved settings.
+	 */
+	public static final String MEMORY_PROPERTY = "futtoboru.prefs.memory";
+
+	/** FIX-PREFS: the in-memory preferences of the latest {@link #PreferencesManager()} in memory mode */
+	private static MemoryPreferences memory;
 	
 	// GRAPHIC SETTINGS
 	public static final String SETTINGS_FULLSCREEN_PREF = "settings.fullscreen";
@@ -74,7 +87,13 @@ public class PreferencesManager {
 
 	public PreferencesManager() {
 		
-		prefs = Gdx.app.getPreferences(PREFERENCES_NAME);
+		if (inMemory()) {
+			// FIX-PREFS: a new game application starts from the defaults, whatever an earlier test saved
+			synchronized (PreferencesManager.class) {
+				memory = new MemoryPreferences();
+			}
+		}
+		prefs = open();
 		
 		// create default preferences file to avoid null pointers
 		if (prefs == null) {
@@ -88,6 +107,32 @@ public class PreferencesManager {
 		Log.info(Log.SYSTEM_CONFIG, "[PreferencesManager] Preferences file is: " + PREFERENCES_NAME);
 	}
 	
+	/** FIX-PREFS: true when preferences live in memory only (the test run) */
+	public static boolean inMemory() {
+
+		return Boolean.getBoolean(MEMORY_PROPERTY);
+	}
+
+	/**
+	 * FIX-PREFS: the game's preferences, the one way to open them: the user's file, or in memory in the test run
+	 */
+	public static synchronized Preferences open() {
+
+		if (inMemory()) {
+			if (memory == null) {
+				memory = new MemoryPreferences();
+			}
+			return memory;
+		}
+		return Gdx.app.getPreferences(PREFERENCES_NAME);
+	}
+
+	/** FIX-PREFS: the user's preferences file (where the desktop and headless backends keep it) */
+	public static File preferencesFile() {
+
+		return new File(System.getProperty("user.home"), PREFERENCES_DIR + PREFERENCES_NAME);
+	}
+
 	/**
 	 * Returns the RESOLUTION preference, at least 1280x720 (D18): a missing, malformed or smaller saved value (an old
 	 * "640x480") is replaced by the default and saved.
@@ -416,4 +461,4 @@ public class PreferencesManager {
 		// NOTE: only will get persisted if you explicitly call the flush() method
 		prefs.flush();
 	}
-}
+}
