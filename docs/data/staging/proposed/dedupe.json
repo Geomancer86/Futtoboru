@@ -8137,5 +8137,14 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1988-06-29 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "edinho-1983",
+    "drop": "edinho-internacional-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2569552"
+    ],
+    "notes": "R-269: very probably the same Internacional Edinho (Edimo Ferreira Campos, b. 1983); not confirmed by a page — probable only."
   }
 ]
