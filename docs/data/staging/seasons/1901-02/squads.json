@@ -371,7 +371,8 @@
       "fred-threlfall-1865",
       "lionel-watson-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Manchester_City_F.C._season for ardwick in 1901-02 (Manchester City; manager Sam Ormerod.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Manchester_City_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Manchester_City_F.C._season for ardwick in 1901-02 (Manchester City; manager Sam Ormerod.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Manchester_City_F.C._season",
+    "ground": "hyde-road"
   },
   {
     "club": "liverpool",
@@ -401,7 +402,8 @@
       "billy-white-1865",
       "charlie-wilson-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season for liverpool in 1901-02 (manager Tom Watson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season for liverpool in 1901-02 (manager Tom Watson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Liverpool_F.C._season",
+    "ground": "anfield"
   },
   {
     "club": "stoke",
@@ -520,7 +522,8 @@
       "jimmy-cowan-1868",
       "jimmy-murray-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season for aston-villa in 1901-02 (manager George Ramsay; Joe Bache and Jimmy Crabtree shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season for aston-villa in 1901-02 (manager George Ramsay; Joe Bache and Jimmy Crabtree shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+    "ground": "villa-park"
   },
   {
     "club": "small-heath",
@@ -551,7 +554,8 @@
       "james-tebbs-1865",
       "sid-wharton-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season for small-heath in 1901-02 (secretary-manager Alf Jones; the page is the Birmingham F.C. season page (the club was Small Heath until 1905). Nationality not shown on the page.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season for small-heath in 1901-02 (secretary-manager Alf Jones; the page is the Birmingham F.C. season page (the club was Small Heath until 1905). Nationality not shown on the page.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+    "ground": "muntz-street"
   },
   {
     "club": "sheffield-united",
@@ -569,6 +573,7 @@
       "bert-lipsham-1865",
       "billy-barnes-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902_FA_Cup_final for sheffield-united in 1901-02 (the 1902 FA Cup final (19 and 26 April 1902), both matches: first match XI plus Billy Barnes, who replaced the injured Walter Bennett in the replay; secretary John Nicholson, captain Ernest Needham.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902_FA_Cup_final"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902_FA_Cup_final for sheffield-united in 1901-02 (the 1902 FA Cup final (19 and 26 April 1902), both matches: first match XI plus Billy Barnes, who replaced the injured Walter Bennett in the replay; secretary John Nicholson, captain Ernest Needham.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902_FA_Cup_final",
+    "ground": "bramall-lane"
   }
 ]

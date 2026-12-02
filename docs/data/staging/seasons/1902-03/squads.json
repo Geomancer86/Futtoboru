@@ -306,7 +306,8 @@
       "bert-lipsham-1865",
       "harry-johnson-1876"
     ],
-    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190304271.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
+    "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190304271.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+    "ground": "bramall-lane"
   },
   {
     "club": "st-bernards",
@@ -398,7 +399,8 @@
       "percy-slater-1865",
       "fred-threlfall-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Manchester_City_F.C._season for ardwick in 1902-03 (Manchester City; manager Tom Maley. Skipped: McMahon and R. Dearden (no first name or initial only).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Manchester_City_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Manchester_City_F.C._season for ardwick in 1902-03 (Manchester City; manager Tom Maley. Skipped: McMahon and R. Dearden (no first name or initial only).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Manchester_City_F.C._season",
+    "ground": "hyde-road"
   },
   {
     "club": "liverpool",
@@ -423,7 +425,8 @@
       "sam-raybould-1865",
       "charlie-wilson-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season for liverpool in 1902-03 (manager Tom Watson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season for liverpool in 1902-03 (manager Tom Watson.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Liverpool_F.C._season",
+    "ground": "anfield"
   },
   {
     "club": "stoke",
@@ -513,7 +516,8 @@
       "oscar-evans-1865",
       "arthur-lockett-1865-2"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season for aston-villa in 1902-03 (manager George Ramsay; Howard Spencer and Albert Evans shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season for aston-villa in 1902-03 (manager George Ramsay; Howard Spencer and Albert Evans shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
+    "ground": "villa-park"
   },
   {
     "club": "small-heath",
@@ -541,7 +545,8 @@
       "freddie-wilcox-1865",
       "jimmy-windridge-1865"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season for small-heath in 1902-03 (secretary-manager Alf Jones; the page is the Birmingham F.C. season page (the club was Small Heath until 1905). Nationality not shown on the page.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season for small-heath in 1902-03 (secretary-manager Alf Jones; the page is the Birmingham F.C. season page (the club was Small Heath until 1905). Nationality not shown on the page.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season",
+    "ground": "muntz-street"
   },
   {
     "club": "bury",
@@ -575,6 +580,7 @@
       "george-richards-1865-2",
       "george-davis-1865-2"
     ],
-    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1903_FA_Cup_final for derby-county in 1902-03 (the 1903 FA Cup final (18 April 1903); captain Archie Goodall, manager Harry Newbould (Fryer was injured and Methven and Morris took turns in goal).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+    "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1903_FA_Cup_final for derby-county in 1902-03 (the 1903 FA Cup final (18 April 1903); captain Archie Goodall, manager Harry Newbould (Fryer was injured and Methven and Morris took turns in goal).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+    "ground": "baseball-ground-derby"
   }
 ]

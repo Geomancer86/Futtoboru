@@ -36,3 +36,29 @@ Set `ground` in `seasons/<s>/squads.json`:
 1. R-80b: club heritage sites and Wayback/Google Books extracts for rents, capacities and record crowds 1895-1914 (Villa, Sunderland, Wednesday, Arsenal, Spurs).
 2. Squad ground pass: apply the list above and add `ground` when 1897-1914 squads are researched; Spanish text for chelsea and leeds-city.
 3. Grounds 4: Cathkin/Celtic 1895-1914 developments, Hampden/Ibrox disasters (Ibrox 1902), Second Division grounds (Craven Cottage, Valley Parade, Filbert Street, Fratton Park, The Dell) for capacities and records.
+
+## Fold (R-80, 2026-12-01)
+- `incoming/R-80/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)

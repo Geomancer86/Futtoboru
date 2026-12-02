@@ -34,9 +34,10 @@
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
       "https://en.wikipedia.org/wiki/Newton_Heath_L%26YR_F.C.",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/Old_Trafford"
     ],
-    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here). R-75: renamed Manchester United on 24 April 1902 (see event press-1902-newton-heath-become-manchester-united); the staged club id stays newton-heath. Second Division 1901-02 15th (28 points), 1902-03 as Manchester United 5th (38 points)."
+    "notes": "Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath; later Manchester United. No nickname given in the sources read, so none is staged. | 1890-91 lane: Formed 5 March 1878 by the Carriage and Wagon department of the Lancashire and Yorkshire Railway depot at Newton Heath, Manchester. Football Alliance member 1889-92. Later Manchester United (not modelled here). R-75: renamed Manchester United on 24 April 1902 (see event press-1902-newton-heath-become-manchester-united); the staged club id stays newton-heath. Second Division 1901-02 15th (28 points), 1902-03 as Manchester United 5th (38 points). | R-80: North Road to 1893, Bank Street, Clayton 1893-1910 (bank-street-clayton), then Old Trafford (old-trafford) from the first match on 19 February 1910 (v Liverpool, 3-4); the Old Trafford stadium was financed by chairman John Henry Davies and designed by Archibald Leitch."
   },
   {
     "id": "sunderland",
@@ -57,9 +58,10 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Roker_Park"
     ],
-    "notes": "Founded October 1879 by schoolmaster James Allan; Wikipedia says evidence suggests the club was formally created on 25 September 1880. Elected to the Football League for 1890-91 in place of Stoke. Distinct from Sunderland Albion (core id sunderland-albion). The name change from the Teachers club is not dated by the source (dates here are the founding years only)."
+    "notes": "Founded October 1879 by schoolmaster James Allan; Wikipedia says evidence suggests the club was formally created on 25 September 1880. Elected to the Football League for 1890-91 in place of Stoke. Distinct from Sunderland Albion (core id sunderland-albion). The name change from the Teachers club is not dated by the source (dates here are the founding years only). | R-80: Newcastle Road (newcastle-road) to 1898, then Roker Park (roker-park), opened 10 September 1898 (first match a friendly v Liverpool, 1-0). Squads dated 1898-99 or later belong at roker-park."
   },
   {
     "id": "ardwick",
@@ -80,9 +82,10 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ardwick_A.F.C.",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
     ],
-    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words)."
+    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words). | R-80: Hyde Road (hyde-road) throughout 1892-1914: Chesters Brewery stands, 40,000 capacity by 1904, 1913 cup-tie record 41,709 (see the ground's notes). Squads of 1901-02 to 1902-03 with no ground belong at hyde-road."
   },
   {
     "id": "burton-swifts",
@@ -1142,9 +1145,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Sheffield_United_F.C.",
       "https://rsssf.org/tablese/engmidlandhist.html",
-      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League"
+      "https://en.wikipedia.org/wiki/1891–92_Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
     ],
-    "notes": "Founded 22 March 1889 at the Adelphi Hotel, Sheffield by Charles Clegg, as the football offshoot of Sheffield United Cricket Club; home Bramall Lane (core ground bramall-lane). Midland League 1890-91 (5th); Northern League 1891-92 (3rd, new club); Football League Second Division founder in 1892. Nickname The Cutlers 1889-1912, now The Blades. Football Alliance 1891 not confirmed by the pages read."
+    "notes": "Founded 22 March 1889 at the Adelphi Hotel, Sheffield by Charles Clegg, as the football offshoot of Sheffield United Cricket Club; home Bramall Lane (core ground bramall-lane). Midland League 1890-91 (5th); Northern League 1891-92 (3rd, new club); Football League Second Division founder in 1892. Nickname The Cutlers 1889-1912, now The Blades. Football Alliance 1891 not confirmed by the pages read. | R-80: Home Bramall Lane (bramall-lane) throughout 1895-1914 (John Street stand 1896, Shoreham Street stand 1897, cycle track removed 1901, Bramall Lane End roofed 1911); the ground hosted England 1-2 Scotland on 4 April 1903 and the 1912 FA Cup final replay (Barnsley 1-0 West Bromwich Albion)."
   },
   {
     "id": "clapton",
@@ -1316,9 +1320,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
-      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League",
+      "https://en.wikipedia.org/wiki/Ayresome_Park"
     ],
-    "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903."
+    "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903. | R-80: moved to Ayresome Park (ayresome-park) for 1903-04, built beside the old Ironopolis Paradise Ground; before that the Linthorpe Road cricket ground. Squads of 1903-04 or later belong at ayresome-park."
   },
   {
     "id": "middlesbrough-ironopolis",
@@ -2315,9 +2320,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/History_of_Liverpool_F.C._(1892%E2%80%931959)",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/Anfield"
     ],
-    "notes": "Formed by John Houlding after Everton left Anfield (the Wikipedia history page says 15 March 1892; the club article is quoted as 3 June 1892 in the staged event press-1892-liverpool-fc-formed, an open conflict). The League ruled the name Everton belonged to the departed club, so the new club took the name Liverpool. First season 1892-93 in the Lancashire League (champions, 36 points level with Blackpool, better goal average) and the FA Cup (out in the third qualifying round); managers William Barclay and John McKenna, an all-Scottish team (the team of Macs). Refused a League place in 1892, admitted to the Second Division for 1893-94 after Accrington and Bootle resigned."
+    "notes": "Formed by John Houlding after Everton left Anfield (the Wikipedia history page says 15 March 1892; the club article is quoted as 3 June 1892 in the staged event press-1892-liverpool-fc-formed, an open conflict). The League ruled the name Everton belonged to the departed club, so the new club took the name Liverpool. First season 1892-93 in the Lancashire League (champions, 36 points level with Blackpool, better goal average) and the FA Cup (out in the third qualifying round); managers William Barclay and John McKenna, an all-Scottish team (the team of Macs). Refused a League place in 1892, admitted to the Second Division for 1893-94 after Accrington and Bootle resigned. | R-80: Anfield (anfield, core) throughout; first match there 1 September 1892 (friendly, 7-1 v Rotherham Town), first League match 9 September 1893 (4-0 v Lincoln City, 5,000). 1895 stand for 3,000 where the Main Stand now stands (the page credits Leitch), Anfield Road end stand 1903, Spion Kop (Walton Breck Road) and Kemlyn Road stands after the 1906 title. Squads of 1901-02 to 1902-03 with no ground belong at anfield."
   },
   {
     "id": "quilmes-cricket-club",
@@ -2667,9 +2673,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C.",
       "https://londonhearts.com/scores/games/189103301.html",
-      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)",
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium"
     ],
-    "notes": "R-26 minimal record, enriched in R-54: formed 1886 by workers at the Royal Arsenal, Woolwich as Dial Square (first match 11 Dec 1886, 6-0 v Eastern Wanderers; David Danskin led), Royal Arsenal soon after, Woolwich Arsenal from 1893 (limited company; the Arsenal page says 1891, conflict). Professional 1891; Invicta Ground 1890-93, Manor Ground 1888-90 and from 1893; elected to the Second Division 31 May 1893, the first southern League club. 9th of 15 in 1893-94. Hearts beat Royal Arsenal 5-1 at the Invicta Grounds on 30 March 1891 (London Hearts page).",
+    "notes": "R-26 minimal record, enriched in R-54: formed 1886 by workers at the Royal Arsenal, Woolwich as Dial Square (first match 11 Dec 1886, 6-0 v Eastern Wanderers; David Danskin led), Royal Arsenal soon after, Woolwich Arsenal from 1893 (limited company; the Arsenal page says 1891, conflict). Professional 1891; Invicta Ground 1890-93, Manor Ground 1888-90 and from 1893; elected to the Second Division 31 May 1893, the first southern League club. 9th of 15 in 1893-94. Hearts beat Royal Arsenal 5-1 at the Invicta Grounds on 30 March 1891 (London Hearts page). | R-80: Manor Ground, Plumstead (manor-ground-plumstead) to 1913; as Woolwich Arsenal moved to Highbury (highbury) for 1913-14, opening 6 September 1913 (2-1 v Leicester Fosse), a 21-year lease of St John's College of Divinity's fields arranged by chairman Henry Norris.",
     "nameHistory": [
       {
         "name": "Dial Square",
@@ -4135,9 +4142,10 @@
     "origin": "works",
     "sources": [
       "https://en.wikipedia.org/wiki/Millwall_F.C.",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/The_Den"
     ],
-    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910."
+    "notes": "R-63: founded 1885 as Millwall Rovers by workers at J.T. Morton's canning factory on the Isle of Dogs (secretary Jasper Sexton, 17); first match 3 Oct 1885 (lost 5-0 at Fillebrook), first home game 24 Oct 1885 v St Luke's (2-1) on waste ground at Glengall Road. Lord Nelson Ground from 1886-87; Rovers dropped for Millwall Athletic in April 1889; the Athletic Grounds after that (move date not given); forced to North Greenwich in 1901 (Dock Company wanted the land for a timber yard). Founder member and initiator of the Southern League 1894; champions 1894-95 (unbeaten, 12-4-0) and 1895-96; invited to the Football League Second Division in 1895 and declined (travel costs, loyalty to the Southern League). Nickname Dockers, later Lions after the 1899-1900 FA Cup win over Aston Villa. The Den opened 22 Oct 1910. | R-80: North Greenwich 1901-10, then The Den (the-den-1910) from 1910 to 1993."
   },
   {
     "id": "southampton",
@@ -4161,9 +4169,10 @@
     "origin": "cricket",
     "sources": [
       "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
     ],
-    "notes": "R-63: formed 5 Sep 1882 as Hotspur F.C. by schoolboys led by Bobby Buckle, who also belonged to the Hotspur Cricket Club; renamed Tottenham Hotspur in April 1884. Played on Tottenham Marshes (Park Lane end), then rented a pitch in Northumberland Park from 1888 (17 pounds a year; first game 13 Oct 1888); turned professional 20 Dec 1895; elected to Southern League Division One in summer 1896; limited company 2 Mar 1898; moved to White Hart Lane in 1899 (opened 4 Sep 1899, friendly v Notts County 4-1). Southern League champions 1899-1900 (20-4-4, 44 points). FA Cup winners 1901 (2-2 and 3-1 v Sheffield United): the only non-League club to win the Cup since the Football League began in 1888."
+    "notes": "R-63: formed 5 Sep 1882 as Hotspur F.C. by schoolboys led by Bobby Buckle, who also belonged to the Hotspur Cricket Club; renamed Tottenham Hotspur in April 1884. Played on Tottenham Marshes (Park Lane end), then rented a pitch in Northumberland Park from 1888 (17 pounds a year; first game 13 Oct 1888); turned professional 20 Dec 1895; elected to Southern League Division One in summer 1896; limited company 2 Mar 1898; moved to White Hart Lane in 1899 (opened 4 Sep 1899, friendly v Notts County 4-1). Southern League champions 1899-1900 (20-4-4, 44 points). FA Cup winners 1901 (2-2 and 3-1 v Sheffield United): the only non-League club to win the Cup since the Football League began in 1888. | R-80: White Hart Lane (white-hart-lane) from 1899; staged squad 1900-01 already links it."
   },
   {
     "id": "reading",
@@ -4215,9 +4224,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
       "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
     ],
-    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01."
+    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01. | R-80: Memorial Grounds (memorial-grounds-west-ham) until 1904, then the Boleyn Ground (boleyn-ground-upton-park), taken over from Old Castle Swifts; from about 1912 rented Green Street House and grounds from the Roman Catholic Church (citation needed on the page)."
   },
   {
     "id": "bristol-city",
@@ -5638,5 +5648,29 @@
       "https://en.wikipedia.org/wiki/1910_Copa_del_Rey"
     ],
     "notes": "Galician club in the 1910 FECF Copa group in Madrid (lost 5-0 to Barcelona and 1-0 to Español de Madrid). Founding year not read."
+  },
+  {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "fullName": "Chelsea Football Club",
+    "country": "england",
+    "founded": 1905,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+    ],
+    "notes": "R-80 minimal record: founded 1905 by Gus and Joseph Mears to play at Stamford Bridge (stamford-bridge), which they had leased since 1904 after the London Athletic Club left. Earliest dated match on the Stamford Bridge page September 1905 v West Bromwich Albion. League status, origin and history not researched here."
+  },
+  {
+    "id": "leeds-city",
+    "name": "Leeds City",
+    "fullName": "Leeds City Football Club",
+    "country": "england",
+    "founded": 1904,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road",
+      "https://en.wikipedia.org/wiki/Leeds_City_F.C."
+    ],
+    "notes": "R-80 minimal record: formed in August 1904 after Holbeck Rugby Club went under; took the lease of Elland Road (elland-road) on 13 October 1904 at 75 pounds a year (the page places the club at Elland Road 1904-1919). League status and history not researched here."
   }
 ]
