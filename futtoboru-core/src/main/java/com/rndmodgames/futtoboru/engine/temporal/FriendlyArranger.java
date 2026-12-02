@@ -156,6 +156,9 @@ public class FriendlyArranger {
         match.setMatchDateTime(date.atTime(KICK_OFF_HOUR, 0));
         match.setIsProposed(true);
         match.setIsAccepted(false);
+        // FC-01b: the manager's own offers carry terms too, from the visitors' figures (stream apart)
+        match.setFriendlyTerms(FixtureOffers.termsFor(game(), atHome ? opponent : own, date,
+                Futtoboru.randomOf(app).fork(FixtureOffers.streamName(own, date))));
         own.getProposedMatches().add(match);
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", own.getName() + " invite " + opponent.getName()
                 + " to a friendly on " + date + (atHome ? " at home" : " away"));
@@ -298,6 +301,18 @@ public class FriendlyArranger {
             }
             Club opponent = game().getClubById(otherClubId(match, club));
             if (opponent != null && awaitsManager(club, opponent)) {
+                // FC-01b: the counter sent yesterday is answered today, by the same rule for any club
+                if (FixtureOffers.counterDue(game(), match.getId(), today)) {
+                    String refusal = FixtureOffers.resolveCounter(game(), Futtoboru.randomOf(app), match);
+                    if (refusal == null) {
+                        Reason fixed = settle(game(), club, opponent, match, true);
+                        answers.put(match.getId(), fixed);
+                        counterLetter(opponent, club, match, fixed == Reason.NONE ? null : fixed.key,
+                                fixed == Reason.NONE);
+                        continue;
+                    }
+                    counterLetter(opponent, club, match, refusal, false);
+                }
                 // G-13: the manager answers from the inbox; still unanswered two days before the match, it lapses
                 LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
                 if (day != null && day.isAfter(today.plusDays(MIN_NOTICE_DAYS))) {
@@ -395,7 +410,11 @@ public class FriendlyArranger {
             boolean atHome = random.nextBoolean();
             // FC-01a (D31): AI clubs write and answer through the same offer functions as the manager's club
             Match match = FixtureOffers.send(g, Futtoboru.randomOf(app), own, opponent, day, atHome);
-            settle(g, own, opponent, match, FixtureOffers.aiAccepts(opponent, match));
+            boolean accepts = FixtureOffers.aiAccepts(opponent, match);
+            if (accepts) {
+                FixtureOffers.aiCounters(g, Futtoboru.randomOf(app), match); // FC-01b
+            }
+            settle(g, own, opponent, match, accepts);
             if (Boolean.TRUE.equals(match.getIsAccepted())) {
                 fixed.add(match);
             }
@@ -685,6 +704,31 @@ public class FriendlyArranger {
 
     private static Long otherClubId(Match match, Club club) {
         return club.getId().equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
+    }
+
+    /** FC-01b: the sender's answer to the manager's counter (agreed, or refused with the reason). */
+    private void counterLetter(Club to, Club from, Match match, String reasonKey, boolean agreed) {
+        Club current = game().getCurrentClub();
+        MessageManager messages = app.getGameEngine() != null ? app.getGameEngine().getMessageManager() : null;
+        if (current == null || !current.getId().equals(to.getId()) || messages == null) {
+            return;
+        }
+        String date = formatDate(match.getMatchDateTime());
+        String ground = LanguageModLoader.getValue(to.getId().equals(match.getHomeClubId())
+                ? "friendly_letter_home" : "friendly_letter_away");
+        Message message = new Message();
+        message.setCategory(MessageCategory.MATCH);
+        message.setMessageType(agreed ? MESSAGE_ACCEPTED : MESSAGE_DECLINED);
+        message.setPriority(MessagePriority.NORMAL);
+        message.setTitle(fill(LanguageModLoader.getValue("fixture_counter_title"), from.getName(), date));
+        String body = agreed ? LanguageModLoader.getValue("fixture_counter_agreed_body")
+                : LanguageModLoader.getValue("fixture_counter_refused_body");
+        message.setPlainTextMessage(fill(body, from.getName(), date, ground, agreed
+                ? FixtureOffers.describe(match.getFriendlyTerms())
+                : LanguageModLoader.getValue(reasonKey != null ? reasonKey : Reason.TOO_LATE.key)));
+        message.setIsRead(false);
+        message.setIsDeleted(false);
+        messages.deliverMessage(message);
     }
 
     /** A letter to the manager of {@code to}, only when that is the manager's club. */

@@ -55,7 +55,7 @@ public final class ReplyMarks {
     public static boolean answered(SaveGame game, Message m) {
         String type = m.getMessageType() != null ? m.getMessageType() : "";
         if (FriendlyArranger.MESSAGE_INVITATION.equals(type)) {
-            return !stillProposed(game, m.getActionData());
+            return !stillProposed(game, m.getActionData()) || counterPending(game, m.getActionData()); // FC-01b: a counter is a reply for now
         }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
@@ -117,6 +117,11 @@ public final class ReplyMarks {
             }
         }
         return null;
+    }
+
+    private static boolean counterPending(SaveGame game, Object matchId) {
+        return matchId instanceof Number
+                && com.rndmodgames.futtoboru.engine.temporal.FixtureOffers.counterPending(game, ((Number) matchId).longValue());
     }
 
     private static boolean stillProposed(SaveGame game, Object matchId) {

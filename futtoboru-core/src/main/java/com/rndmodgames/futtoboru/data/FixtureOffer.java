@@ -85,4 +85,63 @@ public class FixtureOffer implements Serializable {
     public boolean isOpen() {
         return OPEN.equals(getStatus());
     }
+
+    // FC-01b: the one counter the recipient may send; answered the next day by the sender
+    public static final String COUNTER_PENDING = "PENDING";
+    public static final String COUNTER_ACCEPTED = "ACCEPTED";
+    public static final String COUNTER_REFUSED = "REFUSED";
+
+    private FriendlyTerms counterTerms;
+    private Boolean counterGround;
+    private LocalDateTime counterSent;
+    private String counterState;
+    private String counterReason;
+
+    /** The terms asked in the counter, or null. */
+    public FriendlyTerms getCounterTerms() {
+        return counterTerms;
+    }
+
+    public void setCounterTerms(FriendlyTerms counterTerms) {
+        this.counterTerms = counterTerms;
+    }
+
+    /** True when the counter asks for the sender's ground. */
+    public boolean isCounterGround() {
+        return Boolean.TRUE.equals(counterGround);
+    }
+
+    public void setCounterGround(boolean counterGround) {
+        this.counterGround = counterGround;
+    }
+
+    public LocalDateTime getCounterSent() {
+        return counterSent;
+    }
+
+    public void setCounterSent(LocalDateTime counterSent) {
+        this.counterSent = counterSent;
+    }
+
+    /** Null (no counter yet), {@link #COUNTER_PENDING}, {@link #COUNTER_ACCEPTED} or {@link #COUNTER_REFUSED}. */
+    public String getCounterState() {
+        return counterState;
+    }
+
+    public void setCounterState(String counterState) {
+        this.counterState = counterState;
+    }
+
+    /** The bundle key of why the counter was refused, or null. */
+    public String getCounterReason() {
+        return counterReason;
+    }
+
+    public void setCounterReason(String counterReason) {
+        this.counterReason = counterReason;
+    }
+
+    public boolean isCounterPending() {
+        return COUNTER_PENDING.equals(counterState);
+    }
 }
