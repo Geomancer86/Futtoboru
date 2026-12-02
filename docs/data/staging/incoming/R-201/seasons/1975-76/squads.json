@@ -1,0 +1,59 @@
+[
+ {
+  "club": "fc-bayern-muenchen",
+  "players": [
+   "sepp-maier-1944",
+   "johnny-hansen-1943",
+   "udo-horsmann-1952",
+   "hans-georg-schwarzenbeck-1948",
+   "franz-beckenbauer-1945",
+   "franz-roth-1946",
+   "karl-heinz-rummenigge-1955",
+   "bernd-durnberger-1953",
+   "gerd-muller-1945",
+   "uli-hoeness-1952",
+   "jupp-kapellmann-1949",
+   "hugo-robl-1865"
+  ],
+  "notes": "R-201: Dettmar Cramer; XI of the 1976 European Cup final (Bayern 1-0 Saint-Etienne, Hampden Park, 12 May 1976; Beckenbauer captain); Hugo Robl named as substitute goalkeeper, not used. Event press-1976-0512-european-cup-final-1975-76-bayern-munich-v-saint-etienne."
+ },
+ {
+  "club": "saint-etienne",
+  "players": [
+   "ivan-curkovic-1944",
+   "gerard-janvion-1953",
+   "pierre-repellini-1950",
+   "osvaldo-piazza-1947",
+   "christian-lopez-1953",
+   "dominique-bathenay-1954",
+   "patrick-revelli-1951",
+   "jean-michel-larque-1947",
+   "herve-revelli-1946",
+   "jacques-santini-1952",
+   "christian-sarramagna-1951",
+   "dominique-rocheteau-1955",
+   "jean-castaneda-1957"
+  ],
+  "notes": "R-201: Robert Herbin; XI of the 1976 European Cup final (lost 0-1 to Bayern, Hampden Park; Larque captain); Rocheteau on for Sarramagna 83'; Jean Castaneda named as substitute goalkeeper, not used. Event press-1976-0512-european-cup-final-1975-76-bayern-munich-v-saint-etienne."
+ },
+ {
+  "club": "dynamo-kyiv",
+  "players": [
+   "yevhen-rudakov-1942",
+   "anatoliy-konkov-1949",
+   "volodymyr-troshkin-1947",
+   "mykhaylo-fomenko-1948",
+   "stefan-reshko-1947",
+   "valeriy-zuyev-1952",
+   "oleksandr-damin-1865",
+   "leonid-buryak-1953",
+   "viktor-kolotov-1949",
+   "petro-slobodyan-1953",
+   "oleg-blokhin-1952",
+   "vladimir-muntyan-1946",
+   "volodymyr-veremeyev-1948",
+   "volodymyr-onyshchenko-1949"
+  ],
+  "notes": "R-201: Valeriy Lobanovskyi; men of the two 1975 Super Cup XIs (3-0 on aggregate v Bayern, 9 Sep and 6 Oct 1975; Kolotov and Onyshchenko captains); the page prints different shirt numbers in the two legs. Event press-1975-1006-european-super-cup-1975-dynamo-kyiv-v-bayern-munich."
+ }
+]
