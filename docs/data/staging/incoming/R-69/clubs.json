@@ -1,0 +1,15 @@
+[
+  {
+    "id": "chesterfield-town",
+    "name": "Chesterfield Town",
+    "fullName": "Chesterfield Town Football Club",
+    "founded": 1867,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League"
+    ],
+    "notes": "R-69 minimal record: the original Chesterfield club (the present club was formed in 1919). The infobox says 1866 but the page finds no documentary evidence before 19 October 1867 (1867 used). Midland League from 1896 (3rd in 1898-99), Football League Second Division from 1899 (7th in 1899-1900, 38 points). Saltergate. Nickname the Spireites, for the Crooked Spire."
+  }
+]
