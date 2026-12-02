@@ -22,3 +22,12 @@ Dead / refused: web.archive.org (the fetch tool refuses it; not circumvented), R
 1. 1906-08 Argentina XIs (albicelestes year pages work), Copa Newton, Brown cousins, births via pl Wikipedia.
 2. Belgrano Athletic 1896-1905 men (Howard, Duggan, Rodman, Frers) from club history pages.
 3. Resolve the 1905 Copa Lipton XI (second source: Historia y Futbol or a period newspaper).
+
+## Fold (R-32, 2026-12-01)
+- `incoming/R-32/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1904/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1900/squads.json: `buenos-aires-english-high-school` differs from the top-level record (top-level kept, sources/notes merged)
