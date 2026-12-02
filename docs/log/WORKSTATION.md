@@ -535,3 +535,4 @@
 - 2026-12-02 · MERGE · R-210 @ ae6f0a25 (partial), folded · continental gaps 1974-82; Soviet 1978 table marked unverified; validate 0 errors. CLAIM R-213 South America 1983-86.
 - 2026-12-02 · MERGE · R-211 @ 5494e62a, folded · England 1982-86; validate 0 errors. CLAIM R-214 continental Europe 1982-86.
 - 2026-12-02 · MERGE · R-212 @ 66d5a63d, folded · Scotland/Wales/Ireland 1982-86; validate 0 errors. CLAIM R-215 1986 World Cup.
+- 2026-12-02 · MERGE · R-213 @ 8b8afb2d, folded · South America 1983-86; validate 0 errors. CLAIM R-216 England 1986-90.

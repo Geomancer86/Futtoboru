@@ -31,3 +31,25 @@ Group-match dates and venues of the Libertadores 1983-86 (no dates on the en pag
 1. Copa Libertadores 1983-86 group-match dates, scorers and venues (es pages), Copa América 1983 squads page, and the unstaged group clubs and grounds with en + es (+ pt) histories.
 2. Peru, Paraguay and Bolivia 1983-86 season tables; Brasileiro 1983-86 phase tables; Argentine Nacional 1984-85 group tables.
 3. South America 1987-90 (Libertadores 1987-90, Intercontinental Cups 1987-90, Copa América 1987 and 1989).
+
+## Fold (R-213, 2026-12-02)
+- `incoming/R-213/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 98 new, 0 identical, 8 differing, 0 squads unioned
+- `seasons/1983/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1984/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1986/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gary-gillespie-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-molby-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luciano-favero-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `massimo-bonini-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `massimo-briaschi-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sergio-brio-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stefano-tacconi-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-nicol-1961` differs from the top-level record (top-level kept, sources/notes merged)
