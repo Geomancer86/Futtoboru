@@ -19502,11 +19502,12 @@
     "id": "harry-thickett-1865",
     "firstName": "Harry",
     "lastName": "Thickett",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf"
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
+      "https://en.wikipedia.org/wiki/Harry_Thickett"
     ],
     "notes": "Rotherham Town full-back in the Championship Match 2 Apr 1893; the source gives no more (a Harry Thickett also played for Sheffield United: same man not checked). No birth year in the source; 1865 placeholder."
   },
@@ -23331,19 +23332,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
-    "id": "fred-spiksley-1865",
-    "firstName": "Fred",
-    "lastName": "Spiksley",
-    "born": "1870-01-25",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189411121.html",
-      "https://en.wikipedia.org/wiki/Fred_Spiksley"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "john-henderson-1865",
     "firstName": "John",
     "lastName": "Henderson",
@@ -24010,9 +23998,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+      "https://en.wikipedia.org/wiki/Fred_Spiksley",
+      "https://londonhearts.com/scores/games/189411121.html"
     ],
-    "notes": "R-37. Frederick Spiksley, winger, born Gainsborough; Sheffield Wednesday 1891-1903 per his page; named 'Spikesley' in the Wednesday XI v Everton 26 Nov 1892 (bluecorrespondent.co.uk)."
+    "notes": "R-37. Frederick Spiksley, winger, born Gainsborough; Sheffield Wednesday 1891-1903 per his page; named 'Spikesley' in the Wednesday XI v Everton 26 Nov 1892 (bluecorrespondent.co.uk). Merged duplicate fred-spiksley-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
     "id": "patricio-barron-browne-1865",
@@ -26342,5 +26331,133 @@
       "https://londonhearts.com/scores/games/189501121.html"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (kings-park, 1894-95); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "steve-smith-1874",
+    "firstName": "Stephen",
+    "lastName": "Smith",
+    "born": "1874-01-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Smith_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"
+    ],
+    "notes": "R-43. Steve Smith, outside left, Aston Villa 1893-1901 per his page; \"Smith\" in the Villa XI v Everton 22 Jan 1895 (bluecorrespondent.co.uk)."
+  },
+  {
+    "id": "howard-spencer-1875",
+    "firstName": "Howard",
+    "lastName": "Spencer",
+    "born": "1875-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Howard_Spencer",
+      "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"
+    ],
+    "notes": "R-43. Villa full back 1892-1907 per his page; \"Spencer\" in the Villa XI v Everton 18 Jan 1895 (bluecorrespondent.co.uk)."
+  },
+  {
+    "id": "william-foulke-1874",
+    "firstName": "William",
+    "lastName": "Foulke",
+    "born": "1874-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players"
+    ],
+    "notes": "R-43. William Henry \"Fatty\" Foulke, goalkeeper, born Dawley; Sheffield United from 1894 (debut 1 Sep 1894); printed \"Foulkes\" in the United XI v Everton 26 Jan 1895 (bluecorrespondent.co.uk)."
+  },
+  {
+    "id": "john-mcmillan-1871",
+    "firstName": "John",
+    "lastName": "McMillan",
+    "born": "1871-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+    ],
+    "notes": "R-43. John Stuart \"Johnny\" McMillan, born Port Glasgow; Derby County 1890-96 per his page; printed \"McMillan\" in the Derby XIs v Everton 1893 and 1895 (bluecorrespondent.co.uk). Not the Everton man james-mcmillan-1869 (different birth date)."
+  },
+  {
+    "id": "tom-mclintock-1865",
+    "firstName": "Thomas",
+    "lastName": "McLintock",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McLintock",
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-43. Scottish full back born Maybole; Burnley 1893-1903 per the Burnley list and his page (233 league apps); printed \"McLintock\"/\"McClintock\" in the Burnley XIs v Everton Oct 1893 to 1895 (bluecorrespondent.co.uk). No birth date on his page: 1865 placeholder."
+  },
+  {
+    "id": "archie-livingstone-1872",
+    "firstName": "Archibald Lang",
+    "lastName": "Livingstone",
+    "born": "1872-08-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Livingstone",
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-43. Born Old Kilpatrick; Burnley 1893-1900 per his page; \"Livingstone\" in the Burnley XIs v Everton 1893-95 (bluecorrespondent.co.uk)."
+  },
+  {
+    "id": "adam-ogilvie-1867",
+    "firstName": "Adam",
+    "lastName": "Ogilvie",
+    "born": "1867",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Ogilvie",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-43. Goalkeeper, Scottish; Blackburn Rovers 1893-97 per his page; \"Ogilvie\" in the Blackburn XIs v Everton Dec 1893 to 1895 (bluecorrespondent.co.uk). Page gives only the year 1867."
+  },
+  {
+    "id": "john-murray-1865-3",
+    "firstName": "John",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-43. \"John Murray 1892-96\" in the Wikipedia Blackburn Rovers list (no player page found: R-37 also failed to find one); \"Murray\" back in the Blackburn XIs v Everton 1893-95 (bluecorrespondent.co.uk). 1865 placeholder; country is the club's, not sourced. Not john-murray-1865 (Sunderland/Vale of Leven), -2 (Renton)."
+  },
+  {
+    "id": "hugh-dunn-1865",
+    "firstName": "Hugh",
+    "lastName": "Dunn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-43. \"Hugh Dunn\" named in the Wikipedia Preston North End list (span not shown by the extract, player page not read); \"Dunn\" back in the Preston XIs v Everton Oct 1893 to 1895 (bluecorrespondent.co.uk). 1865 placeholder; country the club's, not sourced."
+  },
+  {
+    "id": "archie-brash-1873",
+    "firstName": "Archibald Taylor",
+    "lastName": "Brash",
+    "born": "1873-01-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Brash",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-43. Born Uphall; St Mirren 1892-94, Sheffield Wednesday 1894-98 per his page; \"Brash (debut)\" in the Wednesday XI v Everton 2 Sep 1894 (bluecorrespondent.co.uk)."
   }
 ]

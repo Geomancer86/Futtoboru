@@ -32,3 +32,13 @@ Validated with `python tools/data/validate_staging.py --incoming R-43`: 0 errors
 1. Wikipedia player pages for the Wolves, Bolton, WBA, Preston, Blackburn surnames above (the "List of ... players" pages used cover 100+ apps; the 25-99 app lists, where they exist, may carry the rest), and the second halves of the Sheffield Wednesday, Burnley, Preston and Blackburn list pages (only 0-100k chars read).
 2. Rest of the 1894-95 pages: Sep 100k+, Oct 100k+, Nov 100k+, Dec 100k+, Jan 300k+, Feb 100k+ (Everton v Preston/Sheffield United read), Mar 200k+, Apr 300k+.
 3. Everton's own squad 1893-94 (none staged) from the same pages: Everton XIs are printed on each report.
+
+## Fold (R-43, 2026-12-01)
+- `incoming/R-43/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 11 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1894-95/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)

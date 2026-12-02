@@ -430,5 +430,15 @@
     "confidence": "probable",
     "sources": [],
     "notes": "R-39: St Mirren 1893-94 then Third Lanark 1894-95 (John Fyfe is in the Third Lanark category); no birth source."
+  },
+  {
+    "keep": "fred-spiksley-1870",
+    "drop": "fred-spiksley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    ],
+    "notes": "R-43: same man (Wednesday)",
+    "applied": true
   }
 ]

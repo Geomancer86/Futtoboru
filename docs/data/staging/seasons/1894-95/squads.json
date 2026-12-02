@@ -269,9 +269,11 @@
       "bob-ferrier-1865",
       "harry-brandon-1865",
       "alec-brady-1865-2",
-      "fred-spiksley-1865"
+      "fred-spiksley-1870",
+      "bill-allan-1865",
+      "archie-brash-1873"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189411121.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189411121.html R-43: men named in the opposing XIs printed for Everton matches (Wednesday XIs v Everton 2 Sep 1894, 1 Jan and 2 Mar 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Wednesday list: Allan, H. Brandon, Brady, Brash 1894-1900, Crawshaw 1894-1908); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
   },
   {
     "club": "st-bernards",
@@ -335,9 +337,11 @@
       "bill-dickson-1865",
       "jack-farrell-1865",
       "teddy-sandland-1865",
-      "joe-schofield-1865"
+      "joe-schofield-1865",
+      "jack-eccles-1865",
+      "willie-naughton-1870"
     ],
-    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189501031.html"
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1894-95; not a full squad. Sources: https://londonhearts.com/scores/games/189501031.html R-43: men named in the opposing XIs printed for Everton matches (Stoke XIs v Everton 10 Sep, 25 Dec 1894, 7 Jan 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Stoke list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/january1895.html"
   },
   {
     "club": "sunderland",
@@ -386,5 +390,132 @@
       "robert-wilson-1865"
     ],
     "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1894-95 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189501121.html"
+  },
+  {
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "players": [
+      "michael-whitham-1867",
+      "harry-thickett-1865",
+      "william-foulke-1874",
+      "bob-cain-1866",
+      "rab-howell-1865",
+      "ernest-needham-1873",
+      "harry-hammond-1865",
+      "arthur-watson-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (United XIs v Everton 26 Jan and 26 Feb 1895 (Foulkes in goal)), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and Foulke page (debut 1 Sep 1894)); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/february1895.html"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "players": [
+      "harry-wood-1868"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Wolves XIs v Everton 5-7 Jan, 9 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "town-ground-nottingham",
+    "players": [
+      "dan-allsopp-1865",
+      "archie-ritchie-1872"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Forest XI v Everton 17 Sep 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html"
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "jonathan-staley-1868",
+      "john-mcmillan-1871"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Derby XIs v Everton 12 Jan, 13 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and pages); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "jack-reynolds-1865",
+      "steve-smith-1874",
+      "howard-spencer-1875"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 Jan and 24 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia: Reynolds 1893-97, Smith 1893-1901, Spencer 1892-1907); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "billy-bowes-1865",
+      "tom-nicol-1870",
+      "jimmy-hill-1865",
+      "tom-mclintock-1865",
+      "archie-livingstone-1872"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Burnley XIs v Everton 11 Sep 1894, 4, 16 and 21 Mar 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Burnley list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": "stoney-lane",
+    "players": [
+      "billy-bassett-1869",
+      "roddy-mcleod-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 1 and 15 Oct, 3 Dec 1894, 23 Mar 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
+  },
+  {
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "players": [
+      "jimmy-forrest-1864",
+      "tom-brandon-1867",
+      "geordie-dewar-1867",
+      "henry-chippendale-1870",
+      "geordie-anderson-1865",
+      "adam-ogilvie-1867",
+      "john-murray-1865-3"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Blackburn XIs v Everton 26 Nov 1894, Feb 1895 Cup ties, 29 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/november1894.html, https://www.bluecorrespondent.co.uk/1894-95/february1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+  },
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "james-trainer-1863",
+      "robert-holmes-1867",
+      "moses-sanders-1873",
+      "frank-becton-1873",
+      "george-drummond-1865",
+      "bob-blyth-1865",
+      "hugh-dunn-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Preston XIs v Everton 17 Dec 1894, 23 Feb, 1-2 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Preston list; Blyth joined 1894 per his page); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/february1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+  },
+  {
+    "club": "small-heath",
+    "ground": "muntz-street",
+    "players": [
+      "caesar-jenkyns-1866",
+      "ted-devey-1871",
+      "billy-walton-1865",
+      "jack-hallam-1865",
+      "tommy-hands-1870",
+      "fred-wheldon-1869",
+      "billy-ollis-1871",
+      "frank-mobley-1865"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Small Heath XIs v Everton 6 Sep and 5 Nov 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Birmingham City list: Jenkyns, Devey 1888-95, Hallam 1890-95, Walton 1889-1902, Hands/Wheldon 1890-96, Ollis 1891-96, Mobley 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/september1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html"
+  },
+  {
+    "club": "liverpool",
+    "ground": "anfield",
+    "players": [
+      "joe-mcque-1873",
+      "john-mccartney-1865",
+      "matthew-mcqueen-1865",
+      "malcolm-mcvean-1871",
+      "harry-bradshaw-1873"
+    ],
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Liverpool XIs v Everton 15 Oct, 19 Nov, 27 Dec 1894, 9 Mar, 15 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia Liverpool list: McQue, McCartney 1892-98, McQueen, McVean 1892-97, Bradshaw 1893-98); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/november1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
   }
 ]

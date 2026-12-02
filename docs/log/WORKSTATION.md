@@ -276,3 +276,4 @@
 - 2026-12-01 · MERGE · R-41 @ f6e5db99, folded · notes only (no new records). CLAIM R-42 `ws/R-R-42` Argentina 8.
 - 2026-12-01 · MERGE · R-39 @ 910c1fc5, folded (60 corrections, 6 dedupes) · Scottish births; PM removed 2 squad entries contradicted by the men's own pages; validate_staging 0 errors. CLAIM R-43.
 - 2026-12-01 · MERGE · R-40 @ 6f1ebcb0, folded (6 corrections) · Scottish clubs + Hearts 1895-96. It referenced 3 ids merged by R-39: apply_dedupe now re-points later batches' references to merged ids (+test, 109 data tests). validate_staging 0 errors. CLAIM R-44.
+- 2026-12-01 · MERGE · R-43 @ 883cc0ca, folded · 1893-95 English squads; Spiksley dedupe; validate_staging 0 errors. CLAIM R-45 `ws/R-R-45` Hearts 1896-98.
