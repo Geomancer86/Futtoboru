@@ -1,0 +1,594 @@
+[
+ {
+  "id": "press-1893-linfield-third-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-04-03",
+  "effective": "1893-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-linfield-third-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_League"
+  ],
+  "notes": "Linfield won the 1892-93 Irish League (10 games, 8 wins, 2 draws, 18 points, 27 goals for and 7 against), their third title in a row; Cliftonville 15, Distillery 12, Glentoran 8, Ulster 6, Derry Olympic 1 (withdrew after six games, remaining four fixtures awarded as 0-0). Season 3 September 1892 to 3 April 1893; the league shrank from ten to six clubs. Top scorers Robert Hill and James Percy, 9 each."
+ },
+ {
+  "id": "press-1894-glentoran-first-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-05-04",
+  "effective": "1894-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-glentoran-first-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_League"
+  ],
+  "notes": "Glentoran won their first Irish League title in 1893-94 (10 games, 8 wins, 16 points, 31-10); Linfield 14, Cliftonville 10, Distillery 9, Ulster 8 (withdrew), Ligoniel 3. Season 2 September 1893 to 4 May 1894 (the page gives these dates; the exact deciding match is not stated). Top scorer Michael McErlean, 9. Derry Olympic did not return; Ligoniel were elected in their place."
+ },
+ {
+  "id": "press-1894-linfield-fourth-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-10-06",
+  "effective": "1894-10-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-linfield-fourth-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_League"
+  ],
+  "notes": "Linfield won the 1894-95 Irish League, the smallest ever field of four (6 games, 4 wins, 2 draws, 10 points, 18-6); Distillery 7, Glentoran 4, Cliftonville 3. The page gives the season as 1 September to 6 October 1894 (so the title was decided in autumn 1894 although the season is labelled 1894-95). Ulster and Ligoniel did not take part; no new clubs joined."
+ },
+ {
+  "id": "press-1896-distillery-first-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-01-11",
+  "effective": "1896-01-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-distillery-first-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_League"
+  ],
+  "notes": "Distillery won their first Irish League title in 1895-96 after finishing level on 8 points with Cliftonville; they won the title play-off 2-1 at Solitude on 11 January 1896. Linfield 5, Glentoran 3 (four clubs, 6 games each). Season 7 September 1895 to 11 January 1896. Goal ratio was printed (Cliftonville 1.556, Distillery 1.417) but points and a play-off decided the title, not goal ratio."
+ },
+ {
+  "id": "press-1896-glentoran-second-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-12-26",
+  "effective": "1896-12-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-glentoran-second-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_League"
+  ],
+  "notes": "Glentoran won their second Irish League title in 1896-97 (10 games, 8 wins, 17 points, 24-10); Cliftonville 11 (beat Linfield 3-2 in a 2nd/3rd-place play-off at Solitude, both on 11), Linfield 11, Distillery 9, North Staffordshire Regiment 8, Celtic 4. Celtic (Belfast) and the North Staffordshire Regiment were elected, taking the league from four to six clubs; neither had a ground. Season 5 September to 26 December 1896."
+ },
+ {
+  "id": "press-1898-linfield-fifth-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-05-21",
+  "effective": "1898-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-linfield-fifth-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_League"
+  ],
+  "notes": "Linfield won their fifth Irish League title in 1897-98 (10 games, 8 wins, 17 points, 22-10); Cliftonville 13 and Glentoran 13 (Cliftonville won the 2nd/3rd-place play-off 2-0), Celtic 7, Distillery 5, North Staffordshire Regiment 5. Season 4 September 1897 to 21 May 1898; 30 matches, 117 goals. Linfield's home was Balmoral."
+ },
+ {
+  "id": "press-1899-distillery-second-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-01-21",
+  "effective": "1899-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-distillery-second-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_League"
+  ],
+  "notes": "Distillery won their second Irish League title in 1898-99 after finishing level on 15 points with Linfield; they won the play-off 2-0 at Solitude on 21 January 1899 (Peden 43rd minute, Wattie 75th; Northern Whig 23 January 1899). Cliftonville 12, Glentoran 12, Celtic 6, North Staffordshire Regiment 0 (withdrew). Season 3 September 1898 to 21 January 1899."
+ },
+ {
+  "id": "press-1900-celtic-first-irish-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-01-20",
+  "effective": "1900-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-celtic-first-irish-title",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League",
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+  ],
+  "notes": "Celtic (Belfast Celtic) won their first Irish League title in 1899-1900 (9 games, 6 wins, 13 points, 19-11); Linfield 12 (9 games), Distillery 12 (10 games), Cliftonville 10, Royal Scots 5 (withdrew after seven games, regiment posted to South Africa), Glentoran 2. Season 2 September 1899 to 20 January 1900; the North Staffordshire Regiment did not enter (Boer War). Six clubs, 27 matches, 95 goals. Played games were unequal, so the table is by points as printed."
+ },
+ {
+  "id": "press-1889-irish-cup-distillery",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1889-03-16",
+  "effective": "1889-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1889-irish-cup-distillery",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1888-89 (16 March 1889): Distillery 5-4 YMCA, Ulster Cricket Ground, Belfast (season page), 3,500. Distillery scorers R. Stewart, McClatchey, Stanfield; YMCA Lemon, Millar, Small. Distillery's fourth Cup; 25 entrants, 21 matches, 140 goals. The Irish Cup page leaves the venue blank. No line-ups or referee printed."
+ },
+ {
+  "id": "press-1890-irish-cup-gordon-highlanders",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-03-08",
+  "effective": "1890-04-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-irish-cup-gordon-highlanders",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1889%E2%80%9390_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1889-90: Gordon Highlanders 2-2 Cliftonville on 8 March 1890 at the Ulster Cricket Ground (4,500; Swan, Archibald v Wilton, Small), replay 12 April 1890 at Ulsterville, Belfast, 3,500: Gordon Highlanders won (3-0 on the season page, scorers Swan 2 and Beveridge; the Irish Cup list says 3-1). Only army side to win the Cup. No line-ups printed."
+ },
+ {
+  "id": "press-1891-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1891-03-14",
+  "effective": "1891-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1891-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Cup",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1890-91 (14 March 1891): Linfield 4-2 Ulster, Solitude, Belfast, 5,000. Linfield's first Irish Cup. Scorer names not printed in the fetched lists."
+ },
+ {
+  "id": "press-1892-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1892-03-12",
+  "effective": "1892-03-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1892-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1891-92 (12 March 1892): Linfield 7-0 Black Watch, Solitude, Belfast, 5,500. Scorers Hill 4, S. Torrans, R. Torrans, Dalton. Linfield's second Cup, second in a row; an army side lost the final. No line-ups."
+ },
+ {
+  "id": "press-1893-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-03-11",
+  "effective": "1893-03-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1892-93 (11 March 1893): Linfield 5-1 Cliftonville, Ulsterville, Belfast. Scorers T. Torrans, Milne 2, McKeown, Turley; Cliftonville J. Williamson. Linfield's third Cup in a row. Attendance and referee not stated."
+ },
+ {
+  "id": "press-1894-irish-cup-distillery",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-03-17",
+  "effective": "1894-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-irish-cup-distillery",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1893-94: Distillery 2-2 Linfield on 17 March 1894 at Solitude (5,500; Stanfield 2 v Milne, McAllen), replay 18 April 1894, Distillery 3-2 (Emerson 2, Stanfield v Jordan, McErlean), Solitude per the season page (the Cup list gives no venue for the replay). Distillery's fifth Cup. No line-ups."
+ },
+ {
+  "id": "press-1895-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-23",
+  "effective": "1895-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup",
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "Irish Cup final 1894-95 (23 March 1895): Linfield 10-1 Bohemians of Dublin, Solitude, Belfast, 2,000. Linfield scorers Milne 3, McAllen 3, H. Gordon, Williamson, Gaffikin, Gaukrodger; Bohemians Blayney. Largest margin and highest-scoring Irish Cup final; Linfield's fourth Cup. First Dublin club in an Irish Cup final."
+ },
+ {
+  "id": "press-1896-irish-cup-distillery",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-03-14",
+  "effective": "1896-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-irish-cup-distillery",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1895-96 (14 March 1896): Distillery 3-1 Glentoran, Solitude, Belfast, 6,000. Scorers Riley, Baird, Campbell; Glentoran Carmichael. Distillery's sixth Cup. No line-ups."
+ },
+ {
+  "id": "press-1897-irish-cup-cliftonville",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-03-20",
+  "effective": "1897-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-irish-cup-cliftonville",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1896-97 (20 March 1897): Cliftonville 3-1 Sherwood Foresters, Grosvenor Park, Belfast, 5,000. Scorers James Campbell, Martin, Pyper; Foresters Bedford. Cliftonville's third Cup."
+ },
+ {
+  "id": "press-1898-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-03-19",
+  "effective": "1898-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1897-98 (19 March 1898): Linfield 2-0 St Columb's Hall Celtic of Derry, the Oval, Belfast, 3,000. Scorers Darling and Jordan. Linfield's fifth Cup."
+ },
+ {
+  "id": "press-1899-irish-cup-linfield",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-03-18",
+  "effective": "1899-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-irish-cup-linfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1898-99 (18 March 1899): Linfield 2-1 Glentoran (Cup list) or 1-0 (season page, scorer Jack Peden), Solitude, Belfast, 7,000. The season page prints the date as 19 March 1898 (typo) and says the match ended early when Glentoran players walked off, claiming a Linfield player had punched a goal-bound shot off the line without a penalty. Conflicting score: the two pages disagree and the result is not settled."
+ },
+ {
+  "id": "press-1900-irish-cup-cliftonville",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-03-24",
+  "effective": "1900-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-irish-cup-cliftonville",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup",
+   "https://en.wikipedia.org/wiki/Cliftonville_F.C."
+  ],
+  "notes": "Irish Cup final 1899-1900 (24 March 1900): Cliftonville 2-1 Bohemians, Grosvenor Park, Belfast, 5,500. Scorers Campbell and Martin; Sheehan for Bohemians. Cliftonville's fourth Cup. The Cliftonville page mentions a protest over Belfast Celtic's goalposts and a replay in this context; the final page does not, so that detail is not used."
+ },
+ {
+  "id": "press-1890-bohemians-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1890-09-06",
+  "effective": "1890-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1890-bohemians-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "Bohemian F.C. founded on 6 September 1890 at the Phoenix Park Gate Lodge, Dublin, by students and staff of Bell's Academy and the Royal Hibernian Military School and medical students."
+ },
+ {
+  "id": "press-1891-belfast-celtic-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1891-09-01",
+  "effective": "1891-09-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1891-belfast-celtic-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+  ],
+  "notes": "A club called simply Celtic (later Belfast Celtic) was formed in Belfast in 1891, named after Glasgow's Celtic. Month and day not found (1 September is the placeholder; date certainty is the year)."
+ },
+ {
+  "id": "press-1892-derry-olympic-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1892-04-01",
+  "effective": "1892-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1892-derry-olympic-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derry_Olympic_F.C.",
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_League"
+  ],
+  "notes": "Derry Olympic formed in April 1892 to give County Londonderry a team in the Irish League; elected for 1892-93 and withdrew after six games (remaining four fixtures awarded as 0-0). James Wilton picked the squad from St Columb's Court and Limavady."
+ },
+ {
+  "id": "press-1895-shelbourne-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-09-01",
+  "effective": "1895-09-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-shelbourne-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shelbourne_F.C."
+  ],
+  "notes": "Shelbourne formed in Ringsend, Dublin, in 1895 under James Rowan, meeting at the Shelbourne House hostelry, Bath Avenue. Month not found (placeholder)."
+ },
+ {
+  "id": "press-1901-dalymount-park-opens",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-09-07",
+  "effective": "1901-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-dalymount-park-opens",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dalymount_Park",
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "Dalymount Park, Dublin, officially opened on 7 September 1901 with Bohemians 4-2 Shelbourne before about 3,000 (Harold Sloan scored the first goal). Outside the 1888-1900 window; kept as a note for the next batch."
+ }
+]
