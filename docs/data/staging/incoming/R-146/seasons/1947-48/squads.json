@@ -1,0 +1,33 @@
+[
+  {
+    "club": "lille-osc",
+    "players": [
+      "felix-witkowski-1923",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "marceau-somerlinck-1922",
+      "albert-dubreucq-1924",
+      "jules-bigot-1915",
+      "bolek-tempowski-1921",
+      "roger-carre-1921",
+      "roger-vandooren-1923",
+      "jean-baratte-1923",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1948 Coupe de France final only (1948 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1947-1948 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "rc-lens",
+    "players": [
+      "georges-duffuler-1925",
+      "rene-gouillard-1921",
+      "stanislas-golinski-1924",
+      "elias-melul-1916",
+      "marcel-ourdouillie-1913",
+      "marian-pachurka-1918",
+      "jean-mankowski-1927",
+      "michel-habera-1927"
+    ],
+    "notes": "R-146: the XI of the 1948 Coupe de France final only (1948 final (eight of eleven; three men printed by one name only); marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1947-1948 ; see the final event for scorers and the coach."
+  }
+]
