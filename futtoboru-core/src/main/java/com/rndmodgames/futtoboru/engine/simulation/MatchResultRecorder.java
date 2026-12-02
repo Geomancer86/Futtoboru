@@ -194,6 +194,10 @@ public class MatchResultRecorder {
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager);
 
+        // DIS-02: a rare offence leads to a complaint to the FA; the result above is never touched
+        com.rndmodgames.futtoboru.engine.discipline.FaCommissions.afterMatch(game, match,
+                Futtoboru.randomOf(gameInstance), messageManager);
+
         // G-10: both clubs' fans think again about the men who played (and those left out); cup runs count extra
         Long champion = cupEdition != null && championBefore == null ? cupEdition.getChampionsId() : null;
         boolean homeTie = cup && match.getHomeGoals() > match.getAwayGoals();

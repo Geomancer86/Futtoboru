@@ -758,6 +758,9 @@ public class FuttoboruGameEngine {
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
         step("discipline", () -> com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // DIS-02: the FA commission sits on its day and hands down the suspension by letter; bans end
+        step("fa-commission", () -> com.rndmodgames.futtoboru.engine.discipline.FaCommissions.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
         com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(), newDate,

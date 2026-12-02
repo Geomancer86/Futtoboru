@@ -73,6 +73,14 @@ public final class DisciplineCases {
         m.put("kind-absence", 5.0);
         m.put("kind-late-train", 3.0);
         m.put("kind-drink", 2.0);
+        m.put("fa-rate-per-match", 0.01);
+        m.put("fa-wait-min-days", 21.0);
+        m.put("fa-wait-max-days", 42.0);
+        m.put("fa-ban-min-matches", 4.0);
+        m.put("fa-ban-max-matches", 8.0);
+        m.put("fa-kind-violent", 60.0);
+        m.put("fa-kind-abusive", 30.0);
+        m.put("fa-kind-rough", 10.0);
         return m;
     }
 

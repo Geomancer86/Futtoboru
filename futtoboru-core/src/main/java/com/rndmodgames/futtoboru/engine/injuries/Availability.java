@@ -27,6 +27,8 @@ public final class Availability {
         UNREGISTERED("availability_unregistered"),
         /** DIS-01: left out by the club (a discipline case) */
         SUSPENDED("availability_suspended"),
+        /** DIS-02: suspended by the FA commission (a letter with dates) */
+        FA_SUSPENDED("availability_fa_suspended"),
         /** MOR-02: gone home, unhappy */
         AWAY("availability_away");
 
@@ -95,6 +97,12 @@ public final class Availability {
                 || !date.toLocalDate().isAfter(player.getSuspendedUntil().toLocalDate()))) {
             return new Status(Reason.SUSPENDED, null, 1);
         }
+        if (player != null && player.getFaBanUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getFaBanUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getFaBanUntil().toLocalDate()) + 1;
+            return new Status(Reason.FA_SUSPENDED, null, (int) Math.max(1, left));
+        }
         if (player != null && player.getAwayUntil() != null && (date == null
                 || !date.toLocalDate().isAfter(player.getAwayUntil().toLocalDate()))) {
             return new Status(Reason.AWAY, null, 1);
@@ -118,7 +126,7 @@ public final class Availability {
      */
     public static boolean isAvailable(Player player) {
         return player != null && player.getInjury() == null && player.getRegistrationDue() == null
-                && player.getSuspendedUntil() == null && player.getAwayUntil() == null;
+                && player.getSuspendedUntil() == null && player.getFaBanUntil() == null && player.getAwayUntil() == null;
     }
 
     /** @return the club's men available on that day, in squad order */

@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1151,
+  "next": 1160,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1096,7 +1096,16 @@
       "lenient": 1108,
       "kind-absence": 1109,
       "kind-late-train": 1110,
-      "kind-drink": 1111
+      "kind-drink": 1111,
+      "fa-rate-per-match": 1151,
+      "fa-wait-min-days": 1152,
+      "fa-wait-max-days": 1153,
+      "fa-ban-min-matches": 1154,
+      "fa-ban-max-matches": 1155,
+      "fa-kind-violent": 1156,
+      "fa-kind-abusive": 1157,
+      "fa-kind-rough": 1158,
+      "fa-club-fine": 1159
     },
     "advice-rule": {
       "form-good-from": 1112,

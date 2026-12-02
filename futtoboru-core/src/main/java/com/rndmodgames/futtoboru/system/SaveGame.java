@@ -229,6 +229,9 @@ public class SaveGame implements Serializable {
     /** DIS-01: discipline cases of every club (engine/discipline/DisciplineCases). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DisciplineCase> disciplineCases = new ArrayList<>();
 
+    /** DIS-02: FA complaints, hearings and suspensions of every club (engine/discipline/FaCommissions). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.FaCase> faCases = new ArrayList<>();
+
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
@@ -521,6 +524,14 @@ public class SaveGame implements Serializable {
             disciplineCases = new ArrayList<>();
         }
         return disciplineCases;
+    }
+
+    /** @return the FA cases (never null) */
+    public List<com.rndmodgames.futtoboru.data.FaCase> getFaCases() {
+        if (faCases == null) {
+            faCases = new ArrayList<>();
+        }
+        return faCases;
     }
 
     /** @return the minute book of promises (never null) */
