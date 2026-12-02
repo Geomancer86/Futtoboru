@@ -176827,9 +176827,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Vasco da Gama'); birth as printed on the squads page (en.wikipedia).",
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Vasco da Gama'); birth as printed on the squads page (en.wikipedia). R-164: 1957 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia).",
     "knownAs": "Paulinho"
   },
   {
@@ -176866,9 +176867,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'São Paulo FC'); birth as printed on the squads page (en.wikipedia).",
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'São Paulo FC'); birth as printed on the squads page (en.wikipedia). R-164: 1956 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
     "knownAs": "Maurinho"
   },
   {
@@ -176892,9 +176894,10 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Flamengo'); birth as printed on the squads page (en.wikipedia).",
+    "notes": "R-161: 1954 World Cup squad of Brazil (club printed 'Flamengo'); birth as printed on the squads page (en.wikipedia). R-164: 1957 South American Championship squad of brazil (club printed 'Flamengo'). Birth as printed on the squads page (en.wikipedia).",
     "knownAs": "Índio"
   },
   {
@@ -177938,9 +177941,11 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia). R-164: 1955, 1956 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "juan-hohberg-1926",
@@ -177962,9 +177967,11 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Peñarol'); birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Peñarol'); birth as printed on the squads page (en.wikipedia). R-164: 1955, 1956 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "julio-maceiras-1926",
@@ -177974,9 +177981,10 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Danubio'); birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Danubio'); birth as printed on the squads page (en.wikipedia). R-164: 1956 South American Championship squad of uruguay (club printed 'Danubio'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "mirto-davoine-1933",
@@ -177998,9 +178006,10 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia). R-164: 1955 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "omar-mendez-1934",
@@ -178010,9 +178019,10 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
     ],
-    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia). R-164: 1957 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "karl-giesser-1928-2",
@@ -178757,5 +178767,2618 @@
       "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
     ],
     "notes": "R-161: 1954 World Cup squad of Belgium (club printed 'Daring Club'); birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-bagnato-1924",
+    "firstName": "Luis",
+    "lastName": "Bagnato",
+    "born": "1924-05-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'Banfield'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "arnaldo-balay-1928",
+    "firstName": "Arnaldo",
+    "lastName": "Balay",
+    "born": "1928-09-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ricardo-bonelli-1932",
+    "firstName": "Ricardo",
+    "lastName": "Bonelli",
+    "born": "1932-10-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-cecconato-1930",
+    "firstName": "Carlos",
+    "lastName": "Cecconato",
+    "born": "1930-01-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "osvaldo-cruz-1931",
+    "firstName": "Osvaldo",
+    "lastName": "Cruz",
+    "born": "1931-05-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ernesto-cucchiaroni-1927",
+    "firstName": "Ernesto",
+    "lastName": "Cucchiaroni",
+    "born": "1927-11-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-dellacha-1926",
+    "firstName": "Pedro",
+    "lastName": "Dellacha",
+    "born": "1926-07-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ernesto-grillo-1929",
+    "firstName": "Ernesto",
+    "lastName": "Grillo",
+    "born": "1929-10-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-leguia-1865",
+    "firstName": "Guillermo",
+    "lastName": "Leguía",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'San Lorenzo'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "francisco-lombardo-1925",
+    "firstName": "Francisco",
+    "lastName": "Lombardo",
+    "born": "1925-06-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roque-marrapodi-1919",
+    "firstName": "Roqué",
+    "lastName": "Marrapodi",
+    "born": "1919-06-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'Ferro Carril Oeste'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rodolfo-micheli-1930",
+    "firstName": "Rodolfo",
+    "lastName": "Micheli",
+    "born": "1930-04-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eliseo-mourino-1927",
+    "firstName": "Eliseo",
+    "lastName": "Mouriño",
+    "born": "1927-06-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-musimessi-1924",
+    "firstName": "Julio",
+    "lastName": "Musimessi",
+    "born": "1924-07-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pascasio-sola-1928",
+    "firstName": "Pascasio",
+    "lastName": "Sola",
+    "born": "1928-11-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "federico-vairo-1930",
+    "firstName": "Federico",
+    "lastName": "Vairo",
+    "born": "1930-01-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rodolfo-almeyda-1923",
+    "firstName": "Rodolfo",
+    "lastName": "Almeyda",
+    "born": "1923-06-10",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of chile (club printed 'Palestino'). Birth as printed on the squads page (en.wikipedia); the pages differ (1923-06-10 v 1923-07-05), the first season's value is kept."
+  },
+  {
+    "id": "guillermo-diaz-carmona-1926",
+    "firstName": "Guillermo",
+    "lastName": "Díaz Carmona",
+    "born": "1926-06-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of chile (club printed 'Santiago Morning'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-diaz-zambrano-1930",
+    "firstName": "Guillermo",
+    "lastName": "Díaz Zambrano",
+    "born": "1930-12-29",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of chile (club printed 'Palestino'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "misael-escuti-1926",
+    "firstName": "Misael",
+    "lastName": "Escuti",
+    "born": "1926-12-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia); the pages differ (1926-12-20 v 1928-12-20), the first season's value is kept."
+  },
+  {
+    "id": "carlos-espinoza-1928",
+    "firstName": "Carlos",
+    "lastName": "Espinoza",
+    "born": "1928-04-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of chile (club printed 'Everton'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sergio-espinoza-1928",
+    "firstName": "Sergio",
+    "lastName": "Espinoza",
+    "born": "1928-12-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jaime-ramirez-1931",
+    "firstName": "Jaime",
+    "lastName": "Ramírez",
+    "born": "1931-08-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hernan-rodriguez-1933",
+    "firstName": "Hernán",
+    "lastName": "Rodríguez",
+    "born": "1933-05-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-valjalo-1926",
+    "firstName": "Antonio",
+    "lastName": "Valjalo",
+    "born": "1926-05-06",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-vera-1929",
+    "firstName": "Luis",
+    "lastName": "Vera",
+    "born": "1929-12-29",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-alume-1923",
+    "firstName": "Carlos",
+    "lastName": "Alume",
+    "born": "1923-01-02",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "marcial-astudillo-1865",
+    "firstName": "Marcial",
+    "lastName": "Astudillo",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "climaco-canarte-1936",
+    "firstName": "Clímaco",
+    "lastName": "Cañarte",
+    "born": "1936-02-05",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1957 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia); the pages differ (1936-02-05 v 1933-09-16), the first season's value is kept."
+  },
+  {
+    "id": "luis-drouet-1865",
+    "firstName": "Luis",
+    "lastName": "Drouet",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "geronimo-gando-1865",
+    "firstName": "Gerónimo",
+    "lastName": "Gando",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "romulo-gomez-1934",
+    "firstName": "Rómulo",
+    "lastName": "Gómez",
+    "born": "1934-06-06",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "honorato-gonzabay-1929",
+    "firstName": "Honorato",
+    "lastName": "Gonzabay",
+    "born": "1929-01-02",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1957 South American Championship squad of ecuador (club printed 'Unión Valdez', 'Valdez'). Birth as printed on the squads page (en.wikipedia); the pages differ (1929-01-02 v 1929-12-29), the first season's value is kept."
+  },
+  {
+    "id": "isidro-matute-1930",
+    "firstName": "Isidro",
+    "lastName": "Matute",
+    "born": "1930-05-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1957 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hugo-mejia-1931",
+    "firstName": "Hugo",
+    "lastName": "Mejia",
+    "born": "1931-11-25",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "colon-merizalde-1931",
+    "firstName": "Colón",
+    "lastName": "Merizalde",
+    "born": "1931-05-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-saeteros-1865",
+    "firstName": "Mario",
+    "lastName": "Saeteros",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed 'Patria'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "elias-gereneldo-trivino-1931",
+    "firstName": "Elías Gereneldo",
+    "lastName": "Triviño",
+    "born": "1931-07-20",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ricardo-valencia-1927",
+    "firstName": "Ricardo",
+    "lastName": "Valencia",
+    "born": "1927-02-16",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "washington-villacreses-1931",
+    "firstName": "Washington",
+    "lastName": "Villacreses",
+    "born": "1931-02-17",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of ecuador (club printed none). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-bautista-aguero-1935",
+    "firstName": "Juan Bautista",
+    "lastName": "Agüero",
+    "born": "1935-06-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rogelio-bedoya-1865",
+    "firstName": "Rogelio",
+    "lastName": "Bedoya",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Libertad'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "honorio-casco-1865",
+    "firstName": "Honorio",
+    "lastName": "Casco",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "eligio-echague-1938",
+    "firstName": "Eligio",
+    "lastName": "Echagüe",
+    "born": "1938-12-31",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia); the pages differ (1938-12-31 v 1931-12-31), the first season's value is kept."
+  },
+  {
+    "id": "celso-gonzalez-1865",
+    "firstName": "Celso",
+    "lastName": "González",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "hermes-gonzalez-1935",
+    "firstName": "Hermes",
+    "lastName": "González",
+    "born": "1935-04-06",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "joel-jovellanos-1932",
+    "firstName": "Joel",
+    "lastName": "Jovellanos",
+    "born": "1932-09-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "eulogio-martinez-1935",
+    "firstName": "Eulogio",
+    "lastName": "Martínez",
+    "born": "1935-06-11",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-parodi-1932",
+    "firstName": "José",
+    "lastName": "Parodi",
+    "born": "1932-08-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Sportivo Luqueño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ivon-poisson-1865",
+    "firstName": "Ivón",
+    "lastName": "Poisson",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Olimpia'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "oppe-quinonez-1933",
+    "firstName": "Oppe",
+    "lastName": "Quiñónez",
+    "born": "1933-03-25",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "maximo-rolon-1934",
+    "firstName": "Máximo",
+    "lastName": "Rolón",
+    "born": "1934-11-18",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "dario-segovia-1932",
+    "firstName": "Darío",
+    "lastName": "Segovia",
+    "born": "1932-03-18",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of paraguay (club printed 'Sol de América'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "andres-bedoya-1928",
+    "firstName": "Andrés",
+    "lastName": "Bedoya",
+    "born": "1928-11-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of peru (club printed 'Atlético Chalaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alberto-garrido-1865",
+    "firstName": "Alberto",
+    "lastName": "Garrido",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of peru (club printed none). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "alberto-loret-de-mola-1928",
+    "firstName": "Alberto",
+    "lastName": "Loret de Mola",
+    "born": "1928-01-13",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of peru (club printed 'Universitario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "agapito-perales-1919",
+    "firstName": "Agapito",
+    "lastName": "Perales",
+    "born": "1919-03-14",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of peru (club printed 'Sporting Tabaco'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-salas-1935",
+    "firstName": "Víctor",
+    "lastName": "Salas",
+    "born": "1935-03-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of peru (club printed 'Universitario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "omar-abreo-1865",
+    "firstName": "Omar",
+    "lastName": "Abreo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Liverpool'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "carlos-carranza-1928",
+    "firstName": "Carlos",
+    "lastName": "Carranza",
+    "born": "1928-11-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956, 1957 South American Championship squad of uruguay (club printed 'Cerro'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alberto-chagas-1865",
+    "firstName": "Alberto",
+    "lastName": "Chagas",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Nacional'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "hector-demarco-1936",
+    "firstName": "Héctor",
+    "lastName": "Demarco",
+    "born": "1936-05-31",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia); the pages differ (1936-05-31 v 1936-02-12), the first season's value is kept."
+  },
+  {
+    "id": "guillermo-escalada-1936",
+    "firstName": "Guillermo",
+    "lastName": "Escalada",
+    "born": "1936-04-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1956 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "americo-galvan-1865",
+    "firstName": "Américo",
+    "lastName": "Galván",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Peñarol'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "waldemar-gonzalez-1927",
+    "firstName": "Waldemar",
+    "lastName": "González",
+    "born": "1927-03-28",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "caledonio-rey-1865",
+    "firstName": "Caledonio",
+    "lastName": "Rey",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'River Plate'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "walter-taibo-1931",
+    "firstName": "Walter",
+    "lastName": "Taibo",
+    "born": "1931-03-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955, 1957 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "omar-tejera-1865",
+    "firstName": "Omar",
+    "lastName": "Tejera",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1955 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "jose-garcia-perez-1921",
+    "firstName": "José",
+    "lastName": "García Pérez",
+    "born": "1921-12-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-lojacono-1935",
+    "firstName": "Francisco",
+    "lastName": "Lojacono",
+    "born": "1935-12-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Gimnasia y Esgrima (LP)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-pentrelli-1932",
+    "firstName": "Luis",
+    "lastName": "Pentrelli",
+    "born": "1932-06-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Gimnasia y Esgrima (LP)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "omar-sivori-1935",
+    "firstName": "Omar",
+    "lastName": "Sívori",
+    "born": "1935-10-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-varacka-1932",
+    "firstName": "José",
+    "lastName": "Varacka",
+    "born": "1932-05-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-zarate-1932",
+    "firstName": "Roberto",
+    "lastName": "Zárate",
+    "born": "1932-12-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://www.wikidata.org/wiki/Q2403202"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Wikidata Q2403202 confirms the birth date 1932-12-15."
+  },
+  {
+    "id": "alfredo-ramos-1924",
+    "firstName": "Alfredo",
+    "lastName": "Ramos",
+    "born": "1924-10-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alvaro-1931",
+    "firstName": "",
+    "lastName": "Álvaro",
+    "born": "1931-09-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Álvaro"
+  },
+  {
+    "id": "canhoteiro-1932",
+    "firstName": "",
+    "lastName": "Canhoteiro",
+    "born": "1932-09-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Canhoteiro"
+  },
+  {
+    "id": "nilton-de-sordi-1931",
+    "firstName": "Nílton",
+    "lastName": "de Sordi",
+    "born": "1931-02-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "emanuele-del-vecchio-1934",
+    "firstName": "Emanuele",
+    "lastName": "Del Vecchio",
+    "born": "1934-09-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "formiga-1930",
+    "firstName": "",
+    "lastName": "Formiga",
+    "born": "1930-11-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Formiga"
+  },
+  {
+    "id": "juliao-1929",
+    "firstName": "",
+    "lastName": "Julião",
+    "born": "1929-04-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Julião"
+  },
+  {
+    "id": "nestor-1926",
+    "firstName": "",
+    "lastName": "Nestor",
+    "born": "1926-06-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'XV de Jaú'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Nestor"
+  },
+  {
+    "id": "olavo-1927",
+    "firstName": "",
+    "lastName": "Olavo",
+    "born": "1927-11-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Olavo"
+  },
+  {
+    "id": "paulo-martorano-1933",
+    "firstName": "Paulo",
+    "lastName": "Martorano",
+    "born": "1933-05-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Guarani'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-belangero-1928",
+    "firstName": "Roberto",
+    "lastName": "Belangero",
+    "born": "1928-06-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "tite-1930",
+    "firstName": "",
+    "lastName": "Tite",
+    "born": "1930-06-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Tite"
+  },
+  {
+    "id": "zezinho-1930",
+    "firstName": "",
+    "lastName": "Zezinho",
+    "born": "1930-06-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Zezinho"
+  },
+  {
+    "id": "zito-1932",
+    "firstName": "",
+    "lastName": "Zito",
+    "born": "1932-08-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Zito"
+  },
+  {
+    "id": "carlos-cubillos-1929",
+    "firstName": "Carlos",
+    "lastName": "Cubillos",
+    "born": "1929-12-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of chile (club printed 'Unión Española'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-fernandez-1928",
+    "firstName": "José",
+    "lastName": "Fernández",
+    "born": "1928-02-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of chile (club printed 'Palestino'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sergio-goity-1930",
+    "firstName": "Sergio",
+    "lastName": "Goity",
+    "born": "1930-02-21",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of chile (club printed 'Palestino'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-nitsche-1930",
+    "firstName": "Francisco",
+    "lastName": "Nitsche",
+    "born": "1930-11-04",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of chile (club printed 'Unión Española'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "leonel-sanchez-1936",
+    "firstName": "Leonel",
+    "lastName": "Sánchez",
+    "born": "1936-04-25",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of chile (club printed 'Universidad de Chile'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "edelmiro-arevalo-1929",
+    "firstName": "Edelmiro",
+    "lastName": "Arévalo",
+    "born": "1929-01-07",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-benitez-1865",
+    "firstName": "Manuel",
+    "lastName": "Benítez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Olimpia'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "higinio-benitez-casco-1865",
+    "firstName": "Higinio",
+    "lastName": "Benítez Casco",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Libertad'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "asuncion-caballero-1932",
+    "firstName": "Asunción",
+    "lastName": "Caballero",
+    "born": "1932-05-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Presidente Hayes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "joel-cabrera-1933",
+    "firstName": "Joel",
+    "lastName": "Cabrera",
+    "born": "1933-04-20",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "enrique-jara-saguier-1934",
+    "firstName": "Enrique",
+    "lastName": "Jara Saguier",
+    "born": "1934-07-12",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "manuel-lugo-1865",
+    "firstName": "Manuel",
+    "lastName": "Lugo",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Sportivo Luqueño'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "albino-ricardo-1865",
+    "firstName": "Albino",
+    "lastName": "Ricardo",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Cerro Porteño'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "ruperto-torres-1865",
+    "firstName": "Ruperto",
+    "lastName": "Torres",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Olimpia'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "alfredo-vega-1935",
+    "firstName": "Alfredo",
+    "lastName": "Vega",
+    "born": "1935-02-02",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "isaac-andrade-1937",
+    "firstName": "Isaac",
+    "lastName": "Andrade",
+    "born": "1937-07-13",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rene-gutierrez-1865",
+    "firstName": "René",
+    "lastName": "Gutiérrez",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of peru (club printed 'Universitario'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "juan-seminario-1936",
+    "firstName": "Juan",
+    "lastName": "Seminario",
+    "born": "1936-07-22",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jacinto-villalba-1924",
+    "firstName": "Jacinto",
+    "lastName": "Villalba",
+    "born": "1924-02-08",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of peru (club printed 'Universitario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "dimas-zegarra-1932",
+    "firstName": "Dimas",
+    "lastName": "Zegarra",
+    "born": "1932-12-19",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of peru (club printed 'Universitario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfonso-auscarriaga-1927",
+    "firstName": "Alfonso",
+    "lastName": "Auscarriaga",
+    "born": "1927-09-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Danubio'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ladislao-brazionis-1929",
+    "firstName": "Ladislao",
+    "lastName": "Brazionis",
+    "born": "1929-06-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-correa-1936",
+    "firstName": "Carlos",
+    "lastName": "Correa",
+    "born": "1936-04-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of uruguay (club printed 'Danubio'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-chavez-1865",
+    "firstName": "Carlos",
+    "lastName": "Chávez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Liverpool'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "roque-fernandez-1927",
+    "firstName": "Roque",
+    "lastName": "Fernández",
+    "born": "1927",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia); only the year is printed."
+  },
+  {
+    "id": "washington-manghini-1865",
+    "firstName": "Washington",
+    "lastName": "Manghini",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Danubio'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "daniel-melgarejo-1865",
+    "firstName": "Daniel",
+    "lastName": "Melgarejo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Danubio'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "luis-alberto-miramontes-1928",
+    "firstName": "Luis Alberto",
+    "lastName": "Miramontes",
+    "born": "1928-12-15",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-pirez-1865",
+    "firstName": "Luis",
+    "lastName": "Pírez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of uruguay (club printed 'Racing'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "walter-roque-1937",
+    "firstName": "Walter",
+    "lastName": "Roque",
+    "born": "1937-05-08",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956, 1957 South American Championship squad of uruguay (club printed 'Rampla Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-valentin-angelillo-1937",
+    "firstName": "Antonio Valentín",
+    "lastName": "Angelillo",
+    "born": "1937-09-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-benegas-1923",
+    "firstName": "Jorge",
+    "lastName": "Benegas",
+    "born": "1923-04-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-brookes-1938",
+    "firstName": "Roberto",
+    "lastName": "Brookes",
+    "born": "1938-01-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-alberto-castro-1934",
+    "firstName": "Juan Alberto",
+    "lastName": "Castro",
+    "born": "1934-07-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "oreste-corbatta-1936",
+    "firstName": "Oreste",
+    "lastName": "Corbatta",
+    "born": "1936-03-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "osvaldo-hector-cruz-1931",
+    "firstName": "Osvaldo Héctor",
+    "lastName": "Cruz",
+    "born": "1931-05-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hector-de-bourgoing-1934",
+    "firstName": "Héctor",
+    "lastName": "De Bourgoing",
+    "born": "1934-07-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Tigre'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "pedro-rodolfo-dellacha-1926",
+    "firstName": "Pedro Rodolfo",
+    "lastName": "Dellacha",
+    "born": "1926-07-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rogelio-antonio-dominguez-1931",
+    "firstName": "Rogelio Antonio",
+    "lastName": "Domínguez",
+    "born": "1931-03-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-gimenez-1927",
+    "firstName": "Juan",
+    "lastName": "Giménez",
+    "born": "1927-02-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-hector-guidi-1930",
+    "firstName": "Juan Hector",
+    "lastName": "Guidi",
+    "born": "1930-07-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Lanús'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "miguel-juarez-1931",
+    "firstName": "Miguel",
+    "lastName": "Juárez",
+    "born": "1931-09-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "david-inigo-1934",
+    "firstName": "David",
+    "lastName": "Iñigo",
+    "born": "1934-06-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "oscar-mantegari-1928",
+    "firstName": "Oscar",
+    "lastName": "Mantegari",
+    "born": "1928-10-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "humberto-maschio-1937",
+    "firstName": "Humberto",
+    "lastName": "Maschio",
+    "born": "1937-02-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "federico-pizarro-1927",
+    "firstName": "Federico",
+    "lastName": "Pizarro",
+    "born": "1927-01-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-roma-1932",
+    "firstName": "Antonio",
+    "lastName": "Roma",
+    "born": "1932-07-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Ferro Carril Oeste'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-sanfilippo-1935",
+    "firstName": "José",
+    "lastName": "Sanfilippo",
+    "born": "1935-05-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "angel-schandlein-1930",
+    "firstName": "Ángel",
+    "lastName": "Schandlein",
+    "born": "1930-08-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Gimnasia y Esgrima (LP)'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hilderaldo-bellini-1930",
+    "firstName": "Hilderaldo",
+    "lastName": "Bellini",
+    "born": "1930-06-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Vasco da Gama'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "claudio-1922",
+    "firstName": "",
+    "lastName": "Cláudio",
+    "born": "1922-07-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Cláudio"
+  },
+  {
+    "id": "dino-sani-1932",
+    "firstName": "Dino",
+    "lastName": "Sani",
+    "born": "1932-05-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'São Paulo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "edgar-1932",
+    "firstName": "",
+    "lastName": "Édgar",
+    "born": "1932-08-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'América Mineiro'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Édgar"
+  },
+  {
+    "id": "edson-1933",
+    "firstName": "",
+    "lastName": "Édson",
+    "born": "1933-03-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'América-RJ'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Édson"
+  },
+  {
+    "id": "evaristo-1933",
+    "firstName": "",
+    "lastName": "Evaristo",
+    "born": "1933-07-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Flamengo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Evaristo"
+  },
+  {
+    "id": "garrincha-1933",
+    "firstName": "",
+    "lastName": "Garrincha",
+    "born": "1933-10-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Botafogo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Garrincha"
+  },
+  {
+    "id": "joel-1931",
+    "firstName": "",
+    "lastName": "Joel",
+    "born": "1931-11-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Flamengo'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Joel"
+  },
+  {
+    "id": "oreco-1932",
+    "firstName": "",
+    "lastName": "Oreco",
+    "born": "1932-06-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Internacional'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Oreco"
+  },
+  {
+    "id": "pepe-1935",
+    "firstName": "",
+    "lastName": "Pepe",
+    "born": "1935-02-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Pepe"
+  },
+  {
+    "id": "zozimo-1932",
+    "firstName": "",
+    "lastName": "Zózimo",
+    "born": "1932-06-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of brazil (club printed 'Bangu'). Birth as printed on the squads page (en.wikipedia).",
+    "knownAs": "Zózimo"
+  },
+  {
+    "id": "raul-aguila-1930",
+    "firstName": "Raúl",
+    "lastName": "Águila",
+    "born": "1930-09-16",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "gonzalo-carrasco-1935",
+    "firstName": "Gonzalo",
+    "lastName": "Carrasco",
+    "born": "1935-07-28",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Green Cross'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "daniel-morales-1928",
+    "firstName": "Daniel",
+    "lastName": "Morales",
+    "born": "1928-04-23",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-ortiz-1936",
+    "firstName": "Mario",
+    "lastName": "Ortiz",
+    "born": "1936-01-28",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Palestino'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "caupolican-pena-1930",
+    "firstName": "Caupolicán",
+    "lastName": "Peña",
+    "born": "1930-09-15",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Colo-Colo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jesus-pico-1935",
+    "firstName": "Jesús",
+    "lastName": "Picó",
+    "born": "1935-04-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Santiago Wanderers'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-torres-1931-2",
+    "firstName": "Mario",
+    "lastName": "Torres",
+    "born": "1931-06-20",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Audax Italiano'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "sergio-valdes-1933",
+    "firstName": "Sergio",
+    "lastName": "Valdés",
+    "born": "1933-03-09",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Magallanes'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "carlos-verdejo-1928",
+    "firstName": "Carlos",
+    "lastName": "Verdejo",
+    "born": "1928-08-12",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of chile (club printed 'Deportes La Serena'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "faustino-abadia-1865",
+    "firstName": "Faustino",
+    "lastName": "Abadía",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "humberto-alvarez-1929",
+    "firstName": "Humberto",
+    "lastName": "Álvarez",
+    "born": "1929-06-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Atlético Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-andrade-1865",
+    "firstName": "Julio",
+    "lastName": "Andrade",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Cúcuta Deportivo'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "julio-aragon-1927",
+    "firstName": "Julio",
+    "lastName": "Aragón",
+    "born": "1927-07-18",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ingerman-benitez-1865",
+    "firstName": "Ingerman",
+    "lastName": "Benítez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "alejandro-carrillo-1931",
+    "firstName": "Alejandro",
+    "lastName": "Carrillo",
+    "born": "1931-02-22",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Atlético Quindío'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ricardo-diaz-1932",
+    "firstName": "Ricardo",
+    "lastName": "Díaz",
+    "born": "1932-08-07",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Atlético Quindío'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rodolfo-escobar-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Escobar",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "delio-gamboa-1936",
+    "firstName": "Delio",
+    "lastName": "Gamboa",
+    "born": "1936-01-28",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Atlético Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jaime-gutierrez-1930",
+    "firstName": "Jaime",
+    "lastName": "Gutiérrez",
+    "born": "1930-02-28",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Atlético Quindío'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-mendoza-1865",
+    "firstName": "Guillermo",
+    "lastName": "Mendoza",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "lauro-mosquera-1865",
+    "firstName": "Lauro",
+    "lastName": "Mosquera",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Independiente Medellín'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "luis-alberto-rubio-1929",
+    "firstName": "Luis Alberto",
+    "lastName": "Rubio",
+    "born": "1929-02-28",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "israel-sanchez-1865",
+    "firstName": "Israel",
+    "lastName": "Sánchez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "jaime-silva-1935",
+    "firstName": "Jaime",
+    "lastName": "Silva",
+    "born": "1935-10-10",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Santa Fe'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rogelio-sinisterra-1865",
+    "firstName": "Rogelio",
+    "lastName": "Sinisterra",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Deportivo Pereira'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "luis-alberto-valencia-1865",
+    "firstName": "Luis Alberto",
+    "lastName": "Valencia",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Deportivo Manizales'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "roaldo-viafara-1926",
+    "firstName": "Roaldo",
+    "lastName": "Viáfara",
+    "born": "1926-05-23",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'América de Cali'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "francisco-zuluaga-1929",
+    "firstName": "Francisco",
+    "lastName": "Zuluaga",
+    "born": "1929-02-02",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of colombia (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "raul-arguello-1936",
+    "firstName": "Raúl",
+    "lastName": "Argüello",
+    "born": "1936-05-01",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-balseca-1933",
+    "firstName": "José",
+    "lastName": "Balseca",
+    "born": "1933-07-18",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "julio-caisaguano-1931",
+    "firstName": "Julio",
+    "lastName": "Caisaguano",
+    "born": "1931-05-12",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Unión Valdez'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jaime-galarza-1934",
+    "firstName": "Jaime",
+    "lastName": "Galarza",
+    "born": "1934-11-07",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Patria'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jorge-larraz-1937",
+    "firstName": "Jorge",
+    "lastName": "Larraz",
+    "born": "1937-04-12",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luciano-macias-1935",
+    "firstName": "Luciano",
+    "lastName": "Macías",
+    "born": "1935-05-28",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ezio-martinez-1930",
+    "firstName": "Ezio",
+    "lastName": "Martínez",
+    "born": "1930-09-11",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Patria'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-colon-merizalde-1931",
+    "firstName": "Antonio Colón",
+    "lastName": "Merizalde",
+    "born": "1931-05-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Patria'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jupiter-miranda-1926",
+    "firstName": "Júpiter",
+    "lastName": "Miranda",
+    "born": "1926-12-27",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "hugo-pardo-1930",
+    "firstName": "Hugo",
+    "lastName": "Pardo",
+    "born": "1930-09-17",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Unión Valdez'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "gonzalo-salcedo-1935",
+    "firstName": "Gonzalo",
+    "lastName": "Salcedo",
+    "born": "1935-04-26",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "cipriano-yu-lee-1933",
+    "firstName": "Cipriano",
+    "lastName": "Yu Lee",
+    "born": "1933-09-16",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "victor-benitez-1935",
+    "firstName": "Víctor",
+    "lastName": "Benítez",
+    "born": "1935-10-30",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "alfredo-cavero-1923",
+    "firstName": "Alfredo",
+    "lastName": "Cavero",
+    "born": "1923-04-16",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Sporting Cristal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rigoberto-felandro-1924",
+    "firstName": "Rigoberto",
+    "lastName": "Felandro",
+    "born": "1924-01-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "guillermo-fleming-1934",
+    "firstName": "Guillermo",
+    "lastName": "Fleming",
+    "born": "1934-04-09",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "juan-joya-1934",
+    "firstName": "Juan",
+    "lastName": "Joya",
+    "born": "1934-02-25",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "mario-minaya-1865",
+    "firstName": "Mario",
+    "lastName": "Minaya",
+    "born": "1865",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Universitario'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "dante-rovai-1928",
+    "firstName": "Dante",
+    "lastName": "Rovai",
+    "born": "1928-06-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Sporting Cristal'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "daniel-ruiz-1933",
+    "firstName": "Daniel",
+    "lastName": "Ruiz",
+    "born": "1933-09-16",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of peru (club printed 'Universitario'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roger-bernardico-1935",
+    "firstName": "Roger",
+    "lastName": "Bernardico",
+    "born": "1935-07-28",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Cerro'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-campero-1865",
+    "firstName": "Luis",
+    "lastName": "Campero",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Liverpool'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "jesus-mario-castro-1937",
+    "firstName": "Jesús Mario",
+    "lastName": "Castro",
+    "born": "1937-10-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Sud América'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "ariel-fernandez-1865",
+    "firstName": "Ariel",
+    "lastName": "Fernández",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Cerro'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "nestor-goncalves-1936",
+    "firstName": "Néstor",
+    "lastName": "Gonçalves",
+    "born": "1936-04-27",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Peñarol'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "edgardo-gonzalez-1936",
+    "firstName": "Edgardo",
+    "lastName": "González",
+    "born": "1936-09-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Liverpool'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "jose-lescano-1865",
+    "firstName": "José",
+    "lastName": "Lescano",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Danubio'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "walter-marichal-1935",
+    "firstName": "Walter",
+    "lastName": "Marichal",
+    "born": "1935-04-18",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "valentin-percincula-1865",
+    "firstName": "Valentín",
+    "lastName": "Percíncula",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Cerro'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "rodolfo-pippo-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Pippo",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Cerro'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "jose-sasia-1933",
+    "firstName": "José",
+    "lastName": "Sasía",
+    "born": "1933-12-27",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Defensor Sporting'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "oscar-vilarino-1865",
+    "firstName": "Oscar",
+    "lastName": "Vilariño",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of uruguay (club printed 'Cerro'). No birth date printed on the page: 1865 placeholder."
+  },
+  {
+    "id": "pedro-manfredini-1935",
+    "firstName": "Pedro",
+    "lastName": "Manfredini",
+    "born": "1935-09-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1386002"
+    ],
+    "notes": "R-164: birth 1935-09-07 from Wikidata Q1386002 (exact English label, footballer, club in his Wikidata club list); Racing Club (1958 top scorer, 19)."
+  },
+  {
+    "id": "oscar-massei-1934",
+    "firstName": "Oscar",
+    "lastName": "Massei",
+    "born": "1934-09-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3357018"
+    ],
+    "notes": "R-164: birth 1934-09-29 from Wikidata Q3357018 (exact English label, footballer, club in his Wikidata club list); Rosario Central (1955 top scorer, 21)."
+  },
+  {
+    "id": "alfredo-rojas-1937",
+    "firstName": "Alfredo",
+    "lastName": "Rojas",
+    "born": "1937-02-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q972193"
+    ],
+    "notes": "R-164: birth 1937-02-20 from Wikidata Q972193 (exact English label, footballer, club in his Wikidata club list); Lanús (1958, 22 goals)."
+  },
+  {
+    "id": "eugenio-calla-1934",
+    "firstName": "Eugenio",
+    "lastName": "Callá",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q9255830"
+    ],
+    "notes": "R-164: birth 1934 from Wikidata Q9255830 (exact English label, footballer, club in his Wikidata club list); Argentinos Juniors (1958, 20 goals); Wikidata lists two birth dates, 1934-01-01 and 1934-11-30, so only 1934 is kept."
   }
 ]

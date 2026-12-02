@@ -29,3 +29,25 @@ Every league table with W/D/L printed (30 of 32 events; Paulista 1956 and Paragu
 1. Copa América 1959 (Argentina, two tournaments, 1959 extraordinary in Ecuador) and Brazil's Copa Roca 1957 (Pelé's cap), plus the Taça Brasil 1959 start.
 2. Peru, Chile and Colombia club depth: Mariscal Sucre, Carlos Concha, Porvenir Miraflores, Rangers, O'Higgins, San Luis, Ferrobádminton, Deportes Tolima, Atlético Bucaramanga, Atlético Manizales, Libertad de Barranquilla, Sud América (Montevideo), Fénix, Valdez, Patria (club records + es histories).
 3. RSSSF or another source for Paraguay 1956-58 tables and the 1956 Paulista table; Wikidata births for the rest of the league top scorers (Loiácono, Sanfilippo, Bayo, Albella, Moreno, Villarroel, Marino, Hernández, Pedersen: the single batch returned no usable club match for them).
+
+## Fold (R-164, 2026-12-02)
+- `incoming/R-164/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 89 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 212 new, 0 identical, 8 differing, 0 squads unioned
+- `seasons/1955/squads.json`: 35 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956/squads.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957/squads.json`: 53 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `carlos-borges-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luis-cruz-1925` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-leopardi-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `maurinho-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `julio-maceiras-1926` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `indio-1931` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paulinho-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `omar-mendez-1934` differs from the top-level record (top-level kept, sources/notes merged)

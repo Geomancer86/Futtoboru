@@ -5269,5 +5269,51 @@
       "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup"
     ],
     "notes": "R-161: no opening day printed; attendance of the 1954 match 26,000 on this page and 24,000 on the Group 4 page."
+  },
+  {
+    "id": "estadio-atanasio-girardot",
+    "name": "Estadio Atanasio Girardot",
+    "description": "Medellín's stadium, home of Independiente Medellín; opened on 19 March 1953.",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Independiente_Medell%C3%ADn"
+    ],
+    "notes": "R-164: opening 19 March 1953 and capacity 46,000 as printed on the Independiente Medellín page (infobox, present-day figure); no coordinates printed.",
+    "opened": 1953,
+    "capacity": 46000
+  },
+  {
+    "id": "estadio-alberto-mora-mora",
+    "name": "Estadio Alberto Mora Mora",
+    "description": "Pereira's stadium of the 1949-58 era, home of Deportivo Pereira, nicknamed 'El Fortín de Libaré'.",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Pereira"
+    ],
+    "notes": "R-164: capacity 10,000 as printed on the Deportivo Pereira page; no opening date or coordinates printed. The club's present ground is the Estadio Hernán Ramírez Villegas (opened 1 May 1971, 30,297).",
+    "capacity": 10000
+  },
+  {
+    "id": "estadio-la-portada-la-serena",
+    "name": "Estadio La Portada",
+    "description": "La Serena's stadium, home of Deportes La Serena (Av. Estadio 1440).",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_de_Deportes_La_Serena"
+    ],
+    "notes": "R-164: capacity 18,500 in the infobox, 18,501 in the text of the Deportes La Serena page (present-day); no opening date or coordinates printed.",
+    "capacity": 18500
+  },
+  {
+    "id": "estadio-zezinho-magalhaes-jau",
+    "name": "Estádio Zezinho Magalhães",
+    "description": "Jaú's stadium, home of XV de Jaú; its first match was played on 15 August 1973.",
+    "ownedByClub": false,
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Ja%C3%BA)"
+    ],
+    "notes": "R-164: the page gives no opening date; the club built it during its period of inactivity (1968-1975) and lost the first match there 2-1 to Juventus on 15 August 1973 (Dejair Godoy scored the first goal in its history); capacity 12,978 in the infobox, 'cerca de 13 mil' in the text. Not the ground the club used in 1955-58.",
+    "opened": 1973,
+    "capacity": 12978
   }
 ]
