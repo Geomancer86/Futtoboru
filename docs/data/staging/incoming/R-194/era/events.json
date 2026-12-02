@@ -644,6 +644,378 @@
     "notes": "R-194: Belgian First Division 1973-74 final table (P W D L GF GA Pts): Anderlecht 30 17 7 6 72 38 41; Royal Antwerp 30 15 9 6 48 33 39; RWD Molenbeek 30 13 13 4 50 25 39; Standard Liege 30 12 10 8 43 30 34; Club Brugge 30 13 6 11 61 43 32; RFC Liege 30 10 11 9 42 42 31; Mechelen 30 10 11 9 34 35 31; Cercle Brugge 30 8 11 11 46 48 27; Waregem 30 8 11 11 38 49 27; Beveren 30 7 13 10 24 30 27; Beringen 30 9 8 13 29 48 26; Diest 30 8 10 12 44 51 26; Beerschot 30 8 10 12 36 47 26; Berchem Sport 30 7 12 11 33 45 26; Lierse 30 6 13 11 35 51 25; Sint-Truidense 30 6 11 13 30 50 23. Champions Anderlecht; Sint-Truidense marked relegated on the page; no top scorer on the page. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
   },
   {
+    "id": "press-1971-0630-nemzeti-bajnoksag-i-1970-71-ujpesti-dozsa-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-nemzeti-bajnoksag-i-1970-71-ujpesti-dozsa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-194: Hungarian Nemzeti Bajnoksag I 1970-71 final table (P W D L GF GA Pts): Ujpesti Dozsa 30 18 7 5 71 29 51; Ferencvaros 30 16 9 5 52 26 49; Vasas 30 19 3 8 61 25 47; Budapest Honved 30 14 8 8 54 37 43; MTK Budapest 30 10 13 7 46 35 40; Csepel 30 9 14 7 35 27 38; Salgotarjan 30 14 6 10 46 46 36; Tatabanyai Banyasz 30 12 6 12 47 35 34; Raba ETO Gyor 30 13 6 11 37 34 33; Videoton 30 9 12 9 29 33 33; Pecsi Dozsa 30 8 12 10 28 34 33; Diosgyor 30 10 7 13 24 46 32; Haladas 30 9 7 14 40 52 28; Komloi Banyasz 30 7 10 13 35 53 26; Dunaujvarosi Kohasz 30 3 7 20 23 69 17; SZEOL 30 3 5 22 28 75 12. Champions Ujpesti Dozsa; Dunaujvarosi Kohasz and SZEOL relegated; top scorer Mihaly Kozma (Budapest Honved), 25 goals. The points column includes bonus points from the 1970 Spring Championship (the page notes it), so 2W+D is not checked. Table checked in code: W+D+L=games, points in order, wins=losses, goals for=goals against (points not checked, see above); no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1972-0630-nemzeti-bajnoksag-i-1971-72-ujpesti-dozsa-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0630-nemzeti-bajnoksag-i-1971-72-ujpesti-dozsa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-194: Hungarian Nemzeti Bajnoksag I 1971-72 final table (P W D L GF GA Pts): Ujpesti Dozsa 30 20 6 4 78 30 46; Budapest Honved 30 16 7 7 51 26 39; Salgotarjan 30 15 9 6 51 39 39; Tatabanyai Banyasz 30 13 11 6 44 32 37; Ferencvaros 30 14 8 8 59 36 34; Vasas 30 12 8 10 51 46 32; Videoton 30 13 5 12 47 43 31; Komloi Banyasz 30 10 11 9 38 47 31; Csepel 30 11 8 11 35 38 30; Raba ETO Gyor 30 7 12 11 36 51 26; Pecsi Dozsa 30 6 13 11 22 28 25; Diosgyor 30 9 6 15 32 46 24; MTK Budapest 30 8 8 14 37 41 22; Egyetertes VM 30 5 13 12 26 35 21; Egri Dozsa 30 6 8 16 32 65 20; Haladas 30 4 5 21 27 63 13. Champions Ujpesti Dozsa; Egri Dozsa and Haladas relegated; top scorer Ferenc Bene (Ujpesti Dozsa), 29 goals. The page prints a 2-point deduction for Ferencvaros, MTK Budapest and Egyetertes VM, and records the Egyetertes VM v Ferencvaros and MTK Budapest v Egyetertes VM matches as losses for both sides (0-0), which is why wins and losses differ by 4. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; page defects: W!=L 169 173. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1973-0630-nemzeti-bajnoksag-i-1972-73-ujpesti-dozsa-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0630-nemzeti-bajnoksag-i-1972-73-ujpesti-dozsa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-194: Hungarian Nemzeti Bajnoksag I 1972-73 final table (P W D L GF GA Pts): Ujpesti Dozsa 30 21 4 5 81 21 46; Ferencvaros 30 17 7 6 60 31 41; Vasas 30 16 8 6 54 33 40; Budapest Honved 30 12 11 7 60 37 35; Videoton 30 15 5 10 46 39 35; Zalaegerszeg 30 13 7 10 42 37 33; Csepel 30 9 13 8 45 38 31; Raba ETO Gyor 30 14 2 14 46 51 30; MTK Budapest 30 8 11 11 36 49 27; Salgotarjan 30 9 7 14 40 50 25; Tatabanyai Banyasz 30 8 9 13 28 39 25; Pecsi Dozsa 30 7 11 12 27 41 25; Egyetertes VM 30 7 10 13 28 48 24; SZEOL 30 7 10 13 31 52 24; Diosgyor 30 5 10 15 20 50 20; Komloi Banyasz 30 5 9 16 24 52 19. Champions Ujpesti Dozsa; Diosgyor and Komloi Banyasz marked relegated (the page says the cited source does not confirm it); top scorer Ferenc Bene (Ujpesti Dozsa), 23 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1974-0630-nemzeti-bajnoksag-i-1973-74-ujpesti-dozsa-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0630-nemzeti-bajnoksag-i-1973-74-ujpesti-dozsa-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-194: Hungarian Nemzeti Bajnoksag I 1973-74 final table (P W D L GF GA Pts): Ujpesti Dozsa 30 18 6 6 75 33 42; Ferencvaros 30 15 9 6 54 29 39; Raba ETO Gyor 30 15 8 7 43 35 38; Videoton 30 15 7 8 39 31 37; Tatabanyai Banyasz 30 14 9 7 40 37 37; Budapest Honved 30 14 6 10 54 36 34; Pecsi MSC 30 12 10 8 29 26 34; Vasas 30 9 14 7 35 31 32; Salgotarjan 30 10 12 8 25 28 32; MTK Budapest 30 11 6 13 44 41 28; Csepel 30 10 7 13 35 43 27; Zalaegerszeg 30 10 4 16 28 44 24; Haladas 30 8 7 15 31 47 23; Egyetertes VM 30 4 15 11 25 48 23; SZEOL 30 5 10 15 28 45 20; Dorogi AC 30 2 6 22 23 54 10. Champions Ujpesti Dozsa; SZEOL and Dorogi AC relegated; top scorer Mihaly Kozma (Budapest Honved), 27 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1971-0630-ekstraklasa-1970-71-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-ekstraklasa-1970-71-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Ekstraklasa"
+    ],
+    "notes": "R-194: Polish Ekstraklasa 1970-71 final table (P W D L GF GA Pts): Gornik Zabrze 26 17 5 4 43 21 39; Legia Warsaw 26 14 6 6 39 20 34; Zaglebie Walbrzych 26 10 7 9 24 24 27; Pogon Szczecin 26 9 9 8 23 32 27; Ruch Chorzow 26 8 9 9 43 32 25; Szombierki Bytom 26 9 7 10 30 32 25; Zaglebie Sosnowiec 26 8 9 9 32 37 25; Wisla Krakow 26 8 9 9 26 36 25; Stal Rzeszow 26 6 12 8 34 26 24; Stal Mielec 26 8 8 10 27 33 24; Gwardia Warsaw 26 8 7 11 24 28 23; Polonia Bytom 26 5 13 8 15 22 23; ROW Rybnik 26 7 8 11 15 22 22; GKS Katowice 26 4 13 9 20 30 21. Champions Gornik Zabrze (ninth Polish title); ROW Rybnik and GKS Katowice relegated; top scorer Andrzej Jarosik (Zaglebie Sosnowiec), 13 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1972-0630-ekstraklasa-1971-72-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0630-ekstraklasa-1971-72-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Ekstraklasa"
+    ],
+    "notes": "R-194: Polish Ekstraklasa 1971-72 final table (P W D L GF GA Pts): Gornik Zabrze 26 14 9 3 45 23 37; Zaglebie Sosnowiec 26 13 7 6 31 26 33; Legia Warsaw 26 12 8 6 36 20 32; Ruch Chorzow 26 13 4 9 46 33 30; Stal Mielec 26 12 6 8 29 19 30; Gwardia Warsaw 26 11 6 9 28 21 28; Odra Opole 26 9 9 8 25 27 27; Zaglebie Walbrzych 26 9 8 9 22 21 26; Wisla Krakow 26 7 11 8 29 34 25; Polonia Bytom 26 5 11 10 19 31 21; Pogon Szczecin 26 8 4 14 24 37 20; LKS Lodz 26 3 13 10 24 39 19; Stal Rzeszow 26 4 10 12 20 32 18; Szombierki Bytom 26 6 6 14 24 39 18. Champions Gornik Zabrze (tenth title); Stal Rzeszow and Szombierki Bytom relegated; top scorer Ryszard Szymczak (Gwardia Warsaw), 16 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1973-0630-ekstraklasa-1972-73-stal-mielec-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0630-ekstraklasa-1972-73-stal-mielec-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Ekstraklasa"
+    ],
+    "notes": "R-194: Polish Ekstraklasa 1972-73 final table (P W D L GF GA Pts): Stal Mielec 26 13 10 3 47 21 36; Ruch Chorzow 26 13 7 6 29 16 33; Gwardia Warsaw 26 8 14 4 31 22 30; Gornik Zabrze 26 10 10 6 23 15 30; Wisla Krakow 26 13 4 9 31 28 30; LKS Lodz 26 9 11 6 26 26 29; ROW Rybnik 26 8 10 8 20 21 26; Legia Warsaw 26 6 11 9 29 28 23; Pogon Szczecin 26 8 7 11 28 30 23; Zaglebie Sosnowiec 26 8 6 12 30 31 22; Zaglebie Walbrzych 26 8 6 12 22 31 22; Lech Poznan 26 6 10 10 16 26 22; Polonia Bytom 26 7 6 13 20 42 20; Odra Opole 26 3 12 11 21 36 18. Champions Stal Mielec (first Polish title); no club relegated (Polonia Bytom and Odra Opole won relegation play-offs); top scorer Grzegorz Lato (Stal Mielec), 13 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1974-0630-ekstraklasa-1973-74-ruch-chorzow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0630-ekstraklasa-1973-74-ruch-chorzow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Ekstraklasa"
+    ],
+    "notes": "R-194: Polish Ekstraklasa 1973-74 final table (P W D L GF GA Pts): Ruch Chorzow 30 14 13 3 53 23 41; Gornik Zabrze 30 16 6 8 43 27 38; Stal Mielec 30 13 11 6 41 24 37; Legia Warsaw 30 12 10 8 38 28 34; Wisla Krakow 30 11 12 7 35 27 34; LKS Lodz 30 9 11 10 24 28 29; ROW Rybnik 30 9 11 10 24 28 29; Pogon Szczecin 30 8 13 9 28 38 29; Gwardia Warsaw 30 7 14 9 26 27 28; Lech Poznan 30 8 12 10 25 26 28; Zaglebie Sosnowiec 30 10 7 13 22 31 27; Polonia Bytom 30 7 13 10 23 34 27; Slask Wroclaw 30 9 9 12 21 34 27; Szombierki Bytom 30 8 10 12 26 31 26; Odra Opole 30 6 12 12 25 37 24; Zaglebie Walbrzych 30 7 8 15 22 33 22. Champions Ruch Chorzow (eleventh Polish title; the league moved to 16 clubs and 30 games); Odra Opole and Zaglebie Walbrzych relegated; top scorer Zdzislaw Kapka (Wisla Krakow), 15 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1971-0630-czechoslovak-first-league-1970-71-spartak-trnava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-czechoslovak-first-league-1970-71-spartak-trnava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Czechoslovak_First_League"
+    ],
+    "notes": "R-194: Czechoslovak First League 1970-71 final table (P W D L GF GA Pts): Spartak Trnava 30 17 6 7 52 27 40; VSS Kosice 30 16 4 10 46 30 36; Sklo Union Teplice 30 14 7 9 38 26 35; Sparta Prague 30 14 7 9 38 32 35; Banik Ostrava 30 11 12 7 39 32 34; Slovan Bratislava 30 11 10 9 34 28 32; Inter Bratislava 30 11 8 11 35 34 30; Tatran Presov 30 11 8 11 28 32 30; ZVL Zilina 30 9 11 10 39 40 29; TZ Trinec 30 12 5 13 32 36 29; Jednota Trencin 30 12 5 13 38 44 29; Slavia Prague 30 11 7 12 27 33 29; Dukla Prague 30 10 8 12 42 41 28; Lokomotiva Kosice 30 9 8 13 27 30 26; Skoda Plzen 30 8 6 16 30 54 22; TJ Gottwaldov 30 5 6 19 30 56 16. Champions Spartak Trnava (the country is staged under slovakia for the Slovak champion); Skoda Plzen and TJ Gottwaldov relegated; top scorers Jozef Adamec and Zdenek Nehoda, 16 goals each. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1972-0630-czechoslovak-first-league-1971-72-spartak-trnava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0630-czechoslovak-first-league-1971-72-spartak-trnava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Czechoslovak_First_League"
+    ],
+    "notes": "R-194: Czechoslovak First League 1971-72 final table (P W D L GF GA Pts): Spartak Trnava 30 17 10 3 60 25 44; Slovan Bratislava 30 18 6 6 68 37 42; Dukla Prague 30 14 7 9 56 40 35; VSS Kosice 30 12 11 7 38 28 35; ZVL Zilina 30 12 7 11 39 35 31; Sparta Prague 30 13 5 12 50 52 31; Slavia Prague 30 13 2 15 30 37 28; Lokomotiva Kosice 30 11 6 13 33 44 28; Sklo Union Teplice 30 9 9 12 36 37 27; Nitra 30 10 7 13 31 41 27; Tatran Presov 30 10 7 13 31 42 27; Banik Ostrava 30 10 6 14 39 41 26; TZ Trinec 30 9 8 13 41 46 26; Zbrojovka Brno 30 8 9 13 42 61 25; Inter Bratislava 30 8 8 14 35 42 24; Jednota Trencin 30 9 6 15 31 52 24. Champions Spartak Trnava; Inter Bratislava and Jednota Trencin relegated; top scorer Jan Capkovic, 19 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1973-0630-czechoslovak-first-league-1972-73-spartak-trnava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0630-czechoslovak-first-league-1972-73-spartak-trnava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Czechoslovak_First_League"
+    ],
+    "notes": "R-194: Czechoslovak First League 1972-73 final table (P W D L GF GA Pts): Spartak Trnava 30 16 7 7 47 20 39; Tatran Presov 30 17 4 9 42 30 38; VSS Kosice 30 13 9 8 46 28 35; Dukla Prague 30 12 10 8 32 23 34; ZVL Zilina 30 14 5 11 50 38 33; Lokomotiva Kosice 30 12 8 10 39 40 32; Banik Ostrava 30 11 8 11 32 34 30; Slovan Bratislava 30 12 5 13 32 31 29; Sklo Union Teplice 30 12 4 14 37 34 28; Nitra 30 11 6 13 36 39 28; Sparta Prague 30 10 8 12 39 45 28; Zbrojovka Brno 30 10 7 13 43 45 27; Skoda Plzen 30 10 6 14 32 44 26; Slavia Prague 30 8 9 13 30 41 25; TZ Trinec 30 7 11 12 24 39 25; Spartak Hradec Kralove 30 9 5 16 25 55 23. Champions Spartak Trnava; TZ Trinec and Spartak Hradec Kralove relegated; top scorer Ladislav Jozsa, 21 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1974-0630-czechoslovak-first-league-1973-74-slovan-bratislava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0630-czechoslovak-first-league-1973-74-slovan-bratislava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Czechoslovak_First_League"
+    ],
+    "notes": "R-194: Czechoslovak First League 1973-74 final table (P W D L GF GA Pts): Slovan Bratislava 30 15 7 8 58 39 37; Dukla Prague 30 14 7 9 42 34 35; Slavia Prague 30 16 2 12 47 38 34; Banik Ostrava 30 14 6 10 40 42 34; ZVL Zilina 30 14 2 14 39 42 30; Sklo Union Teplice 30 11 7 12 42 39 29; Spartak Trnava 30 8 13 9 32 31 29; Sparta Prague 30 11 7 12 37 39 29; VSS Kosice 30 11 7 12 41 45 29; Zbrojovka Brno 30 12 5 13 33 37 29; Nitra 30 10 9 11 38 50 29; Bohemians Prague 30 10 8 12 43 42 28; Inter Bratislava 30 11 6 13 45 46 28; Skoda Plzen 30 10 8 12 38 46 28; Lokomotiva Kosice 30 10 7 13 50 47 27; Tatran Presov 30 8 9 13 35 43 25. Champions Slovan Bratislava; Lokomotiva Kosice and Tatran Presov relegated; top scorers Ladislav Jozsa and Premysl Bicovsky, 17 goals each. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1971-0630-yugoslav-first-league-1970-71-hajduk-split-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-yugoslav-first-league-1970-71-hajduk-split-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Yugoslav_First_League"
+    ],
+    "notes": "R-194: Yugoslav First League 1970-71 final table (P W D L GF GA Pts): Hajduk Split 34 18 13 3 61 31 49; Zeljeznicar 34 18 9 7 59 34 45; Dinamo Zagreb 34 17 9 8 55 32 43; OFK Belgrade 34 15 8 11 54 44 38; Partizan 34 14 10 10 44 34 38; Red Star Belgrade 34 14 8 12 62 46 36; Olimpija 34 13 10 11 47 35 36; Velez 34 14 8 12 52 48 36; Celik 34 14 8 12 35 32 36; Sloboda Tuzla 34 9 14 11 23 29 32; Radnicki Nis 34 11 9 14 38 43 31; Sarajevo 34 9 11 14 42 51 29; Maribor 34 9 11 14 33 48 29; Borac Banja Luka 34 9 11 14 47 66 29; Vojvodina 34 9 10 15 38 43 28; Radnicki Kragujevac 34 9 10 15 29 50 28; Bor 34 9 8 17 43 66 26; Crvenka 34 8 7 19 28 58 23. Champions Hajduk Split (fourth federal league title); Bor and Crvenka relegated; top scorers (20 goals each) Petar Nadoveza (Hajduk Split) and Bozo Jankovic (Zeljeznicar). Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1972-0630-yugoslav-first-league-1971-72-zeljeznicar-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0630-yugoslav-first-league-1971-72-zeljeznicar-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Yugoslav_First_League"
+    ],
+    "notes": "R-194: Yugoslav First League 1971-72 final table (P W D L GF GA Pts): Zeljeznicar 34 21 9 4 55 20 51; Red Star Belgrade 34 19 11 4 57 21 49; OFK Belgrade 34 17 11 6 56 26 45; Vojvodina 34 15 12 7 50 38 42; Partizan 34 15 9 10 41 35 39; Velez 34 14 10 10 58 32 38; Sloboda Tuzla 34 12 11 11 34 33 35; Dinamo Zagreb 34 11 10 13 47 40 32; Olimpija 34 13 5 16 46 51 31; Hajduk Split 34 12 7 15 45 56 31; Vardar 34 8 14 12 31 44 30; Celik 34 9 12 13 27 40 30; Borac Banja Luka 34 12 6 16 31 46 30; Radnicki Nis 34 11 7 16 38 49 29; Sarajevo 34 10 8 16 43 46 28; Sutjeska Niksic 34 9 10 15 25 39 28; Radnicki Kragujevac 34 7 10 17 24 55 24; Maribor 34 3 14 17 24 61 20. Champions Zeljeznicar Sarajevo; Radnicki Kragujevac and Maribor relegated; top scorer Slobodan Santrac (OFK Belgrade), 33 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1973-0630-yugoslav-first-league-1972-73-red-star-belgrade-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0630-yugoslav-first-league-1972-73-red-star-belgrade-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Yugoslav_First_League"
+    ],
+    "notes": "R-194: Yugoslav First League 1972-73 final table (P W D L GF GA Pts): Red Star Belgrade 34 21 10 3 71 28 52; Velez 34 17 12 5 48 27 46; OFK Belgrade 34 16 13 5 52 31 45; Partizan 34 16 11 7 50 37 43; Zeljeznicar 34 18 6 10 59 41 42; Sloboda Tuzla 34 8 18 8 34 32 34; Sarajevo 34 12 10 12 48 50 34; Dinamo Zagreb 34 11 11 12 39 47 33; Hajduk Split 34 14 3 17 50 50 31; Vardar 34 10 11 13 35 50 31; Radnicki Nis 34 10 10 14 24 40 30; Borac Banja Luka 34 9 11 14 30 26 29; Vojvodina 34 10 9 15 39 46 29; Celik 34 9 10 15 27 44 28; Bor 34 9 10 15 36 57 28; Olimpija 34 9 8 17 35 43 26; Spartak Subotica 34 8 10 16 37 48 26; Sutjeska Niksic 34 9 7 18 32 49 25. Champions Red Star Belgrade (eleventh title); Spartak Subotica and Sutjeska Niksic relegated; top scorers (25 goals each) Vojin Lazarevic (Red Star) and Slobodan Santrac (OFK Belgrade). Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1974-0630-yugoslav-first-league-1973-74-hajduk-split-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0630-yugoslav-first-league-1973-74-hajduk-split-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Yugoslav_First_League"
+    ],
+    "notes": "R-194: Yugoslav First League 1973-74 final table (P W D L GF GA Pts): Hajduk Split 34 18 9 7 52 24 45; Velez 34 19 7 8 54 34 45; Red Star Belgrade 34 19 5 10 72 46 43; Partizan 34 12 13 9 41 33 37; OFK Belgrade 34 13 9 12 35 32 35; Celik 34 12 11 11 30 28 35; Dinamo Zagreb 34 12 9 13 34 33 33; Zeljeznicar 34 10 12 12 39 39 32; Sloboda Tuzla 34 8 16 10 34 38 32; Olimpija 34 11 10 13 36 42 32; Vardar 34 12 7 15 38 40 31; Vojvodina 34 10 11 13 33 37 31; Proleter Zrenjanin 34 13 5 16 36 48 31; Sarajevo 34 11 9 14 29 42 31; Radnicki Nis 34 11 9 14 29 43 31; Bor 34 13 5 16 32 49 31; Borac Banja Luka 34 8 14 12 43 43 30; NK Zagreb 34 9 9 16 28 44 27. Champions Hajduk Split (level on 45 points with Velez, goal difference decided); Borac Banja Luka and NK Zagreb relegated; top scorer Danilo Popivoda (Olimpija), 17 goals. Table checked in code: W+D+L=games, 2W+D=points (with the deductions the page prints), points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
     "id": "press-1970-0902-european-cup-prelim-levski-spartak-austria-wien",
     "kind": "authority",
     "authority": "press",
@@ -2609,7 +2981,7 @@
       "https://en.wikipedia.org/wiki/1971_European_Cup_final",
       "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup"
     ],
-    "notes": "R-194: 1970-71 European Cup final: Ajax 2-0 Panathinaikos, 2 June 1971, Wembley Stadium, London, attendance 83,179, referee Jack Taylor (England). Scorers: Dick van Dijk 5', Arie Haan 87'. Ajax (manager Rinus Michels, captain Velibor Vasovic), numbers as printed: 1 Heinz Stuy, 2 Velibor Vasovic, 3 Wim Suurbier, 4 Barry Hulshoff, 6 Nico Rijnders (off 46'), 7 Johan Neeskens, 8 Sjaak Swart (off 46'), 9 Gerrie Muhren, 10 Dick van Dijk, 11 Piet Keizer, 14 Johan Cruyff; substitutes 12 Horst Blankenburg (on 46') and 15 Arie Haan (on 46'), unused 5 Ruud Suurendonk and 13 Sies Wever (goalkeeper). Panathinaikos (manager Ferenc Puskas, captain Mimis Domazos): 1 Takis Ikonomopoulos, 2 Yiannis Tomaras, 3 Giorgos Vlachos, 4 Kostas Eleftherakis, 5 Aristidis Kamaras, 6 Frangiskos Sourpis, 7 Charis Grammos, 8 Totis Filakouris, 9 Antonis Antoniadis, 10 Mimis Domazos, 11 Anthimos Kapsis; unused: Vasilis Konstantinou (goalkeeper), Victor Mitropoulos, Kostas Athanasopoulos, Mitsos Dimitriou, Dimitris Kaligeris. Ajax route (the page's route table is hard to parse): 17 Nentori (4-2), Basel (5-1), Celtic (3-1), Atletico Madrid (3-1); Panathinaikos beat Jeunesse Esch (7-1), Slovan Bratislava (4-2), Everton (1-1 on away goals) and Red Star Belgrade (4-4 on away goals). Ajax's first European Cup."
+    "notes": "R-194: 1970-71 European Cup final: Ajax 2-0 Panathinaikos, 2 June 1971, Wembley Stadium, London, attendance 83,179, referee Jack Taylor (England). Scorers: Dick van Dijk 5', Arie Haan 87'. Ajax (manager Rinus Michels, captain Velibor Vasovic), numbers as printed: 1 Heinz Stuy, 2 Velibor Vasovic, 3 Wim Suurbier, 4 Barry Hulshoff, 6 Nico Rijnders (off 46'), 7 Johan Neeskens, 8 Sjaak Swart (off 46'), 9 Gerrie Muhren, 10 Dick van Dijk, 11 Piet Keizer, 14 Johan Cruyff; substitutes 12 Horst Blankenburg (on 46') and 15 Arie Haan (on 46'), unused 5 Ruud Suurendonk and 13 Sies Wever (goalkeeper). Panathinaikos (manager Ferenc Puskas, captain Mimis Domazos): 1 Takis Ikonomopoulos, 2 Yiannis Tomaras, 3 Giorgos Vlachos, 4 Kostas Eleftherakis, 5 Aristidis Kamaras, 6 Frangiskos Sourpis, 7 Charis Grammos, 8 Totis Filakouris, 9 Antonis Antoniadis, 10 Mimis Domazos, 11 Anthimos Kapsis; unused: Vasilis Konstantinou (goalkeeper), Victor Mitropoulos, Kostas Athanasopoulos, Mitsos Dimitriou, Dimitris Kaligeris. Ajax route (the page's route table is hard to parse): 17 Nentori (4-2), Basel (5-1), Celtic (3-1), Atletico Madrid (3-1); Panathinaikos beat Jeunesse Esch (7-1), Slovan Bratislava (4-2), Everton (1-1 on away goals) and Red Star Belgrade (4-4 on away goals)."
   },
   {
     "id": "press-1972-0531-european-cup-final-inter-ajax",
@@ -2634,7 +3006,7 @@
       "https://en.wikipedia.org/wiki/1972_European_Cup_final",
       "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup"
     ],
-    "notes": "R-194: 1971-72 European Cup final: Inter 0-2 Ajax, 31 May 1972, De Kuip, Rotterdam, attendance 61,354, referee Robert Helies (France). Scorers: Johan Cruyff 47', 78' (man of the match). Inter (manager Giovanni Invernizzi, captain Sandro Mazzola), numbers as printed: 1 Ivano Bordon, 2 Mauro Bellugi, 3 Giacinto Facchetti, 4 Gabriele Oriali, 5 Mario Giubertoni (off 12'), 6 Tarcisio Burgnich, 7 Jair da Costa (off 56'), 8 Gianfranco Bedin, 9 Roberto Boninsegna, 10 Sandro Mazzola, 11 Mario Frustalupi; substitutes 14 Mario Bertini (on 12') and 16 Sergio Pellizzaro (on 56'). Ajax (manager Stefan Kovacs, captain Piet Keizer): 1 Heinz Stuy, 3 Wim Suurbier, 4 Barry Hulshoff, 12 Horst Blankenburg, 5 Ruud Krol, 7 Johan Neeskens, 15 Arie Haan, 9 Gerrie Muhren, 8 Sjaak Swart, 14 Johan Cruyff, 11 Piet Keizer; no substitutes listed. Ajax's second European Cup (the page's route is not repeated here; see the tie events)."
+    "notes": "R-194: 1971-72 European Cup final: Inter 0-2 Ajax, 31 May 1972, De Kuip, Rotterdam, attendance 61,354, referee Robert Helies (France). Scorers: Johan Cruyff 47', 78' (man of the match). Inter (manager Giovanni Invernizzi, captain Sandro Mazzola), numbers as printed: 1 Ivano Bordon, 2 Mauro Bellugi, 3 Giacinto Facchetti, 4 Gabriele Oriali, 5 Mario Giubertoni (off 12'), 6 Tarcisio Burgnich, 7 Jair da Costa (off 56'), 8 Gianfranco Bedin, 9 Roberto Boninsegna, 10 Sandro Mazzola, 11 Mario Frustalupi; substitutes 14 Mario Bertini (on 12') and 16 Sergio Pellizzaro (on 56'). Ajax (manager Stefan Kovacs, captain Piet Keizer): 1 Heinz Stuy, 3 Wim Suurbier, 4 Barry Hulshoff, 12 Horst Blankenburg, 5 Ruud Krol, 7 Johan Neeskens, 15 Arie Haan, 9 Gerrie Muhren, 8 Sjaak Swart, 14 Johan Cruyff, 11 Piet Keizer; no substitutes listed."
   },
   {
     "id": "press-1973-0530-european-cup-final-ajax-juventus",
@@ -2659,7 +3031,7 @@
       "https://en.wikipedia.org/wiki/1973_European_Cup_final",
       "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup"
     ],
-    "notes": "R-194: 1972-73 European Cup final: Ajax 1-0 Juventus, 30 May 1973 (20:30), Red Star Stadium, Belgrade, attendance 89,484, referee Milivoje Gugulovic (Yugoslavia). Scorer: Johnny Rep 5'. Ajax (manager Stefan Kovacs, captain Johan Cruyff), numbers as printed: 1 Heinz Stuy, 3 Wim Suurbier, 13 Barry Hulshoff, 12 Horst Blankenburg, 5 Ruud Krol, 7 Johan Neeskens, 15 Arie Haan, 9 Gerrie Muhren, 16 Johnny Rep, 14 Johan Cruyff, 11 Piet Keizer; unused substitutes Gerrie Kleton, Arnold Muhren, Sjaak Swart, Jan Mulder and Sies Wever (goalkeeper). Juventus (manager Cestmir Vycpalek, captain Sandro Salvadore): 1 Dino Zoff, 6 Sandro Salvadore, 2 Gianpietro Marchetti, 5 Francesco Morini, 3 Silvio Longobucco, 8 Franco Causio (off 57'), 10 Fabio Capello, 4 Giuseppe Furino, 7 Jose Altafini, 9 Pietro Anastasi, 11 Roberto Bettega (off 49'); substitutes Antonello Cuccureddu (on 57') and Helmut Haller (on 49'). Ajax's third European Cup in a row."
+    "notes": "R-194: 1972-73 European Cup final: Ajax 1-0 Juventus, 30 May 1973 (20:30), Red Star Stadium, Belgrade, attendance 89,484, referee Milivoje Gugulovic (Yugoslavia). Scorer: Johnny Rep 5'. Ajax (manager Stefan Kovacs, captain Johan Cruyff), numbers as printed: 1 Heinz Stuy, 3 Wim Suurbier, 13 Barry Hulshoff, 12 Horst Blankenburg, 5 Ruud Krol, 7 Johan Neeskens, 15 Arie Haan, 9 Gerrie Muhren, 16 Johnny Rep, 14 Johan Cruyff, 11 Piet Keizer; unused substitutes Gerrie Kleton, Arnold Muhren, Sjaak Swart, Jan Mulder and Sies Wever (goalkeeper). Juventus (manager Cestmir Vycpalek, captain Sandro Salvadore): 1 Dino Zoff, 6 Sandro Salvadore, 2 Gianpietro Marchetti, 5 Francesco Morini, 3 Silvio Longobucco, 8 Franco Causio (off 57'), 10 Fabio Capello, 4 Giuseppe Furino, 7 Jose Altafini, 9 Pietro Anastasi, 11 Roberto Bettega (off 49'); substitutes Antonello Cuccureddu (on 57') and Helmut Haller (on 49')."
   },
   {
     "id": "press-1974-0515-european-cup-final-atletico-madrid-bayern",
@@ -2709,7 +3081,7 @@
       "https://en.wikipedia.org/wiki/1974_European_Cup_final",
       "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup"
     ],
-    "notes": "R-194: 1973-74 European Cup final replay: Atletico Madrid 0-4 Bayern Munich, 17 May 1974 (20:15), Heysel Stadium, Brussels, attendance 23,283 (the page's infobox prints 23,325), referee Alfred Delcourt (Belgium). Scorers: Uli Hoeness 28', 82'; Gerd Muller 56', 69'. Bayern's first European Cup. Atletico (manager Juan Carlos Lorenzo), as printed: 1 Miguel Reina, 2 Francisco Melo, 3 Jose Luis Capon, 4 Adelardo Rodriguez (off 59'), 5 Ramon Heredia, 6 Eusebio, 7 Ignacio Salcedo, 8 Luis Aragones, 9 Jose Eulogio Garate, 10 Alberto Fernandez (off 65'), 11 Heraldo Bezerra; substitutes 14 Domingo Benegas (on 59') and 16 Jose Ufarte (on 65'). Bayern (manager Udo Lattek, captain Franz Beckenbauer): the same eleven as in the first match (Maier, Hansen, Breitner, Schwarzenbeck, Beckenbauer, Roth, Torstensson, Zobel, Muller, Hoeness, Kapellmann); no substitutes."
+    "notes": "R-194: 1973-74 European Cup final replay: Atletico Madrid 0-4 Bayern Munich, 17 May 1974 (20:15), Heysel Stadium, Brussels, attendance 23,283 (the page's infobox prints 23,325), referee Alfred Delcourt (Belgium). Scorers: Uli Hoeness 28', 82'; Gerd Muller 56', 69'. Atletico (manager Juan Carlos Lorenzo), as printed: 1 Miguel Reina, 2 Francisco Melo, 3 Jose Luis Capon, 4 Adelardo Rodriguez (off 59'), 5 Ramon Heredia, 6 Eusebio, 7 Ignacio Salcedo, 8 Luis Aragones, 9 Jose Eulogio Garate, 10 Alberto Fernandez (off 65'), 11 Heraldo Bezerra; substitutes 14 Domingo Benegas (on 59') and 16 Jose Ufarte (on 65'). Bayern (manager Udo Lattek, captain Franz Beckenbauer): the same eleven as in the first match (Maier, Hansen, Breitner, Schwarzenbeck, Beckenbauer, Roth, Torstensson, Zobel, Muller, Hoeness, Kapellmann); no substitutes."
   },
   {
     "id": "press-1974-0508-cup-winners-cup-final-magdeburg-milan",
@@ -2733,7 +3105,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1974_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-194: 1973-74 Cup Winners' Cup final: Magdeburg 2-0 Milan, 8 May 1974 (20:30), Feijenoord Stadion, Rotterdam, attendance 4,641, referee Arie van Gemert (Netherlands). Scorers: Enrico Lanzi (Milan) own goal 42', Wolfgang Seguin 74'. Magdeburg (manager Heinz Krugel, captain Manfred Zapf), numbers as printed: Ulrich Schulze (1), Manfred Zapf (3), Axel Tyll (8), Wolfgang Abraham (5), Detlef Enge (2), Jurgen Pommerenke (6), Helmut Gaube (4), Wolfgang Seguin (7), Detlef Raugust (9), Jurgen Sparwasser (10), Martin Hoffmann (11); substitutes Hans-Werner Heine (12), Hans-Jurgen Hermann (13), Siegmund Mewes (14), Jorg Ohm (15), none used as printed. Milan (manager Giovanni Trapattoni, captain Gianni Rivera): Pierluigi Pizzaballa (1), Karl-Heinz Schnellinger (5), Angelo Anquilletti (2), Enrico Lanzi (4), Giuseppe Sabadini (3), Aldo Maldera (6), Romeo Benetti (8), Gianni Rivera (10), Franco Bergamaschi (11, off 60'), Carlo Tresoldi (7), Alberto Bigon (9); substitutes Villiam Vecchi (12), Ottavio Bianchi (13), Giorgio Biasiolo (14), Dario Dolci (15), Alessandro Turini (16, on 60'). Magdeburg's only European trophy; the page's route table does not assign its ties to a team (not repeated). The East German side is staged under germany."
+    "notes": "R-194: 1973-74 Cup Winners' Cup final: Magdeburg 2-0 Milan, 8 May 1974 (20:30), Feijenoord Stadion, Rotterdam, attendance 4,641, referee Arie van Gemert (Netherlands). Scorers: Enrico Lanzi (Milan) own goal 42', Wolfgang Seguin 74'. Magdeburg (manager Heinz Krugel, captain Manfred Zapf), numbers as printed: Ulrich Schulze (1), Manfred Zapf (3), Axel Tyll (8), Wolfgang Abraham (5), Detlef Enge (2), Jurgen Pommerenke (6), Helmut Gaube (4), Wolfgang Seguin (7), Detlef Raugust (9), Jurgen Sparwasser (10), Martin Hoffmann (11); substitutes Hans-Werner Heine (12), Hans-Jurgen Hermann (13), Siegmund Mewes (14), Jorg Ohm (15); no changes are printed for Magdeburg. Milan (manager Giovanni Trapattoni, captain Gianni Rivera): Pierluigi Pizzaballa (1), Karl-Heinz Schnellinger (5), Angelo Anquilletti (2), Enrico Lanzi (4), Giuseppe Sabadini (3), Aldo Maldera (6), Romeo Benetti (8), Gianni Rivera (10), Franco Bergamaschi (11, off 60'), Carlo Tresoldi (7), Alberto Bigon (9); substitutes Villiam Vecchi (12), Ottavio Bianchi (13), Giorgio Biasiolo (14), Dario Dolci (15), Alessandro Turini (16, on 60'). The page's route table does not assign its ties to a team (not repeated). The East German side is staged under germany."
   },
   {
     "id": "press-1972-0618-euro-1972-final-west-germany-soviet-union",
@@ -2758,7 +3130,7 @@
       "https://en.wikipedia.org/wiki/UEFA_Euro_1972_final",
       "https://en.wikipedia.org/wiki/UEFA_Euro_1972"
     ],
-    "notes": "R-194: UEFA Euro 1972 final: West Germany 3-0 Soviet Union, 18 June 1972 (16:00), Heysel Stadium, Brussels, attendance 43,437, referee Ferdinand Marschall (Austria). Scorers: Gerd Muller 27', 58'; Herbert Wimmer 52'. Cautions: Netzer 44', Kaplychnyi 44', Khurtsilava 66'. West Germany (manager Helmut Schon, captain Franz Beckenbauer), numbers as printed: 1 Sepp Maier, 5 Franz Beckenbauer, 2 Horst-Dieter Hottges, 4 Hans-Georg Schwarzenbeck, 3 Paul Breitner, 6 Herbert Wimmer, 8 Uli Hoeness, 10 Gunter Netzer, 9 Jupp Heynckes, 11 Erwin Kremers, 13 Gerd Muller; no substitutes. Soviet Union (manager Oleksandr Ponomarov, captain Murtaz Khurtsilava): 1 Yevhen Rudakov, 2 Revaz Dzodzuashvili, 3 Murtaz Khurtsilava, 12 Volodymyr Kaplychnyi, 13 Yuriy Istomin, 7 Volodymyr Troshkin, 6 Viktor Kolotov, 14 Anatoliy Konkov (off 46'), 8 Anatoly Baidachny, 18 Volodymyr Onyshchenko, 9 Anatoliy Banishevskiy (off 66'); substitutes 15 Oleg Dolmatov (on 46' for Konkov) and 11 Eduard Kozynkevych (on 66' for Banishevskiy). West Germany's first European Championship. The Euro 1972 final, as the 1968 events, has no club per side; the people carry no squad entry."
+    "notes": "R-194: UEFA Euro 1972 final: West Germany 3-0 Soviet Union, 18 June 1972 (16:00), Heysel Stadium, Brussels, attendance 43,437, referee Ferdinand Marschall (Austria). Scorers: Gerd Muller 27', 58'; Herbert Wimmer 52'. Cautions: Netzer 44', Kaplychnyi 44', Khurtsilava 66'. West Germany (manager Helmut Schon, captain Franz Beckenbauer), numbers as printed: 1 Sepp Maier, 5 Franz Beckenbauer, 2 Horst-Dieter Hottges, 4 Hans-Georg Schwarzenbeck, 3 Paul Breitner, 6 Herbert Wimmer, 8 Uli Hoeness, 10 Gunter Netzer, 9 Jupp Heynckes, 11 Erwin Kremers, 13 Gerd Muller; no substitutes. Soviet Union (manager Oleksandr Ponomarov, captain Murtaz Khurtsilava): 1 Yevhen Rudakov, 2 Revaz Dzodzuashvili, 3 Murtaz Khurtsilava, 12 Volodymyr Kaplychnyi, 13 Yuriy Istomin, 7 Volodymyr Troshkin, 6 Viktor Kolotov, 14 Anatoliy Konkov (off 46'), 8 Anatoly Baidachny, 18 Volodymyr Onyshchenko, 9 Anatoliy Banishevskiy (off 66'); substitutes 15 Oleg Dolmatov (on 46' for Konkov) and 11 Eduard Kozynkevych (on 66' for Banishevskiy). The Euro 1972 final, as the 1968 events, has no club per side; the people carry no squad entry."
   },
   {
     "id": "press-1972-0614-euro-1972-semi-finals-belgium-west-germany-hungary-soviet-union",
@@ -2905,6 +3277,467 @@
       "https://en.wikipedia.org/wiki/1970%E2%80%9371_Bundesliga"
     ],
     "notes": "R-194: the 1971 Bundesliga bribery scandal (1970-71 season), a neutral summary. It came to light when Kickers Offenbach president Horst-Gregorio Canellas played an audio tape at his 50th birthday garden party for DFB officials and journalists, on which players including Bernd Patzke and Manfred Manglitz offered to be bribed to help Offenbach avoid relegation. DFB prosecutor Hans Kindermann then found that Schalke's 17 April 1971 match v Arminia Bielefeld (0-1) had been sold by Schalke players and board; other manipulated games between May and June 1971 involved Koln, Essen, Oberhausen, Duisburg, Stuttgart, Frankfurt, Braunschweig, Hertha BSC and Offenbach (18 games in all on the season page). Fifty-two players, two managers and six club officials were punished, many Schalke players with long or lifetime bans; Bielefeld and Offenbach lost their licences (Offenbach was already relegated on the field); Bielefeld played 1971-72 and was relegated afterwards with zero points recorded for each game. The bribed games still counted in the 1970-71 table. The pages read print no exact dates for the tape or the hearings, so the event is dated by season."
+  },
+  {
+    "id": "press-1971-0619-dfb-pokal-final-bayern-munich-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-19",
+    "effective": "1971-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0619-dfb-pokal-final-bayern-munich-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_DFB-Pokal"
+    ],
+    "notes": "R-194: 1970-71 DFB-Pokal final: Bayern Munich 2-1 1. FC Koln after extra time, 19 June 1971 (16:00), Neckarstadion, Stuttgart, attendance 71,000, referee Ferdinand Biwersi. Scorers: Beckenbauer 53', Schneider 118' (Bayern), Rupp 13' (Koln); the page lists the scorers without teams, assigned here by the score. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1972-0701-dfb-pokal-final-schalke-04-kaiserslautern",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-07-01",
+    "effective": "1972-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0701-dfb-pokal-final-schalke-04-kaiserslautern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_DFB-Pokal"
+    ],
+    "notes": "R-194: 1971-72 DFB-Pokal final: Schalke 04 5-0 1. FC Kaiserslautern, 1 July 1972 (16:00), Niedersachsenstadion, Hanover, attendance 61,000, referee Heinz Aldinger. Scorers (all Schalke): H. Kremers 13', 82'; Scheer 32'; Lutkebohmert 57'; Fischer 66'. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1973-0623-dfb-pokal-final-monchengladbach-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-23",
+    "effective": "1973-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0623-dfb-pokal-final-monchengladbach-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_DFB-Pokal"
+    ],
+    "notes": "R-194: 1972-73 DFB-Pokal final: Borussia Monchengladbach 2-1 1. FC Koln after extra time, 23 June 1973 (16:00), Rheinstadion, Dusseldorf, attendance 69,600, referee Kurt Tschenscher. Scorers: Wimmer 24', Netzer 94' (Gladbach); Neumann 40' (Koln). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1974-0817-dfb-pokal-final-hamburger-sv-eintracht-frankfurt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-08-17",
+    "effective": "1974-08-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0817-dfb-pokal-final-hamburger-sv-eintracht-frankfurt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_DFB-Pokal"
+    ],
+    "notes": "R-194: 1973-74 DFB-Pokal final: Hamburger SV 1-3 Eintracht Frankfurt after extra time, 17 August 1974 (16:00), Rheinstadion, Dusseldorf, attendance 52,800, referee Hans-Joachim Weyland. Scorers: Bjornmose 75' (HSV); Trinklein 40', Holzenbein 95', Kraus 115' (Frankfurt). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1971-0704-copa-del-generalisimo-final-barcelona-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-07-04",
+    "effective": "1971-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0704-copa-del-generalisimo-final-barcelona-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Copa_del_General%C3%ADs%C3%ADmo_final"
+    ],
+    "notes": "R-194: 1971 Copa del Generalisimo final: Barcelona 4-3 Valencia after extra time, 4 July 1971 (21:00), Santiago Bernabeu, Madrid, attendance 100,000, referee Juan Maria Saiz Elizondo. Scorers: Fuste 51', Zabalza 71' and 100', Alfonseda 113' (Barcelona); Claramunt I 21' pen., Paquito 48', Valdez 102' (Valencia). Barcelona (manager Vic Buckingham), as printed (the page's headings do not match the line-ups, assigned by the scorers): Miguel Reina, Joaquim Rife (captain), Eladio, Antonio Torres, Gallego, Enrique Alvarez Costas, Carles Rexach, Marcial (off 31'), Teofilo Duenas (off 65'), Pedro Maria Zabalza, Juan Manuel Asensi; substitutes Jose Maria Fuste (on 31'), Ramon Alfonseda (on 65'). Valencia (manager Alfredo Di Stefano): Abelardo, Juan Cruz Sol (sent off 71'), Fernando Barrachina, Jesus Martinez, Francisco Vidagany, Claramunt I, Sergio (off 78'), Poli, Fernando Ansola (off 78'), Paquito (captain), Oscar Valdez; substitutes Jose Vicente Forment (on 78'), Claramunt II (on 78'). The men are not staged as people (nicknames and no club-list check). Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1972-0708-copa-del-generalisimo-final-atletico-madrid-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-07-08",
+    "effective": "1972-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0708-copa-del-generalisimo-final-atletico-madrid-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Copa_del_Generalis%C3%ADmo_final"
+    ],
+    "notes": "R-194: 1972 Copa del Generalisimo final: Atletico Madrid 2-1 Valencia, 8 July 1972 (20:30), Santiago Bernabeu, Madrid, attendance 100,000, referee Jose Maria Ortiz de Mendibil. Scorers: Salcedo 31', Garate 62' (Atletico); Valdez 36' (Valencia). Line-ups as printed (the page's labels are misaligned: assigned by scorers and managers, and Jesus Martinez appears in both lists, so unverified): Atletico (manager Max Merkel): Rodri, Jesus Martinez Jayo, Iselin Santos Ovejero, Isacio Calleja (captain), Ignacio Salcedo, Julio Iglesias, Luis Aragones, Adelardo, Javier Irureta, Jose Eulogio Garate (off 71'), Jose Armando Ufarte; substitute Julio Orozco (on 71'). Valencia (manager Alfredo Di Stefano): Juan Luis Melendez, Francisco Vidagany, Fernando Barrachina, Anton, Jesus Martinez, Juan Sol (captain), Lico, Sergio (off 46'), Ruben Valdez, Miguel Angel Adorno, Quino; substitute Jose Claramunt (on 46'). Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1973-0629-copa-del-generalisimo-final-athletic-bilbao-castellon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-29",
+    "effective": "1973-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0629-copa-del-generalisimo-final-athletic-bilbao-castellon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_del_Generalis%C3%ADmo_final"
+    ],
+    "notes": "R-194: 1973 Copa del Generalisimo final: Athletic Bilbao 2-0 Castellon, 29 June 1973 (20:30), Vicente Calderon, Madrid, attendance 64,200, referee Mariano Medina Iglesias. Scorers: Arieta 27', Zubiaga 54' (Athletic). Athletic (manager Milorad Pavic), line-ups assigned by the page's scorers: Iribar, Inaki Saez (captain), Jose Larrauri, Felix Zubiaga (off 72'), Agustin Guisasola, Jose Angel Rojo, Jose Lasa, Angel Maria Villar, Fidel Uriarte, Txetxu Rojo, Anton Arieta (off 74'); substitutes Jesus Aranguren (on 72'), Carlos Ruiz (on 74'). Castellon (manager Lucien Muller): Pedro Corral, Manuel Figueirido, Cela (captain), Jose Ferrer (off 77'), Oscar, Pascual Babiloni, Tonin, Vicente del Bosque, Felix, Juan Planelles, Manuel Clares (off 46'); substitutes Fernando Ortuno (on 46'), Jorge Cayuela (on 77'). Castellon has no club record in the pack. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1974-0628-copa-del-generalisimo-final-real-madrid-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-28",
+    "effective": "1974-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0628-copa-del-generalisimo-final-real-madrid-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_del_Generalis%C3%ADmo_final"
+    ],
+    "notes": "R-194: 1974 Copa del Generalisimo final: Real Madrid 4-0 Barcelona, 28 June 1974 (21:00), Vicente Calderon, Madrid, attendance 48,000, referee Antonio Sanchez Rios. Scorers (Real Madrid): Santillana 5', Rubinan 46', Aguilar 50', Pirri 83'. Real Madrid (manager Luis Molowny, captain Ramon Grosso), numbers as printed: 1 Miguel Angel, 2 Jose Luis (off 84'), 3 Pirri, 4 Gregorio Benito, 5 Benito Rubinan, 6 Vicente del Bosque, 7 Manuel Velazquez, 8 Ramon Grosso (off 84'), 9 Francisco Aguilar, 10 Santillana, 11 Jose Macanas; substitutes 12 Juan Carlos Tourino (on 84'), 14 Ignacio Zoco (on 84'). Barcelona (manager Rodri, captain Juan Carlos): 1 Salvador Sadurni, 2 Antonio de la Cruz, 3 Gallego, 4 Quique Costas, 5 Joaquim Rife, 6 Juan Carlos, 7 Juan Manuel Asensi (off 56'), 8 Marcial, 9 Carles Rexach, 10 Manuel Clares, 11 Juanito; substitute 12 Narciso Marti Filosia (on 56'). Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1971-0627-coppa-italia-final-torino-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-27",
+    "effective": "1971-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0627-coppa-italia-final-torino-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Coppa_Italia"
+    ],
+    "notes": "R-194: 1970-71 Coppa Italia final: Torino 0-0 Milan after extra time, Torino won 5-3 on penalties, 27 June 1971 (18:00), Stadio Luigi Ferraris, Genoa, referee Francesco Francescon. Torino's fourth title. The page prints no attendance or line-ups and the penalty list is garbled in the summary (only the result 5-3 is kept). Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1972-0705-coppa-italia-final-milan-napoli",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-07-05",
+    "effective": "1972-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0705-coppa-italia-final-milan-napoli",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Coppa_Italia"
+    ],
+    "notes": "R-194: 1971-72 Coppa Italia final: Milan 2-0 Napoli, 5 July 1972 (21:00), Stadio Olimpico, Rome, referee Paolo Toselli. Scorers: Panzanato (Napoli) own goal 49', Rosato 78'. Milan's second Coppa Italia. No attendance or line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1973-0701-coppa-italia-final-milan-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-07-01",
+    "effective": "1973-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0701-coppa-italia-final-milan-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Coppa_Italia"
+    ],
+    "notes": "R-194: 1972-73 Coppa Italia final: Milan 1-1 Juventus after extra time, Milan won 5-2 on penalties, 1 July 1973 (21:00), Stadio Olimpico, Rome, referee Alberto Michelotti. Scorers: Benetti 50' pen. (Milan), Roberto Bettega 15' (Juventus). Shoot-out: Milan Schnellinger, Benetti, Chiarugi, Biasiolo, Magherini scored; Juventus Causio and Cuccureddu scored, Anastasi, Bettega and Spinosi missed. No attendance or line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1974-0523-coppa-italia-final-bologna-palermo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-23",
+    "effective": "1974-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0523-coppa-italia-final-bologna-palermo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Coppa_Italia"
+    ],
+    "notes": "R-194: 1973-74 Coppa Italia final: Bologna 1-1 Palermo after extra time, Bologna won 4-3 on penalties, 23 May 1974 (16:30), Stadio Olimpico, Rome, attendance 18,000, referee Sergio Gonella. Scorers: G. Savoldi 90' pen. (Bologna), Magistrelli 32' (Palermo). Shoot-out: Bologna Bulgarelli, Savoldi, Novellini, Pecci scored, Cresci missed; Palermo Vanello, Magistrelli, Barbana scored, Vullo and E. Favalli missed. Bologna's second title. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1971-0620-coupe-de-france-final-rennes-lyon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-20",
+    "effective": "1971-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0620-coupe-de-france-final-rennes-lyon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Coupe_de_France"
+    ],
+    "notes": "R-194: 1970-71 Coupe de France final: Rennes 1-0 Lyon, 20 June 1971, Stade Olympique Yves-du-Manoir, Colombes, attendance 46,801, referee Rene Vigliani. Scorer: Guy 63' pen. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1972-0604-coupe-de-france-final-marseille-bastia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-04",
+    "effective": "1972-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0604-coupe-de-france-final-marseille-bastia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Coupe_de_France"
+    ],
+    "notes": "R-194: 1971-72 Coupe de France final: Marseille 2-1 Bastia, 4 June 1972, Parc des Princes, Paris, attendance 44,069, referee Robert Frauciel. Scorers: Couecou 15', Skoblar 73' (Marseille); Franceschetti 85' (Bastia). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1973-0617-coupe-de-france-final-lyon-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-17",
+    "effective": "1973-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0617-coupe-de-france-final-lyon-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Coupe_de_France"
+    ],
+    "notes": "R-194: 1972-73 Coupe de France final: Lyon 2-1 Nantes, 17 June 1973, Parc des Princes, Paris, attendance 45,734, referee Robert Wurtz. Scorers: Trivic 29', Lacombe 63' (Lyon); Couecou 86' (Nantes). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1974-0608-coupe-de-france-final-saint-etienne-monaco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-08",
+    "effective": "1974-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "monaco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0608-coupe-de-france-final-saint-etienne-monaco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Coupe_de_France"
+    ],
+    "notes": "R-194: 1973-74 Coupe de France final: Saint-Etienne 2-1 Monaco, 8 June 1974, Parc des Princes, Paris, attendance 45,813, referee Achille Verbecke. Scorers: Synaeghel 44', Merchadier 61' (Saint-Etienne); Onnis 65' (Monaco). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1971-0520-knvb-cup-final-ajax-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-20",
+    "effective": "1971-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0520-knvb-cup-final-ajax-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_KNVB_Cup"
+    ],
+    "notes": "R-194: 1970-71 KNVB Cup final, Ajax v Sparta Rotterdam, two matches. First match 5 May 1971, De Kuip, Rotterdam, attendance 63,000, referee Laurens van Ravens: Ajax 2-2 Sparta after extra time (Cruyff 62', 81'; Kowalik 39', Visser 74'). Replay 20 May 1971, Olympisch Stadion, Amsterdam, attendance 63,000, same referee: Ajax 2-1 Sparta (Muhren 4' pen., Neeskens 52'; Walbeek 47'). Ajax won the replay. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1972-0511-knvb-cup-final-ajax-fc-den-haag",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-11",
+    "effective": "1972-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0511-knvb-cup-final-ajax-fc-den-haag",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_KNVB_Cup"
+    ],
+    "notes": "R-194: 1971-72 KNVB Cup final: Ajax 3-2 FC Den Haag, 11 May 1972, De Kuip, Rotterdam, attendance 58,000, referee Jef Dorpmans. Scorers: Cruyff 34', Muhren 61' pen., Keizer 85' (Ajax); van Eeden 68', Mansveld 85' pen. (Den Haag). No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1973-0531-knvb-cup-final-nac-nec",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-05-31",
+    "effective": "1973-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0531-knvb-cup-final-nac-nec",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_KNVB_Cup"
+    ],
+    "notes": "R-194: 1972-73 KNVB Cup final: NAC 2-0 NEC, 31 May 1973, De Kuip, Rotterdam, attendance 45,801, referee Theo Boosten. Scorers: Bish 10', Brouwers 75'. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
+  },
+  {
+    "id": "press-1974-0501-knvb-cup-final-psv-nac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-01",
+    "effective": "1974-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0501-knvb-cup-final-psv-nac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_KNVB_Cup"
+    ],
+    "notes": "R-194: 1973-74 KNVB Cup final: PSV 6-0 NAC, 1 May 1974, De Kuip, Rotterdam, attendance 38,000, referee Leo van der Kroft. Scorers (PSV): Deijkers 10', Rene van de Kerkhof 40', Van der Kuijlen 51', 58', 90', Edstrom 53'. No line-ups on the page. Scores and scorers as printed on the page read through the fetch tool (a small model summary: unverified)."
   },
   {
     "id": "press-1972-0429-euro-1972-qualifying-group-1-romania-czechoslovakia-finland",
