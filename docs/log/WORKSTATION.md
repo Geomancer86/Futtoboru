@@ -348,3 +348,4 @@
 - 2026-12-02 · MERGE · MD-02b @ 9471bcd9 · watch: `KitColours` clash rule (away → change sheet or neutral recolour; threshold 120 placeholder, 16/66 League pairings clash), side-colour ground marks, label modes (L). Bug found in lane: every kit chip was the outline ink (near-black) → chips everywhere now from the index shirt colour, preview/result apply the clash rule. Two bundle conflicts (B3's MOR-04) resolved by union; guards + kit/preview/venue tests green.
 - 2026-12-02 · CLAIM · ws/MD-02f.
 - 2026-12-02 · MERGE · R-89 @ 7a51bea3, folded · seasons 1907-09 + first Charity Shield; validate 0 errors. CLAIM R-91 Italy 1893-1914. Queued R-92.
+- 2026-12-02 · MERGE · R-88 @ 4f075036, folded (456 corrections, 12 merges) · Hearts 1904-14 sample 2 + Scottish births; validate 0 errors. CLAIM R-92 seasons 1909-11.
