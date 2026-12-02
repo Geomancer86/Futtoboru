@@ -112,6 +112,7 @@ public class SettingsScreen implements Screen {
     private final Futtoboru game;
     private final Stage stage;
     private ShellSkin skin;
+    private SoundTestPanel soundTest;
 
     /**
      * Screen that Back (and Esc) returns to: the main menu, or {@link Futtoboru#GAME_SCREEN} when opened from the
@@ -527,6 +528,11 @@ public class SettingsScreen implements Screen {
                 Math.max(0, MatchGraphics.PIXEL_CHOICES.indexOf(model.get(MatchGraphics.PIXEL_SIZE))),
                 i -> change(MatchGraphics.PIXEL_SIZE, MatchGraphics.PIXEL_CHOICES.get(i)));
         row(pane, MatchGraphics.PIXEL_SIZE, text("settings_match_pixel"), pixel, text("settings_match_pixel_help"));
+
+        // CRAM-AUDIO-TEST: audition the candidate samples with their animation (never switches match audio on)
+        soundTest = new SoundTestPanel(skin);
+        pane.add();
+        pane.add(soundTest).colspan(2).left().padTop(UiTheme.space("md")).row();
     }
 
     /** a Match switch row: the label key, and its help line under the key plus {@code _help} */
@@ -1035,6 +1041,9 @@ public class SettingsScreen implements Screen {
     @Override
     public void dispose() {
         closeKeepDialog();
+        if (soundTest != null) {
+            soundTest.disposeSounds();
+        }
         stage.dispose();
         ShellSkin.release(skin);
         skin = null;
