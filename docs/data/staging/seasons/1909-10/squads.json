@@ -3,11 +3,11 @@
     "club": "heart-of-midlothian",
     "ground": "tynecastle-park",
     "players": [
-      "william-muir-1865-2",
+      "william-muir-1865",
       "rod-walker-1865",
       "robert-russell-1865",
       "frank-mclaren-1865",
-      "bob-mercer-1865",
+      "bob-mercer-1889",
       "peter-nellies-1865",
       "george-sinclair-1865-2",
       "dick-harker-1865",
@@ -58,7 +58,7 @@
     "players": [
       "george-mcturk-1865",
       "alex-watson-1865",
-      "james-blair-1865-2",
+      "jimmy-blair-1888",
       "william-walker-1865-4",
       "thomas-mcateer-1865",
       "george-robertson-1865-2",
@@ -101,7 +101,7 @@
       "herbert-murray-1865-2",
       "robert-simpson-1865",
       "thomas-murray-1865",
-      "charles-ohagan-1865",
+      "charles-ohagan-1881",
       "william-lennie-1865-2"
     ],
     "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190909041.html (one sampled match; not a full-season squad)."
@@ -150,7 +150,7 @@
     "players": [
       "robert-crumley-1865",
       "james-lawson-1865",
-      "george-duncan-chaplin-1865",
+      "george-chaplin-1888",
       "albert-lee-1865",
       "george-comrie-1865",
       "david-mair-1865",
@@ -160,7 +160,7 @@
       "alex-macfarlane-1865",
       "john-fraser-1865-4",
       "herbert-dainty-1865",
-      "john-hunter-1865-4"
+      "john-hunter-1865-2"
     ],
     "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190909251.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190911131); appended to the existing squad, not a full-season list."
   },
@@ -178,7 +178,7 @@
       "aaron-ramsay-1865",
       "david-howie-1865",
       "george-hastie-1865",
-      "robert-templeton-1865-2"
+      "bobby-templeton-1865-2"
     ],
     "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190910021.html (one sampled match; not a full-season squad)."
   },
@@ -247,7 +247,7 @@
     "club": "third-lanark",
     "ground": "cathkin-park-old",
     "players": [
-      "james-brownlie-1865",
+      "jimmy-brownlie-1885",
       "robert-barr-1865",
       "william-mcintosh-1865-2",
       "thomas-fairfoull-1865-2",
@@ -497,7 +497,7 @@
       "harry-king-1865",
       "harry-lappin-1865",
       "bernard-lowe-1865",
-      "charlie-millington-1865",
+      "charlie-millington-1865-2",
       "jack-needham-1865",
       "jack-wilcox-1865",
       "bob-mcroberts-1865"
@@ -520,7 +520,7 @@
       "william-mccracken-1883",
       "tony-whitson-1865",
       "colin-veitch-1865",
-      "wilf-low-1865",
+      "wilf-low-1884",
       "peter-mcwilliam-1879",
       "jock-rutherford-1884",
       "james-howie-1865",

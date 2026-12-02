@@ -83,12 +83,12 @@
       "andrew-cochrane-1865",
       "josiah-gray-1865",
       "james-stark-1865",
-      "john-may-1865",
+      "john-may-1878",
       "robert-dalrymple-1865",
       "archie-kyle-1865",
       "robert-hamilton-1865-2",
       "alec-smith-1865",
-      "alec-craig-1865",
+      "alexander-craig-1865",
       "tommy-low-1865",
       "daniel-steel-1865-2",
       "alex-spiers-1865",
@@ -294,7 +294,7 @@
       "george-mcnicoll-1865-3",
       "william-mcaulay-1865-2",
       "william-lennie-1865-2",
-      "wilf-low-1865"
+      "wilf-low-1884"
     ],
     "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190510281.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1905-06 (190512021); appended to the existing squad, not a full-season list."
   },
@@ -459,11 +459,11 @@
       "albert-hall-1865",
       "joe-bache-1880",
       "joe-pearson-1865",
-      "alex-leake-1865-2",
+      "alex-leake-1865",
       "jack-windmill-1865",
-      "billy-brawn-1865",
+      "billy-brawn-1878",
       "albert-evans-1865",
-      "albert-wilkes-1865",
+      "albert-wilkes-1875",
       "george-harris-1865-2",
       "jimmy-cantrell-1865",
       "billy-matthews-1865",
@@ -477,8 +477,8 @@
       "harry-hadley-1877",
       "jock-logan-1865",
       "john-boden-1865",
-      "joey-walters-1865",
-      "charlie-millington-1865",
+      "joe-walters-1865",
+      "charlie-millington-1865-2",
       "bert-kingaby-1865",
       "tom-riley-1865",
       "barney-allen-1865",
@@ -503,7 +503,7 @@
       "frank-booth-1882",
       "lot-jones-1865",
       "irvine-thornley-1865",
-      "sandy-turnbull-1865",
+      "sandy-turnbull-1865-2",
       "willie-banks-1865",
       "john-christie-1865-2",
       "r-dearden-1865",
@@ -559,7 +559,7 @@
       "jack-whitley-1865-2",
       "harry-benson-1865",
       "charlie-burgess-1865",
-      "george-baddeley-1865",
+      "george-baddeley-1865-2",
       "harry-croxton-1865-2",
       "lloyd-davies-1877",
       "tom-holford-1865",
@@ -573,7 +573,7 @@
       "jack-hall-1865",
       "ted-holdcroft-1865",
       "john-love-jones-1865",
-      "jack-miller-1865-2",
+      "jack-miller-1865",
       "fred-rouse-1865",
       "alf-smith-1865-2"
     ],
@@ -584,7 +584,7 @@
     "club": "hull-city",
     "players": [
       "george-cook-1865-2",
-      "martin-spendiff-1865-2",
+      "martin-spendiff-1865",
       "george-brooks-1865",
       "george-browell-1865",
       "michael-carney-1865",
@@ -607,7 +607,7 @@
       "george-rushton-1865-2",
       "harry-simmon-1865",
       "jacky-smith-1865",
-      "joe-smith-1889",
+      "joe-smith-1889-2",
       "george-spence-1865",
       "david-wilson-1865-5",
       "gordon-wright-1884"
@@ -620,9 +620,9 @@
     "players": [
       "george-boote-1865-2",
       "arthur-box-1865",
-      "william-cope-1865",
+      "william-cope-1865-2",
       "james-hamilton-1865-4",
-      "samuel-ashworth-1865-2",
+      "samuel-ashworth-1865",
       "george-aytoun-1865",
       "william-bradbury-1865",
       "joseph-holyhead-1865",
@@ -689,8 +689,8 @@
       "william-scott-1882",
       "jack-crelley-1865",
       "walter-balmer-1865",
-      "harry-makepeace-1865",
-      "jack-taylor-1865",
+      "harry-makepeace-1881",
+      "jack-taylor-1872",
       "walter-abbott-1865",
       "jack-sharp-1878",
       "hugh-bolton-1865-2",
@@ -729,9 +729,9 @@
       "james-farquhar-1865",
       "william-hogg-1879",
       "james-watson-1865",
-      "jimmy-gemmell-1865",
+      "jimmy-gemmell-1865-2",
       "dusty-rhodes-1865",
-      "arthur-bridgett-1865-2",
+      "george-arthur-bridgett-1882",
       "george-holley-1885"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Sunderland A.F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players. No entry copied from another season.",
@@ -826,7 +826,7 @@
     "club": "preston-north-end",
     "players": [
       "peter-mcbride-1877",
-      "dicky-bond-1865",
+      "dicky-bond-1883",
       "herbie-danson-1865",
       "percy-smith-1865",
       "james-wilson-1865-3",
@@ -873,7 +873,7 @@
     "players": [
       "alf-spouncer-1877",
       "grenville-morris-1877",
-      "harry-linacre-1865",
+      "harry-linacre-1880",
       "billy-shearman-1865",
       "enoch-west-1865",
       "jack-armstrong-1865"
@@ -941,7 +941,7 @@
       "joe-cottle-1886",
       "pat-hanlin-1865",
       "frank-hilton-1865",
-      "willie-maxwell-1865"
+      "william-maxwell-1865-2"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Bristol City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players. No entry copied from another season.",
     "ground": "ashton-gate"
@@ -951,7 +951,7 @@
     "players": [
       "harry-fletcher-1865",
       "fred-bisby-1865",
-      "bert-morley-1865"
+      "bert-morley-1882"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Grimsby Town F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players. No entry copied from another season.",
     "ground": "blundell-park"
@@ -1004,7 +1004,7 @@
     "ground": "valley-parade-bradford",
     "players": [
       "fred-halliday-1865",
-      "john-mcmillan-1871",
+      "john-mcmillan-1865",
       "jimmy-millar-1865",
       "george-robinson-1865-2",
       "james-conlin-1881",

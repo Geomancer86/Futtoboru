@@ -35,8 +35,7 @@
       "alex-bennett-1865-2",
       "mark-bell-1865",
       "george-wilson-1865-2",
-      "david-axford-1865-2",
-      "willie-porteous-1878"
+      "david-axford-1865-2"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' own matches in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/sea/1902-03.html and the match pages it links. R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
   },
@@ -57,7 +56,7 @@
       "andrew-mcpherson-1865-2",
       "james-moir-1865",
       "william-orr-1865",
-      "james-quinn-1865",
+      "jimmy-quinn-1865",
       "john-campbell-1872",
       "thomas-mcdermott-1865-2",
       "david-hamilton-1865-2",
@@ -102,7 +101,7 @@
       "thomas-robertson-1865-3",
       "james-dickson-1865",
       "samuel-gilligan-1865",
-      "alex-halkett-1865",
+      "alex-halkett-1865-2",
       "thomas-rodger-1865",
       "david-wilson-1865-2",
       "james-grant-1865-2",
@@ -171,7 +170,7 @@
       "robert-findlay-1865",
       "john-wyllie-1865",
       "david-mcpherson-1872",
-      "thomas-findlay-1865"
+      "thomas-findlay-1865-2"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190211221.html, https://londonhearts.com/scores/games/190212061.html"
   },
@@ -276,7 +275,7 @@
       "neilly-gibson-1865",
       "bobby-neil-1865",
       "james-stark-1865",
-      "william-lennie-1865",
+      "william-lennie-1865-2",
       "william-walker-1865-2",
       "robert-hamilton-1865-2",
       "john-walker-1865-6",
@@ -385,7 +384,7 @@
       "billie-gillespie-1865",
       "billy-meredith-1874",
       "john-miller-1865-4",
-      "sandy-turnbull-1865",
+      "sandy-turnbull-1865-2",
       "fred-bevan-1865",
       "robert-davidson-1865-2",
       "jimmy-drummond-1865",
@@ -432,7 +431,7 @@
     "players": [
       "leigh-roose-1877",
       "herbert-salt-1865",
-      "tom-wilkes-1865",
+      "tom-wilkes-1874",
       "harry-benson-1865",
       "charlie-burgess-1865",
       "bill-capewell-1865",
@@ -441,7 +440,7 @@
       "sam-meredith-1865",
       "herbert-smith-1865",
       "samuel-ashworth-1865",
-      "george-baddeley-1865",
+      "george-baddeley-1865-2",
       "james-bradley-1865",
       "ted-holdcroft-1865",
       "tom-holford-1865",
@@ -471,7 +470,7 @@
       "arthur-rowley-1865-2",
       "arthur-bourne-1865",
       "adrian-capes-1865-2",
-      "tom-coxon-1865",
+      "tom-coxon-1865-2",
       "bert-eardley-1865",
       "billy-heames-1865",
       "leonard-jones-1865",
@@ -492,15 +491,15 @@
     "players": [
       "alf-wood-1865-3",
       "billy-george-1865",
-      "alex-leake-1865-2",
+      "alex-leake-1865",
       "howard-spencer-1875",
       "billy-garraty-1865",
       "joe-bache-1880",
       "jasper-mcluckie-1865",
       "george-johnson-1865",
       "tommy-niblo-1865",
-      "albert-wilkes-1865",
-      "billy-brawn-1865",
+      "albert-wilkes-1875",
+      "billy-brawn-1878",
       "willie-clarke-1865",
       "micky-noon-1865",
       "albert-evans-1865",
@@ -513,7 +512,7 @@
       "harry-griffin-1865",
       "albert-fisher-1865",
       "oscar-evans-1865",
-      "arthur-lockett-1865-2"
+      "arthur-lockett-1865"
     ],
     "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season for aston-villa in 1902-03 (manager George Ramsay; Howard Spencer and Albert Evans shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
     "ground": "villa-park"
@@ -569,15 +568,15 @@
     "players": [
       "jack-fryer-1865",
       "jimmy-methven-1868",
-      "charlie-morris-1865",
+      "charlie-morris-1880",
       "benjamin-warren-1879",
       "archie-goodall-1865",
-      "johnny-may-1865",
+      "john-may-1878",
       "joe-warrington-1865",
       "charlie-york-1865",
       "john-boag-1865",
       "george-richards-1865-2",
-      "george-davis-1865-2"
+      "george-davis-1881"
     ],
     "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1903_FA_Cup_final for derby-county in 1902-03 (the 1903 FA Cup final (18 April 1903); captain Archie Goodall, manager Harry Newbould (Fryer was injured and Methven and Morris took turns in goal).) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1903_FA_Cup_final",
     "ground": "baseball-ground-derby"

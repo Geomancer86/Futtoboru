@@ -657,7 +657,7 @@
       "https://en.wikipedia.org/wiki/George_Philip_(goalkeeper)",
       "https://londonhearts.com/scores/games/189803051.html"
     ],
-    "notes": "R-66: b. 29 Jul 1878; his page has Hearts 1898-1906 and Dundee only from 1908, so the Dundee 1897-98 line-up of 5 Mar 1898 is not shown on a page (a different George Philip is possible)."
+    "notes": "R-66: b. 29 Jul 1878; his page has Hearts 1898-1906 and Dundee only from 1908, so the Dundee 1897-98 line-up of 5 Mar 1898 is not shown on a page (a different George Philip is possible). R-187: both cite George_Philip_(goalkeeper); seasons overlap at different clubs"
   },
   {
     "keep": "william-blair-1865",
@@ -1710,7 +1710,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Finlay_Speedie"
     ],
-    "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain. R-97: same name and the same birth date 1880-08-18 as the dated id finlay-speedie-1865 (Wikidata Q5450548)"
+    "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain. R-97: same name and the same birth date 1880-08-18 as the dated id finlay-speedie-1865 (Wikidata Q5450548) R-187: both cite Finlay_Speedie"
   },
   {
     "keep": "enrique-peris-1865",
@@ -3669,7 +3669,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Lot_Jones"
     ],
-    "notes": "R-110: Lot (William) Jones, Wales and Manchester City; the 1865 id carries b. 1882-06-28, the 1882 id the Home Championship caps; both cite Lot_Jones"
+    "notes": "R-110: Lot (William) Jones, Wales and Manchester City; the 1865 id carries b. 1882-06-28, the 1882 id the Home Championship caps; both cite Lot_Jones R-187: William \"Lot\" Jones; both cite the Lot Jones article; Manchester City"
   },
   {
     "keep": "nilo-murtinho-braga-1903",
@@ -3977,6 +3977,2423 @@
       "https://en.wikipedia.org/wiki/Francisco_Gento"
     ],
     "notes": "PM (R-185 flag): Francisco (Paco) Gento, Real Madrid winger, born 1933; the 1865 placeholder is the same man.",
+    "applied": true
+  },
+  {
+    "keep": "john-auld-1862",
+    "drop": "john-auld-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Auld_(footballer)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite John_Auld_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "matthew-mcqueen-1865",
+    "drop": "matt-mcqueen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/Matt_McQueen"
+    ],
+    "notes": "R-187: both cite Matt_McQueen",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mccreadie-1863",
+    "drop": "andy-mccreadie-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McCreadie"
+    ],
+    "notes": "R-187: both cite Andrew_McCreadie; seasons overlap at different clubs"
+  },
+  {
+    "keep": "dennis-hodgetts-1865",
+    "drop": "h-hodgetts-1863",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q377646",
+      "https://en.wikipedia.org/wiki/Dennis_Hodgetts"
+    ],
+    "notes": "R-187: full name H. Dennis Hodgetts (record note); Aston Villa 1891-92 then Small Heath 1896-97; one Wikidata QID",
+    "applied": true
+  },
+  {
+    "keep": "john-curran-1865",
+    "drop": "john-curran-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Curran_(footballer)"
+    ],
+    "notes": "R-187: both cite John_Curran_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-evans-1865-2",
+    "drop": "george-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Evans_(footballer,_born_1864)"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-adams-1864",
+    "drop": "james-adams-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Adams_(footballer,_born_1864)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite James_Adams_(footballer,_born_1864)",
+    "applied": true
+  },
+  {
+    "keep": "andrew-hannah-1864",
+    "drop": "andrew-hannah-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Hannah"
+    ],
+    "notes": "R-187: both cite Andrew_Hannah",
+    "applied": true
+  },
+  {
+    "keep": "john-murray-1865",
+    "drop": "john-murray-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "john-madden-1865",
+    "drop": "jake-madden-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jake_Madden",
+      "https://en.wikipedia.org/wiki/Johnny_Madden"
+    ],
+    "notes": "R-187: Celtic's only Madden of the period: the 1892 Scottish Cup final page prints \"Jake Madden\", the Wikipedia article is Johnny Madden (John William, b. 11 Jun 1865, Celtic 1889-97); first names not variants on their face"
+  },
+  {
+    "keep": "jock-smith-1865",
+    "drop": "john-smith-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+    ],
+    "notes": "R-187: both cite John_Smith_(footballer,_born_1865)",
+    "applied": true
+  },
+  {
+    "keep": "john-mcnee-1865",
+    "drop": "john-mcnee-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_McNee"
+    ],
+    "notes": "R-187: both cite Jack_McNee",
+    "applied": true
+  },
+  {
+    "keep": "james-boyle-1865",
+    "drop": "james-boyle-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Boyle_(footballer,_born_1866)"
+    ],
+    "notes": "R-187: both cite James_Boyle_(footballer,_born_1866)",
+    "applied": true
+  },
+  {
+    "keep": "david-hannah-1867",
+    "drop": "davy-hannah-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Hannah_(footballer,_born_1867)"
+    ],
+    "notes": "R-187: both cite David_Hannah_(footballer,_born_1867)",
+    "applied": true
+  },
+  {
+    "keep": "bob-hill-1865",
+    "drop": "bob-hill-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+    ],
+    "notes": "R-187: both cite Bob_Hill_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-mcarthur-1865",
+    "drop": "dan-mcarthur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_McArthur"
+    ],
+    "notes": "R-187: both cite Daniel_McArthur",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-oswald-1868",
+    "drop": "james-oswald-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Oswald"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-oswald-1868",
+    "drop": "james-oswald-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Oswald"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "duncan-mclean-1868",
+    "drop": "duncan-mclean-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer)",
+      "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+    ],
+    "notes": "R-187: Duncan McLean: Everton/Liverpool 1890-93 vs St Bernard's 1895-98, same country; no shared source"
+  },
+  {
+    "keep": "daniel-bruce-1865",
+    "drop": "dan-bruce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+    ],
+    "notes": "R-187: both cite Daniel_Bruce_(footballer,_born_1868)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-methven-1868",
+    "drop": "james-methven-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    ],
+    "notes": "R-187: both cite Jimmy_Methven",
+    "applied": true
+  },
+  {
+    "keep": "alan-maxwell-1865",
+    "drop": "allan-maxwell-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-187: Alan/Allan spelling of one name; both cite the Allan Maxwell article; Everton, Stoke, St Bernard's seasons do not overlap",
+    "applied": true
+  },
+  {
+    "keep": "alan-maxwell-1865",
+    "drop": "allan-maxwell-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-187: Alan/Allan spelling of one name; both cite the Allan Maxwell article; Everton, Stoke, St Bernard's seasons do not overlap",
+    "applied": true
+  },
+  {
+    "keep": "david-haddow-1869",
+    "drop": "david-haddow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Haddow"
+    ],
+    "notes": "R-187: both cite David_Haddow",
+    "applied": true
+  },
+  {
+    "keep": "billy-dunlop-1865-3",
+    "drop": "william-dunlop-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(Sunderland_footballer)"
+    ],
+    "notes": "R-187: both cite Billy_Dunlop_(Sunderland_footballer)",
+    "applied": true
+  },
+  {
+    "keep": "james-cleland-1865-2",
+    "drop": "james-cleland-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-187: both cite James_Cleland_(footballer); seasons overlap at different clubs"
+  },
+  {
+    "keep": "fred-wheldon-1869",
+    "drop": "fred-wheldon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Wheldon"
+    ],
+    "notes": "R-187: both cite Fred_Wheldon",
+    "applied": true
+  },
+  {
+    "keep": "john-patrick-1865",
+    "drop": "john-patrick-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870)"
+    ],
+    "notes": "R-187: both cite John_Patrick_(footballer,_born_1870); seasons overlap at different clubs"
+  },
+  {
+    "keep": "ambrose-langley-1870",
+    "drop": "ambrose-langley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ambrose_Langley",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-187: both cite Ambrose_Langley",
+    "applied": true
+  },
+  {
+    "keep": "charlie-hare-1865-2",
+    "drop": "charlie-hare-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Hare"
+    ],
+    "notes": "R-187: both cite Charlie_Hare",
+    "applied": true
+  },
+  {
+    "keep": "george-anderson-1865",
+    "drop": "geordie-anderson-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-187: both cite Geordie_Anderson; seasons overlap at different clubs"
+  },
+  {
+    "keep": "james-mcnaught-1870",
+    "drop": "james-mcnaught-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McNaught"
+    ],
+    "notes": "R-187: both cite James_McNaught",
+    "applied": true
+  },
+  {
+    "keep": "sandy-mcmahon-1870",
+    "drop": "alexander-mcmahon-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_McMahon"
+    ],
+    "notes": "R-187: both cite Sandy_McMahon",
+    "applied": true
+  },
+  {
+    "keep": "john-cowan-1865",
+    "drop": "john-cowan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-187: both cite John_Cowan_(footballer,_born_1870)",
+    "applied": true
+  },
+  {
+    "keep": "david-willocks-1865",
+    "drop": "david-willocks-1871",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Willocks"
+    ],
+    "notes": "R-187: both cite Davie_Willocks",
+    "applied": true
+  },
+  {
+    "keep": "john-mcmillan-1865",
+    "drop": "john-mcmillan-1871",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-187: both cite Johnny_McMillan",
+    "applied": true
+  },
+  {
+    "keep": "john-mcmillan-1865",
+    "drop": "johnny-mcmillan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-187: both cite Johnny_McMillan",
+    "applied": true
+  },
+  {
+    "keep": "malcolm-mcvean-1871",
+    "drop": "malcolm-mcvean-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_McVean"
+    ],
+    "notes": "R-187: both cite Malcolm_McVean",
+    "applied": true
+  },
+  {
+    "keep": "william-sawers-1865",
+    "drop": "william-sawers-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-187: both cite Bill_Sawers",
+    "applied": true
+  },
+  {
+    "keep": "william-sawers-1865",
+    "drop": "bill-sawers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-187: both cite Bill_Sawers",
+    "applied": true
+  },
+  {
+    "keep": "alex-leake-1865",
+    "drop": "alex-leake-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Leake"
+    ],
+    "notes": "R-187: both cite Alex_Leake",
+    "applied": true
+  },
+  {
+    "keep": "combe-hall-1865",
+    "drop": "coombe-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall"
+    ],
+    "notes": "R-187: both cite Coombe_Hall",
+    "applied": true
+  },
+  {
+    "keep": "jack-hillman-1871",
+    "drop": "john-hillman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hillman"
+    ],
+    "notes": "R-187: both cite Jack_Hillman",
+    "applied": true
+  },
+  {
+    "keep": "william-walker-1865",
+    "drop": "william-walker-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Walker_(footballer,_born_1871)"
+    ],
+    "notes": "R-187: both cite William_Walker_(footballer,_born_1871)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-john-ferguson-paton-1865-2",
+    "drop": "daniel-paton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-187: both cite Daniel_Paton",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-crabtree-1871",
+    "drop": "jimmy-crabtree-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Crabtree"
+    ],
+    "notes": "R-187: both cite Jimmy_Crabtree",
+    "applied": true
+  },
+  {
+    "keep": "jack-taylor-1872",
+    "drop": "john-daniel-taylor-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite Jack_Taylor_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "jack-taylor-1872",
+    "drop": "jack-taylor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite Jack_Taylor_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "roddy-mcleod-1865",
+    "drop": "roddy-mcleod-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    ],
+    "notes": "R-187: both cite Roddy_McLeod",
+    "applied": true
+  },
+  {
+    "keep": "peter-meehan-1865",
+    "drop": "peter-meehan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-187: both cite Peter_Meehan_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "john-pray-1865",
+    "drop": "jack-pray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-187: both cite Jack_Pray",
+    "applied": true
+  },
+  {
+    "keep": "john-pray-1865",
+    "drop": "jack-pray-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-187: both cite Jack_Pray",
+    "applied": true
+  },
+  {
+    "keep": "robert-stormont-1865",
+    "drop": "robert-stormont-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-187: both cite Robert_Stormont",
+    "applied": true
+  },
+  {
+    "keep": "john-cameron-1865-5",
+    "drop": "john-cameron-1865-6",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1872)"
+    ],
+    "notes": "R-187: both cite John_Cameron_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "c-b-fry-1872",
+    "drop": "c-b-fry-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._B._Fry"
+    ],
+    "notes": "R-187: both cite C._B._Fry",
+    "applied": true
+  },
+  {
+    "keep": "kelly-houlker-1872",
+    "drop": "kelly-houlker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelly_Houlker"
+    ],
+    "notes": "R-187: Albert Edward Houlker, known as Kelly; both cite the Kelly Houlker article",
+    "applied": true
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joe-cassidy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-187: both cite Joe_Cassidy_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "francis-barrett-1865",
+    "drop": "frank-barrett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)"
+    ],
+    "notes": "R-187: both cite Frank_Barrett_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "john-campbell-1872",
+    "drop": "john-campbell-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1871)",
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1877)"
+    ],
+    "notes": "R-187: both cite John_Campbell_(footballer,_born_1872); seasons overlap at different clubs"
+  },
+  {
+    "keep": "sam-meredith-1865",
+    "drop": "samuel-meredith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Meredith",
+      "https://www.wikidata.org/wiki/Q7407904"
+    ],
+    "notes": "R-187: both cite Sam_Meredith",
+    "applied": true
+  },
+  {
+    "keep": "jack-kirwan-1872",
+    "drop": "jack-kirwan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "R-187: both cite Jack_Kirwan",
+    "applied": true
+  },
+  {
+    "keep": "lewis-vaughan-lodge-1865",
+    "drop": "vaughan-lodge-1872",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6537136",
+      "https://en.wikipedia.org/wiki/Lewis_Vaughan_Lodge",
+      "https://en.wikipedia.org/wiki/Vaughan_Lodge"
+    ],
+    "notes": "R-187: Lewis Vaughan Lodge, known as Vaughan Lodge (first name is the middle name); England, same date; one Wikidata QID",
+    "applied": true
+  },
+  {
+    "keep": "lawrence-bell-1865",
+    "drop": "lawrence-bell-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-187: both cite Lawrence_Bell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "lawrence-bell-1865",
+    "drop": "lawrence-bell-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-187: both cite Lawrence_Bell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "walter-wigmore-1865-2",
+    "drop": "walter-wigmore-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wigmore"
+    ],
+    "notes": "R-187: both cite Walter_Wigmore",
+    "applied": true
+  },
+  {
+    "keep": "hughie-clifford-1873",
+    "drop": "hugh-clifford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-187: both cite Hughie_Clifford",
+    "applied": true
+  },
+  {
+    "keep": "hughie-clifford-1873",
+    "drop": "hughie-clifford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-187: both cite Hughie_Clifford",
+    "applied": true
+  },
+  {
+    "keep": "james-whitehouse-1865",
+    "drop": "jimmy-whitehouse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Jimmy_Whitehouse_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "adrian-capes-1865-2",
+    "drop": "adrian-capes-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adrian_Capes"
+    ],
+    "notes": "R-187: both cite Adrian_Capes; seasons overlap at different clubs"
+  },
+  {
+    "keep": "harry-haynes-1865",
+    "drop": "harry-haynes-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Haynes"
+    ],
+    "notes": "R-187: both cite Harry_Haynes",
+    "applied": true
+  },
+  {
+    "keep": "tommy-davidson-1873",
+    "drop": "tommy-davidson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+    ],
+    "notes": "R-187: both cite Tommy_Davidson_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "peter-durber-1865",
+    "drop": "peter-durber-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Durber"
+    ],
+    "notes": "R-187: both cite Peter_Durber",
+    "applied": true
+  },
+  {
+    "keep": "frank-becton-1873",
+    "drop": "frank-becton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Becton"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "william-orr-1865",
+    "drop": "willie-orr-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr"
+    ],
+    "notes": "R-187: both cite Willie_Orr",
+    "applied": true
+  },
+  {
+    "keep": "johnny-walker-1865",
+    "drop": "john-walker-1865-4",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite John_Walker_(footballer,_born_1873); seasons overlap at different clubs"
+  },
+  {
+    "keep": "tom-robertson-1865",
+    "drop": "thomas-robertson-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Robertson"
+    ],
+    "notes": "R-187: both cite Tommy_Robertson; seasons overlap at different clubs"
+  },
+  {
+    "keep": "alex-smith-1865-2",
+    "drop": "alex-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Smith_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Alec_Smith_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "charlie-williams-1873",
+    "drop": "charlie-williams-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Charlie_Williams_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "archie-goldie-1865",
+    "drop": "archibald-goldie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
+    ],
+    "notes": "R-187: both cite Archie_Goldie",
+    "applied": true
+  },
+  {
+    "keep": "steve-smith-1874",
+    "drop": "steve-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Smith_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "hugh-goldie-1865-3",
+    "drop": "hugh-goldie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Hugh_Goldie_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "hugh-goldie-1865-3",
+    "drop": "hugh-goldie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Hugh_Goldie_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-robertson-1865-3",
+    "drop": "william-robertson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Robertson_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite William_Robertson_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-foulke-1874",
+    "drop": "willie-foulke-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Foulke_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-baddeley-1865-2",
+    "drop": "george-baddeley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Baddeley",
+      "https://www.wikidata.org/wiki/Q5536594"
+    ],
+    "notes": "R-187: both cite George_Baddeley",
+    "applied": true
+  },
+  {
+    "keep": "tom-wilkes-1874",
+    "drop": "tom-wilkes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Wilkes_(footballer)"
+    ],
+    "notes": "R-187: both cite Tom_Wilkes_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-banks-1865",
+    "drop": "bert-banks-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
+    ],
+    "notes": "R-187: both cite Herbert_Banks",
+    "applied": true
+  },
+  {
+    "keep": "billy-george-1865",
+    "drop": "william-george-1874",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_George_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Billy_George_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-wardrope-1865",
+    "drop": "willie-wardrope-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wardrope"
+    ],
+    "notes": "R-187: both cite Willie_Wardrope",
+    "applied": true
+  },
+  {
+    "keep": "robert-petrie-1865",
+    "drop": "bob-petrie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-187: both cite Bob_Petrie",
+    "applied": true
+  },
+  {
+    "keep": "tommy-morrison-1865",
+    "drop": "tommy-morrison-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Morrison_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Tommy_Morrison_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "donald-greenlees-1865",
+    "drop": "don-greenlees-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-187: both cite Don_Greenlees",
+    "applied": true
+  },
+  {
+    "keep": "robert-glen-1865-3",
+    "drop": "robert-glen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "notes": "R-187: both cite Robert_Glen",
+    "applied": true
+  },
+  {
+    "keep": "arthur-capes-1865-2",
+    "drop": "arthur-capes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Capes",
+      "https://www.wikidata.org/wiki/Q4798198"
+    ],
+    "notes": "R-187: both cite Arthur_Capes",
+    "applied": true
+  },
+  {
+    "keep": "george-dougal-1865",
+    "drop": "george-dougal-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dougal"
+    ],
+    "notes": "R-187: both cite George_Dougal; seasons overlap at different clubs"
+  },
+  {
+    "keep": "jack-miller-1865",
+    "drop": "jack-miller-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Miller_(footballer)"
+    ],
+    "notes": "R-187: both cite Jack_Miller_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-clawley-1865",
+    "drop": "george-clawley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Clawley"
+    ],
+    "notes": "R-187: both cite George_Clawley",
+    "applied": true
+  },
+  {
+    "keep": "frank-forman-1875",
+    "drop": "frank-forman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Forman"
+    ],
+    "notes": "R-187: both cite Frank_Forman",
+    "applied": true
+  },
+  {
+    "keep": "alex-gillies-1865",
+    "drop": "alec-gillies-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Gillies"
+    ],
+    "notes": "R-187: both cite Alec_Gillies",
+    "applied": true
+  },
+  {
+    "keep": "charles-leckie-1865",
+    "drop": "charles-thompson-leckie-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Leckie"
+    ],
+    "notes": "R-187: both cite Charles_Leckie; seasons overlap at different clubs"
+  },
+  {
+    "keep": "billy-leech-1865-2",
+    "drop": "billy-leech-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Leech",
+      "https://www.wikidata.org/wiki/Q4912890"
+    ],
+    "notes": "R-187: both cite Billy_Leech",
+    "applied": true
+  },
+  {
+    "keep": "george-molyneux-1865-2",
+    "drop": "george-molyneux-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Molyneux"
+    ],
+    "notes": "R-187: both cite George_Molyneux",
+    "applied": true
+  },
+  {
+    "keep": "albert-wilkes-1875",
+    "drop": "albert-wilkes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Wilkes"
+    ],
+    "notes": "R-187: both cite Albert_Wilkes",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-jackson-1865-2",
+    "drop": "james-jackson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-187: both cite Jimmy_Jackson_(footballer,_born_1875)",
+    "applied": true
+  },
+  {
+    "keep": "robert-neill-1865",
+    "drop": "bobby-neill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
+    ],
+    "notes": "R-187: both cite Bobby_Neill_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "william-m-raisbeck-1865",
+    "drop": "william-raisbeck-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-187: both cite Bill_Raisbeck",
+    "applied": true
+  },
+  {
+    "keep": "william-muir-1865",
+    "drop": "william-muir-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Muir"
+    ],
+    "notes": "R-187: both cite Willie_Muir",
+    "applied": true
+  },
+  {
+    "keep": "jack-peddie-1865",
+    "drop": "john-h-peddie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Peddie"
+    ],
+    "notes": "R-187: both cite Jack_Peddie",
+    "applied": true
+  },
+  {
+    "keep": "len-benbow-1865-2",
+    "drop": "len-benbow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Benbow",
+      "https://www.wikidata.org/wiki/Q6521678"
+    ],
+    "notes": "R-187: both cite Len_Benbow",
+    "applied": true
+  },
+  {
+    "keep": "george-livingstone-1865",
+    "drop": "george-livingstone-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Livingstone"
+    ],
+    "notes": "R-187: both cite George_Livingstone; seasons overlap at different clubs"
+  },
+  {
+    "keep": "alf-wood-1865-2",
+    "drop": "alf-wood-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
+    ],
+    "notes": "R-187: both cite Alf_Wood_(footballer,_born_1876); seasons overlap at different clubs"
+  },
+  {
+    "keep": "bobby-atherton-1865-2",
+    "drop": "bobby-atherton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-187: both cite Bobby_Atherton",
+    "applied": true
+  },
+  {
+    "keep": "frank-lloyd-1865-2",
+    "drop": "frank-lloyd-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Lloyd_(footballer,_born_1876)"
+    ],
+    "notes": "R-187: both cite Frank_Lloyd_(footballer,_born_1876); seasons overlap at different clubs"
+  },
+  {
+    "keep": "william-maxwell-1865-2",
+    "drop": "willie-maxwell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Maxwell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "samuel-ashworth-1865",
+    "drop": "sam-ashworth-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7410796",
+      "https://en.wikipedia.org/wiki/Samuel_Ashworth"
+    ],
+    "notes": "R-187: both cite Samuel_Ashworth",
+    "applied": true
+  },
+  {
+    "keep": "samuel-ashworth-1865",
+    "drop": "samuel-ashworth-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7410796",
+      "https://en.wikipedia.org/wiki/Samuel_Ashworth"
+    ],
+    "notes": "R-187: both cite Samuel_Ashworth",
+    "applied": true
+  },
+  {
+    "keep": "arthur-lockett-1865",
+    "drop": "arthur-lockett-1877",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett",
+      "https://www.wikidata.org/wiki/Q4799549"
+    ],
+    "notes": "R-187: both cite Arthur_Lockett",
+    "applied": true
+  },
+  {
+    "keep": "arthur-lockett-1865",
+    "drop": "arthur-lockett-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
+    ],
+    "notes": "R-187: both cite Arthur_Lockett",
+    "applied": true
+  },
+  {
+    "keep": "robert-findlay-1865",
+    "drop": "robert-findlay-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Findlay_(footballer)"
+    ],
+    "notes": "R-187: both cite Robert_Findlay_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "william-joyce-1865",
+    "drop": "william-joyce-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Joyce"
+    ],
+    "notes": "R-187: both cite Bill_Joyce",
+    "applied": true
+  },
+  {
+    "keep": "robert-hamilton-1865-2",
+    "drop": "robert-hamilton-1865-5",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": "R-187: both cite Robert_Hamilton_(Scottish_footballer); seasons overlap at different clubs"
+  },
+  {
+    "keep": "herbert-smith-1865",
+    "drop": "herbert-smith-1877",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics_%E2%80%93_Men's_team_squads",
+      "https://en.wikipedia.org/wiki/Herbert_Smith_(footballer,_born_1877)"
+    ],
+    "notes": "R-187: both cite Herbert_Smith_(footballer,_born_1877)",
+    "applied": true
+  },
+  {
+    "keep": "john-hunter-1865-2",
+    "drop": "john-hunter-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_Hunter_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-hunter-1865-2",
+    "drop": "john-hunter-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_Hunter_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-may-1878",
+    "drop": "johnny-may-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_May_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-may-1878",
+    "drop": "john-may-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_May_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-quinn-1865",
+    "drop": "james-quinn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite Jimmy_Quinn_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "fred-blackburn-1878",
+    "drop": "fred-blackburn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Blackburn_(footballer)"
+    ],
+    "notes": "R-187: James Thomas Alfred \"Fred\" Blackburn; both cite the Fred Blackburn article; Blackburn Rovers",
+    "applied": true
+  },
+  {
+    "keep": "billy-brawn-1878",
+    "drop": "billy-brawn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Brawn"
+    ],
+    "notes": "R-187: both cite Billy_Brawn",
+    "applied": true
+  },
+  {
+    "keep": "donald-colman-1865",
+    "drop": "donald-colman-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-187: both cite Donald_Colman",
+    "applied": true
+  },
+  {
+    "keep": "alex-barrie-1865-2",
+    "drop": "alex-barrie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-187: both cite Alex_Barrie",
+    "applied": true
+  },
+  {
+    "keep": "billy-garraty-1865",
+    "drop": "billy-garraty-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Garraty"
+    ],
+    "notes": "R-187: both cite Billy_Garraty",
+    "applied": true
+  },
+  {
+    "keep": "bill-porteous-1865",
+    "drop": "willie-porteous-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Porteous"
+    ],
+    "notes": "R-187: both cite Willie_Porteous",
+    "applied": true
+  },
+  {
+    "keep": "charles-webb-1865",
+    "drop": "charles-webb-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Webb_(footballer)"
+    ],
+    "notes": "R-187: both cite Charles_Webb_(footballer); seasons overlap at different clubs"
+  },
+  {
+    "keep": "john-bowman-1865-3",
+    "drop": "john-bowman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Bowman_(footballer)",
+      "https://www.wikidata.org/wiki/Q4817141"
+    ],
+    "notes": "R-187: both cite John_Bowman_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "paddy-callaghan-1865",
+    "drop": "patrick-callaghan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Callaghan",
+      "https://en.wikipedia.org/wiki/Patrick_Callaghan"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "albert-lee-1865",
+    "drop": "bert-lee-1879",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lee_(footballer)"
+    ],
+    "notes": "R-187: both cite the Bert Lee article; nationality differs (placeholder country is the club's)"
+  },
+  {
+    "keep": "william-mcaulay-1865-2",
+    "drop": "william-mcaulay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-187: both cite William_McAulay",
+    "applied": true
+  },
+  {
+    "keep": "william-mcaulay-1865-2",
+    "drop": "willie-mcaulay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-187: both cite William_McAulay",
+    "applied": true
+  },
+  {
+    "keep": "fred-buck-1865-2",
+    "drop": "fred-buck-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Buck",
+      "https://www.wikidata.org/wiki/Q5494710"
+    ],
+    "notes": "R-187: both cite Fred_Buck",
+    "applied": true
+  },
+  {
+    "keep": "mart-watkins-1880",
+    "drop": "walter-martin-watkins-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mart_Watkins"
+    ],
+    "notes": "R-187: both cite Mart_Watkins",
+    "applied": true
+  },
+  {
+    "keep": "bobby-templeton-1865-2",
+    "drop": "robert-templeton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-187: both cite Bobby_Templeton_(footballer,_born_1880)",
+    "applied": true
+  },
+  {
+    "keep": "alf-common-1880",
+    "drop": "alf-common-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Common"
+    ],
+    "notes": "R-187: both cite Alf_Common",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-murray-1865-2",
+    "drop": "jimmy-murray-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)",
+      "https://www.wikidata.org/wiki/Q6200905"
+    ],
+    "notes": "R-187: both cite Jimmy_Murray_(footballer,_born_1880); seasons overlap at different clubs"
+  },
+  {
+    "keep": "harry-linacre-1880",
+    "drop": "harry-linacre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Linacre"
+    ],
+    "notes": "R-187: both cite Harry_Linacre",
+    "applied": true
+  },
+  {
+    "keep": "martin-spendiff-1865",
+    "drop": "martin-spendiff-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Spendiff"
+    ],
+    "notes": "R-187: both cite Martin_Spendiff",
+    "applied": true
+  },
+  {
+    "keep": "charlie-morris-1880",
+    "drop": "charlie-morris-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
+    ],
+    "notes": "R-187: both cite Charlie_Morris_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-bannister-1865",
+    "drop": "jimmy-bannister-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Bannister"
+    ],
+    "notes": "R-187: both cite Jimmy_Bannister",
+    "applied": true
+  },
+  {
+    "keep": "billy-wedlock-1880",
+    "drop": "billy-wedlock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Wedlock"
+    ],
+    "notes": "R-187: both cite Billy_Wedlock",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gemmell-1865-2",
+    "drop": "jimmy-gemmell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gemmell",
+      "https://www.wikidata.org/wiki/Q4135156"
+    ],
+    "notes": "R-187: both cite Jimmy_Gemmell",
+    "applied": true
+  },
+  {
+    "keep": "phil-bratley-1865",
+    "drop": "philip-bratley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philip_Bratley",
+      "https://www.wikidata.org/wiki/Q7183268"
+    ],
+    "notes": "R-187: both cite Philip_Bratley",
+    "applied": true
+  },
+  {
+    "keep": "william-agnew-1865",
+    "drop": "william-agnew-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Agnew_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "thomas-findlay-1865-2",
+    "drop": "thomas-findlay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-187: both cite Tom_Findlay",
+    "applied": true
+  },
+  {
+    "keep": "john-lyall-1881",
+    "drop": "john-lyall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lyall"
+    ],
+    "notes": "R-187: both cite Jack_Lyall",
+    "applied": true
+  },
+  {
+    "keep": "george-davis-1881",
+    "drop": "george-davis-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Davis_(footballer,_born_1881)"
+    ],
+    "notes": "R-187: both cite George_Davis_(footballer,_born_1881)",
+    "applied": true
+  },
+  {
+    "keep": "charles-ohagan-1881",
+    "drop": "charles-ohagan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_O%27Hagan",
+      "https://en.wikipedia.org/wiki/Charles_O'Hagan"
+    ],
+    "notes": "R-187: placeholder cites the Charles O'Hagan article; same name and exact birth date as the Ireland cap record; Aberdeen 1907-09 and Morton 1910 fit his career",
+    "applied": true
+  },
+  {
+    "keep": "harry-makepeace-1881",
+    "drop": "harry-makepeace-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Makepeace"
+    ],
+    "notes": "R-187: both cite Harry_Makepeace",
+    "applied": true
+  },
+  {
+    "keep": "alex-halkett-1865-2",
+    "drop": "alex-halkett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Halkett"
+    ],
+    "notes": "R-187: both cite Alex_Halkett",
+    "applied": true
+  },
+  {
+    "keep": "william-lennie-1865-2",
+    "drop": "william-lennie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Lennie"
+    ],
+    "notes": "R-187: both cite Willie_Lennie",
+    "applied": true
+  },
+  {
+    "keep": "thomas-kelso-1882",
+    "drop": "thomas-kelso-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-187: both cite Tommy_Kelso",
+    "applied": true
+  },
+  {
+    "keep": "william-black-1865",
+    "drop": "william-black-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Black_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-morley-1882",
+    "drop": "bert-morley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Morley"
+    ],
+    "notes": "R-187: both cite Bert_Morley",
+    "applied": true
+  },
+  {
+    "keep": "george-arthur-bridgett-1882",
+    "drop": "arthur-bridgett-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Bridgett"
+    ],
+    "notes": "R-187: both cite Arthur_Bridgett",
+    "applied": true
+  },
+  {
+    "keep": "alec-mcnair-1865",
+    "drop": "alec-mcnair-1882",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_McNair"
+    ],
+    "notes": "R-187: both cite Alec_McNair",
+    "applied": true
+  },
+  {
+    "keep": "tom-coxon-1865-2",
+    "drop": "tom-coxon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Coxon",
+      "https://www.wikidata.org/wiki/Q10465190"
+    ],
+    "notes": "R-187: both cite Tom_Coxon",
+    "applied": true
+  },
+  {
+    "keep": "jack-hall-1865-2",
+    "drop": "jack-hall-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1883)",
+      "https://www.wikidata.org/wiki/Q10407953"
+    ],
+    "notes": "R-187: both cite Jack_Hall_(footballer,_born_1883); seasons overlap at different clubs"
+  },
+  {
+    "keep": "fred-pentland-1865-2",
+    "drop": "fred-pentland-1883",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pentland"
+    ],
+    "notes": "R-187: both cite Fred_Pentland",
+    "applied": true
+  },
+  {
+    "keep": "fred-pentland-1865-2",
+    "drop": "fred-pentland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pentland"
+    ],
+    "notes": "R-187: both cite Fred_Pentland",
+    "applied": true
+  },
+  {
+    "keep": "dicky-bond-1883",
+    "drop": "dicky-bond-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dicky_Bond"
+    ],
+    "notes": "R-187: both cite Dicky_Bond",
+    "applied": true
+  },
+  {
+    "keep": "charlie-millington-1865-2",
+    "drop": "charlie-millington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Millington",
+      "https://www.wikidata.org/wiki/Q5085248"
+    ],
+    "notes": "R-187: both cite Charlie_Millington",
+    "applied": true
+  },
+  {
+    "keep": "willie-reid-1865",
+    "drop": "william-reid-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
+    ],
+    "notes": "R-187: both cite Willie_Reid_(footballer,_born_1884)",
+    "applied": true
+  },
+  {
+    "keep": "sandy-turnbull-1865-2",
+    "drop": "sandy-turnbull-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Turnbull"
+    ],
+    "notes": "R-187: both cite Sandy_Turnbull",
+    "applied": true
+  },
+  {
+    "keep": "william-cope-1865-2",
+    "drop": "william-cope-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Cope_(footballer)",
+      "https://www.wikidata.org/wiki/Q8007107"
+    ],
+    "notes": "R-187: both cite William_Cope_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "wilf-low-1884",
+    "drop": "wilf-low-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Low"
+    ],
+    "notes": "R-187: both cite Wilf_Low",
+    "applied": true
+  },
+  {
+    "keep": "george-sinclair-1865-2",
+    "drop": "george-sinclair-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Sinclair_(footballer)"
+    ],
+    "notes": "R-187: both cite George_Sinclair_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-robertson-1865-2",
+    "drop": "george-robertson-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite George_Robertson_(footballer,_born_1885); seasons overlap at different clubs"
+  },
+  {
+    "keep": "jimmy-brownlie-1885",
+    "drop": "james-brownlie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Brownlie"
+    ],
+    "notes": "R-187: both cite Jimmy_Brownlie",
+    "applied": true
+  },
+  {
+    "keep": "robert-abbie-orrock-1865",
+    "drop": "bobby-orrock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orrock"
+    ],
+    "notes": "R-187: both cite Robert_Orrock",
+    "applied": true
+  },
+  {
+    "keep": "john-kay-mctavish-1865",
+    "drop": "john-mctavish-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite John_McTavish_(footballer,_born_1885)",
+    "applied": true
+  },
+  {
+    "keep": "james-croal-1885",
+    "drop": "james-anderson-croal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Croal"
+    ],
+    "notes": "R-187: both cite Jimmy_Croal",
+    "applied": true
+  },
+  {
+    "keep": "james-galt-1865",
+    "drop": "james-galt-1885",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Galt"
+    ],
+    "notes": "R-187: both cite Jimmy_Galt",
+    "applied": true
+  },
+  {
+    "keep": "james-morton-1865-2",
+    "drop": "james-morton-1865-4",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite James_Morton_(footballer,_born_1885); seasons overlap at different clubs"
+  },
+  {
+    "keep": "frank-thompson-1885",
+    "drop": "frank-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thompson_(footballer)"
+    ],
+    "notes": "R-187: both cite Frank_Thompson_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "robert-evans-1865",
+    "drop": "bobby-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Evans_(footballer,_born_1885)",
+      "https://www.wikidata.org/wiki/Q7344132"
+    ],
+    "notes": "R-187: both cite Robert_Evans_(footballer,_born_1885)",
+    "applied": true
+  },
+  {
+    "keep": "alexander-craig-1865",
+    "drop": "alec-craig-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+    ],
+    "notes": "R-187: placeholder cites the Alex Craig article; same name and exact birth date as the Ireland cap record; Rangers 1905-08 then Morton 1911-13",
+    "applied": true
+  },
+  {
+    "keep": "archie-devine-1865",
+    "drop": "andrew-devine-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Devine"
+    ],
+    "notes": "R-187: both cite the Archie Devine article, but the cap record is named Andrew; first names differ"
+  },
+  {
+    "keep": "peter-nellies-1865",
+    "drop": "peter-nellies-1886",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Nellies"
+    ],
+    "notes": "R-187: both cite Peter_Nellies",
+    "applied": true
+  },
+  {
+    "keep": "george-wynn-1865",
+    "drop": "george-a-wynn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Wynn"
+    ],
+    "notes": "R-187: both cite George_Wynn",
+    "applied": true
+  },
+  {
+    "keep": "joe-walters-1865",
+    "drop": "joey-walters-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Walters_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q27831178"
+    ],
+    "notes": "R-187: both cite Joe_Walters_(English_footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-crossthwaite-1865",
+    "drop": "herbert-crossthwaite-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Crossthwaite",
+      "https://www.wikidata.org/wiki/Q4895023"
+    ],
+    "notes": "R-187: both cite Bert_Crossthwaite",
+    "applied": true
+  },
+  {
+    "keep": "willie-mcandrew-1865",
+    "drop": "willie-mcandrew-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McAndrew"
+    ],
+    "notes": "R-187: both cite Willie_McAndrew; seasons overlap at different clubs"
+  },
+  {
+    "keep": "harry-graham-1865-3",
+    "drop": "harry-graham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Graham_(footballer)",
+      "https://www.wikidata.org/wiki/Q5669207"
+    ],
+    "notes": "R-187: both cite Harry_Graham_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "dinny-hannon-1888",
+    "drop": "denis-hannon-1888",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dinny_Hannon",
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q5278459"
+    ],
+    "notes": "R-187: Denis/Dinny Hannon: nickname of one name, Ireland, same Wikidata-sourced date",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-blair-1888",
+    "drop": "james-blair-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Blair_(footballer,_born_1888)",
+      "https://www.wikidata.org/wiki/Q10431030"
+    ],
+    "notes": "R-187: placeholder cites the Jimmy Blair (born 1888) article; Clyde 1908-13 then Cardiff 1920s fits one career; same exact birth date",
+    "applied": true
+  },
+  {
+    "keep": "arthur-potts-1865",
+    "drop": "arthur-potts-1888",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q4800010",
+      "https://en.wikipedia.org/wiki/Arthur_Potts_(footballer)"
+    ],
+    "notes": "R-187: both cite Arthur_Potts_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mcatee-1888",
+    "drop": "andrew-mcatee-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McAtee"
+    ],
+    "notes": "R-187: both cite Andrew_McAtee",
+    "applied": true
+  },
+  {
+    "keep": "james-bowie-1865-2",
+    "drop": "james-bowie-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bowie_(footballer)"
+    ],
+    "notes": "R-187: both cite James_Bowie_(footballer); seasons overlap at different clubs"
+  },
+  {
+    "keep": "thomas-logan-1865",
+    "drop": "tommy-logan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Logan"
+    ],
+    "notes": "R-187: both cite Tommy_Logan",
+    "applied": true
+  },
+  {
+    "keep": "bill-hastings-1865-2",
+    "drop": "bill-hastings-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/Bill_Hastings_(footballer)",
+      "https://www.wikidata.org/wiki/Q4909346"
+    ],
+    "notes": "R-187: both cite Bill_Hastings_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-chaplin-1888",
+    "drop": "george-duncan-chaplin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Chaplin"
+    ],
+    "notes": "R-187: both cite George_Chaplin",
+    "applied": true
+  },
+  {
+    "keep": "joe-smith-1889-2",
+    "drop": "joe-smith-1889",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Smith_(football_forward,_born_1889)",
+      "https://www.wikidata.org/wiki/Q1051631"
+    ],
+    "notes": "R-187: same name and Wikidata-sourced date (Joe Smith, born Dudley 1889, Bolton Wanderers)",
+    "applied": true
+  },
+  {
+    "keep": "bob-mercer-1889",
+    "drop": "bob-mercer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Mercer_(footballer)"
+    ],
+    "notes": "R-187: both cite Bob_Mercer_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "billy-cook-1890",
+    "drop": "bill-cook-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912382",
+      "https://en.wikipedia.org/wiki/Billy_Cook_(footballer,_born_1890)"
+    ],
+    "notes": "R-187: both cite Q4912382",
+    "applied": true
+  },
+  {
+    "keep": "billy-watson-1865",
+    "drop": "billy-watson-1890",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Watson_(footballer,_born_1890)",
+      "https://www.wikidata.org/wiki/Q4913446"
+    ],
+    "notes": "R-187: both cite Billy_Watson_(footballer,_born_1890)",
+    "applied": true
+  },
+  {
+    "keep": "ted-hufton-1865",
+    "drop": "ted-hufton-1892",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q869764",
+      "https://en.wikipedia.org/wiki/Ted_Hufton"
+    ],
+    "notes": "R-187: both cite Ted_Hufton",
+    "applied": true
+  },
+  {
+    "keep": "eduard-bauer-1894",
+    "drop": "edi-bauer-1894",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edi_Bauer",
+      "https://query.wikidata.org/",
+      "https://www.wikidata.org/wiki/Q686732"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "james-low-1894",
+    "drop": "jimmy-low-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)",
+      "https://www.wikidata.org/wiki/Q16071578"
+    ],
+    "notes": "R-187: placeholder cites the James Low (born 1894) article; same name and exact birth date; Hearts 1912-14 then Newcastle 1923-24 fits one career (nationality on the Wikidata record was defaulted)",
+    "applied": true
+  },
+  {
+    "keep": "juan-pedro-arremon-1899",
+    "drop": "juan-arremon-1899",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q2269129"
+    ],
+    "notes": "R-187: Juan/Juan Pedro Arremon: middle name added, Uruguay, same Wikidata-sourced date",
+    "applied": true
+  },
+  {
+    "keep": "fritz-gschweidl-1901",
+    "drop": "friedrich-gschweidl-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fritz_Gschweidl",
+      "https://query.wikidata.org/",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "willie-macfadyen-1904",
+    "drop": "willie-macfadyen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569089",
+      "https://en.wikipedia.org/wiki/Willie_MacFadyen"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "friedrich-franzl-1865",
+    "drop": "friederich-franzl-1905",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q695159"
+    ],
+    "notes": "R-187: Friederich/Friedrich Franzl (spelling), Austria, Wiener Sport-Club 1934 vs Admira 1926-27; same date"
+  },
+  {
+    "keep": "frank-wels-1909-2",
+    "drop": "frank-wels-1909",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q762126",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-187: same name (-2 id), same date, Netherlands",
+    "applied": true
+  },
+  {
+    "keep": "johann-pesser-1865",
+    "drop": "hans-pesser-1911",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q519087"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "daaf-drok-1914-2",
+    "drop": "daaf-drok-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2382275",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-187: same name (-2 id), same date, Netherlands",
+    "applied": true
+  },
+  {
+    "keep": "luis-antonio-mendoza-1914",
+    "drop": "jose-luis-mendoza-1914",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club (Emelec), same dates, Ecuador squads 1941/1942; Luis Antonio vs Jose Luis share Luis; not provable from the records"
+  },
+  {
+    "keep": "juan-carvidon-1917",
+    "drop": "juan-jose-carvidon-1917",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "lambertus-de-harder-1920",
+    "drop": "bertus-de-harder-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952",
+      "https://www.wikidata.org/wiki/Q828691"
+    ],
+    "notes": "R-187: Bertus/Lambertus de Harder: short form of one name, same date (country on the France record is the club career country)",
+    "applied": true
+  },
+  {
+    "keep": "olof-ahlund-1920",
+    "drop": "olle-ahlund-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-187: Olle/Olof Ahlund: short form of one name, Sweden, same date",
+    "applied": true
+  },
+  {
+    "keep": "luis-castro-1921",
+    "drop": "luis-ernesto-castro-1921",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "billy-smyth-1925",
+    "drop": "william-smyth-1925",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30087011"
+    ],
+    "notes": "R-187: both cite Q30087011",
+    "applied": true
+  },
+  {
+    "keep": "carlos-raffo-1926",
+    "drop": "carlos-alberto-raffo-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "pedro-dellacha-1926",
+    "drop": "pedro-rodolfo-dellacha-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "norman-uprichard-1928",
+    "drop": "norman-uprichard-1928-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q952522"
+    ],
+    "notes": "R-187: both cite Q952522",
+    "applied": true
+  },
+  {
+    "keep": "jim-langley-1929",
+    "drop": "jimmy-langley-1929",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6196299"
+    ],
+    "notes": "R-187: both cite Q6196299",
+    "applied": true
+  },
+  {
+    "keep": "nilton-de-sordi-1931",
+    "drop": "de-sordi-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-187: Nilton de Sordi / De Sordi: short form of one name, Brazil, same date",
+    "applied": true
+  },
+  {
+    "keep": "rogelio-dominguez-1931",
+    "drop": "rogelio-antonio-dominguez-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "colon-merizalde-1931",
+    "drop": "antonio-colon-merizalde-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-187: Colon Merizalde / Antonio Colon Merizalde: first name added, Ecuador, same date",
+    "applied": true
+  },
+  {
+    "keep": "osvaldo-cruz-1931",
+    "drop": "osvaldo-hector-cruz-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "achito-vivas-1934",
+    "drop": "adelmo-vivas-1934",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-187: Achito may be a nickname of Adelmo; same club (Deportivo Pereira), consecutive squads, Colombia, same date"
+  },
+  {
+    "keep": "nestor-cardoso-1935",
+    "drop": "nestor-lucas-cardoso-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "mikheil-meskhi-1937",
+    "drop": "mikhail-meskhi-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q562659",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-187: Mikheil/Mikhail Meskhi: transliteration of one name, same date",
+    "applied": true
+  },
+  {
+    "keep": "roy-vernon-1937",
+    "drop": "roy-vernon-1937-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725556",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q725556",
+    "applied": true
+  },
+  {
+    "keep": "valentin-angelillo-1937",
+    "drop": "antonio-valentin-angelillo-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q599628",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-187: Antonio Valentin Angelillo / Valentin Angelillo: first name added, same date",
+    "applied": true
+  },
+  {
+    "keep": "john-crossan-1938",
+    "drop": "johnny-crossan-1938",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3809714",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q3809714",
+    "applied": true
+  },
+  {
+    "keep": "david-provan-1941",
+    "drop": "dave-provan-1941",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5238733",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q5238733",
+    "applied": true
+  },
+  {
+    "keep": "keith-pring-1943-2",
+    "drop": "keith-pring-1943",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6384900",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q6384900",
     "applied": true
   }
 ]

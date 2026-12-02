@@ -29,3 +29,11 @@
 - harry-hampton-1865 needs a record split (Ireland caps belong to another man, Aston Villa squads to the England man): a staging correction, not a merge.
 - john-madden-1865 / jake-madden-1865 (probable): Wikipedia names him Johnny Madden; nothing there calls him Jake.
 - probable rows with overlapping seasons (e.g. andrew-mccreadie, john-campbell, george-robertson) may be squad entries wrongly assigned by name; review before `--probable`.
+
+## Fold (R-187, 2026-12-02)
+- `incoming/R-187/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 236 new, 0 identical, 3 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'george-philip-1865-2', 'george-philip-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'finlay-speedie-1865', 'finlay-speedie-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'lot-jones-1882', 'lot-jones-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)

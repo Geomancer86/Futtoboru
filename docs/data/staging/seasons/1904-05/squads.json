@@ -3,17 +3,17 @@
     "club": "aston-villa",
     "players": [
       "billy-george-1865",
-      "billy-brawn-1865",
+      "billy-brawn-1878",
       "joe-bache-1880",
       "billy-garraty-1865",
-      "alex-leake-1865-2",
+      "alex-leake-1865",
       "freddie-miles-1865",
       "joe-pearson-1865",
       "jack-windmill-1865",
       "harry-hampton-1865",
       "albert-hall-1865",
       "howard-spencer-1875",
-      "albert-wilkes-1865",
+      "albert-wilkes-1875",
       "billy-matthews-1865",
       "josiah-gray-1865",
       "walter-brown-1865-2",
@@ -45,7 +45,7 @@
       "lot-jones-1865",
       "billy-meredith-1874",
       "irvine-thornley-1865",
-      "sandy-turnbull-1865",
+      "sandy-turnbull-1865-2",
       "john-christie-1865-2",
       "sammy-frost-1865",
       "george-livingstone-1865-3",
@@ -117,7 +117,7 @@
     "players": [
       "arthur-box-1865",
       "harry-cotton-1865",
-      "william-cope-1865",
+      "william-cope-1865-2",
       "james-hamilton-1865-4",
       "thomas-reaney-1865",
       "william-bradbury-1865",
@@ -253,7 +253,7 @@
   {
     "club": "everton",
     "players": [
-      "jack-taylor-1865",
+      "jack-taylor-1872",
       "walter-balmer-1865",
       "jack-crelley-1865",
       "jimmy-settle-1875",
@@ -262,7 +262,7 @@
       "tom-booth-1874",
       "sandy-young-1865",
       "bob-balmer-1865",
-      "harry-makepeace-1865",
+      "harry-makepeace-1881",
       "thomas-mcdermott-1865",
       "harold-hardman-1882",
       "william-scott-1882"
@@ -277,9 +277,9 @@
       "james-farquhar-1865",
       "william-hogg-1879",
       "james-watson-1865",
-      "jimmy-gemmell-1865",
+      "jimmy-gemmell-1865-2",
       "dusty-rhodes-1865",
-      "arthur-bridgett-1865-2",
+      "george-arthur-bridgett-1882",
       "george-holley-1885"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
@@ -331,7 +331,7 @@
     "club": "blackburn-rovers",
     "players": [
       "bob-crompton-1879",
-      "fred-blackburn-1865",
+      "fred-blackburn-1878",
       "sammy-mcclure-1865",
       "arnie-whittaker-1865",
       "willie-mciver-1865",
@@ -357,7 +357,7 @@
     "players": [
       "peter-mcbride-1877",
       "harry-wilcox-1865",
-      "dicky-bond-1865",
+      "dicky-bond-1883",
       "percy-smith-1865",
       "james-wilson-1865-3"
     ],
@@ -397,10 +397,10 @@
     "club": "nottingham-forest",
     "players": [
       "horace-pike-1869",
-      "frank-forman-1865",
+      "frank-forman-1875",
       "alf-spouncer-1877",
       "grenville-morris-1877",
-      "harry-linacre-1865",
+      "harry-linacre-1880",
       "sammy-timmins-1865",
       "billy-shearman-1865"
     ],
@@ -447,7 +447,7 @@
     "players": [
       "tom-holford-1865",
       "james-bradley-1865",
-      "george-baddeley-1865",
+      "george-baddeley-1865-2",
       "charlie-burgess-1865",
       "leigh-roose-1877",
       "alf-smith-1865-2",
@@ -508,7 +508,7 @@
     "club": "grimsby-town",
     "players": [
       "alf-nelmes-1865",
-      "bert-morley-1865"
+      "bert-morley-1882"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
     "ground": "blundell-park"
@@ -645,7 +645,7 @@
       "davie-adams-1865",
       "donald-mcleod-1865",
       "william-orr-1865",
-      "william-black-1865-2",
+      "william-black-1865",
       "william-loney-1865",
       "james-hay-1865",
       "john-mcconnachie-1865",
@@ -694,7 +694,7 @@
       "daniel-crainey-1865",
       "thomas-henry-atherton-1865-2",
       "george-nicol-1865",
-      "william-joyce-1865-2"
+      "william-joyce-1865"
     ],
     "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190409171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190412311); appended to the existing squad, not a full-season list."
   },
@@ -729,7 +729,7 @@
       "nicol-smith-1865",
       "alex-fraser-1865",
       "george-henderson-1865",
-      "john-may-1865",
+      "john-may-1878",
       "george-stewart-1865-2",
       "finlay-speedie-1865",
       "archie-kyle-1865",
@@ -796,7 +796,7 @@
       "hugh-mcnaught-1865-3",
       "james-jeffrey-1865-2",
       "thomas-brown-1865-3",
-      "robert-findlay-1865-4"
+      "robert-findlay-1865"
     ],
     "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190411121.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1904-05 (190501281); appended to the existing squad, not a full-season list."
   },
@@ -852,7 +852,7 @@
       "james-mcintosh-1865",
       "abraham-wales-1865",
       "adam-turnbull-1865",
-      "william-reid-1865-3",
+      "willie-reid-1865",
       "andrew-orr-1865",
       "robert-grieve-1865",
       "robert-roberts-1865"
@@ -885,7 +885,7 @@
       "duncan-mcnicol-1865-2",
       "alex-halkett-1865-2",
       "john-sangster-1865",
-      "wilf-low-1865",
+      "wilf-low-1884",
       "john-harvey-1865-2",
       "john-cruikshank-1865",
       "james-robertson-1865-4",
@@ -940,7 +940,7 @@
       "john-graham-1865-3",
       "fred-halliday-1865",
       "jimmy-mclean-1865",
-      "john-mcmillan-1871",
+      "john-mcmillan-1865",
       "jimmy-millar-1865",
       "george-robinson-1865-2",
       "willie-wilson-1865",
