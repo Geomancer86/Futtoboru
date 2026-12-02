@@ -1,0 +1,76 @@
+[
+ {
+  "club": "everton",
+  "players": [
+   "bobby-mimms-1963",
+   "gary-stevens-1963",
+   "kevin-ratcliffe-1960",
+   "derek-mountfield-1962",
+   "pat-van-den-hauwe-1960",
+   "trevor-steven-1963",
+   "peter-reid-1956",
+   "paul-bracewell-1962",
+   "kevin-sheedy-1959",
+   "gary-lineker-1960",
+   "graeme-sharp-1960",
+   "adrian-heath-1961"
+  ],
+  "ground": "goodison-park",
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1985-86 as printed on https://en.wikipedia.org/wiki/1986_FA_Cup_final."
+ },
+ {
+  "club": "liverpool",
+  "players": [
+   "bruce-grobbelaar-1957",
+   "steve-nicol-1961",
+   "mark-lawrenson-1957",
+   "alan-hansen-1955",
+   "jim-beglin-1963",
+   "craig-johnston-1960",
+   "jan-molby-1963",
+   "kevin-macdonald-1960",
+   "ronnie-whelan-1961",
+   "kenny-dalglish-1951",
+   "ian-rush-1961",
+   "steve-mcmahon-1961"
+  ],
+  "ground": "anfield",
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1985-86 as printed on https://en.wikipedia.org/wiki/1986_FA_Cup_final."
+ },
+ {
+  "club": "oxford-united",
+  "players": [
+   "alan-judge-1960",
+   "dave-langan-1957",
+   "john-trewick-1957",
+   "les-phillips-1963",
+   "gary-briggs-1959",
+   "malcolm-shotton-1957",
+   "ray-houghton-1962",
+   "john-aldridge-1958",
+   "jeremy-charles-1959",
+   "trevor-hebberd-1958",
+   "kevin-brock-1962",
+   "andy-thomas-1962"
+  ],
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1985-86 as printed on https://en.wikipedia.org/wiki/1986_Football_League_Cup_final."
+ },
+ {
+  "club": "queens-park-rangers",
+  "players": [
+   "paul-barron-1953",
+   "alan-mcdonald-1963",
+   "ian-dawes-1963",
+   "warren-neill-1962",
+   "steve-wicks-1956",
+   "terry-fenwick-1959",
+   "martin-allen-1965",
+   "robbie-james-1957",
+   "gary-bannister-1960",
+   "john-byrne-1961",
+   "michael-robinson-1958",
+   "leroy-rosenior-1964"
+  ],
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1985-86 as printed on https://en.wikipedia.org/wiki/1986_Football_League_Cup_final."
+ }
+]

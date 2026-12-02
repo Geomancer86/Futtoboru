@@ -1,0 +1,63 @@
+[
+ {
+  "club": "brighton-and-hove-albion",
+  "players": [
+   "graham-moseley-1953",
+   "chris-ramsey-1962",
+   "graham-pearce-1959",
+   "tony-grealish-1956",
+   "steve-gatting-1959",
+   "gary-stevens-1962",
+   "jimmy-case-1954",
+   "gary-howlett-1865",
+   "michael-robinson-1958",
+   "gordon-smith-1954-2",
+   "neil-smillie-1958",
+   "gerry-ryan-1955",
+   "steve-foster-1957"
+  ],
+  "ground": "goldstone-ground",
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1982-83 as printed on https://en.wikipedia.org/wiki/1983_FA_Cup_final."
+ },
+ {
+  "club": "liverpool",
+  "players": [
+   "bruce-grobbelaar-1957",
+   "phil-neal-1951",
+   "alan-kennedy-1954",
+   "mark-lawrenson-1957",
+   "ronnie-whelan-1961",
+   "alan-hansen-1955",
+   "kenny-dalglish-1951",
+   "sammy-lee-1959",
+   "ian-rush-1961",
+   "craig-johnston-1960",
+   "graeme-souness-1953",
+   "david-fairclough-1957"
+  ],
+  "ground": "anfield",
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1982-83 as printed on https://en.wikipedia.org/wiki/1983_Football_League_Cup_final."
+ },
+ {
+  "club": "newton-heath",
+  "players": [
+   "gary-bailey-1958",
+   "mike-duxbury-1959",
+   "arthur-albiston-1957",
+   "ray-wilkins-1956",
+   "kevin-moran-1956",
+   "gordon-mcqueen-1952",
+   "bryan-robson-1957",
+   "arnold-muhren-1951",
+   "frank-stapleton-1956",
+   "norman-whiteside-1965",
+   "alan-davies-1961",
+   "ashley-grimes-1957",
+   "remi-moses-1960",
+   "steve-coppell-1955",
+   "lou-macari-1949"
+  ],
+  "ground": "old-trafford",
+  "notes": "R-211: the XI, substitutes and named unused substitutes of the final(s) of 1982-83 as printed on https://en.wikipedia.org/wiki/1983_FA_Cup_final, https://en.wikipedia.org/wiki/1983_Football_League_Cup_final."
+ }
+]
