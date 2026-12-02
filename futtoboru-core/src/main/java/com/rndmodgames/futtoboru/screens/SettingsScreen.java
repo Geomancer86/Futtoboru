@@ -234,7 +234,8 @@ public class SettingsScreen implements Screen {
         model.add(TAB_ACCESS, COLOUR_BLIND, Boolean.toString(false), Boolean.toString(AccessOptions.colourBlindSafe()));
         model.add(TAB_ACCESS, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
         model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
-        model.add(TAB_GAMEPLAY, SHOW_FIGURES, Boolean.toString(false), Boolean.toString(GameOptions.showFigures()));
+        model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
+                GameOptions.figuresMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -420,7 +421,15 @@ public class SettingsScreen implements Screen {
         row(pane, FOLLOW_MODE, text("settings_follow_mode"), follow, text("settings_follow_mode_help"));
 
         // DESK-01d: words by default, figures beside them when on (R-FUT-D19)
-        row(pane, SHOW_FIGURES, text("settings_show_figures"), toggle(SHOW_FIGURES), text("settings_show_figures_help"));
+        GameOptions.FiguresMode[] figureModes = GameOptions.FiguresMode.values();
+        String[] figureLabels = new String[figureModes.length];
+        for (int i = 0; i < figureModes.length; i++) {
+            figureLabels[i] = text(figureModes[i].labelKey());
+        }
+        ShellChoice figures = skin.segmented(figureLabels,
+                GameOptions.FiguresMode.parse(model.get(SHOW_FIGURES)).ordinal(),
+                i -> change(SHOW_FIGURES, figureModes[i].name()));
+        row(pane, SHOW_FIGURES, text("settings_show_figures"), figures, text("settings_show_figures_help"));
 
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
@@ -719,7 +728,7 @@ public class SettingsScreen implements Screen {
             Futtoboru.DEBUG_TABLES = Boolean.parseBoolean(value);
             break;
         case SHOW_FIGURES:
-            game.preferences.updateShowFigures(Boolean.parseBoolean(value));
+            game.preferences.updateFiguresMode(GameOptions.FiguresMode.parse(value));
             break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));

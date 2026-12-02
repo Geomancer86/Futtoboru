@@ -29,6 +29,8 @@ public class StarRating extends Widget {
     private final PerceptionStars.Rating rating;
     private final float size;
     private final float gap;
+    /** CRAM-FIGURES: words-only mode draws no stars and takes no room */
+    private final boolean hidden = !com.rndmodgames.futtoboru.system.GameOptions.showStars();
 
     public StarRating(PerceptionStars.Rating rating) {
         this.rating = rating;
@@ -43,18 +45,18 @@ public class StarRating extends Widget {
 
     @Override
     public float getPrefWidth() {
-        return STARS * size + (STARS - 1) * gap;
+        return hidden ? 0 : STARS * size + (STARS - 1) * gap;
     }
 
     @Override
     public float getPrefHeight() {
-        return size;
+        return hidden ? 0 : size;
     }
 
     @Override
     public void draw(Batch batch, float parentAlpha) {
         validate();
-        if (!rating.seen()) {
+        if (hidden || !rating.seen()) {
             return;
         }
         paint();

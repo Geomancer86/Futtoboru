@@ -59,6 +59,8 @@ public class PreferencesManager {
 
 	/** DESK-01d: "enabled" shows figures beside the words (R-FUT-D19); off by default */
 	public static final String GAME_SHOW_FIGURES_PREF = "game.show_figures";
+	/** CRAM-FIGURES: WORDS / WORDS_STARS / FIGURES; supersedes the on/off above */
+	public static final String GAME_FIGURES_MODE_PREF = "game.figures_mode";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -317,17 +319,38 @@ public class PreferencesManager {
 		updateUserPreference(UI_COLOUR_BLIND_PREF, on ? ENABLED : DISABLED);
 	}
 
-	/** DESK-01d: the "Show figures" setting; off by default */
-	public boolean getShowFigures() {
+	/**
+	 * CRAM-FIGURES: the figures dial; words and stars by default. An old save of the DESK-01d on/off maps on (on:
+	 * figures, off or unset: words and stars).
+	 */
+	public com.rndmodgames.futtoboru.system.GameOptions.FiguresMode getFiguresMode() {
 
-		return ENABLED.equals(prefs.getString(GAME_SHOW_FIGURES_PREF, null));
+		String saved = prefs.getString(GAME_FIGURES_MODE_PREF, null);
+		if (saved != null) {
+			return com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.parse(saved);
+		}
+		return ENABLED.equals(prefs.getString(GAME_SHOW_FIGURES_PREF, null))
+				? com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES
+				: com.rndmodgames.futtoboru.system.GameOptions.DEFAULT_FIGURES_MODE;
 	}
 
-	/** DESK-01d: saves "Show figures" and applies it at once */
+	/** CRAM-FIGURES: saves the figures dial and applies it at once */
+	public void updateFiguresMode(com.rndmodgames.futtoboru.system.GameOptions.FiguresMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setFiguresMode(mode);
+		updateUserPreference(GAME_FIGURES_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.figuresMode().name());
+	}
+
+	/** DESK-01d (kept): true in the figures mode */
+	public boolean getShowFigures() {
+
+		return getFiguresMode() == com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES;
+	}
+
+	/** DESK-01d (kept): on is the figures mode, off words and stars */
 	public void updateShowFigures(boolean show) {
 
-		com.rndmodgames.futtoboru.system.GameOptions.setShowFigures(show);
-		updateUserPreference(GAME_SHOW_FIGURES_PREF, show ? ENABLED : DISABLED);
+		updateFiguresMode(show ? com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES : com.rndmodgames.futtoboru.system.GameOptions.DEFAULT_FIGURES_MODE);
 	}
 
 	/** DESK-01d: true unless the stop rule {@code id} was switched off */
