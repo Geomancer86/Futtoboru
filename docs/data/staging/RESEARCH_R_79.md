@@ -50,3 +50,11 @@ Validated with `python tools/data/staging.py validate --incoming R-79`: 0 errors
 1. Births for the 89 placeholder men and the staged Scottish/English placeholders reused here (Welsh Newspapers Online, Welsh Soccer Archive player pages, Wikipedia search per name for Sam Hardy, Tadger Stewart, Willie Reid, Jimmy Gordon, Joe Dodds).
 2. British Home Championship 1919-20 to 1938-39 or, first, 1914-15 wartime Victory internationals 1919; and Irish XIs for the five matches above from Irish newspapers.
 3. English/Scottish/Welsh club seasons 1906-14 (squads for the clubs whose men were capped here, as the cap notes name the club per match).
+
+## Fold (R-79, 2026-12-02)
+- `incoming/R-79/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 164 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 105 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
