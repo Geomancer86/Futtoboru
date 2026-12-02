@@ -4333,7 +4333,77 @@
   "notes": "R-196: 1974 NASL: Los Angeles Aztecs champions and regular-season premiers (the T column of the 1974 tables is shootout wins). Playoffs (single matches): quarter-finals 14 August San Jose 0-3 Dallas (Texas Stadium, 8,652) and 15 August Baltimore 0-1 Boston (Alumni Stadium, 9,713); semi-finals 17 August Boston 0-2 Los Angeles (ELAC Stadium, 5,485) and Dallas 1-3 Miami (Tamiami Stadium, 5,045); final 25 August (3:30 pm EDT) Miami Toros 3-3 Los Angeles Aztecs at the Orange Bowl, Miami, attendance 15,507, referee John Davies (USA), Los Angeles winning 5-3 on penalties (shootout: Miami Aguirre, Sharp, Mallender scored, Verdi missed; Los Angeles Zanotti, Banhoffer, Marotte, Filotis, Douglas all scored). The page lists seven goal scorers for the 3-3 without labelling teams clearly (Wright 17', Sharp 48' pen., Moraldo 72' own goal, Aranguiz 87', de Rienzo 26' pen., Costa 78', McMillan 88'), so no attribution is staged. Top scorer Paul Child (San Jose, 15), MVP Peter Silvester (Baltimore), Coach of the Year John Young (Miami), Rookie of the Year Douglas McMillan (Los Angeles). No line-ups printed."
  },
  {
-  "id": "press-1974-us-open-cup-1971-74",
+  "id": "press-1971-us-open-cup-1971-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-05-16",
+  "effective": "1971-05-16",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-us-open-cup-1971-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals",
+   "https://en.wikipedia.org/wiki/1971_National_Challenge_Cup"
+  ],
+  "notes": "R-196: US Open Cup (National Challenge Cup) 1971 final: New York Hota Bavarian S.C. 6-4 after extra time San Pedro Yugoslavs at Rancho Cienega, Los Angeles, California, attendance 3,700. The 1971 competition ran from 13 December 1970 to 16 May 1971 (1971 National Challenge Cup page); the final's own date is not printed, so the event date is the end of the tournament. Goals and line-ups not read."
+ },
+ {
+  "id": "press-1972-us-open-cup-1972-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-12-31",
+  "effective": "1972-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-us-open-cup-1972-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-196: US Open Cup (National Challenge Cup) 1972 final: Elizabeth S.C. 1-0 San Pedro Yugoslavs at Farcher's Grove Stadium, Union, New Jersey, attendance not printed. The final's date is not printed (list page has no date column). Goals and line-ups not read."
+ },
+ {
+  "id": "press-1973-us-open-cup-1973-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-12-31",
+  "effective": "1973-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-us-open-cup-1973-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-196: US Open Cup (National Challenge Cup) 1973 final: Maccabee Los Angeles 5-3 after extra time Cleveland Inter at Rancho Cienega, Los Angeles, California, attendance not printed. The final's date is not printed (list page has no date column). Goals and line-ups not read."
+ },
+ {
+  "id": "press-1974-us-open-cup-1974-final",
   "kind": "authority",
   "authority": "press",
   "announced": "1974-12-31",
@@ -4346,14 +4416,14 @@
   },
   "effects": [],
   "message": {
-   "key": "era.press-1974-us-open-cup-1971-74",
+   "key": "era.press-1974-us-open-cup-1974-final",
    "newsOnly": true
   },
   "confidence": "unverified",
   "sources": [
-   "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
   ],
-  "notes": "R-196: US Open Cup 1971-74: the competition page read for this batch does not print the finals of these years (only links to the season pages, which were not read); no results are staged."
+  "notes": "R-196: US Open Cup (National Challenge Cup) 1974 final: Greek American AA 2-0 Chicago Croatian at Metropolitan Oval, Queens, New York, attendance 2,000. The final's date is not printed (list page has no date column). Goals and line-ups not read."
  },
  {
   "id": "press-1971-japan-soccer-league-1971-division-1-table",
