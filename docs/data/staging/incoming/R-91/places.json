@@ -1,0 +1,124 @@
+[
+ {
+  "id": "turin",
+  "name": "Turin",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turin"
+  ],
+  "notes": "Juventus, Torino, FBC Torinese, Internazionale Torino, Ginnastica Torino; FIF founded here 26 March 1898; first championship 1898 at the Velodromo Umberto I. ISTAT 1901 census (1911: 415,667).",
+  "population": {
+   "count": 329691,
+   "year": 1901
+  },
+  "lat": 45.07917,
+  "lon": 7.67611
+ },
+ {
+  "id": "milan",
+  "name": "Milan",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milan"
+  ],
+  "notes": "AC Milan, Internazionale, US Milanese, Mediolanum; Italy's first match 15 May 1910 at the Arena Civica. ISTAT 1901 census (1911: 701,401).",
+  "population": {
+   "count": 538478,
+   "year": 1901
+  },
+  "lat": 45.46694,
+  "lon": 9.19
+ },
+ {
+  "id": "vercelli",
+  "name": "Vercelli",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vercelli"
+  ],
+  "notes": "Pro Vercelli, champions 1908-1913 (1909-10 play-off played here on 24 April 1910). 1901 census (1911: 31,926).",
+  "population": {
+   "count": 30470,
+   "year": 1901
+  },
+  "lat": 45.32556,
+  "lon": 8.42306
+ },
+ {
+  "id": "casale-monferrato",
+  "name": "Casale Monferrato",
+  "kind": "town",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casale_Monferrato",
+   "https://en.wikipedia.org/wiki/Casale_F.B.C."
+  ],
+  "notes": "Casale FBC, champions 1914. Historical population not on the page (33,213 in 2021).",
+  "lat": 45.133,
+  "lon": 8.45
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rome",
+   "https://en.wikipedia.org/wiki/SS_Lazio"
+  ],
+  "notes": "Lazio (Prati district, 1900); the Roman clubs of the 1912-14 Lazio group. Historical population not read.",
+  "lat": 41.89333,
+  "lon": 12.48278
+ },
+ {
+  "id": "naples",
+  "name": "Naples",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Naples",
+   "https://en.wikipedia.org/wiki/S.S.C._Napoli"
+  ],
+  "notes": "Naples FBC and Internazionale Napoli, southern champions 1912-13 and 1913-14. Historical population not read (about 496,499 in 1884).",
+  "lat": 40.8358,
+  "lon": 14.2486
+ },
+ {
+  "id": "bologna",
+  "name": "Bologna",
+  "kind": "city",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bologna",
+   "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
+  ],
+  "notes": "Bologna FC, founded 1909. ISTAT 1901 census (1911: 179,311).",
+  "population": {
+   "count": 153271,
+   "year": 1901
+  },
+  "lat": 44.49389,
+  "lon": 11.34278
+ },
+ {
+  "id": "sampierdarena",
+  "name": "Sampierdarena",
+  "kind": "district",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+  ],
+  "notes": "Genoese district; Sampierdarenese (football from 1899) lost 7-0 to Genoa in 1900. Coordinates not read."
+ }
+]

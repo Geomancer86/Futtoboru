@@ -1,0 +1,266 @@
+[
+ {
+  "id": "juventus",
+  "name": "Juventus",
+  "fullName": "Foot-Ball Club Juventus",
+  "founded": 1897,
+  "country": "italy",
+  "origin": "school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juventus_FC",
+   "https://en.wikipedia.org/wiki/History_of_Juventus_F.C.",
+   "https://en.wikipedia.org/wiki/1905_Italian_Football_Championship"
+  ],
+  "notes": "Founded in Turin in late 1897 (convention 1 November 1897) as Sport-Club Juventus by students of the Massimo d'Azeglio Lyceum including Eugenio and Enrico Canfari; first meetings in the back room of the Canfari brothers' bicycle workshop at 42 Corso Re Umberto. Renamed Foot-Ball Club Juventus in 1899. Pink-and-black shirts until black-and-white stripes from 1901-02 (inspired by Notts County). Entered the championship in 1900 (lost 1-0 to Torinese on 11 March 1900). 1904: Marco Ajmone-Marsan steadied the finances and the training ground moved from Piazza d'Armi to the Velodromo Umberto I. Champions 1905 (final round of three, 6 points); president Alfred Dick left in 1906 with players to found Torino. Won the 1908 Federal Championship (not recognised by the FIGC) and the 1909 Italian (Italian-players-only) Championship (also disregarded). R-91 sources disagree on whether the page text names the foundation date (infobox 1 Nov 1897; text 'late 1897')."
+ },
+ {
+  "id": "ac-milan",
+  "name": "Milan",
+  "fullName": "Milan Foot-Ball and Cricket Club",
+  "founded": 1899,
+  "country": "italy",
+  "origin": "cricket",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AC_Milan",
+   "https://en.wikipedia.org/wiki/History_of_AC_Milan",
+   "https://en.wikipedia.org/wiki/Herbert_Kilpin"
+  ],
+  "notes": "Founded in Milan on 18 December 1899 (the club says 16 December; the charter is lost) as Milan Foot-Ball and Cricket Club by English expatriates led by Herbert Kilpin (player-manager; David Allison captained the first season); first president Alfred Edwards, Edward Berra ran the cricket section. Grounds: the Trotter pitch (where Milan Central station was later built), Acquabella (1903-05), Porta Monforte (1906-14, ticket office and wooden stands). Champions 1901 (3-0 a.e.t. v Genoa), 1906 and 1907. The 1908 dispute over foreign players produced Internazionale. Played the 1909 Federal Championship (lost to US Milanese in Lombardy); 1910-11 runners-up."
+ },
+ {
+  "id": "internazionale-milano",
+  "name": "Internazionale",
+  "fullName": "Football Club Internazionale",
+  "founded": 1908,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inter_Milan",
+   "https://en.wikipedia.org/wiki/History_of_FC_Internazionale_Milano",
+   "https://en.wikipedia.org/wiki/Virgilio_Fossati"
+  ],
+  "notes": "Founded in Milan on 9 March 1908 as Football Club Internazionale by a group that left Milan because they wanted to accept foreign players; Giorgio Muggiani spoke on the founding night ('we are brothers of the world'); Giovanni Paramithiotti is named as first president. Champions 1909-10: level on 25 points with Pro Vercelli, Inter won the play-off 10-3 at Vercelli on 24 April 1910 after Pro Vercelli fielded a team of boys in protest at the date. Virgilio Fossati was captain and first player-coach 1909-15. Inter's first ground is not named on the pages read (the Arena Civica hosted Italy's first match in 1910). Played the first match at Marassi (Genoa) in 1911 v Genoa."
+ },
+ {
+  "id": "pro-vercelli",
+  "name": "Pro Vercelli",
+  "fullName": "Societa Ginnastica Pro Vercelli",
+  "founded": 1892,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._Pro_Vercelli_1892",
+   "https://en.wikipedia.org/wiki/History_of_F.C._Pro_Vercelli_1892",
+   "https://en.wikipedia.org/wiki/Vercelli"
+  ],
+  "notes": "Founded 1892 in Vercelli as the gymnastics society Societa Ginnastica Pro Vercelli; football section in 1903 (first official match 3 August 1903 v Forza e Costanza). Won the second category in 1907 and entered the national championship. Italian champions 1908, 1909 (Federal Championship, later recognised), 1910-11, 1911-12 and 1912-13; runners-up 1909-10 after the protest play-off. The midfield Ara, Milano I and Leone was called the 'Midfield Line of Wonders'; nine club men formed the backbone of Italy's first national teams. Founders, presidents and grounds not on the pages read."
+ },
+ {
+  "id": "torino-fc",
+  "name": "Torino",
+  "fullName": "Foot-Ball Club Torino",
+  "founded": 1906,
+  "country": "italy",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Torino_FC",
+   "https://en.wikipedia.org/wiki/Alfred_Dick_(entrepreneur)",
+   "https://en.wikipedia.org/wiki/1907_Italian_Football_Championship"
+  ],
+  "notes": "Founded on 3 December 1906 at the Voigt brewery, Via Pietro Micca, Turin, when Juventus dissidents led by the Swiss Alfred Dick allied with Football Club Torinese. First official match 16 December 1906 (3-1 v Pro Vercelli at Vercelli); first derby 13 January 1907 (2-1 v Juventus). Reached the 1907 final round (second behind Milan). Did not enter the 1908 national championship because of the foreigner rule. Grounds: Velodromo Umberto I, then the Piazza d'Armi pitches (Lato Ferrovia from January 1911, Lato Crocetta from February 1911), from late 1913 the Stradale Stupinigi."
+ },
+ {
+  "id": "lazio",
+  "name": "Lazio",
+  "fullName": "Societa Podistica Lazio",
+  "founded": 1900,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SS_Lazio",
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+  ],
+  "notes": "Founded on 9 January 1900 in Rome's Prati district as Societa Podistica Lazio; founding member Luigi Bigiarelli chose the eagle. Amateur until 1910; entered league competition in 1912 when the federation organised central and southern championships. 1912-13: won the Lazio group (18 points), beat Virtus Juventusque 6-1 on aggregate in the Central final, then Naples 3-2 in the Central-Southern final, and lost the national final 6-0 to Pro Vercelli (1 June 1913, Genoa). 1913-14: beat SPES Livorno 4-0 and Internazionale Napoli 9-0 on aggregate, lost the national final 9-1 on aggregate to Casale (5 and 12 July 1914)."
+ },
+ {
+  "id": "naples-fbc",
+  "name": "Naples",
+  "fullName": "Naples Foot-Ball & Cricket Club",
+  "founded": 1905,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S.C._Napoli",
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+  ],
+  "notes": "Founded in 1905 (the page; some histories say 1904) as Naples Foot-Ball & Cricket Club by the English sailor William Poths and Hector M. Bayon; Neapolitans Conforti, Catterina and Amedeo Salsi (first president) joined. Sky-blue and navy striped shirt. Won the Lipton Challenge Cup finals against Palermo. In 1911 the foreign members left to form Internazionale Napoli. 1912-13: won the southern title (5-3 on aggregate v Internazionale Napoli) and the Central-Southern semi-final, lost the Central-Southern final to Lazio 3-2 on aggregate. Merged in October 1922 into FBC Internaples; Napoli from 1926. Ground named on the page: Campo del Poligono (in the 1922 merger context)."
+ },
+ {
+  "id": "internazionale-napoli",
+  "name": "Internazionale Napoli",
+  "founded": 1911,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S.C._Napoli",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+  ],
+  "notes": "Formed in 1911 by the foreign members who left Naples FBC. 1913-14: won the Campania final 3-2 on aggregate v Naples and lost the Central-Southern final 9-0 on aggregate to Lazio. Played at Terme di Agnano (page, in the 1922 merger context)."
+ },
+ {
+  "id": "bologna-fc-1909",
+  "name": "Bologna",
+  "fullName": "Bologna Football Club",
+  "founded": 1909,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bologna_F.C._1909",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Prima_Categoria"
+  ],
+  "notes": "Founded on 3 October 1909 in Bologna; orchestrated by the Austrian Emilio Arnstein, Carlo Sandoni sponsor and general manager, Swiss Louis Rauch president, Guido Della Valle vice-president, Enrico Penaglia secretary, Sergio Lampronti cashier. First match 20 March 1910 v Virtus 9-1 (Arrigo Gradi captain). Won the regional league, then the Veneto-Emilia group (finished 3rd of four, 6 games, in 1910-11, 4th in 1911-12, 5th and 6th in 1912-13 groups). 'Bologna' is the club; the page gives no nickname before the Rossoblu."
+ },
+ {
+  "id": "casale-fbc",
+  "name": "Casale",
+  "fullName": "Casale Foot Ball Club",
+  "founded": 1909,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Casale_F.B.C.",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+  ],
+  "notes": "Founded in 1909 as Casale Foot Ball Club in Casale Monferrato; ground Stadio Natale Palli (5,600). Entered the 1911-12 league through a pre-league tie v Racing Libertas (2-1 aggregate, 24 and 27 Sept 1911). 1912-13 second in Piedmont (13 points) and fourth in the final round; 1913-14 first in Piedmont-Liguria (31 points) and national champions (16 points in the final round of six; 9-1 on aggregate v Lazio, 5 and 12 July 1914). Five of that team (Barbesino, Giovanni Gallina, Mattea, Parodi, Varese) later played for Italy."
+ },
+ {
+  "id": "andrea-doria-genoa",
+  "name": "Andrea Doria",
+  "fullName": "Societa Ginnastica Andrea Doria",
+  "founded": 1895,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.C._Sampdoria",
+   "https://en.wikipedia.org/wiki/1902_Italian_Football_Championship"
+  ],
+  "notes": "Genoese club named after the admiral, founded 1895 (merged with Sampierdarenese in 1946 to form Sampdoria). In the championship from 1902; first win in 1907 (3-1 v Genoa); reached the 1907 final round (third); Francesco Cali played here 1901-12. Fourth of nine in 1910-11."
+ },
+ {
+  "id": "sampierdarenese",
+  "name": "Sampierdarenese",
+  "founded": 1891,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.C._Sampdoria",
+   "https://en.wikipedia.org/wiki/1900_Italian_Football_Championship"
+  ],
+  "notes": "Genoese gymnastics society founded 1891 (football section 1899), from Sampierdarena. Its only championship entry before the First World War was 1900, when it lost 7-0 to Genoa in the Liguria round."
+ },
+ {
+  "id": "internazionale-torino",
+  "name": "Internazionale Torino",
+  "founded": 1891,
+  "country": "italy",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Internazionale_Torino",
+   "https://en.wikipedia.org/wiki/Edoardo_Bosio",
+   "https://en.wikipedia.org/wiki/1898_Italian_Football_Championship"
+  ],
+  "notes": "Formed in 1891 by the merger of Torino Football and Cricket Club (1887, Edoardo Bosio) and Nobili Torino (1889); home ground Piazza d'Armi; runner-up in the 1898 and 1899 championships (Genoa won both finals; Albert Weber scored for Internazionale in 1899). Merged into FBC Torinese in 1900. Herbert Kilpin played for it before moving to Milan."
+ },
+ {
+  "id": "fbc-torinese",
+  "name": "Torinese",
+  "fullName": "Football Club Torinese",
+  "founded": 1894,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_Club_Torinese",
+   "https://en.wikipedia.org/wiki/1900_Italian_Football_Championship"
+  ],
+  "notes": "Founded in 1894 in Turin; first permanent tenant of the Velodromo Umberto I (April 1900 to 1904). Absorbed Internazionale Torino in 1900. Runner-up to Genoa in the 1900 final (3-1 a.e.t. after 1-1) and in 1902 lost the semi-final 4-3 a.e.t.; won the Piedmont group of 1902. Defunct after the 1906 split (players left for Torino)."
+ },
+ {
+  "id": "ginnastica-torino",
+  "name": "Ginnastica Torino",
+  "fullName": "Societa Ginnastica Torino",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898_Italian_Football_Championship",
+   "https://en.wikipedia.org/wiki/1899_Italian_Football_Championship"
+  ],
+  "notes": "Turin gymnastics society; entered the 1898, 1899, 1900, 1901 and 1902 championships (semi-finalist in 1898 and 1899)."
+ },
+ {
+  "id": "us-milanese",
+  "name": "US Milanese",
+  "fullName": "Unione Sportiva Milanese",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1905_Italian_Football_Championship",
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Prima_Categoria"
+  ],
+  "notes": "Milan club in the championship from 1905: Lombardy qualifier over Milan 10-9 in 1905 (final round third), Italian-championship runner-up in 1908 and Federal Championship finalist in 1909 (lost 4-2 on aggregate to Pro Vercelli). Last in 1911-12 (8 points)."
+ },
+ {
+  "id": "mediolanum",
+  "name": "Mediolanum",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901_Italian_Football_Championship",
+   "https://en.wikipedia.org/wiki/1902_Italian_Football_Championship"
+  ],
+  "notes": "Milan club that entered the 1901 and 1902 championships (lost to Milan 2-0 in 1901 qualification, to Genoa 2-0 in 1902)."
+ },
+ {
+  "id": "audace-torino",
+  "name": "Audace Torino",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902_Italian_Football_Championship",
+   "https://en.wikipedia.org/wiki/1903_Italian_Football_Championship"
+  ],
+  "notes": "Turin club in the 1902 and 1903 Piedmont rounds (5-2 over Ginnastica Torino in 1902). Enrico Debernardi played here in 1903 (his page)."
+ },
+ {
+  "id": "vicenza-calcio",
+  "name": "Vicenza",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+  ],
+  "notes": "Veneto club: Veneto-Emilia group winner in 1910-11 (6 wins of 6) and national finalist, losing 5-1 on aggregate to Pro Vercelli (11 and 18 June 1911); fourth in 1912-13 final round; fifth of six in the 1913-14 final round (9 points). Founding year not on the pages read."
+ },
+ {
+  "id": "venezia-fbc",
+  "name": "Venezia",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_Prima_Categoria"
+  ],
+  "notes": "Venice club: the only registered Veneto side in 1909 (lost 18-3 on aggregate to US Milanese in the Federal Championship semi-final); winner of the 1911-12 Veneto-Emilia group (7 points) and lost the national final 13-0 on aggregate to Pro Vercelli (28 April and 5 May 1912)."
+ },
+ {
+  "id": "hellas-verona-fbc",
+  "name": "Hellas Verona",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+  ],
+  "notes": "Verona club in the Veneto-Emilia group 1910-14: second in 1910-11, tied on 16 points with Vicenza in 1912-13, joint second (27 points) in 1913-14 and last in that year's final round (0 points)."
+ }
+]
