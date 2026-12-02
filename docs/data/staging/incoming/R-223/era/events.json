@@ -1,0 +1,901 @@
+[
+  {
+    "id": "press-1988-0917-olympics-1988-group-a-china-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-17",
+    "effective": "1988-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0917-olympics-1988-group-a-china-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-17: China 0-3 West Germany at Busan Gudeok Stadium, Busan. Goals: Wuttke 31, Mill 60, 89 (West Germany). Att. 24,000. Ref. Juan Daniel Cardellino (Uruguay). "
+  },
+  {
+    "id": "press-1988-0917-olympics-1988-group-a-sweden-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-17",
+    "effective": "1988-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0917-olympics-1988-group-a-sweden-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-17: Sweden 2-2 Tunisia at Daegu Civic Stadium, Daegu. Goals: Thern 44, Hellstrom 45 (Sweden); Dhiab 16, Maaloul 43 pen. (Tunisia). Att. 20,000. Ref. Edgardo Codesal (Mexico). "
+  },
+  {
+    "id": "press-1988-0919-olympics-1988-group-a-tunisia-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-19",
+    "effective": "1988-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "tunisia",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0919-olympics-1988-group-a-tunisia-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-19: Tunisia 1-4 West Germany at Busan Gudeok Stadium, Busan. Goals: Maaloul 26 pen. (Tunisia); Grahammer 4, Fach 50, Mill 55, Wuttke 75 pen. (West Germany). Att. 14,000. Ref. Keith Hackett (Great Britain). "
+  },
+  {
+    "id": "press-1988-0919-olympics-1988-group-a-china-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-19",
+    "effective": "1988-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0919-olympics-1988-group-a-china-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-19: China 0-2 Sweden at Daegu Civic Stadium, Daegu. Goals: Lonn 19, Hellstrom 42 (Sweden). Att. 17,000. Ref. Badara Sene (Senegal). "
+  },
+  {
+    "id": "press-1988-0921-olympics-1988-group-a-china-tunisia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-21",
+    "effective": "1988-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0921-olympics-1988-group-a-china-tunisia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-21: China 0-0 Tunisia at Busan Gudeok Stadium, Busan. No goals. Att. 17,000. Ref. Lennox Sirjuesingh (Trinidad and Tobago). "
+  },
+  {
+    "id": "press-1988-0921-olympics-1988-group-a-sweden-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-21",
+    "effective": "1988-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0921-olympics-1988-group-a-sweden-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A, 1988-09-21: Sweden 2-1 West Germany at Daegu Civic Stadium, Daegu. Goals: Engqvist 64, Lonn 85 (Sweden); Walter 60 (West Germany). Att. 17,000. Ref. Kurt Roethlisberger (Switzerland). "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "germany",
+        "sweden",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group A final table (2 points a win; recomputed from the six staged match scores, every row agrees): 1 Sweden P3 W2 D1 L0 GF6 GA3 Pts5; 2 West Germany P3 W2 D0 L1 GF8 GA3 Pts4; 3 Tunisia P3 W0 D2 L1 GF3 GA6 Pts2; 4 China P3 W0 D1 L2 GF0 GA5 Pts1. Top two advanced to the quarter-finals."
+  },
+  {
+    "id": "press-1988-0917-olympics-1988-group-b-italy-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-17",
+    "effective": "1988-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0917-olympics-1988-group-b-italy-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-17: Italy 5-2 Guatemala at Gwangju Mudeung Stadium, Gwangju. Goals: Carnevale 3, Evani 11, Virdis 34, Ferrara 38, Desideri 75 (Italy); Castaneda 7, Paniagua 79 (Guatemala). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0917-olympics-1988-group-b-zambia-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-17",
+    "effective": "1988-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0917-olympics-1988-group-b-zambia-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-17: Zambia 2-2 Iraq at Daejeon Hanbat Stadium, Daejeon. Goals: Nyirenda 44, K. Bwalya 66 (Zambia); Radhi 36 pen., Allawi 71 (Iraq). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0919-olympics-1988-group-b-zambia-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-19",
+    "effective": "1988-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0919-olympics-1988-group-b-zambia-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-19: Zambia 4-0 Italy at Gwangju Mudeung Stadium, Gwangju. Goals: K. Bwalya 40, 55, 90, J. Bwalya 63 (Zambia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0919-olympics-1988-group-b-iraq-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-19",
+    "effective": "1988-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0919-olympics-1988-group-b-iraq-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-19: Iraq 3-0 Guatemala at Daejeon Hanbat Stadium, Daejeon. Goals: Radhi 57, Jabbar 67, Mazariegos 77 own goal (Guatemala) (Iraq). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0921-olympics-1988-group-b-zambia-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-21",
+    "effective": "1988-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0921-olympics-1988-group-b-zambia-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-21: Zambia 4-0 Guatemala at Gwangju Mudeung Stadium, Gwangju. Goals: Makinka 53, 85, K. Bwalya 79, 82 (Zambia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0921-olympics-1988-group-b-iraq-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-21",
+    "effective": "1988-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0921-olympics-1988-group-b-iraq-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B, 1988-09-21: Iraq 0-2 Italy at Dongdaemun Stadium, Seoul. Goals: Rizzitelli 59, Mauro 63 (Italy). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "iraq",
+        "italy",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group B final table (2 points a win; recomputed from the six staged match scores, every row agrees): 1 Zambia P3 W2 D1 L0 GF10 GA2 Pts5; 2 Italy P3 W2 D0 L1 GF7 GA6 Pts4; 3 Iraq P3 W1 D1 L1 GF5 GA4 Pts3; 4 Guatemala P3 W0 D0 L3 GF2 GA12 Pts0. Top two advanced to the quarter-finals."
+  },
+  {
+    "id": "press-1988-0918-olympics-1988-group-c-south-korea-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-18",
+    "effective": "1988-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0918-olympics-1988-group-c-south-korea-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-18: South Korea 0-0 Soviet Union at Busan Gudeok Stadium, Busan. No goals. Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0918-olympics-1988-group-c-united-states-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-18",
+    "effective": "1988-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0918-olympics-1988-group-c-united-states-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-18: United States 1-1 Argentina at Daegu Civic Stadium, Daegu. Goals: Windischmann 78 (United States); Alfaro 83 pen. (Argentina). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0920-olympics-1988-group-c-south-korea-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-20",
+    "effective": "1988-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0920-olympics-1988-group-c-south-korea-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-20: South Korea 0-0 United States at Busan Gudeok Stadium, Busan. No goals. Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0920-olympics-1988-group-c-argentina-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-20",
+    "effective": "1988-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0920-olympics-1988-group-c-argentina-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-20: Argentina 1-2 Soviet Union at Daegu Civic Stadium, Daegu. Goals: Alfaro 77 pen. (Argentina); Dobrovolski 7, Mikhailichenko 22 (Soviet Union). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-c-south-korea-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-c-south-korea-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-22: South Korea 1-2 Argentina at Busan Gudeok Stadium, Busan. Goals: Noh Soo-jin 14 (South Korea); Alfaro 3, Fabbri 73 (Argentina). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-c-united-states-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-c-united-states-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C, 1988-09-22: United States 2-4 Soviet Union at Daegu Civic Stadium, Daegu. Goals: Goulet 65, Doyle 85 (United States); Mikhailichenko 7, 48, Narbekovas 19, Dobrovolski 45 pen. (Soviet Union). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "russia",
+        "south-korea",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group C final table (2 points a win; recomputed from the six staged match scores, every row agrees): 1 Soviet Union P3 W2 D1 L0 GF6 GA3 Pts5; 2 Argentina P3 W1 D1 L1 GF4 GA4 Pts3; 3 South Korea P3 W0 D2 L1 GF1 GA2 Pts2; 4 United States P3 W0 D2 L1 GF3 GA5 Pts2. Top two advanced to the quarter-finals."
+  },
+  {
+    "id": "press-1988-0918-olympics-1988-group-d-australia-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-18",
+    "effective": "1988-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0918-olympics-1988-group-d-australia-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-18: Australia 1-0 Yugoslavia at Gwangju Mudeung Stadium, Gwangju. Goals: Farina 48 (Australia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0918-olympics-1988-group-d-brazil-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-18",
+    "effective": "1988-09-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0918-olympics-1988-group-d-brazil-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-18: Brazil 4-0 Nigeria at Daejeon Hanbat Stadium, Daejeon. Goals: Edmar 59, Romario 74, 84, Bebeto 86 (Brazil). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0920-olympics-1988-group-d-nigeria-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-20",
+    "effective": "1988-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0920-olympics-1988-group-d-nigeria-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-20: Nigeria 1-3 Yugoslavia at Daejeon Hanbat Stadium, Daejeon. Goals: Yekini 88 (Nigeria); Stojkovic 35, 67, Sabanadzovic 49 (Yugoslavia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0920-olympics-1988-group-d-australia-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-20",
+    "effective": "1988-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0920-olympics-1988-group-d-australia-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-20: Australia 0-3 Brazil at Dongdaemun Stadium, Seoul. Goals: Romario 20, 57, 61 (Brazil). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-d-brazil-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-d-brazil-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-22: Brazil 2-1 Yugoslavia at Daejeon Hanbat Stadium, Daejeon. Goals: Andre Cruz 25, Bebeto 56 (Brazil); Sabanadzovic 69 (Yugoslavia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-d-australia-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-d-australia-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D, 1988-09-22: Australia 1-0 Nigeria at Dongdaemun Stadium, Seoul. Goals: Kosmina 76 (Australia). Attendance not printed. Referee not printed. "
+  },
+  {
+    "id": "press-1988-0922-olympics-1988-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-22",
+    "effective": "1988-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "brazil",
+        "nigeria",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0922-olympics-1988-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Group D final table (2 points a win; recomputed from the six staged match scores, every row agrees): 1 Brazil P3 W3 D0 L0 GF9 GA1 Pts6; 2 Australia P3 W2 D0 L1 GF2 GA3 Pts4; 3 Yugoslavia P3 W1 D0 L2 GF4 GA4 Pts2; 4 Nigeria P3 W0 D0 L3 GF1 GA8 Pts0. Top two advanced to the quarter-finals."
+  },
+  {
+    "id": "press-1988-0925-olympics-1988-quarter-final-soviet-union-australia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-25",
+    "effective": "1988-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0925-olympics-1988-quarter-final-soviet-union-australia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Quarter-final, 1988-09-25: Soviet Union 3-0 Australia at Busan Gudeok Stadium, Busan. Goals: Dobrovolski 50, 54 pen., Mikhailichenko 62 (Soviet Union). Att. 7,000. Ref. Juan Daniel Cardellino (Uruguay). "
+  },
+  {
+    "id": "press-1988-0925-olympics-1988-quarter-final-west-germany-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-25",
+    "effective": "1988-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0925-olympics-1988-quarter-final-west-germany-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Quarter-final, 1988-09-25: West Germany 4-0 Zambia at Gwangju Mudeung Stadium, Gwangju. Goals: Funkel 18, Klinsmann 34, 42, 89 (West Germany). Att. 8,000. Ref. Jesus Diaz (Colombia). "
+  },
+  {
+    "id": "press-1988-0925-olympics-1988-quarter-final-brazil-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-25",
+    "effective": "1988-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0925-olympics-1988-quarter-final-brazil-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Quarter-final, 1988-09-25: Brazil 1-0 Argentina at Dongdaemun Stadium, Seoul. Goals: Geovani 76 (Brazil). Att. 21,800. Ref. Kurt Roethlisberger (Switzerland). "
+  },
+  {
+    "id": "press-1988-0925-olympics-1988-quarter-final-sweden-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-25",
+    "effective": "1988-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0925-olympics-1988-quarter-final-sweden-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Quarter-final, 1988-09-25: Sweden 1-2 Italy at Daegu Civic Stadium, Daegu. Goals: Hellstrom 84 (Sweden); Virdis 50, Crippa 98 (Italy). Att. 11,000. Ref. Gerard Biguet (nationality not printed on the page read). After extra time. "
+  },
+  {
+    "id": "press-1988-0927-olympics-1988-semi-final-soviet-union-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-27",
+    "effective": "1988-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0927-olympics-1988-semi-final-soviet-union-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Semi-final, 1988-09-27: Soviet Union 3-2 Italy at Busan Gudeok Stadium, Busan. Goals: Dobrovolski 78, Narbekovas 92, Mikhailichenko 106 (Soviet Union); Virdis 50, Carnevale 118 (Italy). Att. 10,000. Ref. Jamal Al-Sharif (Syria). After extra time. Line-ups not printed. "
+  },
+  {
+    "id": "press-1988-0927-olympics-1988-semi-final-brazil-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-27",
+    "effective": "1988-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0927-olympics-1988-semi-final-brazil-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Semi-final, 1988-09-27: Brazil 1-1 West Germany at Olympic Stadium, Seoul. Goals: Romario 79 (Brazil); Fach 50 (West Germany). Att. 65,000. Ref. Keith Hackett (Great Britain). After extra time; West Germany won 3-2 on penalties (scored: Kleppinger, Fach; missed: Janssen, Klinsmann, Wuttke. Brazil scored: Joao Paulo, Luiz Carlos, Romario; Andre Cruz missed; as printed, the sequence is not given and the counts as printed do not add up to the 3-2, so the shoot-out detail is quoted without an order). Line-ups not printed. "
+  },
+  {
+    "id": "press-1988-0930-olympics-1988-bronze-medal-match-italy-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-09-30",
+    "effective": "1988-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0930-olympics-1988-bronze-medal-match-italy-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988), Bronze medal match, 1988-09-30: Italy 0-3 West Germany at Olympic Stadium, Seoul. Goals: Klinsmann 5, Kleppinger 18, Schreier 68 (West Germany). Att. 61,000. Ref. Juan Carlos Loustau (Argentina). Line-ups not printed. "
+  },
+  {
+    "id": "press-1988-1001-olympics-1988-gold-medal-match-soviet-union-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-10-01",
+    "effective": "1988-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1001-olympics-1988-gold-medal-match-soviet-union-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-223: %s, gold medal match, Olympic Stadium, Seoul, 1 October 1988, att. 74,000, referee Gerard Biguet (France): Soviet Union 2-1 Brazil after extra time (Dobrovolski 61 pen., Savichev 103; Romario 30). Soviet Union (manager Anatoliy Byshovets): Dmitri Kharine (1); Viktor Losev (17, captain), Sergei Gorlukovich (18, booked 91), Yevgeny Yarovenko (12), Gela Ketashvili (2, booked 42); Oleksiy Mykhaylychenko (15), Yevgeni Kuznetsov (7); Volodymyr Tatarchuk (14, booked 78, sent off 110), Arminas Narbekovas (20, off 46), Igor Dobrovolski (10); Volodymyr Lyutyi (11, off 115); substitutes used Yury Savichev (19, on 46, scored) and Igor Sklyarov (3, on 115). Brazil (manager Carlos Alberto Silva): Claudio Taffarel (1); Luiz Carlos Winck (14, booked 72), Aloisio (15, booked 115), Andre Cruz (13, captain), Jorginho (2); Milton (16), Andrade (19); Careca II (10, booked 42), Neto (17, off 72); Romario (11); Bebeto (20, off 75); substitutes used Edmar (9, on 72, sent off 118) and Joao Paulo (18, on 75). The Soviet Union's second Olympic football gold; Brazil silver; West Germany bronze. Squad numbers and names as the squads page prints them; the squads page lists Careca (10) and Mykhaylychenko under those spellings."
+  },
+  {
+    "id": "press-1988-1001-olympics-1988-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-10-01",
+    "effective": "1988-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "brazil",
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1001-olympics-1988-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
+    ],
+    "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988): medals gold Soviet Union, silver Brazil, bronze West Germany, fourth Italy. Final ranking as printed (P W D L GF GA Pts): 1 Soviet Union 6-5-1-0 14:6 11; 2 Brazil 6-4-1-1 12:4 9; 3 West Germany 6-4-1-1 16:4 9; 4 Italy 6-3-0-3 11:13 6; 5 Zambia 4-2-1-1 10:6 5; 6 Sweden 4-2-1-1 7:5 5; 7 Australia 4-2-0-2 2:6 4; 8 Argentina 4-1-1-2 4:5 3; 9 Iraq 3-1-1-1 5:4 3; 10 Yugoslavia 3-1-0-2 4:4 2; 11 South Korea (hosts) 3-0-2-1 1:2 2; 12 United States 3-0-2-1 3:5 2; 13 Tunisia 3-0-2-1 3:6 2; 14 China 3-0-1-2 0:5 1; 15 Nigeria 3-0-0-3 1:8 0; 16 Guatemala 3-0-0-3 2:12 0. 32 matches, 95 goals by 53 players, one own goal (Mazariegos, Guatemala). Top scorer Romario (Brazil) 7 goals; Dobrovolski (Soviet Union) and Kalusha Bwalya (Zambia) 6; Mykhaylychenko (Soviet Union) 5; Klinsmann (West Germany) 4. 16 teams: South Korea (hosts), China and Iraq (AFC), Nigeria, Tunisia and Zambia (CAF), Guatemala and United States (CONCACAF), Brazil and Argentina (CONMEBOL), Australia (OFC), Italy, Sweden, Soviet Union, West Germany and Yugoslavia (UEFA)."
+  }
+]
