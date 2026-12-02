@@ -1,0 +1,228 @@
+[
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "william-muir-1865-2",
+      "tom-collins-1865",
+      "rod-walker-1865",
+      "frank-mclaren-1865",
+      "bob-mercer-1865",
+      "peter-nellies-1865",
+      "george-sinclair-1865-2",
+      "bobby-walker-1865",
+      "robert-burns-1865-3",
+      "dick-harker-1865",
+      "philip-cole-1865-2",
+      "robert-russell-1865",
+      "basil-colombo-1865",
+      "tom-hynds-1865",
+      "daniel-cavin-1865",
+      "george-gilmour-1865",
+      "alistair-stewart-1865",
+      "william-millar-1865-2",
+      "tom-waterston-1865",
+      "george-buchanan-1865-2",
+      "joseph-graham-1865",
+      "billy-hardy-1865",
+      "john-lowe-1865-2",
+      "henry-brown-1865",
+      "sam-robertson-1865"
+    ],
+    "notes": "R-88: men printed in 14 further londonhearts.com match page(s) of 1909-10 (190909181, 190910231, 190911061, 190911131, 190911201, 190912111, 190912181, 191001151, 191001221, 191002051, 191002161, 191002261, 191004021, 191004161); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "port-glasgow-athletic",
+    "players": [
+      "peter-stewart-1865",
+      "james-jackson-1865-4",
+      "james-alex-macdonald-1865",
+      "rankin-martin-1865",
+      "david-thomson-1865-2",
+      "james-lynch-1865",
+      "john-speirs-1865",
+      "patrick-hagan-1865-2",
+      "hugh-macdonald-1865-2",
+      "john-millar-1865-3",
+      "robert-findlay-1865-5"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190909181); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "william-allan-1865-3",
+      "james-main-1865",
+      "samuel-allan-1865-2",
+      "thomas-birrell-1865",
+      "matthew-paterson-1865",
+      "william-duguid-1865",
+      "donald-dixon-1865",
+      "hugh-logan-1865",
+      "james-peggie-1865",
+      "paddy-callaghan-1865",
+      "william-smith-1865-3",
+      "john-lamb-1865",
+      "john-ohara-1865"
+    ],
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1909-10 (190910231, 191002261); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "davie-adams-1865",
+      "alec-mcnair-1865",
+      "james-weir-1865-2",
+      "james-young-1865-3",
+      "william-loney-1865",
+      "james-hay-1865",
+      "willie-kivlichan-1865",
+      "jimmy-mcmenemy-1865",
+      "jimmy-quinn-1865",
+      "peter-johnstone-1865",
+      "david-hamilton-1865-2"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190911061); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "robert-crumley-1865",
+      "james-lawson-1865",
+      "george-duncan-chaplin-1865",
+      "albert-lee-1865",
+      "herbert-dainty-1865",
+      "george-comrie-1865",
+      "james-bellamy-1865",
+      "george-langlands-1865",
+      "john-hunter-1865-4",
+      "alex-macfarlane-1865",
+      "john-fraser-1865-4"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190911131); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "maurice-slavin-1865",
+      "william-brownlie-1865",
+      "john-davie-1865",
+      "philip-ross-watson-1865",
+      "william-mclaughlin-1865",
+      "john-scott-1865-4",
+      "martin-moran-1865-2",
+      "john-waugh-1865-2",
+      "joseph-freeman-1865",
+      "john-atkinson-1865",
+      "william-main-1865"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190911201); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "thomas-mcdonald-1865",
+      "james-gillespie-1865-3",
+      "john-mclean-1865-3",
+      "harry-duff-1865-2",
+      "david-taylor-1865-4",
+      "hugh-mcneil-1865-3",
+      "george-nicol-1865",
+      "edward-davidson-1865",
+      "james-murray-1865",
+      "john-gray-1865",
+      "george-robertson-1865-3"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190912111); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "greenock-morton",
+    "players": [
+      "peter-stewart-1865-2",
+      "robert-stewart-1865",
+      "robert-gibson-1865",
+      "charles-mercer-1865",
+      "john-nugent-1865",
+      "joseph-hendry-1865",
+      "william-lindsay-1865",
+      "alexander-mccubbin-1865",
+      "robert-hamilton-1865-3",
+      "james-dart-1865",
+      "thomas-mcknight-1865"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190912181); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "airdrieonians",
+    "players": [
+      "john-ewart-1865",
+      "william-davidson-1865-6",
+      "percy-hill-1865",
+      "john-findlay-1865",
+      "william-mcgran-1865",
+      "james-young-1865-4",
+      "charles-webb-1865-2",
+      "alex-thomson-1865-3",
+      "james-nicholl-1865",
+      "andrew-donaldson-1865-2",
+      "samuel-young-1865"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (191001151); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "samuel-mcburnie-1865",
+      "andrew-reid-1865-3",
+      "andrew-ritchie-1865-2",
+      "henry-harvey-1865",
+      "robert-robertson-1865",
+      "james-weir-1865-3",
+      "harry-clements-1865",
+      "john-paton-1865",
+      "james-cunningham-1865",
+      "thomas-milne-1865",
+      "william-husband-1865",
+      "edward-riddell-1865-2"
+    ],
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1909-10 (191002051, 191002161); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "john-cross-1865",
+      "thomas-parker-sloan-1865",
+      "robert-orr-1865",
+      "thomas-fairfoull-1865-2",
+      "robert-ferguson-1865",
+      "colin-mainds-1865-3",
+      "john-rankin-1865",
+      "robert-hosie-1865",
+      "james-richardson-1865",
+      "john-mcfie-1865-2",
+      "charles-prentice-1865"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (191004021); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "falkirk",
+    "ground": "brockville-park",
+    "players": [
+      "alex-stewart-1865",
+      "john-morrison-1865-2",
+      "william-leishman-1865",
+      "stephen-macdonald-1865",
+      "john-anderson-1865-4",
+      "harry-collins-1865",
+      "john-simpson-1865",
+      "john-kay-mctavish-1865",
+      "alex-logan-1865-2",
+      "archibald-devine-1865",
+      "william-davidson-1865-5"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (191004161); appended to the existing squad, not a full-season list."
+  }
+]
