@@ -1,0 +1,49 @@
+{
+  "note": "R-26: players to ADD to the core 1888-89 squads (core is read-only). Names from the Hearts v opponent match pages; ids are core or R-26 people.",
+  "season": "1888-89",
+  "squad_additions": [
+    {
+      "club": "blackburn-rovers",
+      "players": [
+        "john-forbes-1862",
+        "james-southworth-1864",
+        "willie-almond-1868",
+        "jimmy-douglas-1859",
+        "robert-haresnape-1866",
+        "james-duerden-1866",
+        "jack-southworth-1866",
+        "william-townley-1866"
+      ],
+      "sources": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188812311.html"
+    },
+    {
+      "club": "sheffield-wednesday",
+      "players": [
+        "fred-thompson-1865",
+        "jack-dungworth-1866",
+        "billy-betts-1864",
+        "george-waller-1864",
+        "teddy-brayshaw-1864",
+        "william-ingram-1867-2",
+        "bert-mumford-1865",
+        "tom-cawley-1866"
+      ],
+      "sources": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188901021.html"
+    },
+    {
+      "club": "everton",
+      "players": [
+        "charles-joliffe-1865",
+        "arthur-chadwick-1865",
+        "nicholas-ross-1865",
+        "james-weir-1865",
+        "johnny-holt-1865",
+        "robert-watson-1864",
+        "alf-milward-1865",
+        "edgar-chadwick-1869",
+        "james-alexander-angus-1865"
+      ],
+      "sources": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188904251.html"
+    }
+  ]
+}
