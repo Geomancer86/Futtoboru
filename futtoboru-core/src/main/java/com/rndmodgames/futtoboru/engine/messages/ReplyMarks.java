@@ -81,6 +81,11 @@ public final class ReplyMarks {
                     com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.ofLetter(game, m);
             return c == null || !c.isOpen(); // DIS-01: answered once the secretary chose
         }
+        if (com.rndmodgames.futtoboru.engine.morale.UnrestRequests.MSG_REQUEST.equals(type)) {
+            com.rndmodgames.futtoboru.data.UnrestRequest r =
+                    com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(game, m);
+            return r == null || !r.isOpen(); // MOR-02: answered once the secretary chose
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }

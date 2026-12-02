@@ -759,6 +759,10 @@ public class FuttoboruGameEngine {
         step("discipline", () -> com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
+        // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
+        com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(), newDate,
+                Futtoboru.randomOf(gameInstance), messageManager);
+
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
          * This catches messages scheduled for the new date (same day events)

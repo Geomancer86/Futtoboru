@@ -165,6 +165,17 @@ public final class Spirits {
         }
     }
 
+    /** MOR-02: true when he was fit but not in the eleven in this match of the club's (the {@code left-out} mover). */
+    static boolean wasLeftOut(Club club, Player p, Match m) {
+        boolean home = club.getId() != null && club.getId().equals(m.getHomeClubId());
+        TeamSheet sheet = home ? m.getHomeSheet() : m.getAwaySheet();
+        if (sheet == null || sheet.slotOf(p.getId()) >= 0) {
+            return false;
+        }
+        List<Long> out = home ? m.getHomeOutIds() : m.getAwayOutIds();
+        return out != null ? !out.contains(p.getId()) : Availability.isAvailable(p);
+    }
+
     private static double matchDelta(Map<String, Double> rules, Club club, Player p, Match m) {
         boolean home = club.getId() != null && club.getId().equals(m.getHomeClubId());
         TeamSheet sheet = home ? m.getHomeSheet() : m.getAwaySheet();
@@ -194,20 +205,31 @@ public final class Spirits {
 
     /** His wage against what he asked: short pays a share of {@code wage-short}, met or beaten {@code wage-met}. */
     private static double wageDelta(Map<String, Double> rules, Club club, Player p, ContractBand band, LocalDate day) {
-        if (band == null) {
+        double ratio = wageRatio(club, p, band, day);
+        if (Double.isNaN(ratio)) {
             return 0;
+        }
+        return ratio >= 1.0 ? rules.get(WAGE_MET) : rules.get(WAGE_SHORT) * (1.0 - Math.max(0, ratio));
+    }
+
+    /** MOR-02: his wage over what he asked (NaN when he has no active engagement or no band). */
+    static double wageRatio(SaveGame game, Club club, Player p, LocalDate day) {
+        return wageRatio(club, p, bandOf(game, club, day), day);
+    }
+
+    private static double wageRatio(Club club, Player p, ContractBand band, LocalDate day) {
+        if (band == null) {
+            return Double.NaN;
         }
         PlayerContract c = contractOf(club, p);
         if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
-            return 0;
+            return Double.NaN;
         }
         BigDecimal ask = ContractTerms.askingWage(p, band, day);
         if (ask == null || ask.signum() <= 0) {
-            return 0;
+            return Double.NaN;
         }
-        BigDecimal paid = c.getWeeklyWage();
-        double ratio = paid.doubleValue() / ask.doubleValue();
-        return ratio >= 1.0 ? rules.get(WAGE_MET) : rules.get(WAGE_SHORT) * (1.0 - Math.max(0, ratio));
+        return c.getWeeklyWage().doubleValue() / ask.doubleValue();
     }
 
     private static PlayerContract contractOf(Club club, Player p) {
