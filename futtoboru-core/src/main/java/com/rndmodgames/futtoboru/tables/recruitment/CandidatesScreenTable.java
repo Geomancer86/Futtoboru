@@ -101,6 +101,9 @@ public class CandidatesScreenTable extends VisTable {
         pickHint.setWrap(true);
         pickHint.setColor(UiTheme.color("text.muted"));
         this.add(pickHint).left().width(UiTheme.size("text.wrap")).row();
+        // QOL-CANDIDATES-HELP: what this is, our pick and the next step (filled once the rows are built)
+        VisTable help = new VisTable(true);
+        this.add(help).left().padBottom(UiTheme.space("sm")).row();
 
         VisTable top = new VisTable(true);
         top.add(new VisLabel(text("candidates_region"))).left();
@@ -180,6 +183,7 @@ public class CandidatesScreenTable extends VisTable {
             }
         }
         buildRows(save, men);
+        help.add(CandidateHelp.panel(verdictRows)).left();
         content.add(rows).left().top();
         VisScrollPane scroll = UiScroll.vertical(content);
         this.add(scroll).grow().row();
@@ -193,8 +197,12 @@ public class CandidatesScreenTable extends VisTable {
             List<CandidateOpinions.Judge> judges, boolean favoured) {
     }
 
+    /** QOL-CANDIDATES-HELP: the verdicts of the last build, for the help block */
+    private List<Row> verdictRows = new ArrayList<>();
+
     private void buildRows(SaveGame save, List<Candidate> men) {
         rows.clear();
+        verdictRows = new ArrayList<>();
         String[] headers = { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                 "candidates_col_position", "candidates_col_trainer", "candidates_col_committee",
                 "candidates_col_tip", "shortlist_col_action" };
@@ -213,7 +221,9 @@ public class CandidatesScreenTable extends VisTable {
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();
         List<CandidateListData.Item<Row>> items = new ArrayList<>();
-        for (Row r : verdicts(game, currentClub, save, men, today)) {
+        verdictRows = verdicts(game, currentClub, save, men, today);
+        Row pick = CandidateHelp.pick(verdictRows);
+        for (Row r : verdictRows) {
             Person who = r.c().getPlayer().getPerson();
             items.add(new CandidateListData.Item<>(r, who.getName() + " " + who.getLastname(),
                     who.getBirthDate() != null ? CandidatePools.age(who, today) : 0, r.c().getPlayer().getPosition(),
@@ -234,13 +244,18 @@ public class CandidatesScreenTable extends VisTable {
             Player p = c.getPlayer();
             Person person = p.getPerson();
             CandidateOpinions.Verdict v = r.v();
+            VisTable rec = new VisTable();
             if (v.recommended()) {
                 VisLabel mark = new VisLabel(text("candidates_recommended"));
                 mark.setColor(UiTheme.color("state.positive"));
-                rows.add(mark).left().top();
-            } else {
-                rows.add(new VisLabel("")).left();
+                rec.add(mark).left().row();
             }
+            if (r == pick) {
+                VisLabel best = new VisLabel(text("candidates_best"));
+                best.setColor(UiTheme.color("accent"));
+                rec.add(best).left();
+            }
+            rows.add(rec).left().top();
             // name, with where he comes from and plays on a dim line under it
             VisTable who = new VisTable();
             VisLabel name = new VisLabel(person.getName() + " " + person.getLastname());
