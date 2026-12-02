@@ -32,3 +32,17 @@ All 16 tables: W+D+L = 38 (First 1990-91, 20 clubs), 42 (First 1991-92, the Prem
 1. England 1994-95 to 1997-98 (Blackburn 1995, the Bosman ruling, Euro 96).
 2. Scotland, Wales and Ireland 1990-94 (Scottish Premier Division, Scottish Cup and League Cup finals, internationals incl. Euro 1992).
 3. Grounds of the period: Taylor Report rebuilding, Highbury, Selhurst Park, Ewood Park, Roker Park, Hillsborough.
+
+## Fold (R-224, 2026-12-02)
+- `incoming/R-224/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 72 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 63 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1990-91/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1991-92/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1992-93/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1993-94/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `dmitri-kharine-1968` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-harkes-1967` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-sheridan-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roland-nilsson-1963` differs from the top-level record (top-level kept, sources/notes merged)
