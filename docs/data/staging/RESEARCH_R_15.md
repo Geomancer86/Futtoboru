@@ -46,3 +46,16 @@ Wikipedia season pages for Preston, Burnley, Blackburn, Forest, Wolves, Wednesda
 1. 1892-93 squads for the 13 clubs with none: club-history sites (avfchistory.co.uk, burnleyfc history, Blackburn, Preston, Bolton, Forest, Wednesday, Derby, Notts County) and Wikipedia player pages for births of the 120 new men.
 2. Second Division clubs and League officials 1892-93: Burton Swifts, Northwich, Bootle, Crewe, Walsall, Grimsby, Darwen squads and secretaries; the League's AGM 1893 (votes, day).
 3. Everton/Liverpool 1892: Houlding, Mahon, the Everton AGM 25 Jan 1892, the Anfield rent letters, Lancashire League 1892-93 table (clubs, Blackpool, Rotherham, Higher Walton).
+
+## Fold (R-15, 2026-12-01)
+- `incoming/R-15/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - places.json: `burslem` differs from the top-level record (top-level kept, sources/notes merged)

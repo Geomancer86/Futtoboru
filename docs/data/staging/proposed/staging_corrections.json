@@ -7261,5 +7261,77 @@
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/mitchell_andrew.html"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sydney-ross-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool 1892-93 first-team table (Sydney Ross, GK, from Cambuslang, born 8 Jun 1869). id year stays a placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcbride-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-12-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool 1892-93 table (James McBride, DF, from Renton, born 30 Dec 1873); name match to the staged man only, so unverified.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matthew-mcqueen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1863-05-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool 1892-93 table (Matt McQueen, DF, from Leith Athletic, born 18 May 1863).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mcqueen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-10-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool 1892-93 table (Hugh McQueen, MF, from Leith Athletic, born 1 Oct 1867).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-mccartney-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
+    ],
+    "notes": "Liverpool 1892-93 table (John McCartney, DF, from St Mirren, born 1870).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-liverpool-fc-formed",
+    "field": "announced",
+    "old": "1892-03-01",
+    "new": "1892-03-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Liverpool_F.C._(1892%E2%80%931959)"
+    ],
+    "notes": "The History of Liverpool F.C. (1892-1959) page says the club was formed on 15 March 1892; the staged note quotes 3 June 1892 as the founding date from the club article. Unresolved: the second page was not re-read.",
+    "applied": true
   }
 ]
