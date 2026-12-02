@@ -217,5 +217,97 @@
       "sergey-samodin-1985"
     ],
     "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2005-06 as printed on https://en.wikipedia.org/wiki/2005_UEFA_Super_Cup. Players listed once even if in several finals. No ground set: the home ground is not staged."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "craig-gordon-1982",
+      "robbie-neilson-1980",
+      "steven-pressley-1973",
+      "ibrahim-tall-1981",
+      "takis-fyssas-1973",
+      "deividas-cesnauskis-1865",
+      "bruno-aguiar-1865",
+      "paul-hartley-1976",
+      "rudi-skacel-1979",
+      "roman-bednar-1983",
+      "edgaras-jankauskas-1975",
+      "steve-banks-1972",
+      "christophe-berra-1985",
+      "julien-brellier-1982",
+      "saulius-mikoliunas-1865",
+      "michal-pospisil-1979"
+    ],
+    "ground": "tynecastle-park",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2005-06 as printed on https://en.wikipedia.org/wiki/2006_Scottish_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "gretna",
+    "players": [
+      "alan-main-1967",
+      "mark-birch-1977",
+      "derek-townsley-1973",
+      "chris-innes-1976",
+      "ryan-mcguffie-1980",
+      "david-nicholls-1972",
+      "steve-tosh-1973",
+      "john-o-neil-1971",
+      "gavin-skelton-1981",
+      "james-grady-1971",
+      "kenny-deuchar-1980",
+      "david-mathieson-1978",
+      "jamie-mcquilken-1974",
+      "niall-henderson-1988",
+      "david-graham-1865",
+      "matthew-berkeley-1987"
+    ],
+    "ground": "raydale-park",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2005-06 as printed on https://en.wikipedia.org/wiki/2006_Scottish_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "artur-boruc-1980",
+      "paul-telfer-1971",
+      "stephen-mcmanus-1982",
+      "bobo-balde-1975",
+      "ross-wallace-1985",
+      "shunsuke-nakamura-1978",
+      "neil-lennon-1971",
+      "roy-keane-1971",
+      "shaun-maloney-1983",
+      "stiliyan-petrov-1979",
+      "maciej-zurawski-1976",
+      "david-marshall-1985",
+      "stanislav-varga-1972",
+      "stephen-pearson-1982",
+      "alan-thompson-1973",
+      "dion-dublin-1969"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2005-06 as printed on https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "allan-mcgregor-1982",
+      "greg-shields-1976",
+      "scott-wilson-1977",
+      "aaron-labonte-1983",
+      "iain-campbell-1985",
+      "greg-ross-1987",
+      "gary-mason-1979",
+      "scott-thomson-1865",
+      "frederic-daquin-1865",
+      "lee-makel-1973",
+      "mark-burchill-1980",
+      "bryn-halliwell-1980",
+      "andy-tod-1971",
+      "derek-young-1980",
+      "simon-donnelly-1974",
+      "bartosz-tarachulski-1975"
+    ],
+    "ground": "east-end-park",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2005-06 as printed on https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final. Players listed once even if in several finals."
   }
 ]

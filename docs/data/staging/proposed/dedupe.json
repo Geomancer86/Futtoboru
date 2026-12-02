@@ -8039,5 +8039,16 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1976-07-10 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "barry-nicholson-1978",
+    "drop": "barry-nicholson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+    ],
+    "notes": "PM (R-259 flag): same career — Rangers 1999 final, Dunfermline 2000-01 (placeholder) and Dunfermline 2004 (b. 1978-08-24, Wikidata club list holds Dunfermline).",
+    "applied": true
   }
 ]

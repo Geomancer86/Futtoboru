@@ -211,5 +211,97 @@
     ],
     "ground": "riverside-stadium",
     "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Football_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "david-marshall-1985",
+      "didier-agathe-1975",
+      "jackie-mcnamara-1973",
+      "stanislav-varga-1972",
+      "bobo-balde-1975",
+      "neil-lennon-1971",
+      "stiliyan-petrov-1979",
+      "stephen-pearson-1982",
+      "alan-thompson-1973",
+      "henrik-larsson-1971",
+      "chris-sutton-1973",
+      "michael-mcgovern-1984",
+      "johan-mjallby-1971",
+      "paul-lambert-1969",
+      "ross-wallace-1985",
+      "craig-beattie-1984"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Scottish_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "derek-stillie-1973",
+      "richie-byrne-1981",
+      "andrius-skerla-1977",
+      "darren-young-1978",
+      "aaron-labonte-1983",
+      "gary-mason-1979",
+      "barry-nicholson-1978",
+      "gary-dempsey-1981",
+      "derek-young-1980",
+      "craig-brewster-1966",
+      "stevie-crawford-1974",
+      "scott-thomson-1966",
+      "andy-tod-1971",
+      "david-grondin-1980",
+      "lee-bullen-1971",
+      "billy-mehmet-1984"
+    ],
+    "ground": "east-end-park",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Scottish_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "livingston",
+    "players": [
+      "roddy-mckenzie-1975",
+      "david-mcnamee-1980",
+      "oscar-rubio-1865",
+      "marvin-andrews-1975",
+      "emmanuel-dorado-1973",
+      "jamie-mcallister-1978",
+      "lee-makel-1973",
+      "stuart-lovell-1972",
+      "burton-obrien-1981",
+      "david-fernandez-1865",
+      "derek-lilley-1974",
+      "alan-main-1967",
+      "scott-mclaughlin-1984",
+      "william-snowdon-1865",
+      "jon-paul-mcgovern-1865",
+      "fernando-pasquinelli-1865"
+    ],
+    "ground": "almondvale-stadium",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "daniel-andersson-1977",
+      "gary-smith-1971",
+      "mathias-kouo-doumbe-1979",
+      "colin-murdock-1975",
+      "roland-edge-1978",
+      "scott-brown-1985",
+      "gary-caldwell-1982",
+      "kevin-thomson-1984",
+      "alan-reid-1980",
+      "garry-o-connor-1983",
+      "derek-riordan-1983",
+      "alistair-brown-1985",
+      "steven-whittaker-1984",
+      "kevin-nicol-1982",
+      "stephen-dobbie-1982",
+      "tam-mcmanus-1981"
+    ],
+    "ground": "easter-road",
+    "notes": "R-259: the XI, substitutes and named unused substitutes of the final(s) of 2003-04 as printed on https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final. Players listed once even if in several finals."
   }
 ]

@@ -34,3 +34,15 @@
 1. Intertoto Cup and later qualifying rounds 2002-06 for Scottish, Welsh, Irish clubs; Scottish Challenge Cup finals; Scottish Second/Third Division champions.
 2. Wales, Northern Ireland, Republic of Ireland XIs 2002-06 from a national-team archive that prints them; Scotland 2002-06 squads by club (Celtic, Rangers, Hearts, Hibs, Aberdeen) from club-season pages.
 3. Welsh Cup, Irish Cup and FAI Cup finals with scorers and dates from the cup pages.
+
+## Fold (R-259, 2026-12-02)
+- `incoming/R-259/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 161 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 150 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002-03/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2003-04/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2004-05/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2005-06/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
