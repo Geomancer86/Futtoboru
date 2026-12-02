@@ -33,3 +33,13 @@ All 16 tables: W+D+L = 42 (46 for the Thirds) for every row, 2W+D = points, goal
 1. England 1954-55 to 1957-58: Chelsea 1955, Manchester United 1956 and 1957 (the Busby Babes, Munich Feb 1958), FA Cup finals 1955-58 with XIs, England XIs 1955-58, the 1958 World Cup.
 2. Scotland 1950-54: Scottish League (Hibernian 1951-52 and Rangers), Scottish Cup finals, Scotland XIs and the 1954 World Cup.
 3. Third Division and Home Championship 1950-54: the Home Championship tables, the 24-club Thirds' re-election votes, FA Cup semi-finals.
+
+## Fold (R-154, 2026-12-02)
+- `incoming/R-154/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950-51/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1951-52/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1952-53/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1953-54/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
