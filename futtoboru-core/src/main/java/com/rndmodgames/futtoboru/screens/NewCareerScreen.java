@@ -24,6 +24,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.components.CountryAndCitySelectBox;
 import com.rndmodgames.components.DateOfBirthSelectBox;
+import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
@@ -232,6 +233,7 @@ public class NewCareerScreen implements Screen {
         content.defaults().left();
         buildStep(content);
         VisScrollPane scroll = new VisScrollPane(content);
+        scroll.setName("step-scroll"); // the layout test checks the cards stay inside it
         scroll.setStyle(skin.scrollBareStyle);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
@@ -315,9 +317,10 @@ public class NewCareerScreen implements Screen {
     // step 1: a card per season
     private void buildSeason(Table content) {
         intro(content, "newcareer_intro_season");
-        VisTable grid = new VisTable();
-        grid.top().left();
-        int column = 0;
+        // PT1-02: as many columns as the step's width gives, more rows when narrow
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.season.w"), UiTheme.size("newcareer.season.h"),
+                UiTheme.space("md"));
+        grid.setName("card-grid");
         for (SeasonOption option : seasons) {
             Button card = card(option.season(), () -> {
                 if (option.season() != choices.season()) {
@@ -347,13 +350,9 @@ public class NewCareerScreen implements Screen {
             }
             card.add().expandY().row();
             card.add(new Label(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
-            grid.add(card).width(UiTheme.size("newcareer.season.w")).minHeight(UiTheme.size("newcareer.season.h"))
-                    .padRight(UiTheme.space("md")).padBottom(UiTheme.space("md")).top();
-            if (++column % 2 == 0) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left();
+        content.add(grid).growX().left();
     }
 
     // step 2: saved managers on the left, the form on the right
@@ -457,9 +456,8 @@ public class NewCareerScreen implements Screen {
     // step 3: a card per country, with what it adds
     private void buildWorld(Table content) {
         intro(content, "newcareer_intro_world");
-        VisTable grid = new VisTable();
-        grid.top().left();
-        int column = 0;
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
+        grid.setName("card-grid");
         for (CountryOption option : countries) {
             Button card = card(option.country(), () -> {
                 toggleCountry(option.country());
@@ -478,13 +476,9 @@ public class NewCareerScreen implements Screen {
             adds.setWrap(true);
             words.add(adds).growX();
             card.add(words).growX().left();
-            grid.add(card).width(UiTheme.size("newcareer.country.w")).padRight(UiTheme.space("md"))
-                    .padBottom(UiTheme.space("sm")).growY();
-            if (++column % 2 == 0) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left();
+        content.add(grid).growX().left();
     }
 
     private void toggleCountry(Country country) {
@@ -594,8 +588,8 @@ public class NewCareerScreen implements Screen {
         unattachedBox = alone;
         content.add(alone).left().padBottom(UiTheme.space("sm")).row();
 
-        VisTable grid = new VisTable();
-        grid.top().left();
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.club.w"), UiTheme.space("none"), UiTheme.space("xs"));
+        grid.setName("card-grid");
         float badgeSize = UiTheme.size("newcareer.badge");
         for (int i = 0; i < clubs.size(); i++) {
             final Club club = clubs.get(i);
@@ -613,13 +607,9 @@ public class NewCareerScreen implements Screen {
             Label name = new Label(club.getName(), skin.smallTextStyle);
             name.setWrap(true);
             card.add(name).growX().left().minWidth(UiTheme.space("none"));
-            grid.add(card).width(UiTheme.size("newcareer.club.w")).padRight(UiTheme.space("xs"))
-                    .padBottom(UiTheme.space("xs")).growY();
-            if (i % 4 == 3) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left().row();
+        content.add(grid).growX().left().row();
     }
 
     /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */

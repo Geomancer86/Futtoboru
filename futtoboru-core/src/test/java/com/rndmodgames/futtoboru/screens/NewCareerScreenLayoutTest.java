@@ -29,6 +29,7 @@ import com.badlogic.gdx.scenes.scene2d.utils.Layout;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.components.DateOfBirthSelectBox;
+import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
@@ -152,12 +153,25 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 }
                 for (int step = 0; step < NewCareerScreen.STEPS; step++) {
                     screen.buildStepNow(step, step == NewCareerScreen.MANAGER);
-                    assertFits(screen.stage(), size, size[0] + "x" + size[1] + " step " + step, false);
+                    String where = size[0] + "x" + size[1] + " step " + step;
+                    assertFits(screen.stage(), size, where, false);
+                    if (step != NewCareerScreen.MANAGER) {
+                        assertCardsInsideStep(screen.stage(), where);
+                    }
                 }
             }
         } finally {
             screen.dispose();
         }
+    }
+
+    @Test
+    void gridColumnsComeFromTheWidth() {
+        assertEquals(1, FlowGrid.columns(0f, 190f, 8f)); // at least one
+        assertEquals(1, FlowGrid.columns(100f, 190f, 8f));
+        assertEquals(2, FlowGrid.columns(388f, 190f, 8f));
+        assertEquals(1, FlowGrid.columns(387f, 190f, 8f));
+        assertEquals(4, FlowGrid.columns(800f, 190f, 8f));
     }
 
     @Test
@@ -194,7 +208,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
     private static void assertFits(Stage stage, int[] size, String where, boolean form) {
         stage.getViewport().update(size[0], size[1], true);
         assertEquals(size[0], stage.getWidth(), EPS);
-        for (int i = 0; i < 3; i++) {
+        for (int i = 0; i < 6; i++) { // the card grids ask for their height once they know their width
             validate(stage.getRoot());
         }
         ScrollPane overflow = null;
@@ -227,6 +241,24 @@ class NewCareerScreenLayoutTest extends BaseTest {
                             where + ": " + box.getSelected() + " box ends at " + (left(box) + box.getWidth()));
                 }
             }
+        }
+    }
+
+    /** the season, world or club grid reflows: every card lies fully inside the step column (sideways) */
+    private static void assertCardsInsideStep(Stage stage, String where) {
+        Actor scroll = stage.getRoot().findActor("step-scroll");
+        assertNotNull(scroll, where);
+        Group grid = stage.getRoot().findActor("card-grid");
+        assertNotNull(grid, where + ": card grid");
+        assertTrue(grid.getChildren().size > 0, where + ": no cards");
+        float columnLeft = left(scroll);
+        float columnRight = columnLeft + scroll.getWidth();
+        for (Actor card : grid.getChildren()) {
+            float cardLeft = left(card);
+            assertTrue(card.getWidth() > 0f, where + ": card without width");
+            assertTrue(cardLeft >= columnLeft - EPS && cardLeft + card.getWidth() <= columnRight + EPS,
+                    where + ": card " + cardLeft + ".." + (cardLeft + card.getWidth()) + " outside the step column "
+                            + columnLeft + ".." + columnRight);
         }
     }
 
