@@ -134,5 +134,19 @@
     "candidates": [],
     "reason": "age 60 in 2004: wrong same-name reuse; the right man is not staged (or ambiguous)",
     "resolved": "R-257 (2004 Porto row: PM added carlos-alberto-1984)"
+  },
+  {
+    "season": "2008-09",
+    "club": "rangers",
+    "removed": "danny-wilson-1960",
+    "candidates": [],
+    "reason": "age 48 in 2008-09: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2009-10",
+    "club": "rangers",
+    "removed": "danny-wilson-1960",
+    "candidates": [],
+    "reason": "age 49 in 2009-10: wrong same-name reuse; the right man is not staged (or ambiguous)"
   }
 ]

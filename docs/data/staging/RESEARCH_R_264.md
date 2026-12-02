@@ -33,3 +33,15 @@ Model: Sonnet. Sources through the fetch tool only: en.wikipedia.org (SPL, First
 1. Welsh and Irish clubs in Europe 2006-10 (UEFA qualifying pages with offsets), Scottish clubs' 2006-08 ties from the UEFA Cup and Intertoto pages, Rangers' 2008 UEFA Cup route from RSSSF-style pages.
 2. Wales, Northern Ireland and Republic of Ireland XIs 2006-10 from a national-team archive that prints them (NI 3-2 Spain, Wales v Slovakia, RoI v Germany).
 3. Welsh Cup, Irish Cup and FAI Cup finals with scorers and venues; Scottish Second/Third Division champions 2006-10; League of Ireland and IFA squads.
+
+## Fold (R-264, 2026-12-02)
+- `incoming/R-264/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 143 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 123 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/2006-07/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2007-08/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2008-09/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2009-10/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `andreas-hinkel-1982` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-vennegoor-of-hesselink-1978` differs from the top-level record (top-level kept, sources/notes merged)

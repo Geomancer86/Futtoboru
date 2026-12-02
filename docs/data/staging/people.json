@@ -302057,9 +302057,12 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
     ],
-    "notes": "R-261: 2006 FIFA World Cup squad of Netherlands (shirt 19, FW; club PSV Eindhoven (NED) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-261: 2006 FIFA World Cup squad of Netherlands (shirt 19, FW; club PSV Eindhoven (NED) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-11-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
   },
   {
     "id": "wesley-sneijder-1984",
@@ -305686,9 +305689,10 @@
     "confidence": "unverified",
     "sources": [
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup"
+      "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
     ],
-    "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+    "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read). R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-03-26, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
   },
   {
     "id": "aquivaldo-mosquera-1981",
@@ -306545,5 +306549,1653 @@
       "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
     ],
     "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+  },
+  {
+    "id": "abdessalam-benjelloun-1985",
+    "firstName": "Abdessalam",
+    "lastName": "Benjelloun",
+    "born": "1985-01-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-01-28, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "adam-hammill-1988",
+    "firstName": "Adam",
+    "lastName": "Hammill",
+    "born": "1988-01-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-01-25, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "alan-combe-1974",
+    "firstName": "Alan",
+    "lastName": "Combe",
+    "born": "1974-04-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-04-03, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "alex-keddie-1981",
+    "firstName": "Alex",
+    "lastName": "Keddie",
+    "born": "1981-01-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-01-23, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "andrew-barrowman-1984",
+    "firstName": "Andrew",
+    "lastName": "Barrowman",
+    "born": "1984-11-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-11-27, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "andrew-mcneil-1987",
+    "firstName": "Andrew",
+    "lastName": "McNeil",
+    "born": "1987-01-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-01-19, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "andy-dorman-1982",
+    "firstName": "Andy",
+    "lastName": "Dorman",
+    "born": "1982-05-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-05-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "bobby-olejnik-1986",
+    "firstName": "Bobby",
+    "lastName": "Olejnik",
+    "born": "1986-11-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-11-26, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "carl-finnigan-1986",
+    "firstName": "Carl",
+    "lastName": "Finnigan",
+    "born": "1986-10-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-10-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "charlie-adam-1985",
+    "firstName": "Charlie",
+    "lastName": "Adam",
+    "born": "1985-12-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_UEFA_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20070530.html",
+      "https://www.londonhearts.com/scotland/games/20070606.html",
+      "https://www.londonhearts.com/scotland/games/20091010.html",
+      "https://www.londonhearts.com/scotland/games/20100303.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Blackpool, Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-12-10, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "chris-hogg-1865",
+    "firstName": "Chris",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Birth year 1865 is a placeholder: two or more Wikidata rows (births 1985-03-12, 1985-03-21) hold a club the page places him at."
+  },
+  {
+    "id": "chris-iwelumo-1978",
+    "firstName": "Chris",
+    "lastName": "Iwelumo",
+    "born": "1978-08-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20081119.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Wolverhampton Wanderers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-08-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "christian-kalvenes-1977",
+    "firstName": "Christian",
+    "lastName": "Kalvenes",
+    "born": "1977-03-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-03-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "colin-nish-1981",
+    "firstName": "Colin",
+    "lastName": "Nish",
+    "born": "1981-03-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-03-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "craig-conway-1985",
+    "firstName": "Craig",
+    "lastName": "Conway",
+    "born": "1985-05-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20091010.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-05-02, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "craig-dargo-1978",
+    "firstName": "Craig",
+    "lastName": "Dargo",
+    "born": "1978-01-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-01-03, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "dani-mallo-1979",
+    "firstName": "Dani",
+    "lastName": "Mallo",
+    "born": "1979-01-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-01-25, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "danny-cadamarteri-1979",
+    "firstName": "Danny",
+    "lastName": "Cadamarteri",
+    "born": "1979-10-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-10-12, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "danny-fox-1986",
+    "firstName": "Danny",
+    "lastName": "Fox",
+    "born": "1986-05-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20091114.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-05-29, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "danny-swanson-1986",
+    "firstName": "Danny",
+    "lastName": "Swanson",
+    "born": "1986-12-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-12-28, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "darren-barr-1985",
+    "firstName": "Darren",
+    "lastName": "Barr",
+    "born": "1985-03-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20080820.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-03-17, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "darren-dods-1975",
+    "firstName": "Darren",
+    "lastName": "Dods",
+    "born": "1975-06-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-06-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "darren-odea-1987",
+    "firstName": "Darren",
+    "lastName": "O'Dea",
+    "born": "1987-02-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-02-04, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "david-barron-1987",
+    "firstName": "David",
+    "lastName": "Barron",
+    "born": "1987-09-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-09-10, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "david-goodwillie-1989",
+    "firstName": "David",
+    "lastName": "Goodwillie",
+    "born": "1989-03-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-03-28, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "david-murphy-1984",
+    "firstName": "David",
+    "lastName": "Murphy",
+    "born": "1984-03-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-03-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "don-cowie-1983",
+    "firstName": "Don",
+    "lastName": "Cowie",
+    "born": "1983-02-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20091010.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Watford). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-02-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "dorus-de-vries-1980",
+    "firstName": "Dorus",
+    "lastName": "de Vries",
+    "born": "1980-12-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-29, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "dusan-pernis-1865",
+    "firstName": "Dusan",
+    "lastName": "Pernis",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "eric-paton-1978",
+    "firstName": "Eric",
+    "lastName": "Paton",
+    "born": "1978-08-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-08-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "euan-mclean-1986",
+    "firstName": "Euan",
+    "lastName": "McLean",
+    "born": "1986-01-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-01-09, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "frazer-wright-1865",
+    "firstName": "Frazer",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Birth year 1865 is a placeholder: two or more Wikidata rows (births 1978-12-23, 1979-12-23) hold a club the page places him at."
+  },
+  {
+    "id": "garry-hay-1977",
+    "firstName": "Garry",
+    "lastName": "Hay",
+    "born": "1977-09-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-09-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "garry-wood-1988",
+    "firstName": "Garry",
+    "lastName": "Wood",
+    "born": "1988-01-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-01-27, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "gary-miller-1987",
+    "firstName": "Gary",
+    "lastName": "Miller",
+    "born": "1987-04-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-04-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "gary-wales-1979",
+    "firstName": "Gary",
+    "lastName": "Wales",
+    "born": "1979-01-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-01-04, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "georgios-samaras-1865",
+    "firstName": "Georgios",
+    "lastName": "Samaras",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "gerard-aafjes-1985",
+    "firstName": "Gerard",
+    "lastName": "Aafjes",
+    "born": "1985-01-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-01-27, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "gordon-greer-1980",
+    "firstName": "Gordon",
+    "lastName": "Greer",
+    "born": "1980-12-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-14, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "graham-carey-1989",
+    "firstName": "Graham",
+    "lastName": "Carey",
+    "born": "1989-05-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-05-20, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "graham-dorrans-1987",
+    "firstName": "Graham",
+    "lastName": "Dorrans",
+    "born": "1987-05-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20091010.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html",
+      "https://www.londonhearts.com/scotland/games/20100303.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (West Bromwich Albion). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-05-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "guillaume-beuzelin-1979",
+    "firstName": "Guillaume",
+    "lastName": "Beuzelin",
+    "born": "1979-04-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-04-14, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "hugh-murray-1979",
+    "firstName": "Hugh",
+    "lastName": "Murray",
+    "born": "1979-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-01-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "iain-vigurs-1988",
+    "firstName": "Iain",
+    "lastName": "Vigurs",
+    "born": "1988-05-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-05-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "iain-williamson-1988",
+    "firstName": "Iain",
+    "lastName": "Williamson",
+    "born": "1988-01-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-01-12, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "ivan-sproule-1981",
+    "firstName": "Ivan",
+    "lastName": "Sproule",
+    "born": "1981-02-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-02-18, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jack-ross-1976",
+    "firstName": "Jack",
+    "lastName": "Ross",
+    "born": "1976-06-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-06-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "james-fowler-1980",
+    "firstName": "James",
+    "lastName": "Fowler",
+    "born": "1980-10-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-10-26, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jamie-macdonald-1986",
+    "firstName": "Jamie",
+    "lastName": "MacDonald",
+    "born": "1986-04-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-04-17, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jamie-mccunnie-1983",
+    "firstName": "Jamie",
+    "lastName": "McCunnie",
+    "born": "1983-04-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-04-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jay-mceveley-1985",
+    "firstName": "Jay",
+    "lastName": "McEveley",
+    "born": "1985-02-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20070822.html",
+      "https://www.londonhearts.com/scotland/games/20070908.html",
+      "https://www.londonhearts.com/scotland/games/20080326.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Derby County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-02-11, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jean-claude-darcheville-1975",
+    "firstName": "Jean-Claude",
+    "lastName": "Darcheville",
+    "born": "1975-07-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_UEFA_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-07-25, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jean-joel-perrier-doumbe-1865",
+    "firstName": "Jean-Joel",
+    "lastName": "Perrier-Doumbe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "jim-thomson-1971",
+    "firstName": "Jim",
+    "lastName": "Thomson",
+    "born": "1971-05-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1971-05-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jimmy-scott-1865",
+    "firstName": "Jimmy",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "joe-malin-1988",
+    "firstName": "Joe",
+    "lastName": "Malin",
+    "born": "1988-07-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-07-13, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "john-fleck-1991",
+    "firstName": "John",
+    "lastName": "Fleck",
+    "born": "1991-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1991-08-24, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "john-potter-1979",
+    "firstName": "John",
+    "lastName": "Potter",
+    "born": "1979-12-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-12-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "john-stewart-1985",
+    "firstName": "John",
+    "lastName": "Stewart",
+    "born": "1985-03-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-03-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jon-daly-1983",
+    "firstName": "Jon",
+    "lastName": "Daly",
+    "born": "1983-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-01-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "jordan-mcmillan-1988",
+    "firstName": "Jordan",
+    "lastName": "McMillan",
+    "born": "1988-10-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-10-16, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "keith-watson-1989",
+    "firstName": "Keith",
+    "lastName": "Watson",
+    "born": "1989-11-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-11-14, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "kevin-mccann-1987",
+    "firstName": "Kevin",
+    "lastName": "McCann",
+    "born": "1987-09-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-09-11, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "kirk-broadfoot-1984",
+    "firstName": "Kirk",
+    "lastName": "Broadfoot",
+    "born": "1984-08-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20081119.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-08-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "kris-commons-1983",
+    "firstName": "Kris",
+    "lastName": "Commons",
+    "born": "1983-08-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20080820.html",
+      "https://www.londonhearts.com/scotland/games/20081119.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Derby County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-08-30, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "kyle-lafferty-1987",
+    "firstName": "Kyle",
+    "lastName": "Lafferty",
+    "born": "1987-09-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-09-16, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "lee-naylor-1980",
+    "firstName": "Lee",
+    "lastName": "Naylor",
+    "born": "1980-03-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-03-19, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "lee-wallace-1987",
+    "firstName": "Lee",
+    "lastName": "Wallace",
+    "born": "1987-08-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20091010.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html",
+      "https://www.londonhearts.com/scotland/games/20100303.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-08-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "lewis-stevenson-1988",
+    "firstName": "Lewis",
+    "lastName": "Stevenson",
+    "born": "1988-01-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-01-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "lukasz-zaluska-1865",
+    "firstName": "Lukasz",
+    "lastName": "Zaluska",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "madjid-bougherra-1982",
+    "firstName": "Madjid",
+    "lastName": "Bougherra",
+    "born": "1982-10-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-10-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "marc-crosas-1988",
+    "firstName": "Marc",
+    "lastName": "Crosas",
+    "born": "1988-01-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-01-09, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "mark-brown-1981",
+    "firstName": "Mark",
+    "lastName": "Brown",
+    "born": "1981-02-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-02-28, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "mark-de-vries-1975",
+    "firstName": "Mark",
+    "lastName": "de Vries",
+    "born": "1975-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-08-24, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "mark-howard-1986",
+    "firstName": "Mark",
+    "lastName": "Howard",
+    "born": "1986-09-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-09-21, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "mark-stewart-1988",
+    "firstName": "Mark",
+    "lastName": "Stewart",
+    "born": "1988-06-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-06-22, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "maurice-edu-1986",
+    "firstName": "Maurice",
+    "lastName": "Edu",
+    "born": "1986-04-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-04-18, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "merouane-zemmama-1983",
+    "firstName": "Merouane",
+    "lastName": "Zemmama",
+    "born": "1983-10-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-10-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "michael-gardyne-1986",
+    "firstName": "Michael",
+    "lastName": "Gardyne",
+    "born": "1986-01-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-01-23, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "michael-higdon-1983",
+    "firstName": "Michael",
+    "lastName": "Higdon",
+    "born": "1983-09-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk, St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-09-02, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "mihael-kovacevic-1865",
+    "firstName": "Mihael",
+    "lastName": "Kovacevic",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "morgaro-gomis-1985",
+    "firstName": "Morgaro",
+    "lastName": "Gomis",
+    "born": "1985-07-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-07-14, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "neil-macfarlane-1977",
+    "firstName": "Neil",
+    "lastName": "MacFarlane",
+    "born": "1977-10-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-10-10, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "noel-hunt-1982",
+    "firstName": "Noel",
+    "lastName": "Hunt",
+    "born": "1982-12-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-12-26, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "patrick-cregg-1986",
+    "firstName": "Patrick",
+    "lastName": "Cregg",
+    "born": "1986-02-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-02-21, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "paul-burns-1984",
+    "firstName": "Paul",
+    "lastName": "Burns",
+    "born": "1984-05-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-05-18, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "paul-di-giacomo-1982",
+    "firstName": "Paul",
+    "lastName": "di Giacomo",
+    "born": "1982-06-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock, Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-06-30, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "paul-lawson-1984",
+    "firstName": "Paul",
+    "lastName": "Lawson",
+    "born": "1984-05-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-05-15, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "peter-leven-1983",
+    "firstName": "Peter",
+    "lastName": "Leven",
+    "born": "1983-09-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-09-27, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "phillip-mcguire-1865",
+    "firstName": "Phillip",
+    "lastName": "McGuire",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "prince-buaben-1865",
+    "firstName": "Prince",
+    "lastName": "Buaben",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "richard-brittain-1983",
+    "firstName": "Richard",
+    "lastName": "Brittain",
+    "born": "1983-09-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-09-24, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "robert-harris-1865",
+    "firstName": "Robert",
+    "lastName": "Harris",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "ross-mccormack-1986",
+    "firstName": "Ross",
+    "lastName": "McCormack",
+    "born": "1986-08-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20080530.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Cardiff City, Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-08-18, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "ryan-mccann-1981",
+    "firstName": "Ryan",
+    "lastName": "McCann",
+    "born": "1981-09-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-09-21, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "ryan-oleary-1987",
+    "firstName": "Ryan",
+    "lastName": "O'Leary",
+    "born": "1987-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-08-24, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "sasa-papac-1865",
+    "firstName": "Sasa",
+    "lastName": "Papac",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "scott-arfield-1988",
+    "firstName": "Scott",
+    "lastName": "Arfield",
+    "born": "1988-11-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-11-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "scott-boyd-1986",
+    "firstName": "Scott",
+    "lastName": "Boyd",
+    "born": "1986-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-06-04, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "scott-morrison-1984",
+    "firstName": "Scott",
+    "lastName": "Morrison",
+    "born": "1984-05-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic, Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-05-23, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "scott-muirhead-1984",
+    "firstName": "Scott",
+    "lastName": "Muirhead",
+    "born": "1984-08-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-08-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "scott-robertson-1865",
+    "firstName": "Scott",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20081119.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United, Queen of the South). Birth year 1865 is a placeholder: two or more Wikidata rows (births 1985-04-07, 1987-11-26, 1987-11-27) hold a club the page places him at."
+  },
+  {
+    "id": "sean-dillon-1865",
+    "firstName": "Sean",
+    "lastName": "Dillon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "sean-oconnor-1981",
+    "firstName": "Sean",
+    "lastName": "O'Connor",
+    "born": "1981-07-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-07-07, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "shelton-martis-1982",
+    "firstName": "Shelton",
+    "lastName": "Martis",
+    "born": "1982-11-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-11-29, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "simon-brown-1976",
+    "firstName": "Simon",
+    "lastName": "Brown",
+    "born": "1976-12-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-12-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "simon-ford-1981",
+    "firstName": "Simon",
+    "lastName": "Ford",
+    "born": "1981-11-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-11-17, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "souleymane-bamba-1865",
+    "firstName": "Souleymane",
+    "lastName": "Bamba",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "stephen-crawford-1865",
+    "firstName": "Stephen",
+    "lastName": "Crawford",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dunfermline Athletic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "stephen-grindlay-1982",
+    "firstName": "Stephen",
+    "lastName": "Grindlay",
+    "born": "1982-03-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Queen of the South). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-03-13, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "stephen-hughes-1865",
+    "firstName": "Stephen",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://www.londonhearts.com/scotland/games/20091010.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Norwich City). Birth year 1865 is a placeholder: no Wikidata row whose club list holds a club the page places him at."
+  },
+  {
+    "id": "stephen-odonnell-1983",
+    "firstName": "Stephen",
+    "lastName": "O'Donnell",
+    "born": "1983-07-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-07-10, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-craig-1981",
+    "firstName": "Steven",
+    "lastName": "Craig",
+    "born": "1981-02-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-02-05, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-davis-1985",
+    "firstName": "Steven",
+    "lastName": "Davis",
+    "born": "1985-01-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2008_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-01-01, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-fletcher-1987",
+    "firstName": "Steven",
+    "lastName": "Fletcher",
+    "born": "1987-03-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20080326.html",
+      "https://www.londonhearts.com/scotland/games/20091010.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Burnley, Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-03-26, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-naismith-1986",
+    "firstName": "Steven",
+    "lastName": "Naismith",
+    "born": "1986-09-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final",
+      "https://www.londonhearts.com/scotland/games/20070606.html",
+      "https://www.londonhearts.com/scotland/games/20091114.html"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Kilmarnock, Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-09-14, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-robb-1982",
+    "firstName": "Steven",
+    "lastName": "Robb",
+    "born": "1982-03-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-03-08, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-smith-1985",
+    "firstName": "Steven",
+    "lastName": "Smith",
+    "born": "1985-08-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-08-30, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "steven-thomson-1978",
+    "firstName": "Steven",
+    "lastName": "Thomson",
+    "born": "1978-01-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-01-23, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "stuart-kettlewell-1984",
+    "firstName": "Stuart",
+    "lastName": "Kettlewell",
+    "born": "1984-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2010_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Ross County). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-06-04, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "tam-scobbie-1988",
+    "firstName": "Tam",
+    "lastName": "Scobbie",
+    "born": "1988-03-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Falkirk). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-03-31, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
+  },
+  {
+    "id": "teddy-bjarnason-1865",
+    "firstName": "Teddy",
+    "lastName": "Bjarnason",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2007_Scottish_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Celtic). Birth year 1865 is a placeholder: no Wikidata row for the exact label."
+  },
+  {
+    "id": "willo-flood-1985",
+    "firstName": "Willo",
+    "lastName": "Flood",
+    "born": "1985-04-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2008_Scottish_League_Cup_final"
+    ],
+    "notes": "R-264: named in a staged R-264 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-04-10, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
   }
 ]
