@@ -495,3 +495,4 @@
 - 2026-12-02 · MERGE · R-168 @ dd069c66, folded · rest of the world 1950-58; validate 0 errors. CLAIM R-171 Scotland/Wales/Ireland 1958-62.
 - 2026-12-02 · MERGE · R-169 @ 7a4888eb, folded · England 1958-62; England-Sweden 1959 marked unverified; validate 0 errors. CLAIM R-172 continental Europe 1958-62.
 - 2026-12-02 · MERGE · R-170 @ dfd39eb2 (partial), folded · South America 1959-62; validate 0 errors. CLAIM R-173 1962 World Cup.
+- 2026-12-02 · MERGE · R-171 @ e836344a, folded; Mathers duplicate merged · Scotland/Wales/Ireland 1958-62; validate 0 errors. CLAIM R-174 rest of the world 1958-62.

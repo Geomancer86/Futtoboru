@@ -171011,9 +171011,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q3703257",
-      "https://www.londonhearts.com/scotland/games/19540525.html"
+      "https://www.londonhearts.com/scotland/games/19540525.html",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
     ],
-    "notes": "R-158: birth 1931-10-23, birthplace Glasgow from Wikidata Q3703257 (exact English label, footballer, club in his Wikidata club list or flagged); named in: finland-v-scotland 1954-05-25. Wikidata label David Mathers; Partick Thistle."
+    "notes": "R-158: birth 1931-10-23, birthplace Glasgow from Wikidata Q3703257 (exact English label, footballer, club in his Wikidata club list or flagged); named in: finland-v-scotland 1954-05-25. Wikidata label David Mathers; Partick Thistle. Merged duplicate david-mathers-1931. R-161: 1954 World Cup squad of Scotland (club printed 'Partick Thistle'); birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "ron-stitfall-1925",
@@ -178338,18 +178339,6 @@
       "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
     ],
     "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Leicester City'); birth as printed on the squads page (en.wikipedia)."
-  },
-  {
-    "id": "david-mathers-1931",
-    "firstName": "David",
-    "lastName": "Mathers",
-    "born": "1931-10-25",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-161: 1954 World Cup squad of Scotland (club printed 'Partick Thistle'); birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "jimmy-binning-1927",
@@ -186876,9 +186865,25 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1702141"
+      "https://www.wikidata.org/wiki/Q1702141",
+      "https://www.londonhearts.com/scotland/games/19590506.html",
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html",
+      "https://www.londonhearts.com/scotland/games/19591003.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234",
+      "https://www.londonhearts.com/scotland/games/19600504.html",
+      "https://www.londonhearts.com/scotland/games/19600529.html",
+      "https://www.londonhearts.com/scotland/games/19600608.html",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244"
     ],
-    "notes": "R-169: birth 1937-04-28, birthplace Musselburgh from Wikidata Q1702141 (exact English label unless noted, footballer, club in his Wikidata club list). Tottenham Hotspur; not the staged 1865 placeholders."
+    "notes": "R-169: birth 1937-04-28, birthplace Musselburgh from Wikidata Q1702141 (exact English label unless noted, footballer, club in his Wikidata club list). Tottenham Hotspur; not the staged 1865 placeholders. R-171: birth 1937-04-28 from Wikidata Q1702141 (exact English label, footballer, club in his Wikidata club list: Falkirk). Named in: press-1959-0506-scotland-v-west-germany; press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1003-northern-ireland-v-scotland; press-1959-1104-scotland-v-wales; press-1960-0504-scotland-v-poland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "les-allen-1937",
@@ -186948,9 +186953,12 @@
     "country": "ireland",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q4716952"
+      "https://www.wikidata.org/wiki/Q4716952",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611007.html"
     ],
-    "notes": "R-169: birth 1941-04-25, birthplace Lisburn from Wikidata Q4716952 (exact English label unless noted, footballer, club in his Wikidata club list)."
+    "notes": "R-169: birth 1941-04-25, birthplace Lisburn from Wikidata Q4716952 (exact English label unless noted, footballer, club in his Wikidata club list). R-171: birth 1941-04-25 from Wikidata Q4716952 (exact English label, footballer, club in his Wikidata club list: Burnley). Named in: press-1960-1109-scotland-v-northern-ireland; press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "jimmy-adamson-1929",
@@ -190049,5 +190057,1791 @@
     ],
     "notes": "R-170: in the XI printed for the 1960 Taça Brasil final (tb60-pal); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned.",
     "knownAs": "Cruz"
+  },
+  {
+    "id": "dave-walker-1865",
+    "firstName": "Dave",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "david-lapsley-1924",
+    "firstName": "David",
+    "lastName": "Lapsley",
+    "born": "1924-04-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5236344",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1924-04-07 from Wikidata Q5236344 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-wilson-1865-3",
+    "firstName": "John",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen; press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jackie-neilson-1929",
+    "firstName": "Jackie",
+    "lastName": "Neilson",
+    "born": "1929-04-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q285244",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1929-04-01 from Wikidata Q285244 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jackie-mcgugan-1865",
+    "firstName": "Jackie",
+    "lastName": "McGugan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tommy-leishman-1937",
+    "firstName": "Tommy",
+    "lastName": "Leishman",
+    "born": "1937-09-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819625",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1937-09-03 from Wikidata Q7819625 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-rodger-1933",
+    "firstName": "Jim",
+    "lastName": "Rodger",
+    "born": "1933-09-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6197811",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1933-09-15 from Wikidata Q6197811 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tommy-bryceland-1939",
+    "firstName": "Tommy",
+    "lastName": "Bryceland",
+    "born": "1939-03-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819265",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1939-03-01 from Wikidata Q7819265 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen; press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "gerry-baker-1938",
+    "firstName": "Gerry",
+    "lastName": "Baker",
+    "born": "1938-04-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5552645",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1938-04-11 from Wikidata Q5552645 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ally-miller-1936",
+    "firstName": "Ally",
+    "lastName": "Miller",
+    "born": "1936-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4733426",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-01-24 from Wikidata Q4733426 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jimmy-hogg-1865",
+    "firstName": "Jimmy",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Aberdeen). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ken-brownlee-1934",
+    "firstName": "Ken",
+    "lastName": "Brownlee",
+    "born": "1934-12-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6387390",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-12-21 from Wikidata Q6387390 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "dickie-ewen-1937",
+    "firstName": "Dickie",
+    "lastName": "Ewen",
+    "born": "1937-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273688",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1937-08-24 from Wikidata Q5273688 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Wikidata prints two births for Q5273688 (1937-08-24 and 1939-01-01, the latter probably a year-only default); 1937-08-24 staged. Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "norrie-davidson-1934",
+    "firstName": "Norrie",
+    "lastName": "Davidson",
+    "born": "1934-10-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7053255",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-10-25 from Wikidata Q7053255 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-wishart-1933",
+    "firstName": "Bobby",
+    "lastName": "Wishart",
+    "born": "1933-03-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16094300",
+      "https://en.wikipedia.org/wiki/1959_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1933-03-10 from Wikidata Q16094300 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1959-0425-scottish-cup-final-st-mirren-aberdeen. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "gordon-marshall-1939",
+    "firstName": "Gordon",
+    "lastName": "Marshall",
+    "born": "1939-07-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5585510",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1939-07-02 from Wikidata Q5585510 (exact English label, footballer, club in his Wikidata club list: Hearts). Not the Scotland goalkeeper Gordon Marshall of the 1980s; Wikidata Q5585510 (b. 1939). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle; press-1959-1024-scottish-league-cup-final-hearts-third-lanark; press-1961-1028-scottish-league-cup-final-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-thomson-1936",
+    "firstName": "George",
+    "lastName": "Thomson",
+    "born": "1936-10-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5545191",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-10-19 from Wikidata Q5545191 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle; press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "johnny-hamilton-1935",
+    "firstName": "Johnny",
+    "lastName": "Hamilton",
+    "born": "1935-01-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6266844",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-01-22 from Wikidata Q6266844 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle; press-1959-1024-scottish-league-cup-final-hearts-third-lanark; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tommy-ledgerwood-1865",
+    "firstName": "Tommy",
+    "lastName": "Ledgerwood",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "joe-hogan-1865",
+    "firstName": "Joe",
+    "lastName": "Hogan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "frank-donlevy-1932",
+    "firstName": "Frank",
+    "lastName": "Donlevy",
+    "born": "1932-12-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20630966",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1932-12-16 from Wikidata Q20630966 (exact English label, footballer, club in his Wikidata club list: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alex-wright-1930",
+    "firstName": "Alex",
+    "lastName": "Wright",
+    "born": "1930-12-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4718021",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1930-12-11 from Wikidata Q4718021 (exact English label, footballer, club in his Wikidata club list: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "lawrie-thomson-1936",
+    "firstName": "Lawrie",
+    "lastName": "Thomson",
+    "born": "1936-08-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6504864",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-08-26 from Wikidata Q6504864 (exact English label, footballer, club in his Wikidata club list: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-smith-1865-4",
+    "firstName": "George",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "davie-mcparland-1935",
+    "firstName": "Davie",
+    "lastName": "McParland",
+    "born": "1935-05-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5241706",
+      "https://en.wikipedia.org/wiki/1958_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-05-05 from Wikidata Q5241706 (exact English label, footballer, club in his Wikidata club list: Partick Thistle). Named in: press-1958-1025-scottish-league-cup-final-hearts-partick-thistle. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "andy-bowman-1934",
+    "firstName": "Andy",
+    "lastName": "Bowman",
+    "born": "1934-03-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760453",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "billy-higgins-1940",
+    "firstName": "Billy",
+    "lastName": "Higgins",
+    "born": "1940-03-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912704",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-03-15 from Wikidata Q4912704 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-blackwood-1934",
+    "firstName": "Bobby",
+    "lastName": "Blackwood",
+    "born": "1934-08-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934778",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-08-20 from Wikidata Q4934778 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jocky-robertson-1926",
+    "firstName": "Jocky",
+    "lastName": "Robertson",
+    "born": "1926-05-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6207606",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1926-05-21 from Wikidata Q6207606 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "billy-lewis-1865-2",
+    "firstName": "Billy",
+    "lastName": "Lewis",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-brown-1935",
+    "firstName": "John",
+    "lastName": "Brown",
+    "born": "1935-04-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6223506",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-04-02 from Wikidata Q6223506 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-reilly-1865",
+    "firstName": "Jim",
+    "lastName": "Reilly",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-mccallum-1865",
+    "firstName": "George",
+    "lastName": "McCallum",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-cunningham-1938",
+    "firstName": "Willie",
+    "lastName": "Cunningham",
+    "born": "1938-07-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021453",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1938-07-11 from Wikidata Q8021453 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Not the Preston/Dunfermline Willie Cunningham (b. 1925). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "joe-mcinnes-1932",
+    "firstName": "Joe",
+    "lastName": "McInnes",
+    "born": "1932-12-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6211258",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1932-12-09 from Wikidata Q6211258 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-craig-1935",
+    "firstName": "Bobby",
+    "lastName": "Craig",
+    "born": "1935-04-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934886",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-04-08 from Wikidata Q4934886 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "dave-hilley-1938",
+    "firstName": "Dave",
+    "lastName": "Hilley",
+    "born": "1938-12-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5228960",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1938-12-20 from Wikidata Q5228960 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "matt-gray-1936",
+    "firstName": "Matt",
+    "lastName": "Gray",
+    "born": "1936-07-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6788721",
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-07-11 from Wikidata Q6788721 (exact English label, footballer, club in his Wikidata club list: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ian-hilley-1865",
+    "firstName": "Ian",
+    "lastName": "Hilley",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Third Lanark). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bill-paterson-1930",
+    "firstName": "Bill",
+    "lastName": "Paterson",
+    "born": "1930-02-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4910435",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1930-02-25 from Wikidata Q4910435 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock; press-1961-1028-scottish-league-cup-final-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-stevenson-1939",
+    "firstName": "Willie",
+    "lastName": "Stevenson",
+    "born": "1939-10-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021833",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1939-10-26 from Wikidata Q8021833 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jimmy-millar-1934",
+    "firstName": "Jimmy",
+    "lastName": "Millar",
+    "born": "1934-11-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3179094",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-11-20 from Wikidata Q3179094 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts; press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "davie-wilson-1939",
+    "firstName": "Davie",
+    "lastName": "Wilson",
+    "born": "1939-01-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5241716",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1939-01-10 from Wikidata Q5241716 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts; press-1962-0421-scottish-cup-final-rangers-st-mirren; press-1960-1022-wales-v-scotland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-richmond-1865",
+    "firstName": "Jim",
+    "lastName": "Richmond",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "matt-watson-1865",
+    "firstName": "Matt",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "frank-beattie-1933",
+    "firstName": "Frank",
+    "lastName": "Beattie",
+    "born": "1933-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5485259",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1933-10-17 from Wikidata Q5485259 (exact English label, footballer, club in his Wikidata club list: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-kennedy-1937",
+    "firstName": "Bobby",
+    "lastName": "Kennedy",
+    "born": "1937-06-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4935237",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1937-06-23 from Wikidata Q4935237 (exact English label, footballer, club in his Wikidata club list: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jackie-mcinally-1936",
+    "firstName": "Jackie",
+    "lastName": "McInally",
+    "born": "1936-11-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22280090",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-11-21 from Wikidata Q22280090 (exact English label, footballer, club in his Wikidata club list: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "billy-muir-1934",
+    "firstName": "Billy",
+    "lastName": "Muir",
+    "born": "1934-05-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21598283",
+      "https://en.wikipedia.org/wiki/1960_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-05-06 from Wikidata Q21598283 (exact English label, footballer, club in his Wikidata club list: Kilmarnock). Named in: press-1960-0423-scottish-cup-final-rangers-kilmarnock; press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-baxter-1939",
+    "firstName": "Jim",
+    "lastName": "Baxter",
+    "born": "1939-09-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q795276",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1939-09-29 from Wikidata Q795276 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-1029-scottish-league-cup-final-rangers-kilmarnock; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts; press-1962-0421-scottish-cup-final-rangers-st-mirren; press-1960-1109-scotland-v-northern-ireland; press-1961-1007-northern-ireland-v-scotland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ralph-brand-1936",
+    "firstName": "Ralph",
+    "lastName": "Brand",
+    "born": "1936-12-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3418237",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1936-12-08 from Wikidata Q3418237 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1960-1029-scottish-league-cup-final-rangers-kilmarnock; press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts; press-1962-0421-scottish-cup-final-rangers-st-mirren; press-1960-1109-scotland-v-northern-ireland; press-1961-1007-northern-ireland-v-scotland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "hugh-brown-1940",
+    "firstName": "Hugh",
+    "lastName": "Brown",
+    "born": "1940-11-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21932220",
+      "https://en.wikipedia.org/wiki/1960_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-11-06 from Wikidata Q21932220 (exact English label, footballer, club in his Wikidata club list: Kilmarnock). Named in: press-1960-1029-scottish-league-cup-final-rangers-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "eddie-connachan-1935",
+    "firstName": "Eddie",
+    "lastName": "Connachan",
+    "born": "1935-08-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5335940",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1935-08-27 from Wikidata Q5335940 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "cammy-fraser-1865",
+    "firstName": "Cammy",
+    "lastName": "Fraser",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ron-mailer-1865",
+    "firstName": "Ron",
+    "lastName": "Mailer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jackie-williamson-1865",
+    "firstName": "Jackie",
+    "lastName": "Williamson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-miller-1939",
+    "firstName": "George",
+    "lastName": "Miller",
+    "born": "1939-05-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5542483",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1939-05-20 from Wikidata Q5542483 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-peebles-1936",
+    "firstName": "George",
+    "lastName": "Peebles",
+    "born": "1936-01-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27430191",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-01-22 from Wikidata Q27430191 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alex-smith-1940",
+    "firstName": "Alex",
+    "lastName": "Smith",
+    "born": "1940-12-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4717810",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-12-11 from Wikidata Q4717810 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "charlie-dickson-1865",
+    "firstName": "Charlie",
+    "lastName": "Dickson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "dan-mclindon-1865",
+    "firstName": "Dan",
+    "lastName": "McLindon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "harry-melrose-1935",
+    "firstName": "Harry",
+    "lastName": "Melrose",
+    "born": "1935-05-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5671051",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-05-31 from Wikidata Q5671051 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "frank-haffey-1938",
+    "firstName": "Frank",
+    "lastName": "Haffey",
+    "born": "1938-11-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10379997",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1938-11-28 from Wikidata Q10379997 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "duncan-mackay-1937",
+    "firstName": "Duncan",
+    "lastName": "MacKay",
+    "born": "1937-07-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5314462",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19590506.html",
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html",
+      "https://www.londonhearts.com/scotland/games/19600504.html",
+      "https://www.londonhearts.com/scotland/games/19600529.html",
+      "https://www.londonhearts.com/scotland/games/19600605.html",
+      "https://www.londonhearts.com/scotland/games/19600608.html",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1937-07-14 from Wikidata Q5314462 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic; press-1959-0506-scotland-v-west-germany; press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1960-0504-scotland-v-poland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-kennedy-1934",
+    "firstName": "Jim",
+    "lastName": "Kennedy",
+    "born": "1934-01-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6196094",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-01-31 from Wikidata Q6196094 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "paddy-crerand-1939",
+    "firstName": "Paddy",
+    "lastName": "Crerand",
+    "born": "1939-02-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q961378",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1939-02-19 from Wikidata Q961378 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic; press-1961-1007-northern-ireland-v-scotland; press-1961-1108-scotland-v-wales; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "billy-mcneill-1940",
+    "firstName": "Billy",
+    "lastName": "McNeill",
+    "born": "1940-03-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q526300",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1940-03-02 from Wikidata Q526300 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic; press-1961-1007-northern-ireland-v-scotland; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-clark-1941",
+    "firstName": "John",
+    "lastName": "Clark",
+    "born": "1941-03-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q719865",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1941-03-13 from Wikidata Q719865 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "charlie-gallagher-1940",
+    "firstName": "Charlie",
+    "lastName": "Gallagher",
+    "born": "1940-11-03",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5084886",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-11-03 from Wikidata Q5084886 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-hughes-1943",
+    "firstName": "John",
+    "lastName": "Hughes",
+    "born": "1943-04-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3809357",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1943-04-03 from Wikidata Q3809357 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "stevie-chalmers-1935",
+    "firstName": "Stevie",
+    "lastName": "Chalmers",
+    "born": "1935-12-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q476785",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1935-12-26 from Wikidata Q476785 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alex-byrne-1933",
+    "firstName": "Alex",
+    "lastName": "Byrne",
+    "born": "1933-06-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4716769",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1933-06-06 from Wikidata Q4716769 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-sweeney-1865",
+    "firstName": "John",
+    "lastName": "Sweeney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Dunfermline Athletic). Named in: press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "dave-thomson-1938",
+    "firstName": "Dave",
+    "lastName": "Thomson",
+    "born": "1938-02-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18736942",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1938-02-02 from Wikidata Q18736942 (exact English label, footballer, club in his Wikidata club list: Dunfermline Athletic). Named in: press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-oneill-1940",
+    "firstName": "Willie",
+    "lastName": "O'Neill",
+    "born": "1940-12-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2165405",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-12-30 from Wikidata Q2165405 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "billy-ritchie-1936",
+    "firstName": "Billy",
+    "lastName": "Ritchie",
+    "born": "1936-09-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913243",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1936-09-11 from Wikidata Q4913243 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts; press-1962-0421-scottish-cup-final-rangers-st-mirren; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "david-holt-1936",
+    "firstName": "David",
+    "lastName": "Holt",
+    "born": "1936-01-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5235114",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1936-01-03 from Wikidata Q5235114 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-polland-1934",
+    "firstName": "Willie",
+    "lastName": "Polland",
+    "born": "1934-07-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2958017",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1934-07-28 from Wikidata Q2958017 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "danny-ferguson-1939",
+    "firstName": "Danny",
+    "lastName": "Ferguson",
+    "born": "1939-02-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5220347",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1939-02-05 from Wikidata Q5220347 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "maurice-elliott-1942",
+    "firstName": "Maurice",
+    "lastName": "Elliott",
+    "born": "1942-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6793050",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1942-11-23 from Wikidata Q6793050 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-wallace-1865",
+    "firstName": "Willie",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alan-gordon-1944",
+    "firstName": "Alan",
+    "lastName": "Gordon",
+    "born": "1944-05-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2830512",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1944-05-14 from Wikidata Q2830512 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1028-scottish-league-cup-final-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "doug-baillie-1937",
+    "firstName": "Doug",
+    "lastName": "Baillie",
+    "born": "1937-01-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5300260",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1937-01-27 from Wikidata Q5300260 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-cruickshank-1941",
+    "firstName": "Jim",
+    "lastName": "Cruickshank",
+    "born": "1941-04-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2288501",
+      "https://en.wikipedia.org/wiki/1961_Scottish_League_Cup_final"
+    ],
+    "notes": "R-171: birth 1941-04-13 from Wikidata Q2288501 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ronnie-mckinnon-1940",
+    "firstName": "Ronnie",
+    "lastName": "McKinnon",
+    "born": "1940-08-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10397677",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1940-08-20 from Wikidata Q10397677 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-henderson-1944",
+    "firstName": "Willie",
+    "lastName": "Henderson",
+    "born": "1944-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569082",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1944-01-24 from Wikidata Q3569082 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-williamson-1933",
+    "firstName": "Bobby",
+    "lastName": "Williamson",
+    "born": "1933-12-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20989025",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1933-12-06 from Wikidata Q20989025 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bobby-campbell-1941",
+    "firstName": "Bobby",
+    "lastName": "Campbell",
+    "born": "1941-08-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q96373745",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1941-08-13 from Wikidata Q96373745 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-mclean-1943",
+    "firstName": "George",
+    "lastName": "McLean",
+    "born": "1943-05-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5542344",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1943-05-26 from Wikidata Q5542344 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tommy-henderson-1943",
+    "firstName": "Tommy",
+    "lastName": "Henderson",
+    "born": "1943-07-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819514",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1943-07-25 from Wikidata Q7819514 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "don-kerrigan-1941",
+    "firstName": "Don",
+    "lastName": "Kerrigan",
+    "born": "1941-05-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20712037",
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth 1941-05-07 from Wikidata Q20712037 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "thor-beck-1865",
+    "firstName": "Thor",
+    "lastName": "Beck",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "david-herd-1934",
+    "firstName": "David",
+    "lastName": "Herd",
+    "born": "1934-04-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1174720",
+      "https://www.londonhearts.com/scotland/games/19581018.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=230",
+      "https://www.londonhearts.com/scotland/games/19581105.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "R-171: birth 1934-04-15 from Wikidata Q1174720 (exact English label, footballer, club in his Wikidata club list: Arsenal). Named in: press-1958-1018-wales-v-scotland; press-1958-1105-scotland-v-northern-ireland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "denis-law-1940",
+    "firstName": "Denis",
+    "lastName": "Law",
+    "born": "1940-02-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q233565",
+      "https://www.londonhearts.com/scotland/games/19581018.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=230",
+      "https://www.londonhearts.com/scotland/games/19581105.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)",
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html",
+      "https://www.londonhearts.com/scotland/games/19591003.html",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234",
+      "https://www.londonhearts.com/scotland/games/19600504.html",
+      "https://www.londonhearts.com/scotland/games/19600529.html",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1940-02-24 from Wikidata Q233565 (exact English label, footballer, club in his Wikidata club list: Huddersfield Town). Named in: press-1958-1018-wales-v-scotland; press-1958-1105-scotland-v-northern-ireland; press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1003-northern-ireland-v-scotland; press-1959-1104-scotland-v-wales; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "phil-woosnam-1932",
+    "firstName": "Phil",
+    "lastName": "Woosnam",
+    "born": "1932-12-22",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q646614",
+      "https://www.londonhearts.com/scotland/games/19581018.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=230",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=235",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=236",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=239",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=242",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=245",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=247"
+    ],
+    "notes": "R-171: birth 1932-12-22 from Wikidata Q646614 (exact English label, footballer, club in his Wikidata club list: Leyton Orient). Named in: press-1958-1018-wales-v-scotland; press-1959-1104-scotland-v-wales; press-1960-1022-wales-v-scotland; press-1961-1108-scotland-v-wales; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bert-mccann-1932",
+    "firstName": "Bert",
+    "lastName": "McCann",
+    "born": "1932-10-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16092913",
+      "https://www.londonhearts.com/scotland/games/19590506.html",
+      "https://www.londonhearts.com/scotland/games/19591003.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234"
+    ],
+    "notes": "R-171: birth 1932-10-15 from Wikidata Q16092913 (exact English label, footballer, club in his Wikidata club list: Motherwell). Named in: press-1959-0506-scotland-v-west-germany; press-1959-1003-northern-ireland-v-scotland; press-1959-1104-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ian-st-john-1938",
+    "firstName": "Ian",
+    "lastName": "St John",
+    "born": "1938-06-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q428757",
+      "https://www.londonhearts.com/scotland/games/19590506.html",
+      "https://www.londonhearts.com/scotland/games/19591003.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234",
+      "https://www.londonhearts.com/scotland/games/19600504.html",
+      "https://www.londonhearts.com/scotland/games/19600529.html",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1938-06-07 from Wikidata Q428757 (exact English label, footballer, club in his Wikidata club list: Motherwell). Named in: press-1959-0506-scotland-v-west-germany; press-1959-1003-northern-ireland-v-scotland; press-1959-1104-scotland-v-wales; press-1960-0504-scotland-v-poland; press-1960-0529-austria-v-scotland; press-1961-1007-northern-ireland-v-scotland; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "andy-weir-1937",
+    "firstName": "Andy",
+    "lastName": "Weir",
+    "born": "1937-11-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761465",
+      "https://www.londonhearts.com/scotland/games/19590506.html",
+      "https://www.londonhearts.com/scotland/games/19600504.html",
+      "https://www.londonhearts.com/scotland/games/19600529.html",
+      "https://www.londonhearts.com/scotland/games/19600605.html",
+      "https://www.londonhearts.com/scotland/games/19600608.html"
+    ],
+    "notes": "R-171: birth 1937-11-15 from Wikidata Q4761465 (exact English label, footballer, club in his Wikidata club list: Motherwell). Named in: press-1959-0506-scotland-v-west-germany; press-1960-0504-scotland-v-poland; press-1960-0529-austria-v-scotland; press-1960-0605-hungary-v-scotland; press-1960-0608-turkey-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-smith-1865-6",
+    "firstName": "John",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Celtic). Named in: press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bertie-auld-1938",
+    "firstName": "Bertie",
+    "lastName": "Auld",
+    "born": "1938-03-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q828189",
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234"
+    ],
+    "notes": "R-171: birth 1938-03-23 from Wikidata Q828189 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1104-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "george-mulhall-1936",
+    "firstName": "George",
+    "lastName": "Mulhall",
+    "born": "1936-05-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5542678",
+      "https://www.londonhearts.com/scotland/games/19591003.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "R-171: birth 1936-05-08 from Wikidata Q5542678 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1959-1003-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "graham-moore-1941",
+    "firstName": "Graham",
+    "lastName": "Moore",
+    "born": "1941-03-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593084",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=235",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=236",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=247"
+    ],
+    "notes": "R-171: birth 1941-03-07 from Wikidata Q5593084 (exact English label, footballer, club in his Wikidata club list: Cardiff City). Named in: press-1959-1104-scotland-v-wales; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales; press-1962-0516-brazil-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-hunter-1865",
+    "firstName": "Willie",
+    "lastName": "Hunter",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19600605.html",
+      "https://www.londonhearts.com/scotland/games/19600608.html",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Motherwell). Named in: press-1960-0605-hungary-v-scotland; press-1960-0608-turkey-v-scotland; press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jim-gabriel-1865",
+    "firstName": "Jim",
+    "lastName": "Gabriel",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Everton). Named in: press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "john-martis-1940",
+    "firstName": "John",
+    "lastName": "Martis",
+    "born": "1940-03-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6247015",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237"
+    ],
+    "notes": "R-171: birth 1940-03-30 from Wikidata Q6247015 (exact English label, footballer, club in his Wikidata club list: Motherwell). Named in: press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "graham-williams-1938",
+    "firstName": "Graham",
+    "lastName": "Williams",
+    "born": "1938-04-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593360",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=235",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=236",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1938-04-02 from Wikidata Q5593360 (exact English label, footballer, club in his Wikidata club list: West Bromwich Albion). Named in: press-1960-1022-wales-v-scotland; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "mel-nurse-1937",
+    "firstName": "Mel",
+    "lastName": "Nurse",
+    "born": "1937-10-11",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6810800",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=235",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=236",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=239",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=242"
+    ],
+    "notes": "R-171: birth 1937-10-11 from Wikidata Q6810800 (exact English label, footballer, club in his Wikidata club list: Swansea Town). Named in: press-1960-1022-wales-v-scotland; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales; press-1961-0412-northern-ireland-v-wales; press-1961-0528-hungary-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tommy-forde-1931",
+    "firstName": "Tommy",
+    "lastName": "Forde",
+    "born": "1931-03-14",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819416",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1931-03-14 from Wikidata Q7819416 (exact English label, footballer, club in his Wikidata club list: Ards). Named in: press-1960-1109-scotland-v-northern-ireland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "walter-bruce-1938",
+    "firstName": "Walter",
+    "lastName": "Bruce",
+    "born": "1938-02-12",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7964400",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1938-02-12 from Wikidata Q7964400 (exact English label, footballer, club in his Wikidata club list: Glentoran). Named in: press-1960-1109-scotland-v-northern-ireland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jimmy-nicholson-1943",
+    "firstName": "Jimmy",
+    "lastName": "Nicholson",
+    "born": "1943-02-27",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200957",
+      "https://www.londonhearts.com/scotland/games/19601109.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1943-02-27 from Wikidata Q6200957 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1960-1109-scotland-v-northern-ireland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "eddie-magill-1939",
+    "firstName": "Eddie",
+    "lastName": "Magill",
+    "born": "1939-05-17",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5336268",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1939-05-17 from Wikidata Q5336268 (exact English label, footballer, club in his Wikidata club list: Arsenal). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "terry-neill-1942",
+    "firstName": "Terry",
+    "lastName": "Neill",
+    "born": "1942-05-08",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1380624",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1942-05-08 from Wikidata Q1380624 (exact English label, footballer, club in his Wikidata club list: Arsenal). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "sammy-wilson-1865",
+    "firstName": "Sammy",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Glenavon). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ian-lawther-1939",
+    "firstName": "Ian",
+    "lastName": "Lawther",
+    "born": "1939-10-20",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3147296",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1939-10-20 from Wikidata Q3147296 (exact English label, footballer, club in his Wikidata club list: Blackburn Rovers). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jimmy-hill-1935",
+    "firstName": "Jimmy",
+    "lastName": "Hill",
+    "born": "1935-10-31",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200358",
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth 1935-10-31 from Wikidata Q6200358 (exact English label, footballer, club in his Wikidata club list: Norwich City). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "jimmy-mclaughlin-1865",
+    "firstName": "Jimmy",
+    "lastName": "McLaughlin",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19611007.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Shrewsbury Town). Named in: press-1961-1007-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alex-hamilton-1936",
+    "firstName": "Alex",
+    "lastName": "Hamilton",
+    "born": "1936-04-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4717128",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1936-04-05 from Wikidata Q4717128 (exact English label, footballer, club in his Wikidata club list: Dundee). Named in: press-1961-1108-scotland-v-wales; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "ian-ure-1939",
+    "firstName": "Ian",
+    "lastName": "Ure",
+    "born": "1939-12-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2546222",
+      "https://www.londonhearts.com/scotland/games/19611108.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=244"
+    ],
+    "notes": "R-171: birth 1939-12-07 from Wikidata Q2546222 (exact English label, footballer, club in his Wikidata club list: Dundee). Named in: press-1961-1108-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "pat-quinn-1936",
+    "firstName": "Pat",
+    "lastName": "Quinn",
+    "born": "1936-04-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7143939",
+      "https://www.londonhearts.com/scotland/games/19620502.html"
+    ],
+    "notes": "R-171: birth 1936-04-26 from Wikidata Q7143939 (exact English label, footballer, club in his Wikidata club list: Motherwell). Named in: press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "vic-rouse-1936",
+    "firstName": "Vic",
+    "lastName": "Rouse",
+    "born": "1936-03-16",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7924902",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=232",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "R-171: birth 1936-03-16 from Wikidata Q7924902 (exact English label, footballer, club in his Wikidata club list: Crystal Palace). Named in: press-1959-0422-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "tony-rowley-1929",
+    "firstName": "Tony",
+    "lastName": "Rowley",
+    "born": "1929-09-19",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7823324",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=232",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "R-171: birth 1929-09-19 from Wikidata Q7823324 (exact English label, footballer, club in his Wikidata club list: Tranmere Rovers). Named in: press-1959-0422-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "graham-williams-1936",
+    "firstName": "Graham",
+    "lastName": "Williams",
+    "born": "1936-12-31",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5593359",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=239",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=242"
+    ],
+    "notes": "R-171: birth 1936-12-31 from Wikidata Q5593359 (exact English label, footballer, club in his Wikidata club list: Swansea Town). Named in: press-1961-0412-northern-ireland-v-wales; press-1961-0528-hungary-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "mal-lucas-1938",
+    "firstName": "Mal",
+    "lastName": "Lucas",
+    "born": "1938-10-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23991651",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=245",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=248"
+    ],
+    "notes": "R-171: birth 1938-10-07 from Wikidata Q23991651 (exact English label, footballer, club in his Wikidata club list: Leyton Orient). Named in: press-1962-0411-wales-v-northern-ireland; press-1962-0522-mexico-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "mike-england-1941",
+    "firstName": "Mike",
+    "lastName": "England",
+    "born": "1941-12-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3857385",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=245",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=247",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=248"
+    ],
+    "notes": "R-171: birth 1941-12-02 from Wikidata Q3857385 (exact English label, footballer, club in his Wikidata club list: Blackburn Rovers). Named in: press-1962-0411-wales-v-northern-ireland; press-1962-0516-brazil-v-wales; press-1962-0522-mexico-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "terry-hennessey-1942",
+    "firstName": "Terry",
+    "lastName": "Hennessey",
+    "born": "1942-09-01",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q466632",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=245",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=246",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=247"
+    ],
+    "notes": "R-171: birth 1942-09-01 from Wikidata Q466632 (exact English label, footballer, club in his Wikidata club list: Birmingham City). Named in: press-1962-0411-wales-v-northern-ireland; press-1962-0512-brazil-v-wales; press-1962-0516-brazil-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "dave-hollins-1938",
+    "firstName": "Dave",
+    "lastName": "Hollins",
+    "born": "1938-02-04",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5228986",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=247",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=248"
+    ],
+    "notes": "R-171: birth 1938-02-04 from Wikidata Q5228986 (exact English label, footballer, club in his Wikidata club list: Newcastle United). Named in: press-1962-0516-brazil-v-wales; press-1962-0522-mexico-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   }
 ]

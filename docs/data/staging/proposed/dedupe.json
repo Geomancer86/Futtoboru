@@ -3928,5 +3928,16 @@
       "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
     ],
     "notes": "R-156: Chile's Fernando Roldán of Universidad Católica; the 1952 Panamerican squads page prints 15 October 1921, the 1953 Copa squads page 24 July 1930; probably one man (not checked on a person page)."
+  },
+  {
+    "keep": "dave-mathers-1931",
+    "drop": "david-mathers-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3703257",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM (R-171 flag): same Partick Thistle / Scotland 1954 man; birth 23 Oct 1931 (Wikidata) vs 25 Oct (1954 squads page) - kept Wikidata.",
+    "applied": true
   }
 ]

@@ -34,5 +34,76 @@
     ],
     "ground": "filbert-street",
     "notes": "R-169: the XI of the 1961 FA Cup final only (the page's XI; Matt Gillies; Jimmy Walsh captain. Beaten finalists, Tottenham 2-0 Leicester City. Leicester City is the staged club leicester-fosse (renamed 1919)). The headings of the page's XIs are swapped or missing as noted in the event `fa-1961-cup-final-tottenham-hotspur-leicester-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "george-niven-1929",
+      "bobby-shearer-1931",
+      "eric-caldow-1934",
+      "harold-davis-1933",
+      "bill-paterson-1930",
+      "jim-baxter-1939",
+      "alex-scott-1936",
+      "ian-mcmillan-1931",
+      "jimmy-millar-1934",
+      "ralph-brand-1936",
+      "davie-wilson-1939"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1960-1029-scottish-league-cup-final-rangers-kilmarnock (final-only lists, not a squad)."
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "jimmy-brown-1925",
+      "jim-richmond-1865",
+      "matt-watson-1865",
+      "frank-beattie-1933",
+      "willie-toner-1929",
+      "bobby-kennedy-1937",
+      "hugh-brown-1940",
+      "jackie-mcinally-1936",
+      "andy-kerr-1931",
+      "bertie-black-1934",
+      "billy-muir-1934"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1960-1029-scottish-league-cup-final-rangers-kilmarnock (final-only lists, not a squad)."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "eddie-connachan-1935",
+      "cammy-fraser-1865",
+      "willie-cunningham-1925",
+      "ron-mailer-1865",
+      "jackie-williamson-1865",
+      "george-miller-1939",
+      "george-peebles-1936",
+      "alex-smith-1940",
+      "charlie-dickson-1865",
+      "dan-mclindon-1865",
+      "harry-melrose-1935",
+      "john-sweeney-1865",
+      "dave-thomson-1938"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1961-0422-scottish-cup-final-dunfermline-celtic, press-1961-0426-scottish-cup-final-replay-dunfermline-celtic (final-only lists, not a squad)."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "frank-haffey-1938",
+      "duncan-mackay-1937",
+      "jim-kennedy-1934",
+      "paddy-crerand-1939",
+      "billy-mcneill-1940",
+      "john-clark-1941",
+      "charlie-gallagher-1940",
+      "willie-fernie-1928",
+      "john-hughes-1943",
+      "stevie-chalmers-1935",
+      "alex-byrne-1933",
+      "willie-oneill-1940"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1961-0422-scottish-cup-final-dunfermline-celtic, press-1961-0426-scottish-cup-final-replay-dunfermline-celtic (final-only lists, not a squad)."
   }
 ]

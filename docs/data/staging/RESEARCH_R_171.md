@@ -31,3 +31,15 @@ Every match v England (Scotland 11 Apr 1959, 9 Apr 1960, 15 Apr 1961, 14 Apr 196
 1. Scottish clubs 1958-62: squads from club history pages (Rangers 1960-61 double, Dundee 1961-62 champions, Hearts 1959-60, Dunfermline 1960-61).
 2. Northern Ireland / Republic of Ireland 1958-62 XIs from an NI results source.
 3. Fill the 26 placeholder men by Wikipedia infoboxes.
+
+## Fold (R-171, 2026-12-02)
+- `incoming/R-171/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 89 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 126 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1958-59/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959-60/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960-61/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1961-62/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `john-white-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alex-elder-1941` differs from the top-level record (top-level kept, sources/notes merged)
