@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /** TR-2t: four plan templates change the week in one press and the next trainer's note says so. */
 class TrainingTemplateTests extends BaseTest {
@@ -32,7 +33,7 @@ class TrainingTemplateTests extends BaseTest {
         application.setSeed(1888L);
         game = NewGameFixture.newGame(application);
         preston = game.getCurrentClub();
-        rules = TrainingRules.current();
+        rules = trainingRules();
         for (Player p : preston.getPlayers()) {
             p.setCondition(80.0);
         }
@@ -65,10 +66,10 @@ class TrainingTemplateTests extends BaseTest {
         TrainingWeekReport r = new TrainingWeekReport(LocalDateTime.of(1888, 9, 3, 0, 0), "hard");
         r.setTemplate(preston.getTraining().getTemplate());
         r.setCondition(75f);
-        String note = Training.trainerNote(game, preston, r, null);
+        String note = Training.trainerNote(game, preston, r, null, trainingRules());
         assertTrue(note.contains(LanguageModLoader.getValue("training_template_pre_season")), note);
         r.setTemplate(null);
-        assertFalse(Training.trainerNote(game, preston, r, null)
+        assertFalse(Training.trainerNote(game, preston, r, null, trainingRules())
                 .contains(LanguageModLoader.getValue("training_template_pre_season")));
         // a plan set by hand drops the template
         Training.setPlan(preston, rules.template(Training.RECOVERY).days(), "light");
@@ -83,5 +84,10 @@ class TrainingTemplateTests extends BaseTest {
             p.setCondition(30.0);
         }
         assertEquals(Training.RECOVERY, Training.aiTemplate(preston, LocalDate.of(1888, 11, 5), rules));
+    }
+
+    /** RF-02: the loaded data's training rules (tests may look the database up; engine/training may not). */
+    private static TrainingRules trainingRules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
     }
 }

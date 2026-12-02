@@ -27,6 +27,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * MD-01d: a word to the men moves the eleven's spirits on Monday by the result, carries less said again, is chosen by
@@ -194,13 +196,13 @@ class DressingRoomWordTests extends BaseTest {
         played(MONDAY.minusDays(2), 1, 0, DressingRoomWord.STEADY);
         TrainingWeekReport r = new TrainingWeekReport(MONDAY.minusDays(7).toLocalDate().atStartOfDay(), "normal");
         r.addSession();
-        String note = Training.trainerNote(game, preston, r, null);
+        String note = Training.trainerNote(game, preston, r, null, trainingRules());
         assertTrue(note.contains(LanguageModLoader.format("trainer_note_word", other.getName(),
                 LanguageModLoader.getValue("word_name_steady"), LanguageModLoader.getValue("word_took_well"))), note);
         TrainingWeekReport earlier = new TrainingWeekReport(MONDAY.minusDays(14).toLocalDate().atStartOfDay(),
                 "normal");
         earlier.addSession();
-        assertFalse(Training.trainerNote(game, preston, earlier, null).contains(other.getName()),
+        assertFalse(Training.trainerNote(game, preston, earlier, null, trainingRules()).contains(other.getName()),
                 "no word that week, none named");
     }
 
@@ -229,5 +231,10 @@ class DressingRoomWordTests extends BaseTest {
         assertEquals(DressingRoomWord.TOWN, again.getHomeWord());
         assertNull(again.getAwayWord());
         NewGameFixture.bind(application, game);
+    }
+
+    /** RF-02: the loaded data's training rules (tests may look the database up; engine/training may not). */
+    private static TrainingRules trainingRules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
     }
 }

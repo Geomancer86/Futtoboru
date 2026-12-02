@@ -79,7 +79,7 @@ public class TrainingScreenTable extends VisTable {
             add(new VisLabel(text("club_none_selected"))).pad(UiTheme.space("lg"));
             return;
         }
-        TrainingRules rules = TrainingRules.current();
+        TrainingRules rules = TrainingRules.of(game.getSession().database());
         ClubTraining training = Training.of(club);
         int year = current.getGameDate().getYear();
 
@@ -103,7 +103,7 @@ public class TrainingScreenTable extends VisTable {
         } else {
             row(body, text("training_trainer"), text("training_trainer_none"));
         }
-        double condition = Training.meanCondition(club);
+        double condition = Training.meanCondition(club, rules);
         row(body, text("training_squad_condition"), text(Training.conditionKey(condition)),
                 PerceptionStars.onScale(condition, Training.CONDITION_STAR_CUTS));
         trainerPost(body, current, club);
@@ -371,7 +371,7 @@ public class TrainingScreenTable extends VisTable {
             body.row();
             lastBooking = null;
         }
-        Match tie = Training.bookableTie(club, current.getGameDate().toLocalDate());
+        Match tie = Training.bookableTie(club, current.getGameDate().toLocalDate(), rules);
         if (tie == null) {
             wrap(body, text("training_week_no_tie"));
             return;
@@ -400,7 +400,7 @@ public class TrainingScreenTable extends VisTable {
             book.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    lastBooking = Training.bookSpecialWeek(current, club, w.id(), current.getGameDate());
+                    lastBooking = Training.bookSpecialWeek(current, club, w.id(), current.getGameDate(), rules);
                     updateDynamicComponents();
                 }
             });
@@ -413,7 +413,7 @@ public class TrainingScreenTable extends VisTable {
     // ------------------------------------------------------------------------------------------- the reports
 
     private void note(VisTable body, SaveGame current, Club club) {
-        String note = Training.latestNote(current, club);
+        String note = Training.latestNote(current, club, TrainingRules.of(game.getSession().database()));
         section(body, text("trainer_note_heading"));
         wrap(body, note != null ? note : text("trainer_note_none"));
     }

@@ -21,6 +21,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * The instant result (v1.0 with G-01 team sheets; moved out of {@link MatchSimulator} by E-17a):
@@ -158,7 +160,7 @@ public final class InstantMatchEngine implements MatchEngine {
             List<Player> onField = onField(sheet, club);
             this.men = onField.size();
             // G-09: the eleven's condition (training, matches) moves the side a little; no draw
-            this.condition = Training.sideFactor(onField);
+            this.condition = Training.sideFactor(onField, TrainingRules.of(DatabaseLoader.getInstance()));
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
         }

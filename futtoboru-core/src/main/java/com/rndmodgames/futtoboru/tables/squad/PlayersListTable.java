@@ -29,6 +29,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * The squad list: name, age, country, position, wage, contract, condition (PT-C02c's word), injury, fans, then the
@@ -221,7 +222,7 @@ public class PlayersListTable extends VisTable {
         String country = p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : null;
         int fan = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club); // G-10: the runtime meter
         return new Row<>(p, name(p), (int) PersonDisplay.age(p.getPerson(), today), country, p.getPosition(), weekly,
-                end, Training.conditionOf(p), Availability.of(p, today).getDaysLeft(), fan, attributes,
+                end, Training.conditionOf(p, TrainingRules.of(game.getSession().database())), Availability.of(p, today).getDaysLeft(), fan, attributes,
                 com.rndmodgames.futtoboru.engine.morale.Spirits.of(p));
     }
 

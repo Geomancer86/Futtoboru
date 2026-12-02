@@ -18,6 +18,8 @@ import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * PT-C02b: the two or three things that decided a match, per side, read from what the instant result already used
@@ -128,7 +130,7 @@ public final class MatchWhy {
                 missing.add(id);
             }
         }
-        return new Side(TeamStrength.of(sheet, squad), Training.isJaded(men), sheet.getShape(), missing,
+        return new Side(TeamStrength.of(sheet, squad), Training.isJaded(men, TrainingRules.of(DatabaseLoader.getInstance())), sheet.getShape(), missing,
                 Spirits.why(men));
     }
 
