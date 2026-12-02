@@ -30,3 +30,20 @@ Brazil 14: América de Rio Preto (Rio Preto), Sertãozinho, Rio Claro, Rio Branc
 1. The 44 above, Venezuela (10) and the Brazilian state clubs by pt page first; Peru and Bolivia next.
 2. Chile Clausura 2007-2009 finals and the missing Ecuador/Colombia/Chile page tails (offset 100,000) for the accumulated tables and finals.
 3. Wikidata births for the placeholders of R-265 and a merge decision for `edinho-internacional-1865` v `edinho-1983`.
+
+## Fold (R-269, 2026-12-02)
+- `incoming/R-269/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2007/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2008-09/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/2009-10/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/2007/squads.json: `sport-club-internacional-porto-alegre` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2008-09/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/2009-10/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
