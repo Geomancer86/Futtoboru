@@ -218885,5 +218885,4807 @@
       "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying"
     ],
     "notes": "R-194: UEFA Euro 1972 qualifying, group 8 results (as printed, home side first; no dates, venues or scorers on the page): West Germany 0-0 Poland, West Germany 1-1 Turkey, West Germany 2-0 Albania, Poland 1-3 West Germany, Poland 5-1 Turkey, Poland 3-0 Albania, Turkey 0-3 West Germany, Turkey 1-0 Poland, Turkey 2-1 Albania, Albania 0-1 West Germany, Albania 1-1 Poland, Albania 3-0 Turkey. Table (P W D L GF-GA Pts): West Germany 6 4 2 0 10-2 10; Poland 6 2 2 2 10-6 6; Turkey 6 2 1 3 5-13 5; Albania 6 1 1 4 5-9 3. Table checked in code: W+D+L=games, 2W+D=points, wins=losses, goals for=goals against, no defects. West Germany qualified for the quarter-final v England. Dated by the day the quarter-finals began (29 April 1972); the group games ran in 1970-71."
+  },
+  {
+    "id": "press-1972-0827-olympics-1972-group-a-west-germany-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-27",
+    "effective": "1972-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0827-olympics-1972-group-a-west-germany-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: West Germany 3-0 Malaysia at Olympiastadion, Munich. Goals: Worm 56', Kalb 71', Seliger 82' (West Germany). Attendance 60,000; referee Armando Marques (Brazil)."
+  },
+  {
+    "id": "press-1972-0827-olympics-1972-group-a-morocco-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-27",
+    "effective": "1972-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0827-olympics-1972-group-a-morocco-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: Morocco 0-0 United States at Rosenaustadion, Augsburg. Goals: no goals. Attendance 4,000; referee Rudi Glockner (East Germany)."
+  },
+  {
+    "id": "press-1972-0829-olympics-1972-group-a-west-germany-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-29",
+    "effective": "1972-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0829-olympics-1972-group-a-west-germany-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: West Germany 3-0 Morocco at Dreifluessestadion, Passau. Goals: Nickel 30', 33' (pen.), Hitzfeld 53' (West Germany). Attendance 16,000; referee Dogan Babacan (Turkey)."
+  },
+  {
+    "id": "press-1972-0829-olympics-1972-group-a-malaysia-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-29",
+    "effective": "1972-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0829-olympics-1972-group-a-malaysia-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: Malaysia 3-0 United States at ESV-Stadion, Ingolstadt. Goals: Shaharuddin 14', Salleh 67', Wan Zawawi 77' (Malaysia). Attendance 3,000; referee Henry Oberg (Norway)."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-a-morocco-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-a-morocco-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: Morocco 6-0 Malaysia at ESV-Stadion, Ingolstadt. Goals: Benkhrif 16', Faras 19', 21', 25', El Filali 56', Tati 85' (Morocco). Attendance 2,500; referee Karoly Palotai (Hungary)."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-a-west-germany-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-a-west-germany-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group A: West Germany 7-0 United States at Olympiastadion, Munich. Goals: Nickel 17', 43', 70', 86', Hitzfeld 47', Seliger 62', Bitz 79' (West Germany). Attendance 65,000; referee Marco Antonio Dorantes Garcia (Mexico)."
+  },
+  {
+    "id": "press-1972-0828-olympics-1972-group-b-soviet-union-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-28",
+    "effective": "1972-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0828-olympics-1972-group-b-soviet-union-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Soviet Union 1-0 Burma at Jahnstadion, Regensburg. Goals: Kolotov 51' (Soviet Union). Attendance 6,000; referee Jafar Namdar (Iran)."
+  },
+  {
+    "id": "press-1972-0828-olympics-1972-group-b-mexico-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-28",
+    "effective": "1972-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0828-olympics-1972-group-b-mexico-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Mexico 1-0 Sudan at Frankenstadion, Nuremberg. Goals: Manzo 16' (Mexico). Attendance 500; referee Francesco Francescon (Italy)."
+  },
+  {
+    "id": "press-1972-0830-olympics-1972-group-b-mexico-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-30",
+    "effective": "1972-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0830-olympics-1972-group-b-mexico-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Mexico 1-0 Burma at Frankenstadion, Nuremberg. Goals: Cuellar 86' (Mexico). Attendance 1,000; referee Robert Quarshie (Ghana)."
+  },
+  {
+    "id": "press-1972-0830-olympics-1972-group-b-soviet-union-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-30",
+    "effective": "1972-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0830-olympics-1972-group-b-soviet-union-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Soviet Union 2-1 Sudan at Olympiastadion, Munich. Goals: Yevriuzhikin 42' (pen.), Zanazanyan 44' (Soviet Union); Jaksa 59' (Sudan). Attendance 25,000; referee Ferdinand Biwersi (West Germany)."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-b-soviet-union-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-b-soviet-union-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Soviet Union 4-1 Mexico at Jahnstadion, Regensburg. Goals: Blokhin 7', 13', 14', Semyonov 58' (Soviet Union); Razo 60' (Mexico). Attendance 8,000; referee Luis Pestarino (Argentina)."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-b-burma-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-b-burma-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group B: Burma 2-0 Sudan at Dreifluessestadion, Passau. Goals: Soe Than 7', Aung Moe Thin 61' (Burma). Attendance 2,000; referee Marian Srodecki (Poland)."
+  },
+  {
+    "id": "press-1972-0827-olympics-1972-group-c-hungary-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-27",
+    "effective": "1972-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0827-olympics-1972-group-c-hungary-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Hungary 5-0 Iran at Frankenstadion, Nuremberg. Goals: A. Dunai 31', 48', 90+1', Varady 52', Kozma 81' (Hungary). Attendance 2,000; referee Guillermo Velasquez (Colombia)."
+  },
+  {
+    "id": "press-1972-0827-olympics-1972-group-c-denmark-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-27",
+    "effective": "1972-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0827-olympics-1972-group-c-denmark-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Denmark 3-2 Brazil at Dreifluessestadion, Passau. Goals: Simonsen 28', 83', Rontved 50' (Denmark); Dirceu 68', Ze Carlos 69' (Brazil). Attendance 10,000; referee Pavel Kazakov (Soviet Union)."
+  },
+  {
+    "id": "press-1972-0829-olympics-1972-group-c-denmark-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-29",
+    "effective": "1972-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0829-olympics-1972-group-c-denmark-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Denmark 4-0 Iran at Rosenaustadion, Augsburg. Goals: Heino Hansen 16', 58', Simonsen 39', Nygaard 44' (Denmark). Attendance 3,500; referee Abdelkrim Ziani (Morocco)."
+  },
+  {
+    "id": "press-1972-0829-olympics-1972-group-c-hungary-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-29",
+    "effective": "1972-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0829-olympics-1972-group-c-hungary-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Hungary 2-2 Brazil at Olympiastadion, Munich. Goals: A. Dunai 4', Juhasz 84' (Hungary); Pedrinho 67', Dirceu 73' (Brazil). Attendance 50,000; referee William Mullan (Great Britain)."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-c-denmark-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-c-denmark-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Denmark 0-2 Hungary at Rosenaustadion, Augsburg. Goals: E. Dunai 17', 84' (Hungary). Attendance 8,500; referee Oei Poh Hwa (Malaysia)."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-c-iran-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-c-iran-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group C: Iran 1-0 Brazil at Jahnstadion, Regensburg. Goals: Halvai 63' (Iran). Attendance 2,200; referee Gerhard Schulenburg (West Germany)."
+  },
+  {
+    "id": "press-1972-0828-olympics-1972-group-d-poland-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-28",
+    "effective": "1972-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0828-olympics-1972-group-d-poland-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: Poland 5-1 Colombia at ESV-Stadion, Ingolstadt. Goals: Deyna 16', 32', Gadocha 42', 49', 72' (Poland); Moron 63' (Colombia). Attendance 4,000; referee Ahmed Gindil Salih (Sudan)."
+  },
+  {
+    "id": "press-1972-0828-olympics-1972-group-d-east-germany-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-28",
+    "effective": "1972-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0828-olympics-1972-group-d-east-germany-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: East Germany 4-0 Ghana at Olympiastadion, Munich. Goals: Kreische 19', 89', Streich 45', Sparwasser 66' (East Germany). Attendance 40,000; referee Michael Wuertz (United States)."
+  },
+  {
+    "id": "press-1972-0830-olympics-1972-group-d-east-germany-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-30",
+    "effective": "1972-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0830-olympics-1972-group-d-east-germany-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: East Germany 6-1 Colombia at Dreifluessestadion, Passau. Goals: Streich 1', 10', Sparwasser 9', Ducke 31', Vogel 85', Kreische 88' (pen.) (East Germany); Espinosa 38' (Colombia). Attendance 4,500; referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1972-0830-olympics-1972-group-d-poland-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-30",
+    "effective": "1972-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0830-olympics-1972-group-d-poland-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: Poland 4-0 Ghana at Jahnstadion, Regensburg. Goals: Lubanski 40', Gadocha 59', 89', Deyna 86' (Poland). Attendance 2,200; referee Lee Kan-Chee (Hong Kong)."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-d-poland-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-d-poland-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: Poland 2-1 East Germany at Frankenstadion, Nuremberg. Goals: Gorgon 6', 63' (Poland); Streich 45' (East Germany). Attendance 10,000; referee Werner Winsemann (Canada)."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-d-colombia-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-d-colombia-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Group D: Colombia 3-1 Ghana at Olympiastadion, Munich. Goals: Moron 56', Torres 60', Montano 82' (Colombia); Sunday 79' (Ghana). Attendance 25,000; referee Kurt Tschenscher (West Germany)."
+  },
+  {
+    "id": "press-1972-0903-olympics-1972-r2-group-1-west-germany-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-03",
+    "effective": "1972-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0903-olympics-1972-r2-group-1-west-germany-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: West Germany 1-1 Mexico at Frankenstadion, Nuremberg. Goals: Hitzfeld 5' (West Germany); Cuellar 69' (Mexico). Attendance 40,000; referee Oei Poh Hwa (Malaysia)."
+  },
+  {
+    "id": "press-1972-0903-olympics-1972-r2-group-1-hungary-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-03",
+    "effective": "1972-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0903-olympics-1972-r2-group-1-hungary-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: Hungary 2-0 East Germany at Dreifluessestadion, Passau. Goals: A. Dunai 60', Toth 66' (Hungary). Attendance 8,500; referee Armando Marques (Brazil)."
+  },
+  {
+    "id": "press-1972-0905-olympics-1972-r2-group-1-east-germany-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-05",
+    "effective": "1972-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0905-olympics-1972-r2-group-1-east-germany-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: East Germany 7-0 Mexico at ESV-Stadion, Ingolstadt. Goals: Ganzera 34', Sparwasser 39', 51', 89', Streich 48', Kreische 72', Hafner 79' (East Germany). Attendance 5,500; referee Jafar Namdar (Iran)."
+  },
+  {
+    "id": "press-1972-0906-olympics-1972-r2-group-1-hungary-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-06",
+    "effective": "1972-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0906-olympics-1972-r2-group-1-hungary-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: Hungary 4-1 West Germany at Olympiastadion, Munich. Goals: E. Dunai 14', A. Dunai 43', Ku 75', 87' (Hungary); Hitzfeld 33' (West Germany). Attendance 70,000; referee Luis Pestarino (Argentina)."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-1-hungary-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-1-hungary-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: Hungary 2-0 Mexico at Jahnstadion, Regensburg. Goals: A. Dunai 35', Kocsis 53' (Hungary). Attendance 2,500; referee Lee Kan-Chee (Hong Kong)."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-1-east-germany-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-1-east-germany-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 1: East Germany 3-2 West Germany at Olympiastadion, Munich. Goals: Pommerenke 10', Streich 53', Vogel 82' (East Germany); Hoeness 31', Hitzfeld 68' (West Germany). Attendance 80,000; referee William Mullan (Great Britain)."
+  },
+  {
+    "id": "press-1972-0903-olympics-1972-r2-group-2-denmark-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-03",
+    "effective": "1972-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0903-olympics-1972-r2-group-2-denmark-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Denmark 1-1 Poland at Jahnstadion, Regensburg. Goals: Heino Hansen 27' (Denmark); Deyna 36' (Poland). Attendance 4,000; referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1972-0903-olympics-1972-r2-group-2-soviet-union-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-03",
+    "effective": "1972-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0903-olympics-1972-r2-group-2-soviet-union-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Soviet Union 3-0 Morocco at Olympiastadion, Munich. Goals: Semyonov 1', Kolotov 15', Elissev 69' (Soviet Union). Attendance 55,000; referee Guillermo Velasquez (Colombia)."
+  },
+  {
+    "id": "press-1972-0905-olympics-1972-r2-group-2-soviet-union-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-05",
+    "effective": "1972-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0905-olympics-1972-r2-group-2-soviet-union-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Soviet Union 1-2 Poland at Rosenaustadion, Augsburg. Goals: Blokhin 28' (Soviet Union); Deyna 79' (pen.), Szoltysik 87' (Poland). Attendance 5,000; referee Henry Oberg (Norway)."
+  },
+  {
+    "id": "press-1972-0905-olympics-1972-r2-group-2-denmark-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-05",
+    "effective": "1972-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0905-olympics-1972-r2-group-2-denmark-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Denmark 3-1 Morocco at Dreifluessestadion, Passau. Goals: Bak 55', 83', Printzlau 90' (Denmark); Merzaq 89' (Morocco). Attendance 3,100; referee Werner Winsemann (Canada)."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-2-poland-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-2-poland-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Poland 5-0 Morocco at Frankenstadion, Nuremberg. Goals: Kmiecik 3', Lubanski 10', Deyna 45' (pen.), 63', Gadocha 53' (Poland). Attendance 500; referee Francesco Francescon (Italy)."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-2-soviet-union-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-2-soviet-union-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football tournament (West Germany, 27 August to 10 September), Second round, Group 2: Soviet Union 4-0 Denmark at Rosenaustadion, Augsburg. Goals: Kolotov 20', Semyonov 28', Blokhin 55', Sabo 88' (Soviet Union). Attendance 4,000; referee Dogan Babacan (Turkey)."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "morocco",
+        "malaysia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, first-round Group A table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts; the page's table agrees): 1 West Germany 3 3 0 0 13-0 6; 2 Morocco 3 1 1 1 6-3 3; 3 Malaysia 3 1 0 2 3-9 2; 4 United States 3 0 1 2 0-10 1. The top two went to the second round."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "mexico",
+        "myanmar",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, first-round Group B table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts; the page's table agrees): 1 Soviet Union 3 3 0 0 7-2 6; 2 Mexico 3 2 0 1 3-4 4; 3 Burma 3 1 0 2 2-2 2; 4 Sudan 3 0 0 3 1-5 0. The top two went to the second round."
+  },
+  {
+    "id": "press-1972-0831-olympics-1972-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-31",
+    "effective": "1972-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "denmark",
+        "iran",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0831-olympics-1972-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, first-round Group C table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts; the page's table agrees): 1 Hungary 3 2 1 0 9-2 5; 2 Denmark 3 2 0 1 7-4 4; 3 Iran 3 1 0 2 1-9 2; 4 Brazil 3 0 1 2 4-6 1. The top two went to the second round."
+  },
+  {
+    "id": "press-1972-0901-olympics-1972-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-01",
+    "effective": "1972-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "germany",
+        "colombia",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0901-olympics-1972-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, first-round Group D table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts; the page's table agrees): 1 Poland 3 3 0 0 11-2 6; 2 East Germany 3 2 0 1 11-3 4; 3 Colombia 3 1 0 2 5-12 2; 4 Ghana 3 0 0 3 1-11 0. The top two went to the second round."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "germany",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, second-round Group 1 table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts): 1 Hungary 3 3 0 0 8-1 6; 2 East Germany 3 2 0 1 10-4 4; 3 West Germany 3 0 1 2 4-8 1; 4 Mexico 3 0 1 2 1-10 1. The winner played the gold-medal match, the runner-up the bronze-medal match."
+  },
+  {
+    "id": "press-1972-0908-olympics-1972-r2-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-08",
+    "effective": "1972-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "russia",
+        "denmark",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0908-olympics-1972-r2-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, second-round Group 2 table, recomputed from the staged scores (2 points a win; pos team P W D L GF-GA Pts): 1 Poland 3 2 1 0 8-2 5; 2 Soviet Union 3 2 0 1 8-2 4; 3 Denmark 3 1 1 1 4-6 3; 4 Morocco 3 0 0 3 1-11 0. The winner played the gold-medal match, the runner-up the bronze-medal match."
+  },
+  {
+    "id": "press-1972-0910-olympics-1972-bronze-medal-match-soviet-union-east-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-10",
+    "effective": "1972-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0910-olympics-1972-bronze-medal-match-soviet-union-east-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, bronze-medal match: Soviet Union 2-2 East Germany at the Olympiastadion, Munich, after which the bronze medals were shared. Goals: Blokhin 10', Khurtsilava 30' (Soviet Union); Kreische 33' (pen.), Vogel 78' (East Germany). Attendance 80,000; referee Armando Marques (Brazil). Final ranking lists the two teams jointly third."
+  },
+  {
+    "id": "press-1972-0910-olympics-1972-gold-medal-match-poland-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-10",
+    "effective": "1972-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0910-olympics-1972-gold-medal-match-poland-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football, gold-medal match: Poland 2-1 Hungary at the Olympiastadion, Munich (kick-off 20:15). Goals: Varady 42' (Hungary); Deyna 47', 68' (Poland). Attendance 80,000; referee Kurt Tschenscher (West Germany). Poland (manager Kazimierz Gorski): 1 Hubert Kostka (gk); 19 Zbigniew Gut; 5 Leslaw Cmikiewicz; 3 Jerzy Gorgon; 4 Zygmunt Anczok; 6 Zygmunt Maszczyk; 8 Zygfryd Szoltysik; 13 Jerzy Kraska; 9 Kazimierz Deyna; 11 Robert Gadocha; 10 Wlodzimierz Lubanski; substitute 7 Ryszard Szymczak on for Deyna 76'. Hungary (manager Rudolf Illovszky): 1 Istvan Geczi (gk); 4 Peter Juhasz; 3 Miklos Pancsics; 16 Laszlo Balint; 2 Peter Vepi (booked 87'); 7 Mihaly Kozma; 14 Ede Dunai; 10 Lajos Ku; 11 Bela Varady; 5 Lajos Szucs; 9 Antal Dunai; substitutes 17 Lajos Kocsis on for Ku 74', 8 Kalman Toth on for A. Dunai 79'. Poland won gold, Hungary silver; Kazimierz Deyna was top scorer of the tournament with 9 goals."
+  },
+  {
+    "id": "press-1972-0910-olympics-1972-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-10",
+    "effective": "1972-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "hungary",
+        "russia",
+        "germany",
+        "denmark",
+        "mexico",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0910-olympics-1972-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+    ],
+    "notes": "R-196: 1972 Munich Olympic football final ranking as printed (pos team P W D L GF-GA Pts): 1 Poland 7 6 1 0 21-5 13 (gold); 2 Hungary 7 5 1 1 18-5 11 (silver); 3= Soviet Union 7 5 1 1 17-6 11 and East Germany 7 4 1 2 23-9 9 (bronze shared); 5 West Germany 6 3 1 2 17-8 7; 6 Denmark 6 3 1 2 11-10 7; 7 Mexico 6 2 1 3 4-14 5; 8 Morocco 6 1 1 4 7-14 3; 9 Burma 3 1 0 2 2-2 2; 10 Malaysia 3 1 0 2 3-9 2; 11 Colombia 3 1 0 2 5-12 2; 12 Iran 3 1 0 2 1-9 2; 13 Brazil 3 0 1 2 4-6 1; 14 United States 3 0 1 2 0-10 1; 15 Sudan 3 0 0 3 1-5 0; 16 Ghana 3 0 0 3 1-11 0. Top scorers: Deyna (Poland) 9; Antal Dunai (Hungary) 7; Streich (East Germany), Gadocha (Poland), Blokhin (Soviet Union), Nickel (West Germany) 6 each. 38 matches, 135 goals."
+  },
+  {
+    "id": "press-1972-0905-olympics-1972-games-overshadowed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-09-05",
+    "effective": "1972-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0905-olympics-1972-games-overshadowed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Summer_Olympics"
+    ],
+    "notes": "R-196: On 5 September 1972 an attack on the Israeli Olympic team overshadowed the Munich Games (26 August to 11 September 1972); the Games resumed after a memorial service. The football tournament continued with the second-round matches of 5 and 6 September and the medal matches on 10 September; no further detail is staged."
+  },
+  {
+    "id": "press-1972-0507-asian-cup-1972-preliminary-round-south-korea-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-07",
+    "effective": "1972-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0507-asian-cup-1972-preliminary-round-south-korea-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Preliminary round: South Korea 0-0 Iraq at National Stadium, Bangkok. Goals: none (Iraq won 4-2 on penalties). Attendance 3,000."
+  },
+  {
+    "id": "press-1972-0507-asian-cup-1972-preliminary-round-iran-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-07",
+    "effective": "1972-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0507-asian-cup-1972-preliminary-round-iran-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Preliminary round: Iran 2-0 Khmer Republic at National Stadium, Bangkok. Goals: Kalani 45', Iranpak 51' (Iran). Attendance 3,000. Referee Kim Jo-wong (South Korea)."
+  },
+  {
+    "id": "press-1972-0508-asian-cup-1972-preliminary-round-thailand-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-08",
+    "effective": "1972-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0508-asian-cup-1972-preliminary-round-thailand-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Preliminary round: Thailand 0-2 Kuwait at National Stadium, Bangkok. Goals: Khalaf 42', Marzouq 85' (Kuwait). Attendance 28,000."
+  },
+  {
+    "id": "press-1972-0509-asian-cup-1972-group-a-iran-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-09",
+    "effective": "1972-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0509-asian-cup-1972-group-a-iran-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group A: Iran 3-0 Iraq at National Stadium, Bangkok. Goals: Kalani 34', 70', 78' (Iran). Attendance 5,000. Referee Sivapalan Kathiravale (Malaysia)."
+  },
+  {
+    "id": "press-1972-0511-asian-cup-1972-group-a-thailand-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-11",
+    "effective": "1972-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0511-asian-cup-1972-group-a-thailand-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group A: Thailand 1-1 Iraq at National Stadium, Bangkok. Goals: Meelarpkit 57' (Thailand); Ammo Yousif 6' (Iraq). Attendance 24,000."
+  },
+  {
+    "id": "press-1972-0513-asian-cup-1972-group-a-thailand-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-13",
+    "effective": "1972-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0513-asian-cup-1972-group-a-thailand-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group A: Thailand 2-3 Iran at National Stadium, Bangkok. Goals: Tantariyanond 69', 71' (Thailand); Jabbari 74', 77', 79' (Iran). Attendance 25,000. Referee Matolozi (Malaysia)."
+  },
+  {
+    "id": "press-1972-0510-asian-cup-1972-group-b-south-korea-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-10",
+    "effective": "1972-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0510-asian-cup-1972-group-b-south-korea-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group B: South Korea 4-1 Khmer Republic at National Stadium, Bangkok. Goals: Park Su-deok 37', Lee Hoi-taek 59', Cha Bum-kun 69', Park Lee-chun 78' (South Korea); Sokhom 82' (Khmer Republic). Attendance 7,000. Referee Sobhi Adeeb (Iraq)."
+  },
+  {
+    "id": "press-1972-0512-asian-cup-1972-group-b-south-korea-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-12",
+    "effective": "1972-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0512-asian-cup-1972-group-b-south-korea-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group B: South Korea 1-2 Kuwait at National Stadium, Bangkok. Goals: Park Lee-chun 2' (pen.) (South Korea); Sultan 25', Duraiham 73' (Kuwait). Attendance 10,000."
+  },
+  {
+    "id": "press-1972-0514-asian-cup-1972-group-b-khmer-republic-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-14",
+    "effective": "1972-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cambodia",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0514-asian-cup-1972-group-b-khmer-republic-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group B: Khmer Republic 4-0 Kuwait at National Stadium, Bangkok. Goals: Sokhom 23', Sok Sun Hean 56', Tes Sean 59', Sea Cheng Eang 80' (Khmer Republic). Attendance 1,000."
+  },
+  {
+    "id": "press-1972-0516-asian-cup-1972-semi-final-iran-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-16",
+    "effective": "1972-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0516-asian-cup-1972-semi-final-iran-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Semi-final: Iran 2-1 Khmer Republic at National Stadium, Bangkok. Goals: Iranpak 15', Ghelichkhani 48' (Iran); Sokhom 18' (Khmer Republic). Attendance 2,000. Referee Matolozi (Malaysia)."
+  },
+  {
+    "id": "press-1972-0517-asian-cup-1972-semi-final-thailand-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-17",
+    "effective": "1972-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0517-asian-cup-1972-semi-final-thailand-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Semi-final: Thailand 1-1 South Korea at National Stadium, Bangkok. Goals: Tantariyanond 98' (Thailand); Park Lee-chun 105' (South Korea); after extra time, South Korea won 2-1 on penalties. Attendance 50,000."
+  },
+  {
+    "id": "press-1972-0519-asian-cup-1972-third-place-play-off-thailand-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-19",
+    "effective": "1972-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0519-asian-cup-1972-third-place-play-off-thailand-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Third-place play-off: Thailand 2-2 Khmer Republic at National Stadium, Bangkok. Goals: Tantariyanond 35', Kitboon 68' (Thailand); Miladord 64', Samkol 84' (Khmer Republic); after extra time, Thailand won 5-3 on penalties. Attendance 15,000."
+  },
+  {
+    "id": "press-1972-0519-asian-cup-1972-final-iran-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-19",
+    "effective": "1972-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0519-asian-cup-1972-final-iran-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Final: Iran 2-1 South Korea at National Stadium, Bangkok. Goals: Jabbari 48', Kalani 107' (Iran); Park Lee-chun 68' (South Korea); after extra time. Attendance 15,000. Referee Sivapalan Kathiravale (Malaysia)."
+  },
+  {
+    "id": "press-1972-0513-asian-cup-1972-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-13",
+    "effective": "1972-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "thailand",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0513-asian-cup-1972-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group A table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Iran 2 2 0 0 6-2 4; 2 Thailand 2 0 1 1 3-4 1; 3 Iraq 2 0 1 1 1-4 1."
+  },
+  {
+    "id": "press-1972-0514-asian-cup-1972-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-14",
+    "effective": "1972-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "cambodia",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0514-asian-cup-1972-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup (Thailand, 7-19 May 1972), Group B table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 South Korea 2 1 0 1 5-3 2; 2 Khmer Republic 2 1 0 1 5-4 2; 3 Kuwait 2 1 0 1 2-5 2."
+  },
+  {
+    "id": "press-1972-0519-asian-cup-1972-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-05-19",
+    "effective": "1972-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "south-korea",
+        "thailand",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0519-asian-cup-1972-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_AFC_Asian_Cup"
+    ],
+    "notes": "R-196: 1972 AFC Asian Cup final ranking as printed: 1 Iran (second title; host Thailand, National Stadium, Bangkok); 2 South Korea; 3 Thailand; 4 Khmer Republic. 13 matches, 38 goals, total attendance 155,000. Top scorer Hossein Kalani (Iran) 5 goals; best player Ebrahim Ashtiani (Iran). The page prints no line-ups. Note: the page's Group A/B tables list two games per team because the three preliminary matches fell outside the groups; my group tables are recomputed from the matches under each group heading."
+  },
+  {
+    "id": "press-1972-0223-afcon-1972-group-a-cameroon-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-23",
+    "effective": "1972-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0223-afcon-1972-group-a-cameroon-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Cameroon 2-1 Kenya at Stade Omnisports, Yaounde. Goals: N'Doga 7', N'Dongo 20' (Cameroon); Niva 44' (Kenya). Attendance 40,000. Referee Abdelkader Ben Jelloun (Morocco)."
+  },
+  {
+    "id": "press-1972-0224-afcon-1972-group-a-mali-togo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-24",
+    "effective": "1972-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "togo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0224-afcon-1972-group-a-mali-togo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Mali 3-3 Togo at Stade Omnisports, Yaounde. Goals: B. Traore 10', F. Keita 46', B. Toure 49' (Mali); Kaolo 45' (pen.), 60', Ade 81' (Togo). Attendance 45,000. Referee Andre Bernard Ickias (Congo)."
+  },
+  {
+    "id": "press-1972-0226-afcon-1972-group-a-mali-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-26",
+    "effective": "1972-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mali",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0226-afcon-1972-group-a-mali-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Mali 1-1 Kenya at Stade Omnisports, Yaounde. Goals: F. Keita 45' (Mali); Nicodemus 60' (Kenya). Attendance 45,000. Referee Pierre Mutombo (Zaire)."
+  },
+  {
+    "id": "press-1972-0226-afcon-1972-group-a-cameroon-togo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-26",
+    "effective": "1972-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "togo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0226-afcon-1972-group-a-cameroon-togo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Cameroon 2-0 Togo at Stade Omnisports, Yaounde. Goals: Maya 64', Mve 79' (Cameroon). Attendance 45,000. Referee Babikr Eissa (Sudan)."
+  },
+  {
+    "id": "press-1972-0228-afcon-1972-group-a-togo-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-28",
+    "effective": "1972-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "togo",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0228-afcon-1972-group-a-togo-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Togo 1-1 Kenya at Stade Omnisports, Yaounde. Goals: Kaolo 60' (Togo); Pele Ouma 30' (Kenya). Attendance 45,000. Referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1972-0228-afcon-1972-group-a-cameroon-mali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-28",
+    "effective": "1972-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0228-afcon-1972-group-a-cameroon-mali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A: Cameroon 1-1 Mali at Stade Omnisports, Yaounde. Goals: N'Doumbe 67' (Cameroon); F. Keita 43' (Mali). Attendance 45,000. Referee Mostafa Kamel (Egypt)."
+  },
+  {
+    "id": "press-1972-0225-afcon-1972-group-b-congo-morocco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-25",
+    "effective": "1972-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0225-afcon-1972-group-b-congo-morocco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Congo 1-1 Morocco at Stade de la Reunification, Douala. Goals: Moukila 45' (Congo); Faras 34' (Morocco). Attendance 15,000. Referee Alfred Olimba (Kenya)."
+  },
+  {
+    "id": "press-1972-0225-afcon-1972-group-b-zaire-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-25",
+    "effective": "1972-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0225-afcon-1972-group-b-zaire-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Zaire 1-1 Sudan at Stade de la Reunification, Douala. Goals: Mayanga 53' (Zaire); Hasabu El-Sagheer 55' (Sudan). Attendance 5,000. Referee Sane Mady Diallo (Mali)."
+  },
+  {
+    "id": "press-1972-0227-afcon-1972-group-b-morocco-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-27",
+    "effective": "1972-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0227-afcon-1972-group-b-morocco-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Morocco 1-1 Sudan at Stade de la Reunification, Douala. Goals: Faras 32' (Morocco); Abdel-Nadief 49' (Sudan). Attendance 7,000. Referee Michael Wacka (Cameroon)."
+  },
+  {
+    "id": "press-1972-0227-afcon-1972-group-b-zaire-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-27",
+    "effective": "1972-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0227-afcon-1972-group-b-zaire-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Zaire 2-0 Congo at Stade de la Reunification, Douala. Goals: N'Tumba 16', 59' (Zaire). Attendance 7,000. Referee Theodore Lacle (Togo)."
+  },
+  {
+    "id": "press-1972-0229-afcon-1972-group-b-morocco-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-29",
+    "effective": "1972-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0229-afcon-1972-group-b-morocco-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Morocco 1-1 Zaire at Stade de la Reunification, Douala. Goals: Faras 36' (Morocco); Mayanga 3' (Zaire). Attendance 20,000. Referee Robert Foiret (Mauritius)."
+  },
+  {
+    "id": "press-1972-0229-afcon-1972-group-b-congo-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-29",
+    "effective": "1972-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0229-afcon-1972-group-b-congo-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B: Congo 4-2 Sudan at Stade de la Reunification, Douala. Goals: M'Bono 8', 55', M'Pele 32', Bahamboula 46' (Congo); Kamal 37', Wahba 44' (Sudan). Attendance 20,000. Referee George Lamptey (Ghana)."
+  },
+  {
+    "id": "press-1972-0302-afcon-1972-semi-final-cameroon-congo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-02",
+    "effective": "1972-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0302-afcon-1972-semi-final-cameroon-congo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Semi-final: Cameroon 0-1 Congo at Stade Omnisports, Yaounde. Goals: Minga 31' (Congo). Attendance 40,000. Referee Mostafa Kamel (Egypt)."
+  },
+  {
+    "id": "press-1972-0302-afcon-1972-semi-final-zaire-mali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-02",
+    "effective": "1972-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0302-afcon-1972-semi-final-zaire-mali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Semi-final: Zaire 3-4 Mali at Stade de la Reunification, Douala. Goals: N'Tumba 6', Etepe 61', Ngassebe 78' (Zaire); A. Traore 17', F. Keita 48', 92', B. Toure 68' (Mali); after extra time. Attendance 2,000. Referee George Lamptey (Ghana)."
+  },
+  {
+    "id": "press-1972-0304-afcon-1972-third-place-play-off-cameroon-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-04",
+    "effective": "1972-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0304-afcon-1972-third-place-play-off-cameroon-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Third-place play-off: Cameroon 5-2 Zaire at Stade Omnisports, Yaounde. Goals: Akono 4' (pen.), N'Dongo 31', Owona 32', Mouthe 34', N'Doga 42' (Cameroon); Etepe 13', Mayanga 17' (Zaire). Attendance 4,000. Referee George Lamptey (Ghana)."
+  },
+  {
+    "id": "press-1972-0305-afcon-1972-final-congo-mali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-05",
+    "effective": "1972-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0305-afcon-1972-final-congo-mali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Final: Congo 3-2 Mali at Stade Omnisports, Yaounde. Goals: M'Bono 57', 59', M'Pele 63' (Congo); Diakhite 42', M. Traore 75' (Mali). Attendance 40,000. Referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1972-0228-afcon-1972-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-28",
+    "effective": "1972-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "mali",
+        "kenya",
+        "togo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0228-afcon-1972-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group A table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Cameroon 3 2 1 0 5-2 5; 2 Mali 3 0 3 0 5-5 3; 3 Kenya 3 0 2 1 3-4 2; 4 Togo 3 0 2 1 4-6 2."
+  },
+  {
+    "id": "press-1972-0229-afcon-1972-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-02-29",
+    "effective": "1972-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "republic-of-the-congo",
+        "morocco",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0229-afcon-1972-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations (Cameroon, 23 February to 5 March 1972), Group B table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Zaire 3 1 2 0 4-2 4; 2 Congo 3 1 1 1 5-5 3; 3 Morocco 3 0 3 0 3-3 3; 4 Sudan 3 0 2 1 4-6 2."
+  },
+  {
+    "id": "press-1972-0305-afcon-1972-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-03-05",
+    "effective": "1972-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "mali",
+        "cameroon",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0305-afcon-1972-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1972 African Cup of Nations final ranking: 1 Congo (first title, 3-2 over Mali in Yaounde); 2 Mali; 3 Cameroon; 4 Zaire. 16 matches, 53 goals, total attendance 425,000. Top scorer Fantamady Keita (Mali) 5; Jean-Michel M'Bono (Congo) 4; best player Francois M'Pele (Congo). The page prints no starting XIs, so none are staged. Page tables as printed: Group A Cameroon 5, Mali 3, Kenya 2, Togo 2; Group B Zaire 4, Congo 3, Morocco 3, Sudan 2."
+  },
+  {
+    "id": "press-1974-0301-afcon-1974-group-a-egypt-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-01",
+    "effective": "1974-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0301-afcon-1974-group-a-egypt-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Egypt 2-1 Uganda at Cairo International Stadium, Cairo. Goals: Abo Greisha 6', Khalil 52' (Egypt); Mubiru 28' (Uganda). Referee Youssouf Ndiaye (Senegal)."
+  },
+  {
+    "id": "press-1974-0302-afcon-1974-group-a-zambia-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-02",
+    "effective": "1974-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0302-afcon-1974-group-a-zambia-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Zambia 1-0 Ivory Coast at El Mahalla Stadium, El-Mahalla El-Kubra. Goals: Kaushi 2' (Zambia). Referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1974-0304-afcon-1974-group-a-egypt-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-04",
+    "effective": "1974-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0304-afcon-1974-group-a-egypt-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Egypt 3-1 Zambia at Cairo International Stadium, Cairo. Goals: Abdel Azim 4', Basri 18', Abo Greisha 52' (Egypt); Chitalu 10' (Zambia). Referee Sunny Olufemi Woghiren (Nigeria)."
+  },
+  {
+    "id": "press-1974-0304-afcon-1974-group-a-ivory-coast-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-04",
+    "effective": "1974-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0304-afcon-1974-group-a-ivory-coast-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Ivory Coast 2-2 Uganda at El Mahalla Stadium, El-Mahalla El-Kubra. Goals: Kouman 37', 78' (Ivory Coast); Mubiru 53', 60' (Uganda). Referee Gebreysus Tesfaye (Ethiopia)."
+  },
+  {
+    "id": "press-1974-0306-afcon-1974-group-a-egypt-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-06",
+    "effective": "1974-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0306-afcon-1974-group-a-egypt-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Egypt 2-0 Ivory Coast at Cairo International Stadium, Cairo. Goals: El-Shazly 1', Khalil 44' (Egypt)."
+  },
+  {
+    "id": "press-1974-0306-afcon-1974-group-a-zambia-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-06",
+    "effective": "1974-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0306-afcon-1974-group-a-zambia-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A: Zambia 1-0 Uganda at El Mahalla Stadium, El-Mahalla El-Kubra. Goals: Kapita 60' (Zambia)."
+  },
+  {
+    "id": "press-1974-0303-afcon-1974-group-b-zaire-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-03",
+    "effective": "1974-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0303-afcon-1974-group-b-zaire-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Zaire 2-1 Guinea at Ala'ab Damanhour Stadium, Damanhour. Goals: Mulamba 18', 65' (Zaire); B. Sylla 25' (Guinea). Referee Saad Gamar (Libya)."
+  },
+  {
+    "id": "press-1974-0303-afcon-1974-group-b-congo-mauritius",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-03",
+    "effective": "1974-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "mauritius"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0303-afcon-1974-group-b-congo-mauritius",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Congo 2-0 Mauritius at Alexandria Stadium, Alexandria. Goals: Moukila 46', Lakou 47' (Congo)."
+  },
+  {
+    "id": "press-1974-0305-afcon-1974-group-b-guinea-mauritius",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-05",
+    "effective": "1974-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "mauritius"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0305-afcon-1974-group-b-guinea-mauritius",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Guinea 2-1 Mauritius at Ala'ab Damanhour Stadium, Damanhour. Goals: M. Sylla 52', 64' (Guinea); Imbert 88' (Mauritius). Referee Ahmed Gindil (Sudan)."
+  },
+  {
+    "id": "press-1974-0305-afcon-1974-group-b-congo-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-05",
+    "effective": "1974-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0305-afcon-1974-group-b-congo-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Congo 2-1 Zaire at Alexandria Stadium, Alexandria. Goals: M'Bono 70', Minga 81' (Congo); Mayanga 25' (Zaire). Referee Abdelkrim Benghezal (Algeria)."
+  },
+  {
+    "id": "press-1974-0307-afcon-1974-group-b-congo-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-07",
+    "effective": "1974-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0307-afcon-1974-group-b-congo-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Congo 1-1 Guinea at Alexandria Stadium, Alexandria. Goals: Ndomba 65' (Congo); Edente 60' (pen.) (Guinea)."
+  },
+  {
+    "id": "press-1974-0307-afcon-1974-group-b-zaire-mauritius",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-07",
+    "effective": "1974-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "mauritius"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0307-afcon-1974-group-b-zaire-mauritius",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B: Zaire 4-1 Mauritius at Ala'ab Damanhour Stadium, Damanhour. Goals: Mulamba 15', Mayanga 19', 76', Etepe 38' (Zaire); Imbert 61' (Mauritius). Referee Wallace Johnson (Sierra Leone)."
+  },
+  {
+    "id": "press-1974-0309-afcon-1974-semi-final-egypt-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-09",
+    "effective": "1974-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0309-afcon-1974-semi-final-egypt-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Semi-final: Egypt 2-3 Zaire at Cairo International Stadium, Cairo. Goals: Mwepu 41' (own goal), Abo Greisha 54' (Egypt); Mulamba 55', 72', Mantantu 61' (Zaire). Referee Abdelkader Aouissi (Algeria)."
+  },
+  {
+    "id": "press-1974-0309-afcon-1974-semi-final-congo-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-09",
+    "effective": "1974-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0309-afcon-1974-semi-final-congo-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Semi-final: Congo 2-4 Zambia at Alexandria Stadium, Alexandria. Goals: M'Pele 76', Mbouta 81' (Congo); Mapulanga 49', Chanda 70', 97', 111' (Zambia); after extra time. Referee Gratian Matovu (Tanzania)."
+  },
+  {
+    "id": "press-1974-0311-afcon-1974-third-place-play-off-congo-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-11",
+    "effective": "1974-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0311-afcon-1974-third-place-play-off-congo-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Third-place play-off: Congo 0-4 Egypt at Cairo International Stadium, Cairo. Goals: Abdou 5', Shehata 18', 80', Abo Greisha 62' (Egypt). Referee Gebreysus Tesfaye (Ethiopia)."
+  },
+  {
+    "id": "press-1974-0312-afcon-1974-final-zaire-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-12",
+    "effective": "1974-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0312-afcon-1974-final-zaire-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Final: Zaire 2-2 Zambia at Cairo International Stadium, Cairo. Goals: Mulamba 65', 117' (Zaire); Kaushi 40', Sinyangwe 120' (Zambia); after extra time, drawn, replay ordered. Attendance 55,000. Referee Saad Gamar (Libya)."
+  },
+  {
+    "id": "press-1974-0314-afcon-1974-final-replay-zaire-zambia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-14",
+    "effective": "1974-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0314-afcon-1974-final-replay-zaire-zambia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Final replay: Zaire 2-0 Zambia at Cairo International Stadium, Cairo. Goals: Mulamba 30', 76' (Zaire). Attendance 1,000. Referee Saad Gamar (Libya)."
+  },
+  {
+    "id": "press-1974-0306-afcon-1974-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-06",
+    "effective": "1974-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "zambia",
+        "uganda",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0306-afcon-1974-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group A table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Egypt 3 3 0 0 7-2 6; 2 Zambia 3 2 0 1 3-3 4; 3 Uganda 3 0 1 2 3-5 1; 4 Ivory Coast 3 0 1 2 2-5 1."
+  },
+  {
+    "id": "press-1974-0307-afcon-1974-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-07",
+    "effective": "1974-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "democratic-republic-of-the-congo",
+        "guinea",
+        "mauritius"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0307-afcon-1974-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations (Egypt, 1-14 March 1974), Group B table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Congo 3 2 1 0 5-2 5; 2 Zaire 3 2 0 1 7-4 4; 3 Guinea 3 1 1 1 4-4 3; 4 Mauritius 3 0 0 3 2-8 0."
+  },
+  {
+    "id": "press-1974-0314-afcon-1974-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-03-14",
+    "effective": "1974-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "zambia",
+        "egypt",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0314-afcon-1974-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Nations"
+    ],
+    "notes": "R-196: 1974 African Cup of Nations final ranking: 1 Zaire (second title: 2-2 after extra time on 12 March, then 2-0 in the replay on 14 March, both against Zambia in Cairo); 2 Zambia; 3 Egypt (host); 4 Congo. 17 matches, 54 goals. Top scorer Ndaye Mulamba (Zaire) 9 goals; best player Hassan Shehata (Egypt). The page prints no starting XIs, so none are staged (squads are on a separate page that was not read)."
+  },
+  {
+    "id": "press-1971-1120-concacaf-1971-final-round-costa-rica-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-20",
+    "effective": "1971-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1120-concacaf-1971-final-round-costa-rica-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Costa Rica 3-0 Cuba at Trinidad and Tobago (venue not given per match). Goals: Roy Saenz 42', 44', Alfonso Estupinan 55' (Costa Rica)."
+  },
+  {
+    "id": "press-1971-1121-concacaf-1971-final-round-mexico-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-21",
+    "effective": "1971-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1121-concacaf-1971-final-round-mexico-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Mexico 0-0 Haiti. Goals: none."
+  },
+  {
+    "id": "press-1971-1121-concacaf-1971-final-round-trinidad-and-tobago-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-21",
+    "effective": "1971-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1121-concacaf-1971-final-round-trinidad-and-tobago-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Trinidad and Tobago 1-1 Honduras. Goals: Douglas 25' (Trinidad and Tobago); Matamoros 36' (pen.) (Honduras)."
+  },
+  {
+    "id": "press-1971-1123-concacaf-1971-final-round-cuba-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-23",
+    "effective": "1971-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cuba",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1123-concacaf-1971-final-round-cuba-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Cuba 3-1 Honduras. Goals: Francisco Piedra 10', Andres Roldan 26', Jose Verdecia 49' (Cuba); Jorge Brand 59' (Honduras)."
+  },
+  {
+    "id": "press-1971-1124-concacaf-1971-final-round-haiti-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-24",
+    "effective": "1971-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1124-concacaf-1971-final-round-haiti-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Haiti 0-0 Costa Rica. Goals: none."
+  },
+  {
+    "id": "press-1971-1126-concacaf-1971-final-round-trinidad-and-tobago-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-26",
+    "effective": "1971-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1126-concacaf-1971-final-round-trinidad-and-tobago-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Trinidad and Tobago 0-2 Mexico. Goals: Jimenez 46', Roberto Rodriguez 85' (pen.) (Mexico)."
+  },
+  {
+    "id": "press-1971-1127-concacaf-1971-final-round-costa-rica-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-27",
+    "effective": "1971-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1127-concacaf-1971-final-round-costa-rica-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Costa Rica 2-1 Honduras. Goals: Hernan Morales 10', Roy Saenz 38' (Costa Rica); Oscar Hernandez 45' (Honduras)."
+  },
+  {
+    "id": "press-1971-1128-concacaf-1971-final-round-mexico-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-28",
+    "effective": "1971-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1128-concacaf-1971-final-round-mexico-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Mexico 1-0 Cuba. Goals: Roberto Rodriguez 15' (pen.) (Mexico)."
+  },
+  {
+    "id": "press-1971-1128-concacaf-1971-final-round-trinidad-and-tobago-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-28",
+    "effective": "1971-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1128-concacaf-1971-final-round-trinidad-and-tobago-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Trinidad and Tobago 1-6 Haiti. Goals: Wilfred Cave 7' (Trinidad and Tobago); Pierre Bayonne 40', 81', Sanon 43', Leintz Domingue 44', Ramon Moraldo 51' (own goal, counted in Haiti's six), Claude Barthelemy 75' (Haiti). Attendance 10,000."
+  },
+  {
+    "id": "press-1971-1130-concacaf-1971-final-round-trinidad-and-tobago-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-11-30",
+    "effective": "1971-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1130-concacaf-1971-final-round-trinidad-and-tobago-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Trinidad and Tobago 2-2 Cuba. Goals: Cave 15', Clibert Lennard 70' (Trinidad and Tobago); Jose Luis Elejalde 77', Dagoberto Lara 89' (Cuba)."
+  },
+  {
+    "id": "press-1971-1201-concacaf-1971-final-round-haiti-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-01",
+    "effective": "1971-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1201-concacaf-1971-final-round-haiti-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Haiti 3-1 Honduras. Goals: Pierre Bayonne 28', Sanon 41', Jean-Claude Desir 44' (Haiti); Arnulfo Echeverria 1' (Honduras)."
+  },
+  {
+    "id": "press-1971-1202-concacaf-1971-final-round-mexico-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-02",
+    "effective": "1971-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1202-concacaf-1971-final-round-mexico-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Mexico 1-0 Costa Rica. Goals: Roberto Rodriguez 73' (Mexico)."
+  },
+  {
+    "id": "press-1971-1204-concacaf-1971-final-round-mexico-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-04",
+    "effective": "1971-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1204-concacaf-1971-final-round-mexico-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Mexico 2-1 Honduras. Goals: Octavio Mucino 42', 83' (Mexico); Rigoberto Gomez 69' (Honduras)."
+  },
+  {
+    "id": "press-1971-1204-concacaf-1971-final-round-haiti-cuba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-04",
+    "effective": "1971-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1204-concacaf-1971-final-round-haiti-cuba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Haiti 0-0 Cuba. Goals: none."
+  },
+  {
+    "id": "press-1971-1205-concacaf-1971-final-round-trinidad-and-tobago-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-05",
+    "effective": "1971-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1205-concacaf-1971-final-round-trinidad-and-tobago-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round: Trinidad and Tobago 3-1 Costa Rica. Goals: Aubert Philips 30', Steve David 58', Anthony Douglas 69' (Trinidad and Tobago); Emilio Valle 24' (Costa Rica)."
+  },
+  {
+    "id": "press-1971-1205-concacaf-1971-final-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-05",
+    "effective": "1971-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti",
+        "costa-rica",
+        "cuba",
+        "trinidad-and-tobago",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1205-concacaf-1971-final-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship (Trinidad and Tobago, 20 November to 5 December 1971), Final round table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Mexico 5 4 1 0 6-1 9; 2 Haiti 5 2 3 0 9-2 7; 3 Costa Rica 5 2 1 2 6-5 5; 4 Cuba 5 1 2 2 5-7 4; 5 Trinidad and Tobago 5 1 2 2 7-12 4; 6 Honduras 5 0 1 4 5-11 1. Page's printed table: 1 Mexico 5 4 1 0 6-1 9 (champions, second title); 2 Haiti 5 2 3 0 9-1 7; 3 Costa Rica 5 2 1 2 6-5 5; 4 Cuba 5 1 2 2 5-7 4; 5 Trinidad and Tobago 5 1 2 2 6-12 4; 6 Honduras 5 0 1 4 5-11 1. Conflicts: the match lines give Trinidad and Tobago 7 goals for (the printed table says 6) and Haiti 2 against (the table says 1); the recomputed table above follows the match lines. Venues: Queen's Park Oval, King George V Park, Skinner Park and Arima Velodrome (Port of Spain, San Fernando, Arima), no venue given per match."
+  },
+  {
+    "id": "press-1971-1205-concacaf-1971-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-05",
+    "effective": "1971-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti",
+        "costa-rica",
+        "cuba",
+        "trinidad-and-tobago",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1205-concacaf-1971-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1971 CONCACAF Championship final ranking: 1 Mexico (second title); 2 Haiti; 3 Costa Rica; 4 Cuba; 5 Trinidad and Tobago (host); 6 Honduras. Top scorers (tallied from the listed goals): Pierre Bayonne (Haiti), Roy Saenz (Costa Rica), Roberto Rodriguez (Mexico) 3 each. The page prints no per-match venues, referees or line-ups."
+  },
+  {
+    "id": "press-1973-1218-concacaf-1973-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-12-18",
+    "effective": "1973-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "trinidad-and-tobago",
+        "mexico",
+        "honduras",
+        "guatemala",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1218-concacaf-1973-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_CONCACAF_Championship"
+    ],
+    "notes": "R-196: 1973 CONCACAF Championship (Haiti, Stade Sylvio Cator, Port-au-Prince, 29 November to 18 December 1973), the first edition to double as qualifying for the 1974 World Cup (one place for the zone): champions Haiti (first title), runners-up Trinidad and Tobago, third Mexico, fourth Honduras. Final table as printed (pos team W D L GF-GA Pts): 1 Haiti 4 0 1 8-3 8; 2 Trinidad and Tobago 3 0 2 11-4 6; 3 Mexico 2 2 1 10-5 6; 4 Honduras 1 3 1 6-6 5; 5 Guatemala 0 3 2 4-6 3; 6 Netherlands Antilles 0 2 3 4-19 2. Top scorer Steve David (Trinidad and Tobago) 7 goals. The matches were the qualifying round of the 1974 World Cup and are staged by another lane; this is the tournament's one summary event."
+  },
+  {
+    "id": "press-1974-0902-asian-games-1974-first-group-stage-group-a-kuwait-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-02",
+    "effective": "1974-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0902-asian-games-1974-first-group-stage-group-a-kuwait-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group A: Kuwait 3-2 Thailand at Persepolis Stadium, Tehran. Goals: Kamel 2, Al-Dakhil 1 (Kuwait); 2 unnamed goals (Thailand) (minutes not printed)."
+  },
+  {
+    "id": "press-1974-0904-asian-games-1974-first-group-stage-group-a-south-korea-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-04",
+    "effective": "1974-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0904-asian-games-1974-first-group-stage-group-a-south-korea-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group A: South Korea 1-0 Thailand at Amjadieh Stadium, Tehran. Goals: Ko Jae-wook 41' (South Korea). Referee Eitan (Israel)."
+  },
+  {
+    "id": "press-1974-0906-asian-games-1974-first-group-stage-group-a-south-korea-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-06",
+    "effective": "1974-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0906-asian-games-1974-first-group-stage-group-a-south-korea-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group A: South Korea 0-4 Kuwait at Aryamehr Stadium, Tehran. Goals: Kamel 6', 25', Yaqoub 40', 90' (Kuwait)."
+  },
+  {
+    "id": "press-1974-0902-asian-games-1974-first-group-stage-group-b-india-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-02",
+    "effective": "1974-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0902-asian-games-1974-first-group-stage-group-b-india-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: India 0-3 Iraq at Amjadieh Stadium, Tehran. Goals: Jassam 19', Hassan 27', Kadhim 58' (Iraq)."
+  },
+  {
+    "id": "press-1974-0902-asian-games-1974-first-group-stage-group-b-north-korea-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-02",
+    "effective": "1974-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0902-asian-games-1974-first-group-stage-group-b-north-korea-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: North Korea 2-0 China at Aryamehr Stadium, Tehran. Goals: An Se-uk 34', An Gil-wan 61' (North Korea)."
+  },
+  {
+    "id": "press-1974-0904-asian-games-1974-first-group-stage-group-b-china-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-04",
+    "effective": "1974-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0904-asian-games-1974-first-group-stage-group-b-china-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: China 7-1 India at Aryamehr Stadium, Tehran. Goals: Wang Jilian 4', 25', Li Guoning 10' (pen.), 58', Liu Qingquan 50', Rong Zhixing 76', Chi Shangbin 82' (China); Rajvi 74' (India)."
+  },
+  {
+    "id": "press-1974-0904-asian-games-1974-first-group-stage-group-b-north-korea-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-04",
+    "effective": "1974-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0904-asian-games-1974-first-group-stage-group-b-north-korea-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: North Korea 0-1 Iraq at Amjadieh Stadium, Tehran. Goals: Jassam 73' (Iraq)."
+  },
+  {
+    "id": "press-1974-0906-asian-games-1974-first-group-stage-group-b-china-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-06",
+    "effective": "1974-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0906-asian-games-1974-first-group-stage-group-b-china-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: China 0-1 Iraq at Aryamehr Stadium, Tehran. Goals: Hatim 24' (Iraq)."
+  },
+  {
+    "id": "press-1974-0906-asian-games-1974-first-group-stage-group-b-india-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-06",
+    "effective": "1974-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0906-asian-games-1974-first-group-stage-group-b-india-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B: India 1-4 North Korea at Amjadieh Stadium, Tehran. Goals: Rajvi (India); Hong Song-nam 2, Yang Song-guk, Myong Dong-chan (North Korea) (minutes not printed)."
+  },
+  {
+    "id": "press-1974-0903-asian-games-1974-first-group-stage-group-c-japan-philippines",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-03",
+    "effective": "1974-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0903-asian-games-1974-first-group-stage-group-c-japan-philippines",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Japan 4-0 Philippines at Amjadieh Stadium, Tehran. Goals: Kamamoto 1', 15', 44', Watanabe 76' (Japan)."
+  },
+  {
+    "id": "press-1974-0903-asian-games-1974-first-group-stage-group-c-israel-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-03",
+    "effective": "1974-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0903-asian-games-1974-first-group-stage-group-c-israel-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Israel 8-3 Malaysia at Aryamehr Stadium, Tehran. Goals: Onana 4', 17', Schwarz 10', Feigenbaum 39', Damti 47', 68', 90', Massuari 76' (Israel); Zawawi 59' (pen.), Syed Ahmad 74', 82' (Malaysia)."
+  },
+  {
+    "id": "press-1974-0905-asian-games-1974-first-group-stage-group-c-israel-philippines",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-05",
+    "effective": "1974-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0905-asian-games-1974-first-group-stage-group-c-israel-philippines",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Israel 6-0 Philippines at Aryamehr Stadium, Tehran. Goals: Schweitzer 16', 42', Damti 24', Shum 31', Onana 41', Feigenbaum 90' (Israel)."
+  },
+  {
+    "id": "press-1974-0905-asian-games-1974-first-group-stage-group-c-japan-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-05",
+    "effective": "1974-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0905-asian-games-1974-first-group-stage-group-c-japan-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Japan 1-1 Malaysia at Persepolis Stadium, Tehran. Goals: Yoshimura 67' (Japan); Mohammed Bakar 66' (Malaysia)."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-c-malaysia-philippines",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-c-malaysia-philippines",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Malaysia 11-0 Philippines at Persepolis Stadium, Tehran. Goals: Mokhtar Dahari 5, Syed Ahmad 2, Isa Bakar 2, Harun 2 (Malaysia) (minutes not printed; the page's names account for 11 goals only as printed)."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-c-japan-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-c-japan-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C: Japan 0-3 Israel at Aryamehr Stadium, Tehran. Goals: Feigenbaum 55', 63', Damti 86' (Israel)."
+  },
+  {
+    "id": "press-1974-0903-asian-games-1974-first-group-stage-group-d-iran-pakistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-03",
+    "effective": "1974-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "pakistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0903-asian-games-1974-first-group-stage-group-d-iran-pakistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Iran 7-0 Pakistan at Amjadieh Stadium, Tehran. Goals: Mazloumi 4', 44', 68', Jabbari 11', Parvin 28', 55', Ghelichkhani 80' (Iran)."
+  },
+  {
+    "id": "press-1974-0903-asian-games-1974-first-group-stage-group-d-burma-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-03",
+    "effective": "1974-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0903-asian-games-1974-first-group-stage-group-d-burma-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Burma 4-0 Bahrain at Persepolis Stadium, Tehran. Goals: Yousif (own goal) 20', Ye Nyunt 54', 62', Tin Wein 75' (Burma)."
+  },
+  {
+    "id": "press-1974-0905-asian-games-1974-first-group-stage-group-d-pakistan-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-05",
+    "effective": "1974-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "pakistan",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0905-asian-games-1974-first-group-stage-group-d-pakistan-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Pakistan 5-1 Bahrain at Amjadieh Stadium, Tehran. Goals: Nawaz 11', 44', Sarwar 17', 83', Idrees 20' (Pakistan); Bushager 80' (Bahrain)."
+  },
+  {
+    "id": "press-1974-0905-asian-games-1974-first-group-stage-group-d-iran-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-05",
+    "effective": "1974-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0905-asian-games-1974-first-group-stage-group-d-iran-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Iran 2-1 Burma at Aryamehr Stadium, Tehran. Goals: Sadeghi 7', Janmaleki 57' (Iran); Mya Kyaing 37' (Burma)."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-d-burma-pakistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "pakistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-d-burma-pakistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Burma 5-1 Pakistan at Aryamehr Stadium, Tehran. Goals: Than Soe 2, Mya Kyaing 2, Ye Nyunt 1 (Burma); Idrees 1 (Pakistan) (minutes not printed)."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-d-iran-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-d-iran-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D: Iran 6-0 Bahrain at Amjadieh Stadium, Tehran. Goals: Jahani 25', Al-Durazi (own goal) 28', Ghelichkhani 32', Etemadi 41', Dastjerdi 46', Haghverdian 73' (Iran)."
+  },
+  {
+    "id": "press-1974-0909-asian-games-1974-second-group-stage-group-a-iran-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-09",
+    "effective": "1974-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0909-asian-games-1974-second-group-stage-group-a-iran-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: Iran 1-0 Malaysia at Aryamehr Stadium, Tehran. Goals: Parvin 17' (Iran)."
+  },
+  {
+    "id": "press-1974-0909-asian-games-1974-second-group-stage-group-a-iraq-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-09",
+    "effective": "1974-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0909-asian-games-1974-second-group-stage-group-a-iraq-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: Iraq 1-1 South Korea at Aryamehr Stadium, Tehran. Goals: Jassam 74' (Iraq); Park Byung-chul 48' (South Korea)."
+  },
+  {
+    "id": "press-1974-0911-asian-games-1974-second-group-stage-group-a-iran-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-11",
+    "effective": "1974-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0911-asian-games-1974-second-group-stage-group-a-iran-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: Iran 2-0 South Korea at Aryamehr Stadium, Tehran. Goals: Mazloumi 74', 86' (Iran)."
+  },
+  {
+    "id": "press-1974-0911-asian-games-1974-second-group-stage-group-a-malaysia-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-11",
+    "effective": "1974-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0911-asian-games-1974-second-group-stage-group-a-malaysia-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: Malaysia 0-0 Iraq at Aryamehr Stadium, Tehran. Goals: none."
+  },
+  {
+    "id": "press-1974-0913-asian-games-1974-second-group-stage-group-a-iran-iraq",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-13",
+    "effective": "1974-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "iraq"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0913-asian-games-1974-second-group-stage-group-a-iran-iraq",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: Iran 1-0 Iraq at Aryamehr Stadium, Tehran. Goals: Roshan 76' (Iran)."
+  },
+  {
+    "id": "press-1974-0913-asian-games-1974-second-group-stage-group-a-south-korea-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-13",
+    "effective": "1974-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0913-asian-games-1974-second-group-stage-group-a-south-korea-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A: South Korea 2-3 Malaysia at Aryamehr Stadium, Tehran. Goals: Lee Hoi-taek 12', Park Lee-chun 81' (South Korea); Harun 10', 22', Ali Bakar 78' (Malaysia)."
+  },
+  {
+    "id": "press-1974-0910-asian-games-1974-second-group-stage-group-b-kuwait-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-10",
+    "effective": "1974-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0910-asian-games-1974-second-group-stage-group-b-kuwait-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: Kuwait 0-2 North Korea at Aryamehr Stadium, Tehran. Goals: Cha Jung-sok 11', Pak Jong-hun 46' (North Korea)."
+  },
+  {
+    "id": "press-1974-0910-asian-games-1974-second-group-stage-group-b-israel-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-10",
+    "effective": "1974-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0910-asian-games-1974-second-group-stage-group-b-israel-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: Israel 3-0 Burma at Aryamehr Stadium, Tehran. Goals: Feigenbaum 31', Schweitzer 49', Damti 89' (Israel)."
+  },
+  {
+    "id": "press-1974-0912-asian-games-1974-second-group-stage-group-b-kuwait-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-12",
+    "effective": "1974-09-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0912-asian-games-1974-second-group-stage-group-b-kuwait-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: Kuwait 5-2 Burma at Aryamehr Stadium, Tehran. Goals: Yaqoub 2, Kameel 1, Hussein Mohammed 1, Ali Mullah 1 (Kuwait); Mya Kyaing 1, Tin Sein 1 (Burma) (minutes not printed)."
+  },
+  {
+    "id": "press-1974-0912-asian-games-1974-second-group-stage-group-b-israel-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-12",
+    "effective": "1974-09-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0912-asian-games-1974-second-group-stage-group-b-israel-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: Israel 2-0 North Korea at Aryamehr Stadium, Tehran. Goals: awarded 2-0: North Korea did not play."
+  },
+  {
+    "id": "press-1974-0914-asian-games-1974-second-group-stage-group-b-north-korea-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-14",
+    "effective": "1974-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0914-asian-games-1974-second-group-stage-group-b-north-korea-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: North Korea 2-2 Burma at Aryamehr Stadium, Tehran. Goals: Yang Song-guk 41', Kim Jong-min 42' (North Korea); Maung Maung Tin 20' (pen.), Tin Aung 68' (Burma)."
+  },
+  {
+    "id": "press-1974-0914-asian-games-1974-second-group-stage-group-b-israel-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-14",
+    "effective": "1974-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0914-asian-games-1974-second-group-stage-group-b-israel-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B: Israel 2-0 Kuwait at Aryamehr Stadium, Tehran. Goals: awarded 2-0: Kuwait did not play."
+  },
+  {
+    "id": "press-1974-0915-asian-games-1974-bronze-medal-match-north-korea-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-15",
+    "effective": "1974-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0915-asian-games-1974-bronze-medal-match-north-korea-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Bronze-medal match: North Korea 1-2 Malaysia at Aryamehr Stadium, Tehran. Goals: Kim Jong-min 58' (North Korea); Isa Bakar 48', 81' (Malaysia)."
+  },
+  {
+    "id": "press-1974-0915-asian-games-1974-gold-medal-match-israel-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-15",
+    "effective": "1974-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0915-asian-games-1974-gold-medal-match-israel-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Gold-medal match: Israel 0-1 Iran at Aryamehr Stadium, Tehran. Goals: Shum 29' (own goal, Israel); kick-off 20:00. Attendance 100,000. Referee Mohammed Azam (India)."
+  },
+  {
+    "id": "press-1974-0906-asian-games-1974-first-group-stage-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-06",
+    "effective": "1974-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0906-asian-games-1974-first-group-stage-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group A table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Kuwait 2 2 0 0 7-2 4; 2 South Korea 2 1 0 1 1-4 2; 3 Thailand 2 0 0 2 2-4 0. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0906-asian-games-1974-first-group-stage-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-06",
+    "effective": "1974-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iraq",
+        "north-korea",
+        "china",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0906-asian-games-1974-first-group-stage-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group B table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Iraq 3 3 0 0 5-0 6; 2 North Korea 3 2 0 1 6-2 4; 3 China 3 1 0 2 7-4 2; 4 India 3 0 0 3 2-14 0. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "malaysia",
+        "japan",
+        "philippines"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group C table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Israel 3 3 0 0 17-3 6; 2 Malaysia 3 1 1 1 15-9 3; 3 Japan 3 1 1 1 5-4 3; 4 Philippines 3 0 0 3 0-21 0. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0907-asian-games-1974-first-group-stage-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-07",
+    "effective": "1974-09-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "myanmar",
+        "pakistan",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0907-asian-games-1974-first-group-stage-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), First group stage, Group D table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Iran 3 3 0 0 15-1 6; 2 Burma 3 2 0 1 10-3 4; 3 Pakistan 3 1 0 2 6-13 2; 4 Bahrain 3 0 0 3 1-15 0. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0913-asian-games-1974-second-group-stage-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-13",
+    "effective": "1974-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "malaysia",
+        "iraq",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0913-asian-games-1974-second-group-stage-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group A table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Iran 3 3 0 0 4-0 6; 2 Malaysia 3 1 1 1 3-3 3; 3 Iraq 3 0 2 1 1-2 2; 4 South Korea 3 0 1 2 3-6 1. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0914-asian-games-1974-second-group-stage-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-14",
+    "effective": "1974-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "north-korea",
+        "kuwait",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0914-asian-games-1974-second-group-stage-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran, 1-16 September 1974), Second group stage, Group B table recomputed in code from the staged scores (2 points a win; pos team P W D L GF-GA Pts; total GF = total GA checked): 1 Israel 3 3 0 0 7-0 6; 2 North Korea 3 1 1 1 4-4 3; 3 Kuwait 3 1 0 2 5-6 2; 4 Burma 3 0 1 2 4-10 1. Printed points agree: first stage A Kuwait 4 (two games), South Korea 2, Thailand 0; B Iraq 6, North Korea 4, China 2, India 0; C Israel 6, Malaysia 3, Japan 3, Philippines 0; D Iran 6, Burma 4, Pakistan 2, Bahrain 0; second stage A Iran 6, Malaysia 3, Iraq 2, South Korea 1; B Israel 6, North Korea 3, Kuwait 2, Burma 1."
+  },
+  {
+    "id": "press-1974-0915-asian-games-1974-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-09-15",
+    "effective": "1974-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "israel",
+        "malaysia",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0915-asian-games-1974-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1974_Asian_Games"
+    ],
+    "notes": "R-196: Football at the 1974 Asian Games (Tehran) final standings: gold Iran (1-0 over Israel in the gold-medal match, 100,000 at the Aryamehr Stadium), silver Israel, bronze Malaysia (2-1 over North Korea), 4 North Korea. Top scorer tallied from the listed goals: Gidi Damti (Israel) 6, then Feigenbaum (Israel) and Mazloumi (Iran) 5 each. The page prints no line-ups; attendance only for the final; referees only for two matches."
+  },
+  {
+    "id": "press-1972-mexico-primera-division-1971-72-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-09",
+    "effective": "1972-08-09",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-mexico-primera-division-1971-72-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1971-72, Group 1 table as printed (pos club P W D L GF-GA Pts; checked in code with Group 2 together: W+D+L = P, 2W+D = Pts, total GF = total GA = 797): 1 Cruz Azul 34 22 7 5 65-36 51; 2 América 34 20 8 6 70-35 48; 3 Jalisco 34 15 9 10 57-48 39; 4 León 34 12 11 11 76-58 35; 5 Zacatepec 34 11 12 11 34-36 34; 6 Laguna 34 9 15 10 34-34 33; 7 San Luis 34 11 10 13 37-47 32; 8 Veracruz 34 8 13 13 40-51 29; 9 Atlético Español 34 8 8 18 48-72 24."
+  },
+  {
+    "id": "press-1972-mexico-primera-division-1971-72-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-09",
+    "effective": "1972-08-09",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-mexico-primera-division-1971-72-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1971-72, Group 2 table as printed (pos club P W D L GF-GA Pts): 1 Monterrey 34 14 12 8 41-37 40; 2 Guadalajara 34 14 11 9 37-33 39; 3 Puebla 34 13 9 12 47-42 35; 4 Atlante 34 13 9 12 30-28 35; 5 Pachuca 34 10 13 11 38-46 33; 6 UNAM 34 11 9 14 36-38 31; 7 Toluca 34 11 9 14 46-51 31; 8 Torreón 34 8 11 15 35-55 27; 9 Irapuato 34 2 12 20 26-50 16."
+  },
+  {
+    "id": "press-1972-0809-mexico-primera-division-1971-72-champions-cruz-azul",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-09",
+    "effective": "1972-08-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0809-mexico-primera-division-1971-72-champions-cruz-azul",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1971-72: Champions Cruz Azul (third title; page infobox). Championship playoff (liguilla): semi-finals Cruz Azul 0-1 Guadalajara (24 June 1972, Estadio Azteca) and Guadalajara 0-2 Cruz Azul (Estadio Jalisco, date not printed), Cruz Azul 2-1 on aggregate; America 1-0 Monterrey (25 June 1972, Azteca), Monterrey 2-1 America (Estadio Tecnologico) and a deciding match America 3-1 Monterrey (Estadio Leon; the page says America won 5-4 on aggregate while the listed scores total 5-3). Final, 9 August 1972, Estadio Azteca: Cruz Azul 4-1 America (Pulido 10', Victorino 28', Mucino 35', 46'; Borja 89'), attendance 100,000, referee Arturo Yamasaki. Top scorer Enrique Borja (America) 26. Relegation playoffs: Torreon 1-1 and 2-3 Atletico Espanol (Espanol 4-3 on aggregate), Veracruz 3-1 and 0-0 Irapuato; the final Torreon 1-0 Irapuato (Tarabini 5', Estadio Jalisco) relegated Irapuato (page conflict: its bracket puts Torreon, not Atletico Espanol, in that final). San Luis had been promoted."
+  },
+  {
+    "id": "press-1973-mexico-primera-division-1972-73-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-19",
+    "effective": "1973-06-19",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-mexico-primera-division-1972-73-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1972-73, Group 1 table as printed (pos club P W D L GF-GA Pts; checked in code with Group 2 together: W+D+L = P, 2W+D = Pts, total GF = total GA = 809): 1 Cruz Azul 34 19 8 7 60-37 46; 2 Atlético Español 34 12 12 10 43-43 36; 3 UNAM 34 14 7 13 37-32 35; 4 Puebla 34 12 9 13 46-46 33; 5 Guadalajara 34 10 12 12 38-39 32; 6 Monterrey 34 10 12 12 31-38 32; 7 Veracruz 34 10 12 12 41-51 32; 8 Zacatepec 34 8 12 14 41-50 28; 9 Pachuca 34 9 6 19 40-68 24."
+  },
+  {
+    "id": "press-1973-mexico-primera-division-1972-73-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-19",
+    "effective": "1973-06-19",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-mexico-primera-division-1972-73-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1972-73, Group 2 table as printed (pos club P W D L GF-GA Pts): 1 León 34 18 8 8 59-34 44; 2 Atlas 34 18 8 8 63-38 44; 3 América 34 13 16 5 52-33 42; 4 Toluca 34 13 13 8 51-39 39; 5 Atlante 34 9 14 11 40-47 32; 6 Jalisco 34 12 7 15 45-57 31; 7 San Luis 34 9 11 14 49-57 29; 8 Torreón 34 9 9 16 37-54 27; 9 Laguna 34 8 10 16 36-46 26."
+  },
+  {
+    "id": "press-1973-0619-mexico-primera-division-1972-73-champions-cruz-azul",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-19",
+    "effective": "1973-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0619-mexico-primera-division-1972-73-champions-cruz-azul",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1972-73: Champions Cruz Azul (fourth title). Playoff semi-finals: Atlas 2-3 Cruz Azul (26 May 1973, Guadalajara) and Cruz Azul 1-0 Atlas (3 June, Mexico City), 4-2 aggregate; Atletico Espanol 0-0 Leon (26 May) and Leon 3-3 Atletico Espanol (3 June), then 6 June in Puebla Leon 1-1 Atletico Espanol after extra time, Leon winning 6-5 on penalties. Final: Leon 1-1 Cruz Azul (12 June 1973, Leon), Cruz Azul 0-0 Leon (17 June, Mexico City), and a decider on 19 June in Puebla, Cruz Azul 2-1 Leon after extra time (3-2 on aggregate). Top scorer Enrique Borja (America) 24. Relegation playoff: Laguna beat Zacatepec 4-1 on aggregate (1-0, 0-1, 3-0), Torreon beat Pachuca 3-1 on aggregate (0-0, 3-1), then Zacatepec beat Pachuca 1-0 on aggregate (0-0 on 20 June, 1-0 on 23 June, both in Mexico City) and Pachuca were relegated (page conflict: the bracket text shows Zacatepec in the final while the semi-final text names Laguna). The page's scorer attributions in the Leon-Atletico Espanol playoff are inconsistent and are not staged."
+  },
+  {
+    "id": "press-1974-mexico-primera-division-1973-74-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-19",
+    "effective": "1974-05-19",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-mexico-primera-division-1973-74-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1973-74, Group 1 table as printed (pos club P W D L GF-GA Pts; checked in code with Group 2 together: W+D+L = P, 2W+D = Pts, total GF = total GA = 913): 1 Cruz Azul 34 18 13 3 69-35 49; 2 Monterrey 34 22 4 8 65-36 48; 3 Toluca 34 14 11 9 53-43 39; 4 UNAM 34 12 13 9 55-42 37; 5 Atlas 34 14 8 12 53-52 36; 6 Jalisco 34 13 9 12 51-49 35; 7 Guadalajara 34 11 12 11 43-45 34; 8 Zacatepec 34 12 9 13 48-51 33; 9 Laguna 34 9 10 15 39-54 28."
+  },
+  {
+    "id": "press-1974-mexico-primera-division-1973-74-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-19",
+    "effective": "1974-05-19",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-mexico-primera-division-1973-74-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1973-74, Group 2 table as printed (pos club P W D L GF-GA Pts): 1 Atlético Español 34 15 11 8 66-47 41; 2 Puebla 34 13 14 7 57-40 40; 3 León 34 12 16 6 62-44 40; 4 América 34 14 9 11 55-43 37; 5 Torreón 34 8 9 17 47-72 25; 6 Atlante 34 5 14 15 44-67 24; 7 Ciudad Madero 34 6 11 17 38-75 23; 8 Veracruz 34 7 8 19 33-53 22; 9 San Luis 34 8 5 21 35-65 21."
+  },
+  {
+    "id": "press-1974-0519-mexico-primera-division-1973-74-champions-cruz-azul",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-19",
+    "effective": "1974-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0519-mexico-primera-division-1973-74-champions-cruz-azul",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-196: Mexican Primera Division 1973-74: Champions Cruz Azul (fifth title). Playoff semi-finals: Puebla 1-1 Cruz Azul (28 April 1974) and Cruz Azul 6-1 Puebla (5 May), 7-2 aggregate; Atletico Espanol 3-4 Monterrey (printed as 27 April 1973, evidently 1974) and Monterrey 1-3 Atletico Espanol (4 May), Atletico Espanol 6-5 on aggregate. Final: Atletico Espanol 2-1 Cruz Azul (12 May 1974) and Cruz Azul 3-0 Atletico Espanol (19 May), Cruz Azul 4-2 on aggregate. Relegation playoff: San Luis 0-0 Laguna (28 April) and Laguna 2-0 San Luis (5 May); San Luis were relegated. Top scorer Osvaldo Castro (America), 24 goals in the table (the infobox says 26)."
+  },
+  {
+    "id": "press-1974-mexico-copa-mexico-1970-74",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-05-19",
+    "effective": "1974-05-19",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-mexico-copa-mexico-1970-74",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-196: Copa Mexico as printed on the competition page: 1970-71 Leon beat Zacatepec 0-0 (10-9 on penalties); 1971-72 Leon won (no single final, decided in a final group stage) with Zacatepec runner-up; 1972-73 not held; 1973-74 America beat Cruz Azul (2-1 and 1-1). No venues or dates printed."
+  },
+  {
+    "id": "press-1971-nasl-1971-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-19",
+    "effective": "1971-09-19",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-nasl-1971-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: NASL 1971 regular-season tables as printed (points: 6 a win, 3 a tie (1974: 3 a shootout win), 0 a loss, plus 1 per goal scored up to three a game (not recomputed)). Northern Division (club W L T GF-GA points): 1 Rochester Lancers 13 5 6 48-31 141; 2 New York Cosmos 9 10 5 51-55 117; 3 Toronto Metros 5 10 9 32-47 89; 4 Montreal Olympique 4 15 5 29-59 65 Southern Division (club W L T GF-GA points): 1 Atlanta Chiefs 12 7 5 35-29 120; 2 Dallas Tornado 10 6 8 38-24 119; 3 Washington Darts 8 6 10 36-34 111; 4 St. Louis Stars 6 13 5 37-47 86. Check in code: total GF 306, total GA 326 - they differ, so at least one printed figure is wrong; rows are quoted as printed."
+  },
+  {
+    "id": "press-1971-0919-nasl-1971-playoffs-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-09-19",
+    "effective": "1971-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0919-nasl-1971-playoffs-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: 1971 NASL (Dallas Tornado champions; Rochester Lancers premiers with most points). Playoffs: Northern semi-final (best of three): Rochester 2-1 Dallas after six overtimes (1 September, Aquinas Memorial Stadium, 8,309; winner by Metidieri), Dallas 3-1 Rochester (4 September, Franklin Stadium, 6,131), Dallas 2-1 Rochester after four overtimes (8 September, Aquinas Memorial Stadium, 7,635); Southern semi-final: Atlanta Chiefs 1-0 New York Cosmos after three overtimes (2 September, Atlanta Stadium, 3,160) and Atlanta 2-0 Cosmos (5 September, Hofstra Stadium, 3,800). Final (best of three): Atlanta 2-1 Dallas after extra time (12 September, Atlanta Stadium, 3,218; Uriel da Veiga 71:53 and Kaizer Motaung 123:58 golden goal; Tibor Molnar 40:39), Dallas 4-1 Atlanta (15 September, Franklin Stadium, 6,456; Phil Tinney 45', Luiz Juracy 54' and 76', Tony McLoughlin; Henry Largie 44' for Atlanta), Dallas 2-0 Atlanta (19 September, Atlanta Stadium, 4,687; Mike Renshaw 2:34, Bobby Moffat 44:30). Dallas won the series 2-1. Awards: leading scorer and MVP Carlos Metidieri (Rochester, 19 goals), Coach of the Year Ron Newman (Dallas), Rookie of the Year Randy Horton (New York). No line-ups printed. 112 matches, 306 goals."
+  },
+  {
+    "id": "press-1972-nasl-1972-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-26",
+    "effective": "1972-08-26",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-nasl-1972-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: NASL 1972 regular-season tables as printed (points: 6 a win, 3 a tie (1974: 3 a shootout win), 0 a loss, plus 1 per goal scored up to three a game (not recomputed)). Northern Division (club W L T GF-GA points): 1 New York Cosmos 7 3 4 28-16 77; 2 Rochester Lancers 6 5 3 20-22 64; 3 Montreal Olympique 4 5 5 19-20 57; 4 Toronto Metros 4 6 4 18-22 53 Southern Division (club W L T GF-GA points): 1 St. Louis Stars 7 4 3 20-14 69; 2 Dallas Tornado 6 5 3 15-12 60; 3 Atlanta Chiefs 5 6 3 19-18 56; 4 Miami Gatos 3 8 3 17-32 44. Check in code: total GF = total GA = 156."
+  },
+  {
+    "id": "press-1972-0826-nasl-1972-playoffs-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-08-26",
+    "effective": "1972-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-0826-nasl-1972-playoffs-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: 1972 NASL: New York Cosmos champions and premiers. Playoffs (single matches): semi-final 15 August Rochester Lancers 0-2 St. Louis Stars (Busch Memorial Stadium, 5,319); semi-final 19 August Dallas Tornado 0-1 New York Cosmos (Hofstra Stadium, 5,026); final 26 August (8 pm EDT) New York Cosmos 2-1 St. Louis Stars at Hofstra Stadium, Hempstead, attendance 6,102, referee Roger Schott (goals: Randy Horton 5', Josef Jelinek 86' pen. for the Cosmos; Kazimierz Frankiewicz 52' for the Stars). Top scorer and MVP Randy Horton (Bermuda, 9), Coach of the Year Casey Frankiewicz (St. Louis), Rookie of the Year Mike Winter (St. Louis). No line-ups printed."
+  },
+  {
+    "id": "press-1973-nasl-1973-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-08-25",
+    "effective": "1973-08-25",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-nasl-1973-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: NASL 1973 regular-season tables as printed (points: 6 a win, 3 a tie (1974: 3 a shootout win), 0 a loss, plus 1 per goal scored up to three a game (not recomputed)). Eastern Division (club W L T GF-GA points): 1 Philadelphia Atoms 9 2 8 29-14 104; 2 New York Cosmos 7 5 7 31-23 91; 3 Miami Toros 8 5 6 26-21 88 Northern Division (club W L T GF-GA points): 1 Toronto Metros 6 4 9 32-18 89; 2 Montreal Olympique 5 10 4 25-32 64; 3 Rochester Lancers 4 9 6 17-27 59 Southern Division (club W L T GF-GA points): 1 Dallas Tornado 11 4 4 36-25 111; 2 St. Louis Stars 7 7 5 27-27 82; 3 Atlanta Apollos 3 9 7 23-40 62. Check in code: total GF 246, total GA 227 - they differ, so at least one printed figure is wrong; rows are quoted as printed."
+  },
+  {
+    "id": "press-1973-0825-nasl-1973-playoffs-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-08-25",
+    "effective": "1973-08-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-0825-nasl-1973-playoffs-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: 1973 NASL: Philadelphia Atoms champions (the page also calls them Soccer Bowl winners); Dallas Tornado premiers with the most points. Playoffs (single matches): 15 August New York Cosmos 0-1 Dallas Tornado (Texas Stadium, 9,009); 18 August Toronto Metros 0-3 Philadelphia Atoms (Veterans Stadium, 18,766); NASL final 25 August Dallas Tornado 0-2 Philadelphia Atoms at Texas Stadium, Irving, Texas, attendance 18,824, referee Bill Gallagher (Canada); goals: own goal by John Best 66', Bill Straub 85' (assist Evans). Leading scorers Ilija Mitic and Warren Archibald (12 each; the page layout is ambiguous about a tie); MVP Warren Archibald (Miami); Coach of the Year Al Miller (Philadelphia); Rookie of the Year Kyle Rote Jr. (Dallas). No line-ups printed."
+  },
+  {
+    "id": "press-1974-nasl-1974-tables",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-08-25",
+    "effective": "1974-08-25",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-nasl-1974-tables",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: NASL 1974 regular-season tables as printed (points: 6 a win, 3 a tie (1974: 3 a shootout win), 0 a loss, plus 1 per goal scored up to three a game (not recomputed)). Northern Division (club W L T GF-GA points): 1 Boston Minutemen 10 9 1 36-23 94; 2 Toronto Metros 9 10 1 30-31 87; 3 Rochester Lancers 8 10 2 23-30 77; 4 New York Cosmos 4 14 2 28-40 58 Eastern Division (club W L T GF-GA points): 1 Miami Toros 9 5 6 38-24 107; 2 Baltimore Comets 10 8 2 42-46 105; 3 Philadelphia Atoms 8 11 1 25-25 74; 4 Washington Diplomats 7 12 1 29-36 70 Central Division (club W L T GF-GA points): 1 Dallas Tornado 9 8 3 39-27 100; 2 St. Louis Stars 4 15 1 27-42 54; 3 Denver Dynamos 5 15 0 21-42 49 Western Division (club W L T GF-GA points): 1 Los Angeles Aztecs 11 7 2 41-36 110; 2 San Jose Earthquakes 9 8 3 43-38 103; 3 Seattle Sounders 10 7 3 37-17 101; 4 Vancouver Whitecaps 5 11 4 29-31 70. Check in code: total GF = total GA = 488."
+  },
+  {
+    "id": "press-1974-0825-nasl-1974-playoffs-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-08-25",
+    "effective": "1974-08-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-0825-nasl-1974-playoffs-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_North_American_Soccer_League_season"
+    ],
+    "notes": "R-196: 1974 NASL: Los Angeles Aztecs champions and regular-season premiers (the T column of the 1974 tables is shootout wins). Playoffs (single matches): quarter-finals 14 August San Jose 0-3 Dallas (Texas Stadium, 8,652) and 15 August Baltimore 0-1 Boston (Alumni Stadium, 9,713); semi-finals 17 August Boston 0-2 Los Angeles (ELAC Stadium, 5,485) and Dallas 1-3 Miami (Tamiami Stadium, 5,045); final 25 August (3:30 pm EDT) Miami Toros 3-3 Los Angeles Aztecs at the Orange Bowl, Miami, attendance 15,507, referee John Davies (USA), Los Angeles winning 5-3 on penalties (shootout: Miami Aguirre, Sharp, Mallender scored, Verdi missed; Los Angeles Zanotti, Banhoffer, Marotte, Filotis, Douglas all scored). The page lists seven goal scorers for the 3-3 without labelling teams clearly (Wright 17', Sharp 48' pen., Moraldo 72' own goal, Aranguiz 87', de Rienzo 26' pen., Costa 78', McMillan 88'), so no attribution is staged. Top scorer Paul Child (San Jose, 15), MVP Peter Silvester (Baltimore), Coach of the Year John Young (Miami), Rookie of the Year Douglas McMillan (Los Angeles). No line-ups printed."
+  },
+  {
+    "id": "press-1971-us-open-cup-1971-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-05-16",
+    "effective": "1971-05-16",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-us-open-cup-1971-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals",
+      "https://en.wikipedia.org/wiki/1971_National_Challenge_Cup"
+    ],
+    "notes": "R-196: US Open Cup (National Challenge Cup) 1971 final: New York Hota Bavarian S.C. 6-4 after extra time San Pedro Yugoslavs at Rancho Cienega, Los Angeles, California, attendance 3,700. The 1971 competition ran from 13 December 1970 to 16 May 1971 (1971 National Challenge Cup page); the final's own date is not printed, so the event date is the end of the tournament. Goals and line-ups not read."
+  },
+  {
+    "id": "press-1972-us-open-cup-1972-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-12-31",
+    "effective": "1972-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-us-open-cup-1972-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-196: US Open Cup (National Challenge Cup) 1972 final: Elizabeth S.C. 1-0 San Pedro Yugoslavs at Farcher's Grove Stadium, Union, New Jersey, attendance not printed. The final's date is not printed (list page has no date column). Goals and line-ups not read."
+  },
+  {
+    "id": "press-1973-us-open-cup-1973-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-12-31",
+    "effective": "1973-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-us-open-cup-1973-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-196: US Open Cup (National Challenge Cup) 1973 final: Maccabee Los Angeles 5-3 after extra time Cleveland Inter at Rancho Cienega, Los Angeles, California, attendance not printed. The final's date is not printed (list page has no date column). Goals and line-ups not read."
+  },
+  {
+    "id": "press-1974-us-open-cup-1974-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-31",
+    "effective": "1974-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-us-open-cup-1974-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-196: US Open Cup (National Challenge Cup) 1974 final: Greek American AA 2-0 Chicago Croatian at Metropolitan Oval, Queens, New York, attendance 2,000. The final's date is not printed (list page has no date column). Goals and line-ups not read."
+  },
+  {
+    "id": "press-1971-japan-soccer-league-1971-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-31",
+    "effective": "1971-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-japan-soccer-league-1971-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Japan_Soccer_League"
+    ],
+    "notes": "R-196: Japan Soccer League 1971, Division 1 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA = 172): 1 Yanmar Diesel 14 9 4 1 32-13 22; 2 Mitsubishi Motors 14 7 4 3 32-12 18; 3 Nippon Steel 14 8 2 4 34-23 18; 4 Hitachi 14 7 4 3 18-17 18; 5 Furukawa Electric 14 5 5 4 24-24 15; 6 Toyo Industries 14 3 4 7 11-17 10; 7 Nippon Kokan 14 2 4 8 11-23 8; 8 Nagoya Mutual Bank 14 0 3 11 10-43 3. Yanmar Diesel champions (first title). Top scorer Kunishige Kamamoto (Yanmar Diesel) 11. Towa Real Estate were promoted by winning the promotion/relegation series 1-0 on aggregate over Nagoya Mutual Bank, who resigned from the JSL instead of forming a Second Division. Runner-up Mitsubishi Motors. Season end date not printed (year only)."
+  },
+  {
+    "id": "press-1972-japan-soccer-league-1972-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-12-31",
+    "effective": "1972-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-japan-soccer-league-1972-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Japan_Soccer_League"
+    ],
+    "notes": "R-196: Japan Soccer League 1972, Division 1 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA = 177): 1 Hitachi 14 9 3 2 36-16 21; 2 Yanmar Diesel 14 7 6 1 30-11 20; 3 Toyo Industries 14 7 2 5 20-13 16; 4 Mitsubishi Motors 14 5 6 3 26-19 16; 5 Nippon Kokan 14 4 5 5 15-18 13; 6 Nippon Steel 14 4 4 6 22-30 12; 7 Furukawa Electric 14 3 2 9 17-41 8; 8 Towa Real Estate 14 2 2 10 11-29 6. Hitachi champions (first title). Top scorer Akira Matsunaga (Hitachi) 12. No relegation; Toyota Motors and Tanabe Pharmaceutical came up from Division 2 for a ten-club league (Division 2 champions Toyota Motor, runners-up Tanabe Pharmaceutical). Season end date not printed (year only)."
+  },
+  {
+    "id": "press-1973-japan-soccer-league-1973-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-12-31",
+    "effective": "1973-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-japan-soccer-league-1973-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Japan_Soccer_League"
+    ],
+    "notes": "R-196: Japan Soccer League 1973, Division 1 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA = 264): 1 Mitsubishi Motors 18 14 2 2 35-12 30; 2 Hitachi 18 12 1 5 35-18 25; 3 Yanmar Diesel 18 10 3 5 40-17 23; 4 Towa Real Estate 18 9 3 6 29-22 21; 5 Furukawa Electric 18 9 3 6 31-27 21; 6 Nippon Steel 18 7 2 9 25-26 16; 7 Toyota Motors 18 5 5 8 22-31 15; 8 Toyo Industries 18 4 6 8 16-28 14; 9 Nippon Kokan 18 4 4 10 24-32 12; 10 Tanabe Pharmaceutical 18 1 1 16 7-51 3. Mitsubishi Motors champions (second title). Top scorer Akira Matsunaga (Hitachi) 11. Tanabe Pharmaceutical went to the promotion/relegation series and were relegated; Eidai Industries (Division 2 champions) were promoted. Season end date not printed (year only)."
+  },
+  {
+    "id": "press-1974-japan-soccer-league-1974-division-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-31",
+    "effective": "1974-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-japan-soccer-league-1974-division-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Japan_Soccer_League"
+    ],
+    "notes": "R-196: Japan Soccer League 1974, Division 1 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA = 262): 1 Yanmar Diesel 18 10 5 3 47-24 25; 2 Mitsubishi Motors 18 11 3 4 37-18 25; 3 Hitachi 18 7 5 6 33-22 19; 4 Furukawa Electric 18 7 5 6 25-24 19; 5 Nippon Steel 18 8 3 7 24-25 19; 6 Toyo Industries 18 6 6 6 20-25 18; 7 Nippon Kokan 18 6 5 7 24-28 17; 8 Towa Real Estate 18 5 6 7 25-30 16; 9 Eidai Industries 18 4 6 8 19-30 14; 10 Toyota Motors 18 3 2 13 8-36 8. Yanmar Diesel champions (second title; level on 25 points with Mitsubishi Motors, ranked first as printed). Top scorer Kunishige Kamamoto (Yanmar Diesel) 21. No relegations: Eidai Industries and Toyota Motors won their promotion/relegation series against Division 2 clubs. Division 2 champions Yomiuri SC. Season end date not printed (year only)."
+  },
+  {
+    "id": "press-1972-turkey-1-lig-1971-72-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-turkey-1-lig-1971-72-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_1.Lig"
+    ],
+    "notes": "R-196: Turkish First League (1. Lig) 1971-72 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts). 1 Galatasaray 30 17 8 5 34-14 42; 2 Eskişehirspor 30 15 9 6 63-34 39; 3 Fenerbahçe 30 14 11 5 37-21 39; 4 Beşiktaş 30 12 10 8 28-23 34; 5 MKE Ankaragücü 30 10 13 7 22-22 33; 6 Bursaspor 30 12 8 10 29-24 32; 7 Mersin İdmanyurdu 30 10 10 10 35-29 30; 8 Adanaspor 30 9 12 9 28-26 30; 9 Göztepe 30 10 9 11 32-32 29; 10 Vefa 30 9 10 11 23-27 28; 11 Altay 30 9 9 12 29-40 27; 12 Giresunspor 30 11 5 14 26-43 27; 13 Samsunspor 30 5 15 10 14-21 25; 14 Boluspor 30 8 8 14 23-33 24; 15 İstanbulspor 30 6 9 15 22-35 21; 16 Karşıyaka 30 5 10 15 19-40 20 Galatasaray champions (fifth title). Top scorer Fethi Heper 20. Istanbulspor and Karsiyaka relegated. Checked in code: total GF = total GA = 464. Season end day not printed."
+  },
+  {
+    "id": "press-1973-turkey-1-lig-1972-73-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-turkey-1-lig-1972-73-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_1.Lig"
+    ],
+    "notes": "R-196: Turkish First League (1. Lig) 1972-73 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts). 1 Galatasaray 30 19 9 2 47-12 47; 2 Fenerbahçe 30 16 10 4 42-17 42; 3 Eskişehirspor 30 12 12 6 31-19 36; 4 MKE Ankaragücü 30 12 10 8 24-21 34; 5 Boluspor 30 12 9 9 37-30 33; 6 Beşiktaş 30 9 13 8 14-18 31; 7 Altay 30 11 8 11 32-23 30; 8 Göztepe A.Ş. 30 11 8 11 33-31 30; 9 Giresunspor 30 11 7 12 27-34 29; 10 Bursaspor 30 6 16 8 27-29 28; 11 Mersin İdmanyurdu 30 8 11 11 26-31 27; 12 Samsunspor 30 8 10 12 21-40 26; 13 Adanaspor 30 7 9 14 24-34 23; 14 Vefa 30 6 10 14 22-35 22; 15 Beypazarı Şekerspor 30 6 10 14 20-38 22; 16 Türk Telekomspor 30 4 12 14 22-37 20 Galatasaray champions (sixth title). Top scorer Osman Arpacioglu 16. Beypazari Sekerspor and Turk Telekomspor relegated. Checked in code: total GF = total GA = 449. Season end day not printed."
+  },
+  {
+    "id": "press-1974-turkey-1-lig-1973-74-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-turkey-1-lig-1973-74-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_1.Lig"
+    ],
+    "notes": "R-196: Turkish First League (1. Lig) 1973-74 final table as printed (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts). 1 Fenerbahçe 30 15 13 2 39-15 43; 2 Beşiktaş 30 13 14 3 34-19 40; 3 Boluspor 30 12 15 3 33-21 39; 4 Eskişehirspor 30 14 8 8 34-24 36; 5 Galatasaray 30 13 9 8 29-16 35; 6 Altay 30 11 9 10 25-22 31; 7 Adanaspor 30 8 13 9 20-26 29; 8 Samsunspor 30 10 8 12 24-30 28; 9 Bursaspor 30 8 12 10 19-25 28; 10 Adana Demirspor 30 9 9 12 19-21 27; 11 Kayserispor 30 8 11 11 18-24 27; 12 Giresunspor 30 8 10 12 28-32 26; 13 Göztepe A.Ş. 30 8 10 12 24-28 26; 14 MKE Ankaragücü 30 10 6 14 28-36 26; 15 Mersin İdmanyurdu 30 8 6 16 15-27 22; 16 Vefa 30 5 7 18 16-39 17 Fenerbahce champions (seventh title). Top scorer Cemil Turan 14. Mersin Idmanyurdu and Vefa relegated. Checked in code: total GF = total GA = 405. Season end day not printed."
+  },
+  {
+    "id": "press-1971-israel-liga-leumit-1970-71-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-israel-liga-leumit-1970-71-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Liga_Leumit"
+    ],
+    "notes": "R-196: Israeli Liga Leumit 1970-71 final table as printed (pos club P W D L GF-GA Pts): 1 Maccabi Netanya 30 20 7 3 44-18 47; 2 Shimshon Tel Aviv 30 12 12 6 31-25 36; 3 Hapoel Tel Aviv 30 15 5 10 35-30 35; 4 Hapoel Petah Tikva 30 11 12 7 26-17 34; 5 Beitar Tel Aviv 30 13 7 10 26-24 33; 6 Hapoel Haifa 30 9 13 8 32-25 31; 7 Hapoel Jerusalem 30 10 10 10 39-32 30; 8 Hakoah Ramat Gan 30 9 12 9 26-25 30; 9 Hapoel Kfar Saba 30 8 13 9 30-24 29; 10 Maccabi Tel Aviv 30 8 13 9 33-35 29; 11 Beitar Jerusalem 30 8 10 12 35-36 26; 12 Maccabi Haifa 30 6 14 10 20-26 26; 13 Bnei Yehuda 30 7 12 11 19-29 26; 14 Hapoel Hadera 30 6 13 11 21-28 25; 15 Maccabi Petah Tikva 30 8 9 13 30-39 25; 16 Hapoel Holon 30 4 10 16 20-54 18. Maccabi Netanya champions (first title). Top scorer Eli Ben-Rimoz 20. Maccabi Petah Tikva and Hapoel Holon relegated. Checked in code (W+D+L = P, 2W+D = Pts, total GF = total GA): all pass, total 467. Season end day not printed."
+  },
+  {
+    "id": "press-1972-israel-liga-leumit-1971-72-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-06-30",
+    "effective": "1972-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-israel-liga-leumit-1971-72-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Liga_Leumit"
+    ],
+    "notes": "R-196: Israeli Liga Leumit 1971-72 final table as printed (pos club P W D L GF-GA Pts): 1 Maccabi Tel Aviv 30 18 9 3 45-20 45; 2 Beitar Jerusalem 30 16 9 5 36-15 41; 3 Hakoah Ramat Gan 30 15 9 6 48-27 39; 4 Maccabi Netanya 30 15 7 8 44-29 37; 5 Maccabi Jaffa 30 13 11 6 34-21 37; 6 Hapoel Haifa 30 14 8 8 37-18 36; 7 Maccabi Haifa 30 10 11 9 31-33 31; 8 Hapoel Jerusalem 30 9 10 11 30-32 28; 9 Hapoel Kfar Saba 30 6 15 9 26-32 27; 10 Beitar Tel Aviv 30 9 8 13 21-31 26; 11 Hapoel Petah Tikva 30 8 9 13 24-37 25; 12 Hapoel Be'er Sheva 30 7 11 12 25-39 25; 13 Hapoel Tel Aviv 30 7 10 13 27-37 24; 14 Shimshon Tel Aviv 30 9 5 16 25-39 23; 15 Bnei Yehuda 30 5 9 16 17-41 19; 16 Hapoel Hadera 30 3 11 16 13-32 17. Maccabi Tel Aviv champions (twelfth title). Top scorer Yehuda Shaharabani (Hakoah Ramat Gan) 21. Bnei Yehuda and Hapoel Hadera relegated. Checked in code (W+D+L = P, 2W+D = Pts, total GF = total GA): all pass, total 483. Season end day not printed."
+  },
+  {
+    "id": "press-1973-israel-liga-leumit-1972-73-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-06-30",
+    "effective": "1973-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-israel-liga-leumit-1972-73-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972%E2%80%9373_Liga_Leumit"
+    ],
+    "notes": "R-196: Israeli Liga Leumit 1972-73 final table as printed (pos club P W D L GF-GA Pts): 1 Hakoah Ramat Gan 30 16 10 4 41-20 42; 2 Hapoel Tel Aviv 30 14 9 7 45-34 37; 3 Hapoel Jerusalem 30 13 10 7 30-19 36; 4 Maccabi Tel Aviv 30 8 17 5 31-23 33; 5 Hapoel Be'er Sheva 30 11 10 9 41-35 32; 6 Hapoel Kfar Saba 30 7 17 6 31-27 31; 7 Hapoel Haifa 30 9 12 9 31-28 30; 8 Beitar Tel Aviv 30 8 14 8 24-25 30; 9 Maccabi Petah Tikva 30 9 12 9 39-41 30; 10 Maccabi Jaffa 30 10 9 11 35-33 29; 11 Maccabi Haifa 30 8 13 9 29-36 29; 12 Hapoel Petah Tikva 30 8 12 10 26-26 28; 13 Maccabi Netanya 30 8 10 12 28-39 26; 14 Beitar Jerusalem 30 8 9 13 21-34 25; 15 Shimshon Tel Aviv 30 7 10 13 36-46 24; 16 Hapoel Marmorek 30 5 8 17 25-47 18. Hakoah Ramat Gan champions (second title). Top scorer Moshe Romano (Beitar Tel Aviv) 18. Shimshon Tel Aviv and Hapoel Marmorek relegated. Checked in code (W+D+L = P, 2W+D = Pts, total GF = total GA): all pass, total 513. Season end day not printed."
+  },
+  {
+    "id": "press-1974-israel-liga-leumit-1973-74-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-06-30",
+    "effective": "1974-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-israel-liga-leumit-1973-74-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Liga_Leumit"
+    ],
+    "notes": "R-196: Israeli Liga Leumit 1973-74 final table as printed (pos club P W D L GF-GA Pts): 1 Maccabi Netanya 30 13 11 6 32-19 37; 2 Maccabi Tel Aviv 30 12 11 7 36-18 35; 3 Beitar Jerusalem 30 12 10 8 27-26 34; 4 Hapoel Petah Tikva 30 11 10 9 35-31 32; 5 Beitar Tel Aviv 30 11 10 9 31-31 32; 6 Hapoel Haifa 30 12 8 10 31-44 32; 7 Hapoel Be'er Sheva 30 9 13 8 34-25 31; 8 Hapoel Kfar Saba 30 10 11 9 31-26 31; 9 Maccabi Jaffa 30 7 16 7 29-29 30; 10 Bnei Yehuda 30 6 16 8 21-24 28; 11 Hapoel Jerusalem 30 6 16 8 21-25 28; 12 Maccabi Petah Tikva 30 6 16 8 21-31 28; 13 Hapoel Hadera 30 6 15 9 24-32 27; 14 Hapoel Tel Aviv 30 7 12 11 25-24 26; 15 Hakoah Ramat Gan 30 7 12 11 36-41 26; 16 Maccabi Haifa 30 9 5 16 33-41 23. Maccabi Netanya champions (second title). Top scorer Benny Alon 15. Maccabi Haifa relegated to Liga Alef (the page lists Hakoah Ramat Gan as staying up through the play-offs). Checked in code (W+D+L = P, 2W+D = Pts, total GF = total GA): all pass, total 467. Season end day not printed."
+  },
+  {
+    "id": "press-1971-1221-african-cup-of-champions-clubs-1971-final-canon-yaounde-asante-kotoko",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-12-21",
+    "effective": "1971-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-1221-african-cup-of-champions-clubs-1971-final-canon-yaounde-asante-kotoko",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-196: African Cup of Champions Clubs 1971 final: Canon Yaounde (Cameroon) won their first title over Asante Kotoko (Ghana). First leg 5 December 1971, Kumasi Stadium: Asante Kotoko 0-3 Canon Yaounde (page scorers Gariba 15', 60' and Essuman, who are Kotoko players, so the printed score and scorer list conflict; referee Attiogbe, Togo). Second leg 19 December, Stade militaire, Yaounde: Canon 2-0 Kotoko (Lea 57', Ndoga 87'; referee Y. Tessema, Ethiopia). A third match on 21 December, Yaounde: Canon 1-0 Kotoko (Eteme 72') was abandoned at 82' when Kotoko supporters invaded the pitch and Canon were declared champions. Semi-finals: ASEC Mimosas 2-1 and 1-4 Canon (Canon 5-3 on aggregate); Great Olympics 1-1 and 0-1 Asante Kotoko (Kotoko 2-1). No attendances printed."
+  },
+  {
+    "id": "press-1972-1222-african-cup-of-champions-clubs-1972-final-hafia-simba",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1972-12-22",
+    "effective": "1972-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1972-1222-african-cup-of-champions-clubs-1972-final-hafia-simba",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-196: African Cup of Champions Clubs 1972 final: Hafia FC (Guinea) beat Simba FC (Uganda) 7-4 on aggregate for their first title. First leg 10 December 1972, Stade du 28 Septembre, Conakry: Hafia 4-2 Simba (Petit Sory 19', Souleymane 35', N'Jo Lea; Wandera for Simba; the scorer list is incomplete). Second leg 22 December, Nakivubo Stadium, Kampala: Simba 2-3 Hafia (Wasswa 74', Sukuma 88'; Souleymane 67', Tolo 69', N'Jo Lea 76'). Semi-finals: Hearts of Oak 1-1 and 0-1 Simba; TP Mazembe 3-2 Hafia, then Mazembe refused to play the second leg over referee eligibility and CAF awarded Hafia a 2-0 win."
+  },
+  {
+    "id": "press-1973-1216-african-cup-of-champions-clubs-1973-final-vita-club-asante-kotoko",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-12-16",
+    "effective": "1973-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1973-1216-african-cup-of-champions-clubs-1973-final-vita-club-asante-kotoko",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-196: African Cup of Champions Clubs 1973 final: AS Vita Club (Zaire) won their first title, 5-4 on aggregate over Asante Kotoko (Ghana). First leg 25 November 1973, Kumasi Stadium: Asante Kotoko 4-2 Vita Club (Jabir 8', Sam 52', 57', Acquah 59'; Mayanga 26', Mavuba 65' pen.). Second leg 16 December, 20 May Stadium, Kinshasa: Vita Club 3-0 Kotoko (Mayanga 55', 77', Kembo). Semi-finals: Kenya Breweries 0-2 and 1-2 Asante Kotoko (1-4 on aggregate); AS Vita Club 3-0 and 1-3 Leopards Douala (4-3). No attendances printed."
+  },
+  {
+    "id": "press-1974-1213-african-cup-of-champions-clubs-1974-final-cara-brazzaville-ghazl-el-mahalla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-13",
+    "effective": "1974-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "republic-of-the-congo",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-1213-african-cup-of-champions-clubs-1974-final-cara-brazzaville-ghazl-el-mahalla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-196: African Cup of Champions Clubs 1974 final: CARA Brazzaville (Congo) won their first title, the first Congolese club to do so, 6-3 on aggregate over Ghazl El Mahalla (Egypt). First leg 29 November 1974, Stade de la Revolution, Brazzaville: CARA 4-2 Ghazl (Yanghat 3', 59', Moukila 23' pen., 82'; Omasha, Youssef 65' pen.; referee Youssou N'Diaye, Senegal). Second leg 13 December, Ghazl El Mahalla Stadium: Ghazl 1-2 CARA (Khalil 87'; Yanghat 35', marked uncertain on the page). Semi-finals: CARA 2-0 and 4-1 ASC Jeanne d'Arc (6-1); Simba SC 1-0 and 0-1 Ghazl (Ghazl won 3-0 on penalties). No attendances printed."
+  },
+  {
+    "id": "press-1974-african-cup-of-champions-clubs-1970-74-winners",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1974-12-31",
+    "effective": "1974-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ghana",
+        "cameroon",
+        "guinea",
+        "democratic-republic-of-the-congo",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1974-african-cup-of-champions-clubs-1970-74-winners",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-196: African Cup of Champions Clubs winners 1970-74 as printed on the main page: 1970 Asante Kotoko (Ghana) beat TP Mazembe (Zaire) 3-2 on aggregate (1-1, 2-1 away leg); 1971 Canon Yaounde; 1972 Hafia FC; 1973 AS Vita Club; 1974 CARA Brazzaville. The main page prints no dates, venues or scorers for these finals; see the season events."
   }
 ]

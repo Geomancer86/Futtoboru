@@ -38,3 +38,12 @@ Dead or thin: es/en "Atletico Espanol (Mexico)" page (404, no club record); U.S.
 1. Squads for the other 1972 Olympic teams (West Germany, East Germany, Soviet Union, Denmark) from the squads page already identified; AFCON 1972/1974 squads pages.
 2. Egyptian league and Ghanaian clubs 1970-74, Iran Takht Jamshid Cup and Persepolis/Taj, Israel State Cup.
 3. NASL rosters and Wikidata births for Cosmos, Atoms, Aztecs, Tornado players; Mexican Segunda 1970-74.
+
+## Fold (R-196, 2026-12-02)
+- `incoming/R-196/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 199 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
