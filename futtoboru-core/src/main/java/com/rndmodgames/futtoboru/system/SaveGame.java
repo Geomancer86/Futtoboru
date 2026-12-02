@@ -241,6 +241,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
     /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
     private com.rndmodgames.futtoboru.data.SigningProposal proposedSignings;
+    /** RET-02e: how the player's club's retained list was settled at the last rollover (optional, saveVersion 3). */
+    private com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement;
     /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
@@ -505,6 +507,15 @@ public class SaveGame implements Serializable {
 
     public void setProposedSignings(com.rndmodgames.futtoboru.data.SigningProposal proposedSignings) {
         this.proposedSignings = proposedSignings;
+    }
+
+    /** @return RET-02e: how the player's club's last retained list was settled, or null */
+    public com.rndmodgames.futtoboru.data.RetainedSettlement getRetainedSettlement() {
+        return retainedSettlement;
+    }
+
+    public void setRetainedSettlement(com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement) {
+        this.retainedSettlement = retainedSettlement;
     }
 
     /** @return the unhappy men's requests (never null) */

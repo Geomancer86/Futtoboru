@@ -389,6 +389,114 @@ class RetainedListScreenLayoutTest extends BaseTest {
         }
     }
 
+    // ------------------------------------------------------------------- RET-02e: the answer and the summary
+
+    private void day(int year, int month, int day) {
+        LocalDateTime date = LocalDateTime.of(year, month, day, 4, 0);
+        world.game.setGameDate(date);
+        world.engine.getContractManager().afterDay(date);
+    }
+
+    private String repliesLetter() {
+        for (com.rndmodgames.futtoboru.data.Message m : world.game.getAllMessages()) {
+            if (com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_REPLIES.equals(m.getMessageType())) {
+                return m.getPlainTextMessage();
+            }
+        }
+        return null;
+    }
+
+    /** After Send the row says he answers tomorrow; the next day the row gives the replies letter's sentence */
+    @Test
+    void afterSendTheRowSaysHeAnswersTomorrowThenGivesTheLettersSentence() {
+        scene("fresh");
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager m = world.engine.getContractManager();
+        PlayerContract first = m.endingContracts(mine).get(0);
+        PlayerContract second = m.endingContracts(mine).get(1);
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            ((Button) screen.findActor("offer-asking")).toggle();
+            settle(stage);
+            m.retain(second);
+            m.changeOfferedWage(mine, second, -15); // a cut he will refuse, for money
+            screen.updateDynamicComponents();
+            ((Button) screen.findActor("send")).toggle();
+            settle(stage);
+            assertEquals(LanguageModLoader.format("contracts_terms_sent", 2), screen.statusText());
+            List<Actor> rows = named(screen, "row-state");
+            String tomorrow = LanguageModLoader.format("retained_row_sent",
+                    com.rndmodgames.futtoboru.engine.contracts.ContractManager.formatDate(
+                            world.game.getGameDate().toLocalDate()));
+            assertEquals(tomorrow, ((Label) rows.get(0)).getText().toString(), "the row: he answers tomorrow");
+            assertEquals(tomorrow, ((Label) rows.get(1)).getText().toString());
+            assertNull(screen.findActor("change-terms"), "nothing to press while the terms are with them");
+            assertNull(repliesLetter(), "no answer the same day");
+
+            day(1889, 4, 21);
+            screen.updateDynamicComponents();
+            settle(stage);
+            String letter = repliesLetter();
+            assertNotNull(letter, "the replies letter the next day");
+            rows = named(screen, "row-state");
+            for (int i = 0; i < 2; i++) {
+                PlayerContract c = i == 0 ? first : second;
+                String line = com.rndmodgames.futtoboru.engine.contracts.ContractManager.replyLine(
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, c), c);
+                assertFalse(line.isEmpty());
+                assertEquals(line, ((Label) rows.get(i)).getText().toString(), "the row says what the letter says");
+                assertTrue(letter.contains(line), "the letter: " + letter);
+            }
+            assertEquals(PlayerContract.Answer.DECLINED, second.getAnswer());
+            assertTrue(((Label) rows.get(1)).getText().toString().contains(
+                    com.rndmodgames.futtoboru.engine.finances.Money.format(com.rndmodgames.futtoboru.data.ContractBand
+                            .ofShillings(second.getRefusalShillings()))), "his refusal names the sum");
+            assertFits(stage, screen, "after the answers");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /** From 1 May the register is headed by who stayed and who left and why, with the wage bill; no button */
+    @Test
+    void fromMayTheSettledSummaryHeadsTheRegisterAndFits() {
+        scene("fresh");
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager m = world.engine.getContractManager();
+        List<PlayerContract> ending = m.endingContracts(mine);
+        m.offerAsking(mine, ending.get(0));
+        m.release(ending.get(1));
+        m.sendTerms(mine);
+        day(1889, 4, 21);
+        String answered = com.rndmodgames.futtoboru.engine.contracts.ContractManager.replyLine(
+                com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, ending.get(0)), ending.get(0));
+        String let = LanguageModLoader.format("retained_left_not_retained",
+                com.rndmodgames.futtoboru.engine.contracts.ContractManager.nameOf(
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.playerOf(mine, ending.get(1))));
+        day(1889, 5, 1);
+        world.game.setGameDate(LocalDateTime.of(1889, 5, 2, 12, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "settled " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertNotNull(screen.findActor("settled-summary"), where + ": the summary");
+                List<Actor> stayed = named(screen, "settled-stayed");
+                List<Actor> left = named(screen, "settled-left");
+                assertEquals(24, stayed.size() + left.size(), where + ": every man of the list, once");
+                String shown = text(screen);
+                assertTrue(shown.contains(answered), where + ": his answer, as the letter gave it");
+                assertTrue(shown.contains(let), where + ": why the man let go left");
+                assertTrue(labelText(screen, "settled-bill").contains(com.rndmodgames.futtoboru.engine.finances.Money
+                        .format(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(mine, false))),
+                        where + ": the wage bill");
+                assertFalse(collect(screen, Button.class).stream().anyMatch(b -> b.isVisible()), where + ": read-only");
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** All the text the stage shows (labels, button labels), the ticks of the checkboxes and the band bars' marks */
     private static String shown(Stage stage) {
         StringBuilder sb = new StringBuilder();
