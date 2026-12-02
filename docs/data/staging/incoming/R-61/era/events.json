@@ -1,0 +1,1226 @@
+[
+ {
+  "id": "press-1893-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-02-25",
+  "effective": "1893-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=47"
+  ],
+  "notes": "England 6-1 Ireland (England home), British Home Championship 1892-93, Wellington Road (Perry Barr), Birmingham, attendance 10,000, referee Thomas Park (Scotland). Scorers: England: Gilliat (3), G. O. Smith, Winckworth, Sandilands; Ireland: Gaffikin. England: Chris Charsley (Small Heath); Alban Harrison (Old Westminsters); Fred Pelly (Old Foresters); Albert Smith (Notts Forest); Norman Winckworth (Old Westminsters); Norman Cooper (Cambridge University); Robert Topham (Wolves); G. O. Smith (Corinthians); George Cotterill (Old Brightonians); Walter Gilliat (Old Carthusians); Rupert Sandilands (Old Westminsters). Ireland: John Clugston; Willie Gordon; Robert Stewart; Alex Crawford; Sammy Spencer; Bill Cunningham; Jimmy Small; George Gaffikin; Olphie Stanfield; Sam Torrans; John Peden. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1893-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-03-13",
+  "effective": "1893-03-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=48",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=43"
+  ],
+  "notes": "England 6-0 Wales (England home), British Home Championship 1892-93, Victoria Ground, Stoke, attendance 10,000, referee John Campbell (Scotland). Scorers: England: Spiksley (2), Bassett, Goodall, Reynolds, Schofield (englandstats; Wikipedia: Spiksley 3, Bassett, Goodall, Reynolds). England: John Willie Sutcliffe (Bolton); Tommy Clare (Stoke); Bob Holmes (Preston NE); Jack Reynolds (WBA); Charlie Perry (WBA); Jimmy Turner (Bolton); Billy Bassett (WBA); Jimmy Whitehead (Accrington); John Goodall (Derby); Joe Schofield (Stoke); Fred Spiksley (Sheffield Wednesday). Wales: James Trainer (Preston North End); Di Jones (Bolton Wanderers); Charlie Parry (Everton); Edwin Williams (Crewe Alexandra); Joe Davies (Wolverhampton Wanderers); Edward Morris (Chirk); Edwin James (Chirk); Jim Vaughan (Druids); Jack Butler (Chirk); Ben Lewis (Middlesbrough); Robert Roberts (Crewe Alexandra). Sources differ: Scorers: Wikipedia credits Spiksley 3 and no Schofield goal; englandstats credits Spiksley 2 and Schofield. Welsh archive referee James Campbell, Wikipedia John Campbell (same man)."
+ },
+ {
+  "id": "press-1893-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-03-18",
+  "effective": "1893-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18930318.html"
+  ],
+  "notes": "Wales 0-8 Scotland (Wales home), British Home Championship 1892-93, Racecourse Ground, Wrexham, attendance 4,500, referee William Stacey (England). Scorers: Scotland: Madden (4), Barker (3), Lambie. Wales: Samuel Jones (Wrexham); Oliver Taylor (Newtown); Frederick William Jones (Small Heath); George Williams (Chirk); Edwin Williams (Crewe Alexandra); Edward Morris (Chirk); William Owen (Chirk); James Vaughan (Ruabon Druids); John Butler (Chirk); Benjamin Lewis (Middlesbrough); Harold Bowdler (Shrewsbury Town). Scotland: John McLeod (Dumbarton); Ned Doyle (Celtic); Robert Foyers (St Bernard's); Donald Sillars (Queen's Park); Andrew McCreadie (Rangers); David Stewart (Queen's Park); John Taylor (Dumbarton); William Thomson (Dumbarton); Jake Madden (Celtic); John Barker (Rangers); William Lambie (Queen's Park)."
+ },
+ {
+  "id": "press-1893-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-03-25",
+  "effective": "1893-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18930325.html"
+  ],
+  "notes": "Scotland 6-1 Ireland (Scotland home), British Home Championship 1892-93, Celtic Park, Glasgow, attendance 12,000, referee John Taylor (Wales). Scorers: Scotland: Sellar (2), S. Torrans (own goal), McMahon, Kelly, Hamilton; Ireland: Gaffikin. Scotland: John Lindsay (Renton); Jimmy Adams (Heart of Midlothian); Bob Smellie (Queen's Park); Willie Maley (Celtic); James Kelly (Celtic); David Mitchell (Rangers); William Sellar (Queen's Park); Tom Waddell (Queen's Park); James Hamilton (Queen's Park); Sandy McMahon (Celtic); John Campbell (Celtic). Ireland: John Clugston (Cliftonville); William Gordon (Linfield); Robert Torrans (Linfield); Nathaniel McKeown (Linfield); Samuel Johnston (Linfield); Samuel Torrans (Linfield); James Small (Clarence); George Gaffikin (Linfield); James Williamson (Cliftonville); James Wilton (St Columb's Court); John Peden (Linfield)."
+ },
+ {
+  "id": "press-1893-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-04-01",
+  "effective": "1893-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=49",
+   "https://www.londonhearts.com/scotland/games/18930401.html"
+  ],
+  "notes": "England 5-2 Scotland (England home), British Home Championship 1892-93, Richmond Athletic Ground, London, attendance 16,000, referee John Charles Clegg (England). Scorers: England: Gosling, Cotterill, Spiksley (2 or 3), Reynolds (Wikipedia: Spiksley 3; the crowd stood in front of the press, so scorers are disputed); Scotland: Waddell, Sellar. England: Leslie Gay (Old Brightonians); Bob Holmes (Preston NE); Alban Harrison (Old Westminsters); Jack Reynolds (WBA); Johnny Holt (Everton); George Kinsey (Wolves); Billy Bassett (WBA); Edgar Chadwick (Everton); George Cotterill (Old Brightonians); Robert Gosling (Old Etonians); Fred Spiksley (Sheffield Wednesday). Scotland: John Lindsay (Renton); Wattie Arnott (Queen's Park); Bob Smellie (Queen's Park); Willie Maley (Celtic); James Kelly (Celtic); David Mitchell (Rangers); William Sellar (Queen's Park); Tom Waddell (Queen's Park); James Hamilton (Queen's Park); Sandy McMahon (Celtic); John Campbell (Celtic)."
+ },
+ {
+  "id": "press-1893-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1893-04-08",
+  "effective": "1893-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1893-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=45",
+   "https://nifootball.blogspot.com/",
+   "https://nifootball.blogspot.com/2010/11/039-16-march-1895.html"
+  ],
+  "notes": "Ireland 4-3 Wales (Ireland home), British Home Championship 1892-93, Solitude, Belfast, attendance 3,000, referee James Campbell (Scotland). Scorers: Ireland: Peden (3), Wilton; Wales: G. Owen (2 or 3), W. Owen. Ireland: John Clugston (Cliftonville); Willie Gordon (Linfield); Robert Stewart (Cliftonville); Alex Crawford (Cliftonville); Thanny McKeown (Linfield); Sam Johnston (Linfield); James Small (Cliftonville); George Gaffikin (Linfield); Olphie Stanfield (Distillery); James Wilton (St Columb's Court); John Peden (Linfield). Wales: Samuel Jones (Wrexham); Alfred Townsend (Newtown); Oliver Taylor (Newtown); Arthur Lea (Wrexham); John Evans (Oswestry United); Edward Morris (Chirk); Jim Vaughan (Druids); Billy Owen (Chirk); Jack Butler (Chirk); George Owen (Chirk); Edwin James (Chirk). Sources differ: Venue: Wikipedia and the Welsh archive Solitude/Cliftonville ground; the Northern Ireland Statistics blog says Ulsterville (contemporary reports); the blog header gives 5 April, the body 8 April. Scorers: G. Owen 3 (or W. Owen for the third)."
+ },
+ {
+  "id": "press-1894-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-02-24",
+  "effective": "1894-02-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=46"
+  ],
+  "notes": "Wales 4-1 Ireland (Wales home), British Home Championship 1893-94, St Helen's Rugby Ground, Swansea, attendance 7,000, referee John Campbell (Scotland). Scorers: Wales: Lewis (2), James, Rea (Wikipedia; the Welsh archive gives W. Lewis 2, James 2); Ireland: Stanfield. Wales: James Trainer (Preston North End); Smart Arridge (Everton); Oliver Taylor (Newtown); Robert Jones (Everton); Tom Chapman (Newtown); Abel Hughes (Wrexham); John Evans (Oswestry United); Ben Lewis (Wrexham); Billy Lewis (Chester); John Rea (Aberystwyth Town); Edwin James (Chirk). Ireland: XI not found in any reachable source."
+ },
+ {
+  "id": "press-1894-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-03-03",
+  "effective": "1894-03-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=50"
+  ],
+  "notes": "Ireland 2-2 England (Ireland home), British Home Championship 1893-94, Solitude, Belfast, attendance 8,000, referee Thomas Park (Scotland). Scorers: Ireland: Stanfield, Gibson; England: Devey, Spiksley. Ireland: Tom Scott; Robert Stewart; Sam Torrans; Sam Johnston; Jack Burnett; Bob Milne; William Dalton; George Gaffikin; Olphie Stanfield; W. K. Gibson; James Barron. England: Joe Reader (WBA); Bob Howarth (Everton); Bob Holmes (Preston NE); Jack Reynolds (Aston Villa); Johnny Holt (Everton); Jimmy Crabtree (Burnley); Harry Chippendale (Blackburn); Jimmy Whitehead (Blackburn); Jack Devey (Aston Villa); Dennis Hodgetts (Aston Villa); Fred Spiksley (Sheffield Wednesday). A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1894-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-03-12",
+  "effective": "1894-03-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=51",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=47"
+  ],
+  "notes": "Wales 1-5 England (Wales home), British Home Championship 1893-94, Racecourse Ground, Wrexham, attendance 5,500, referee Thomas Park (Scotland). Scorers: Wales: Bowdler; England: Veitch (3), Gosling, Parry (own goal). Wales: James Trainer (Preston North End); Charlie Parry (Everton); Di Jones (Bolton Wanderers); John Evans (Oswestry United); Tom Chapman (Newtown); Abel Hughes (Rhos); Edwin James (Chirk); Ben Lewis (Wrexham); Billy Lewis (Chester); John Rea (Aberystwyth Town); Jack Bowdler (Shrewsbury Town). England: Leslie Gay (Old Brightonians); Vaughan Lodge (Cambridge University); Fred Pelly (Old Foresters); Anthony Hossack (Corinthians); Charles Wreford-Brown (Old Carthusians); Arthur Topham (Casuals); Robert Topham (Casuals); Robert Gosling (Old Etonians); G. O. Smith (Corinthians); John Veitch (Old Westminsters); Rupert Sandilands (Old Westminsters)."
+ },
+ {
+  "id": "press-1894-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-03-24",
+  "effective": "1894-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18940324.html"
+  ],
+  "notes": "Scotland 5-2 Wales (Scotland home), British Home Championship 1893-94, Rugby Park, Kilmarnock, attendance 10,000, referee Joseph McBride (Ireland). Scorers: Scotland: Berry, Barker, Chambers, Alexander, Johnstone; Wales: H. Morris (2). Scotland: Andrew Baird (Queen's Park); David Crawford (St Mirren); Robert Foyers (St Bernard's); Edward McBain (St Mirren); James Kelly (Celtic); John Johnstone (Kilmarnock); Andrew Stewart (Third Lanark); Thomas Chambers (Heart of Midlothian); David Alexander (East Stirlingshire); Davidson Berry (Queen's Park); John Barker (Rangers). Wales: Samuel Gillam (Clapton); Oliver Taylor (Newtown); Abel Hughes (Rhos); George Williams (Chirk); Tom Chapman (Newtown); Thomas Worthington (Newtown); Hugh Morris (Sheffield United); Benjamin Lewis (Wrexham); Billy Lewis (Chester); John Rea (Aberystwyth Town); Edwin James (Chirk). Sources differ: Attendance 10,000 (Wikipedia) or 11,000 (londonhearts)."
+ },
+ {
+  "id": "press-1894-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-03-31",
+  "effective": "1894-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18940331.html"
+  ],
+  "notes": "Ireland 1-2 Scotland (Ireland home), British Home Championship 1893-94, Solitude, Belfast, attendance 6,000, referee Edward Phennah (Wales). Scorers: Ireland: Stanfield; Scotland: Torrans (own goal), Taylor. Ireland: Thomas Scott (Cliftonville); Robert Stewart (Cliftonville); Samuel Torrans (Linfield); Nathaniel McKeown (Linfield); John Burnett (Lisburn Distillery); Robert Milne (Linfield); William Dalton (Belfast YMCA); George Gaffikin (Linfield); Olphert Stanfield (Lisburn Distillery); William Gibson (Cliftonville); James Barron (Cliftonville). Scotland: Francis Barrett (Dundee); David Crawford (St Mirren); Jock Drummond (Rangers); Robert Marshall (Rangers); William Longair (Dundee); David Stewart (Queen's Park); John Taylor (Dumbarton); James Blessington (Celtic); David Alexander (East Stirlingshire); Robert Scott (Airdrieonians); Alexander Keillor (Dundee)."
+ },
+ {
+  "id": "press-1894-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1894-04-07",
+  "effective": "1894-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1894-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=52",
+   "https://www.londonhearts.com/scotland/games/18940407.html"
+  ],
+  "notes": "Scotland 2-2 England (Scotland home), British Home Championship 1893-94, Celtic Park, Glasgow, attendance 45,017, referee John Reid (Ireland). Scorers: Scotland: Lambie, McPherson (Wikipedia; londonhearts: McMahon for the second); England: Goodall, Reynolds. Scotland: David Haddow (Rangers); Donald Sillars (Queen's Park); Ned Doyle (Celtic); Isaac Begbie (Heart of Midlothian); Andrew McCreadie (Rangers); David Mitchell (Rangers); William Gulliland (Queen's Park); James Blessington (Celtic); Sandy McMahon (Celtic); Kitey McPherson (Rangers); William Lambie (Queen's Park). England: Leslie Gay (Old Brightonians); Tommy Clare (Stoke); Fred Pelly (Old Foresters); Jack Reynolds (Aston Villa); Johnny Holt (Everton); Ernest Needham (Sheffield United); Billy Bassett (WBA); John Goodall (Derby); G. O. Smith (Corinthians); Edgar Chadwick (Everton); Fred Spiksley (Sheffield Wednesday). Sources differ: Attendance 45,017 (Wikipedia) or 45,107 (englandstats, londonhearts)."
+ },
+ {
+  "id": "press-1895-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-09",
+  "effective": "1895-03-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=53"
+  ],
+  "notes": "England 9-0 Ireland (England home), British Home Championship 1894-95, County Cricket Ground, Derby, attendance 10,000, referee James Robertson (Scotland). Scorers: England: Bloomer (2), Becton (2), Goodall (2), Bassett, Howell, Torrans (own goal). England: John Willie Sutcliffe (Bolton); Jimmy Crabtree (Burnley); Bob Holmes (Preston NE); Rab Howell (Sheffield United); Tommy Crawshaw (Sheffield Wednesday); Jimmy Turner (Derby); Billy Bassett (WBA); Frank Becton (Preston NE); Steve Bloomer (Derby); John Goodall (Derby); Joe Schofield (Stoke). Ireland: Tom Gordon; Hugh Gordon; Sam Torrans; Hymie McKee; Bob Milne; Jack Burnett; Tom Morrison; George Gaffikin; Olphie Stanfield; Willie Sherrard; Tom Jordan. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1895-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-16",
+  "effective": "1895-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=49"
+  ],
+  "notes": "Ireland 2-2 Wales (Ireland home), British Home Championship 1894-95, Solitude, Belfast, attendance 6,000, referee William Jope (England). Scorers: Ireland: Gaukrodger, Sherrard; Wales: H. Trainer (2). Ireland: XI not found in any reachable source. Wales: James Trainer (Preston North End); Smart Arridge (Everton); Jim Edwards (Oswestry United); George Williams (Chirk); Tom Chapman (Newtown); Jack Jones (Sheffield United); Billy Meredith (Manchester City); Joe Davies (Sheffield United); Harry Trainer (Wrexham); William Parry (Newtown); Billy Lewis (Chester)."
+ },
+ {
+  "id": "press-1895-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-18",
+  "effective": "1895-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=54",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=50"
+  ],
+  "notes": "England 1-1 Wales (England home), British Home Championship 1894-95, Queen's Club, West Kensington, London, attendance 13,000, referee Thomas Park (Scotland). Scorers: England: Sandilands; Wales: Lewis. England: George Raikes (Oxford University); Vaughan Lodge (Corinthians); William Oakley (Corinthians); Arthur Henfrey (Corinthians); Charles Wreford-Brown (Old Carthusians); Richard Barker (Casuals); Hugh Stanbrough (Old Carthusians); Gerard Dewhurst (Liverpool Ramblers); G. O. Smith (Corinthians); Robert Gosling (Old Etonians); Rupert Sandilands (Old Westminsters). Wales: James Trainer (Preston North End); Charlie Parry (Everton); Di Jones (Bolton Wanderers); George Williams (Chirk); Caesar Jenkyns (Small Heath); Jack Jones (Sheffield United); Billy Meredith (Manchester City); Joe Davies (Sheffield United); Harry Trainer (Wrexham); Albert Pryce-Jones (Newtown); Billy Lewis (Chester)."
+ },
+ {
+  "id": "press-1895-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-23",
+  "effective": "1895-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18950323.html"
+  ],
+  "notes": "Wales 2-2 Scotland (Wales home), British Home Championship 1894-95, Racecourse Ground, Wrexham, attendance 4,000, referee William Jope (England). Scorers: Wales: Lewis, Chapman; Scotland: Madden, Divers. Wales: Samuel Jones (Burton Swifts); Robert Lloyd (Ruthin); Charlie Parry (Everton); George Williams (Chirk); Tom Chapman (Newtown); Jack Jones (Sheffield United); Joe Davies (Sheffield United); Benjamin Lewis (Wrexham); Harry Trainer (Wrexham); Billy Lewis (Chester); John Rea (Aberystwyth Town). Scotland: Francis Barrett (Dundee); Donald Sillars (Queen's Park); Robert Glen (Renton); Jimmy Simpson (Third Lanark); William McColl (Renton); Alexander Keillor (Dundee); John Fyfe (Third Lanark); John Murray (Renton); Jake Madden (Celtic); Bill Sawers (Dundee); John Divers (Celtic)."
+ },
+ {
+  "id": "press-1895-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-03-30",
+  "effective": "1895-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18950330.html"
+  ],
+  "notes": "Scotland 3-1 Ireland (Scotland home), British Home Championship 1894-95, Celtic Park, Glasgow, attendance 15,000, referee Thomas Mitchell (England). Scorers: Scotland: Lambie, Walker (2); Ireland: Sherrard. Scotland: Daniel McArthur (Celtic); Jock Drummond (Rangers); Ned Doyle (Celtic); Jimmy Simpson (Third Lanark); Davie Russell (Heart of Midlothian); Neilly Gibson (Rangers); John Taylor (St Mirren); Tom Waddell (Queen's Park); Kitey McPherson (Rangers); Johnny Walker (Heart of Midlothian); William Lambie (Queen's Park). Ireland: Thomas Scott (Cliftonville); Jack Ponsonby (Lisburn Distillery); Lewis Scott (Dublin University); Hymie McKee (Cliftonville); Thomas Alexander (Cliftonville); Thomas McClatchey (Lisburn Distillery); Tom Morrison (Glentoran); Willie Sherrard (Glentoran); Olphert Stanfield (Lisburn Distillery); William Gibson (Cliftonville); James Barron (Cliftonville)."
+ },
+ {
+  "id": "press-1895-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1895-04-06",
+  "effective": "1895-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1895-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=55",
+   "https://www.londonhearts.com/scotland/games/18950406.html"
+  ],
+  "notes": "England 3-0 Scotland (England home), British Home Championship 1894-95, Goodison Park, Liverpool, attendance 42,500, referee John Reid (Ireland). Scorers: England: Bloomer, Smith, Gibson (own goal). England: John Willie Sutcliffe (Bolton); Jimmy Crabtree (Burnley); Vaughan Lodge (Corinthians); Jack Reynolds (Aston Villa); Johnny Holt (Everton); Ernest Needham (Sheffield United); Billy Bassett (WBA); Steve Bloomer (Derby); John Goodall (Derby); Robert Gosling (Old Etonians); Steve Smith (Aston Villa). Scotland: Daniel McArthur (Celtic); Jock Drummond (Rangers); Ned Doyle (Celtic); Davie Russell (Heart of Midlothian); Jimmy Simpson (Third Lanark); Neilly Gibson (Rangers); William Lambie (Queen's Park); Kitey McPherson (Rangers); James Oswald (St Bernard's); Tom Waddell (Queen's Park); William Gulliland (Queen's Park)."
+ },
+ {
+  "id": "press-1896-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-02-29",
+  "effective": "1896-02-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=52"
+  ],
+  "notes": "Wales 6-1 Ireland (Wales home), British Home Championship 1895-96, Racecourse Ground, Wrexham, attendance 3,000, referee James Cooper (England). Scorers: Wales: Lewis (2), Meredith (2), Morris, Pugh; Ireland: Turner. Wales: Samuel Jones (Burton Swifts); Charlie Parry (Everton); John Matthias (Brymbo Institute); Joseph Rogers (Wrexham); Price White (London Welsh); Jack Jones (Sheffield United); Billy Meredith (Manchester City); David Pugh (Wrexham); Grenville Morris (Aberystwyth Town); John Rea (Aberystwyth Town); Billy Lewis (Chester). Ireland: XI not found in any reachable source. Sources differ: Venue Racecourse Ground (Wikipedia, Welsh archive) or Acton Park (Northern Ireland Statistics blog)."
+ },
+ {
+  "id": "press-1896-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-03-07",
+  "effective": "1896-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=56"
+  ],
+  "notes": "Ireland 0-2 England (Ireland home), British Home Championship 1895-96, Solitude, Belfast, attendance 12,000, referee James Robertson (Scotland). Scorers: England: G. O. Smith, Bloomer. Ireland: Tom Scott; Jack Ponsonby; Sam Torrans; John Fitzpatrick; Bob Milne; Hugh Gordon; Giddy Baird; Jim Kelly; Olphie Stanfield; Adam Turner; John Peden. England: George Raikes (Oxford University); Vaughan Lodge (Corinthians); William Oakley (Corinthians); Jimmy Crabtree (Aston Villa); Tommy Crawshaw (Sheffield Wednesday); George Kinsey (Derby); Billy Bassett (WBA); Steve Bloomer (Derby); G. O. Smith (Corinthians); Edgar Chadwick (Everton); Fred Spiksley (Sheffield Wednesday). A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1896-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-03-16",
+  "effective": "1896-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=57",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=53"
+  ],
+  "notes": "Wales 1-9 England (Wales home), British Home Championship 1895-96, Arms Park, Cardiff, attendance 10,000, referee Thomas Robertson (Scotland). Scorers: Wales: Chapman; England: Bloomer (5), G. O. Smith (2), Bassett, Goodall. Wales: Samuel Jones (Burton Swifts); Charlie Parry (Everton); Smart Arridge (Everton); Joseph Rogers (Wrexham); Tom Chapman (Manchester City); Jack Jones (Sheffield United); Billy Meredith (Manchester City); Joe Davies (Manchester City); Grenville Morris (Aberystwyth Town); Hugh Morris (Manchester City); Billy Lewis (Chester). England: George Raikes (Oxford University); Jimmy Crabtree (Aston Villa); William Oakley (Corinthians); Arthur Henfrey (Corinthians); Tommy Crawshaw (Sheffield Wednesday); George Kinsey (Derby); Billy Bassett (WBA); Steve Bloomer (Derby); G. O. Smith (Corinthians); John Goodall (Derby); Rupert Sandilands (Old Westminsters)."
+ },
+ {
+  "id": "press-1896-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-03-21",
+  "effective": "1896-03-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18960321.html"
+  ],
+  "notes": "Scotland 4-0 Wales (Scotland home), British Home Championship 1895-96, Carolina Port, Dundee, attendance 11,700, referee Joseph McBride (Ireland). Scorers: Scotland: Neill (2), Keillor, Paton. Scotland: Rab McFarlane (Greenock Morton); Duncan McLean (St Bernard's); Robert Glen (Renton); John Gillespie (Queen's Park); Bobby Neill (Hibernian); William Blair (Third Lanark); William Thomson (Dundee); Daniel Paton (St Bernard's); Bob McColl (Queen's Park); Alex King (Heart of Midlothian); Alexander Keillor (Dundee). Wales: James Trainer (Preston North End); Charlie Parry (Everton); John Matthias (Brymbo Institute); Joseph Rogers (Wrexham); Caesar Jenkyns (Small Heath); Jack Jones (Sheffield United); David Pugh (Wrexham); John Garner (Aberystwyth Town); Grenville Morris (Aberystwyth Town); John Rea (Aberystwyth Town); Billy Lewis (Chester)."
+ },
+ {
+  "id": "press-1896-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-03-28",
+  "effective": "1896-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18960328.html"
+  ],
+  "notes": "Ireland 3-3 Scotland (Ireland home), British Home Championship 1895-96, Solitude, Belfast, attendance 8,000, referee James Cooper (England). Scorers: Ireland: Barron (2), Milne (penalty); Scotland: McColl (2), Murray. Ireland: Thomas Scott (Cliftonville); Jack Ponsonby (Lisburn Distillery); Samuel Torrans (Linfield); Hugh Gordon (Linfield); Robert Milne (Linfield); James Fitzpatrick (Bohemians); Giddy Baird (Lisburn Distillery); Denis Morrogh (Bohemians); Olphert Stanfield (Lisburn Distillery); James Barron (Cliftonville); John Peden (Linfield). Scotland: Kenneth Anderson (Queen's Park); Peter Meehan (Celtic); Jock Drummond (Rangers); Neilly Gibson (Rangers); James Kelly (Celtic); George Hogg (Heart of Midlothian); Pat Murray (Hibernian); James Blessington (Celtic); Bob McColl (Queen's Park); John Cameron (Queen's Park); William Lambie (Queen's Park). Sources differ: Scorers conflict between Wikipedia (Ireland: Barron 2, Milne penalty; Scotland: McColl 2, Murray) and londonhearts (same); goal minutes differ."
+ },
+ {
+  "id": "press-1896-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1896-04-04",
+  "effective": "1896-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1896-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=58",
+   "https://www.londonhearts.com/scotland/games/18960404.html"
+  ],
+  "notes": "Scotland 2-1 England (Scotland home), British Home Championship 1895-96, Celtic Park, Glasgow, attendance 51,345, referee Humphrey Percy Jones (Wales). Scorers: Scotland: Lambie, Bell; England: Bassett. Scotland: Ned Doig (Sunderland); Jock Drummond (Rangers); Tom Brandon (Blackburn Rovers); George Hogg (Heart of Midlothian); Jimmy Cowan (Aston Villa); Neilly Gibson (Rangers); Alex King (Heart of Midlothian); William Lambie (Queen's Park); Tommy Hyslop (Stoke); James Blessington (Celtic); Jack Bell (Everton). England: George Raikes (Oxford University); Vaughan Lodge (Corinthians); William Oakley (Corinthians); Arthur Henfrey (Corinthians); Tommy Crawshaw (Sheffield Wednesday); Jimmy Crabtree (Aston Villa); Billy Bassett (WBA); John Goodall (Derby); G. O. Smith (Corinthians); Harry Wood (Wolves); Pinky Burnup (Cambridge University). Sources differ: Attendance 51,345 (Wikipedia match box), 60,000 (its introduction), 56,500 (englandstats, londonhearts)."
+ },
+ {
+  "id": "press-1897-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-02-20",
+  "effective": "1897-02-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=59"
+  ],
+  "notes": "England 6-0 Ireland (England home), British Home Championship 1896-97, Trent Bridge, Nottingham, attendance 13,490, referee Thomas Robertson (Scotland). Scorers: England: Wheldon (3), Bloomer (2), Athersmith. England: Jack Robinson (Derby); William Oakley (Corinthians); Billy Williams (WBA); Bernard Middleditch (Corinthians); Tommy Crawshaw (Sheffield Wednesday); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Fred Wheldon (Aston Villa); Harry Bradshaw (Liverpool). Ireland: Tom Scott; Jack Ponsonby; Sam Torrans; Jack Pyper; Bob Milne; George McMaster; James Campbell; George Hall; Olphie Stanfield; Johnny Darling; James Barron. Sources differ: The Wikipedia introduction says Belfast, the match box says Trent Bridge, Nottingham (englandstats agrees). A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1897-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-03-06",
+  "effective": "1897-03-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=55"
+  ],
+  "notes": "Ireland 4-3 Wales (Ireland home), British Home Championship 1896-97, Solitude, Belfast, attendance 10,000, referee Thomas Robertson (Scotland). Scorers: Ireland: Barron, Stanfield, Pyper, Peden; Wales: Meredith (2), Jenkyns. Ireland: XI not found in any reachable source. Wales: James Trainer (Preston North End); Jim Edwards (Oswestry United); Charlie Parry (Everton); Sydney Darvell (Oxford University); Caesar Jenkyns (Small Heath); Jack Jones (Sheffield United); Billy Meredith (Manchester City); David Pugh (Wrexham); Morgan Morgan-Owen (Oxford University); Bill Nock (Newtown); John Rea (Aberystwyth Town)."
+ },
+ {
+  "id": "press-1897-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-03-20",
+  "effective": "1897-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18970320.html"
+  ],
+  "notes": "Wales 2-2 Scotland (Wales home), British Home Championship 1896-97, Racecourse Ground, Wrexham, attendance 5,000, referee Thomas Armitt (England). Scorers: Wales: Morgan-Owen, Pugh; Scotland: Ritchie (penalty), Walker. Wales: James Trainer (Preston North End); William Jones (Aberystwyth Town); John Matthias (Shrewsbury Town); Sydney Darvell (Oxford University); Jack Mates (Chirk); Jack Jones (Sheffield United); Billy Meredith (Manchester City); David Pugh (Wrexham); Morgan Morgan-Owen (Oxford University); John Rea (Aberystwyth Town); Billy Lewis (Manchester City). Scotland: John Patrick (St Mirren); John Ritchie (Queen's Park); David Gardner (Third Lanark); Bernard Breslin (Hibernian); Davie Russell (Celtic); Alexander Keillor (Dundee); Jack Kennedy (Hibernian); Pat Murray (Hibernian); James Oswald (Rangers); James McMillan (St Bernard's); Johnny Walker (Heart of Midlothian). Sources differ: Attendance 5,000 (Wikipedia) or 7,000 (londonhearts)."
+ },
+ {
+  "id": "press-1897-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-03-27",
+  "effective": "1897-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18970327.html"
+  ],
+  "notes": "Scotland 5-1 Ireland (Scotland home), British Home Championship 1896-97, Ibrox Park, Glasgow, attendance 15,000, referee James Cooper (Wales). Scorers: Scotland: McPherson (2), Gibson, McColl, King; Ireland: Pyper. Scotland: Matthew Dickie (Rangers); Duncan McLean (St Bernard's); Jock Drummond (Rangers); Neilly Gibson (Rangers); William Baird (St Bernard's); David Stewart (Queen's Park); Tommy Low (Rangers); Kitey McPherson (Rangers); Bob McColl (Queen's Park); Alex King (Celtic); William Lambie (Queen's Park). Ireland: James Thompson (Lisburn Distillery); Jack Ponsonby (Lisburn Distillery); Samuel Torrans (Linfield); Jack Pyper (Cliftonville); Robert Milne (Linfield); George McMaster (Glentoran); James Campbell (Cliftonville); Olphert Stanfield (Lisburn Distillery); James Pyper (Cliftonville); Johnny Darling (Linfield); John Peden (Linfield)."
+ },
+ {
+  "id": "press-1897-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-03-29",
+  "effective": "1897-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=60",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=57"
+  ],
+  "notes": "England 4-0 Wales (England home), British Home Championship 1896-97, Bramall Lane, Sheffield, attendance 5,000, referee Thomas Robertson (Scotland). Scorers: England: Milward (2), Needham, Bloomer. England: Billy Foulke (Sheffield United); William Oakley (Corinthians); Howard Spencer (Aston Villa); Jack Reynolds (Aston Villa); Tommy Crawshaw (Sheffield Wednesday); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Frank Becton (Liverpool); Alf Milward (Everton). Wales: James Trainer (Preston North End); John Matthias (Shrewsbury Town); Jim Edwards (Oswestry United); Tom Chapman (Grimsby Town); Jack Mates (Chirk); Jack Jones (Sheffield United); Billy Meredith (Manchester City); Joe Davies (Millwall Athletic); Grenville Morris (Swindon Town); Hugh Morris (Grimsby Town); Billy Lewis (Manchester City)."
+ },
+ {
+  "id": "press-1897-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1897-04-03",
+  "effective": "1897-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=61",
+   "https://www.londonhearts.com/scotland/games/18970403.html"
+  ],
+  "notes": "England 1-2 Scotland (England home), British Home Championship 1896-97, Crystal Palace, London, attendance 33,715, referee Richard Thomas Gough (Wales). Scorers: England: Bloomer; Scotland: Hyslop, Millar. England: Jack Robinson (Derby); William Oakley (Corinthians); Howard Spencer (Aston Villa); Jack Reynolds (Aston Villa); Tommy Crawshaw (Sheffield Wednesday); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Edgar Chadwick (Everton); Alf Milward (Everton). Scotland: John Patrick (St Mirren); Nicol Smith (Rangers); Ned Doyle (Celtic); Neilly Gibson (Rangers); Jimmy Cowan (Aston Villa); Hughie Wilson (Sunderland); Jack Bell (Everton); Jimmy Millar (Rangers); George Allan (Liverpool); Tommy Hyslop (Rangers); William Lambie (Queen's Park)."
+ },
+ {
+  "id": "press-1898-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-02-19",
+  "effective": "1898-02-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=58",
+   "https://nifootball.blogspot.com/",
+   "https://nifootball.blogspot.com/2010/11/039-16-march-1895.html"
+  ],
+  "notes": "Wales 0-1 Ireland (Wales home), British Home Championship 1897-98, The Oval (Council Field), Llandudno, attendance 6,000, referee Thomas Robertson (Scotland). Scorers: Ireland: Peden. Wales: John Morris (Chirk); Charlie Parry (Newtown); Smart Arridge (New Brighton Tower); George Williams (Chirk); John Edwards (Aberystwyth Town); Jack Jones (Tottenham Hotspur); Billy Meredith (Manchester City); Thomas Thomas (Bangor); Billy Lewis (Chester); Albert Lockley (Chirk); John Rea (Aberystwyth Town). Ireland: Tom Scott (Cliftonville); W. K. Gibson (Cliftonville); Mick Cochrane (Distillery); William Anderson (Linfield); Bob Milne (Linfield); J. Lyttle (Glentoran); James Campbell (Cliftonville); Johnnie Mercer (Distillery); James Pyper (Cliftonville); James McCashin (Cliftonville); Jack Peden (Distillery). Sources differ: Wikipedia lists no attendance or referee; 6,000 and Thomas Robertson from the Welsh archive and the Northern Ireland Statistics blog."
+ },
+ {
+  "id": "press-1898-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-03-05",
+  "effective": "1898-03-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=62"
+  ],
+  "notes": "Ireland 2-3 England (Ireland home), British Home Championship 1897-98, Solitude, Belfast, attendance 12,000, referee Thomas Robertson (Scotland). Scorers: Ireland: Pyper, McAllen; England: G. O. Smith, Athersmith, Morren. Ireland: Tom Scott; W. K. Gibson; Sam Torrans; Billy Anderson; Bob Milne; Mick Cochrane; James Campbell; Johnnie Mercer; Jack Pyper; John Peden; Joe McAllen. England: Jack Robinson (New Brighton Tower); William Oakley (Corinthians); Billy Williams (WBA); Frank Forman (Notts Forest); Tommy Morren (Sheffield United); Jimmy Turner (Stoke); Charlie Athersmith (Aston Villa); Charlie Richards (Notts Forest); G. O. Smith (Corinthians); Ben Garfield (WBA); Fred Wheldon (Aston Villa). Sources differ: Wikipedia lists no attendance or referee; 12,000 and Tom Robertson from englandstats. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1898-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-03-19",
+  "effective": "1898-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18980319.html"
+  ],
+  "notes": "Scotland 5-2 Wales (Scotland home), British Home Championship 1897-98, Fir Park, Motherwell, attendance 3,500, referee William Stacey (England). Scorers: Scotland: Gillespie (3), McKee (2); Wales: Thomas, Morgan-Owen. Scotland: William Watson (Falkirk); Nicol Smith (Rangers); Matt Scott (Airdrieonians); William Thomson (Dumbarton); Alex Christie (Queen's Park); Peter Campbell (Greenock Morton); James Gillespie (Third Lanark); Jimmy Millar (Rangers); James McKee (East Stirlingshire); Hugh Morgan (St Mirren); Robert Findlay (Kilmarnock). Wales: James Trainer (Preston North End); Charlie Parry (Newtown); Di Jones (Bolton Wanderers); Richard Jones (Leicester Fosse); Caesar Jenkyns (Walsall); Jack Jones (Tottenham Hotspur); Edwin James (Chirk); Thomas Thomas (Bangor); Morgan Morgan-Owen (Oxford University); Grenville Morris (Swindon Town); Mart Watkins (Leicester Fosse)."
+ },
+ {
+  "id": "press-1898-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-03-26",
+  "effective": "1898-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18980326.html"
+  ],
+  "notes": "Ireland 0-3 Scotland (Ireland home), British Home Championship 1897-98, Solitude, Belfast, attendance 5,000, referee John Lewis (England). Scorers: Scotland: T. Robertson, McColl, W. Stewart. Ireland: Thomas Scott (Cliftonville); William Gibson (Cliftonville); Samuel Torrans (Linfield); William Anderson (Linfield); Robert Milne (Linfield); Mick Cochrane (Lisburn Distillery); James Campbell (Cliftonville); Johnnie Mercer (Lisburn Distillery); James Pyper (Cliftonville); James McCashin (Cliftonville); John Peden (Linfield). Scotland: Kenneth Anderson (Queen's Park); Bob Kelso (Dundee); Ned Doyle (Celtic); William Thomson (Dumbarton); Davie Russell (Celtic); Alex King (Celtic); Willie Stewart (Queen's Park); John Campbell (Celtic); Bob McColl (Queen's Park); Johnny Walker (Heart of Midlothian); Tommy Robertson (Heart of Midlothian)."
+ },
+ {
+  "id": "press-1898-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-03-28",
+  "effective": "1898-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=63",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=60"
+  ],
+  "notes": "Wales 0-3 England (Wales home), British Home Championship 1897-98, Racecourse Ground, Wrexham, attendance 4,000, referee Thomas Robertson (Scotland). Scorers: England: Wheldon (2), G. O. Smith. Wales: James Trainer (Preston North End); Charlie Parry (Newtown); Smart Arridge (New Brighton Tower); John Taylor (Wrexham); Caesar Jenkyns (Walsall); Jack Jones (Tottenham Hotspur); Billy Meredith (Manchester City); Thomas Bartley (Glossop North End); Morgan Morgan-Owen (Oxford University); Mart Watkins (Leicester Fosse); Edwin James (Chirk). England: Jack Robinson (New Brighton Tower); William Oakley (Corinthians); Billy Williams (WBA); Tom Perry (WBA); Tom Booth (Blackburn); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); John Goodall (Derby); G. O. Smith (Corinthians); Fred Wheldon (Aston Villa); Fred Spiksley (Sheffield Wednesday). Sources differ: Wikipedia lists no attendance or referee; 4,000 and Thomas Robertson from englandstats and the Welsh archive."
+ },
+ {
+  "id": "press-1898-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1898-04-02",
+  "effective": "1898-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1898-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=64",
+   "https://www.londonhearts.com/scotland/games/18980402.html"
+  ],
+  "notes": "Scotland 1-3 England (Scotland home), British Home Championship 1897-98, Celtic Park, Glasgow, attendance 40,000, referee Thomas Robertson (Scotland). Scorers: Scotland: Millar; England: Wheldon, Bloomer (2). Scotland: Kenneth Anderson (Queen's Park); Jock Drummond (Rangers); Ned Doyle (Celtic); Neilly Gibson (Rangers); Jimmy Cowan (Aston Villa); Jacky Robertson (Everton); Jack Bell (Everton); John Campbell (Celtic); William Maxwell (Stoke); Jimmy Millar (Rangers); Alec Smith (Rangers). England: Jack Robinson (New Brighton Tower); Billy Williams (WBA); William Oakley (Corinthians); Frank Forman (Notts Forest); Charles Wreford-Brown (Old Carthusians); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Fred Wheldon (Aston Villa); Fred Spiksley (Sheffield Wednesday)."
+ },
+ {
+  "id": "press-1899-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-02-18",
+  "effective": "1899-02-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=65"
+  ],
+  "notes": "England 13-2 Ireland (England home), British Home Championship 1898-99, Roker Park, Sunderland, attendance 12,000-15,000, referee Alexander Hamilton (Scotland). Scorers: England: G. O. Smith (4), Settle (3), Bloomer (2), Fred Forman (2), Frank Forman, Athersmith; Ireland: McAllen (penalty), Campbell. England: Jack Hillman (Burnley); Phil Bach (Sunderland); Billy Williams (WBA); Frank Forman (Notts Forest); Jimmy Crabtree (Aston Villa); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Jimmy Settle (Bury); Fred Forman (Notts Forest). Ireland: Jim Lewis; Jack Pyper; Sam Torrans; Jack Ponsonby; Bob Milne; Mick Cochrane; James Campbell; Johnnie Mercer; Jack Waring; Jack Wattie; Joe McAllen. Sources differ: Wikipedia lists no attendance or referee; englandstats gives 12,000 to 15,000 and Alexander Hamilton (Scotland). A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1899-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-03-04",
+  "effective": "1899-03-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=61",
+   "https://nifootball.blogspot.com/",
+   "https://nifootball.blogspot.com/2010/11/039-16-march-1895.html"
+  ],
+  "notes": "Ireland 1-0 Wales (Ireland home), British Home Championship 1898-99, Grosvenor Park, Belfast, attendance 10,000, referee Charles Sutcliffe (England). Scorers: Ireland: Meldon. Ireland: James Lewis; Jack Pyper; Sam Torrans; Archie Goodall; Bob Milne; John Taggart; Tom Morrison; Philip Meldon; John Hanna; Joe McAllen; Jack Peden. Wales: James Trainer (Preston North End); Charles Thomas (Druids); Horace Blew (Wrexham); George Richards (Oswestry United); Jack Jones (Tottenham Hotspur); Edward Hughes (Everton); Fred Kelly (Wrexham); Bob Atherton (Hibernian); Edwin James (Chirk); David Davies (Brecon); William Jackson (St Helens Recreation). Sources differ: Wikipedia lists no attendance or referee; 10,000 and Charles Sutcliffe from the Welsh archive. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1899-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-03-18",
+  "effective": "1899-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18990318.html"
+  ],
+  "notes": "Wales 0-6 Scotland (Wales home), British Home Championship 1898-99, Racecourse Ground, Wrexham, attendance 12,000, referee Charles Sutcliffe (England). Scorers: Scotland: Campbell (2), McColl (3), Marshall. Wales: James Trainer (Preston North End); John Matthias (Wolverhampton Wanderers); Horace Blew (Wrexham); George Richards (Oswestry United); Jack Jones (Tottenham Hotspur); Edward Hughes (Everton); Frederick Kelly (Wrexham); Trevor Owen (Crewe Alexandra); Morgan Morgan-Owen (Oxford University); Ralph Jones (Ruabon Druids); Grenville Morris (Nottingham Forest). Scotland: Daniel McArthur (Celtic); Nicol Smith (Rangers); David Storrier (Celtic); Neilly Gibson (Rangers); Harry Marshall (Celtic); Alex King (Celtic); John Campbell (Rangers); Robert Hamilton (Rangers); Bob McColl (Queen's Park); Jack Bell (Celtic); Davidson Berry (Queen's Park)."
+ },
+ {
+  "id": "press-1899-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-03-20",
+  "effective": "1899-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=66",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=63"
+  ],
+  "notes": "England 4-0 Wales (England home), British Home Championship 1898-99, Ashton Gate, Bristol, attendance 10,000, referee Thomas Robertson (Scotland). Scorers: England: Bloomer (2), Fred Forman, Needham. England: Jack Robinson (Southampton); Harry Thickitt (Sheffield United); Billy Williams (WBA); Frank Forman (Notts Forest); Jimmy Crabtree (Aston Villa); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Jimmy Settle (Bury); Fred Forman (Notts Forest). Wales: Samuel Jones (Druids); Horace Blew (Wrexham); Smart Arridge (New Brighton Tower); George Richards (Oswestry United); Tom Buckland (Bangor); William Harrison (Wrexham); Billy Meredith (Manchester City); Jim Vaughan (Druids); Trevor Owen (Crewe Alexandra); Grenville Morris (Nottingham Forest); Bob Atherton (Hibernian). Sources differ: Wikipedia lists no attendance or referee; 10,000 and Tom Robertson from englandstats and the Welsh archive."
+ },
+ {
+  "id": "press-1899-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-03-25",
+  "effective": "1899-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/18990325.html"
+  ],
+  "notes": "Scotland 9-1 Ireland (Scotland home), British Home Championship 1898-99, Celtic Park, Glasgow, attendance 12,000, referee Charles Sutcliffe (England). Scorers: Scotland: McColl (3), Christie, Hamilton (2), Bell, Berry, Campbell; Ireland: Goodall. Scotland: Matthew Dickie (Rangers); Nicol Smith (Rangers); David Storrier (Celtic); Neilly Gibson (Rangers); Alex Christie (Queen's Park); Alex King (Celtic); John Campbell (Rangers); Robert Hamilton (Rangers); Bob McColl (Queen's Park); Davidson Berry (Queen's Park); Jack Bell (Celtic). Ireland: James Lewis (Glentoran); Samuel Swan (Linfield); Thomas Foreman (Cliftonville); William Anderson (Linfield); Archie Goodall (Derby County); John McShane (Cliftonville); George Sheehan (Bohemians); Philip Meldon (Dublin Freebooters); James Pyper (Cliftonville); James McCashin (Cliftonville); Joe McAllen (Linfield)."
+ },
+ {
+  "id": "press-1899-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1899-04-08",
+  "effective": "1899-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1899-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=67",
+   "https://www.londonhearts.com/scotland/games/18990408.html"
+  ],
+  "notes": "England 2-1 Scotland (England home), British Home Championship 1898-99, Villa Park, Birmingham, attendance 25,590, referee James Torrans (Ireland). Scorers: England: G. O. Smith, Settle; Scotland: Hamilton. England: Jack Robinson (Southampton); Harry Thickitt (Sheffield United); Jimmy Crabtree (Aston Villa); Frank Forman (Notts Forest); Rab Howell (Liverpool); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Jimmy Settle (Bury); Fred Forman (Notts Forest). Scotland: Ned Doig (Sunderland); Nicol Smith (Rangers); David Storrier (Celtic); Neilly Gibson (Rangers); Alex Christie (Queen's Park); Jacky Robertson (Southampton); John Campbell (Rangers); Robert Hamilton (Rangers); Bob McColl (Queen's Park); Hugh Morgan (Liverpool); Jack Bell (Celtic)."
+ },
+ {
+  "id": "press-1900-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-02-03",
+  "effective": "1900-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19000203.html"
+  ],
+  "notes": "Scotland 5-2 Wales (Scotland home), British Home Championship 1899-1900, Pittodrie, Aberdeen, attendance 12,500, referee Charles Sutcliffe (England). Scorers: Scotland: Bell, Wilson (2), Hamilton, A. Smith; Wales: Parry, Butler. Scotland: Matthew Dickie (Rangers); Nicol Smith (Rangers); David Crawford (Rangers); James Irons (Queen's Park); Bobby Neill (Rangers); Jacky Robertson (Rangers); Jack Bell (Celtic); David Wilson (Queen's Park); Bob McColl (Queen's Park); Robert Hamilton (Rangers); Alec Smith (Rangers). Wales: Fred Griffiths (Blackpool); Charles Thomas (Ruabon Druids); Charles Morris (Chirk); Samuel Meredith (Chirk); Jack Jones (Tottenham Hotspur); William Harrison (Wrexham); David Pugh (Lincoln City); William Butler (Ruabon Druids); Richard Jones (Bangor); Thomas Parry (Oswestry United); Mart Watkins (Aston Villa)."
+ },
+ {
+  "id": "press-1900-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-02-24",
+  "effective": "1900-02-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=65",
+   "https://nifootball.blogspot.com/",
+   "https://nifootball.blogspot.com/2010/11/039-16-march-1895.html"
+  ],
+  "notes": "Wales 2-0 Ireland (Wales home), British Home Championship 1899-1900, The Oval (Council Field), Llandudno, attendance 6,000, referee Charles Sutcliffe (England). Scorers: Wales: Parry, Meredith (penalty). Wales: Leigh Roose (Aberystwyth Town); Di Jones (Manchester City); Charlie Morris (Chirk); Sam Brookes (Llandudno); Robert Morris (Chirk); William Harrison (Wrexham); Billy Meredith (Manchester City); Bill Butler (Druids); Richard Jones (Bangor); Thomas Parry (Oswestry United); David Davies (Hereford Town). Ireland: Tom Scott; Jack Pyper; Mick Cochrane; John McShane; Archie Goodall; Hughie Maginnis; George Sheehan; Tom Morrison; Jack Kirwan; Alfie Kearns; Joe McAllen. Sources differ: Wikipedia lists no attendance or referee; 6,000 and Charles Sutcliffe from the Welsh archive. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1900-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-03-03",
+  "effective": "1900-03-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19000303.html"
+  ],
+  "notes": "Ireland 0-3 Scotland (Ireland home), British Home Championship 1899-1900, Solitude, Belfast, attendance 6,000, referee Charles Sutcliffe (England). Scorers: Scotland: Campbell (2), A. Smith. Ireland: James Lewis (Lisburn Distillery); Jack Pyper (Cliftonville); Mick Cochrane (Lisburn Distillery); John McShane (Cliftonville); John Barry (Bohemians); Hughie Maginnis (Linfield); James Campbell (Cliftonville); Johnny Darling (Linfield); Patrick McAuley (Belfast Celtic); Joe McAllen (Linfield); Alfie Kearns (Lisburn Distillery). Scotland: Harry Rennie (Heart of Midlothian); Nicol Smith (Rangers); Robert Glen (Hibernian); Neilly Gibson (Rangers); Harry Marshall (Celtic); William Orr (Celtic); Willie Stewart (Queen's Park); Bobby Walker (Heart of Midlothian); John Campbell (Celtic); Patrick Callaghan (Hibernian); Alec Smith (Rangers)."
+ },
+ {
+  "id": "press-1900-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-03-17",
+  "effective": "1900-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=68"
+  ],
+  "notes": "Ireland 0-2 England (Ireland home), British Home Championship 1899-1900, Lansdowne Road, Dublin, attendance 8,000, referee John Marshall (Scotland). Scorers: England: Johnson, Sagar (Wikipedia: Cochrane own goal, Sagar). Ireland: Matt Reilly; Jack Pyper; Mick Cochrane; John McShane; Archie Goodall; Hughie Maginnis; George Sheehan; James Campbell; Jim Pyper; Joe McAllen; Alfie Kearns. England: Jack Robinson (Southampton); Jimmy Crabtree (Aston Villa); William Oakley (Corinthians); Harry Johnson (Sheffield United); Johnny Holt (Reading); Ernest Needham (Sheffield United); Archie Turner (Southampton); Dan Cunliffe (Portsmouth); G. O. Smith (Corinthians); Charlie Sagar (Bury); Fred Priest (Sheffield United). Sources differ: Wikipedia lists no attendance or referee; 8,000 and John Marshall (Scotland) from englandstats. Scorers: englandstats Johnson and Sagar; Wikipedia Cochrane (own goal) and Sagar. A man listed without a club: the source names none."
+ },
+ {
+  "id": "press-1900-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-03-26",
+  "effective": "1900-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=69",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=66"
+  ],
+  "notes": "Wales 1-1 England (Wales home), British Home Championship 1899-1900, Arms Park, Cardiff, attendance 20,000, referee Thomas Robertson (Scotland). Scorers: Wales: Meredith; England: G. Wilson. Wales: Fred Griffiths (Blackpool); Di Jones (Manchester City); Charlie Morris (Chirk); Sam Brookes (Llandudno); Robert Morris (Chirk); William Harrison (Wrexham); Billy Meredith (Manchester City); Joe Davies (Reading); Morgan Morgan-Owen (Oxford University); Mart Watkins (Aston Villa); Thomas Parry (Oswestry United). England: Jack Robinson (Southampton); Howard Spencer (Aston Villa); William Oakley (Corinthians); Jimmy Crabtree (Aston Villa); Arthur Chadwick (Southampton); Harry Johnson (Sheffield United); Charlie Athersmith (Aston Villa); Tip Foster (Corinthians); G. O. Smith (Corinthians); Geoffrey Wilson (Corinthians); Alf Spouncer (Sheffield Wednesday). Sources differ: Wikipedia lists no attendance or referee; 20,000 and Tom Robertson from englandstats and the Welsh archive."
+ },
+ {
+  "id": "press-1900-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1900-04-07",
+  "effective": "1900-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1900-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=70",
+   "https://www.londonhearts.com/scotland/games/19000407.html"
+  ],
+  "notes": "Scotland 4-1 England (Scotland home), British Home Championship 1899-1900, Celtic Park, Glasgow, attendance 63,000, referee James Torrans (Ireland). Scorers: Scotland: McColl (3), Bell; England: Bloomer. Scotland: Harry Rennie (Heart of Midlothian); Nicol Smith (Rangers); Jock Drummond (Rangers); Neilly Gibson (Rangers); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Jack Bell (Celtic); Bobby Walker (Heart of Midlothian); Bob McColl (Queen's Park); John Campbell (Celtic); Alec Smith (Rangers). England: Jack Robinson (Southampton); William Oakley (Corinthians); Jimmy Crabtree (Aston Villa); Harry Johnson (Sheffield United); Arthur Chadwick (Southampton); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Geoffrey Wilson (Corinthians); Jack Plant (Bury). Sources differ: londonhearts gives half-time 4-1 but its goal timeline shows 3-1."
+ }
+]
