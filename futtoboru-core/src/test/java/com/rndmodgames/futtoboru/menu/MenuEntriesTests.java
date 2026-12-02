@@ -27,6 +27,7 @@ class MenuEntriesTests {
                 GameScreenId.SCHEDULE, GameScreenId.CALENDAR, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
                 GameScreenId.HISTORY, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
                 GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.CANDIDATES,
+                GameScreenId.REGISTRATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
                 screens(MenuEntries.forProfession(true)));
     }

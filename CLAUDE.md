@@ -17,6 +17,9 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    numbers are `placeholder` (D30).
 4. **Historical content (D42):** research for the 1.0 seasons (1888-89 to 1891-92) goes to the staging pack `docs/data/staging/`,
    checked with `python tools/data/validate_staging.py`; never edit `gamedata/core` for it before 15 Dec.
+5. **D46 (producer 2026-12-02):** words + 1-5 stars (spread follows the observer, `PerceptionStars`) are the rating form for
+   everything the game judges. No human testing until the playtest on Fri 4 Dec: every lane adds unit tests plus a headless
+   layout/flow test for each screen it touches.
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

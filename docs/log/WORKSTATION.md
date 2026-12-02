@@ -334,3 +334,7 @@
 - 2026-12-02 · MERGE · MD-02-viewer1 @ f9915fc1 · watch screen: `ui/Scoreboard` strip over the pitch (kit chips, score, half/minute), feed Key/Extended/Full switch (GameOptions `game.feed_level`), stats panel any time (S, pauses). Viewer only, no result change. Bundle conflict with BOOK3PRO's develop resolved by union; guards green.
 - 2026-12-02 · CLAIM · ws/RET-02b, ws/MD-02b.
 - 2026-12-02 · MERGE · R-84 @ 39bb0f24, folded (20 corrections) · Spain 2; validate 0 errors. CLAIM R-86 seasons 1905-07. Queued R-87.
+- 2026-12-02 · FIX · develop red on Jenkins #199/#200: `MenuEntriesTests.managerMenu` expected the menu without UI-REG's REGISTRATIONS (B3 3e5c9810 added the entry, not the test) → re-pinned.
+- 2026-12-02 · DECISION · D46 (producer): words + stars = rating base for everything; human testing paused until the playtest Fri 4 Dec, lanes add unit + headless screen tests; keep pushing the plan. Cleared stale claims LANE-A3/LANE-B3 (merged).
+- 2026-12-02 · NOTE · sitting-1c re-test added PT1-13 (Continue sometimes hangs, no loading indicator) and PT1-14 (red square on the venue, friendly v Chatham Town).
+- 2026-12-02 · CLAIM · ws/PT1-13-busy, ws/PT1-14-venue, ws/TEST-01-sweep.
