@@ -22,5 +22,17 @@
       "https://londonhearts.com/scores/games/189302041.html"
     ],
     "notes": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history)."
+  },
+  {
+    "id": "royal-arsenal",
+    "name": "Royal Arsenal",
+    "fullName": "Royal Arsenal Football Club",
+    "founded": 1886,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+      "https://londonhearts.com/scores/games/189103301.html"
+    ],
+    "notes": "R-26 minimal record: formed 1886 by workers at the Royal Arsenal, Woolwich (as Dial Square, renamed Royal Arsenal later that year; Woolwich Arsenal from 1891 per Wikipedia). Hearts beat Royal Arsenal 5-1 at the Invicta Grounds, Plumstead, on 30 March 1891 (London Hearts page). Needs a ground, place and history in a later lane."
   }
 ]

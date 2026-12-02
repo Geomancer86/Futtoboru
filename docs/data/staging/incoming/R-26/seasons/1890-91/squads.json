@@ -1,0 +1,70 @@
+[
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "willie-gibson-1865",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "isaac-begbie-1868",
+      "john-mcpherson-1863",
+      "johnny-hill-1860",
+      "tommy-jenkinson-1865",
+      "willie-mason-1865",
+      "davie-russell-1871",
+      "george-scott-1865",
+      "davie-baird-1869",
+      "robert-boyd-1867",
+      "jimmy-common-1865",
+      "jock-fairbairn-1871",
+      "john-stirling-1865",
+      "willie-taylor-1869",
+      "john-waterston-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html, https://londonhearts.com/scores/games/189101011.html, https://londonhearts.com/scores/games/189101021.html, https://londonhearts.com/scores/games/189101031.html, https://londonhearts.com/scores/games/189103301.html"
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-quigley-1865",
+      "sandy-mcmahon-1870",
+      "james-blessington-1865-2",
+      "james-mcghee-1865-2"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html"
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "gregory-ground",
+    "players": [
+      "bill-brown-1865",
+      "jack-earp-1865",
+      "adam-scott-1865",
+      "albert-smith-1869",
+      "thomas-jeacock-1865",
+      "tinsley-lindley-1865",
+      "tich-smith-1865",
+      "alex-higgins-1863",
+      "alexander-rowan-1865",
+      "arthur-shaw-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189101031.html"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "edmund-bee-1865",
+      "peter-connolly-1865",
+      "william-stewart-1865",
+      "bill-julian-1865",
+      "albert-christmas-1865",
+      "david-howat-1865",
+      "humphrey-barbour-1865",
+      "david-h-gloak-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189103301.html"
+  }
+]
