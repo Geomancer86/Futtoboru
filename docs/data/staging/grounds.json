@@ -4743,5 +4743,49 @@
       "https://es.wikipedia.org/wiki/Estadio_Municipal_de_Riazor"
     ],
     "notes": "R-147: the es page gives 28 October 1944 in its infobox and 29 October 1944 in its text. Capacity 37,000 seats at the start, 60,000 with standing. Coordinates the page prints: 43.368667, -8.417372."
+  },
+  {
+    "id": "stade-henri-jooris-lille",
+    "name": "Stade Henri-Jooris",
+    "opened": 1902,
+    "capacity": 15000,
+    "description": "Ground of Olympique Lillois (1907-44) and Lille OSC (1944-74) in Lille, able to hold 15,000. It hosted the 1938 World Cup quarter-final Hungary 2-0 Switzerland on 12 June 1938 (15,000), had a roof collapse at the February 1946 Lens-Lille derby that injured 53 spectators, and was demolished in 1975 when Lille OSC moved to the Stade Grimonprez-Jooris.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Henri-Jooris"
+    ],
+    "notes": "R-146: infobox opening 1902; coordinates printed on the page 50.63750 N, 3.03611 E (not staged: no field). No record attendance on the page."
+  },
+  {
+    "id": "stade-amedee-prouvost-wattrelos",
+    "name": "Stade Amedee-Prouvost",
+    "opened": 1927,
+    "capacity": 16000,
+    "description": "Ground in Wattrelos (rue Charles Castermant) near Roubaix, built in 1923 with money from the sponsor Albert Prouvost and officially opened in September 1927; stands of 1935 and 1936 brought it to 9,000 covered seats and 7,000 standing places. Home of FC Roubaix (1923-29), Excelsior Roubaix (1929-45) and CO Roubaix-Tourcoing (1945-70).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Am%C3%A9d%C3%A9e-Prouvost"
+    ],
+    "notes": "R-146: capacity 16,000 is the sum of the two figures the page prints (9,000 covered seats + 7,000 standing); coordinates on the page 50 42 14 N, 3 11 42 E (not staged). The 1929 Paris-Roubaix finish ended in chaos here and the race never returned. The page says it was translated from French."
+  },
+  {
+    "id": "stade-chaban-delmas-bordeaux",
+    "name": "Stade Chaban-Delmas (Parc Lescure)",
+    "opened": 1938,
+    "capacity": 34462,
+    "description": "Bordeaux stadium rebuilt and opened on 12 June 1938 for the World Cup on the site of a cycle track opened on 30 March 1924; home of Girondins de Bordeaux from 1938 to 2015. At the 1938 World Cup it hosted a quarter-final (Brazil 1-1 Czechoslovakia a.e.t., replay 2-1 on 14 June) and the third-place match (Brazil 4-2 Sweden, 19 June).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Chaban-Delmas"
+    ],
+    "notes": "R-146: capacity 34,462 and the record 40,211 (24 April 1985, Girondins-Juventus) are the page's late figures, not 1938 ones; coordinates 44 49 45 N, 0 35 52 W (not staged)."
+  },
+  {
+    "id": "stade-felix-bollaert-lens",
+    "name": "Stade Felix-Bollaert",
+    "opened": 1932,
+    "capacity": 38223,
+    "description": "Ground of RC Lens, inaugurated in 1932 and now named Stade Bollaert-Delelis.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RC_Lens"
+    ],
+    "notes": "R-146: the 38,223 capacity is the infobox figure for the present Bollaert-Delelis; the page gives no 1930s-40s capacity."
   }
 ]

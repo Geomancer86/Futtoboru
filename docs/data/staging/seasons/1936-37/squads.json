@@ -196,5 +196,39 @@
       "herbert-gabriel-1865"
     ],
     "notes": "R-143: XI of the Tschammerpokal final of 1937-01-03 (https://de.wikipedia.org/wiki/Tschammerpokal_1936). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "sochaux",
+    "players": [
+      "laurent-di-lorto-1909",
+      "gabriel-lalloue-1908",
+      "etienne-mattler-1905",
+      "maxime-lehmann-1906",
+      "janos-szabo-1912",
+      "roger-hug-1913",
+      "miguel-angel-lauri-1908",
+      "vojtech-bradac-1913",
+      "roger-courtois-1912",
+      "andre-abegglen-1909",
+      "bernard-williams-1908"
+    ],
+    "notes": "R-146: the XI of the 1937 Coupe de France final only (1937 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1936-1937 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "francois-mayer-1865",
+      "alphonse-lohr-1865",
+      "lucien-halter-1911",
+      "alexander-schwartz-1865",
+      "karl-humenberger-1906",
+      "henri-roessler-1910",
+      "fritz-keller-1913",
+      "johann-hoffmann-1908",
+      "oskar-rohr-1912",
+      "oscar-heisserer-1914",
+      "ernest-waechter-1865"
+    ],
+    "notes": "R-146: the XI of the 1937 Coupe de France final only (1937 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1936-1937 ; see the final event for scorers and the coach."
   }
 ]

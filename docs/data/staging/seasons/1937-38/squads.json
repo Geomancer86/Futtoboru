@@ -226,5 +226,39 @@
       "stanislaus-kobierski-1910"
     ],
     "notes": "R-143: XI of the Tschammerpokal final of 1938-01-09 (https://de.wikipedia.org/wiki/Tschammerpokal_1937). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "jaguare-vasconcellos-1865",
+      "abdelkader-ben-bouali-1912",
+      "henri-conchy-1908",
+      "jean-bastien-1915",
+      "ferdinand-bruhin-1908",
+      "joseph-gonzales-1907",
+      "emile-zermani-1865",
+      "franciszek-olejniczak-1910",
+      "mario-zatelli-1912",
+      "emmanuel-aznar-1915",
+      "willy-kohut-1865"
+    ],
+    "notes": "R-146: the XI of the 1938 Coupe de France final only (1938 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1937-1938 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "fc-metz",
+    "players": [
+      "charles-kappe-1865",
+      "henri-nock-1865",
+      "charles-zehren-1910",
+      "nicolas-hibst-1915",
+      "charles-fosset-1910",
+      "marcel-marchal-1913",
+      "jean-lauer-1916",
+      "ignace-kowalczyk-1913",
+      "marcel-muller-1916",
+      "karl-hes-1865",
+      "albert-rohrbacher-1910"
+    ],
+    "notes": "R-146: the XI of the 1938 Coupe de France final only (1938 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1937-1938 ; see the final event for scorers and the coach."
   }
 ]

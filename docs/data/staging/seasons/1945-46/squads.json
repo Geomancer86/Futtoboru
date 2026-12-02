@@ -50,5 +50,39 @@
     ],
     "ground": "chamartin-madrid-1924",
     "notes": "R-147: Zamora Trophy of 1945-46 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1945%E2%80%9346_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "georges-hatz-1917",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "marceau-somerlinck-1922",
+      "francois-bourbotte-1913",
+      "roger-carre-1921",
+      "jean-baratte-1923",
+      "bolek-tempowski-1921",
+      "roger-vandooren-1923",
+      "rene-bihel-1916",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1946 Coupe de France final only (1946 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1945-1946 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "red-star-fc",
+    "players": [
+      "robert-germain-1925",
+      "fernand-planques-1914",
+      "roger-mindonnet-1924",
+      "justo-nuevo-1922",
+      "paul-bersoulle-1918",
+      "lucien-leduc-1918",
+      "ben-mohammed-kadmiri-1865",
+      "rene-lozia-1865",
+      "alfred-aston-1912",
+      "andre-simonyi-1914",
+      "albert-moulet-1914"
+    ],
+    "notes": "R-146: the XI of the 1946 Coupe de France final only (1946 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1945-1946 ; see the final event for scorers and the coach."
   }
 ]

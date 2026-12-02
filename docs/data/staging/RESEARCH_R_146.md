@@ -30,3 +30,31 @@ Dead (404): en Belgium and Netherlands national team results pages, nl Lijst van
 1. Dutch national team 1935-50 (nl "Nederlands voetbalelftal" year pages or the KNVB archive) with XIs, plus the Dutch and Belgian clubs' histories for Ajax/Feyenoord post-war and Beerschot/Daring/Lierse 1935-45.
 2. French Division 1 squads 1945-50 from club pages and the French wartime federal teams' rosters; Division 2 champions and promotions.
 3. Coupe de France earlier rounds and the Dutch/Belgian cup finals with XIs where fr/nl Wikipedia season pages print them.
+
+## Fold (R-146, 2026-12-02)
+- `incoming/R-146/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 157 new, 0 identical, 4 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 196 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935-36/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939-40/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940-41/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941-42/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942-43/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944-45/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945-46/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947-48/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - era/events.json: `press-1937-0321-germany-v-france` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1937-0425-germany-v-belgium` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1937-0523-france-v-ireland` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1939-0129-belgium-v-germany` differs from the top-level record (top-level kept, sources/notes merged)

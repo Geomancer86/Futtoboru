@@ -174,5 +174,39 @@
       "adolf-urban-1914"
     ],
     "notes": "R-143: XI of the Tschammerpokal final of 1935-12-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1935). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "rudi-hiden-1909",
+      "maurice-dupuis-1914",
+      "raoul-diagne-1910",
+      "maurice-banide-1905",
+      "auguste-jordan-1909",
+      "edmond-delfour-1907",
+      "henri-ozenne-1909",
+      "fred-kennedy-1902",
+      "roger-couard-1911",
+      "emile-veinante-1907",
+      "jules-mathe-1915"
+    ],
+    "notes": "R-146: the XI of the 1936 Coupe de France final only (1936 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1935-1936 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "fco-charleville",
+    "players": [
+      "julien-darui-1916",
+      "alphonse-languillat-1865",
+      "helenio-herrera-1910",
+      "pierre-brembilla-1914",
+      "karl-mrkvicka-1865",
+      "armand-frelin-1909",
+      "charles-woerth-1865",
+      "augustin-dujardin-1865",
+      "marcel-dufrasse-1865",
+      "erich-bieber-1910",
+      "georges-merveille-1865"
+    ],
+    "notes": "R-146: the XI of the 1936 Coupe de France final only (1936 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1935-1936 ; see the final event for scorers and the coach."
   }
 ]

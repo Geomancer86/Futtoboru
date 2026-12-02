@@ -471,3 +471,4 @@
 - 2026-12-02 · MERGE · R-144 @ f891e883, folded · Scotland births sweep 11/855 (Wikidata ceiling reached); validate 0 errors. CLAIM R-146 Western Europe 1935-50.
 - 2026-12-02 · MERGE · R-143 @ 2c00c1b1, folded · Germany 1933-50; validate 0 errors. CLAIM R-147 Spain 1940-50.
 - 2026-12-02 · MERGE · R-145 @ 71fc7672, folded (455 corrections) · England births sweep 232/924; validate 0 errors. CLAIM R-148 births sweep 3.
+- 2026-12-02 · MERGE · R-147 @ 726bd089 (Spain 1940-50) and R-146 @ a32f4947 (Western Europe 1935-50), folded; validate 0 errors. CLAIM R-149 Scandinavia 1900-50, R-150 Olympics 1948+1952.
