@@ -1,0 +1,274 @@
+{
+ "club": {
+  "fc-dnipro": {
+   "hook": "El club de Dnipró que ganó dos ligas soviéticas y perdió la final de la Europa League de 2015.",
+   "history": [
+    "El FC Dnipro se fundó en 1918 por la fábrica Petrovsky con el nombre de BRIT y jugó después como Petrovets, Stal y Metalurh antes de adoptar el nombre Dnepr (Dnipro) en 1961. Ganó la Liga soviética en 1983 y 1988 y la Copa soviética en 1988-89.",
+    "Perdió la final de la Copa de Ucrania en 1994-95, 1996-97 y 2003-04 y la final de la Europa League de 2015; jugó en el Dnipro-Arena desde 2008 y se disolvió en 2019."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Dnipro"
+   ]
+  },
+  "fc-arsenal-kyiv": {
+   "hook": "El club del ejército de Kiev de los años noventa, el CSKA Kiev, rebautizado Arsenal en 2001.",
+   "history": [
+    "El club se creó el 14 de julio de 1925 como club deportivo de la fábrica Arsenal de Kiev y, tras los años soviéticos, apareció en 1993 como Borysfen de Boryspil. Pasó a ser CSKA-Borysfen en 1994, CSKA Kiev en 1996 y Arsenal Kiev en 2001.",
+    "Como CSKA Kiev perdió las finales de la Copa de Ucrania de 1998 y 2001; ganó la Primera Liga de Ucrania en 2017-18."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+   ]
+  },
+  "molde-fk": {
+   "hook": "El club noruego de Molde que ganó la copa de 1994 y cinco ligas.",
+   "history": [
+    "El Molde se fundó el 19 de junio de 1911 como International y adoptó el nombre Molde Fotballklubb en 1915. Juega en el Aker Stadion, inaugurado en 1998 y con capacidad para 11.249 espectadores.",
+    "Ganó la Copa de Noruega en 1994 contra el Lyn y de nuevo en 2005, 2013, 2014, 2022 y 2023, y perdió las finales de 1982, 1989 y 2009; sus ligas son las de 2011, 2012, 2014, 2019 y 2022."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Molde_FK"
+   ]
+  },
+  "viking-fk": {
+   "hook": "El club de Stavanger, campeón de la copa noruega en 1989 y 2001.",
+   "history": [
+    "El Viking se fundó el 10 de agosto de 1899 en Stavanger como Idrætsklubben Viking. Se mudó al Viking Stadion, con capacidad para 15.900 espectadores, al comienzo de la temporada 2004.",
+    "Ganó la Copa de Noruega en 1953, 1959, 1979, 1989, 2001 y 2019 y perdió las finales de 1933, 1947, 1974, 1984 y 2000; ganó la primera división en 1957-58, de 1972 a 1975, 1979, 1982, 1991 y 2025."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viking_FK"
+   ]
+  },
+  "sk-brann": {
+   "hook": "El club de Bergen con tres ligas y siete copas noruegas.",
+   "history": [
+    "El SK Brann se fundó el 26 de septiembre de 1908 en Bergen como Ski- og Fotboldklubben Brann. Su estadio, el Brann Stadion, se inauguró el 25 de mayo de 1919 y tiene capacidad para 17.950 espectadores.",
+    "Ganó la liga en 1961-62, 1963 y 2007 y la Copa de Noruega en 1923, 1925, 1972, 1976, 1982, 2004 y 2022, y perdió diez finales de copa, entre ellas las de 1995 y 1999."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Brann"
+   ]
+  },
+  "fk-bodo-glimt": {
+   "hook": "El club de Bodø, al norte del círculo polar, campeón de copa en 1993.",
+   "history": [
+    "El Bodø/Glimt se fundó el 19 de septiembre de 1916 como Glimt en Bodø y lleva su nombre actual desde 1948. Juega en el Aspmyra Stadion, con capacidad para 8.270 espectadores.",
+    "Ganó la Copa de Noruega en 1975 y 1993 y la primera división en 2020, 2021, 2023 y 2024."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt"
+   ]
+  },
+  "valerenga-fotball": {
+   "hook": "El club de Oslo, campeón de la copa noruega en 1997 y 2002.",
+   "history": [
+    "El Vålerenga se fundó el 29 de julio de 1913 en Oslo como Idrettslaget Spring, pasó a llamarse Vaalerengens Idrættsforening un año después y se llama Vålerenga desde 1990.",
+    "Ganó la liga en 1965, 1981, 1983, 1984 y 2005 y la Copa de Noruega en 1980, 1997, 2002 y 2008, y perdió las finales de 1983 y 1985. Su estadio, el Intility Arena, se abrió en 2017."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+   ]
+  },
+  "stabaek-fotball": {
+   "hook": "El club de Bærum que ganó la copa noruega en 1998 y la liga en 2008.",
+   "history": [
+    "El Stabæk Fotball se fundó el 16 de marzo de 1912 en Bærum; su nombre es una grafía antigua del barrio de Stabekk, donde nació.",
+    "Ganó la Copa de Noruega en 1998, perdió la final de 2008 y ganó la liga en 2008."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stab%C3%A6k_Fotball"
+   ]
+  },
+  "stromsgodset-if": {
+   "hook": "El club de Drammen que ganó la copa noruega en 1991 y perdió las finales de 1993 y 1997.",
+   "history": [
+    "El Strømsgodset Idrettsforening se fundó el 10 de febrero de 1907 en Drammen.",
+    "Ganó la liga en 1970 y 2013 y la Copa de Noruega en 1969, 1970, 1973, 1991 y 2010, y perdió las finales de 1993 y 1997."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Str%C3%B8msgodset_IF"
+   ]
+  },
+  "debreceni-vsc": {
+   "hook": "El club ferroviario húngaro de Debrecen, campeón de copa en 1999 y 2001.",
+   "history": [
+    "El Debrecen se fundó el 12 de marzo de 1902 como Egyetértés Football Club y pasó a ser el Debreceni Vasutas, el club de los ferroviarios, en 1912; se llama Debreceni VSC desde 1999. Jugó en el campo de la calle Oláh Gábor de 1989 a 2014 y hoy juega en el Nagyerdei Stadion, abierto el 1 de mayo de 2014.",
+    "Ganó la Copa de Hungría en 1998-99 y 2000-01 y siete ligas entre 2004-05 y 2013-14."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Debreceni_VSC"
+   ]
+  },
+  "botev-plovdiv": {
+   "hook": "El club de Plovdiv, campeón en 1929 y 1967, que jugó veinte años como Trakia.",
+   "history": [
+    "El Botev Plovdiv se fundó el 11 de marzo de 1912 en Plovdiv como Hristo Botyov Futbolno druzhestvo. Se llamó Trakia de 1968 a 1989, cuando recuperó el nombre de Botev.",
+    "Ganó la liga búlgara en 1929 y 1967 y la Copa de Bulgaria en 1962 y 1981, y juega en el Stadion Hristo Botev, cuya reconstrucción se inauguró el 14 de mayo de 1961."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+   ]
+  },
+  "pfc-naftex-burgas": {
+   "hook": "El club industrial de Burgas que jugó como Neftochimic hasta 2001 y se disolvió en 2009.",
+   "history": [
+    "El club de Burgas se creó en 1962 como Stroitel, adoptó el nombre de Neftochimic en 1964 y el de DSF Neftochimic en 1981, y fue rebautizado Naftex el 16 de diciembre de 2001. Jugaba en el estadio Lazur, terminado en 1967.",
+    "Ganó la Copa de la Liga Profesional en 1997 y se disolvió el 6 de julio de 2009; otro club, el PFC Neftochimic Burgas, se proclama su sucesor."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+   ]
+  },
+  "fc-hradec-kralove": {
+   "hook": "El club bohemio que ganó la Copa Checa en 1995.",
+   "history": [
+    "El club se fundó en 1905 como SK Hradec Králové y llevó nombres de empresa y de Spartak durante el comunismo, para volver a ser SK Hradec Králové en 1994 y FC Hradec Králové en 2005. Juega en el Malšovická aréna, con capacidad para 9.300 espectadores.",
+    "Fue campeón de Checoslovaquia en 1959-60 y ganó la Copa Checa en 1994-95."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+   ]
+  },
+  "fk-jablonec": {
+   "hook": "El club de Jablonec nad Nisou que ganó la Copa Checa en 1998.",
+   "history": [
+    "El FK Jablonec se fundó en 1945 en Jablonec nad Nisou y ha usado muchos nombres, entre ellos FK Jablonec 97 desde 1998 y FK Baumit Jablonec desde 2008. Juega en el Stadion Střelnice, con capacidad para 5.690 espectadores.",
+    "Ganó la Copa Checa en 1997-98 y 2012-13."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+   ]
+  },
+  "1-fk-drnovice": {
+   "hook": "El club de una aldea de Moravia del Sur que llegó a dos finales de la Copa Checa en los noventa.",
+   "history": [
+    "El club se fundó en 1932 en la aldea de Drnovice, en Moravia del Sur, y en los años noventa jugó como FC Petra Drnovice. Su Sportovní areál tiene capacidad para 6.616 espectadores.",
+    "Perdió las finales de la Copa Checa de 1995-96 y 1997-98 y fue tercero de la Primera Liga en 1999-2000."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+   ]
+  },
+  "hnk-cibalia": {
+   "hook": "El club de Vinkovci que perdió la final de la Copa de Croacia de 1999.",
+   "history": [
+    "El Cibalia se fundó el 7 de mayo de 1919 en Vinkovci como HGŽK Cibalia y jugó como NK Dinamo Vinkovci de 1945 a 1990.",
+    "Perdió la final de la Copa de Croacia de 1999, ganó la Segunda Liga croata en 1997-98 y fue tercero de la Primera Liga en 2009-10."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/HNK_Cibalia"
+   ]
+  },
+  "ks-amica-wronki": {
+   "hook": "El equipo de Wronki que ganó tres copas polacas seguidas.",
+   "history": [
+    "El KS Amica Wronki se fundó el 21 de junio de 1992 en Wronki a partir del Błękitni Wronki y del LZS Czarni Wromet Wróblewo, y se disolvió el 15 de junio de 2007. Su estadio de Wronki tiene capacidad para 5.296 espectadores.",
+    "Ganó la Copa de Polonia en 1997-98, 1998-99 y 1999-2000, perdió la final de 2001-02 y ganó la Supercopa de Polonia en 1998 y 1999."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Amica_Wronki"
+   ]
+  },
+  "fc-anzhi-makhachkala": {
+   "hook": "El club de Daguestán que perdió la final de la Copa de Rusia de 2001 ante el Lokomotiv en los penaltis.",
+   "history": [
+    "El Anzhi se fundó en 1991 en Majachkalá, en Daguestán; su nombre es un nombre antiguo de la ciudad. Su estadio, el Anzhi Arena, se abrió en 2003.",
+    "Ganó la Primera División rusa en 1999 y 2009 y perdió la final de la Copa de Rusia de 2001 ante el Lokomotiv de Moscú en los penaltis."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Anzhi_Makhachkala"
+   ]
+  },
+  "fc-karpaty-lviv": {
+   "hook": "El club de Leópolis que ganó la Copa soviética de 1969.",
+   "history": [
+    "El Karpaty se fundó el 18 de enero de 1963 en Leópolis como Silmash y juega en el estadio Ukraina, abierto en 1963 como estadio Druzhba.",
+    "Ganó la Copa soviética en 1969, fue tercero en 1997-98, su mejor puesto en la liga ucraniana, y perdió las finales de la Copa de Ucrania de 1992-93 y 1998-99."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Karpaty_Lviv"
+   ]
+  },
+  "fc-kryvbas-kryvyi-rih": {
+   "hook": "El club minero de Kryvyi Rih que perdió la final de la Copa de Ucrania de 2000.",
+   "history": [
+    "El Kryvbas se fundó en 1959 en Kryvyi Rih, jugó antes como Avanhard y Hirnyk y adoptó el nombre de Kryvbas en 1966; el club actual data de 2020.",
+    "Ganó el campeonato de la RSS de Ucrania en 1971, 1975, 1976 y 1981, la Primera Liga de Ucrania en 1992 y perdió la final de la Copa de Ucrania en 2000."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Kryvbas_Kryvyi_Rih"
+   ]
+  },
+  "fk-vojvodina": {
+   "hook": "El club de Novi Sad que perdió la final de copa de 1996-97 y ganó la liga yugoslava en 1966 y 1989.",
+   "history": [
+    "El Vojvodina se fundó el 6 de marzo de 1914 en Novi Sad y juega en el estadio Karađorđe, rebautizado en 2007.",
+    "Ganó la Primera Liga yugoslava en 1965-66 y 1988-89, perdió la final de la Copa de Serbia y Montenegro de 1996-97 y ganó la Copa de Serbia en 2013-14 y 2019-20."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Vojvodina"
+   ]
+  },
+  "fk-napredak-krusevac": {
+   "hook": "El club de Kruševac que perdió la final de la copa yugoslava de 2000.",
+   "history": [
+    "El Napredak se fundó el 8 de diciembre de 1946 en Kruševac por la fusión del Zakić, el Badža y el 14. Oktobar. Su estadio Mladost se construyó en 1976 y hoy tiene capacidad para 10.331 espectadores.",
+    "Perdió la final de la Copa de Serbia y Montenegro de 1999-2000 y ganó la Segunda Liga en 1999-2000 y 2002-03."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Napredak_Kru%C5%A1evac"
+   ]
+  },
+  "fk-smederevo": {
+   "hook": "El Sartid de Smederevo, el club de la siderurgia que ganó la copa de 2003.",
+   "history": [
+    "El club se fundó el 6 de mayo de 1924 en Smederevo y se llamó Sartid Smederevo de 1992 a 2004, por la siderurgia. Su estadio, abierto en 1930, tiene capacidad para 17.200 espectadores.",
+    "Ganó la Segunda Liga de la RF de Yugoslavia en 1996-97, perdió la final de la Copa yugoslava de 2001-02 ante el Estrella Roja y ganó la Copa de Serbia y Montenegro en 2002-03."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Smederevo"
+   ]
+  },
+  "fc-nyva-vinnytsia": {
+   "hook": "El club de Vinnytsia que perdió la final de la Copa de Ucrania de 1996.",
+   "history": [
+    "El Nyva Vinnytsia se fundó en 1958 como Lokomotyv Vinnytsia y juega en el Estadio Central de la Ciudad, con capacidad para 24.000 espectadores. La página dice que se disolvió en 2005 y 2012 y se refundó en 2015.",
+    "Ganó la Primera Liga de Ucrania en 1992-93 y perdió la final de la Copa de Ucrania de 1995-96."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Nyva_Vinnytsia"
+   ]
+  },
+  "kfc-lommel-sk": {
+   "hook": "El club de Limburgo que fue quinto en la primera división belga en 1997.",
+   "history": [
+    "El KFC Lommel SK se fundó en 1932 en Lommel, en Limburgo, y usa su nombre actual desde 1968.",
+    "Ganó la segunda división belga en 1992 y 2000-01 y fue quinto de la primera en 1997."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.F.C._Lommel_S.K."
+   ]
+  },
+  "acf-gloria-bistrita": {
+   "hook": "El club transilvano que ganó la copa rumana en 1994.",
+   "history": [
+    "El Gloria Bistrița se fundó el 6 de julio de 1922 en Bistrița y jugaba en el estadio Jean Pădureanu, abierto en 1930 y con capacidad para 7.800 espectadores. Se disolvió en 2015.",
+    "Ganó la Copa de Rumanía en 1993-94, perdió la final de 1995-96, ganó la Copa de la Liga en 2000 y fue tercero en la liga en 2002-03."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+   ]
+  },
+  "gks-katowice": {
+   "hook": "El club de Katowice que perdió las finales de la copa polaca de 1995 y 1997.",
+   "history": [
+    "El GKS Katowice se fundó el 27 de febrero de 1964 en Katowice y jugó como Dospel Katowice de 2003 a 2004. Su Arena Katowice tiene capacidad para 15.048 espectadores.",
+    "Ganó la Copa de Polonia en 1985-86, 1990-91 y 1992-93 y perdió las finales de 1994-95 y 1996-97; fue subcampeón de liga cuatro veces, en 1987-88, 1988-89, 1991-92 y 1993-94."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GKS_Katowice"
+   ]
+  }
+ }
+}
