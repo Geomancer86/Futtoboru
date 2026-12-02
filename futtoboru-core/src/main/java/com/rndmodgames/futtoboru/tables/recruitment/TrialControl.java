@@ -36,20 +36,25 @@ public final class TrialControl {
         VisTable cell = new VisTable(true);
         Trial open = Trials.open(save, club.getId(), man.getId());
         if (open != null) {
-            cell.add(secondary(LanguageModLoader.format("trial_on", GameFormat.mediumDate(open.getMatchDate())))).left();
+            cell.add(secondary(LanguageModLoader.format("trial_on", GameFormat.mediumDate(open.getMatchDate()))))
+                    .width(UiTheme.size("col.wide")).left();
             return cell;
         }
         Trial last = Trials.latest(save, club.getId(), man.getId());
         if (last != null && last.isPlayed()) {
             cell.add(secondary(LanguageModLoader.format("trial_done",
-                    LanguageModLoader.getValue(Trials.wordsKey(last.getMarkTenths()))))).left();
+                    LanguageModLoader.getValue(Trials.wordsKey(last.getMarkTenths())))))
+                    .width(UiTheme.size("col.wide")).left();
             return cell;
         }
         Match friendly = Trials.nextFriendly(save, club, today);
         VisTextButton button = new VisTextButton(LanguageModLoader.getValue("trial_button"));
         button.setDisabled(friendly == null || isOwnMan(save, man));
         if (friendly == null) {
-            cell.add(secondary(LanguageModLoader.getValue("trial_none"))).left();
+            // TEST-01 sweep: the reason on the disabled button's tooltip; as a label it widened every candidate row
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "trial_none");
+        } else if (isOwnMan(save, man)) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "trial_own_man");
         }
         button.addListener(new ChangeListener() {
             @Override
@@ -77,6 +82,7 @@ public final class TrialControl {
     private static VisLabel secondary(String text) {
         VisLabel l = new VisLabel(text);
         l.setColor(UiTheme.color("text.secondary"));
+        l.setWrap(true);
         return l;
     }
 

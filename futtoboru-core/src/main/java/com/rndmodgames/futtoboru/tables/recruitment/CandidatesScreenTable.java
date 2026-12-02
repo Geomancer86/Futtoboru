@@ -273,7 +273,7 @@ public class CandidatesScreenTable extends VisTable {
                 trainer.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left().row();
                 VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
                 detail.setWrap(true);
-                trainer.add(detail).left().width(UiTheme.size("col.club")).row();
+                trainer.add(detail).left().width(UiTheme.size("col.candidate.trainer")).row();
                 boolean keeper = p.getPosition() == Position.GOALKEEPER;
                 trainer.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
                         .padTop(UiTheme.space("xxs")).row();
@@ -286,9 +286,9 @@ public class CandidatesScreenTable extends VisTable {
             if (!judges.isEmpty()) {
                 VisLabel said = new VisLabel(judges.substring(1));
                 said.setWrap(true);
-                trainer.add(said).left().width(UiTheme.size("col.club")).padTop(UiTheme.space("xxs")).row();
+                trainer.add(said).left().width(UiTheme.size("col.candidate.trainer")).padTop(UiTheme.space("xxs")).row();
             }
-            rows.add(trainer).left().top().width(UiTheme.size("col.club"));
+            rows.add(trainer).left().top().width(UiTheme.size("col.candidate.trainer"));
             // what the committee favours
             VisLabel committee = new VisLabel(CandidateSourcesText.committeeLine(v.committee())
                     + (r.favoured() ? "\n" + text("opinion_favours") : ""));
