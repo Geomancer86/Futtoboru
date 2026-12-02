@@ -16,7 +16,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
 | WS fix: PT1-14 red square on the venue (friendly v Chatham Town) | WORKSTATION | `ws/PT1-14-venue` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
-| TRN-01 engage and dismiss the trainer: advert, applicants in words, committee votes the wage, a week's notice (+TRN-02 AI side) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/TRN-01` | 2026-12-02 |
+| MOR-04 a word with a man: praise, warn, promise a place; promises remembered in the minute book (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-04` | 2026-12-02 |
 | SQD-03 open to offers: a circular names the men you would let go; AI clubs approach each other's men (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SQD-03` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 

@@ -129,6 +129,12 @@ public class ExpenseCalculator {
         BigDecimal pitchUpkeep = calculatePitchMaintenance(stadiumValue, gameDate, monthlyRandom);
         BigDecimal equipment = calculateMaterialsEquipment(rosterSize, monthlyRandom);
         BigDecimal[] staff = calculateStaffWages(stadiumCapacity, monthlyRandom);
+        // TRN-01: a trainer the committee engaged is paid the wage it agreed (the draw above is still made)
+        Integer agreedPence = game != null && game.getCurrentGame() != null
+                ? game.getCurrentGame().getTrainerWages().get(String.valueOf(club.getId())) : null;
+        if (agreedPence != null) {
+            staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
+        }
         BigDecimal admin = calculateAdministrativeExpenses(rosterSize, monthlyRandom);
         BigDecimal[] other = calculateOtherExpenses(monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);
