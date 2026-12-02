@@ -8023,9 +8023,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
       "https://en.wikipedia.org/wiki/Ninian_Park",
-      "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1925_FA_Cup_final"
     ],
-    "notes": "R-105: founded 1899 as Riverside AFC (meeting at the Cardiff home of the lithographic artist Bartley Wilson, to keep Riverside Cricket Club's men fit in winter), first ground Sophia Gardens; Cardiff & District League 1900; South Wales League 1906; permission to take the name Cardiff City granted 1908 (refused 1905 although Cardiff became a city that year); professional and in the Southern League Division Two from 1910 with Ninian Park (opened with a friendly v Aston Villa, 1 Sep 1910, lost 2-1, about 7,000; first competitive match 24 Sep 1910, 4-1 v Ton Pentre); first manager Davy McDougall (player-manager), Fred Stewart from 1911 (first professional Jack Evans from Cwmparc; John Burton, George Burton, Billy Hardy came with League experience). Division Two champions 1912-13 (18-5-1, 54-15, 41 points) and promoted to Division One; Welsh Cup 1911-12 (3-0 v Pontypridd after 0-0) and 1919-20 (2-1 v Wrexham). Elected to the Football League Second Division in 1920 (the only Southern League club to apply); first League match 28 Aug 1920, 5-2 v Stockport County; second in 1920-21 behind Birmingham on goal average (promoted), FA Cup semi-final. Conflict: the Cardiff club page says Stewart's side won Division Two 'in the second season'; the Southern League 1912-13 table puts the title in the third (the table is used). Wikipedia's wording 'Fred Stewart/Davies' in the brief was Len Davies, a player."
+    "notes": "R-105: founded 1899 as Riverside AFC (meeting at the Cardiff home of the lithographic artist Bartley Wilson, to keep Riverside Cricket Club's men fit in winter), first ground Sophia Gardens; Cardiff & District League 1900; South Wales League 1906; permission to take the name Cardiff City granted 1908 (refused 1905 although Cardiff became a city that year); professional and in the Southern League Division Two from 1910 with Ninian Park (opened with a friendly v Aston Villa, 1 Sep 1910, lost 2-1, about 7,000; first competitive match 24 Sep 1910, 4-1 v Ton Pentre); first manager Davy McDougall (player-manager), Fred Stewart from 1911 (first professional Jack Evans from Cwmparc; John Burton, George Burton, Billy Hardy came with League experience). Division Two champions 1912-13 (18-5-1, 54-15, 41 points) and promoted to Division One; Welsh Cup 1911-12 (3-0 v Pontypridd after 0-0) and 1919-20 (2-1 v Wrexham). Elected to the Football League Second Division in 1920 (the only Southern League club to apply); first League match 28 Aug 1920, 5-2 v Stockport County; second in 1920-21 behind Birmingham on goal average (promoted), FA Cup semi-final. Conflict: the Cardiff club page says Stewart's side won Division Two 'in the second season'; the Southern League 1912-13 table puts the title in the third (the table is used). Wikipedia's wording 'Fred Stewart/Davies' in the brief was Len Davies, a player. R-106: founded in 1899 as Riverside A.F.C.; home at Ninian Park from 1 September 1910 (before that Sophia Gardens); joined the Football League in 1920 (Second Division 1920-21), second in 1920-21 and promoted to the First Division in 1921. Manager Fred Stewart (ninth season in 1923-24). Runners-up to Huddersfield Town in 1923-24 on goal average by 0.024 (Len Davies's missed penalty on the last day, 3 May 1924); lost the 1925 FA Cup final 0-1 to Sheffield United at Wembley; the only non-English club to win the Cup (1927, 1-0 v Arsenal, 23 April). Name changes and the Welsh Cup record not researched."
   },
   {
     "id": "aberdare-athletic",
@@ -8040,5 +8042,17 @@
       "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One"
     ],
     "notes": "R-105: founded 1893 (Athletic Ground, Aberdare); Welsh Cup finalist 1903-04 (lost 3-2 to Druids), 1904-05 (lost 3-0 to Wrexham) and 1922-23; Welsh League champions 1904-05 (first champions), 1908-09, 1911-12 and 1920-21 (the Welsh League page says 'Aberdare'); Southern League Division Two 9th in 1912-13 (22 points). The Southern League 1909-10 record already staged as 'aberdare' is the same club name (unsure id pair). Joined the Welsh Section of the Southern League 1920-21 (runners-up, 12-3-5, 29-23, 27 points); elected to the Football League Third Division South with 38 votes for 1921-22 (8th). Merged with Aberaman Athletic in 1926; finished bottom in 1926-27 and lost the re-election vote to Torquay United (21-21, then 19-26); dissolved 1928."
+  },
+  {
+    "id": "new-brighton",
+    "name": "New Brighton",
+    "founded": 1921,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Brighton_A.F.C._(1921)",
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "notes": "R-106: New Brighton A.F.C., formed in 1921 from the bankrupt South Liverpool club (staged separately from the 1890s `new-brighton-tower`); Sandheys Park, Rake Lane; Lancashire Combination 1921-23; elected to the Third Division North in 1923 when the division was enlarged to 22 clubs; top ten every season 1924-28, best finish third in 1924-25 (53 points level with Nelson, five behind champions Darlington); FA Cup fourth round in 1925-26 (0-2 Notts County). Nickname the Rakers. Last League match at Sandheys Park 2 September 1939."
   }
 ]

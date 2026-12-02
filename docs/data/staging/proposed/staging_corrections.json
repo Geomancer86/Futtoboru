@@ -69090,5 +69090,221 @@
       "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-wilson-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179364"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1896-04-16",
+    "notes": "R-106 Wikidata: Tom Wilson, huddersfield-town in his club list (exact name + club); the staged 1865 placeholder is in a huddersfield-town squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-wilson-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179364"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Tom Wilson.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-smith-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179736"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1895-05-23",
+    "notes": "R-106 Wikidata: Billy Smith, huddersfield-town in his club list (exact name + club); the staged 1865 placeholder is in a huddersfield-town squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-smith-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179736"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Billy Smith.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-smart-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1401918"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1896-09-20",
+    "notes": "R-106 Wikidata: Tommy Smart, aston-villa in his club list (exact name + club); the staged 1865 placeholder is in a aston-villa squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-smart-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1401918"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Tommy Smart.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-moss-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3751887"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1895-04-17",
+    "notes": "R-106 Wikidata: Frank Moss, aston-villa in his club list (exact name + club); the staged 1865 placeholder is in a aston-villa squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-moss-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3751887"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Frank Moss.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-kirton-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3640047"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1896-12-02",
+    "notes": "R-106 Wikidata: Billy Kirton, aston-villa in his club list (exact name + club); the staged 1865 placeholder is in a aston-villa squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-kirton-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3640047"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Billy Kirton.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-walker-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q507058"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1897-10-29",
+    "notes": "R-106 Wikidata: Billy Walker, aston-villa in his club list (exact name + club); the staged 1865 placeholder is in a aston-villa squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-walker-1865-2",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q507058"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Billy Walker.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-dorrell-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3624262"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1896-03-30",
+    "notes": "R-106 Wikidata: Arthur Dorrell, aston-villa in his club list (exact name + club); the staged 1865 placeholder is in a aston-villa squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-dorrell-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3624262"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Arthur Dorrell.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-pantling-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10517273"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1891-05-16",
+    "notes": "R-106 Wikidata: Harry Pantling, sheffield-united in his club list (exact name + club); the staged 1865 placeholder is in a sheffield-united squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-pantling-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10517273"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Harry Pantling.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-browell-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819257"
+    ],
+    "field": "born",
+    "old": "1865",
+    "new": "1892-10-19",
+    "notes": "R-106 Wikidata: Tommy Browell, ardwick in his club list (exact name + club); the staged 1865 placeholder is in a ardwick squad, so the same man.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-browell-1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819257"
+    ],
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "notes": "R-106 Wikidata birth for Tommy Browell.",
+    "applied": true
   }
 ]

@@ -1,0 +1,70 @@
+[
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "ned-barkas-1901",
+      "sid-binks-1899",
+      "george-brown-1903",
+      "harry-cawthorne-1905",
+      "george-cook-1895",
+      "harry-dennis-1903",
+      "william-devlin-1899",
+      "roy-goodall-1902",
+      "george-hobson-1865",
+      "alex-jackson-1905",
+      "billy-mercer-1892",
+      "harry-raw-1903",
+      "george-shaw-1899",
+      "albert-smith-1900",
+      "billy-smith-1865-2",
+      "bon-spence-1899",
+      "david-steele-1894",
+      "clem-stephenson-1865",
+      "ted-taylor-1887",
+      "sam-wadsworth-1896",
+      "billy-watson-1865-2",
+      "joey-williams-1902",
+      "charlie-wilson-1895",
+      "tom-wilson-1865-2",
+      "jacky-slicer-1902"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-106: the 25 men of the Wikipedia season page's start and end squad tables; manager Cecil Potter (Chapman had left for Arsenal in June 1925); First Division champions for the third time running, title secured 12 April 1926 (3-0 v Bolton at Leeds Road). Source: https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "dick-pym-1893",
+      "bob-haworth-1897",
+      "harry-greenhalgh-1900",
+      "harry-nuttall-1897",
+      "jimmy-seddon-1895",
+      "billy-jennings-1893",
+      "billy-butler-1900",
+      "jack-smith-1895",
+      "david-jack-1898",
+      "joe-smith-1889",
+      "ted-vizard-1889-2"
+    ],
+    "ground": "burnden-park",
+    "notes": "R-106: the XI of the 24 April 1926 FA Cup final only (not a squad list); captain Joe Smith; manager Charles Foweraker. Headings swapped on the page, assigned by the scorer David Jack. Source: https://en.wikipedia.org/wiki/1926_FA_Cup_final"
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "jim-goodchild-1865",
+      "sam-cookson-1896",
+      "philip-mccloy-1896",
+      "charlie-pringle-1894",
+      "sam-cowan-1901",
+      "jimmy-mcmullan-1895",
+      "billy-austin-1900",
+      "tommy-browell-1865",
+      "frank-roberts-1893",
+      "tommy-johnson-1901",
+      "george-hicks-1902"
+    ],
+    "ground": "maine-road",
+    "notes": "R-106: the XI of the 24 April 1926 FA Cup final only (not a squad list); club staged as `ardwick` (Manchester City); captain Jimmy McMullan; committee-manager Albert Alexander. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1926_FA_Cup_final"
+  }
+]

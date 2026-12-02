@@ -398,3 +398,4 @@
 - 2026-12-02 · MERGE · FIX-PREFS @ 409032f6 · tests use `MemoryPreferences` (surefire property + `MemoryPreferencesExtension`), fresh defaults per app; `TestPreferencesIsolationTest`. PM check: real prefs md5 identical before/after a run.
 - 2026-12-02 · BUG · MD-02h found the ECS world gives almost no corners (seeded m1: 0 corners, 63 goal kicks, 76 throw-ins; mud 0). CLAIM · ws/FIX-CORNERS.
 - 2026-12-02 · MERGE · R-105 @ 0725df4e, folded (3 corrections) · Scotland 1920-25 + Wales 1892-1921; Welsh Cup scores came via a summarised page — recheck queued (R-110); validate 0 errors. CLAIM R-108 Spain 1921-29.
+- 2026-12-02 · MERGE · R-106 @ 39e8904b, folded (18 corrections) · England 1923-26; validate 0 errors. CLAIM R-109 Germany 1919-26. Queued R-111.

@@ -38,3 +38,22 @@
 1. Third Division clubs' squads 1923-26 (Wolverhampton Wanderers 1923-24, Portsmouth, Darlington 1924-25, Swansea 1924-25, Grimsby and Reading 1925-26) and the Second Division champions (Leeds, Leicester, Wednesday) from "List of ... players" pages and club heritage sites.
 2. England 1926-27 to 1928-29 (Cardiff's 1927 Cup, Dixie Dean's 60 goals, Wednesday and Everton titles, the 1927 Cup final broadcast, Arsenal's first Cup final).
 3. Births for the 11 placeholders and Welsh/Scottish nationality checks for the Cardiff men (Wikipedia player pages, Welsh Football Data Archive).
+
+## Fold (R-106, 2026-12-02)
+- `incoming/R-106/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `people.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/officials.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `cardiff-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `ninian-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - places.json: `cardiff` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `cardiff-city` differs (the longer text kept, sources unioned)
