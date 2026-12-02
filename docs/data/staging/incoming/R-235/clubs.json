@@ -1,0 +1,86 @@
+[
+  {
+    "id": "trujillanos-fc",
+    "name": "Trujillanos",
+    "fullName": "Trujillanos Fútbol Club",
+    "founded": 1981,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Trujillanos_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: founded 25 August 1981 (place not printed) by Ramón Salazar and Manuel Matheus; yellow and brown; nicknames Los Guerreros de la Montaña, el aurimarrón. Ground Estadio José Alberto Pérez, Valera, opened 1976 (capacity 30,000 in the infobox, about 25,000 in the text). Professional debut 1989-90; Copa Venezuela 1992 and 2010; runner-up in the Primera División 1994-95, which gave the 1995 Libertadores (group stage). Only the first 100,000 of 133,899 characters read."
+  },
+  {
+    "id": "espoli",
+    "name": "ESPOLI",
+    "fullName": "Club Social Cultural y Deportivo Espoli",
+    "founded": 1986,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_ESPOLI"
+    ],
+    "notes": "R-235: founded 5 February 1986 (place and founders not printed; seat in Quito; Capitán Villacís shortened the name to ESPOLI, the police school club); blue and grey; nicknames Policiales, Los Gallos, La Garra Azul. Ground Estadio Olímpico Atahualpa, Quito (35,742, inaugurated 25 November 1951). Registered with AFNA on 9 June 1986, professional 1988, Serie B 1993, first Serie A season 1994, Serie A runner-up 1995, Copa Libertadores 1996 (third in the group, beaten by Corinthians in the round of 16). Only the first 100,000 of 177,199 characters read."
+  },
+  {
+    "id": "atletico-bucaramanga",
+    "name": "Atlético Bucaramanga",
+    "fullName": "Club Atlético Bucaramanga",
+    "founded": 1949,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga"
+    ],
+    "notes": "R-235: founded 11 May 1949 (the page cites Dimayor; place not printed, the deed was registered at the Notaría Primera of Bucaramanga; a legal entity from 14 August 1958); green and yellow; nicknames El Auriverde, Los Búcaros, Los Leopardos. Ground Estadio Américo Montanini (25,000, opened 12 December 1941). First professional match 1949 lost 1-5 to Deportivo Cali; first relegation 1994, back in 1995; runner-up to América de Cali and the 1998 Copa Libertadores. Only the first 100,000 of 404,461 characters read."
+  },
+  {
+    "id": "minerven",
+    "name": "Minervén",
+    "fullName": "Minerven Fútbol Club",
+    "founded": 1985,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Minerv%C3%A9n_Bol%C3%ADvar_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: founded 15 January 1985 as the club of the Corporación Venezolana de Minería, seat El Callao, Bolívar (founders not printed); nicknames El Expreso Azul, El Ballet Azul; colours not printed. Ground Estadio Héctor Thomas, El Callao (5,000; reinaugurated 2015). Primera División debut 2 October 1988; runner-up 1991-92, 1992-93 (lost the decider to Marítimo on penalties, 7-6) and 1994-95; champion 1995-96; Copa Libertadores 1993, 1994, 1996 and 1997, Copa CONMEBOL 1994. Relegated 1998-99, the club disappeared in 1999-00; later reborn as Minerven Bolívar (2006-07), Minerven Sport Club (2015) and Minerven Fútbol Club (2019)."
+  },
+  {
+    "id": "mineros-de-guayana",
+    "name": "Mineros",
+    "fullName": "Asociación Civil Club Deportivo Mineros de Guayana",
+    "founded": 1981,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Mineros_de_Guayana"
+    ],
+    "notes": "R-235: founded in Ciudad Guayana, Bolívar, with the founding act signed on 20 November 1981 (the text also says the founding meeting was on 11 November at the Colegio Loyola-Gumilla); 36 founding members headed by Andrés Sucre Eduardo; black and blue (the shirt inspired by Grêmio); nicknames La Leyenda del Sur, La Pandilla del Sur, Los Negriazules. Ground Centro Total de Entretenimiento Cachamay (41,600, remodelled 1990 and 2007). Segunda División 1982 (unbeaten), Primera División 1988-89, Copa Venezuela 1985, 2011 and 2017; Copa Libertadores 1990, 1997, 2005, 2008, 2015 (list possibly incomplete). Only the first 100,000 of 213,859 characters read."
+  },
+  {
+    "id": "guabira",
+    "name": "Guabirá",
+    "fullName": "Club Deportivo Socio Cultural Guabirá",
+    "founded": 1962,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Guabir%C3%A1"
+    ],
+    "notes": "R-235: founded 14 April 1962 by workers of the maintenance section of the Guabirá sugar mill, Montero, Santa Cruz (Sixto Hurtado first president); red and white with green stripes; nicknames Azucarero, Diablos Rojos, La Furia Roja. Ground Estadio Gilberto Parada, Montero (18,000; home matches there from 1999). Entered Santa Cruz football 1965; national champion 1975 (Libertadores 1976); founder of the Liga del Fútbol Profesional Boliviano 1977; runner-up 1995, which gave the 1996 Libertadores. Only the first 100,000 of 149,842 characters read."
+  },
+  {
+    "id": "atletico-zulia",
+    "name": "Atlético Zulia",
+    "fullName": "Atlético Zulia Fútbol Club",
+    "founded": 1996,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Zulia_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: founded 1996 in Maracaibo by Ing. Marcelo Bortolussi after acquiring the rights of Unicol FC of Lagunillas (day and place of founding not printed); colours not printed; nickname Gallo. Ground Estadio José Encarnación Romero (opened 17 August 1968; the capacity is printed as \"40 8000\", not staged). Debut in the 1996-97 Apertura (2-1 over Táchira), won it and lost the final to Caracas; champion 1997-98 under Ratomir Dujkovic after beating Estudiantes de Mérida in the decider; gave up the top-flight place to Universidad de Los Andes FC for 1998-99. The page does not print Libertadores appearances."
+  }
+]
