@@ -31,6 +31,21 @@ public final class FixtureOffers {
     static final double JITTER_LOW = 0.8;
     static final double JITTER_SPAN = 0.4;
 
+    /** FC-01b (placeholders, D30): a counter asks this much more or less than the offer. */
+    static final double ASK_MORE = 1.2;
+    static final double ASK_LESS = 0.8;
+    /** The visitors' own figure times these is the fair range of a counter. */
+    static final double FAIR_HIGH = 1.3;
+    static final double FAIR_LOW = 0.7;
+    /** The chance a club gives up its ground when asked to. */
+    static final double GROUND_CHANCE = 0.4;
+    /** An AI club counters an offer more than this far under (or over, as host) its figure. */
+    static final double AI_PICKY = 0.9;
+
+    public static final String REFUSED_PAY = "fixture_counter_refused_pay";
+    public static final String REFUSED_TRAVEL = "fixture_counter_refused_travel";
+    public static final String REFUSED_GROUND = "fixture_counter_refused_ground";
+
     private FixtureOffers() {
     }
 
@@ -129,6 +144,149 @@ public final class FixtureOffers {
             }
         }
         return n;
+    }
+
+    /** True when the recipient may still send the one counter of the open offer of {@code matchId}. */
+    public static boolean canCounter(SaveGame game, Long matchId) {
+        FixtureOffer o = of(game, matchId);
+        return o != null && o.isOpen() && o.getCounterState() == null;
+    }
+
+    /** True while a counter waits for the sender's answer. */
+    public static boolean counterPending(SaveGame game, Long matchId) {
+        FixtureOffer o = of(game, matchId);
+        return o != null && o.isOpen() && o.isCounterPending();
+    }
+
+    /** True when {@code asker} is the visiting club of {@code match}. */
+    public static boolean isVisitor(Match match, Club asker) {
+        return asker != null && asker.getId() != null && asker.getId().equals(match.getAwayClubId());
+    }
+
+    /** The terms {@code asker} asks in a plain counter: better for the asker than the offer by one step. */
+    public static FriendlyTerms askTerms(Match match, Club asker) {
+        FriendlyTerms t = match.getFriendlyTerms() != null ? match.getFriendlyTerms() : new FriendlyTerms(0, 0);
+        double f = isVisitor(match, asker) ? ASK_MORE : ASK_LESS;
+        return new FriendlyTerms((int) Math.round(t.getGuaranteeShillings() * f),
+                (int) Math.round(t.getSharePercent() * f));
+    }
+
+    /**
+     * FC-01b: the recipient's one counter: other terms, or (with {@code askGround}) the sender's ground. Only an
+     * open offer not countered before takes one; the sender answers from the next day ({@link #resolveCounter}).
+     *
+     * @return true when the counter was sent
+     */
+    public static boolean counter(SaveGame game, Long matchId, FriendlyTerms terms, boolean askGround) {
+        if (!canCounter(game, matchId)) {
+            return false;
+        }
+        FixtureOffer o = of(game, matchId);
+        o.setCounterTerms(terms);
+        o.setCounterGround(askGround);
+        o.setCounterSent(game.getGameDate());
+        o.setCounterState(FixtureOffer.COUNTER_PENDING);
+        o.setCounterReason(null);
+        return true;
+    }
+
+    /** True when a counter on {@code matchId} was sent before {@code today} and is not yet answered. */
+    public static boolean counterDue(SaveGame game, Long matchId, LocalDate today) {
+        FixtureOffer o = of(game, matchId);
+        return o != null && o.isOpen() && o.isCounterPending() && o.getCounterSent() != null
+                && o.getCounterSent().toLocalDate().isBefore(today);
+    }
+
+    /** The fair range's verdict on asked terms: null when fair, else the bundle key of the refusal. */
+    static String termsVerdict(FriendlyTerms figure, FriendlyTerms asked, boolean askerIsVisitor) {
+        if (askerIsVisitor) {
+            boolean greedy = asked.getGuaranteeShillings() > figure.getGuaranteeShillings() * FAIR_HIGH
+                    || asked.getSharePercent() > figure.getSharePercent() * FAIR_HIGH;
+            return greedy ? REFUSED_PAY : null;
+        }
+        boolean low = asked.getGuaranteeShillings() < figure.getGuaranteeShillings() * FAIR_LOW
+                || asked.getSharePercent() < figure.getSharePercent() * FAIR_LOW;
+        return low ? REFUSED_TRAVEL : null;
+    }
+
+    /** The visiting club's own figures, the yardstick of a fair counter. */
+    static FriendlyTerms figureOf(SaveGame game, Club visitor, LocalDate day) {
+        var economy = ClubEconomies.of(game, visitor, day);
+        return new FriendlyTerms((int) Math.round(economy.getFriendlyGuarantee()),
+                (int) Math.round(economy.getFriendlyGateShare() * 100));
+    }
+
+    /**
+     * FC-01b: the sender's answer to the counter, for the player's club and for AI clubs alike (D31). A fair counter
+     * is taken and the match changed; a greedy one is refused with the reason. The ground is a seeded draw on
+     * {@code fork("fixture-counter:<match>")}.
+     *
+     * @return null when the counter was accepted, else the bundle key of the refusal
+     */
+    public static String resolveCounter(SaveGame game, RandomSource root, Match match) {
+        FixtureOffer o = of(game, match.getId());
+        if (o == null || o.getCounterTerms() == null) {
+            return null;
+        }
+        LocalDate day = match.getMatchDateTime().toLocalDate();
+        Club sender = game.getClubById(o.getFromClubId());
+        Club asker = game.getClubById(o.getToClubId());
+        String refusal;
+        if (o.isCounterGround()) {
+            RandomSource random = root.fork("fixture-counter:" + match.getId());
+            refusal = random.nextDouble() < GROUND_CHANCE ? null : REFUSED_GROUND;
+            if (refusal == null) {
+                match.setHomeClubId(asker.getId());
+                match.setAwayClubId(sender.getId());
+                match.setFriendlyTerms(termsFor(game, sender, day,
+                        root.fork("fixture-counter:" + match.getId() + ":terms")));
+                o.setTerms(match.getFriendlyTerms());
+            }
+        } else {
+            boolean visitor = isVisitor(match, asker);
+            refusal = termsVerdict(figureOf(game, visitor ? asker : sender, day), o.getCounterTerms(), visitor);
+            if (refusal == null) {
+                match.setFriendlyTerms(o.getCounterTerms());
+                o.setTerms(o.getCounterTerms());
+            }
+        }
+        o.setCounterState(refusal == null ? FixtureOffer.COUNTER_ACCEPTED : FixtureOffer.COUNTER_REFUSED);
+        o.setCounterReason(refusal);
+        Log.info(Log.ENGINE_SCHEDULING, "FixtureOffers", sender.getName() + (refusal == null ? " agree to"
+                : " refuse (" + refusal + ")") + " the counter of " + asker.getName() + " for " + day);
+        return refusal;
+    }
+
+    /**
+     * FC-01b (D31): an AI recipient that finds the terms poor counters, through the same {@link #counter} and
+     * {@link #resolveCounter} as the manager; it takes the first offer if the counter is refused. Called on the day
+     * the offer is written, so the sender answers at once (no letters between AI clubs).
+     */
+    public static void aiCounters(SaveGame game, RandomSource root, Match match) {
+        FixtureOffer o = of(game, match.getId());
+        Club to = o != null ? game.getClubById(o.getToClubId()) : null;
+        if (to == null || match.getFriendlyTerms() == null) {
+            return;
+        }
+        LocalDate day = match.getMatchDateTime().toLocalDate();
+        boolean visitor = isVisitor(match, to);
+        FriendlyTerms offered = match.getFriendlyTerms();
+        FriendlyTerms figure = figureOf(game, visitor ? to : game.getClubById(o.getFromClubId()), day);
+        boolean poor = visitor ? offered.getGuaranteeShillings() < figure.getGuaranteeShillings() * AI_PICKY
+                : offered.getGuaranteeShillings() > figure.getGuaranteeShillings() / AI_PICKY;
+        if (!poor) {
+            return;
+        }
+        // a quarter of the visitors overreach (placeholder, D30)
+        boolean overreach = root.fork("fixture-counter:" + match.getId() + ":ai").nextDouble() < 0.25;
+        FriendlyTerms asked = askTerms(match, to);
+        if (overreach && visitor) {
+            asked = new FriendlyTerms((int) Math.round(offered.getGuaranteeShillings() * 1.5),
+                    (int) Math.round(offered.getSharePercent() * 1.5));
+        }
+        if (counter(game, match.getId(), asked, false)) {
+            resolveCounter(game, root, match);
+        }
     }
 
     /** The terms as text, from the language bundle ("a guarantee of £5.00"). */

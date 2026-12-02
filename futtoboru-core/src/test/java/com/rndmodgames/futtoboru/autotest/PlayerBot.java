@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.temporal.FixtureOffers;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -643,6 +644,20 @@ public final class PlayerBot {
         FriendlyArranger arranger = new FriendlyArranger(app);
         if (!arranger.isOpenInvitation(matchId)) {
             return;
+        }
+        SaveGame g = app.getCurrentGame();
+        if (FixtureOffers.counterPending(g, matchId)) {
+            return; // FC-01b: the counter is out; the answer comes tomorrow
+        }
+        // FC-01b: one offer in four is countered once (better terms, or the ground as visitors), seeded
+        RandomSource counterDice = dice("fixture-counter:" + matchId);
+        if (FixtureOffers.canCounter(g, matchId) && counterDice.nextDouble() < 0.25) {
+            decide("fixture-counter");
+            if (com.rndmodgames.futtoboru.tables.schedule.FixtureLetterActions.send(g, matchId,
+                    counterDice.nextBoolean())
+                    || com.rndmodgames.futtoboru.tables.schedule.FixtureLetterActions.send(g, matchId, false)) {
+                return;
+            }
         }
         decide("fixture-offer");
         arranger.answerInvitation(matchId, dice("fixture-offer:" + matchId).nextDouble() < 0.75);

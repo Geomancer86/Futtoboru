@@ -439,6 +439,8 @@ public class InboxScreenTable extends VisTable {
             });
             actions.add(button).padRight(UiTheme.space("xs"));
         }
+        com.rndmodgames.futtoboru.tables.schedule.FixtureLetterActions.addTo(actions, currentGame, matchId,
+                () -> displayMessageDetail(message)); // FC-01b
         return actions;
     }
 
