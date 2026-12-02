@@ -9,13 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS lane A (D45): CAL-01 ECS engine inside the E-20 bands (goals ~4.45, H/D/A ~59/17/24), from the parked ws/CAL-01-ecs-goals | WORKSTATION | `ws/CAL-01b` | 2026-12-02 |
-| WS lane: RET-02c retained list shows the trainer's and the committee's advice per man, with reasons (PT1-09) | WORKSTATION | `ws/RET-02c` | 2026-12-02 |
-| WS lane (D45): MD-02f watched-match stats: passes, pass %, fair charges (tally from action records; saved form T2) — PT1-12 | WORKSTATION | `ws/MD-02f` | 2026-12-02 |
-| WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
-| WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
 | GATE-02a AI clubs raise and lower gate prices; holiday and cup prices (no season tickets: D25 keeps them out) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/GATE-02a` | 2026-12-02 |
 | MOR-02 the unhappy man asks for his release or goes home, with his reason; answer by letter (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-02` | 2026-12-02 |
+| WS fix: PT1-13b loading a save shows Loading... (in-game load race being fixed) | WORKSTATION | `ws/PT1-13b` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
