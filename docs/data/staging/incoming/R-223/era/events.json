@@ -897,5 +897,2368 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1988_Summer_Olympics"
     ],
     "notes": "R-223: 1988 Seoul Olympic football tournament (17 September to 1 October 1988): medals gold Soviet Union, silver Brazil, bronze West Germany, fourth Italy. Final ranking as printed (P W D L GF GA Pts): 1 Soviet Union 6-5-1-0 14:6 11; 2 Brazil 6-4-1-1 12:4 9; 3 West Germany 6-4-1-1 16:4 9; 4 Italy 6-3-0-3 11:13 6; 5 Zambia 4-2-1-1 10:6 5; 6 Sweden 4-2-1-1 7:5 5; 7 Australia 4-2-0-2 2:6 4; 8 Argentina 4-1-1-2 4:5 3; 9 Iraq 3-1-1-1 5:4 3; 10 Yugoslavia 3-1-0-2 4:4 2; 11 South Korea (hosts) 3-0-2-1 1:2 2; 12 United States 3-0-2-1 3:5 2; 13 Tunisia 3-0-2-1 3:6 2; 14 China 3-0-1-2 0:5 1; 15 Nigeria 3-0-0-3 1:8 0; 16 Guatemala 3-0-0-3 2:12 0. 32 matches, 95 goals by 53 players, one own goal (Mazariegos, Guatemala). Top scorer Romario (Brazil) 7 goals; Dobrovolski (Soviet Union) and Kalusha Bwalya (Zambia) 6; Mykhaylychenko (Soviet Union) 5; Klinsmann (West Germany) 4. 16 teams: South Korea (hosts), China and Iraq (AFC), Nigeria, Tunisia and Zambia (CAF), Guatemala and United States (CONCACAF), Brazil and Argentina (CONMEBOL), Australia (OFC), Italy, Sweden, Soviet Union, West Germany and Yugoslavia (UEFA)."
+  },
+  {
+    "id": "press-1988-0313-afcon-1988-group-a-morocco-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-13",
+    "effective": "1988-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0313-afcon-1988-group-a-morocco-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-13: Morocco 1-1 Zaire at Stade Mohammed V, Casablanca. Goals: Merry 43 pen. (Morocco); Lutonadio 88 (Zaire). Att. 80,000. Ref. Gebreyesus Tesfaye (Ethiopia). "
+  },
+  {
+    "id": "press-1988-0313-afcon-1988-group-a-ivory-coast-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-13",
+    "effective": "1988-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0313-afcon-1988-group-a-ivory-coast-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-13: Ivory Coast 1-1 Algeria at Stade Mohammed V, Casablanca. Goals: A. Traore 48 (Ivory Coast); Belloumi 16 (Algeria). Att. 40,000. Ref. Eganaden Cadressen (Mauritius). "
+  },
+  {
+    "id": "press-1988-0316-afcon-1988-group-a-ivory-coast-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-16",
+    "effective": "1988-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0316-afcon-1988-group-a-ivory-coast-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-16: Ivory Coast 1-1 Zaire at Stade Mohammed V, Casablanca. Goals: A. Traore 74 (Ivory Coast); Kabongo 37 (Zaire). Att. 45,000. Ref. Ali Bennaceur (Tunisia). "
+  },
+  {
+    "id": "press-1988-0316-afcon-1988-group-a-morocco-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-16",
+    "effective": "1988-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0316-afcon-1988-group-a-morocco-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-16: Morocco 1-0 Algeria at Stade Mohammed V, Casablanca. Goals: El Haddaoui 52 (Morocco). Att. 78,000. Ref. Idrissa Sarr (Mauritania). "
+  },
+  {
+    "id": "press-1988-0319-afcon-1988-group-a-algeria-zaire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-19",
+    "effective": "1988-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0319-afcon-1988-group-a-algeria-zaire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-19: Algeria 1-0 Zaire at Stade Mohammed V, Casablanca. Goals: Ferhaoui 36 (Algeria). Att. 75,000. Ref. Hugues Joseph Mongbo (Benin). "
+  },
+  {
+    "id": "press-1988-0319-afcon-1988-group-a-morocco-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-19",
+    "effective": "1988-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0319-afcon-1988-group-a-morocco-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A, 1988-03-19: Morocco 0-0 Ivory Coast at Stade Mohammed V, Casablanca. No goals. Att. 80,000. Ref. Ally Hafidhi (Tanzania). "
+  },
+  {
+    "id": "press-1988-0320-afcon-1988-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-20",
+    "effective": "1988-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "democratic-republic-of-the-congo",
+        "ivory-coast",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0320-afcon-1988-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group A final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Morocco P3 W1 D2 L0 GF2 GA1 Pts4; 2 Algeria P3 W1 D1 L1 GF2 GA2 Pts3; 3 Ivory Coast P3 W0 D3 L0 GF2 GA2 Pts3; 4 Zaire P3 W0 D2 L1 GF2 GA3 Pts2. As printed: Algeria advanced from Group A on the drawing of lots (level with Ivory Coast); Group B tie-breakers goal difference, goals scored, then lots. Zaire is the Democratic Republic of the Congo (staging slug)."
+  },
+  {
+    "id": "press-1988-0314-afcon-1988-group-b-cameroon-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-14",
+    "effective": "1988-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0314-afcon-1988-group-b-cameroon-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-14: Cameroon 1-0 Egypt at Stade Moulay Abdellah, Rabat. Goals: Milla 5 (Cameroon). Att. 5,000. Ref. Idrissa Traore (Mali). "
+  },
+  {
+    "id": "press-1988-0314-afcon-1988-group-b-nigeria-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-14",
+    "effective": "1988-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0314-afcon-1988-group-b-nigeria-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-14: Nigeria 3-0 Kenya at Stade Moulay Abdellah, Rabat. Goals: Yekini 6, Edobor 13, Okosieme 33 (Nigeria). Att. 4,000. Ref. Badara Sene (Senegal). "
+  },
+  {
+    "id": "press-1988-0317-afcon-1988-group-b-cameroon-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-17",
+    "effective": "1988-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0317-afcon-1988-group-b-cameroon-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-17: Cameroon 1-1 Nigeria at Stade Moulay Abdellah, Rabat. Goals: Milla 21 (Cameroon); Okwaraji 2 (Nigeria). Att. 13,000. Ref. Bester Kalombo (Malawi). "
+  },
+  {
+    "id": "press-1988-0317-afcon-1988-group-b-egypt-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-17",
+    "effective": "1988-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0317-afcon-1988-group-b-egypt-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-17: Egypt 3-0 Kenya at Stade Moulay Abdellah, Rabat. Goals: Abdelhamid 2, 65, Younes 58 (Egypt). Att. 12,000. Ref. Simon Bantsimba (Congo). "
+  },
+  {
+    "id": "press-1988-0320-afcon-1988-group-b-cameroon-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-20",
+    "effective": "1988-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0320-afcon-1988-group-b-cameroon-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-20: Cameroon 0-0 Kenya at Stade Moulay Abdellah, Rabat. No goals. Att. 25,000. Ref. Badou Jasseh (Gambia). "
+  },
+  {
+    "id": "press-1988-0320-afcon-1988-group-b-nigeria-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-20",
+    "effective": "1988-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0320-afcon-1988-group-b-nigeria-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B, 1988-03-20: Nigeria 0-0 Egypt at Stade Moulay Abdellah, Rabat. No goals. Att. 30,000. Ref. Ali Bangoura (Guinea). "
+  },
+  {
+    "id": "press-1988-0320-afcon-1988-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-20",
+    "effective": "1988-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "egypt",
+        "kenya",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0320-afcon-1988-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Group B final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Nigeria P3 W1 D2 L0 GF4 GA1 Pts4; 2 Cameroon P3 W1 D2 L0 GF2 GA1 Pts4; 3 Egypt P3 W1 D1 L1 GF3 GA1 Pts3; 4 Kenya P3 W0 D1 L2 GF0 GA6 Pts1. As printed: Algeria advanced from Group A on the drawing of lots (level with Ivory Coast); Group B tie-breakers goal difference, goals scored, then lots. Zaire is the Democratic Republic of the Congo (staging slug)."
+  },
+  {
+    "id": "press-1988-0323-afcon-1988-semi-final-nigeria-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-23",
+    "effective": "1988-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0323-afcon-1988-semi-final-nigeria-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Semi-final, 1988-03-23: Nigeria 1-1 Algeria at Stade Moulay Abdellah, Rabat. Goals: Belgherbi 36 own goal (for Nigeria); Maatar 86 (Algeria). Att. 35,000. Ref. Badara Sene (Senegal). After extra time; Nigeria won 9-8 on penalties (as listed on the page: Nigeria scored Eguavoen, Uwe, Yekini, Okwaraji, Nwosu, Omokaro, Okafor, Rufai, Eguavoen again, missed Odu and Sofoluwe; Algeria scored Belloumi, Yahi, Menad, Bouafia, Medane, Chaib, Megharia, Drid, missed Belgherbi, Maatar and Belloumi's second kick). The kick order is as listed and the listed tally does not match the 9-8 in a simple count. "
+  },
+  {
+    "id": "press-1988-0323-afcon-1988-semi-final-morocco-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-23",
+    "effective": "1988-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "cameroon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0323-afcon-1988-semi-final-morocco-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Semi-final, 1988-03-23: Morocco 0-1 Cameroon at Stade Mohammed V, Casablanca. Goals: Makanaky 78 (Cameroon). Att. 45,000. Ref. Eganaden Cadressen (Mauritius). "
+  },
+  {
+    "id": "press-1988-0326-afcon-1988-third-place-morocco-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-26",
+    "effective": "1988-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "morocco",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0326-afcon-1988-third-place-morocco-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Third place, 1988-03-26: Morocco 1-1 Algeria at Stade Mohammed V, Casablanca. Goals: Nader 67 (Morocco); Belloumi 87 (Algeria). Att. 10,000. Ref. Ally Hafidhi (Tanzania). After extra time; Algeria won 4-3 on penalties (Morocco: El Gharef missed, Benabicha missed, Ouadani scored, El Maataoui scored, Timoumi scored, Nader missed; Algeria: Yahi scored, Djahmoune missed, Merzekane scored, Chaib scored, Megharia missed, Belgherbi scored). "
+  },
+  {
+    "id": "press-1988-0327-afcon-1988-final-cameroon-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-27",
+    "effective": "1988-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0327-afcon-1988-final-cameroon-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988), Final, 1988-03-27: Cameroon 1-0 Nigeria at Stade Mohammed V, Casablanca. Goals: Kunde 55 pen. (Cameroon). Att. 50,000. Ref. Idrissa Sarr (Mauritania). Starting line-ups not printed on the page read. "
+  },
+  {
+    "id": "press-1988-0327-afcon-1988-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-03-27",
+    "effective": "1988-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "nigeria",
+        "algeria",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-0327-afcon-1988-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1988 African Cup of Nations, Morocco (13 to 27 March 1988): champions Cameroon (second title), runners-up Nigeria, third Algeria, fourth Morocco; places 5-8 not printed. 8 teams, 16 matches, 23 goals (1.44 a match), two venues (Stade Mohammed V, Casablanca, 80,000; Stade Moulay Abdellah, Rabat, 52,000). Best player Roger Milla, best goalkeeper Joseph-Antoine Bell (both Cameroon). Top scorers (2 each): Lakhdar Belloumi (Algeria), Roger Milla (Cameroon), Abdoulaye Traore (Ivory Coast), Gamal Abdelhamid (Egypt); one own goal (Belgherbi, against Nigeria). Team of the tournament as printed: Bell; El Maataoui, Kunde, N'Galula, Tataw; Kinkomba Kingambo, Mbouh, Nwosu, M'Fede; Milla, Bouderbala. No starting XIs printed for any match on the page."
+  },
+  {
+    "id": "press-1990-0302-afcon-1990-group-a-algeria-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-02",
+    "effective": "1990-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0302-afcon-1990-group-a-algeria-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-02: Algeria 5-1 Nigeria at Stade 5 Juillet 1962, Algiers. Goals: Madjer 36, 58, Menad 69, 72, Amani 88 (Algeria); Okocha 82 (Nigeria). Att. 65,000. Ref. Shizuo Takada (Japan). "
+  },
+  {
+    "id": "press-1990-0302-afcon-1990-group-a-ivory-coast-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-02",
+    "effective": "1990-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0302-afcon-1990-group-a-ivory-coast-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-02: Ivory Coast 3-1 Egypt at Stade 5 Juillet 1962, Algiers. Goals: A. Traore 53, 60, Maguy 73 (Ivory Coast); Abdelrahman 75 (Egypt). Att. 7,000. Ref. Ally Hafidhi (Tanzania). "
+  },
+  {
+    "id": "press-1990-0305-afcon-1990-group-a-nigeria-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-05",
+    "effective": "1990-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0305-afcon-1990-group-a-nigeria-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-05: Nigeria 1-0 Egypt at Stade 5 Juillet 1962, Algiers. Goals: Yekini 8 (Nigeria). Att. 47,000. Ref. Laurent Petcha (Cameroon). "
+  },
+  {
+    "id": "press-1990-0305-afcon-1990-group-a-algeria-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-05",
+    "effective": "1990-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0305-afcon-1990-group-a-algeria-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-05: Algeria 3-0 Ivory Coast at Stade 5 Juillet 1962, Algiers. Goals: Menad 23, El-Ouazzani 81, Oudjani 82 (Algeria). Att. 75,000. Ref. Idrissa Sarr (Mauritania). "
+  },
+  {
+    "id": "press-1990-0308-afcon-1990-group-a-nigeria-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-08",
+    "effective": "1990-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nigeria",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0308-afcon-1990-group-a-nigeria-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-08: Nigeria 1-0 Ivory Coast at Stade 5 Juillet 1962, Algiers. Goals: Yekini 3 (Nigeria). Att. 80,000. Ref. Abdellali Naciri (Morocco). "
+  },
+  {
+    "id": "press-1990-0308-afcon-1990-group-a-algeria-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-08",
+    "effective": "1990-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0308-afcon-1990-group-a-algeria-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A, 1990-03-08: Algeria 2-0 Egypt at Stade 5 Juillet 1962, Algiers. Goals: Amani 39, Saib 43 (Algeria). Att. 86,000. Ref. Eganaden Cadressen (Mauritius). "
+  },
+  {
+    "id": "press-1990-0309-afcon-1990-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-09",
+    "effective": "1990-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "egypt",
+        "ivory-coast",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0309-afcon-1990-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group A final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Algeria P3 W3 D0 L0 GF10 GA1 Pts6; 2 Nigeria P3 W2 D0 L1 GF3 GA5 Pts4; 3 Ivory Coast P3 W1 D0 L2 GF3 GA5 Pts2; 4 Egypt P3 W0 D0 L3 GF1 GA6 Pts0. Algeria and Nigeria (A), Zambia and Senegal (B) advanced."
+  },
+  {
+    "id": "press-1990-0303-afcon-1990-group-b-zambia-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-03",
+    "effective": "1990-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "cameroon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0303-afcon-1990-group-b-zambia-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-03: Zambia 1-0 Cameroon at Stade 19 Mai 1956, Annaba. Goals: Chikabala 58 (Zambia). Att. 8,000. Ref. Naji Jouini (Tunisia). "
+  },
+  {
+    "id": "press-1990-0303-afcon-1990-group-b-senegal-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-03",
+    "effective": "1990-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "senegal",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0303-afcon-1990-group-b-senegal-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-03: Senegal 0-0 Kenya at Stade 19 Mai 1956, Annaba. No goals. Att. 13,000. Ref. Idrissa Traore (Mali). "
+  },
+  {
+    "id": "press-1990-0306-afcon-1990-group-b-zambia-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-06",
+    "effective": "1990-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0306-afcon-1990-group-b-zambia-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-06: Zambia 1-0 Kenya at Stade 19 Mai 1956, Annaba. Goals: Makwaza 40 (Zambia). Att. 6,000. Ref. Mawukpona Hounnake-Kouassi (Togo). "
+  },
+  {
+    "id": "press-1990-0306-afcon-1990-group-b-senegal-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-06",
+    "effective": "1990-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "senegal",
+        "cameroon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0306-afcon-1990-group-b-senegal-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-06: Senegal 2-0 Cameroon at Stade 19 Mai 1956, Annaba. Goals: Diallo 45, N'Dao 56 (Senegal). Att. 12,000. Ref. Jamal Al Sharif (Syria). "
+  },
+  {
+    "id": "press-1990-0309-afcon-1990-group-b-zambia-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-09",
+    "effective": "1990-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0309-afcon-1990-group-b-zambia-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-09: Zambia 0-0 Senegal at Stade 19 Mai 1956, Annaba. No goals. Att. 10,000. Ref. Mohamed Hussam El-Dine (Egypt). "
+  },
+  {
+    "id": "press-1990-0309-afcon-1990-group-b-cameroon-kenya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-09",
+    "effective": "1990-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "kenya"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0309-afcon-1990-group-b-cameroon-kenya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B, 1990-03-09: Cameroon 2-0 Kenya at Stade 19 Mai 1956, Annaba. Goals: Maboang 28, 69 (Cameroon). Att. 6,000. Ref. Badou Jasseh (Gambia). "
+  },
+  {
+    "id": "press-1990-0309-afcon-1990-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-09",
+    "effective": "1990-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "kenya",
+        "senegal",
+        "zambia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0309-afcon-1990-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Group B final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Zambia P3 W2 D1 L0 GF2 GA0 Pts5; 2 Senegal P3 W1 D2 L0 GF2 GA0 Pts4; 3 Cameroon P3 W1 D0 L2 GF2 GA3 Pts2; 4 Kenya P3 W0 D1 L2 GF0 GA3 Pts1. Algeria and Nigeria (A), Zambia and Senegal (B) advanced."
+  },
+  {
+    "id": "press-1990-0312-afcon-1990-semi-final-zambia-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-12",
+    "effective": "1990-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0312-afcon-1990-semi-final-zambia-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Semi-final, 1990-03-12: Zambia 0-2 Nigeria at Stade 19 Mai 1956, Annaba. Goals: Okechukwu 18, Yekini 77 (Nigeria). Att. 12,000. Ref. Badara Sene (Senegal). "
+  },
+  {
+    "id": "press-1990-0312-afcon-1990-semi-final-algeria-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-12",
+    "effective": "1990-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0312-afcon-1990-semi-final-algeria-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Semi-final, 1990-03-12: Algeria 2-1 Senegal at Stade 5 Juillet 1962, Algiers. Goals: Menad 4, Amani 62 (Algeria); Serrar 20 own goal (for Senegal). Att. 65,000. Ref. Shizuo Takada (Japan). The page prints Serrar's own goal as Algeria's player scoring for Senegal. "
+  },
+  {
+    "id": "press-1990-0315-afcon-1990-third-place-zambia-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-15",
+    "effective": "1990-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "zambia",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0315-afcon-1990-third-place-zambia-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Third place, 1990-03-15: Zambia 1-0 Senegal at Stade 5 Juillet 1962, Algiers. Goals: Chikabala 73 (Zambia). Att. 3,000. Ref. Naji Jouini (Tunisia). "
+  },
+  {
+    "id": "press-1990-0316-afcon-1990-final-algeria-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-16",
+    "effective": "1990-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0316-afcon-1990-final-algeria-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990), Final, 1990-03-16: Algeria 1-0 Nigeria at Stade 5 Juillet 1962, Algiers. Goals: Oudjani 38 (Algeria). Att. 105,032. Ref. Jean-Fidele Diramba (Gabon). Kick-off 16:00. Starting line-ups and shoot-outs not printed on the page read. "
+  },
+  {
+    "id": "press-1990-0316-afcon-1990-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-03-16",
+    "effective": "1990-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "nigeria",
+        "zambia",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0316-afcon-1990-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_African_Cup_of_Nations"
+    ],
+    "notes": "R-223: 1990 African Cup of Nations, Algeria (2 to 16 March 1990): champions Algeria (first title, hosts), runners-up Nigeria, third Zambia, fourth Senegal; places 5-8 not printed. 8 teams, 16 matches, 30 goals (1.88 a match), 600,032 spectators (37,502 a match), venues Algiers (Stade 5 Juillet 1962, listed 85,000) and Annaba (Stade 19 Mai 1956, listed 56,000). Top scorers: Djamel Menad (Algeria) 4; Djamel Amani (Algeria) and Rashidi Yekini (Nigeria) 3; 2 each Rabah Madjer, Cherif Oudjani (Algeria), Emmanuel Maboang (Cameroon), Abdoulaye Traore (Ivory Coast), Webster Chikabala (Zambia); one own goal (Abdelhakim Serrar, Algeria, v Senegal). Player of the tournament Rabah Madjer (Algeria). No quarter-finals (semi-finals straight from the groups)."
+  },
+  {
+    "id": "press-1988-1202-asian-cup-1988-group-a-iran-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-02",
+    "effective": "1988-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1202-asian-cup-1988-group-a-iran-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-02: Iran 2-0 Qatar at Al-Ahly Stadium, Doha. Goals: Bavi 6, Pious 89 (Iran). Att. 15,000. Ref. Michel Vautrot (France). "
+  },
+  {
+    "id": "press-1988-1203-asian-cup-1988-group-a-united-arab-emirates-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-03",
+    "effective": "1988-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1203-asian-cup-1988-group-a-united-arab-emirates-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-03: United Arab Emirates 0-1 South Korea at Al-Ahly Stadium, Doha. Goals: Lee Tae-ho 8 pen. (South Korea). Att. 200. Ref. George Courtney (England). "
+  },
+  {
+    "id": "press-1988-1204-asian-cup-1988-group-a-japan-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-04",
+    "effective": "1988-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1204-asian-cup-1988-group-a-japan-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-04: Japan 0-0 Iran at Qatar SC Stadium, Doha. No goals. Att. 2,000. Ref. Samuel Chan Yam Ming (Hong Kong). "
+  },
+  {
+    "id": "press-1988-1205-asian-cup-1988-group-a-qatar-united-arab-emirates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-05",
+    "effective": "1988-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1205-asian-cup-1988-group-a-qatar-united-arab-emirates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-05: Qatar 2-1 United Arab Emirates at Qatar SC Stadium, Doha. Goals: Muftah 17, Musabah 26 own goal (Qatar); H. Mohamed 35 (United Arab Emirates). Att. 2,000. Ref. Erik Fredriksson (Sweden). "
+  },
+  {
+    "id": "press-1988-1206-asian-cup-1988-group-a-south-korea-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-06",
+    "effective": "1988-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1206-asian-cup-1988-group-a-south-korea-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-06: South Korea 2-0 Japan at Qatar SC Stadium, Doha. Goals: Hwang Sun-hong 13, Kim Joo-sung 35 (South Korea). Att. 1,000. Ref. Salah Mohammed (Iraq). "
+  },
+  {
+    "id": "press-1988-1208-asian-cup-1988-group-a-iran-united-arab-emirates",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-08",
+    "effective": "1988-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1208-asian-cup-1988-group-a-iran-united-arab-emirates",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-08: Iran 1-0 United Arab Emirates at Qatar SC Stadium, Doha. Goals: Pious 27 (Iran). Att. 4,000. Ref. Steven Ovinis (Malaysia). "
+  },
+  {
+    "id": "press-1988-1209-asian-cup-1988-group-a-qatar-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-09",
+    "effective": "1988-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "qatar",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1209-asian-cup-1988-group-a-qatar-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-09: Qatar 2-3 South Korea at Qatar SC Stadium, Doha. Goals: Salman 47 pen., 80 pen. (Qatar); Chung Hae-won 10, 72, Kim Joo-sung 34 (South Korea). Att. 15,000. Ref. George Courtney (England). "
+  },
+  {
+    "id": "press-1988-1210-asian-cup-1988-group-a-united-arab-emirates-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-10",
+    "effective": "1988-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-arab-emirates",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1210-asian-cup-1988-group-a-united-arab-emirates-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-10: United Arab Emirates 1-0 Japan at Al-Ahly Stadium, Doha. Goals: A. A. Mohamed 86 (United Arab Emirates). Att. 1,000. Ref. Ahmad Bash (Jordan). "
+  },
+  {
+    "id": "press-1988-1211-asian-cup-1988-group-a-south-korea-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-11",
+    "effective": "1988-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1211-asian-cup-1988-group-a-south-korea-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-11: South Korea 3-0 Iran at Al-Ahly Stadium, Doha. Goals: Byun Byung-joo 26, 57, Hwang Sun-hong 42 (South Korea). Att. 2,000. Ref. Neji Jouini (Tunisia). "
+  },
+  {
+    "id": "press-1988-1212-asian-cup-1988-group-a-japan-qatar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-12",
+    "effective": "1988-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "qatar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1212-asian-cup-1988-group-a-japan-qatar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A, 1988-12-12: Japan 0-3 Qatar at Al-Ahly Stadium, Doha. Goals: Khamis 58, 82, Muftah 90 (Qatar). Att. 10,000. Ref. Yusuf Namoglu (Turkey). "
+  },
+  {
+    "id": "press-1988-1212-asian-cup-1988-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-12",
+    "effective": "1988-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "japan",
+        "qatar",
+        "south-korea",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1212-asian-cup-1988-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group A final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 South Korea P4 W4 D0 L0 GF9 GA2 Pts8; 2 Iran P4 W2 D1 L1 GF3 GA3 Pts5; 3 Qatar P4 W2 D0 L2 GF7 GA6 Pts4; 4 United Arab Emirates P4 W1 D0 L3 GF2 GA4 Pts2; 5 Japan P4 W0 D1 L3 GF0 GA6 Pts1. Top two of each group reached the semi-finals. The page does not state the points for a win; the tables agree with 2 points a win."
+  },
+  {
+    "id": "press-1988-1202-asian-cup-1988-group-b-syria-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-02",
+    "effective": "1988-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "syria",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1202-asian-cup-1988-group-b-syria-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-02: Syria 0-2 Saudi Arabia at Qatar SC Stadium, Doha. Goals: Al-Mutlaq 20, Al-Suwaiyed 82 (Saudi Arabia). Att. 15,000. Ref. Erik Fredriksson (Sweden). "
+  },
+  {
+    "id": "press-1988-1203-asian-cup-1988-group-b-kuwait-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-03",
+    "effective": "1988-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1203-asian-cup-1988-group-b-kuwait-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-03: Kuwait 0-0 Bahrain at Al-Ahly Stadium, Doha. No goals. Att. 3,000. Ref. Vincent Mauro (United States). "
+  },
+  {
+    "id": "press-1988-1204-asian-cup-1988-group-b-china-syria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-04",
+    "effective": "1988-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1204-asian-cup-1988-group-b-china-syria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-04: China 3-0 Syria at Qatar SC Stadium, Doha. Goals: Gao Sheng 13, Xie Yuxin 14, 19 (China). Att. 3,000. Ref. Mohamed Hansal (Algeria). "
+  },
+  {
+    "id": "press-1988-1205-asian-cup-1988-group-b-saudi-arabia-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-05",
+    "effective": "1988-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1205-asian-cup-1988-group-b-saudi-arabia-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-05: Saudi Arabia 0-0 Kuwait at Al-Ahly Stadium, Doha. No goals. Att. 15,000. Ref. Michel Vautrot (France). "
+  },
+  {
+    "id": "press-1988-1206-asian-cup-1988-group-b-bahrain-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-06",
+    "effective": "1988-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1206-asian-cup-1988-group-b-bahrain-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-06: Bahrain 0-1 China at Qatar SC Stadium, Doha. Goals: Zhang Xiaowen 78 (China). Att. 1,000. Ref. Syed Shahid Hakim (India). "
+  },
+  {
+    "id": "press-1988-1208-asian-cup-1988-group-b-syria-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-08",
+    "effective": "1988-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "syria",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1208-asian-cup-1988-group-b-syria-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-08: Syria 1-0 Kuwait at Al-Ahly Stadium, Doha. Goals: Al-Nasser 63 (Syria). Att. 2,000. Ref. Yusuf Namoglu (Turkey). "
+  },
+  {
+    "id": "press-1988-1209-asian-cup-1988-group-b-saudi-arabia-bahrain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-09",
+    "effective": "1988-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "bahrain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1209-asian-cup-1988-group-b-saudi-arabia-bahrain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-09: Saudi Arabia 1-1 Bahrain at Qatar SC Stadium, Doha. Goals: Jazea'a 78 (Saudi Arabia); F. Mahmoud 44 pen. (Bahrain). Att. 10,000. Ref. Vincent Mauro (United States). "
+  },
+  {
+    "id": "press-1988-1210-asian-cup-1988-group-b-kuwait-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-10",
+    "effective": "1988-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1210-asian-cup-1988-group-b-kuwait-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-10: Kuwait 2-2 China at Al-Ahly Stadium, Doha. Goals: Adel Abbas 60 pen., Mansour Basha 62 (Kuwait); Ma Lin 10, 87 (China). Att. 8,000. Ref. Erik Fredriksson (Sweden). "
+  },
+  {
+    "id": "press-1988-1211-asian-cup-1988-group-b-bahrain-syria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-11",
+    "effective": "1988-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1211-asian-cup-1988-group-b-bahrain-syria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-11: Bahrain 0-1 Syria at Qatar SC Stadium, Doha. Goals: Abu Al-Sel 72 pen. (Syria). Att. 800. Ref. Michel Vautrot (France). "
+  },
+  {
+    "id": "press-1988-1212-asian-cup-1988-group-b-china-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-12",
+    "effective": "1988-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1212-asian-cup-1988-group-b-china-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B, 1988-12-12: China 0-1 Saudi Arabia at Al-Ahly Stadium, Doha. Goals: Al-Bishi 56 (Saudi Arabia). Att. 15,000. Ref. Mohamed Hansal (Algeria). "
+  },
+  {
+    "id": "press-1988-1212-asian-cup-1988-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-12",
+    "effective": "1988-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bahrain",
+        "china",
+        "kuwait",
+        "saudi-arabia",
+        "syria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1212-asian-cup-1988-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Group B final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Saudi Arabia P4 W2 D2 L0 GF4 GA1 Pts6; 2 China P4 W2 D1 L1 GF6 GA3 Pts5; 3 Syria P4 W2 D0 L2 GF2 GA5 Pts4; 4 Kuwait P4 W0 D3 L1 GF2 GA3 Pts3; 5 Bahrain P4 W0 D2 L2 GF1 GA3 Pts2. Top two of each group reached the semi-finals. The page does not state the points for a win; the tables agree with 2 points a win."
+  },
+  {
+    "id": "press-1988-1214-asian-cup-1988-semi-final-south-korea-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-14",
+    "effective": "1988-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1214-asian-cup-1988-semi-final-south-korea-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Semi-final, 1988-12-14: South Korea 2-1 China at Qatar SC Stadium, Doha. Goals: Lee Tae-ho 93, 103 (South Korea); Mai Chao 100 (China). Att. 1,000. Ref. Vincent Mauro (United States). After extra time. "
+  },
+  {
+    "id": "press-1988-1215-asian-cup-1988-semi-final-saudi-arabia-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-15",
+    "effective": "1988-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1215-asian-cup-1988-semi-final-saudi-arabia-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Semi-final, 1988-12-15: Saudi Arabia 1-0 Iran at Qatar SC Stadium, Doha. Goals: Abdullah 16 (Saudi Arabia). Att. 17,000. Ref. George Courtney (England). "
+  },
+  {
+    "id": "press-1988-1217-asian-cup-1988-third-place-china-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-17",
+    "effective": "1988-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1217-asian-cup-1988-third-place-china-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Third place, 1988-12-17: China 0-0 Iran at Al-Ahly Stadium, Doha. No goals. Att. 1,500. Ref. Ahmad Bash (Jordan). After extra time; Iran won 3-0 on penalties (Iran scored Moharrami, Ansarifard, Ghayeghran; China missed through Duan Ju, Wang Baoshan, Wu Wenbing). "
+  },
+  {
+    "id": "press-1988-1218-asian-cup-1988-final-south-korea-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-18",
+    "effective": "1988-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1218-asian-cup-1988-final-south-korea-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha), Final, 1988-12-18: South Korea 0-0 Saudi Arabia at Al-Ahli Stadium (as printed), Doha. No goals. Att. 20,000. Ref. Michel Vautrot (France). After extra time; Saudi Arabia won 4-3 on penalties (Saudi Arabia scored Nu'eimeh, Abdullah, Al-Mutlaq, Al-Bishi, Abd Al-Jawad missed; South Korea scored Lee Tae-ho, Byun Byung-joo, Kim Joo-sung, Cho Min-kook and Cho Yoon-hwan missed). Saudi Arabia's second Asian Cup. Starting line-ups not printed on the page read. "
+  },
+  {
+    "id": "press-1988-1218-asian-cup-1988-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1988-12-18",
+    "effective": "1988-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "south-korea",
+        "iran",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1988-1218-asian-cup-1988-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_AFC_Asian_Cup"
+    ],
+    "notes": "R-223: 1988 AFC Asian Cup, Qatar (2 to 18 December 1988, all matches in Doha): champions Saudi Arabia (second title), runners-up South Korea, third Iran, fourth China. 10 teams in two groups of five, 24 matches, 40 goals (1.67 a match), attendance 164,500 (6,854 a match), two venues in Doha (Al-Ahly Stadium 20,000, Qatar SC Stadium). The page gives the dates as 2-18 December in the infobox and 2 to 17 December in the lead; the final is listed on 18 December. Top scorer Lee Tae-ho (South Korea) 3; most valuable player Kim Joo-sung (South Korea); best goalkeeper Zhang Huikang (China); one own goal (Muhsin Musabah, UAE, against Qatar). No starting XIs printed on the page read."
+  },
+  {
+    "id": "press-1990-0923-asian-games-1990-group-a-south-korea-singapore",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-23",
+    "effective": "1990-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "singapore"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0923-asian-games-1990-group-a-south-korea-singapore",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-23: South Korea 7-0 Singapore at Xiannongtan Stadium, Beijing. Goals: Hong Myung-bo 10 pen., Kim Joo-sung 48, 59, Ko Jeong-woon 51, 61, Seo Jung-won 58, 62 (South Korea). Attendance not printed. Ref. Omer Al-Mehannah (Saudi Arabia). "
+  },
+  {
+    "id": "press-1990-0923-asian-games-1990-group-a-pakistan-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-23",
+    "effective": "1990-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "pakistan",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0923-asian-games-1990-group-a-pakistan-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-23: Pakistan 0-3 China at Xiannongtan Stadium, Beijing. Goals: Xie Yuxin 15, 46, Mai Chao 90 (China). Attendance not printed. Ref. Kim Jong-mu (North Korea). "
+  },
+  {
+    "id": "press-1990-0925-asian-games-1990-group-a-singapore-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-25",
+    "effective": "1990-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "singapore",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0925-asian-games-1990-group-a-singapore-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-25: Singapore 1-5 China at Fengtai Stadium, Beijing. Goals: Haron 31 (Singapore); Xie Yuxin 14, Mai Chao 50, Wu Qunli 55, Liu Haiguang 60, 88 (China). Attendance not printed. Ref. Vichai Charupunt (Thailand). "
+  },
+  {
+    "id": "press-1990-0925-asian-games-1990-group-a-pakistan-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-25",
+    "effective": "1990-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "pakistan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0925-asian-games-1990-group-a-pakistan-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-25: Pakistan 0-7 South Korea at Fengtai Stadium, Beijing. Goals: Hwang Sun-hong 22, 41, 82, Kim Sang-ho 47, 51, Chung Jong-soo 58, Noh Jung-yoon 77 (South Korea). Attendance not printed. Ref. Stephen Ovinis (Malaysia). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-a-china-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-a-china-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-27: China 0-2 South Korea at Workers' Stadium, Beijing. Goals: Seo Jung-won 57, 75 (South Korea). Attendance not printed. Ref. Manouchehr Nazari (Iran). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-a-singapore-pakistan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "singapore",
+        "pakistan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-a-singapore-pakistan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A, 1990-09-27: Singapore 6-1 Pakistan at Xiannongtan Stadium, Beijing. Goals: D. Tokijan 15, Fandi Ahmad 17, V. Sundramoorthy 31, 42, 62, Abdullah Noor 78 (Singapore); Sharafat Ali 35 (Pakistan). Attendance not printed. Ref. Mohamed Sanhoub (Yemen). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-a-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "pakistan",
+        "singapore",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-a-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group A final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 South Korea P3 W3 D0 L0 GF16 GA0 Pts6; 2 China P3 W2 D0 L1 GF8 GA3 Pts4; 3 Singapore P3 W1 D0 L2 GF7 GA13 Pts2; 4 Pakistan P3 W0 D0 L3 GF1 GA16 Pts0. Draw revised days before the tournament: the OCA expelled Iraq; India, Qatar and Indonesia withdrew (as printed). The page does not state the points for a win; tables agree with 2 points a win. Hong Kong is staged under country 'china' (no separate country slug)."
+  },
+  {
+    "id": "press-1990-0924-asian-games-1990-group-b-iran-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-24",
+    "effective": "1990-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0924-asian-games-1990-group-b-iran-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group B, 1990-09-24: Iran 3-0 Malaysia at Fengtai Stadium, Beijing. Goals: Farshad Pious 31, 54, 78 (Iran). Attendance not printed. Ref. Wei Jihong (China). "
+  },
+  {
+    "id": "press-1990-0926-asian-games-1990-group-b-malaysia-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-26",
+    "effective": "1990-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0926-asian-games-1990-group-b-malaysia-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group B, 1990-09-26: Malaysia 0-0 North Korea at Xiannongtan Stadium, Beijing. No goals. Attendance not printed. Ref. Thomson Chan (Hong Kong). "
+  },
+  {
+    "id": "press-1990-0928-asian-games-1990-group-b-north-korea-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-28",
+    "effective": "1990-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "north-korea",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0928-asian-games-1990-group-b-north-korea-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group B, 1990-09-28: North Korea 1-2 Iran at Xiannongtan Stadium, Beijing. Goals: Kim Yun-chol 87 (North Korea); Farshad Pious 79, Shahrokh Bayani 90 (Iran). Attendance not printed. Ref. Chuang Chin-fan (Chinese Taipei). "
+  },
+  {
+    "id": "press-1990-0928-asian-games-1990-group-b-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-28",
+    "effective": "1990-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "malaysia",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0928-asian-games-1990-group-b-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group B final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Iran P2 W2 D0 L0 GF5 GA1 Pts4; 2 North Korea P2 W0 D1 L1 GF1 GA2 Pts1; 3 Malaysia P2 W0 D1 L1 GF0 GA3 Pts1. Draw revised days before the tournament: the OCA expelled Iraq; India, Qatar and Indonesia withdrew (as printed). The page does not state the points for a win; tables agree with 2 points a win. Hong Kong is staged under country 'china' (no separate country slug)."
+  },
+  {
+    "id": "press-1990-0923-asian-games-1990-group-c-kuwait-hong-kong",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-23",
+    "effective": "1990-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "kuwait",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0923-asian-games-1990-group-c-kuwait-hong-kong",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-23: Kuwait 2-1 Hong Kong at Fengtai Stadium, Beijing. Goals: Al-Mesnad 12, Saeed 72 (Kuwait); Chow Chi Shing 67 (Hong Kong). Attendance not printed. Ref. Kiichiro Tachi (Japan). "
+  },
+  {
+    "id": "press-1990-0923-asian-games-1990-group-c-yemen-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-23",
+    "effective": "1990-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "yemen",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0923-asian-games-1990-group-c-yemen-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-23: Yemen 0-0 Thailand at Fengtai Stadium, Beijing. No goals. Attendance not printed. Ref. Chuang Chin-fan (Chinese Taipei). "
+  },
+  {
+    "id": "press-1990-0925-asian-games-1990-group-c-hong-kong-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-25",
+    "effective": "1990-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0925-asian-games-1990-group-c-hong-kong-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-25: Hong Kong 0-2 Thailand at Xiannongtan Stadium, Beijing. Goals: Nounoi 57, Kijmongkolsak 80 (Thailand). Attendance not printed. Ref. Manouchehr Nazari (Iran). "
+  },
+  {
+    "id": "press-1990-0925-asian-games-1990-group-c-yemen-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-25",
+    "effective": "1990-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "yemen",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0925-asian-games-1990-group-c-yemen-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-25: Yemen 0-0 Kuwait at Xiannongtan Stadium, Beijing. No goals. Attendance not printed. Ref. Chen Shengcai (China). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-c-hong-kong-yemen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "yemen"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-c-hong-kong-yemen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-27: Hong Kong 2-0 Yemen at Xiannongtan Stadium, Beijing. Goals: Lai Wing Cheong 6, Ku Kam Fai 37 (Hong Kong). Attendance not printed. Ref. Badruddin Badhu Badruddin (Bangladesh). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-c-thailand-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-c-thailand-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C, 1990-09-27: Thailand 2-1 Kuwait at Fengtai Stadium, Beijing. Goals: Osama Hussain 2 own goal (Kuwait, for Thailand), Changmoon 11 (Thailand); Al-Enezi 85 (Kuwait). Attendance not printed. Ref. Zhong Bohong (China). "
+  },
+  {
+    "id": "press-1990-0927-asian-games-1990-group-c-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-27",
+    "effective": "1990-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "kuwait",
+        "thailand",
+        "yemen"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0927-asian-games-1990-group-c-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group C final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Thailand P3 W2 D1 L0 GF4 GA1 Pts5; 2 Kuwait P3 W1 D1 L1 GF3 GA3 Pts3; 3 Hong Kong P3 W1 D0 L2 GF3 GA4 Pts2; 4 Yemen P3 W0 D2 L1 GF0 GA2 Pts2. Draw revised days before the tournament: the OCA expelled Iraq; India, Qatar and Indonesia withdrew (as printed). The page does not state the points for a win; tables agree with 2 points a win. Hong Kong is staged under country 'china' (no separate country slug)."
+  },
+  {
+    "id": "press-1990-0924-asian-games-1990-group-d-saudi-arabia-bangladesh",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-24",
+    "effective": "1990-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "bangladesh"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0924-asian-games-1990-group-d-saudi-arabia-bangladesh",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group D, 1990-09-24: Saudi Arabia 4-0 Bangladesh at Xiannongtan Stadium, Beijing. Goals: Adnan Abdulshakoor 11, Majed Abdullah 12, 80 pen., Fahad Al-Bishi 73 (Saudi Arabia). Attendance not printed. Ref. Robert Lee (Singapore). "
+  },
+  {
+    "id": "press-1990-0926-asian-games-1990-group-d-bangladesh-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-26",
+    "effective": "1990-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bangladesh",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0926-asian-games-1990-group-d-bangladesh-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group D, 1990-09-26: Bangladesh 0-3 Japan at Fengtai Stadium, Beijing. Goals: Tetsuji Hashiratani 4 pen., Kenta Hasegawa 26, 60 (Japan). Attendance not printed. Ref. Kim In-soo (South Korea). "
+  },
+  {
+    "id": "press-1990-0928-asian-games-1990-group-d-japan-saudi-arabia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-28",
+    "effective": "1990-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0928-asian-games-1990-group-d-japan-saudi-arabia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group D, 1990-09-28: Japan 0-2 Saudi Arabia at Fengtai Stadium, Beijing. Goals: Fahad Al-Bishi 30, Khaled Al-Muwallid 48 (Saudi Arabia). Attendance not printed. Ref. Kim In-soo (South Korea). "
+  },
+  {
+    "id": "press-1990-0928-asian-games-1990-group-d-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-09-28",
+    "effective": "1990-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bangladesh",
+        "japan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-0928-asian-games-1990-group-d-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Group D final table (2 points a win; recomputed from the staged match scores, every row agrees): 1 Saudi Arabia P2 W2 D0 L0 GF6 GA0 Pts4; 2 Japan P2 W1 D0 L1 GF3 GA2 Pts2; 3 Bangladesh P2 W0 D0 L2 GF0 GA7 Pts0. Draw revised days before the tournament: the OCA expelled Iraq; India, Qatar and Indonesia withdrew (as printed). The page does not state the points for a win; tables agree with 2 points a win. Hong Kong is staged under country 'china' (no separate country slug)."
+  },
+  {
+    "id": "press-1990-1001-asian-games-1990-quarter-final-south-korea-kuwait",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-01",
+    "effective": "1990-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "kuwait"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1001-asian-games-1990-quarter-final-south-korea-kuwait",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Quarter-final, 1990-10-01: South Korea 1-0 Kuwait at Fengtai Stadium, Beijing. Goals: Gu Sang-bum 59 (South Korea). Attendance not printed. Ref. Wei Jihong (China). "
+  },
+  {
+    "id": "press-1990-1001-asian-games-1990-quarter-final-iran-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-01",
+    "effective": "1990-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1001-asian-games-1990-quarter-final-iran-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Quarter-final, 1990-10-01: Iran 1-0 Japan at Fengtai Stadium, Beijing. Goals: Samad Marfavi 6 (Iran). Attendance not printed. Ref. Chen Shengcai (China). "
+  },
+  {
+    "id": "press-1990-1001-asian-games-1990-quarter-final-thailand-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-01",
+    "effective": "1990-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1001-asian-games-1990-quarter-final-thailand-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Quarter-final, 1990-10-01: Thailand 1-0 China at Workers' Stadium, Beijing. Goals: Prasert Changmoon 51 (Thailand). Attendance not printed. Ref. Omer Al-Mehannah (Saudi Arabia). "
+  },
+  {
+    "id": "press-1990-1001-asian-games-1990-quarter-final-saudi-arabia-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-01",
+    "effective": "1990-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1001-asian-games-1990-quarter-final-saudi-arabia-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Quarter-final, 1990-10-01: Saudi Arabia 0-0 North Korea at Xiannongtan Stadium, Beijing. No goals. Attendance not printed. Ref. Kiichiro Tachi (Japan). After extra time; North Korea won on penalties 4-3 (the page's table shows 3-4); individual kicks not printed. "
+  },
+  {
+    "id": "press-1990-1003-asian-games-1990-semi-final-south-korea-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-03",
+    "effective": "1990-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1003-asian-games-1990-semi-final-south-korea-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Semi-final, 1990-10-03: South Korea 0-1 Iran at Workers' Stadium, Beijing. Goals: Sirous Ghayeghran 107 (Iran). Attendance not printed. Ref. Kiichiro Tachi (Japan). After extra time. "
+  },
+  {
+    "id": "press-1990-1003-asian-games-1990-semi-final-thailand-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-03",
+    "effective": "1990-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1003-asian-games-1990-semi-final-thailand-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Semi-final, 1990-10-03: Thailand 0-1 North Korea at Xiannongtan Stadium, Beijing. Goals: Yun Jong-su 42 (North Korea). Attendance not printed. Ref. Omer Al-Mehannah (Saudi Arabia). "
+  },
+  {
+    "id": "press-1990-1005-asian-games-1990-bronze-medal-match-south-korea-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-05",
+    "effective": "1990-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1005-asian-games-1990-bronze-medal-match-south-korea-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Bronze medal match, 1990-10-05: South Korea 1-0 Thailand at Xiannongtan Stadium, Beijing. Goals: Hwangbo Kwan 51 (South Korea). Attendance not printed. Ref. Manouchehr Nazari (Iran). "
+  },
+  {
+    "id": "press-1990-1006-asian-games-1990-gold-medal-match-iran-north-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-06",
+    "effective": "1990-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "north-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1006-asian-games-1990-gold-medal-match-iran-north-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990), Gold medal match, 1990-10-06: Iran 0-0 North Korea at Workers' Stadium, Beijing. No goals. Attendance not printed. Ref. Chen Shengcai (China). After extra time; Iran won 4-1 on penalties (individual kicks not printed). Iran's gold; North Korea silver; South Korea bronze. Line-ups not printed. "
+  },
+  {
+    "id": "press-1990-1006-asian-games-1990-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1990-10-06",
+    "effective": "1990-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "north-korea",
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1990-1006-asian-games-1990-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/Football_at_the_1990_Asian_Games"
+    ],
+    "notes": "R-223: 1990 Asian Games football (men), Beijing (23 September to 6 October 1990): gold Iran, silver North Korea, bronze South Korea; Thailand lost the bronze match (fourth place not explicitly printed). Venues: Workers' Stadium (80,000), Fengtai Stadium (30,000), Xiannongtan Stadium (24,000), Shijingshan Stadium (20,000), Haidian Stadium (10,000). Four groups (A South Korea, China, Singapore, Pakistan; B Iran, North Korea, Malaysia; C Kuwait, Thailand, Yemen, Hong Kong; D Saudi Arabia, Japan, Bangladesh). Attendances, line-ups and top scorers not printed."
   }
 ]
