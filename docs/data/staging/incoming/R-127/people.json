@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "miksa-knapp-1890",
+    "firstName": "Miksa",
+    "lastName": "Knapp",
+    "born": "1890-07-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1114239",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1114239 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-revesz-1865",
+    "firstName": "Béla",
+    "lastName": "Révész",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "ferenc-csudor-1886",
+    "firstName": "Ferenc",
+    "lastName": "Csüdör",
+    "born": "1886",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q876496",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q876496 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "adolf-kertesz-1892",
+    "firstName": "Adolf",
+    "lastName": "Kertész",
+    "born": "1892-03-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1107672",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Kertész III",
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1107672 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "antal-vago-1891",
+    "firstName": "Antal",
+    "lastName": "Vágó",
+    "born": "1891-08-09",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1461546",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1461546 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-winkler-1898",
+    "firstName": "József",
+    "lastName": "Winkler",
+    "born": "1898-06-11",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1465176",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Winkler I",
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1465176 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "kalman-konrad-1896",
+    "firstName": "Kálmán",
+    "lastName": "Konrád",
+    "born": "1896-05-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q329144",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Konrád II",
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q329144 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "vilmos-kertesz-1890",
+    "firstName": "Vilmos",
+    "lastName": "Kertész",
+    "born": "1890-03-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1107716",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Kertész II",
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1107716 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "alfred-schaffer-1893",
+    "firstName": "Alfréd",
+    "lastName": "Schaffer",
+    "born": "1893-02-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q605398",
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1916-17 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q605398 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyula-feldmann-1865",
+    "firstName": "Gyula",
+    "lastName": "Feldmann",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "ferenc-nyul-1865",
+    "firstName": "Ferenc",
+    "lastName": "Nyúl",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Nyúl I",
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyorgy-orth-1901",
+    "firstName": "György",
+    "lastName": "Orth",
+    "born": "1901-04-30",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q719431",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q719431 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-braun-1901",
+    "firstName": "József",
+    "lastName": "Braun",
+    "born": "1901-02-26",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q849112",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q849112 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "sandor-kossuth-1865",
+    "firstName": "Sándor",
+    "lastName": "Kossuth",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "dezso-kovacs-1865",
+    "firstName": "Dezső",
+    "lastName": "Kovács",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Kovács II",
+    "notes": "R-127: named in the champion squad of the 1917-18 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "ferenc-kropacsek-1899",
+    "firstName": "Ferenc",
+    "lastName": "Kropacsek",
+    "born": "1899-09-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1121363",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1121363 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-nagy-1892",
+    "firstName": "József",
+    "lastName": "Nagy",
+    "born": "1892-10-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1039308",
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1039308 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "denes-ginzery-1865",
+    "firstName": "Dénes",
+    "lastName": "Ginzery",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jeno-konrad-1894",
+    "firstName": "Jenő",
+    "lastName": "Konrád",
+    "born": "1894-08-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q248359"
+    ],
+    "knownAs": "Konrád I",
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q248359 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "vilmos-nyul-1901",
+    "firstName": "Vilmos",
+    "lastName": "Nyúl",
+    "born": "1901-11-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1219972",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Nyúl II",
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1219972 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-racz-1893",
+    "firstName": "Béla",
+    "lastName": "Rácz",
+    "born": "1893-09-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1252159"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1252159 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyula-sebestyen-1890",
+    "firstName": "Gyula",
+    "lastName": "Sebestyén",
+    "born": "1890-11-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1286638"
+    ],
+    "knownAs": "Sebestyén II",
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1286638 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "miklos-singer-1899",
+    "firstName": "Miklós",
+    "lastName": "Singer",
+    "born": "1899-01-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1288857"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1288857 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-takacs-1865",
+    "firstName": "Béla",
+    "lastName": "Takács",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jozsef-weisz-1865",
+    "firstName": "József",
+    "lastName": "Weisz",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1918-19 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyula-mandi-1899",
+    "firstName": "Gyula",
+    "lastName": "Mándi",
+    "born": "1899-07-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q728763",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q728763 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyorgy-molnar-1901",
+    "firstName": "György",
+    "lastName": "Molnár",
+    "born": "1901-02-12",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q745633",
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q745633 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "endre-boros-1901",
+    "firstName": "Endre",
+    "lastName": "Boros",
+    "born": "1901-11-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q16551989"
+    ],
+    "knownAs": "Boros II",
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q16551989 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "nandor-boros-1865",
+    "firstName": "Nándor",
+    "lastName": "Boros",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Boros II",
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jeno-hertzka-1865",
+    "firstName": "Jenő",
+    "lastName": "Hertzka",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "henrik-nadler-1901",
+    "firstName": "Henrik",
+    "lastName": "Nádler",
+    "born": "1901-03-19",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1220136",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1220136 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "miklos-szekely-1865",
+    "firstName": "Miklós",
+    "lastName": "Székely",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "imre-taussig-1894",
+    "firstName": "Imre",
+    "lastName": "Taussig",
+    "born": "1894-06-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1317304"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1317304 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "tibor-welser-1865",
+    "firstName": "Tibor",
+    "lastName": "Welser",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1919-20 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "imre-senkey-1898",
+    "firstName": "Imre",
+    "lastName": "Senkey",
+    "born": "1898-06-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q841630",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Senkey I",
+    "notes": "R-127: named in the champion squad of the 1920-21 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q841630 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-guttmann-1899",
+    "firstName": "Béla",
+    "lastName": "Guttmann",
+    "born": "1899-01-27",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q361027",
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1920-21 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q361027 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-karoly-1865",
+    "firstName": "József",
+    "lastName": "Károly",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Károly IV",
+    "notes": "R-127: named in the champion squad of the 1920-21 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "zoltan-opata-1900",
+    "firstName": "Zoltán",
+    "lastName": "Opata",
+    "born": "1900-09-24",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q219004",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q219004 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "antal-siklossy-1896",
+    "firstName": "Antal",
+    "lastName": "Siklóssy",
+    "born": "1896-06-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1288182",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1288182 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "elek-dobsa-1900",
+    "firstName": "Elek",
+    "lastName": "Dobsa",
+    "born": "1900",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q907450"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q907450 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "gyula-dobo-1891",
+    "firstName": "Gyula",
+    "lastName": "Dobó",
+    "born": "1891",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q907501"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q907501 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "geza-rakitovszky-1902",
+    "firstName": "Géza",
+    "lastName": "Rakitovszky",
+    "born": "1902-01-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1245633"
+    ],
+    "knownAs": "Rakitovszky I",
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1245633 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyula-senkey-1901",
+    "firstName": "Gyula",
+    "lastName": "Senkey",
+    "born": "1901-08-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1287091",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Senkey II",
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1287091 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "laszlo-gerber-1865",
+    "firstName": "László",
+    "lastName": "Gerber",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "sandor-fabian-1904",
+    "firstName": "Sándor",
+    "lastName": "Fábián",
+    "born": "1904",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1004498",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1004498 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "zoltan-kollar-1865",
+    "firstName": "Zoltán",
+    "lastName": "Kollár",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyula-rakitovszky-1898",
+    "firstName": "Gyula",
+    "lastName": "Rakitovszky",
+    "born": "1898-10-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1245632",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Rakitovszky II",
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1245632 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "leo-weisz-1900",
+    "firstName": "Leó",
+    "lastName": "Weisz",
+    "born": "1900",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q591076",
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1921-22 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q591076 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "ferenc-plattko-1898",
+    "firstName": "Ferenc",
+    "lastName": "Plattkó",
+    "born": "1898-12-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q518756"
+    ],
+    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q518756 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-kocsis-1865",
+    "firstName": "Ferenc",
+    "lastName": "Kocsis",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyozo-laszlo-1865",
+    "firstName": "Győző",
+    "lastName": "László",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "emil-riff-1900",
+    "firstName": "Emil",
+    "lastName": "Riff",
+    "born": "1900",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q40601735"
+    ],
+    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q40601735 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "rudolf-jeny-1901",
+    "firstName": "Rudolf",
+    "lastName": "Jeny",
+    "born": "1901-03-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q573093",
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1923-24 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q573093 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "lajos-stalmach-1865",
+    "firstName": "Lajos",
+    "lastName": "Stalmach",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1923-24 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyorgy-varga-1865",
+    "firstName": "György",
+    "lastName": "Varga",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1923-24 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first).",
+    "knownAs": "Varga II"
+  },
+  {
+    "id": "robert-winkler-1900",
+    "firstName": "Róbert",
+    "lastName": "Winkler",
+    "born": "1900-05-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1465189"
+    ],
+    "knownAs": "Winkler II",
+    "notes": "R-127: named in the champion squad of the 1923-24 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1465189 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "karoly-wester-1897",
+    "firstName": "Károly",
+    "lastName": "Wester",
+    "born": "1897-01-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1464503"
+    ],
+    "notes": "R-127: named in the champion squad of the 1923-24 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1464503 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "imre-remete-1904",
+    "firstName": "Imre",
+    "lastName": "Remete",
+    "born": "1904",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1248276"
+    ],
+    "notes": "R-127: named in the champion squad of the 1924-25 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1248276 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "gabor-kleber-1901",
+    "firstName": "Gábor",
+    "lastName": "Kléber",
+    "born": "1901-05-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1114140",
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1924-25 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1114140 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "rezso-huber-1903",
+    "firstName": "Rezső",
+    "lastName": "Huber",
+    "born": "1903-09-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1056147",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1056147 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-sandor-1900",
+    "firstName": "József",
+    "lastName": "Sándor",
+    "born": "1900-10-18",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1314674",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1314674 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "zoltan-blum-1892",
+    "firstName": "Zoltán",
+    "lastName": "Blum",
+    "born": "1892-01-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q832521",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q832521 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gabor-macsay-1865",
+    "firstName": "Gábor",
+    "lastName": "Mácsay",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "mihaly-pataki-1893",
+    "firstName": "Mihály",
+    "lastName": "Pataki",
+    "born": "1893-12-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q220920",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q220920 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "laszlo-steczovits-1904",
+    "firstName": "László",
+    "lastName": "Steczovits",
+    "born": "1904",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1291393",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1291393 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "ferenc-muller-1901",
+    "firstName": "Ferenc",
+    "lastName": "Müller",
+    "born": "1901",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1213391",
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1213391 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "istvan-toth-potya-1891",
+    "firstName": "István",
+    "lastName": "Tóth Potya",
+    "born": "1891-07-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q558351"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q558351 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-heger-1902",
+    "firstName": "Ferenc",
+    "lastName": "Héger",
+    "born": "1902",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1057341"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1057341 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "rudolf-kevitzky-1865",
+    "firstName": "Rudolf",
+    "lastName": "Kevitzky",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "rezso-nikolsburger-1899",
+    "firstName": "Rezső",
+    "lastName": "Nikolsburger",
+    "born": "1899-03-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1218113"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1218113 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "antal-palcsek-1865",
+    "firstName": "Antal",
+    "lastName": "Palcsek",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "arpad-potz-nagy-1865",
+    "firstName": "Árpád",
+    "lastName": "Pótz-Nagy",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "lajos-takacs-1901",
+    "firstName": "Lajos",
+    "lastName": "Takács",
+    "born": "1901",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q25467799"
+    ],
+    "knownAs": "Takács I",
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q25467799 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "istvan-varga-1865",
+    "firstName": "István",
+    "lastName": "Varga",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Varga I",
+    "notes": "R-127: named in the champion squad of the 1925-26 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gabor-obitz-1899",
+    "firstName": "Gábor",
+    "lastName": "Obitz",
+    "born": "1899-01-18",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q951404",
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q951404 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "izidor-razso-1896",
+    "firstName": "Izidor",
+    "lastName": "Rázsó",
+    "born": "1896-12-27",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1252706",
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1252706 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "vilmos-dan-1903",
+    "firstName": "Vilmos",
+    "lastName": "Dán",
+    "born": "1903-06-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q912385"
+    ],
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q912385 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "laszlo-horvath-1901",
+    "firstName": "László",
+    "lastName": "Horváth",
+    "born": "1901-09-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q929153"
+    ],
+    "knownAs": "Horváth II",
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q929153 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "laszlo-papp-lajos-1906",
+    "firstName": "László",
+    "lastName": "Papp Lajos",
+    "born": "1906-11-22",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1229637",
+      "https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1229637 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "antal-lyka-1908",
+    "firstName": "Antal",
+    "lastName": "Lyka",
+    "born": "1908-05-29",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1160030",
+      "https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Lyka II",
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1160030 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "sandor-grossmann-1865",
+    "firstName": "Sándor",
+    "lastName": "Grossmann",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1926-27 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "sandor-frohlich-1897",
+    "firstName": "Sándor",
+    "lastName": "Fröhlich",
+    "born": "1897-09-11",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1004174"
+    ],
+    "notes": "R-127: named in the champion squad of the 1927-28 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1004174 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "erno-nemeth-1906",
+    "firstName": "Ernő",
+    "lastName": "Németh",
+    "born": "1906-02-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q18812176"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q18812176 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "lajos-weber-1904",
+    "firstName": "Lajos",
+    "lastName": "Wéber",
+    "born": "1904",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q7002370"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q7002370 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "josef-schneider-1901",
+    "firstName": "Josef",
+    "lastName": "Schneider",
+    "born": "1901-02-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q871817"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q871817 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "moric-haar-1901",
+    "firstName": "Móric",
+    "lastName": "Haár",
+    "born": "1901",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q18758644"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q18758644 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "jeno-kalmar-1908",
+    "firstName": "Jenő",
+    "lastName": "Kalmár",
+    "born": "1908-03-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q943893"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q943893 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyorgy-skvarek-1903",
+    "firstName": "György",
+    "lastName": "Skvarek",
+    "born": "1903-04-09",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1289305"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1289305 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-hirzer-1902",
+    "firstName": "Ferenc",
+    "lastName": "Hirzer",
+    "born": "1902-11-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1036844"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1036844 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-ujvari-1904",
+    "firstName": "József",
+    "lastName": "Újvári",
+    "born": "1904-04-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1472922"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1472922 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-rebro-1901",
+    "firstName": "Béla",
+    "lastName": "Rebró",
+    "born": "1901-01-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1246512"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1246512 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyula-baratky-1910",
+    "firstName": "Gyula",
+    "lastName": "Barátky",
+    "born": "1910-05-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q791112"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q791112 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "istvan-jeckl-1907",
+    "firstName": "István",
+    "lastName": "Jeckl",
+    "born": "1907",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q23659415"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q23659415 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-nagy-1903",
+    "firstName": "János",
+    "lastName": "Nagy",
+    "born": "1903-06-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1214296"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1214296 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gusztav-sebes-1906",
+    "firstName": "Gusztáv",
+    "lastName": "Sebes",
+    "born": "1906-01-22",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q381770"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q381770 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-feher-1902",
+    "firstName": "Ferenc",
+    "lastName": "Fehér",
+    "born": "1902-09-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q997135"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q997135 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "lorinc-tritz-1902",
+    "firstName": "Lőrinc",
+    "lastName": "Tritz",
+    "born": "1902",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q588495"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q588495 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "gabor-urbancsik-1907",
+    "firstName": "Gábor",
+    "lastName": "Urbancsik",
+    "born": "1907",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1400014"
+    ],
+    "notes": "R-127: named in the champion squad of the 1928-29 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1400014 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-aknai-1908",
+    "firstName": "János",
+    "lastName": "Aknai",
+    "born": "1908-11-10",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q556196",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q556196 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "karoly-kovago-1905",
+    "firstName": "Károly",
+    "lastName": "Kővágó",
+    "born": "1905-06-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1126803",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1126803 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "jozsef-fogl-1897",
+    "firstName": "József",
+    "lastName": "Fogl",
+    "born": "1897-08-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1002463",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Fogl III",
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1002463 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-borsanyi-1902",
+    "firstName": "Ferenc",
+    "lastName": "Borsányi",
+    "born": "1902",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q848076",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q848076 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-koves-1905",
+    "firstName": "János",
+    "lastName": "Köves",
+    "born": "1905",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1125697",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1125697 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-vig-1907",
+    "firstName": "János",
+    "lastName": "Víg",
+    "born": "1907-10-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1462784",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Víg II",
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1462784 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "albert-strock-1903",
+    "firstName": "Albert",
+    "lastName": "Ströck",
+    "born": "1903",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1292037",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1292037 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-stofian-1904",
+    "firstName": "János",
+    "lastName": "Stófián",
+    "born": "1904-06-18",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1292124",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1292124 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "illes-spitz-1902",
+    "firstName": "Illés",
+    "lastName": "Spitz",
+    "born": "1902-02-02",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q261514",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q261514 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gabor-p-szabo-1902",
+    "firstName": "Gábor",
+    "lastName": "P. Szabó",
+    "born": "1902-10-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q745026",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q745026 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gyula-dudas-1902",
+    "firstName": "Gyula",
+    "lastName": "Dudás",
+    "born": "1902-01-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q910758",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q910758 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-egri-1906",
+    "firstName": "Béla",
+    "lastName": "Egri",
+    "born": "1906",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q116983928"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q116983928 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "bela-enyedi-1865",
+    "firstName": "Béla",
+    "lastName": "Enyedi",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "karoly-fogl-1895",
+    "firstName": "Károly",
+    "lastName": "Fogl",
+    "born": "1895-01-19",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q131839"
+    ],
+    "knownAs": "Fogl II",
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q131839 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "imre-harmat-1865",
+    "firstName": "Imre",
+    "lastName": "Harmat",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "rezso-huba-1865",
+    "firstName": "Rezső",
+    "lastName": "Huba",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "lajos-juhasz-1906",
+    "firstName": "Lajos",
+    "lastName": "Juhász",
+    "born": "1906-02-12",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1101935"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1101935 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "istvan-meszaros-1899",
+    "firstName": "István",
+    "lastName": "Mészáros",
+    "born": "1899-02-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q936520"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q936520 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-volentik-1907",
+    "firstName": "Béla",
+    "lastName": "Volentik",
+    "born": "1907-12-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1415864",
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1929-30 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1415864 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "miklos-saros-1906",
+    "firstName": "Miklós",
+    "lastName": "Sáros",
+    "born": "1906-11-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1315038",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1315038 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "vilmos-possak-1865",
+    "firstName": "Vilmos",
+    "lastName": "Possák",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jozsef-karman-1865",
+    "firstName": "József",
+    "lastName": "Kármán",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jeno-ligeti-1905",
+    "firstName": "Jenő",
+    "lastName": "Ligeti",
+    "born": "1905",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q958553",
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q958553 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "janos-havas-1865",
+    "firstName": "János",
+    "lastName": "Havas",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "istvan-lukacs-1912",
+    "firstName": "István",
+    "lastName": "Lukács",
+    "born": "1912-10-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q541228"
+    ],
+    "notes": "R-127: named in the champion squad of the 1930-31 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q541228 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "lajos-koranyi-1907",
+    "firstName": "Lajos",
+    "lastName": "Korányi",
+    "born": "1907-05-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q901660",
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Korányi I",
+    "notes": "R-127: named in the champion squad of the 1931-32 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q901660 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "mihaly-tancos-1905",
+    "firstName": "Mihály",
+    "lastName": "Táncos",
+    "born": "1905-02-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q428112",
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1931-32 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q428112 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "gabor-kiss-1865",
+    "firstName": "Gábor",
+    "lastName": "Kiss",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "jozsef-sas-1865",
+    "firstName": "József",
+    "lastName": "Sas",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "pal-javor-1907",
+    "firstName": "Pál",
+    "lastName": "Jávor",
+    "born": "1907-02-05",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q581544",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q581544 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "janos-kovacs-1912",
+    "firstName": "János",
+    "lastName": "Kovács",
+    "born": "1912",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q18812060"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q18812060 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "mihaly-farkas-1865",
+    "firstName": "Mihály",
+    "lastName": "Farkas",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "gyorgy-hori-1909",
+    "firstName": "György",
+    "lastName": "Hóri",
+    "born": "1909",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1057762",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1057762 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "karoly-deri-1910",
+    "firstName": "Károly",
+    "lastName": "Déri",
+    "born": "1910-09-26",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q986932",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q986932 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "ferenc-pusztai-1910",
+    "firstName": "Ferenc",
+    "lastName": "Pusztai",
+    "born": "1910-05-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1241736",
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1241736 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "karoly-kis-1912",
+    "firstName": "Károly",
+    "lastName": "Kis",
+    "born": "1912-09-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1109756"
+    ],
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1109756 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "simon-vig-1865",
+    "firstName": "Simon",
+    "lastName": "Víg",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Víg VI",
+    "notes": "R-127: named in the champion squad of the 1932-33 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "janos-more-1910",
+    "firstName": "János",
+    "lastName": "Móré",
+    "born": "1910-06-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1213300"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1213300 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "bela-szekely-1865",
+    "firstName": "Béla",
+    "lastName": "Székely",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "janos-hunyadi-1865",
+    "firstName": "János",
+    "lastName": "Hunyadi",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Hunyadi II",
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "karoly-ratkai-1865",
+    "firstName": "Károly",
+    "lastName": "Rátkai",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "laszlo-hoffmann-1865",
+    "firstName": "László",
+    "lastName": "Hoffmann",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  },
+  {
+    "id": "karoly-kutasi-1907",
+    "firstName": "Károly",
+    "lastName": "Kutasi",
+    "born": "1907",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1122375"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1122375 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "sandor-barna-1911",
+    "firstName": "Sándor",
+    "lastName": "Barna",
+    "born": "1911",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q790572"
+    ],
+    "notes": "R-127: named in the champion squad of the 1933-34 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q790572 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "gyula-seres-1912",
+    "firstName": "Gyula",
+    "lastName": "Seres",
+    "born": "1912-03-11",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1287207"
+    ],
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1287207 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "geza-kocsis-1910",
+    "firstName": "Géza",
+    "lastName": "Kocsis",
+    "born": "1910-11-25",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q751736"
+    ],
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q751736 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "istvan-balogh-1912",
+    "firstName": "István",
+    "lastName": "Balogh",
+    "born": "1912-09-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q789611"
+    ],
+    "knownAs": "Balogh I",
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q789611 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "peter-joos-1908",
+    "firstName": "Péter",
+    "lastName": "Joós",
+    "born": "1908",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1101738"
+    ],
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1101738 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; year only, the item gives several or an imprecise day)."
+  },
+  {
+    "id": "ferenc-sziklai-1914",
+    "firstName": "Ferenc",
+    "lastName": "Sziklai",
+    "born": "1914-01-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1298248"
+    ],
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page (name order as printed, surname first). Birth from Wikidata Q1298248 (SPARQL: footballer with exactly this name who played for one of the Budapest or Vienna clubs, born 1871-1919; full date)."
+  },
+  {
+    "id": "janos-szaniszlo-1865",
+    "firstName": "János",
+    "lastName": "Szaniszló",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "knownAs": "Szaniszló I",
+    "notes": "R-127: named in the champion squad of the 1934-35 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+  }
+]
