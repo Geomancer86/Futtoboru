@@ -32,3 +32,12 @@ About 250 clubs remain (280 name strings of R-246's tables without an id, minus 
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`), en.wikipedia `Svenska_Cupen` for the three finals.
+
+## Fold (R-252, 2026-12-02)
+- `incoming/R-252/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 86 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

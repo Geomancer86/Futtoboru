@@ -401723,5 +401723,74 @@
       "https://en.wikipedia.org/wiki/Saipan_incident"
     ],
     "notes": "R-249: 2002 FIFA World Cup (Korea/Japan), controversy as the Saipan incident page prints it: at Ireland's pre-tournament camp on Saipan in May 2002, after an Irish Times article that Roy Keane had cooperated with, manager Mick McCarthy raised it at a team meeting and accused Keane of faking injury in the Iran play-off second leg; Keane answered with a verbal attack on McCarthy. The page prints that Keane decided to go home on 22 May and changed his mind, and that McCarthy's press conference announcing he had sent Keane home is dated 23 May 2002; Keane missed the World Cup (he returned to the team on 27 May 2004). Steve Staunton was captain in his absence. Ireland went out to Spain on penalties in the round of 16 on 16 June 2002. Public opinion was divided; the Irish media called it a 'civil war'; the FAI Genesis Report was not published in full and the FAI general secretary Brendan Menton resigned; McCarthy was asked to resign on 5 November 2002. Source: the page named in sources, read through the fetch tool (a small model summarised it), so details are unverified; the exact departure date from Saipan is not printed."
+  },
+  {
+    "id": "press-1999-0630-svenska-cupen-final-1999-aik-ifk-goteborg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-30",
+    "effective": "1999-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0630-svenska-cupen-final-1999-aik-ifk-goteborg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Svenska_Cupen"
+    ],
+    "notes": "R-252: 1998-99 Svenska Cupen final: AIK winners, IFK Göteborg runners-up, as printed in the club tables of the Svenska Cupen page (the page labels the season \"1999\"). The page prints no date, score, venue, scorers or line-ups and has no season page (the season pages 404), so the date is a placeholder (year certainty, 30 June). Source: the page named in sources, read through the fetch tool (a small model summarised it), so the result is unverified."
+  },
+  {
+    "id": "press-2000-0630-svenska-cupen-final-2000-orgryte-aik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-06-30",
+    "effective": "2000-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0630-svenska-cupen-final-2000-orgryte-aik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Svenska_Cupen"
+    ],
+    "notes": "R-252: 1999-2000 Svenska Cupen final: Örgryte IS winners, AIK runners-up, as printed in the club tables of the Svenska Cupen page (the page labels the season \"2000\"). The page prints no date, score, venue, scorers or line-ups and has no season page (the season pages 404), so the date is a placeholder (year certainty, 30 June). Source: the page named in sources, read through the fetch tool (a small model summarised it), so the result is unverified."
+  },
+  {
+    "id": "press-2002-0630-svenska-cupen-final-2002-djurgarden-aik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-06-30",
+    "effective": "2002-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0630-svenska-cupen-final-2002-djurgarden-aik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Svenska_Cupen"
+    ],
+    "notes": "R-252: 2001-02 Svenska Cupen final: Djurgårdens IF winners, AIK runners-up, as printed in the club tables of the Svenska Cupen page (the page labels the season \"2002\"). The page prints no date, score, venue, scorers or line-ups and has no season page (the season pages 404), so the date is a placeholder (year certainty, 30 June). Source: the page named in sources, read through the fetch tool (a small model summarised it), so the result is unverified."
   }
 ]

@@ -18061,5 +18061,2925 @@
     ],
     "notes": "R-250: page prints founded 5 May 1912; place and former names not printed. Present ground BWT X Upper Austrian Arena (named Josko Arena in the text), capacity 7,680, opening not printed; the 1994-2002 ground is not printed. Austrian Cup winners 1997-98 (3-1 over Sturm Graz) and 2010-11; 2. Liga champions 2004-05, 2019-20, 2024-25. Colours not printed.",
     "founded": 1912
+  },
+  {
+    "id": "fc-dnipro",
+    "name": "Dnipro",
+    "fullName": "Football Club Dnipro",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dnipro"
+    ],
+    "notes": "R-252: page prints founded 1918 (no day) as BRIT by the Petrovsky factory; Petrovets from 1926, Stal 1936, Metalurh 1949-61, Dnepr/Dnipro from 1961. Soviet Top League 1983 and 1988, Soviet Cup 1988-89; Ukrainian Cup runners-up 1994-95, 1996-97, 2003-04; Europa League runners-up 2014-15. Dissolved 2019 (infobox), SC Dnipro-1 an unofficial successor. Dnipro-Arena opened 15 Sep 2008, capacity 33,993 in the infobox, 31,003 in the text; Meteor Stadium from 1966, capacity not printed. First 100,000 of 137,615 characters read.",
+    "founded": 1918,
+    "nameHistory": [
+      {
+        "name": "BRIT",
+        "from": 1918,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnipro"
+        ]
+      },
+      {
+        "name": "Petrovets",
+        "from": 1926,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnipro"
+        ]
+      },
+      {
+        "name": "Stal",
+        "from": 1936,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnipro"
+        ]
+      },
+      {
+        "name": "Metalurh",
+        "from": 1949,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnipro"
+        ]
+      },
+      {
+        "name": "Dnipro",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dnipro"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-arsenal-kyiv",
+    "name": "Arsenal Kyiv",
+    "fullName": "Football Club Arsenal Kyiv",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+    ],
+    "notes": "R-252: page prints created 14 July 1925 as a multi-sports club of the Arsenal Factory; Borysfen/Nyva-Borysfen/FC Borysfen Boryspil 1993, FC Boryspil 1994, CSKA-Borysfen Boryspil 1994 then Kyiv 1995, FC CSKA Kyiv 1996, Arsenal Kyiv 2001, Arsenal-Kyiv 2014 (the CSKA Kyiv of the 1994-2002 tables and cup finals). Ukrainian Cup runners-up 1998 and 2001 (as CSKA Kyiv); Second League 1993-94, First League runners-up 1994-95, First League 2017-18. CSK ZSU Stadium, Kyiv, capacity 12,000 (infobox), opening not printed; other grounds Kolos Boryspil 5,654 (built 1993) and Lobanovskyi Dynamo Stadium 16,873. First 100,000 of 173,947 characters read.",
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "Borysfen Boryspil",
+        "from": 1993,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+        ]
+      },
+      {
+        "name": "CSKA-Borysfen Boryspil",
+        "from": 1994,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+        ]
+      },
+      {
+        "name": "CSKA-Borysfen Kyiv",
+        "from": 1995,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+        ]
+      },
+      {
+        "name": "CSKA Kyiv",
+        "from": 1996,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+        ]
+      },
+      {
+        "name": "Arsenal Kyiv",
+        "from": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "molde-fk",
+    "name": "Molde",
+    "fullName": "Molde Fotballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molde_FK"
+    ],
+    "notes": "R-252: page prints founded 19 June 1911 as International, renamed Molde Fotballklubb in 1915. Cup winners 1994 (over Lyn), 2005 (Lillestrom), 2013 (Rosenborg), 2014, 2022, 2023; lost the finals of 1982, 1989 (Viking, replay) and 2009; league titles 2011, 2012, 2014, 2019, 2022. Aker Stadion capacity 11,249, inaugurated 1998. First 100,000 of 212,242 characters read.",
+    "founded": 1911,
+    "nameHistory": [
+      {
+        "name": "International",
+        "from": 1911,
+        "to": 1915,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Molde_FK"
+        ]
+      },
+      {
+        "name": "Molde FK",
+        "from": 1915,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Molde_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "viking-fk",
+    "name": "Viking",
+    "fullName": "Viking Fotballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viking_FK"
+    ],
+    "notes": "R-252: page prints founded 10 August 1899 as Idraetsklubben Viking, Stavanger. Cup winners 1953, 1959, 1979, 1989, 2001, 2019; runners-up 1933, 1947, 1974, 1984, 2000; league titles 1957-58, 1972-75, 1979, 1982, 1991, 2025. Viking Stadion capacity 15,900, club moved there for the 2004 season, opening not printed. First 100,000 of 134,654 characters read.",
+    "founded": 1899,
+    "nameHistory": [
+      {
+        "name": "Idrætsklubben Viking",
+        "from": 1899,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Viking_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sk-brann",
+    "name": "Brann",
+    "fullName": "Sportsklubben Brann",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Brann"
+    ],
+    "notes": "R-252: page prints founded 26 September 1908 as Ski- og Fotboldklubben Brann, Bergen. Cup winners 1923, 1925, 1972, 1976, 1982, 2004, 2022; cup final losses 1917, 1918, 1950, 1978, 1987, 1988, 1995, 1999, 2011, 2025-26; league titles 1961-62, 1963, 2007. Brann Stadion capacity 17,950, opened 25 May 1919. First 100,000 of 197,068 characters read.",
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Ski- og Fotboldklubben Brann",
+        "from": 1908,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Brann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-bodo-glimt",
+    "name": "Bodø/Glimt",
+    "fullName": "Fotballklubben Bodø/Glimt",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt"
+    ],
+    "notes": "R-252: page prints founded 19 September 1916 as Glimt, Bodo; named Bodo/Glimt in 1948. Cup winners 1975, 1993 (and 2025-26 as listed); league titles 2020, 2021, 2023, 2024; 1. divisjon 2013, 2017; the honours prose and table differ on the cup count. Aspmyra Stadion capacity 8,270, opening not printed. First 100,000 of 199,376 characters read.",
+    "founded": 1916,
+    "nameHistory": [
+      {
+        "name": "Glimt",
+        "from": 1916,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt"
+        ]
+      },
+      {
+        "name": "Bodø/Glimt",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "valerenga-fotball",
+    "name": "Vålerenga",
+    "fullName": "Vålerenga Fotball",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+    ],
+    "notes": "R-252: page prints founded 29 July 1913 in Oslo as Idrettslaget Spring, renamed Vaalerengens Idraettsforening a year later, Valerenga from 1990; predecessor Fotballpartiet Spark 1898. League titles 1965, 1981, 1983, 1984, 2005; cup winners 1980, 1997, 2002, 2008; cup final losses 1983, 1985. Intility Arena (Valle Hovin) opened 2017, first match 9 Sep 2017, capacity 16,555 infobox, 17,333 domestic per the stadium section; the 1994-2002 ground is not read. First 100,000 of 169,321 characters read.",
+    "founded": 1913,
+    "nameHistory": [
+      {
+        "name": "Idrettslaget Spring",
+        "from": 1913,
+        "to": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+        ]
+      },
+      {
+        "name": "Vaalerengens Idrættsforening",
+        "from": 1914,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+        ]
+      },
+      {
+        "name": "Vålerenga",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/V%C3%A5lerenga_Fotball"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stabaek-fotball",
+    "name": "Stabæk",
+    "fullName": "Stabæk Fotball",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stab%C3%A6k_Fotball"
+    ],
+    "notes": "R-252: page prints founded 16 March 1912, Baerum; former names not printed. League champions 2008, cup winners 1998 (runners-up 2008). Nye Nadderud Stadion capacity 8,001 infobox (about 8,000 in the text), the page says the club moved there in May 2026; the 1994-2002 ground is not printed. First 100,000 of 110,505 characters read.",
+    "founded": 1912
+  },
+  {
+    "id": "stromsgodset-if",
+    "name": "Strømsgodset",
+    "fullName": "Strømsgodset Idrettsforening",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Str%C3%B8msgodset_IF"
+    ],
+    "notes": "R-252: page prints founded 10 February 1907, Drammen (Gulskogen); former names, ground, capacity and opening not printed. League winners 1970 and 2013; cup winners 1969, 1970, 1973, 1991, 2010, runners-up 1993 and 1997; 1. divisjon 2006.",
+    "founded": 1907
+  },
+  {
+    "id": "debreceni-vsc",
+    "name": "Debrecen",
+    "fullName": "Debreceni Vasutas Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Debreceni_VSC"
+    ],
+    "notes": "R-252: page prints founded 12 March 1902 as Egyetertes Football Club, Debrecen; many later names listed (Debreceni Vasutas 1912-48, Lokomotiv 1949-55, DVSC-Epona 1995-99, Debreceni VSC 1999). League titles 2004-05, 2005-06, 2006-07, 2008-09, 2009-10, 2011-12, 2013-14; cup winners 1998-99, 2000-01, 2007-08, 2009-10, 2011-12, 2012-13, lost 2002-03 and 2006-07. Nagyerdei Stadion capacity 20,340, opened 1 May 2014; previous Olah Gabor utca ground 1989-2014, capacity 12,500, opening not printed. First 100,000 of 186,867 characters read.",
+    "founded": 1902,
+    "nameHistory": [
+      {
+        "name": "Egyetértés Football Club",
+        "from": 1902,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Debreceni_VSC"
+        ]
+      },
+      {
+        "name": "Debreceni Vasutas",
+        "from": 1912,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Debreceni_VSC"
+        ]
+      },
+      {
+        "name": "Debreceni Lokomotív",
+        "from": 1949,
+        "to": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Debreceni_VSC"
+        ]
+      },
+      {
+        "name": "DVSC-Epona",
+        "from": 1995,
+        "to": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Debreceni_VSC"
+        ]
+      },
+      {
+        "name": "Debreceni VSC",
+        "from": 1999,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Debreceni_VSC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "botev-plovdiv",
+    "name": "Botev Plovdiv",
+    "fullName": "Professional Football Club Botev",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+    ],
+    "notes": "R-252: page prints founded 11 March 1912 as Hristo Botyov Futbolno druzhestvo (fans celebrate 12 March), Plovdiv; Botev 1912-46, DNV 1947-51, DNA 1952-57, SKNA 1957, Botev 1957-68, Trakia 1968-89, Botev restored 1989. League titles 1929, 1967; Bulgarian Cup 1962, 1981, 2017, 2024; cup final losses 1956 (2-5 Levski), 2013-14 (0-1 Ludogorets). Stadion Hristo Botev capacity 18,777, reconstructed ground inaugurated 14 May 1961. First 100,000 of 197,849 characters read.",
+    "founded": 1912,
+    "nameHistory": [
+      {
+        "name": "Botev",
+        "from": 1912,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "DNV",
+        "from": 1947,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "DNA",
+        "from": 1952,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "SKNA",
+        "from": 1957,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "Botev",
+        "from": 1957,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "Trakia",
+        "from": 1968,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      },
+      {
+        "name": "Botev",
+        "from": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Botev_Plovdiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pfc-naftex-burgas",
+    "name": "Neftochimic Burgas",
+    "fullName": "Professional Football Club Naftex Burgas",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+    ],
+    "notes": "R-252: the page Neftochimic Burgas redirects to PFC Naftex Burgas: infobox 1986, text says created 1962 as Stroitel and registered 29 Jan 1986; Neftochimic from 1964, DSF Neftochimic from 1981, Naftex from 16 Dec 2001; folded 6 Jul 2009; a separate PFC Neftochimic Burgas claims to be the successor. Professional League Cup won 1997; league and Bulgarian Cup titles not printed. Lazur Stadium (efbet Arena Burgas) capacity 18,037, built 1965-67. First 100,000 characters read.",
+    "founded": 1962,
+    "nameHistory": [
+      {
+        "name": "Stroitel",
+        "from": 1962,
+        "to": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+        ]
+      },
+      {
+        "name": "Neftochimic",
+        "from": 1964,
+        "to": 1981,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+        ]
+      },
+      {
+        "name": "DSF Neftochimic",
+        "from": 1981,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+        ]
+      },
+      {
+        "name": "Naftex",
+        "from": 2001,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Neftochimic_Burgas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-hradec-kralove",
+    "name": "Hradec Králové",
+    "fullName": "Football Club Hradec Králové",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+    ],
+    "notes": "R-252: page prints founded 1905 as SK Hradec Kralove; Sokol Skoda 1949, Spartak ZVU Hradec 1976, SKP Fomei 1992, SK Hradec Kralove 1994, FC Hradec Kralove 2005. Czechoslovak champions 1959-60, Czech Cup winners 1994-95 (history text says 1995), second tier 2000-01, 2009-10, 2020-21. Malsovicka arena capacity 9,300, opening not printed. First 100,000 characters read.",
+    "founded": 1905,
+    "nameHistory": [
+      {
+        "name": "SK Hradec Králové",
+        "from": 1905,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "Sokol Hradec Králové",
+        "from": 1948,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "Sokol Škoda",
+        "from": 1949,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "Spartak Hradec Králové",
+        "from": 1953,
+        "to": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "TJ Spartak ZVU Hradec",
+        "from": 1976,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "SKP Fomei Hradec Králové",
+        "from": 1992,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "SK Hradec Králové",
+        "from": 1994,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      },
+      {
+        "name": "FC Hradec Králové",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hradec_Kr%C3%A1lov%C3%A9"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-jablonec",
+    "name": "Jablonec",
+    "fullName": "Fotbalový Klub Jablonec",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+    ],
+    "notes": "R-252: page prints founded 1945 as CSK Jablonec nad Nisou; later names include TJ LIAZ 1963, FK Jablonec 97 from 1998, FK Baumit Jablonec 2008, FK Jablonec 2015. Czech 2. Liga 1993-94, Czech Cup 1997-98 and 2012-13, Supercup 2013; the season table lists cup runners-up 2002-03, 2006-07 and later. Stadion Strelnice capacity 5,690, opening not printed.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "ČSK Jablonec nad Nisou",
+        "from": 1945,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      },
+      {
+        "name": "TJ LIAZ Jablonec nad Nisou",
+        "from": 1963,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      },
+      {
+        "name": "FK Jablonec nad Nisou",
+        "from": 1994,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      },
+      {
+        "name": "FK Jablonec 97",
+        "from": 1998,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      },
+      {
+        "name": "FK Baumit Jablonec",
+        "from": 2008,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      },
+      {
+        "name": "FK Jablonec",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Baumit_Jablonec"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1-fk-drnovice",
+    "name": "Drnovice",
+    "fullName": "1. FK Drnovice",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+    ],
+    "notes": "R-252: page prints founded 1932 as Ceska sportovni spolecnost Drnovice, village of Drnovice (South Moravia); FC Petra Drnovice 1993, FK Drnovice 2000, 1. FK Drnovice 2003. Czech Cup runners-up 1995-96 and 1997-98, third in the First League 1999-2000, Moravian-Silesian League 2002-03. Sportovni areal capacity 6,616, opening not printed.",
+    "founded": 1932,
+    "nameHistory": [
+      {
+        "name": "Česká sportovní společnost Drnovice",
+        "from": 1932,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+        ]
+      },
+      {
+        "name": "Sokol Drnovice",
+        "from": 1948,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+        ]
+      },
+      {
+        "name": "FC Petra Drnovice",
+        "from": 1993,
+        "to": 2000,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+        ]
+      },
+      {
+        "name": "FK Drnovice",
+        "from": 2000,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+        ]
+      },
+      {
+        "name": "1. FK Drnovice",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1._FK_Drnovice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hnk-cibalia",
+    "name": "Cibalia",
+    "fullName": "Hrvatski nogometni klub Cibalia Vinkovci",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_Cibalia"
+    ],
+    "notes": "R-252: page prints founded 7 May 1919 as HGZK Cibalia, Vinkovci; NK Dinamo Vinkovci 1945-90 then Cibalia again. Croatian Cup runners-up 1999, Second League 1997-98, 2004-05, 2015-16; third in the First League 2009-10. Stadion HNK Cibalia capacity 8,200 infobox, 10,000 in the lead; opening not printed (sidebar 1966-present).",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "HGŽK Cibalia",
+        "from": 1919,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Cibalia"
+        ]
+      },
+      {
+        "name": "NK Dinamo Vinkovci",
+        "from": 1945,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Cibalia"
+        ]
+      },
+      {
+        "name": "Cibalia",
+        "from": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Cibalia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ks-amica-wronki",
+    "name": "Amica Wronki",
+    "fullName": "Klub Sportowy Amica Wronki",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amica_Wronki"
+    ],
+    "notes": "R-252: page prints founded 21 June 1992 from Blekitni Wronki and LZS Czarni Wromet Wroblewo, initially FK Amica Wronki; dissolved 15 June 2007. Polish Cup winners 1997-98, 1998-99, 1999-2000, runners-up 2001-02; Super Cup 1998 and 1999. Stadium in Wronki capacity 5,296, opening not printed.",
+    "founded": 1992
+  },
+  {
+    "id": "fc-anzhi-makhachkala",
+    "name": "Anzhi Makhachkala",
+    "fullName": "Football Club Anzhi Makhachkala",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Anzhi_Makhachkala"
+    ],
+    "notes": "R-252: page prints founded 1991, Makhachkala (Dagestan); former club names not printed. First Division champions 1999 and 2009; lost the Russian Cup finals of 2001 (Lokomotiv Moscow, penalties) and 2012-13 (CSKA, penalties). Anzhi Arena opened 2003, capacity 26,500 infobox, 28,000 in the stadium section. First 100,000 of 187,259 characters read.",
+    "founded": 1991
+  },
+  {
+    "id": "fc-karpaty-lviv",
+    "name": "Karpaty Lviv",
+    "fullName": "Football Club Karpaty Lviv",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Karpaty_Lviv"
+    ],
+    "notes": "R-252: page prints founded 18 January 1963 as Silmash Lviv; 1982 merger with army side SKA Karpaty. Soviet Cup 1969, Soviet First League 1970 and 1979; Ukrainian Cup runners-up 1992-93 and 1998-99; best Ukrainian top-flight finish third in 1997-98; a separate club of the name was announced dissolved in July 2021 and the page lists the club in the 2025-26 Premier League. Ukraina Stadium opened 1963 as Druzhba Stadium, renamed 1992, capacity 28,051 infobox, 29,004 in the stadium section. First 100,000 of 202,647 characters read.",
+    "founded": 1963,
+    "nameHistory": [
+      {
+        "name": "Silmash Lviv",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Karpaty_Lviv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-kryvbas-kryvyi-rih",
+    "name": "Kryvbas Kryvyi Rih",
+    "fullName": "Football Club Kryvbas Kryvyi Rih",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kryvbas_Kryvyi_Rih"
+    ],
+    "notes": "R-252: page prints founded 1959 (original club) and 2020 (current club), Kryvyi Rih; earlier names Avanhard, Hirnyk, Kryvbas from 1966, Kryvbas-Ruda. Championship of the Ukrainian SSR 1971, 1975, 1976, 1981; First League 1992; Ukrainian Cup runners-up 2000. Hirnyk Stadium (temporary) capacity 2,500 and Metalurh Stadium 30,000, openings not printed; the 1994-2002 ground is not printed. First 100,000 of 111,378 characters read.",
+    "founded": 1959
+  },
+  {
+    "id": "fk-vojvodina",
+    "name": "Vojvodina",
+    "fullName": "Fudbalski Klub Vojvodina",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Vojvodina"
+    ],
+    "notes": "R-252: page prints founded 6 March 1914, Novi Sad; former names not printed. Yugoslav First League 1965-66 and 1988-89; Serbian Cup 2013-14, 2019-20; Serbia and Montenegro Cup runners-up 1996-97; Mitropa Cup 1976-77. Karadjordje Stadium (renamed 2007) capacity 14,458 infobox, about 20,000 in the history text, opening not printed. First 100,000 of 341,213 characters read.",
+    "founded": 1914
+  },
+  {
+    "id": "fk-napredak-krusevac",
+    "name": "Napredak Kruševac",
+    "fullName": "Fudbalski Klub Napredak Kruševac",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Napredak_Kru%C5%A1evac"
+    ],
+    "notes": "R-252: page prints founded 8 December 1946, Krusevac, formed by merging Zakic, Badza and 14. Oktobar. Serbia and Montenegro Cup runners-up 1999-2000; Yugoslav Second League 1957-58, 1975-76, 1977-78, 1987-88; Second League of Serbia and Montenegro 1999-2000, 2002-03. Mladost Stadium capacity 10,331, built 1976 with an initial capacity of 25,000. First 100,000 of 108,254 characters read.",
+    "founded": 1946
+  },
+  {
+    "id": "fk-smederevo",
+    "name": "Smederevo",
+    "fullName": "Fudbalski klub Smederevo 1924",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Smederevo"
+    ],
+    "notes": "R-252: page prints founded 6 May 1924, Smederevo; listed names include FK Sartid Smederevo 1924-44 and again 1992-2004, FK Smederevo 2004-14, Semendrija 1924 2014-15, Smederevo 24 from 2015. Serbia and Montenegro Cup winners 2002-03, Second League of FR Yugoslavia 1996-97; a lost Yugoslav Cup final to Red Star in 2001-02 is mentioned in the text. Smederevo Stadium capacity 17,200, opened 1930. First 100,000 of 132,478 characters read.",
+    "founded": 1924,
+    "nameHistory": [
+      {
+        "name": "Sartid Smederevo",
+        "from": 1924,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Metalac Smederevo",
+        "from": 1944,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Jedinstvo Smederevo",
+        "from": 1946,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Smederevo",
+        "from": 1952,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Budućnost Smederevo",
+        "from": 1958,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Metalurg Smederevo",
+        "from": 1967,
+        "to": 1976,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Sartid Smederevo",
+        "from": 1992,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Smederevo",
+        "from": 2004,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Semendrija 1924 Smederevo",
+        "from": 2014,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      },
+      {
+        "name": "Smederevo '24",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Smederevo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-nyva-vinnytsia",
+    "name": "Nyva Vinnytsia",
+    "fullName": "Football Club Nyva Vinnytsia",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nyva_Vinnytsia"
+    ],
+    "notes": "R-252: page prints founded 1958 as Lokomotyv Vinnytsia, Vinnytsia; FC Vinnytsia 1999-2003, Nyva-Svitanok 2007-08, folded 2005 and 2012 and reformed 2015. Ukrainian Cup runners-up 1995-96, First League 1992-93, League Cup 2009-10, Ukrainian SSR championship 1964 and 1984. Central City Stadium capacity 24,000 (expanded before the 1980 Olympics), opening not printed. First 100,000 of 103,730 characters read.",
+    "founded": 1958,
+    "nameHistory": [
+      {
+        "name": "Lokomotyv Vinnytsia",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nyva_Vinnytsia"
+        ]
+      },
+      {
+        "name": "FC Vinnytsia",
+        "from": 1999,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nyva_Vinnytsia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kfc-lommel-sk",
+    "name": "Lommel",
+    "fullName": "Koninklijke Football Club Lommelse Sportkring",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.F.C._Lommel_S.K."
+    ],
+    "notes": "R-252: page prints founded 1932 (no day), Lommel (Limburg); Lommelse SK from 1947, KFC Lommel SK from 1968. Second division titles 1992 and 2000-01, best top-flight finish fifth in 1997; ground, capacity and cup finals not printed.",
+    "founded": 1932,
+    "nameHistory": [
+      {
+        "name": "Lommelse SK",
+        "from": 1947,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.F.C._Lommel_S.K."
+        ]
+      },
+      {
+        "name": "KFC Lommel SK",
+        "from": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.F.C._Lommel_S.K."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "acf-gloria-bistrita",
+    "name": "Gloria Bistrița",
+    "fullName": "Asociația Club de Fotbal Gloria Bistrița",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+    ],
+    "notes": "R-252: page prints founded 6 July 1922, Bistrita, dissolved 2015; earlier names Ceramica Bistrita, CS Bistrita, Progresul Bistrita (until 1956), Gloria Progresul 2014; unofficial successor 1. FC Gloria Bistrita (2018). Romanian Cup winners 1993-94, runners-up 1995-96; Super Cup runners-up 1994; League Cup 2000; best league finish third 2002-03. Stadionul Jean Padureanu opened 1930, modernised 2008, capacity 7,800. First 100,000 of 103,053 characters read.",
+    "founded": 1922,
+    "nameHistory": [
+      {
+        "name": "Ceramica Bistrița",
+        "from": 1922,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+        ]
+      },
+      {
+        "name": "Progresul Bistrița",
+        "from": 1945,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+        ]
+      },
+      {
+        "name": "Gloria Bistrița",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Gloria_Bistri%C8%9Ba"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gks-katowice",
+    "name": "GKS Katowice",
+    "fullName": "GKS GieKSa Katowice",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GKS_Katowice"
+    ],
+    "notes": "R-252: page prints founded 27 February 1964, Katowice, played as Dospel Katowice 27 Mar 2003 to 11 Jun 2004. No league title; runners-up 1987-88, 1988-89, 1991-92, 1993-94; Polish Cup winners 1985-86, 1990-91, 1992-93, runners-up 1984-85, 1986-87, 1989-90, 1994-95, 1996-97; Super Cup 1991 and 1995. Arena Katowice capacity 15,048, opening not printed; the home ground until 2025 was the GKS Katowice Stadium. First 100,000 of 108,965 characters read.",
+    "founded": 1964,
+    "nameHistory": [
+      {
+        "name": "Dospel Katowice",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Katowice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "budapesti-vsc",
+    "name": "BVSC",
+    "fullName": "Budapesti Vasutas Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ],
+    "notes": "R-252: page prints founded 1911 as MAVOSZ Budapesti VSC, Zuglo, Budapest; many names (Budapesti Lokomotiv SK 1948-54, BVSC-Dreher 1992-96, BVSC-Zuglo from 1997-98). First Division runners-up 1995-96; Hungarian Cup runners-up 1995-96 and 1996-97; Second Division 1942-43, 1957-58, 1990-91. Szonyi uti Stadion capacity 12,000, opening not printed. First 100,000 of 152,577 characters read.",
+    "founded": 1911,
+    "nameHistory": [
+      {
+        "name": "MÁVOSZ Budapesti VSC",
+        "from": 1911,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      },
+      {
+        "name": "Budapesti Lokomotív SK",
+        "from": 1948,
+        "to": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      },
+      {
+        "name": "Budapesti Törekvés SE",
+        "from": 1954,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      },
+      {
+        "name": "Budapesti VSC",
+        "from": 1956,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      },
+      {
+        "name": "BVSC-Dreher",
+        "from": 1992,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      },
+      {
+        "name": "BVSC-Zugló",
+        "from": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budapesti_VSC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vac-fc",
+    "name": "Vác",
+    "fullName": "Vác Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%A1c_FC"
+    ],
+    "notes": "R-252: page prints founded 1899 (infobox June 1899 as Vaci Varosi SE, history 28 Nov 1899 as Vaci Sportegyesulet), Vac; about 25 names, among them Vac FC-Samsung; Vac FC since 2013. League title 1993-94 (as Vac-Samsung); Hungarian Cup runners-up 1990-91, 1991-92, 1994-95; no cup win. Ligeti Stadion capacity 9,000, opening not printed. First 100,000 of 119,444 characters read.",
+    "founded": 1899
+  },
+  {
+    "id": "tatabanyai-sc",
+    "name": "Tatabánya",
+    "fullName": "Tatabányai Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+    ],
+    "notes": "R-252: page prints founded 6 February 1910 by mining engineer Ferenc Frei, Tatabanya; many names (Tatabanyai Banyasz, Lombard FC Tatabanya, Tatabanya FC, OPUS TIGAZ Tatabanya from 2023). Second Division 1947-48, 1949-50, 1955, 2004-05, Third Division 1993-94; no cup wins or finals printed. Stadion Gyula Grosics capacity 5,021, opening not printed. First 100,000 of 138,392 characters read.",
+    "founded": 1910
+  },
+  {
+    "id": "sk-sigma-olomouc",
+    "name": "Sigma Olomouc",
+    "fullName": "Sportovní Klub Sigma Olomouc",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ],
+    "notes": "R-252: page prints founded 1919 as FK Hejcin Olomouc; Sokol MZ 1949, Baník MZ 1953, TJ Sigma MZ 1966, Sigma ZTS 1979, SK Sigma MZ 1990, SK Sigma Olomouc 1996. Czech Cup 2011-12 and 2024-25 (runners-up 2010-11), Supercup 2012; best Czech First League finish second 1995-96. Andruv stadion capacity 12,566, opening not printed. First 100,000 of 102,951 characters read.",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "FK Hejčín Olomouc",
+        "from": 1919,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "Sokol MŽ Olomouc",
+        "from": 1949,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "Baník MŽ Olomouc",
+        "from": 1953,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "TJ Sigma MŽ Olomouc",
+        "from": 1966,
+        "to": 1979,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "TJ Sigma ZTS Olomouc",
+        "from": 1979,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "SK Sigma MŽ Olomouc",
+        "from": 1990,
+        "to": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      },
+      {
+        "name": "SK Sigma Olomouc",
+        "from": 1996,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bryne-fk",
+    "name": "Bryne",
+    "fullName": "Bryne Fotballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryne_FK"
+    ],
+    "notes": "R-252: page prints founded 10 April 1926 as Bryne Fotball-lag, Bryne. Top flight runners-up 1980 and 1982; Norwegian Cup winners 1987, runners-up 2001. Bryne Stadion completed 1945, inaugurated September 1946, capacity 5,000 infobox (2,507 seated), 4,000 in the stadium section. First 100,000 of 111,440 characters read.",
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "Bryne Fotball-lag",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bryne_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gks-belchatow",
+    "name": "GKS Bełchatów",
+    "fullName": "Fundacja Akademia GKS Bełchatów",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+    ],
+    "notes": "R-252: page prints founded 26 November 1977 as Wegiel Brunatny Belchatow, Belchatow. Ekstraklasa runners-up 2006-07; Polish Cup runners-up 1995-96 and 1998-99; no cup win. GIEKSA Arena capacity 5,264, opening not printed.",
+    "founded": 1977,
+    "nameHistory": [
+      {
+        "name": "Węgiel Brunatny Bełchatów",
+        "from": 1977,
+        "sources": [
+          "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "viborg-ff",
+    "name": "Viborg",
+    "fullName": "Viborg Fodsports Forening",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Viborg_FF"
+    ],
+    "notes": "R-252: page prints founded 1 April 1896, Viborg; former names not printed. Danish Cup 1999-2000 (1-0 over AaB), Super Cup 2000; second-tier titles autumn 1991, 1997-98, 2012-13, 2014-15, 2020-21. Viborg Stadium (Energi Viborg Arena from 2011) capacity 10,000, built 1931, rebuilt 2001.",
+    "founded": 1896
+  },
+  {
+    "id": "ikast-fs",
+    "name": "Ikast",
+    "fullName": "Ikast Forenede Sportsklubber",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ikast_FS"
+    ],
+    "notes": "R-252: page prints founded 6 December 1935 as Ikast FS, Ikast; Ikast FC for the joint superstructure with Ikast KFUM from 2018. No title; runner-up in the Danish championship 1987, bronze 1990; Danish Cup finals all lost: 1985-86, 1988-89, 1996-97. EDC Arena Ikast capacity 1,000, opening not printed; the 1994-2002 ground is not printed.",
+    "founded": 1935
+  },
+  {
+    "id": "aarhus-gymnastikforening",
+    "name": "AGF",
+    "fullName": "Aarhus Gymnastikforening",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+    ],
+    "notes": "R-252: page prints founded 26 September 1880, Aarhus; former names not printed. Danish champions 1954-55, 1955-56, 1956-57, 1960, 1986, 2025-26; runners-up include 1995-96; Danish Cup 1954-55, 1956-57, 1959-60, 1960-61, 1964-65, 1986-87, 1987-88, 1991-92, 1995-96. Aarhus Stadium (Ceres Park from 2015) inaugurated 5 June 1920, capacity 19,433. First 100,000 of 133,097 characters read.",
+    "founded": 1880
+  },
+  {
+    "id": "iraklis-thessaloniki",
+    "name": "Iraklis",
+    "fullName": "Gymnastikos Syllogos Thessalonikis Iraklis",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+    ],
+    "notes": "R-252: page prints founded 29 November 1908 as Makedonikos Gymnastikos Syllogos, Thessaloniki; Iraklis from 1910-12. Greek Cup 1976, cup finals lost 1947, 1957, 1980 (to Kastoria, 5-2) and 1987 (to OFI on penalties); Balkans Cup 1985; Beta Ethniki North 1980-81. Kaftanzoglio Stadium capacity 27,560, opening not printed. First 100,000 of 280,201 characters read.",
+    "founded": 1908,
+    "nameHistory": [
+      {
+        "name": "Makedonikos Gymnastikos Syllogos",
+        "from": 1908,
+        "to": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+        ]
+      },
+      {
+        "name": "Othomanikos Ellinikos Gymnastikos Syllogos Thessalonikis Iraklis",
+        "from": 1910,
+        "to": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+        ]
+      },
+      {
+        "name": "Gymnastikos Syllogos Thessalonikis Iraklis",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xanthi-fc",
+    "name": "Xanthi",
+    "fullName": "Athlitikos Omilos Xanthi",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xanthi_F.C."
+    ],
+    "notes": "R-252: page prints founded 4 June 1967, Xanthi (Western Thrace); Skoda Xanthi 1991-2016 (infobox). Beta Ethniki 1988-89, Gamma Ethniki 1985-86; Greek Cup runners-up 2014-15. Xanthi Ground capacity 9,500, opening not printed; Xanthi FC Arena first game 18 September 2004, inaugurated by Pele on 12 May 2005, capacity 7,244; the page is inconsistent on which is current. First 100,000 of 110,961 characters read.",
+    "founded": 1967,
+    "nameHistory": [
+      {
+        "name": "Xanthi",
+        "from": 1967,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Xanthi_F.C."
+        ]
+      },
+      {
+        "name": "Skoda Xanthi",
+        "from": 1991,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Xanthi_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orebro-sk",
+    "name": "Örebro",
+    "fullName": "Örebro Sportklubb",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%96rebro_SK"
+    ],
+    "notes": "R-252: page prints founded 28 October 1908, Orebro; no former names. No title; Allsvenskan runners-up 1991 and 1994; Svenska Cupen runners-up 1987-88 and 2014-15; Division 1 Norra 1988. Behrn Arena (Eyravallen until 2005) capacity 14,400, opening not printed. First 100,000 of 101,418 characters read.",
+    "founded": 1908
+  },
+  {
+    "id": "trelleborgs-ff",
+    "name": "Trelleborg",
+    "fullName": "Trelleborgs Fotbollförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trelleborgs_FF"
+    ],
+    "notes": "R-252: page prints founded 6 December 1926, Trelleborg; former names not printed. Superettan 2006 (runners-up 2003); Division 1 Sodra 1991, 2015. Vangavallen capacity 7,000, opening not printed; cup wins and finals not printed.",
+    "founded": 1926
+  },
+  {
+    "id": "pfc-krylia-sovetov-samara",
+    "name": "Krylia Sovetov Samara",
+    "fullName": "Professional Football Club Krylia Sovetov Samara",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+    ],
+    "notes": "R-252: page prints founded 3 May 1942 in Kuybyshev (now Samara); former club names and honours not read (honours section cut off). Solidarnost Samara Arena capacity 44,918, opening not printed. First 100,000 of 234,240 characters read.",
+    "founded": 1942
+  },
+  {
+    "id": "sc-tavriya-simferopol",
+    "name": "Tavriya Simferopol",
+    "fullName": "Sports Club Tavriya Simferopol",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+    ],
+    "notes": "R-252: page prints founded 1958 as Avanhard Simferopol (1958-62), Tavriya 1963-2014; dissolved 2014 and again 28 March 2022 (a revived club of 2016 was based in Beryslav). Ukrainian Premier League 1992 (the first season), Ukrainian Cup 2009-10, runners-up 1993-94; Soviet First League 1980. RSC Lokomotyv Simferopol capacity 19,978 (infobox), a new stadium built 1967 per the text; openings not printed. First 100,000 of 137,333 characters read. Simferopol is in Crimea; country staged as ukraine.",
+    "founded": 1958,
+    "nameHistory": [
+      {
+        "name": "Avanhard Simferopol",
+        "from": 1958,
+        "to": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+        ]
+      },
+      {
+        "name": "Tavriya Simferopol",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-metalurh-zaporizhzhia",
+    "name": "Metalurh Zaporizhzhia",
+    "fullName": "Football Club Metalurh Zaporizhzhia",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+    ],
+    "notes": "R-252: page prints founded 1935 as Stal, Zaporizhzhia; Metalurg from October 1949; the original club was removed in 2016 and the Rosso Nero-based club dissolved in June 2018; a city club was founded in 2017. Soviet First League 1960, Ukrainian Cup runners-up 2006, First League runners-up 2011-12. Slavutych Arena capacity 12,000, opened 29 July 2006. First 100,000 of 152,185 characters read.",
+    "founded": 1935,
+    "nameHistory": [
+      {
+        "name": "Stal Zaporizhzhia",
+        "from": 1935,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+        ]
+      },
+      {
+        "name": "Metalurh Zaporizhzhia",
+        "from": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "csm-ceahlaul-piatra-neamt",
+    "name": "Ceahlăul Piatra Neamț",
+    "fullName": "Club Sportiv Municipal Ceahlăul Piatra Neamț",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+    ],
+    "notes": "R-252: page is the club refounded 17 August 2016, which it treats as continuing the original of 20 October 1919 (dissolved spring 2016); Progresul 1949-51, Avantul 1951-57, Relon Ceahlaul 1978-79. Second division 1992-93, 2005-06, 2008-09, 2010-11; best top-flight finish fourth in 1999-2000; no Romanian Cup win. Ceahlaul Stadium (Borzoghean) capacity 18,000 after renovations in the early 2010s, opening not printed (arena decided 1935). First 100,000 of 193,291 characters read.",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "Progresul Piatra Neamț",
+        "from": 1949,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+        ]
+      },
+      {
+        "name": "Avântul Piatra Neamț",
+        "from": 1951,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+        ]
+      },
+      {
+        "name": "CS Piatra Neamț",
+        "from": 1958,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+        ]
+      },
+      {
+        "name": "Ceahlăul Piatra Neamț",
+        "from": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-arges-pitesti",
+    "name": "Argeș Pitești",
+    "fullName": "Fotbal Club Argeș",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ],
+    "notes": "R-252: page prints founded 6 August 1953 as Dinamo Pitesti (the history table gives 1956); Arges Pitesti 1967-92, Arges Dacia 1992-94, Arges 1994-2013, SCM Pitesti 2013-17. League titles 1971-72 and 1978-79, runners-up 1967-68 and 1977-78; Romanian Cup runners-up 1964-65; Balkans Cup runners-up 1983-84, 1984-85, 1987-88. Nicolae Dobrin Stadium capacity 15,000, closed for renovation, club plays at Mioveni (5,948); openings not printed. First 100,000 of 185,839 characters read.",
+    "founded": 1953,
+    "nameHistory": [
+      {
+        "name": "Dinamo Pitești",
+        "from": 1956,
+        "to": 1967,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      },
+      {
+        "name": "Argeș Pitești",
+        "from": 1967,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      },
+      {
+        "name": "Argeș Dacia Pitești",
+        "from": 1992,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      },
+      {
+        "name": "Argeș Pitești",
+        "from": 1994,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      },
+      {
+        "name": "SCM Pitești",
+        "from": 2013,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      },
+      {
+        "name": "Argeș Pitești",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-rad",
+    "name": "Rad",
+    "fullName": "Fudbalski Klub Rad",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Rad"
+    ],
+    "notes": "R-252: page prints founded 10 March 1958, Banjica (Belgrade); former names not printed. Yugoslav Second League East 1986-87; no cup wins or finals printed. King Peter I Stadium used since 1977, capacity 6,000 with 3,919 seats, opening not printed. First 100,000 of 158,285 characters read.",
+    "founded": 1958
+  },
+  {
+    "id": "lyngby-boldklub",
+    "name": "Lyngby",
+    "fullName": "Lyngby Boldklub af 1921",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+    ],
+    "notes": "R-252: page prints founded 1921, Lyngby (Copenhagen suburb); Lyngby FC 1994-2001. Danish champions 1983 and 1991-92, Danish Cup 1983-84, 1984-85, 1989-90; first division 2006-07, 2015-16, 2025-26. Lyngby Stadion capacity 10,000 (3,111 seated), opening not printed.",
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "Lyngby FC",
+        "from": 1994,
+        "to": 2001,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-chornomorets-odesa",
+    "name": "Chornomorets Odesa",
+    "fullName": "Football Club Chornomorets Odesa",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+    ],
+    "notes": "R-252: page prints founded 26 March 1936 as Dynamo Odesa per the club website (the Dynamo society of Odesa dates to 1926); Chornomorets from 1958. Ukrainian Cup 1992 and 1993-94, Ukrainian Premier League runners-up 1994-95 and 1995-96, Soviet First League 1961, 1973, 1987, Soviet Top League third 1974. Chornomorets Stadium capacity 34,164, opened 2011 (called the Central Stadium of the Black Sea Shipping Company until 2012). First 100,000 of 223,122 characters read.",
+    "founded": 1936,
+    "nameHistory": [
+      {
+        "name": "Dynamo Odesa",
+        "from": 1936,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+        ]
+      },
+      {
+        "name": "Chornomorets Odesa",
+        "from": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-rostov",
+    "name": "Rostov",
+    "fullName": "Football Club Rostov",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Rostov"
+    ],
+    "notes": "R-252: page prints founded 10 May 1930 as Selmashstroy, Rostov-on-Don; Selmash 1936, Traktor 1941, Torpedo 1953, Rostselmash from 1958, current name 2003 (the Rostselmash of the 1994-2002 tables). Russian Cup 2013-14, league runners-up 2015-16, National Football League 2008. Rostov Arena capacity 45,000, opening not printed. First 100,000 of 114,779 characters read.",
+    "founded": 1930,
+    "nameHistory": [
+      {
+        "name": "Selmashstroy",
+        "from": 1930,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      },
+      {
+        "name": "Selmash",
+        "from": 1936,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      },
+      {
+        "name": "Traktor",
+        "from": 1941,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      },
+      {
+        "name": "Torpedo",
+        "from": 1953,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      },
+      {
+        "name": "Rostselmash",
+        "from": 1958,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      },
+      {
+        "name": "Rostov",
+        "from": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Rostov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-chernomorets-novorossiysk",
+    "name": "Chernomorets Novorossiysk",
+    "fullName": "Football Club Chernomorets Novorossiysk",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+    ],
+    "notes": "R-252: page prints founded 1907 as a football section of the Olympia sports club, Novorossiysk; Cement 1960-69 and 1978-91, Trud 1970-77, Gekris 1992-93. First Division 1994, sixth in the Top Division 1997 and 2000 (the 2000 finish qualified for the 2001-02 UEFA Cup); not currently active in national competitions per the page. Central Stadium capacity 12,500, opening not printed.",
+    "founded": 1907,
+    "nameHistory": [
+      {
+        "name": "Cement Novorossiysk",
+        "from": 1960,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+        ]
+      },
+      {
+        "name": "Trud Novorossiysk",
+        "from": 1970,
+        "to": 1978,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+        ]
+      },
+      {
+        "name": "Cement Novorossiysk",
+        "from": 1978,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+        ]
+      },
+      {
+        "name": "Gekris Novorossiysk",
+        "from": 1992,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+        ]
+      },
+      {
+        "name": "Chernomorets Novorossiysk",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Chernomorets_Novorossiysk"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pfc-nyva-ternopil",
+    "name": "Nyva Ternopil",
+    "fullName": "Ternopil Professional Football Club Nyva",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+    ],
+    "notes": "R-252: page prints founded 23 July 1978 as Nyva Pidhaitsi; Nyva Berezhany 1982-84, Nyva Ternopil 1984-2016, PFC Nyva Ternopil from 2016 (withdrew from professional competition in 2016 and was re-established). Second League 2008-09 and 2019-20. Roman Shukhevych Ternopil stadium capacity 15,150, opening not printed. First 100,000 of 135,802 characters read.",
+    "founded": 1978,
+    "nameHistory": [
+      {
+        "name": "Nyva Pidhaitsi",
+        "from": 1978,
+        "to": 1982,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+        ]
+      },
+      {
+        "name": "Nyva Berezhany",
+        "from": 1982,
+        "to": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+        ]
+      },
+      {
+        "name": "Nyva Ternopil",
+        "from": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Nyva_Ternopil"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stomil-olsztyn",
+    "name": "Stomil Olsztyn",
+    "fullName": "Stomil Olsztyn",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+    ],
+    "notes": "R-252: page prints founded 15 July 1945 as OKS Warmiak, Olsztyn; OKS 1945 Olsztyn 2004-12. Ekstraklasa sixth place 1995-96; Polish Cup quarter-finalists 1998-99 and 2000-01. OSiR Stadium capacity 16,800, opening not printed.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "OKS Warmiak",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+        ]
+      },
+      {
+        "name": "OKS Stomil Olsztyn",
+        "from": 1945,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+        ]
+      },
+      {
+        "name": "OKS 1945 Olsztyn",
+        "from": 2004,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stomil_Olsztyn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fcv-farul-constanta",
+    "name": "Farul Constanța",
+    "fullName": "FCV Farul Constanța",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+    ],
+    "notes": "R-252: page prints founded 12 November 1920 as SPM Constanta, Constanta; Farul 1958-72, FC Constanta 1972-88, Farul from 1988; the page also covers a 2016 bankruptcy and a 2021 merger with Viitorul, and credits the 2016-17 title to Viitorul (the club of the 1994-2002 tables is the older Farul). Cupa Romaniei 2018-19, Intertoto runners-up 2006. Farul Stadium opened 1955, 15,520 seats; the infobox ground is the Gheorghe Hagi Academy stadium (4,554). First 100,000 of 214,919 characters read.",
+    "founded": 1920,
+    "nameHistory": [
+      {
+        "name": "SPM Constanța",
+        "from": 1920,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+        ]
+      },
+      {
+        "name": "Locomotiva Constanța",
+        "from": 1949,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+        ]
+      },
+      {
+        "name": "Farul Constanța",
+        "from": 1958,
+        "to": 1972,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+        ]
+      },
+      {
+        "name": "FC Constanța",
+        "from": 1972,
+        "to": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+        ]
+      },
+      {
+        "name": "Farul Constanța",
+        "from": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Farul_Constan%C8%9Ba"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zaglebie-lubin",
+    "name": "Zagłębie Lubin",
+    "fullName": "Zagłębie Lubin Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+    ],
+    "notes": "R-252: page prints founded 10 September 1945 as OMTUR Lubin; Zawisza from March 1946, Gwardia 1949, Spojnia 1951, Gornik 1961, MKS Zaglebie Lubin 1966. Ekstraklasa 1990-91 and 2006-07, I liga 1984-85, 1988-89, 2014-15, Polish Cup runners-up 2004-05, 2005-06, 2013-14, Super Cup 2007. Zaglebie Lubin Stadium capacity 16,100, opening not printed (the page title was fetched with a percent-encoded spelling after a plain title returned 404). First 100,000 of 111,871 characters read.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "OMTUR Lubin",
+        "from": 1945,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Zawisza Lubin",
+        "from": 1946,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Gwardia Lubin",
+        "from": 1949,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Spójnia Lubin",
+        "from": 1951,
+        "to": 1953,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Zawisza Lubin",
+        "from": 1953,
+        "to": 1961,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Górnik Lubin",
+        "from": 1961,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      },
+      {
+        "name": "Zagłębie Lubin",
+        "from": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Z%C5%82agi%C4%99bie_Lubin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-zemun",
+    "name": "Zemun",
+    "fullName": "Fudbalski klub Zemun",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Zemun"
+    ],
+    "notes": "R-252: page prints founded 1946 (infobox), Zemun, Belgrade; earlier names Maksim Divnic, Sremac, Sparta, Jedinstvo, Galenika; FK Zemun from 1 January 1985. Yugoslav Second League 1981-82 East and 1988-89; Serbian Cup runners-up 2007-08. Infobox ground Stadium Dragan Dzajic (Ub) capacity 4,000; the text says Zemun Stadium opened 1962, up to 9,600. First 100,000 of 101,700 characters read.",
+    "founded": 1946,
+    "nameHistory": [
+      {
+        "name": "Sremac Zemun",
+        "from": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Zemun"
+        ]
+      },
+      {
+        "name": "Galenika Zemun",
+        "from": 1946,
+        "to": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Zemun"
+        ]
+      },
+      {
+        "name": "Zemun",
+        "from": 1985,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Zemun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-lokomotiv-nizhny-novgorod",
+    "name": "Lokomotiv Nizhny Novgorod",
+    "fullName": "Football Club Lokomotiv Nizhny Novgorod",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+    ],
+    "notes": "R-252: page prints founded 1916, Nizhny Novgorod; Chervonka 1918-22, Spartak 1923-30, Tyaga 1931, Zheleznodorozhniki 1932-35, Lokomotiv 1936-2002, Lokomotiv-NN from 2002; dissolved 2019 (infobox). Only honour printed: European Railways Cup 1991. Lokomotiv Stadium capacity 17,856, opening not printed.",
+    "founded": 1916,
+    "nameHistory": [
+      {
+        "name": "Chervonka",
+        "from": 1918,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+        ]
+      },
+      {
+        "name": "Spartak Nizhny Novgorod",
+        "from": 1923,
+        "to": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+        ]
+      },
+      {
+        "name": "Zheleznodorozhniki",
+        "from": 1932,
+        "to": 1936,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+        ]
+      },
+      {
+        "name": "Lokomotiv Nizhny Novgorod",
+        "from": 1936,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+        ]
+      },
+      {
+        "name": "Lokomotiv-NN",
+        "from": 2002,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Lokomotiv_Nizhny_Novgorod"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-metalurh-donetsk",
+    "name": "Metalurh Donetsk",
+    "fullName": "Football Club Metalurh Donetsk",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Metalurh_Donetsk"
+    ],
+    "notes": "R-252: page prints founded 17 June 1996 in Donetsk (roots in Prometei Shakhtarsk, Medita 1993, Shakhtar Shakhtarsk); bankrupt July 2015 (infobox dissolved 10 July, text 11 July). First League 1996-97, Ukrainian Cup runners-up 2009-10 and 2011-12. Metalurh Stadium (until 2014) capacity 5,094 infobox, opening not printed; 2014-15 at Obolon Arena, Kyiv. First 100,000 characters read.",
+    "founded": 1996
+  },
+  {
+    "id": "fc-vorskla-poltava",
+    "name": "Vorskla Poltava",
+    "fullName": "Football Club Vorskla Poltava",
+    "country": "ukraine",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+    ],
+    "notes": "R-252: page prints founded 1955 as Kolhospnyk, Poltava; Kolos, Silbud and Budivelnyk 1968-72, Vorskla from 1984 (revived), Vorskla-Naftogaz 2003-05. Ukrainian Cup 2008-09; Premier League third 1996-97 and 2017-18; First League 1995-96. Butovsky Vorskla Stadium capacity 24,795, played there since 1955, reconstructed 1968-75 and 1995-2000, opening not printed. First 100,000 of 178,665 characters read.",
+    "founded": 1955,
+    "nameHistory": [
+      {
+        "name": "Kolhospnyk Poltava",
+        "from": 1955,
+        "to": 1960,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+        ]
+      },
+      {
+        "name": "Kolos Poltava",
+        "from": 1960,
+        "to": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+        ]
+      },
+      {
+        "name": "Vorskla Poltava",
+        "from": 1984,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+        ]
+      },
+      {
+        "name": "Vorskla-Naftogaz Poltava",
+        "from": 2003,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+        ]
+      },
+      {
+        "name": "Vorskla Poltava",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Vorskla_Poltava"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lech-poznan",
+    "name": "Lech Poznań",
+    "fullName": "Kolejowy Klub Sportowy Lech Poznań",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+    ],
+    "notes": "R-252: page prints founded 19 March 1922 as KS Lutnia Debiec, Poznan; names include KKS Lech Poznan 1957-94, PKP Lech Poznan 1994-98, WKP Lech Poznan 1998-2006. Ekstraklasa titles 1982-83, 1983-84, 1989-90, 1991-92, 1992-93, 2009-10, 2014-15, 2021-22, 2024-25, 2025-26; Polish Cup 1981-82, 1983-84, 1987-88, 2003-04, 2008-09; Super Cup 1990, 1992, 2004, 2009, 2015, 2016, 2026. Poznan Stadium capacity 42,837, opening not printed. First 100,000 of 286,960 characters read.",
+    "founded": 1922,
+    "nameHistory": [
+      {
+        "name": "KS Lutnia Dębiec",
+        "from": 1920,
+        "to": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "TS Liga Dębiec",
+        "from": 1922,
+        "to": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "KS KPW Poznań",
+        "from": 1930,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "Kolejarz Poznań",
+        "from": 1949,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "KKS Lech Poznań",
+        "from": 1957,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "PKP Lech Poznań",
+        "from": 1994,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "WKP Lech Poznań",
+        "from": 1998,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      },
+      {
+        "name": "KKS Lech Poznań",
+        "from": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lech_Pozna%C5%84"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pogon-szczecin",
+    "name": "Pogoń Szczecin",
+    "fullName": "Pogoń Szczecin Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+    ],
+    "notes": "R-252: page prints founded 21 April 1948 as KS Sztorm, Szczecin; Zwiazkowiec 1949, Kolejarz 1950, Pogon from autumn 1955. No title; Ekstraklasa runners-up 1986-87 and 2000-01, third 1983-84, 2020-21, 2021-22; Polish Cup runners-up 1980-81, 1981-82, 2009-10, 2023-24, 2024-25. Stadion Floriana Krygiera capacity 21,163, opening not printed. First 100,000 of 142,029 characters read.",
+    "founded": 1948,
+    "nameHistory": [
+      {
+        "name": "Sztorm Szczecin",
+        "from": 1948,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+        ]
+      },
+      {
+        "name": "Związkowiec Szczecin",
+        "from": 1949,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+        ]
+      },
+      {
+        "name": "Kolejarz Szczecin",
+        "from": 1950,
+        "to": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+        ]
+      },
+      {
+        "name": "Pogoń Szczecin",
+        "from": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pogo%C5%84_Szczecin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-hajduk-kula",
+    "name": "Hajduk Kula",
+    "fullName": "Fudbalski Klub Hajduk Kula",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hajduk_Kula"
+    ],
+    "notes": "R-252: page prints founded 1925 as SK Hajduk, Kula, dissolved 2013; names include Radnicki 1926, JSK 1938, Jedinstvo, Hajduk again 1949, Hajduk Rodic M&B Kula in the early 1990s; best league finish fourth in the 1996-97 First League of FR Yugoslavia; no honours list. Stadion Milan Sredanovic capacity 5,973, opening not printed.",
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "SK Hajduk Kula",
+        "from": 1925,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hajduk_Kula"
+        ]
+      },
+      {
+        "name": "Radnički Kula",
+        "from": 1926,
+        "to": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hajduk_Kula"
+        ]
+      },
+      {
+        "name": "JSK Kula",
+        "from": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hajduk_Kula"
+        ]
+      },
+      {
+        "name": "Hajduk Kula",
+        "from": 1949,
+        "to": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hajduk_Kula"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-cukaricki",
+    "name": "Čukarički",
+    "fullName": "Fudbalski Klub Čukarički",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+    ],
+    "notes": "R-252: page prints founded 4 July 1926 as Cukaricki SK, Cukarica municipality, Belgrade; FK Cukaricki from 1948, Cukaricki Stankom after the early 2000s. Serbian Cup 2014-15, runners-up 2022-23; third in the SuperLiga five times. Cukaricki Stadium (Banovo brdo) opened 1969, capacity 4,070 all-seated. First 100,000 of 116,004 characters read.",
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "Čukarički SK",
+        "from": 1926,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+        ]
+      },
+      {
+        "name": "Čukarički",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_%C4%8Cukari%C4%8Dki"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hnk-rijeka",
+    "name": "Rijeka",
+    "fullName": "Hrvatski nogometni klub Rijeka",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_Rijeka"
+    ],
+    "notes": "R-252: page prints founded 25 November 1906 (infobox), Club Sportivo Olimpia established 21 April 1904, historians differ on the foundation date, Rijeka; names include U.S. Fiumana 1926, Quarnero/Kvarner 1946-48, N.K. Rijeka 1954. Croatian titles 2016-17 and 2024-25; Yugoslav Cup 1978 and 1979; seven Croatian Cup wins (only 2006, 2016-17 and 2024-25 named). Stadion Rujevica capacity 8,191, played there since August 2015, opening not printed. First 100,000 of 269,332 characters read.",
+    "founded": 1906,
+    "nameHistory": [
+      {
+        "name": "C.S. Olimpia",
+        "from": 1904,
+        "to": 1918,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Rijeka"
+        ]
+      },
+      {
+        "name": "U.S. Fiumana",
+        "from": 1926,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Rijeka"
+        ]
+      },
+      {
+        "name": "Quarnero",
+        "from": 1946,
+        "to": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Rijeka"
+        ]
+      },
+      {
+        "name": "NK Rijeka",
+        "from": 1954,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_Rijeka"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sk-dynamo-ceske-budejovice",
+    "name": "Dynamo České Budějovice",
+    "fullName": "Sportovní klub Dynamo České Budějovice",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice"
+    ],
+    "notes": "R-252: page prints founded 1900 (infobox; the history says 1899 as Sportovni krouzek), Ceske Budejovice; 11 names, among them SK Slavia 1903, TJ Dynamo 1958, SK Dynamo 1991. Second Liga 2001-02, 2013-14, 2018-19. Stadion Strelecky ostrov capacity 6,681, opening not printed.",
+    "founded": 1900
+  },
+  {
+    "id": "fc-viktoria-plzen",
+    "name": "Viktoria Plzeň",
+    "fullName": "Football Club Viktoria Plzeň",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ],
+    "notes": "R-252: page prints founded 11 June 1911 as SK Viktoria Plzen; Sokol Skoda 1949, Spartak LZ 1953, TJ Skoda Plzen 1965, FC Viktoria Plzen 1993 (the history says 1992). Czech First League 2010-11, 2012-13, 2014-15, 2015-16, 2017-18, 2021-22; Czech Cup 2009-10; 2. Liga 2002-03. Doosan Arena capacity 11,700, opening not printed. First 100,000 of 117,628 characters read.",
+    "founded": 1911,
+    "nameHistory": [
+      {
+        "name": "SK Viktoria Plzeň",
+        "from": 1911,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+        ]
+      },
+      {
+        "name": "Sokol Škoda Plzeň",
+        "from": 1949,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+        ]
+      },
+      {
+        "name": "Spartak LZ Plzeň",
+        "from": 1953,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+        ]
+      },
+      {
+        "name": "TJ Škoda Plzeň",
+        "from": 1965,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+        ]
+      },
+      {
+        "name": "FC Viktoria Plzeň",
+        "from": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-teplice",
+    "name": "Teplice",
+    "fullName": "Fotbalový klub Teplice",
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Teplice"
+    ],
+    "notes": "R-252: page prints founded June 1945 as SK Teplice-Sanov, Teplice; later names include TJ Sklo Union Teplice 1966, FK Frydrych Teplice 1993, FK Teplice 1994. Czech Cup 2002-03 and 2008-09; best league finish second in 1998-99. Na Stinadlech capacity 17,078, opening not printed.",
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "SK Teplice-Šanov",
+        "from": 1945,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Teplice"
+        ]
+      },
+      {
+        "name": "TJ Slovan Teplice",
+        "from": 1960,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Teplice"
+        ]
+      },
+      {
+        "name": "TJ Sklo Union Teplice",
+        "from": 1966,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Teplice"
+        ]
+      },
+      {
+        "name": "FK Frydrych Teplice",
+        "from": 1993,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Teplice"
+        ]
+      },
+      {
+        "name": "FK Teplice",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Teplice"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zalaegerszegi-te",
+    "name": "Zalaegerszeg",
+    "fullName": "Zalaegerszegi Torna Egylet Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zalaegerszegi_TE"
+    ],
+    "notes": "R-252: page prints founded 1920 in Zalaegerszeg (roots traced to 1912); former names not printed. League champions 2001-02, second division 2018-19; Hungarian Cup 2022-23 (over Budafok on 3 May 2023); a 2010 final is listed without result. ZTE Arena capacity 11,200, opening not printed. First 100,000 of 108,495 characters read.",
+    "founded": 1920
+  },
+  {
+    "id": "szombathelyi-haladas",
+    "name": "Haladás",
+    "fullName": "Szombathelyi Haladás",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szombathelyi_Haladas"
+    ],
+    "notes": "R-252: page prints founded 1919 in Szombathely; renamed Szombathelyi MAV Haladas VSE in July 2024; former names not listed. Second division 1938-39 to 2007-08 (ten titles), Hungarian Cup runners-up 1974-75, 1992-93, 2001-02. Haladas Sportkomplexum capacity 8,903, opened 8 November 2017. First 100,000 of 113,624 characters read.",
+    "founded": 1919
+  },
+  {
+    "id": "vejle-boldklub",
+    "name": "Vejle",
+    "fullName": "Vejle Boldklub",
+    "country": "denmark",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vejle_Boldklub"
+    ],
+    "notes": "R-252: page prints founded 3 May 1891 by 23 residents as a cricket club (football from 1902), Vejle; former names not printed. Danish champions 1958, 1971, 1972, 1978, 1984, runners-up 1965, 1974, 1996-97; Danish Cup 1957-58, 1958-59, 1971-72, 1974-75, 1976-77, 1980-81, runners-up 1967-68. Vejle Stadium opened 2008, capacity 11,060 (7,567 seated); the club has been in Norreskoven since 1922.",
+    "founded": 1891
+  },
+  {
+    "id": "kongsvinger-il",
+    "name": "Kongsvinger",
+    "fullName": "Kongsvinger Idrettslag",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kongsvinger_IL"
+    ],
+    "notes": "R-252: page prints founded 31 January 1892, Kongsvinger (Innlandet); former names, honours, capacity and opening not printed; football ground Gjemselund Stadion.",
+    "founded": 1892
+  },
+  {
+    "id": "moss-fk",
+    "name": "Moss",
+    "fullName": "Moss Fotballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moss_FK"
+    ],
+    "notes": "R-252: page prints founded 28 August 1906, Moss; former names not printed. Top flight gold 1987 (as printed), silver 1979; Norwegian Cup winners 1983, runners-up 1981. Mellos Stadion built 1939, capacity 3,200 certified (the text also says around 10,000).",
+    "founded": 1906
+  },
+  {
+    "id": "vastra-frolunda-if",
+    "name": "Västra Frölunda",
+    "fullName": "Västra Frölunda Idrottsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/V%C3%A4stra_Fr%C3%B6lunda_IF"
+    ],
+    "notes": "R-252: page prints founded 2 January 1930, Gothenburg; former names not printed. Division 1 Vastra 1991, Division 1 Sodra 1997. Ruddalens IP capacity 3,700, opening not printed.",
+    "founded": 1930
+  },
+  {
+    "id": "fc-universitatea-cluj",
+    "name": "Universitatea Cluj",
+    "fullName": "Fotbal Club Universitatea Cluj",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ],
+    "notes": "R-252: page prints founded 23 November 1919 as the Sports Society of University Students, Cluj-Napoca, refounded 2016; names include Stiinta Cluj 1946-48 and 1950-66, Universitatea Cluj 1966-94, AS FC Universitatea 1994-2015. Cupa Romaniei 1964-65 (six runners-up), league runners-up 1932-33 and 2025-26. Cluj Arena capacity 30,201, opened 2011 (first official match 16 October 2011). First 100,000 of 279,609 characters read.",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "Societatea Sportivă a Studenților Universitari Cluj",
+        "from": 1919,
+        "to": 1940,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      },
+      {
+        "name": "Știința Cluj",
+        "from": 1946,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      },
+      {
+        "name": "Știința Cluj",
+        "from": 1950,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      },
+      {
+        "name": "Universitatea Cluj",
+        "from": 1966,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      },
+      {
+        "name": "AS FC Universitatea Cluj",
+        "from": 1994,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      },
+      {
+        "name": "FC Universitatea Cluj",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-sportul-studentesc-bucuresti",
+    "name": "Sportul Studențesc",
+    "fullName": "Fotbal Club Sportul Studențesc București",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ],
+    "notes": "R-252: page prints founded 11 February 1916 as Sporting Club Universitar Studentesc, Bucharest, refounded 2026 (infobox); Sparta 1946-48, Stiinta 1954-66, Politehnica 1966-69, Sportul Studentesc 1969-2017. Balkans Cup 1979-80, league runners-up 1985-86, Divizia B 1936-37, 1971-72, 2000-01, 2003-04; Cupa Romaniei runners-up 1938-39, 1942-43, 1978-79. Traditional ground Regie Stadium; capacity and opening of either ground not printed.",
+    "founded": 1916,
+    "nameHistory": [
+      {
+        "name": "Sporting Club Universitar București",
+        "from": 1916,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      },
+      {
+        "name": "Sportul Studențesc București",
+        "from": 1919,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      },
+      {
+        "name": "Sparta București",
+        "from": 1946,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      },
+      {
+        "name": "Știința București",
+        "from": 1954,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      },
+      {
+        "name": "Politehnica București",
+        "from": 1966,
+        "to": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      },
+      {
+        "name": "Sportul Studențesc București",
+        "from": 1969,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pfc-lokomotiv-plovdiv",
+    "name": "Lokomotiv Plovdiv",
+    "fullName": "Professional Football Club Lokomotiv Plovdiv",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+    ],
+    "notes": "R-252: page prints founded 25 July 1926 as Sportclub Plovdiv; S.P. 45, Slavia, Energia and Torpedo 1946-49, Lokomotiv since 1951. First League 2003-04, Bulgarian Cup 2018-19 and 2019-20, Cup of the Soviet Army 1982-83. Hristo Bonev Stadium (Lauta) opened 6 September 1982, capacity 10,000 per the infobox, 24,000 initially per the stadium section. First 100,000 of 249,727 characters read.",
+    "founded": 1926,
+    "nameHistory": [
+      {
+        "name": "Sportclub Plovdiv",
+        "from": 1926,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+        ]
+      },
+      {
+        "name": "Slavia Plovdiv",
+        "from": 1946,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+        ]
+      },
+      {
+        "name": "Torpedo Plovdiv",
+        "from": 1949,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+        ]
+      },
+      {
+        "name": "Lokomotiv Plovdiv",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pfc-minyor-pernik",
+    "name": "Minyor Pernik",
+    "fullName": "Football Club Minyor Pernik",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ],
+    "notes": "R-252: page prints founded 16 April 1919 as SC Krakra, Pernik; Republikanets 46 1946-48, Torpedo 1948-52, Krakra 1969-70, Pernik 1970-73. First League fourth 1955 and 1960-61, Bulgarian Cup runner-up 1958, Second League 1965-66, 1971-72, 1978-79, 1986-87. Stadion Minyor home since 1954, capacity 8,000, opening not stated.",
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "Krakra Pernik",
+        "from": 1919,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      },
+      {
+        "name": "Republikanets 46",
+        "from": 1946,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      },
+      {
+        "name": "Torpedo Pernik",
+        "from": 1948,
+        "to": 1952,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      },
+      {
+        "name": "Krakra Pernik",
+        "from": 1969,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      },
+      {
+        "name": "Pernik",
+        "from": 1970,
+        "to": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      },
+      {
+        "name": "Minyor Pernik",
+        "from": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-dobrudzha-dobrich",
+    "name": "Dobrudzha Dobrich",
+    "fullName": "Football Club Dobrudzha Dobrich",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PFC_Dobrudzha_Dobrich"
+    ],
+    "notes": "R-252: page prints founded 1919 in the infobox, the history says a union of Vihar, Orlov and Slavia in 1916 (not reconciled), Dobrich; Cherveno zname, Spartak and Septemvri 1949-57. Best First League place seventh 1995-96, Second League 1965-66 and 2024-25, cup semi-finalist 1946, 1947, 1979-80. Stadion Druzhba capacity 12,000 infobox, 12,500 seats in the introduction, opening not printed.",
+    "founded": 1919
+  },
+  {
+    "id": "fc-spartak-varna",
+    "name": "Spartak Varna",
+    "fullName": "Football Club Spartak Varna",
+    "country": "bulgaria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spartak_Varna"
+    ],
+    "notes": "R-252: page prints founded 28 August 1918 as SC Balgarski Sokol, Varna; Spartak after a 1945 merger, JSK-Spartak after 1969, Spartak 1918 from 2010. First League 1932, Second League eight titles including 1994-95, 2005-06, 2023-24. Stadion Spartak capacity 7,000, opening not printed. First 100,000 of 177,216 characters read.",
+    "founded": 1918,
+    "nameHistory": [
+      {
+        "name": "Bulgarski Sokol Varna",
+        "from": 1918,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spartak_Varna"
+        ]
+      },
+      {
+        "name": "Spartak Varna",
+        "from": 1945,
+        "to": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spartak_Varna"
+        ]
+      },
+      {
+        "name": "JSK-Spartak Varna",
+        "from": 1969,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Spartak_Varna"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wts-odra-wodzislaw",
+    "name": "Odra Wodzisław",
+    "fullName": "Wodzisławskie Towarzystwo Sportowe Odra Wodzisław Śląski",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+    ],
+    "notes": "R-252: page prints founded 1922 in Wodzislaw Slaski, refounded as WTS Odra on 5 August 2025; Kolejarz (state railways) until 1963, Gornik 1963-74, KP Odra 1922 after the 2011 dissolution. Ekstraklasa third 1996-97, Polish Cup semi-finalist 1996-97. Stadion MOSiR capacity 7,400, opening not stated.",
+    "founded": 1922,
+    "nameHistory": [
+      {
+        "name": "Kolejarz Wodzisław",
+        "from": 1922,
+        "to": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+        ]
+      },
+      {
+        "name": "Górnik Wodzisław",
+        "from": 1963,
+        "to": 1974,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odra_Wodzis%C5%82aw_%C5%9Al%C4%85ski"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hnk-sibenik",
+    "name": "Šibenik",
+    "fullName": "Hrvatski nogometni klub Šibenik",
+    "country": "croatia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+    ],
+    "notes": "R-252: page prints founded 1 December 1932 as Radnicko sportsko drustvo Sibenik, Sibenik; the infobox lists dissolution on 31 May 2026. Croatian Cup runners-up 2009-10 and 2022-23; second/first league 2005-06, 2019-20, 2023-24; Yugoslav Third League South 1950-51, 1975-76, 1982-83. Stadion Subicevac capacity 3,970, opening not given. First 100,000 of 127,355 characters read.",
+    "founded": 1932,
+    "nameHistory": [
+      {
+        "name": "RSD Šibenik",
+        "from": 1932,
+        "sources": [
+          "https://en.wikipedia.org/wiki/HNK_%C5%A0ibenik"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-proleter-zrenjanin",
+    "name": "Proleter Zrenjanin",
+    "fullName": "Fudbalski klub Proleter Zrenjanin",
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Proleter_Zrenjanin"
+    ],
+    "notes": "R-252: page prints founded 27 June 1947 by the merger of three local rivals, Zrenjanin (Vojvodina); former names not stated. Yugoslav Second League East 1966-67 and 1970-71, Serbian League Vojvodina 2002-03. Stadion Karadjordjev park capacity 8,500, opening not stated.",
+    "founded": 1947
+  },
+  {
+    "id": "az-alkmaar",
+    "name": "AZ",
+    "fullName": "Alkmaar Zaanstreek",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+    ],
+    "notes": "R-252: page prints founded 10 May 1967 as AZ 67 by the merger of Alkmaar 54 and FC Zaanstreek, Alkmaar; shortened to AZ in 1986. Eredivisie 1980-81 and 2008-09; KNVB Cup five wins (2012-13 over PSV dated, three between 1977 and 1982 undated), cup finals lost 2006-07 and 2025; UEFA Cup runners-up 1981; Eerste Divisie 1960-61 and 1997-98 (predecessor lines). AFAS Stadion capacity 19,500, opening not stated; the page mentions a 17,000-capacity AZ Stadion from summer 2006. First 100,000 of 309,287 characters read.",
+    "founded": 1967,
+    "nameHistory": [
+      {
+        "name": "AZ '67",
+        "from": 1967,
+        "to": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+        ]
+      },
+      {
+        "name": "AZ",
+        "from": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/AZ_Alkmaar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "de-graafschap",
+    "name": "De Graafschap",
+    "fullName": "Vereniging Betaald Voetbal De Graafschap",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/De_Graafschap"
+    ],
+    "notes": "R-252: page prints founded 1 February 1954, Doetinchem; former names not printed. Eerste Divisie 1991, 2007, 2010, Tweede Divisie 1969. De Vijverberg capacity 12,600, the club has played there since its foundation (opening not printed).",
+    "founded": 1954
+  },
+  {
+    "id": "rkc-waalwijk",
+    "name": "RKC Waalwijk",
+    "fullName": "Rooms Katholieke Combinatie Waalwijk",
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RKC_Waalwijk"
+    ],
+    "notes": "R-252: page prints founded 26 August 1940, Waalwijk; Waalwijk added to the official name before 1995-96. Eerste Divisie 1987-88 and 2010-11. Mandemakers Stadion capacity 7,508 infobox (7,500 in the history), opened with a match against Roda JC at the start of 1996-97. First 100,000 of 116,933 characters read.",
+    "founded": 1940
+  },
+  {
+    "id": "kaa-gent",
+    "name": "Gent",
+    "fullName": "Koninklijke Atletiek Associatie Gent",
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K.A.A._Gent"
+    ],
+    "notes": "R-252: page prints founded 1864 as a gymnastics association and 1900 as a football association, Ghent; La Gantoise / ARA La Gantoise, Dutch name from 1971. League 2014-15 (runners-up 1954-55, 2009-10, 2019-20), Belgian Cup 1963-64, 1983-84, 2009-10, 2021-22 (runners-up 2007-08, 2018-19), Super Cup 2015. Planet Group Arena (Ghelamco Arena) capacity 20,175, inaugurated 17 July 2013. First 100,000 of 227,213 characters read.",
+    "founded": 1900,
+    "nameHistory": [
+      {
+        "name": "La Gantoise",
+        "from": 1900,
+        "to": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.A.A._Gent"
+        ]
+      },
+      {
+        "name": "KAA Gent",
+        "from": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/K.A.A._Gent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mke-ankaragucu",
+    "name": "Ankaragücü",
+    "fullName": "Makina ve Kimya Endüstrisi Ankaragücü Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+    ],
+    "notes": "R-252: page prints founded 31 August 1910 as Turan Sanatkarangucu (infobox) and 1904 as Altinors Idman Yurdu in Zeytinburnu, Istanbul (history); AS-FA Gucu after a 1938 merger; Ankaragucu from 1948; the page does not print MKE Ankaragucu as a former name. Turkish Cup 1971-72 and 1980-81, runners-up 1972-73, 1981-82, 1990-91; Super Cup 1981. Eryaman Stadium opened 2019, capacity 20,000, shared with Genclerbirligi. First 100,000 of 135,786 characters read.",
+    "founded": 1910,
+    "nameHistory": [
+      {
+        "name": "Turan Sanatkarangücü",
+        "from": 1910,
+        "to": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+        ]
+      },
+      {
+        "name": "AS-FA Gücü",
+        "from": 1938,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+        ]
+      },
+      {
+        "name": "Ankaragücü",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ankarag%C3%BCc%C3%BC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bk-hacken",
+    "name": "Häcken",
+    "fullName": "Bollklubben Häcken",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BK_H%C3%A4cken"
+    ],
+    "notes": "R-252: page prints founded 2 August 1940 (first called BK Kick), Gothenburg (Hisingen). Swedish champions 2022, Superettan 2004, Svenska Cupen 2015-16, 2018-19, 2022-23, 2024-25. Nordic Wellness Arena capacity 6,500, opening not printed (the sidebar lists Bravida Arena 2015-present, not reconciled).",
+    "founded": 1940
+  },
+  {
+    "id": "djurgardens-if",
+    "name": "Djurgården",
+    "fullName": "Djurgårdens IF Fotbollsförening",
+    "country": "sweden",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll"
+    ],
+    "notes": "R-252: page prints founded 12 March 1891 on the island of Djurgarden, Stockholm (football department 1899). League titles 1912, 1915, 1917, 1920 (Svenska Masterskapet), 1955, 1959, 1964, 1966, 2002, 2003, 2005, 2019; Svenska Cupen 1990, 2002, 2004, 2005, 2018, lost 1951 and 1975. 3Arena (Tele2 Arena until 2025) capacity 30,000, first match 31 July 2013, opening not printed. First 100,000 of 235,579 characters read.",
+    "founded": 1891
+  },
+  {
+    "id": "sogndal-fotball",
+    "name": "Sogndal",
+    "fullName": "Sogndal Fotball",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sogndal_Fotball"
+    ],
+    "notes": "R-252: page prints founded 19 February 1926, football department of Sogndal IL, Sogndal (Vestland); former names not printed. Norwegian Cup runners-up 1976; first/second division titles 1981, 1987, 1990, 1993, 2010, 2015. Fosshaugane Campus capacity 5,622, renovated and reopened 2006, original opening not printed.",
+    "founded": 1926
+  },
+  {
+    "id": "fc-alverca",
+    "name": "Alverca",
+    "fullName": "Futebol Clube de Alverca",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Alverca"
+    ],
+    "notes": "R-252: page prints founded 1 September 1939, Alverca do Ribatejo (Vila Franca de Xira); former names not stated. Liga 3 2023-24, Liga Portugal 2 runners-up 2024-25. Complexo Desportivo do FC Alverca capacity 6,932, opening not stated.",
+    "founded": 1939
   }
 ]
