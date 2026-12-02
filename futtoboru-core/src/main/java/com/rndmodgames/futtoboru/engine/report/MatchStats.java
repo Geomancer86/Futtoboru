@@ -20,14 +20,17 @@ import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.StatsDetector;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawRecord;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
 
 /**
  * F-12: the team stats of one match, headless. Read from the stored event log ({@link MatchEvents#of}), or live from the
- * running world (a {@link Tally} adds what the log does not keep: ball-control time and corners); an instant match has
- * its goals only. A value the source cannot tell is {@link #UNKNOWN} (shown as a dash).
+ * running world (a {@link Tally}); an instant match has its goals only. A value the source cannot tell is
+ * {@link #UNKNOWN} (shown as a dash). MD-02h: a log written since then keeps passes, charges, corners, free kicks and
+ * ball-control time itself, so the stats of a match nobody watched equal the live tally's; an older log gives
+ * estimated possession and leaves those rows unknown.
  */
 public final class MatchStats {
 
@@ -182,13 +185,18 @@ public final class MatchStats {
     }
 
     /**
-     * From the events so far. {@code tally} (live) gives true ball-control time and corners; without it possession is
-     * estimated from the log (time goes to the side of the latest event that shows who had the ball) and corners are
-     * unknown.
+     * From the events so far. {@code tally} (live) gives true ball-control time, corners, free kicks, passes and
+     * charges. Without it they come from the log's own stat events (MD-02h); a log older than those has possession
+     * estimated (time goes to the side of the latest event that shows who had the ball), free kicks from the appeals
+     * upheld, and the other rows unknown.
      */
     public static MatchStats fromEvents(MatchEventLog log, Tally tally) {
         int[] goals = new int[2], shots = new int[2], saves = new int[2], fouls = new int[2], charges = new int[2],
                 offsides = new int[2], injuries = new int[2], free = new int[2];
+        int[] corners = new int[2], freeKicks = new int[2], passes = new int[2], found = new int[2],
+                fair = new int[2], tackles = new int[2];
+        long[] ballControl = null;
+        boolean counted = false;
         long[] held = new long[2];
         long lastTick = 0;
         int holder = -1;
@@ -242,6 +250,39 @@ public final class MatchStats {
                         injuries[side]++;
                     }
                     break;
+                case PASS:
+                    counted = true;
+                    if (side >= 0) {
+                        passes[side]++;
+                        found[side] += e.passFound() ? 1 : 0;
+                    }
+                    break;
+                case CHARGE:
+                    counted = true;
+                    if (side >= 0) {
+                        fair[side] += e.chargeKind() == MatchEvent.CHARGE_FAIR ? 1 : 0;
+                        tackles[side] += e.chargeKind() == MatchEvent.BALL_WON ? 1 : 0;
+                    }
+                    break;
+                case CORNER:
+                    counted = true;
+                    if (side >= 0) {
+                        corners[side]++;
+                    }
+                    break;
+                case FREE_KICK:
+                    counted = true;
+                    if (side >= 0) {
+                        freeKicks[side]++;
+                    }
+                    break;
+                case BALL_CONTROL:
+                    counted = true;
+                    if (side >= 0) {
+                        ballControl = ballControl == null ? new long[2] : ballControl;
+                        ballControl[side] = e.data();
+                    }
+                    break;
                 default:
                     break;
             }
@@ -270,6 +311,17 @@ public final class MatchStats {
             s.set(Row.FAIR_CHARGES, tally.fairCharges[0], tally.fairCharges[1]);
             s.set(Row.TACKLES, tally.tackles[0], tally.tackles[1]);
             held = tally.possessionTicks;
+        } else if (counted) {
+            s.set(Row.FREE_KICKS, freeKicks[0], freeKicks[1]);
+            s.set(Row.CORNERS, corners[0], corners[1]);
+            s.set(Row.PASSES, passes[0], passes[1]);
+            s.set(Row.PASSES_FOUND, found[0], found[1]);
+            s.set(Row.PASS_PERCENT, percent(found[0], passes[0]), percent(found[1], passes[1]));
+            s.set(Row.FAIR_CHARGES, fair[0], fair[1]);
+            s.set(Row.TACKLES, tackles[0], tackles[1]);
+            if (ballControl != null) {
+                held = ballControl; // exact up to the last break or full time
+            }
         } else {
             s.set(Row.FREE_KICKS, free[0], free[1]);
         }
@@ -293,16 +345,13 @@ public final class MatchStats {
      * What a running match adds to its event log: ticks the ball was last played by each side (ball-control time),
      * corners and free kicks won, and (MD-02f) from the action and contact records: passes and the passes that found
      * a man of the same side, fair charges and balls won off a dribbler. Call {@link #afterTick} after every tick
-     * played. It only reads the world; it never changes a simulated bit.
+     * played. It only reads the world; it never changes a simulated bit. Since MD-02h the stored log counts the same
+     * by the same rules ({@code StatsDetector}); the tally stays as the live count of a watched match and its check.
      */
     public static final class Tally {
-        /** A ball taken off a man within this many ticks of his dribbling touch is a tackle won (placeholder, D30). */
-        static final long TACKLE_WINDOW_TICKS = 30;
-        /**
-         * The passer meeting the ball again within this many ticks means it never left his reach (a seeded match
-         * shows the AI kicking again 1 to 3 ticks after a pass): the earlier kick is not a pass on its own.
-         */
-        static final long REKICK_TICKS = 5;
+        /** The same windows as the stored log's (MD-02h). */
+        static final long TACKLE_WINDOW_TICKS = StatsDetector.TACKLE_WINDOW_TICKS;
+        static final long REKICK_TICKS = StatsDetector.REKICK_TICKS;
 
         final long[] possessionTicks = new long[2];
         final int[] corners = new int[2];

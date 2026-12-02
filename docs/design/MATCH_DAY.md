@@ -120,10 +120,10 @@ complaint. Key and extended playback need the viewer to run the world ahead and 
 | Possession | Possession | unknown | live from ball-control ticks (`MatchStats.Tally`); estimated from the log for a stored match | nothing |
 | Shots | Shots | unknown | counted (`SHOT`) | nothing |
 | On target | On target | unknown | saves by the other keeper plus goals | nothing |
-| Passes and % | Passes, passes that found a man | unknown | counted live by the tally from the action records (MD-02f; saved `T2:`); a pass is found when the next man to play the ball is of the same side | a `PASS` event for the stored log (MD-02h) |
-| Tackles | Charges (fair), charges penalised, ball won off the dribbler | unknown | fair charges (contact records) and balls won (an opponent's touch within 1 s of a dribbling touch) counted live (MD-02f); penalised charges from `FOUL` kinds 2 and 3 | a `CHARGE` event for the stored log (MD-02h) |
+| Passes and % | Passes, passes that found a man | unknown | counted live by the tally from the action records (MD-02f; saved `T2:`); a pass is found when the next man to play the ball is of the same side | done: `PASS` events in the stored log (MD-02h) |
+| Tackles | Charges (fair), charges penalised, ball won off the dribbler | unknown | fair charges (contact records) and balls won (an opponent's touch within 1 s of a dribbling touch) counted live (MD-02f); penalised charges from `FOUL` kinds 2 and 3 | done: `CHARGE` events (fair, forbidden, ball won) in the stored log (MD-02h) |
 | Fouls | Fouls, free kicks | unknown | counted (upheld appeals) | nothing |
-| Corners | Corners | unknown | live tally only, not in the stored log | store with the full-time stats |
+| Corners | Corners | unknown | live tally and `CORNER` events in the stored log (MD-02h) | done |
 | (also there) | Offsides (three-player rule), saves, injuries | goals, scorers, minutes, injuries | counted | nothing |
 
 - **Live:** the stats panel opens at any time on a key or a button, not only at half-time and full time; the same

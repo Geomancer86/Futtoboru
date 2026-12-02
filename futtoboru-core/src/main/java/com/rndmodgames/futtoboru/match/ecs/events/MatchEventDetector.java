@@ -42,7 +42,9 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *     SENDING_OFF [key];</li>
  * <li>INJURY from a contact: knock [extended], passenger or carried off [key]; LACE_CUT [key];</li>
  * <li>HEAVY_BALL once the wet leather has gained {@link #HEAVY_BALL_GAIN} of its dry mass [extended];</li>
- * <li>HALF_TIME and FULL_TIME with the score [key].</li>
+ * <li>HALF_TIME and FULL_TIME with the score [key];</li>
+ * <li>MD-02h, for the team stats of a match nobody watched ({@link StatsDetector}) [full, no reporter's line]: PASS,
+ *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL.</li>
  * </ul>
  */
 public final class MatchEventDetector {
@@ -70,6 +72,8 @@ public final class MatchEventDetector {
     private final int[] teamOf;
     private final int[] slotOf;
     private final AthleteComponent[] athleteOf;
+    /** MD-02h: the stat events. */
+    private final StatsDetector stats;
 
     /** E-23: notes the toss at tick 0 (call once, before the first tick). */
     public void logToss(com.rndmodgames.futtoboru.match.ecs.pitch.Team winner,
@@ -124,6 +128,7 @@ public final class MatchEventDetector {
             slotOf[index] = body.slot;
             athleteOf[index] = e.getComponent(AthleteComponent.class);
         }
+        this.stats = new StatsDetector(teamOf, slotOf, log);
     }
 
     /** The events so far. */
@@ -134,6 +139,8 @@ public final class MatchEventDetector {
     /** Reads the tick just run ({@code world.tickCount() - 1}). */
     public void afterTick() {
         long now = world.tickCount() - 1;
+        PossessionComponent poss = ballEntity.getComponent(PossessionComponent.class);
+        stats.ballControl(poss != null ? poss.lastTouchTeam : -1);
         if (actions != null) {
             for (int k = 0, n = actions.recordCount(); k < n; k++) {
                 ActionRecord r = actions.record(k);
@@ -170,6 +177,7 @@ public final class MatchEventDetector {
         if (r.outcome == ActionRecord.RELEASED_CARRY_LIMIT || r.outcome == ActionRecord.DROPPED_KNOCKED_DOWN) {
             return;
         }
+        stats.action(r, now);
         int ref = ref(r.actor);
         if (shotTeam >= 0) {
             AthleteComponent a = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
@@ -205,6 +213,7 @@ public final class MatchEventDetector {
     // ---- contacts ---------------------------------------------------------------------------------------------------
 
     private void contact(ContactRecord c, long now) {
+        stats.contact(c, now);
         if (c.aInjury > 0) {
             injury(c.a, c.b, c.aInjury, c, now);
         }
@@ -225,6 +234,7 @@ public final class MatchEventDetector {
     // ---- laws -------------------------------------------------------------------------------------------------------
 
     private void law(LawRecord r, long now) {
+        stats.law(r, now);
         switch (r.type) {
             case LawRecord.RESTART_TAKEN:
                 if (r.restartType == RestartType.KICK_OFF.ordinal()) {
