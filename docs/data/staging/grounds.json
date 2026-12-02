@@ -4421,5 +4421,120 @@
       "https://en.wikipedia.org/wiki/Stade_du_Fort-Carr%C3%A9"
     ],
     "notes": "R-130: capacity 7,000; coordinates 43.59083 N, 7.12556 E; owner not stated. 1938 World Cup: Sweden 8-0 Cuba quarter-final on 12 June (7,000)."
+  },
+  {
+    "id": "mestalla-valencia",
+    "name": "Estadio de Mestalla",
+    "opened": 1923,
+    "description": "Valencia CF's ground, inaugurated on 20 May 1923 with a friendly against Levante; host of the 1929 and 1936 Copa finals and of the play-off of 26 November 1939.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valencia_CF",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929"
+    ],
+    "notes": "R-133: capacity and coordinates not read. Badly damaged in the Civil War and used as a concentration camp and a junk warehouse (Valencia page)."
+  },
+  {
+    "id": "mendizorroza-vitoria",
+    "name": "Mendizorroza",
+    "opened": 1924,
+    "capacity": 8000,
+    "description": "Deportivo Alavés's ground in Vitoria-Gasteiz, opened in 1924 (Alavés page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1930-31"
+    ],
+    "notes": "R-133: 8,000 is the capacity the es.wikipedia 1930-31 page prints for that season. Coordinates not read."
+  },
+  {
+    "id": "patronato-obrero-sevilla",
+    "name": "Patronato Obrero",
+    "description": "Betis's ground in Seville in the La Liga seasons 1932-33 to 1939-40 as the league pages name it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read; the Betis page itself names the Estadio de la Exposición (now Benito Villamarín) and not Patronato Obrero."
+  },
+  {
+    "id": "nervion-sevilla",
+    "name": "Nervión",
+    "description": "Sevilla FC's ground, named Nervión on the La Liga pages of 1934-35 to 1939-40; the 1929 relegation play-off was also played there (R-108).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "buenavista-oviedo",
+    "name": "Buenavista",
+    "description": "Real Oviedo's ground in the La Liga seasons 1933-34 to 1935-36; wrecked in the Civil War, so Oviedo could not play in 1939-40.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga",
+      "https://en.wikipedia.org/wiki/Real_Oviedo"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read. The Oviedo page says Franco's troops used the stadium as an ammunition dump and the pitch was unplayable for 1939-40."
+  },
+  {
+    "id": "bardin-alicante",
+    "name": "Estadio Bardín",
+    "opened": 1932,
+    "description": "Hércules's ground in Alicante, opened on 18 September 1932 with a friendly against Real Madrid.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9rcules_CF",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+    ],
+    "notes": "R-133: capacity and coordinates not read."
+  },
+  {
+    "id": "san-juan-pamplona",
+    "name": "San Juan",
+    "description": "Osasuna's ground in Pamplona in the 1935-36 La Liga as the league page names it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "balaidos-vigo",
+    "name": "Balaídos",
+    "description": "Celta's ground in Vigo, named on the 1939-40 La Liga page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "torrero-zaragoza",
+    "name": "Torrero",
+    "description": "Real Zaragoza's ground in Zaragoza (El Torrero) until La Romareda opened on 8 September 1957 (Zaragoza page); named on the 1939-40 La Liga page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga",
+      "https://en.wikipedia.org/wiki/Real_Zaragoza"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "montjuic-barcelona",
+    "name": "Estadio de Montjuïc",
+    "description": "Barcelona stadium that hosted the Copa finals of 1930, 1933, 1934 and 1939 (es.wikipedia Copa pages).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1930",
+      "https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1933",
+      "https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1934",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1939"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read (the 1939 final drew 60,000)."
+  },
+  {
+    "id": "campo-de-vallecas-madrid",
+    "name": "Campo de Vallecas",
+    "description": "Ground the es.wikipedia 1939-40 page gives for Atlético Aviación (with some matches at Chamartín); the Atlético page names the Ronda de Vallecas as the club's original ground.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1939-40",
+      "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid"
+    ],
+    "notes": "R-133: the en.wikipedia 1939-40 page gives Chamartín instead; opening date, capacity and coordinates not read."
   }
 ]

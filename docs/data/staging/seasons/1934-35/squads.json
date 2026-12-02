@@ -93,5 +93,37 @@
       "janos-szaniszlo-1865"
     ],
     "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1934-35 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Béla Jánosi. Table top 3 as printed: 1 Ujpest 22-15-5-2 66-17 35 pts; 2 Ferencvaros 33 pts; 3 Hungaria 29 pts. Top scorer: László Cseh II of Hungaria (23 goals). Source: https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "isidro-langara-1912"
+    ],
+    "ground": "buenavista-oviedo",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "julio-elicegui-1865"
+    ],
+    "ground": "metropolitano-madrid-1923",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "fernando-sanudo-1912"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "campanal-i-1912"
+    ],
+    "ground": "nervion-sevilla",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
   }
 ]

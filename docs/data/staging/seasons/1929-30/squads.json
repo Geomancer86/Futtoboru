@@ -197,5 +197,56 @@
       "bela-volentik-1907"
     ],
     "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1929-30 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Lajos Bányai. Table top 3 as printed: 1 Ujpest 22-18-2-2 74-30 38 pts; 2 Ferencvaros 36 pts; 3 Hungaria 27 pts. Top scorer: József Takács II of Ferencvaros (40 goals). Source: https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "guillermo-gorostiza-1909",
+      "victorio-unamuno-1909",
+      "jose-iraragorri-1912"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "gaspar-rubio-1907"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "real-union",
+    "players": [
+      "santiago-urtizberea-1909",
+      "luis-regueiro-1908"
+    ],
+    "ground": "gal-irun",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "arenas-club-getxo",
+    "players": [
+      "manuel-gurruchaga-1865"
+    ],
+    "ground": "ibaiondo-getxo",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "marti-ventolra-1906"
+    ],
+    "ground": "metropolitano-madrid-1923",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "angel-arocha-1907"
+    ],
+    "ground": "sarria-barcelona",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
   }
 ]

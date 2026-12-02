@@ -452,3 +452,4 @@
 - 2026-12-02 · MERGE · R-131 @ de5f3a9d, folded (84 corrections) · Wales 1921-39; validate 0 errors. CLAIM R-134 England 1939-46.
 - 2026-12-02 · MERGE · R-130 @ 2d5437ab, folded; Baratky duplicate merged · 1938 World Cup + Serie A 1935-39; validate 0 errors. CLAIM R-132 Austria 1931-38 + Hungary internationals.
 - 2026-12-02 · MERGE · MATCH-03 @ 1a350a7b · the hurt man at the interval (`HurtCall`: keep 0.4 of a man / 0.30 worse, wing 0.6 / 0.12 swapped with the winger, short; `HurtMen` placeholders); worsening on `hurt:home/away` streams (first half unchanged), letter + lay-off as carried off; default = trainer's advice by condition (Result only, one-press, Skip, AI); panel names the man and advises; `MatchInjury` two optional fields. Calibration unchanged inside CAL-00; no re-pins (19 seeded classes run). Clean merge. CLAIM · ws/MOR-03.
+- 2026-12-02 · MERGE · R-133 @ c94ca32d, folded · Spain 1929-40; validate 0 errors. CLAIM R-135 South America 1941-45.

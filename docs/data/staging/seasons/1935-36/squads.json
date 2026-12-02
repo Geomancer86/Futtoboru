@@ -68,5 +68,37 @@
       "alex-kinnaird-1865"
     ],
     "notes": "R-125: the 11 men of the 1936 Scottish Cup final (Third Lanark, beaten 0-1 by Rangers); not a full squad. Source: https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "isidro-langara-1912"
+    ],
+    "ground": "buenavista-oviedo",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "agustin-sauto-1908"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "fernando-sanudo-1912"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "ca-osasuna",
+    "players": [
+      "julian-vergara-1865"
+    ],
+    "ground": "san-juan-pamplona",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
   }
 ]

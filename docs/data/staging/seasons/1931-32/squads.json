@@ -194,5 +194,23 @@
       "marton-bukovi-1903"
     ],
     "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1931-32 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Zoltán Blum. Table top 3 as printed: 1 Ferencvaros 22-22-0-0 105-18 44 pts; 2 Ujpest 36 pts; 3 Hungaria 35 pts. Top scorer: József Takács II (42 goals). Source: https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "guillermo-gorostiza-1909",
+      "agustin-sauto-1908",
+      "jose-iraragorri-1912"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "jose-samitier-1902"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
   }
 ]

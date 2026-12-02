@@ -4521,6 +4521,121 @@
         "https://en.wikipedia.org/wiki/Mj%C3%B8ndalen_IF",
         "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
       ]
+    },
+    "real-betis": {
+      "hook": "Un club sevillano de 1907 que ganó su único título de Liga en 1935.",
+      "history": [
+        "El Real Betis se da por fundado el 12 de septiembre de 1907, cuando estudiantes de una academia politécnica de Sevilla crearon el Sevilla Balompié. En 1914 se fusionó con el Betis Football Club, una escisión del Sevilla FC, y el patronazgo real lo convirtió en Real Betis Balompié.",
+        "Ganó la Segunda División en 1932 y llegó a la final de Copa de 1931, perdida 3-1 contra el Athletic Club. En 1934-35, con el entrenador irlandés Patrick O'Connell, ganó la Liga por un punto sobre el Madrid FC; el título se decidió el 28 de abril de 1935."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Betis",
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+      ]
+    },
+    "valencia-cf": {
+      "hook": "Un club aprobado el 18 de marzo de 1919 cuyo campo de Mestalla se abrió en 1923.",
+      "history": [
+        "El Valencia se constituyó el 5 de marzo de 1919 y fue aprobado el 18 de marzo; su primer presidente, Octavio Augusto Milego Díaz, se decidió a cara o cruz. Jugó en Algirós desde diciembre de 1919 e inauguró Mestalla el 20 de mayo de 1923 con un amistoso contra el Levante.",
+        "Ganó la Segunda División en 1930-31, llegó a la final de Copa de 1934 (perdida 2-1 contra el Madrid FC) y jugó la primera temporada tras la guerra civil, cuyos daños en Mestalla recoge la página del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valencia_CF"
+      ]
+    },
+    "real-oviedo": {
+      "hook": "Un club nacido en 1926 cuya delantera de 1933-36 se llamó la eléctrica.",
+      "history": [
+        "El Real Oviedo se fundó el 26 de marzo de 1926 por la fusión del Stadium Ovetense y el Real Club Deportivo Oviedo. Ganó la Segunda División en 1932-33 y debutó en Primera en 1933-34.",
+        "Sus delanteros Isidro Lángara, Emilín, Galé y Herrerita fueron las «Delanteras Eléctricas»; Lángara fue máximo goleador de la Liga en 1933-34, 1934-35 y 1935-36. La guerra civil deshizo el equipo y dejó Buenavista injugable en 1939-40."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Oviedo",
+        "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+      ]
+    },
+    "deportivo-alaves": {
+      "hook": "Un club vitoriano de 1921, el primero en subir de Segunda a Primera.",
+      "history": [
+        "El Deportivo Alavés se fundó el 23 de enero de 1921 como Sport Friends Club y juega en Mendizorroza, inaugurado en 1924.",
+        "Al ganar la Segunda División de 1929-30 fue el primer club ascendido a Primera; terminó 8.º, 9.º y 10.º en sus tres temporadas allí, de 1930 a 1933, y descendió en 1933."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s"
+      ]
+    },
+    "ce-sabadell": {
+      "hook": "Un club catalán que llegó a la final de Copa de 1935 desde Segunda División.",
+      "history": [
+        "El Centre d'Esports Sabadell figura con la fecha del 11 de diciembre de 1903 en su ficha; su apartado histórico dice que Joan Saus y un grupo de jóvenes lo fundaron en 1901 y que se legalizó el 5 de junio de 1906.",
+        "Ganó la Tercera en 1931-32, subió a Segunda en 1933, ganó el campeonato de Cataluña en 1933-34 y fue segundo de Segunda en 1934-35. En 1935 perdió la final de Copa por 3-0 contra el Sevilla en Chamartín."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+      ]
+    },
+    "racing-ferrol": {
+      "hook": "Un club gallego de 1919 que perdió la primera final de Copa de la posguerra, en 1939.",
+      "history": [
+        "El Racing Club de Ferrol se da por fundado el 5 de octubre de 1919 y jugó en O Inferniño hasta 1954. Ganó la Tercera en 1929-30 y 1931-32 y jugó en Segunda en 1934-35.",
+        "Ganó el campeonato gallego en 1937-38 y 1938-39, y en la Copa del Generalísimo de 1939 eliminó al Baracaldo Oriamendi a doble partido antes de perder la final por 6-2 contra el Sevilla en Barcelona."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Racing_de_Ferrol"
+      ]
+    },
+    "rc-celta-de-vigo": {
+      "hook": "El club de Vigo de 1923, formado por el Real Vigo Sporting y el Real Fortuna.",
+      "history": [
+        "El Club Celta se fundó el 23 de agosto de 1923 por la fusión del Real Vigo Sporting y el Real Fortuna. En 1932 llegó a las semifinales de Copa, donde el Barcelona lo eliminó a doble partido.",
+        "Ganó la Segunda División de 1935-36 y, en 1939-40, acabó décimo en Primera y se salvó al vencer 1-0 al Deportivo de La Coruña en Chamartín."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+        "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+      ]
+    },
+    "hercules-cf": {
+      "hook": "Un club alicantino de 1922 que subió a Primera en 1935 y estrenó Bardín en 1932.",
+      "history": [
+        "El Hércules Foot-ball Club se fundó el 25 de octubre de 1922. Su Estadio Bardín se inauguró el 18 de septiembre de 1932 con un amistoso contra el Real Madrid.",
+        "Ganó la Tercera y subió a Segunda en 1934, ganó la Segunda de 1934-35 y debutó en Primera en 1935-36, donde fue sexto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/H%C3%A9rcules_CF"
+      ]
+    },
+    "ca-osasuna": {
+      "hook": "Un club pamplonés de 1920 que perdió su plaza en Primera en 1936 y no la resolvió hasta 1939.",
+      "history": [
+        "El Club Atlético Osasuna se fundó el 24 de octubre de 1920. Ascendió a Segunda División en 1931-32 y a Primera en 1934-35.",
+        "Terminó último en 1935-36 y debía descender; se acordó una eliminatoria contra el Atlético Aviación (Athletic de Madrid) y ganó el equipo madrileño."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CA_Osasuna",
+        "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+      ]
+    },
+    "real-zaragoza": {
+      "hook": "Un club de 1932 formado por dos equipos rivales, en Primera desde 1939.",
+      "history": [
+        "El Real Zaragoza se da por fundado el 18 de marzo de 1932 y nació de dos equipos rivales, el Iberia SC y el Real Zaragoza CD. Jugó en Torrero hasta que La Romareda se abrió el 8 de septiembre de 1957.",
+        "Fue segundo de la Segunda División de 1935-36 y jugó su primera temporada en Primera en 1939-40, en la que acabó séptimo de doce."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Zaragoza"
+      ]
+    },
+    "real-murcia": {
+      "hook": "Un club murciano de 1919 que ganó la primera Segunda División de la posguerra.",
+      "history": [
+        "El Real Murcia se fundó el 6 de diciembre de 1919 y su campo de La Condomina se abrió en 1924.",
+        "En 1939-40, la primera Segunda División tras la guerra civil, ganó la fase de ascenso con nueve puntos y subió a Primera."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Real_Murcia",
+        "https://en.wikipedia.org/wiki/1939%E2%80%9340_Segunda_Divisi%C3%B3n"
+      ]
     }
   },
   "person": {

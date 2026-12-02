@@ -29,3 +29,33 @@ Name differences to check: Atlético Aviación is the 1939-40 table's name (en);
 3. Birth dates for the 57 placeholders (Basque and Catalan club sites such as athletic-club.eus, fcbarcelona.cat; BDFutbol was not tried), more first names for surname-only men; Regional championships 1930-36 (Catalonia, Centro, Sur, Vizcaya) as R-108 did to 1929; Deportivo, Racing de Ferrol, Baracaldo Oriamendi clubs/grounds not staged.
 
 Fold: not yet folded (PM runs `staging.py fold R-133`).
+
+## Fold (R-133, 2026-12-02)
+- `incoming/R-133/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 110 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1930-31/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1935-36/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939-40/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1929/squads.json: `rcd-espanyol` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1929/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1934/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)

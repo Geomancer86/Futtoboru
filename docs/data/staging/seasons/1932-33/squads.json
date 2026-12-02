@@ -162,5 +162,23 @@
       "tommy-paget-1865"
     ],
     "notes": "R-131: the 22 men of the squad table (no appearances printed; Third Division South, 19th; manager Fred Stewart, chairman Dr William Nicholson) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1932%E2%80%9333_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "manuel-olivares-1909"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1932-33 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1932%E2%80%9333_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "agustin-sauto-1908",
+      "jose-iraragorri-1912",
+      "guillermo-gorostiza-1909"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1932-33 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1932%E2%80%9333_La_Liga"
   }
 ]
