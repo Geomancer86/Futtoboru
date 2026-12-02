@@ -1,0 +1,139 @@
+[
+ {
+  "id": "selhurst-park",
+  "name": "Selhurst Park",
+  "opened": 1924,
+  "capacity": 25194,
+  "ownedByClub": true,
+  "description": "Crystal Palace's ground in Selhurst, London Borough of Croydon, designed by Archibald Leitch and built by Humphreys of Kensington.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Selhurst_Park",
+   "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+  ],
+  "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110)."
+ },
+ {
+  "id": "griffin-park",
+  "name": "Griffin Park",
+  "opened": 1904,
+  "capacity": 12300,
+  "ownedByClub": true,
+  "description": "Brentford's ground on Braemar Road, Brentford, used by the club 1904-2020.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Griffin_Park",
+   "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+  ],
+  "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000)."
+ },
+ {
+  "id": "champion-hill",
+  "name": "Champion Hill",
+  "opened": 1912,
+  "capacity": 3000,
+  "ownedByClub": true,
+  "description": "Dulwich Hamlet's ground in East Dulwich, London Borough of Southwark.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Champion_Hill_Stadium",
+   "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+  ],
+  "notes": "R-150: the infobox gives 1912, when Dulwich Hamlet began playing there; the text says the present stadium opened in 1992 on the site of the old one. Capacity 3,000 (500 seated) is the present figure, not 1948. Coordinates 51.46125, -0.08401. Hosted the 1948 Olympic first-round match South Korea 5-3 Mexico (2 August 1948, 6,500)."
+ },
+ {
+  "id": "green-pond-road-walthamstow",
+  "name": "Green Pond Road",
+  "ownedByClub": true,
+  "description": "Former football ground in Walthamstow, London, home of Walthamstow Avenue until it merged with Leytonstone and Ilford into Redbridge Forest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Green_Pond_Road",
+   "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+  ],
+  "notes": "R-150: opening date and capacity not stated on the page. Coordinates 51.59139, -0.03056. Hosted one match of the 1948 Olympic football tournament, Turkey 4-0 Republic of China (2 August 1948, 3,000)."
+ },
+ {
+  "id": "lynn-road-ilford",
+  "name": "Lynn Road",
+  "ownedByClub": true,
+  "description": "Ilford F.C.'s ground north of Ilford, on four acres the club leased in 1904.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ilford_F.C.",
+   "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
+  ],
+  "notes": "R-150: opening date and capacity not given for the ground; the page's header coordinates (51.559975, 0.091083) are the club's, not specific to Lynn Road. Hosted two matches of the 1948 Olympic football tournament: France 2-1 India (31 July 1948, 17,000) and Yugoslavia 3-1 Turkey (5 August, 8,000; the Swedish page calls the ground Cricketfield Stadium)."
+ },
+ {
+  "id": "olympiastadion-helsinki",
+  "name": "Helsinki Olympic Stadium",
+  "opened": 1938,
+  "capacity": 70470,
+  "ownedByClub": false,
+  "description": "The Helsinki Olympic Stadium in the Töölö district, designed by Yrjö Lindegren and Toivo Jäntti; main stadium of the 1952 Olympic Games.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Helsinki_Olympic_Stadium",
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: opened 12 June 1938, about 2.3 km from central Helsinki. Capacity 70,470 is the 1952 venue-table figure (the stadium page: over 70,000 in 1952 by temporarily extending the upper tiers; 36,251 now). Coordinates 60 11 13 N, 24 55 38 E. Staged the 1952 Olympic football final (Hungary 2-0 Yugoslavia, 58,553), the semi-finals and the bronze match."
+ },
+ {
+  "id": "toolon-pallokentta",
+  "name": "Töölön Pallokenttä",
+  "capacity": 18050,
+  "ownedByClub": false,
+  "description": "Helsinki football ground used for matches of the 1952 Olympic football tournament.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: only the 1952 venue-table capacity (18,050) was read; the en page for the ground does not exist at the URL tried, so no opening date or coordinates. Hosted Yugoslavia 10-1 India, Hungary 3-0 Italy, Sweden 3-1 Austria, West Germany 4-2 Brazil and Yugoslavia 5-3 Denmark in 1952."
+ },
+ {
+  "id": "ratina-stadion-tampere",
+  "name": "Ratina Stadion",
+  "opened": 1966,
+  "capacity": 20700,
+  "ownedByClub": false,
+  "description": "Football ground in Tampere; a temporary Olympic venue stood on the site in 1952 and the present stadium opened in 1966.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ratina_Stadium",
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: the stadium page says the pitch was originally completed for the 1952 Games (five football matches) and that the 1952 Olympic football venue was largely temporary, not the present stadium, which opened on 13 August 1966 (16,800 seated now). Capacity 20,700 is the 1952 venue-table figure. Coordinates 61.49250, 23.76417. Hosted Denmark 2-1 Greece, Italy 8-0 USA, the 5-5 and replay Yugoslavia-USSR matches and Sweden 4-1 Norway."
+ },
+ {
+  "id": "kupittaa-turku",
+  "name": "Kupittaa (Veritas Stadion)",
+  "opened": 1952,
+  "capacity": 14224,
+  "ownedByClub": false,
+  "description": "Turku football stadium (today Veritas Stadion), home of TPS and FC Inter; its old Olympic stand by Erik Bryggman was built for the 1952 Games.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Veritas_Stadion",
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: the page prints 'opened 1952' and a present capacity of 9,072; 14,224 is the 1952 venue-table figure. Coordinates 60.44278, 22.29167. Hosted Hungary 2-1 Romania, Brazil 5-1 Netherlands, West Germany 3-1 Egypt and Denmark 2-0 Poland."
+ },
+ {
+  "id": "lahden-kisapuisto",
+  "name": "Lahden kisapuisto",
+  "opened": 1952,
+  "capacity": 8067,
+  "ownedByClub": false,
+  "description": "Lahti stadium, home of FC Lahti, opened for the 1952 Olympic Games.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lahden_kisapuisto",
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: the stadium page says opened 1952, capacity 4,000 (football, all-seater) now; 8,067 is the 1952 venue-table figure. Coordinates 60.98639, 25.65028. Hosted Poland 2-1 France, Luxembourg 5-3 Great Britain (a.e.t.) and Turkey 2-1 Netherlands Antilles in 1952."
+ },
+ {
+  "id": "kotkan-urheilukeskus",
+  "name": "Kotkan urheilukeskus (Arto Tolsa Areena)",
+  "opened": 1952,
+  "capacity": 11400,
+  "ownedByClub": false,
+  "description": "Kotka stadium, home of KTP, opened for the 1952 Olympic Games.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arto_Tolsa_Areena",
+   "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics"
+  ],
+  "notes": "R-150: opened 1952; 4,780 all-seater now; 11,400 is the 1952 venue-table figure; the Soviet Union v Bulgaria match of 1952 (10,637) set the stadium's record attendance. Coordinates 60 27 27 N, 26 56 23 E. Hosted USSR 2-1 Bulgaria (a.e.t.), Egypt 5-4 Chile, Brazil 2-1 Luxembourg and Hungary 7-1 Turkey."
+ }
+]

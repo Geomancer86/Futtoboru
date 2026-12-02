@@ -1,0 +1,70 @@
+{
+ "club": {
+  "budapest-honved": {
+   "hook": "The Budapest club of the Golden Team, born as Kispesti AC.",
+   "history": [
+    "Founded on 3 August 1909 in Kispest as Kispesti AC, the club became Kispest FC in 1926, Kispesti AC again in 1944 and Honvéd SE in 1949, the army club that Ferenc Puskás, Sándor Kocsis, József Bozsik, Zoltán Czibor and Gyula Grosics carried to the league titles of 1949-50, 1950, 1952, 1954 and 1955.",
+    "Six Honvéd men won the 1952 Olympic title in Helsinki with Hungary."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Budapest_Honv%C3%A9d_FC",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "dinamo-zagreb": {
+   "hook": "The Zagreb club founded in June 1945 on the ruins of Građanski, Yugoslav champions in 1948.",
+   "history": [
+    "FD Dinamo was founded in Zagreb on 9 June 1945 after the authorities had disbanded Građanski, whose colours and supporters it took over. It was runner-up in the first Yugoslav league in 1946-47 and won the title in 1947-48, five points ahead of Hajduk and Partizan.",
+    "Zagreb men played in Yugoslavia's silver-medal sides of the 1948 and 1952 Olympic tournaments."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+    "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "cska-moscow": {
+   "hook": "The Soviet army club (CDKA, later CDSA), whose players made up the USSR side at the 1952 Olympics.",
+   "history": [
+    "The football section was organised in 1911 inside a Moscow skiing society and, as CDKA from 1928 and CDSA from 1951, won the Soviet title in 1946, 1947, 1948, 1950 and 1951.",
+    "Its players formed the core of the USSR team that drew 5-5 with Yugoslavia and lost the replay 3-1 in Helsinki in July 1952; the club then left the league after three games of the new season and was dissolved until it was re-established in 1954."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PFC_CSKA_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "dynamo-moscow": {
+   "hook": "The Moscow club that toured Britain unbeaten in 1945.",
+   "history": [
+    "Founded in 1923 under the Interior Ministry, Dynamo became the first Soviet club to tour the West in 1945, drawing 3-3 with Chelsea, beating Cardiff City 10-1 and Arsenal 4-3 at White Hart Lane in fog, and drawing 2-2 with Rangers.",
+    "It won the Soviet title in 1936, 1937, 1940 and 1945; Beskov, Tenyagin, Trofimov and Zyablikov of the 1952 Olympic squad were its men."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "spartak-moscow": {
+   "hook": "The club of the Starostin brothers, Soviet champions in 1952 and 1953.",
+   "history": [
+    "Spartak grew from a Moscow gymnastic society (football from 1897), became Krasnaya Presnya in 1923 and took the name Spartak in 1935 under Nikolai Starostin and his brothers.",
+    "It won the Soviet league in 1936, 1938, 1939, 1952 and 1953; Anatoli Ilyin and Igor Netto were its men in the 1952 Olympic squad."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Spartak_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "csepel-sc": {
+   "hook": "The Budapest island club, champion of Hungary in 1942, 1943 and 1948.",
+   "history": [
+    "Founded on 27 January 1912 in Csepel, the XXI district of Budapest, as a gymnastics club, it won its first league title in 1941-42 as Weisz Manfréd FC Csepel and again in 1942-43 and 1947-48 (as Csepeli MTK).",
+    "From 1950 to 1955 it played as Csepeli Vasas; Zoltán Czibor, a gold medallist of 1952, came from the club."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Csepel_SC",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  }
+ }
+}
