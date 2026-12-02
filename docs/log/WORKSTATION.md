@@ -339,3 +339,4 @@
 - 2026-12-02 · DECISION · D46 (producer): words + stars = rating base for everything; human testing paused until the playtest Fri 4 Dec, lanes add unit + headless screen tests; keep pushing the plan. Cleared stale claims LANE-A3/LANE-B3 (merged).
 - 2026-12-02 · NOTE · sitting-1c re-test added PT1-13 (Continue sometimes hangs, no loading indicator) and PT1-14 (red square on the venue, friendly v Chatham Town).
 - 2026-12-02 · CLAIM · ws/PT1-13-busy, ws/PT1-14-venue, ws/TEST-01-sweep.
+- 2026-12-02 · MERGE · FIX-AGES @ 2de2539d · `DatabaseLoader.createPlayer` generated attributes at birth + 20 years, so every loaded man got a 20-year-old's age modifier (-1): men 22-35 underrated, asking wages a little low. Now the season start. Displayed ages were always right. `SquadAgesTests` fails on the old code. 15 seeded/loader classes green, no re-pin; Jenkins full run will confirm the rest. Clean merge.
