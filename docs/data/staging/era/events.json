@@ -123570,5 +123570,1270 @@
       "https://en.wikipedia.org/wiki/Antonio_Valent%C3%ADn_Angelillo"
     ],
     "notes": "R-164 (en.wikipedia Sívori, Maschio, Angelillo; es.wikipedia Sívori): in 1957, after winning the Copa América in Lima, the three Argentine forwards known as the 'caras sucias' ('Angels with Dirty Faces' in English) went to Italy: Omar Sívori from River Plate to Juventus (es page: 'diez millones de pesos argentinos', a record for the time, about 91,000 pounds on the en page; his last River match was on 5 May 1957 against Rosario Central; the en page puts the signing 'during the 1957-58 season' at age 21, spotted by Renato Cesarini); Humberto Maschio from Racing Club to Bologna ('signed for Bologna in 1957'); Antonio Valentín Angelillo from Boca Juniors to Internazionale (1957, signed by president Angelo Moratti). None of the pages gives a month or day for the three moves, so the event is dated as a year (31 December 1957). Angelillo scored 33 goals in 33 Serie A matches in 1958-59 and was top scorer. Angelillo's page prints birth 5 September 1937 in the lead and 13 September in the infobox. Maschio and Angelillo were not mentioned on the es Sívori page as leaving."
+  },
+  {
+    "id": "press-1954-1205-italy-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-12-05",
+    "effective": "1954-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-1205-italy-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1954-12-05: Italy 2-0 Argentina, friendly, Stadio Olimpico, Rome, 80,000, 14:30, referee Carl Steiner (Austria). Scorers: Frignani 1', Galli 48'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1955-0116-italy-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-01-16",
+    "effective": "1955-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0116-italy-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1955-01-16: Italy 1-0 Belgium, friendly, Stadio della Vittoria, Bari, 42,000, 14:30, referee Sándor Harangozó (Hungary). Scorer: Boniperti 43'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1955-0317-spain-v-france-100",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-03-17",
+    "effective": "1955-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0317-spain-v-france-100",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1955-03-17: Spain match no. 100: Spain 1-2 France, friendly, Madrid. Scorers: Gainza 10' (Spain); Kopa 35', Vincent 73' (France). Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1955-0330-germany-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-03-30",
+    "effective": "1955-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0330-germany-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1955-03-30: West Germany 1-2 Italy, friendly, Neckarstadion, Stuttgart, 82,000, 15:30, referee István Zsolt (Hungary). Scorers: Juskowiak 29' pen. (West Germany); Frignani 9', Pivatelli 40' (Italy). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1955-la-liga-champions-1954-55",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-04-30",
+    "effective": "1955-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-la-liga-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_La_Liga"
+    ],
+    "notes": "R-165: 1954-55 Primera División: champions Real Madrid. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 899, wins = losses): 1 Real Madrid 30-20-6-4 80-31 46; 2 Barcelona 30-17-7-6 75-39 41; 3 Atlético Bilbao 30-15-9-6 78-39 39; 4 Sevilla 30-15-4-11 74-58 34; 5 Valencia 30-15-3-12 71-60 33; 6 Hércules 30-11-9-10 46-57 31; 7 Deportivo La Coruña 30-12-6-12 52-59 30; 8 Atlético Madrid 30-11-7-12 59-64 29; 9 Valladolid 30-11-5-14 48-56 27; 10 Alavés 30-11-5-14 51-62 27; 11 Celta Vigo 30-10-7-13 55-60 27; 12 Las Palmas 30-10-7-13 45-69 27; 13 Español 30-8-10-12 42-46 26; 14 Real Sociedad 30-9-6-15 48-53 24; 15 Real Santander 30-9-2-19 39-81 20; 16 Málaga 30-6-7-17 36-65 19. Real Madrid won their fourth title, qualified for the European Cup (1955-56 edition) and the Latin Cup; Barcelona qualified for the Inter-Cities Fairs Cup. Relegated: Real Santander and Málaga; Español and Real Sociedad won the relegation group (Oviedo 11, Atlético Tetuán 10, Zaragoza 6, Granada 5 behind them). Top scorers: Juan Arza (Sevilla) 29, Alfredo Di Stéfano (Real Madrid) 25, Manuel Badenes (Valencia) 22, Arieta I (Athletic) 19, Héctor Rial (Real Madrid) 18; ranks 6 to 10 (Pahiño, Wilson, José Artetxe, Juan Araujo, Pablo Olmedo) without reliable totals. Grounds as printed with capacities: Real Madrid Nuevo Chamartín 90,123; Barcelona Las Corts 46,000; Athletic San Mamés 40,400; Atlético Madrid Metropolitano 56,717; Valencia Mestalla 33,567; Sevilla Nervión 30,000; Español Sarriá 30,000. Ties on points: Valladolid, Alavés, Celta and Las Palmas 27 (order as printed). Zamora Trophy not on the page. Season end date not printed: staged 30 April, season certainty."
+  },
+  {
+    "id": "press-1955-0529-italy-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-05-29",
+    "effective": "1955-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0529-italy-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1955-05-29: Italy 0-4 Yugoslavia, 1955-60 Central European International Cup, Stadio Comunale, Turin, 70,000, 16:00, referee Carl Steiner (Austria). Scorers: Veselinović 48', Zebec 65', Bergamaschi (own goal) 81', Vukas 82'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1955-0604-inter-cities-fairs-cup-first-match-basel-london",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-06-04",
+    "effective": "1955-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0604-inter-cities-fairs-cup-first-match-basel-london",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup_1955%E2%80%9358"
+    ],
+    "notes": "R-165: Inter-Cities Fairs Cup, first competition (4 June 1955 to 1 May 1958), first match: Basel XI 0-5 London XI, 4 June 1955. Only one side per city was allowed, so cities with several clubs picked city representative sides (London XI, Barcelona XI...). Twelve entries were listed, ten competed (Vienna and Cologne withdrew): Barcelona XI, Copenhagen XI, Birmingham City, Inter Milan, Zagreb XI, Leipzig XI, Lausanne-Sport, London XI, Frankfurt XI, Basel XI. Home-and-away group stage: Group A Barcelona XI 6-2 Copenhagen XI (25 Dec 1955), Copenhagen 1-1 Barcelona (26 Apr 1956); Group B Birmingham City 7 points, Inter 5, Zagreb 0 (Inter 0-0 Birmingham 16 May 1956; Zagreb 0-1 Birmingham 22 May 1956; Zagreb 0-1 Inter 6 Jun 1956; Birmingham 3-0 Zagreb 3 Dec 1956; Inter 4-0 Zagreb 19 Mar 1957; Birmingham 2-1 Inter 17 Apr 1957); Group C Leipzig XI 6-3 Lausanne-Sport (6 Mar 1956), Lausanne 7-3 Leipzig (21 Oct 1956), level on 2 points, Lausanne ahead on goal difference; Group D London XI 6 points, Frankfurt XI 4, Basel XI 2 (Basel 0-5 London 4 Jun 1955; London 3-2 Frankfurt 26 Oct 1955; London 1-0 Basel 4 May 1956; Frankfurt 5-1 Basel 20 Jun 1956; Frankfurt 1-0 London 27 Mar 1957; Basel 6-2 Frankfurt 12 Jun 1957). Barcelona had qualified through the 1954-55 La Liga (second place)."
+  },
+  {
+    "id": "press-1955-copa-del-generalisimo-final-athletic-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-06-05",
+    "effective": "1955-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-copa-del-generalisimo-final-athletic-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Copa del Generalísimo final, 5 June 1955, 17:30, Estadio Santiago Bernabéu (Madrid), 100,000, referee Julián Arqué: Athletic Club 1-0 Sevilla (Uribe 70'). Semi-finals (22 and 29 May): Barcelona 2-4 Athletic (0-2, 2-2); Real Madrid 1-8 Sevilla (1-3, 0-5). Athletic (coach Ferdinand Daučík; Piru Gaínza captain): Carmelo Cedrún; José María Orúe; Jesús Garay; José Luis Artetxe; Mauri Ugartemendia; José María Maguregui; Ignacio Azcárate; Jesús Lorenzo; Eneko Arieta; Ignacio Uribe; Piru Gaínza. Sevilla (Helenio Herrera; José María Busto captain): Busto; Guillamón III; Campanal II; Antonio Valero; Pepín Muñoz; Enrique Romero; Liz II; Juan Arza; Quirro; Manuel Doménech; Loren. Page lists players by position, shirt numbers not printed; substitutions: none printed."
+  },
+  {
+    "id": "press-1955-0619-switzerland-v-spain-102",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-06-19",
+    "effective": "1955-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0619-switzerland-v-spain-102",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1955-06-19: Spain match no. 102: Switzerland 0-3 Spain, friendly, Geneva. Scorers: Collar 2', Arieta 54', Maguregui 89'. Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1955-serie-a-champions-1954-55",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-06-30",
+    "effective": "1955-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-serie-a-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Serie_A"
+    ],
+    "notes": "R-165: 1954-55 Serie A: champions Milan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 832, wins = losses): 1 Milan 34-19-10-5 81-35 48; 2 Udinese 34-16-12-6 58-42 44; 3 Roma 34-13-15-6 53-39 41; 4 Bologna 34-15-10-9 56-47 40; 5 Fiorentina 34-14-11-9 49-48 39; 6 Napoli 34-13-12-9 50-40 38; 7 Juventus 34-12-13-9 60-53 37; 8 Internazionale 34-13-10-11 55-49 36; 9 Sampdoria 34-11-12-11 54-44 34; 10 Torino 34-12-10-12 42-45 34; 11 Genoa 34-9-13-12 34-44 31; 12 Catania 34-10-10-14 38-47 30; 13 Lazio 34-11-8-15 41-52 30; 14 Triestina 34-9-12-13 34-52 30; 15 Atalanta 34-8-12-14 35-38 28; 16 Novara 34-10-8-16 39-53 28; 17 SPAL 34-5-13-16 24-49 23; 18 Pro Patria 34-6-9-19 29-55 21. Milan won the scudetto (their 6th title; coach not read, Nordahl top scorer with 27). Udinese finished second but, with Catania, were relegated to Serie B by the FIGC over a corruption case; Pro Patria and SPAL kept their places. Milan also joined the 1955 Latin Cup. Top scorers as printed: Gunnar Nordahl (Milan) 27, Lorenzo Bettini (Udinese) 20, Gino Pivatelli (Bologna) 16; rank numbers and later totals misaligned on the page (Bacci 15, Lorenzi 15, Armano 14, Sørensen 13, Ghiandi 12, Selmosson 11, Arce 11, Schiaffino 9, Rasmussen 5 as printed). Ties on points: Sampdoria and Torino 34; Catania, Lazio and Triestina 30; Atalanta and Novara 28 (order as printed). Source for the table: Panini, cited on the page. Season end date not printed: staged 30 June, season certainty."
+  },
+  {
+    "id": "press-1955-1012-european-cup-first-round-servette-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-10-12",
+    "effective": "1955-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1012-european-cup-first-round-servette-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1955-56, first round: Servette (Switzerland) v Real Madrid, 7-0 to Real Madrid on aggregate. First leg 8 September 1955, Charmilles, Geneva: Servette 0-2 Real Madrid (Muñoz 74', Rial 89'), 7,000, referee Robert Sautelle (France). Second leg 12 October 1955, Santiago Bernabéu, Madrid: Real Madrid 5-0 Servette (Di Stéfano 29' and 61', Joseíto 44', Rial 46', Molowny 54'), 40,318, referee Riccardo Pieri (Italy). Real Madrid, Spanish champions of 1954-55, were among the 16 clubs of the first European Cup."
+  },
+  {
+    "id": "press-1955-1127-hungary-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-11-27",
+    "effective": "1955-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1127-hungary-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1955-11-27: Hungary 2-0 Italy, 1955-60 Central European International Cup, Népstadion, Budapest, 70,000, 14:30, referee Nikolay Latyshev (Soviet Union). Scorers: Puskás 81', Tóth 83'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1955-1218-italy-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-12-18",
+    "effective": "1955-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1218-italy-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1955-12-18: Italy 2-1 West Germany, friendly, Stadio Olimpico, Rome, 80,000, 14:30, referee Arthur Ellis (England). Scorers: Mai (own goal) 38', Boniperti 83' (Italy); Röhrig 88' (West Germany). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-0129-european-cup-quarter-final-real-madrid-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-01-29",
+    "effective": "1956-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0129-european-cup-quarter-final-real-madrid-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1955-56, quarter-final: Real Madrid v Partizan (Yugoslavia), 4-3 to Real Madrid on aggregate. First leg 25 December 1955 (as printed), Santiago Bernabéu: Real Madrid 4-0 Partizan (Castaño 12' and 23', Gento 36', Di Stéfano 70'), 105,532, referee Édouard Harzic (France). Second leg 29 January 1956, JNA Stadium, Belgrade: Partizan 3-0 Real Madrid (Milutinović 24' and 87', Mihajlović 46'), 40,000, referee Josef Gulde (Switzerland). Real Madrid went through by one goal."
+  },
+  {
+    "id": "press-1956-0215-italy-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-02-15",
+    "effective": "1956-02-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0215-italy-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-02-15: Italy 2-0 France, friendly, Stadio Renato Dall'Ara, Bologna, 45,000, 15:00, referee Leo Lemešić (Croatia). Scorers: Carapellese 51', Gratton 75'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-0425-italy-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-04-25",
+    "effective": "1956-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0425-italy-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-04-25: Italy 3-0 Brazil, friendly, San Siro, Milan, 80,000, 15:30, referee Leo Horn (Netherlands). Scorers: Virgili 13' and 62', de Sordi (own goal) 76'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-la-liga-champions-1955-56",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-04-30",
+    "effective": "1956-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-la-liga-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+    ],
+    "notes": "R-165: 1955-56 Primera División: champions Athletic Club. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 908, wins = losses): 1 Atlético Bilbao 30-22-4-4 79-31 48; 2 Barcelona 30-22-3-5 67-26 47; 3 Real Madrid 30-18-2-10 81-39 38; 4 Sevilla 30-17-2-11 75-44 36; 5 Atlético Madrid 30-14-5-11 75-49 33; 6 Valencia 30-13-6-11 58-50 32; 7 Español 30-14-3-13 50-56 31; 8 Real Sociedad 30-11-8-11 48-53 30; 9 Valladolid 30-13-4-13 52-55 30; 10 Celta Vigo 30-12-3-15 52-75 27; 11 Las Palmas 30-11-4-15 49-60 26; 12 Deportivo La Coruña 30-11-4-15 60-80 26; 13 Murcia 30-10-5-15 46-66 25; 14 Alavés 30-9-6-15 49-73 24; 15 Cultural Leonesa 30-5-4-21 34-65 14; 16 Hércules 30-5-3-22 33-86 13. Athletic Club won the league by one point from Barcelona (Ferdinand Daučík's side that also took the Copa del Generalísimo: see the 1956 Copa event) and Real Madrid finished third. Relegated: Murcia, Alavés, Cultural Leonesa and Hércules in the order printed (Murcia and Alavés lost the relegation group, which España Industrial and Zaragoza won). Top scorers: Alfredo Di Stéfano (Real Madrid) 24, Mauro (Celta) 23, Adrián Escudero (Atlético Madrid) 21. Real Madrid's ground printed as Santiago Bernabéu (Nuevo Chamartín the year before). Ties on points: Real Sociedad and Valladolid 30; Las Palmas and Deportivo 26 (order as printed). Zamora Trophy not on the page. Season end date not printed: staged 30 April, season certainty."
+  },
+  {
+    "id": "press-1956-0501-european-cup-semi-final-real-madrid-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-05-01",
+    "effective": "1956-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0501-european-cup-semi-final-real-madrid-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1955-56, semi-final: Real Madrid v Milan, 5-4 to Real Madrid on aggregate. First leg 19 April 1956, Santiago Bernabéu: Real Madrid 4-2 Milan (Rial 6', Joseíto 25', Olsen 40', Di Stéfano 62'; Nordahl 9', Schiaffino 30'), 129,690, referee Édouard Harzic (France). Second leg 1 May 1956, San Siro, Milan: Milan 2-1 Real Madrid (Dal Monte, two penalties, 69' and 86'; Joseíto 65'), 30,000, referee Erich Steiner (Austria)."
+  },
+  {
+    "id": "press-1956-0603-portugal-v-spain-105",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-03",
+    "effective": "1956-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0603-portugal-v-spain-105",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1956-06-03: Spain match no. 105: Portugal 3-1 Spain, friendly, Oeiras (Lisbon). Scorers: Palmeiro 5', 26' and 43' (Portugal); Peiró 49' (Spain). Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1956-0613-european-cup-final-real-madrid-reims",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-13",
+    "effective": "1956-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0613-european-cup-final-real-madrid-reims",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"
+    ],
+    "notes": "R-165: European Cup final, 13 June 1956, 20:30, Parc des Princes (Paris), 38,239, referee Arthur Ellis (England; assistants J. Parkinson and Tommy Cooper): Real Madrid 4-3 Reims (Di Stéfano 14', Rial 30' and 79', Marquitos 67'; Leblond 6', Templin 10', Hidalgo 62'). The first European Cup final, from 0-2 and 2-3 down. Real Madrid (manager José Villalonga; Miguel Muñoz captain): Juan Alonso; Ángel Atienza; Rafael Lesmes; Miguel Muñoz; Marquitos; José María Zárraga; Joseíto; Ramón Marsal; Alfredo Di Stéfano; Héctor Rial; Paco Gento. Reims (Albert Batteux; Robert Jonquet captain): René-Jean Jacquet; Simon Zimny; Raoul Giraudo; Michel Leblond; Robert Jonquet; Robert Siatka; Michel Hidalgo; Léon Glowacki; Raymond Kopa; René Bliard; Jean Templin. Route: Real Madrid beat Servette 7-0, Partizan 4-3, Milan 5-4; Reims beat AGF Aarhus 4-2, Vörös Lobogó 8-6, Hibernian 3-0. No substitutions printed. Kopa agreed before this final to join Real Madrid (see the Kopa event)."
+  },
+  {
+    "id": "press-1956-0624-argentina-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-24",
+    "effective": "1956-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0624-argentina-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-06-24: Argentina 1-0 Italy, friendly, Estadio Monumental, Buenos Aires, 100,000, 15:00, referee Reg Leafe (England). Scorer: Conde 65'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-copa-del-generalisimo-final-athletic-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-24",
+    "effective": "1956-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-copa-del-generalisimo-final-athletic-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Copa del Generalísimo final, 24 June 1956, 18:00, Estadio Santiago Bernabéu (Madrid), 125,000, referee Julián Arqué: Athletic Club 2-1 Atlético Madrid (Molina 26' for Atlético; Artetxe 37', Maguregui 70'). Collar II is shown with a red card in the 89th minute (as the page prints). Semi-finals: Real Madrid 4-5 Athletic (2-2 on 10 June, 2-3 on 17 June); Español 2-2 Atlético Madrid (1-2, 1-0) and Atlético won the replay 3-0. Athletic (Ferdinand Daučík; Piru Gaínza captain): Carmelo Cedrún; José María Orúe; Jesús Garay; Canito; Mauri Ugartemendia; José María Maguregui; José Luis Artetxe; Félix Marcaida; Eneko Arieta; Ignacio Uribe; Piru Gaínza. Atlético Madrid (Antonio Barrios; Ramón Cobo captain): Manuel Pazos; Cheché Martín; Heriberto Herrera; Verde; José Hernández; Ramón Cobo; Miguel González; Francisco Molina; Joaquín Peiró; Agustín Sánchez; Collar II. Athletic also won the 1955-56 league: the double."
+  },
+  {
+    "id": "press-1956-serie-a-champions-1955-56",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-30",
+    "effective": "1956-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-serie-a-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+    ],
+    "notes": "R-165: 1955-56 Serie A: champions Fiorentina. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 838, wins = losses): 1 Fiorentina 34-20-13-1 59-20 53; 2 Milan 34-16-9-9 70-48 41; 3 Internazionale 34-16-7-11 57-36 39; 4 Lazio 34-14-11-9 54-46 39; 5 Bologna 34-15-7-12 68-52 37; 6 Roma 34-11-13-10 43-40 35; 7 Sampdoria 34-12-11-11 51-54 35; 8 Padova 34-14-6-14 41-43 34; 9 SPAL 34-10-13-11 40-39 33; 10 Genoa 34-12-9-13 50-52 33; 11 Torino 34-12-9-13 43-45 33; 12 Juventus 34-8-17-9 32-37 33; 13 Vicenza 34-10-13-11 31-40 33; 14 Napoli 34-10-12-12 46-49 32; 15 Atalanta 34-11-9-14 50-55 31; 16 Triestina 34-10-10-14 27-44 30; 17 Novara 34-8-10-16 45-51 26; 18 Pro Patria 34-3-9-22 31-87 15. Fiorentina won their first scudetto (20 wins, 13 draws, 1 defeat) and qualified for the 1956-57 European Cup. Novara and Pro Patria were relegated; Milan qualified for the 1956 Latin Cup. Top scorers: Gino Pivatelli (Bologna) 29, Gunnar Nordahl (Milan) 23, Giuseppe Virgili (Fiorentina) 20, Adriano Bassetto (Atalanta) 18, Eddie Firmani (Sampdoria) 17, Luis Vinício (Napoli) 16; further names without reliable totals (Attilio Frizzi 14, Miguel Montuori 13, Dino da Costa 12, Bonistalli 14 as printed). Ties on points: Inter and Lazio 39; Roma and Sampdoria 35; SPAL, Genoa, Torino, Juventus and Vicenza 33. Season end date not printed: staged 30 June, season certainty."
+  },
+  {
+    "id": "press-1956-0701-brazil-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-07-01",
+    "effective": "1956-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0701-brazil-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-07-01: Brazil 2-0 Italy, friendly, Maracanã, Rio de Janeiro, 190,000, 15:30, referee John Husband (England). Scorers: Ferreira 29', Canário 75'. Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-kopa-signs-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-06-12",
+    "effective": "1956-07-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "france",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-kopa-signs-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raymond_Kopa"
+    ],
+    "notes": "R-165: Raymond Kopa of Stade de Reims agreed before the 13 June 1956 European Cup final (in which he played against Real Madrid) to join Real Madrid, for a fee of 52 million francs (about 38,000 pounds); reports said Madrid offered ten times his Reims salary, and he had earlier turned down an AC Milan offer that would have broken the world transfer record. He debuted for Madrid on 4 October 1956 in a friendly v Sochaux (hat-trick in a 14-1 win) and in La Liga a little over two weeks later (two goals in a 7-1 win over Real Jaén). At Madrid: La Liga 1956-57 and 1957-58, the 1957 Latin Cup, European Cups 1956-57, 1957-58 and 1958-59; 110 matches and 32 goals. After 1958-59 he refused a five-year contract; an announced move to Anderlecht (8 July 1959) collapsed over pay and he returned to Reims. Effective date 1 July 1956 is a month-level placeholder."
+  },
+  {
+    "id": "press-1956-1111-switzerland-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-11-11",
+    "effective": "1956-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1111-switzerland-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-11-11: Switzerland 1-1 Italy, 1955-60 Central European International Cup, Wankdorf, Bern, 57,000, 15:00, referee Leo Horn (Netherlands). Scorers: Ballaman 26' (Switzerland); Firmani 35' (Italy). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-1209-italy-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-12-09",
+    "effective": "1956-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1209-italy-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1956-12-09: Italy 2-1 Austria, 1955-60 Central European International Cup, Stadio Luigi Ferraris, Genoa, 55,000, 14:30, referee Emilio Guidi (Switzerland). Scorers: Longoni 37' and 48' (Italy); Körner 55' (Austria). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1956-1213-european-cup-first-round-real-madrid-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-12-13",
+    "effective": "1956-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1213-european-cup-first-round-real-madrid-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: European Cup 1956-57, first round (Real Madrid as holders had no preliminary tie): Real Madrid v Rapid Wien, 5-5 on aggregate, decided in a play-off. First leg 1 November 1956, Santiago Bernabéu: Real Madrid 4-2 Rapid (Di Stéfano 9' and 21', Marsal 60' and 63'; Dienst 58', Giesser 90'), 100,000, referee Gottfried Dienst (Switzerland). Second leg 14 November 1956, Praterstadion, Vienna: Rapid 3-1 Real Madrid (Happel 18', 38' pen. and 40'; Di Stéfano 60'), 60,000, referee Maurice Guigue (France). Play-off 13 December 1956, Santiago Bernabéu: Real Madrid 2-0 Rapid (Joseíto 1', Kopa 23'), 100,000, referee Alfred Bond (England)."
+  },
+  {
+    "id": "press-1957-0130-spain-v-netherlands-106",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-01-30",
+    "effective": "1957-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0130-spain-v-netherlands-106",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1957-01-30: Spain match no. 106: Spain 5-1 Netherlands, friendly, Madrid. Scorers as printed: Garay 10', Di Stéfano 47', 71' and 89', Kubala 57'; Bosselaar pen. 77' (Netherlands). Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1957-0314-european-cup-quarter-final-real-madrid-nice",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-03-14",
+    "effective": "1957-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0314-european-cup-quarter-final-real-madrid-nice",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: European Cup 1956-57, quarter-final: Real Madrid v Nice, 6-2 to Real Madrid on aggregate. First leg 14 February 1957, Santiago Bernabéu: Real Madrid 3-0 Nice (Joseíto 18', Mateos 49' and 72'). Second leg 14 March 1957, Stade du Ray, Nice: Nice 2-3 Real Madrid (scorers, attendances and referees not read). The semi-final against Manchester United (3-1, 2-2) is the staged event press-1957-0425-european-cup-semi-final-real-madrid-manchester-united."
+  },
+  {
+    "id": "press-1957-0331-belgium-v-spain-108",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-03-31",
+    "effective": "1957-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0331-belgium-v-spain-108",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1957-03-31: Spain match no. 108: Belgium 0-5 Spain, friendly, Brussels. Scorers: Di Stéfano 25' and 71', Luis Suárez 27' and 76', Mateos 29'. Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1957-la-liga-champions-1956-57",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-04-30",
+    "effective": "1957-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-la-liga-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_La_Liga"
+    ],
+    "notes": "R-165: 1956-57 Primera División: champions Real Madrid. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 777, wins = losses): 1 Real Madrid 30-20-4-6 74-35 44; 2 Sevilla 30-17-5-8 64-49 39; 3 Barcelona 30-16-7-7 70-37 39; 4 Atlético Bilbao 30-16-5-9 59-45 37; 5 Atlético Madrid 30-15-4-11 65-45 34; 6 Osasuna 30-12-7-11 40-38 31; 7 Español 30-11-8-11 39-48 30; 8 Valladolid 30-11-6-13 52-58 28; 9 Zaragoza 30-11-6-13 37-51 28; 10 Las Palmas 30-9-9-12 41-58 27; 11 Valencia 30-10-7-13 43-46 27; 12 Real Sociedad 30-9-8-13 39-47 26; 13 Celta Vigo 30-8-7-15 39-47 23; 14 Jaén 30-9-5-16 37-55 23; 15 Deportivo La Coruña 30-10-2-18 41-61 22; 16 Condal 30-7-8-15 37-57 22. Real Madrid won (Di Stéfano 31 goals, the first season of Kopa), then the European Cup. Sevilla and Barcelona finished level on 39 points behind them. Relegated: Deportivo La Coruña and Condal (the new name of España Industrial after promotion). Top scorers: Alfredo Di Stéfano (Real Madrid) 31, Joaquín Murillo (Valladolid) 18, Manuel Badenes 17 (page prints Valladolid), Mauro Rodríguez (Celta) 16. Ties on points: Sevilla and Barcelona 39; Valladolid and Zaragoza 28; Las Palmas and Valencia 27; Celta and Jaén 23; Deportivo and Condal 22 (order as printed). Condal and Barcelona both used Las Corts. Zamora Trophy not on the page. Season end date not printed: staged 30 April, season certainty."
+  },
+  {
+    "id": "press-1957-0512-yugoslavia-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-05-12",
+    "effective": "1957-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0512-yugoslavia-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1957-05-12: Yugoslavia 6-1 Italy, 1955-60 Central European International Cup, Maksimir, Zagreb, 45,000, 15:30, referee Martin Macko (Czechoslovakia). Scorers: Zebec 10', Milutinović 26' and 47', Lipošinović 40', Rajkov 49', Vukas 80' (Yugoslavia); Cervato 58' pen. (Italy). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1957-0530-european-cup-final-real-madrid-fiorentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-05-30",
+    "effective": "1957-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0530-european-cup-final-real-madrid-fiorentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "notes": "R-165: European Cup final, 30 May 1957, 17:30 (moved from 20:00 at Fiorentina's request: they were unused to playing under artificial lights), Santiago Bernabéu (Madrid), 124,000, referee Leo Horn (Netherlands): Real Madrid 2-0 Fiorentina (Di Stéfano 69' pen., Gento 75'). Real Madrid (José Villalonga; Miguel Muñoz captain): Juan Alonso; Manuel Torres; Rafael Lesmes; Miguel Muñoz; Marquitos; José María Zárraga; Raymond Kopa; Enrique Mateos; Alfredo Di Stéfano; Héctor Rial; Paco Gento. Fiorentina (Fulvio Bernardini; Sergio Cervato captain): Giuliano Sarti; Ardico Magnini; Sergio Cervato; Aldo Scaramucci; Alberto Orzan; Armando Segato; Julinho; Guido Gratton; Giuseppe Virgili; Miguel Montuori; Claudio Bizzarri. Route: Real Madrid beat Rapid Wien 5-5 (play-off 2-0), Nice 6-2, Manchester United 5-3; Fiorentina (bye in the preliminary round, the 1955-56 Italian champions) beat IFK Norrköping 2-1, Grasshoppers 5-3, Red Star Belgrade 1-0. No substitutions printed."
+  },
+  {
+    "id": "press-1957-copa-del-generalisimo-final-barcelona-espanyol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-06-16",
+    "effective": "1957-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-copa-del-generalisimo-final-barcelona-espanyol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Copa del Generalísimo final, 16 June 1957, Estadio de Montjuïc (Barcelona), referee Daniel Zariquiegui Izco (attendance not printed): FC Barcelona 1-0 RCD Español (Sampedro 79'). Semi-finals (2 and 9 June): Barcelona v Real Sociedad (ten goals for Barcelona over the two legs as the text says); Español v Valencia (Español went through; per-leg order not reliably read). Barcelona (Domingo Balmanya; Joan Segarra captain): Antoni Ramallets; Fernando Olivella; Joaquim Brugué; Joan Segarra; Martí Vergés; Enrique Gensana; Estanislau Basora; Ramón Alberto Villaverde; Eulogio Martínez; László Kubala; Francisco Sampedro. Español (Ricardo Zamora): José Vicente Train; Antonio Argilés; Vicente Balaguer 'Cata'; Agustín Faura; Emilio Gámiz; David Casamitjana; José María Ruiz; José Sastre; Antonio Cruellas; Oswaldo García; Dagoberto Moll. The text says Villaverde and Sampedro started in place of Suárez and Tejada; it also calls Sampedro a habitual substitute: not fully consistent. Español's captain is not identified."
+  },
+  {
+    "id": "press-1957-serie-a-champions-1956-57",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-06-30",
+    "effective": "1957-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-serie-a-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+    ],
+    "notes": "R-165: 1956-57 Serie A: champions Milan. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 845, wins = losses): 1 Milan 34-21-6-7 65-40 48; 2 Fiorentina 34-16-10-8 55-40 42; 3 Lazio 34-14-13-7 52-40 41; 4 Udinese 34-15-6-13 59-58 36; 5 Internazionale 34-11-13-10 53-45 35; 6 Bologna 34-12-11-11 54-48 35; 7 Torino 34-13-9-12 45-42 35; 8 Sampdoria 34-12-11-11 59-56 35; 9 Juventus 34-11-11-12 54-54 33; 10 SPAL 34-14-5-15 38-47 33; 11 Vicenza 34-11-10-13 49-51 32; 12 Napoli 34-11-10-13 39-41 32; 13 Padova 34-8-16-10 33-39 32; 14 Roma 34-10-11-13 53-49 31; 15 Atalanta 34-9-13-12 36-44 31; 16 Genoa 34-9-12-13 36-46 30; 17 Triestina 34-9-11-14 33-42 29; 18 Palermo 34-7-8-19 32-63 22. Milan won the scudetto again (21 wins) and entered the 1957-58 European Cup; Triestina and Palermo were relegated. Top scorers: Dino da Costa (Roma) 22, Giuseppe Secchi (Udinese) 18, Luis Vinício (Napoli) 17, Gastone Bean (Milan) 16, Bengt Lindskog (Udinese) 15; the page's totals for ranks 6 to 15 are not cleanly aligned (names only: Bassetto, Montuori, Galli, Nordahl, Ocwirk, Firmani, Armano, Cervellati, Bonistalli, Selmosson, Stivanello, Pascutti, Vernazza). Ties on points: Inter, Bologna, Torino and Sampdoria 35; Juventus and SPAL 33; Vicenza, Napoli and Padova 32; Roma and Atalanta 31. Season end date not printed: staged 30 June, season certainty."
+  },
+  {
+    "id": "press-1957-1106-spain-v-turkey-111",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-11-06",
+    "effective": "1957-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1106-spain-v-turkey-111",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1957-11-06: Spain match no. 111: Spain 3-0 Turkey, friendly, Madrid. Scorer: Kubala 18', 38' pen. and 80'. Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1957-1126-inter-cities-fairs-cup-semi-final-play-off-barcelona-birmingham",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-11-26",
+    "effective": "1957-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1126-inter-cities-fairs-cup-semi-final-play-off-barcelona-birmingham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup_1955%E2%80%9358"
+    ],
+    "notes": "R-165: Inter-Cities Fairs Cup semi-finals: Lausanne-Sport 2-1 London XI (23 October 1957, Lausanne) and London XI 2-0 Lausanne (13 November 1957, Stamford Bridge), London 3-2 on aggregate; Birmingham City 4-3 Barcelona XI (23 October 1957, St Andrew's) and Barcelona XI 1-0 Birmingham City (13 November 1957, Camp Nou), 4-4 on aggregate, so a play-off: Barcelona XI 2-1 Birmingham City (26 November 1957, St Jakob Stadium, Basel)."
+  },
+  {
+    "id": "press-1957-1128-european-cup-first-round-real-madrid-royal-antwerp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-11-28",
+    "effective": "1957-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1128-european-cup-first-round-real-madrid-royal-antwerp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1957-58, first round (holders, bye in the preliminary round): Royal Antwerp v Real Madrid, 8-1 to Real Madrid on aggregate. First leg 31 October 1957, Bosuilstadion, Antwerp: Antwerp 1-2 Real Madrid (Di Stéfano 15' and 61'), 45,000, referee Dean Harzic (France). Second leg 28 November 1957, Santiago Bernabéu: Real Madrid 6-0 Antwerp (Rial 2', 4' and 41', Marsal 52', Kopa 79', Gento 89'), 72,245, referee Louis Fauquembergue (France)."
+  },
+  {
+    "id": "press-1958-0223-european-cup-quarter-final-real-madrid-sevilla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-02-23",
+    "effective": "1958-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0223-european-cup-quarter-final-real-madrid-sevilla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1957-58, quarter-final: Real Madrid v Sevilla (the only all-Spanish tie), 10-2 to Real Madrid on aggregate. First leg 23 January 1958, Santiago Bernabéu: Real Madrid 8-0 Sevilla (Di Stéfano 10', 55' pen., 85' and 88'; Kopa 37' and 73'; Marsal 48'; Gento 81'), 76,796, referee Lucien Van Nuffel (Belgium). Second leg 23 February 1958, Nervión, Seville: Sevilla 2-2 Real Madrid (Pereda 48' and 62' for Real Madrid; Sevilla's scorers not read), 25,000, referee Albert Alsteen (Belgium)."
+  },
+  {
+    "id": "press-1958-0313-france-v-spain-113",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-03-13",
+    "effective": "1958-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0313-france-v-spain-113",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1958-03-13: Spain match no. 113: France 2-2 Spain, friendly, Paris. Scorers: Kubala 14', Luis Suárez 57' (Spain); Fontaine 49', Piantoni 64' (France). Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1958-0319-germany-v-spain-114",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-03-19",
+    "effective": "1958-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0319-germany-v-spain-114",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1958-03-19: Spain match no. 114: West Germany 2-0 Spain, friendly, Frankfurt. Scorers: Klodt 44', Cieslarczyk 46' (printed 'Ciesclarzcik'). Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1958-0323-austria-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-03-23",
+    "effective": "1958-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0323-austria-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1958-03-23: Austria 3-2 Italy, 1955-60 Central European International Cup, Vienna (Praterstadion, printed as Ernst-Happel-Stadion), 60,000, 15:00, referee Gérard Versyp (Belgium). Scorers: Kozlicek 41', Körner 79', Buzek 82' (Austria); Petris 47', Firmani 61' (Italy). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1958-0413-spain-v-portugal-115",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-04-13",
+    "effective": "1958-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0413-spain-v-portugal-115",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Espa%C3%B1a"
+    ],
+    "notes": "R-165: Spain match, 1958-04-13: Spain match no. 115: Spain 1-0 Portugal, friendly, Madrid. Scorer: Di Stéfano 85'. Scores kept where the printed scorer list agrees; attendances, referees and line-ups are not on the page (no XI staged). Skipped: the matches v England, Ireland, Scotland and Northern Ireland and the 1958 World Cup qualifiers."
+  },
+  {
+    "id": "press-1958-0416-european-cup-semi-final-real-madrid-vasas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-04-16",
+    "effective": "1958-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0416-european-cup-semi-final-real-madrid-vasas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-165: European Cup 1957-58, semi-final: Real Madrid v Vasas (Hungary), 4-2 to Real Madrid on aggregate. First leg 2 April 1958, Santiago Bernabéu: Real Madrid 4-0 Vasas (Di Stéfano 9', 42' pen. and 50', Marsal 46'), 120,000, referee Maurice Guigue (France). Second leg 16 April 1958, Népstadion, Budapest: Vasas 2-0 Real Madrid (Bundzsák 25', Csordás 53' pen.), 100,000, referee Pierre Schwinte (France)."
+  },
+  {
+    "id": "press-1958-la-liga-champions-1957-58",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-la-liga-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_La_Liga"
+    ],
+    "notes": "R-165: 1957-58 Primera División: champions Real Madrid. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 792, wins = losses): 1 Real Madrid 30-20-5-5 71-26 45; 2 Atlético Madrid 30-16-10-4 78-43 42; 3 Barcelona 30-17-4-9 69-38 38; 4 Valencia 30-13-10-7 56-40 36; 5 Osasuna 30-15-5-10 53-43 35; 6 Atlético Bilbao 30-14-4-12 56-48 32; 7 Celta Vigo 30-13-6-11 50-51 32; 8 Español 30-11-6-13 48-46 28; 9 Real Sociedad 30-10-7-13 38-44 27; 10 Sevilla 30-9-7-14 45-55 25; 11 Las Palmas 30-9-7-14 34-65 25; 12 Real Gijón 30-10-4-16 46-57 24; 13 Granada 30-11-2-17 35-53 24; 14 Zaragoza 30-8-8-14 39-52 24; 15 Valladolid 30-9-5-16 45-73 23; 16 Jaén 30-9-2-19 29-58 20. Real Madrid won again (Luis Carniglia coached them by the 1958 finals); Atlético Madrid second, entered the European Cup preliminary round; Barcelona qualified for the Inter-Cities Fairs Cup with the ground printed as Nou Camp. Relegated: Valladolid and Jaén. Pichichi level on 19: Alfredo Di Stéfano (Real Madrid), Manuel Badenes (page prints Valladolid) and Ricardo Alós (Valencia); Héctor Rial (Real Madrid) and Joaquín Peiró (Atlético Madrid) 17. Ties on points: Athletic and Celta 32; Real Sociedad 27 alone; Sevilla and Las Palmas 25; Real Gijón, Granada and Zaragoza 24 (order as printed). Zamora Trophy not on the page. Season end date not printed: staged 30 April, season certainty."
+  },
+  {
+    "id": "press-1958-0501-inter-cities-fairs-cup-final-barcelona-london",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-01",
+    "effective": "1958-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0501-inter-cities-fairs-cup-final-barcelona-london",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup_1955%E2%80%9358"
+    ],
+    "notes": "R-165: Inter-Cities Fairs Cup final, two legs, Barcelona XI 8-2 London XI on aggregate. First leg 5 March 1958, Stamford Bridge, London: London XI 2-2 Barcelona XI (Greaves 10', Langley 88' pen.; Martínez 7', Tejada 35'), 45,466, referee Albert Dusch (West Germany). Second leg 1 May 1958, Camp Nou, Barcelona: Barcelona XI 6-0 London XI (Suárez 6' and 8', Martínez 42', Evaristo 52' and 75', Vergés 63'), 70,000, referee Albert Dusch. Evaristo and Peter Murphy (Birmingham City) were top scorers with four goals each. Line-ups not read."
+  },
+  {
+    "id": "press-1958-0528-european-cup-final-real-madrid-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-28",
+    "effective": "1958-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0528-european-cup-final-real-madrid-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-165: European Cup final, 28 May 1958, 19:00, Heysel Stadium (Brussels), 67,000, referee Albert Alsteen (Belgium): Real Madrid 3-2 Milan after extra time (Di Stéfano 74', Rial 79', Gento 107'; Schiaffino 59', Grillo 77'). The 1958 page prints a mixed scorer line once and then corrects it as above. Real Madrid (manager Luis Carniglia; Juan Alonso captain): Juan Alonso; Ángel Atienza; Rafael Lesmes; Juan Santisteban; José Santamaría; José María Zárraga; Joseíto; Raymond Kopa; Alfredo Di Stéfano; Héctor Rial; Paco Gento (page order, no shirt numbers). Milan (Giuseppe Viani; Nils Liedholm captain): Narciso Soldan; Alfio Fontana; Eros Beraldo; Mario Bergamaschi; Cesare Maldini; Luigi Radice; Giancarlo Danova; Nils Liedholm; Juan Alberto Schiaffino; Ernesto Grillo; Ernesto Cucchiaroni. Real Madrid's third consecutive European Cup. Route: Real Madrid beat Royal Antwerp 8-1, Sevilla 10-2, Vasas 4-2; Milan beat Rapid Wien 6-6 and 4-2 in a play-off at Zürich (30 October 1957, a.e.t. not stated), Rangers 6-1, Borussia Dortmund 5-2 and Manchester United 5-2 (the staged semi-final press-1958-0514-european-cup-semi-final-manchester-united-milan)."
+  },
+  {
+    "id": "press-1958-copa-del-generalisimo-final-athletic-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-06-29",
+    "effective": "1958-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-copa-del-generalisimo-final-athletic-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1958"
+    ],
+    "notes": "R-165: Copa del Generalísimo final, 29 June 1958, 18:15, Estadio Santiago Bernabéu (Madrid), 100,000, referee José Luis González Echevarría: Athletic Club 2-0 Real Madrid (Arieta 20', Mauri 23'). Semi-finals (15 and 22 June): Athletic 5-4 Barcelona (2-0, 3-4); Real Madrid 5-2 Real Sociedad (4-1, 1-1). Athletic (coach Baltasar Albéniz; Piru Gaínza captain): Carmelo Cedrún; José María Orúe; Jesús Garay; Canito; Mauri Ugartemendia; Manuel Etura; José Luis Artetxe; Koldo Aguirre; Eneko Arieta; Ignacio Uribe; Piru Gaínza. Real Madrid (Luis Carniglia; Juan Alonso captain): Juan Alonso; Ángel Atienza; José Santamaría; Rafael Lesmes; Juan Santisteban; José María Zárraga; Joseíto; Enrique Mateos; Alfredo Di Stéfano; Héctor Rial; Chus Pereda. Athletic's third Copa in four years, beating the European champions a month after their third Cup win. Substitutions and bookings: none printed."
+  },
+  {
+    "id": "press-1958-serie-a-champions-1957-58",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-06-30",
+    "effective": "1958-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-serie-a-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: 1957-58 Serie A: champions Juventus. Table (club, played-won-drawn-lost, goals for-against, points; checked in code: every row balances, 2W+D = points, points are in order, goals for = goals against = 880, wins = losses): 1 Juventus 34-23-5-6 77-44 51; 2 Fiorentina 34-16-11-7 56-36 43; 3 Padova 34-16-10-8 55-42 42; 4 Napoli 34-17-6-11 65-55 40; 5 Roma 34-12-12-10 46-42 36; 6 Bologna 34-12-10-12 47-43 34; 7 Vicenza 34-13-7-14 51-48 33; 8 Torino 34-11-11-12 42-49 33; 9 Milan 34-9-14-11 61-47 32; 10 Udinese 34-10-12-12 51-46 32; 11 Internazionale 34-10-12-12 36-36 32; 12 Genoa 34-9-12-13 53-60 30; 13 Sampdoria 34-9-12-13 54-62 30; 14 Alessandria 34-9-12-13 36-42 30; 15 Lazio 34-10-10-14 45-65 30; 16 SPAL 34-10-10-14 32-52 30; 17 Atalanta 34-6-16-12 29-49 28; 18 Hellas Verona 34-10-6-18 44-62 26. Juventus won their 10th title (23 wins) with John Charles (28 goals) and Omar Sivori (22); Giampiero Boniperti (staged) is not named on the season page. Qualified for the European Cup. Lazio won the 1958 Coppa Italia (so ended 12th level on 30). Atalanta were ranked last by the federation over a match-fixing case (later acquitted) and relegated with Hellas Verona, who lost a play-off to Bari (20 July 1958, Bologna: Verona 0-1 Bari, Erba 66'; 24 July 1958, Rome: Bari 2-0 Verona, Erba 81', 85'). Top scorers: John Charles (Juventus) 28, Eddie Firmani (Sampdoria) 23, Omar Sivori (Juventus) 22, Luis Vinício (Napoli) 21, Kurt Hamrin (Padova) 20, Dino da Costa (Roma) 18, Miguel Montuori (Fiorentina) 18, Antonio Valentin Angelillo (Inter) 16, Bengt Lindskog (Udinese) 14, Emanuele Del Vecchio (Verona) 13, Julio Abbadie (Genoa) 12, Ezio Pascutti (Bologna) 12, Sergio Brighenti (Padova) 11. Ties on points: Torino and Vicenza 33; Milan, Udinese and Inter 32; Genoa, Sampdoria, Alessandria, Lazio and SPAL 30. Season end date not printed: staged 30 June, season certainty."
+  },
+  {
+    "id": "press-1958-puskas-joins-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-07-01",
+    "effective": "1958-07-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-puskas-joins-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s"
+    ],
+    "notes": "R-165: Ferenc Puskás signed for Real Madrid in 1958, aged 31, the exact date not printed (effective 1 July 1958 is a year-level placeholder). He had left Hungary with his Budapest Honvéd team-mates during the 1956 European Cup tie v Athletic Club (2-3 away, then 3-3 at the Heysel Stadium, 5-6 on aggregate) after the Hungarian Revolution began; the players toured Italy, Portugal, Spain and Brazil to raise money against the opposition of FIFA and the Hungarian authorities, and a two-year UEFA ban for refusing to return to Budapest kept him out of European play. He played unofficial games for Espanyol, spent time in Austria and Italy, and Manchester United considered him after the 1958 Munich air disaster but FA rules and language stopped the move. At Real Madrid he scored a hat-trick in his second game (21 September 1958 v Sporting Gijón), 25 goals in 34 games in 1958-59 and four goals in the 1960 European Cup final."
+  },
+  {
+    "id": "press-1958-1109-france-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-11-09",
+    "effective": "1958-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1109-france-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1958-11-09: France 2-2 Italy, friendly, Stade Olympique Yves-du-Manoir, Colombes, 60,000, 14:30, referee Juan Gardeazábal (Spain). Scorers: Vincent 15', Fontaine 84' (France); Nicolè 57' and 65' (Italy). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
+  },
+  {
+    "id": "press-1958-1213-italy-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-12-13",
+    "effective": "1958-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1213-italy-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "R-165: Italy match, 1958-12-13: Italy 1-1 Czechoslovakia, 1955-60 Central European International Cup, Stadio Luigi Ferraris, Genoa, 58,000, 14:30, referee Kurt Tschenscher (West Germany). Scorers: Galli 82' (Italy); Masopust 26' (Czechoslovakia). Line-ups not printed on the results page (no XI staged). Skipped: all 1958 World Cup qualifiers and the matches v Northern Ireland."
   }
 ]

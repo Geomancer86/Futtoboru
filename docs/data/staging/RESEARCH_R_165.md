@@ -35,3 +35,24 @@ en.wikipedia: Serie A and La Liga 1954-55 to 1957-58, European Cup 1955-56, 1956
 1. Spain and Italy XIs 1954-58 from a per-match source (eu-football.info or a federation archive) if one is fetchable.
 2. Serie A coaches and squads 1954-58 (Milan of Gre-No-Li's successors, Fiorentina 1956, Juventus Charles-Sívori), La Liga squads of Real Madrid 1954-58 (Villalonga, Carniglia).
 3. The 1958 World Cup (Sweden) for Italy's absence and Spain's qualifiers, and the 1958-59 season (Puskás's first, Barcelona's league and Fairs Cup).
+
+## Fold (R-165, 2026-12-02)
+- `incoming/R-165/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 53 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 88 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1954-55/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1955-56/squads.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1955/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956-57/squads.json`: 5 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1956/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957-58/squads.json`: 8 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1957/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1958/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `michel-leblond-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernesto-grillo-1929` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernesto-cucchiaroni-1927` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eulogio-martinez-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1955-56/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1956-57/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1957-58/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)

@@ -104,5 +104,41 @@
       "sean-fallon-1922"
     ],
     "notes": "R-163: the XI of the 1955 Scottish Cup final plus Sean Fallon, who came in at centre-forward for the replay (Bobby Collins out); runners-up; manager Jimmy McGrory; Jock Stein captain. A final-only list, not a squad."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-165: Gunnar Nordahl, 27 goals, Serie A top scorer 1954-55. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1954%E2%80%9355_Serie_A"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gino-pivatelli-1933"
+    ],
+    "notes": "R-165: Gino Pivatelli, 16 goals (third in the list as printed). League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1954%E2%80%9355_Serie_A"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928"
+    ],
+    "notes": "R-165: Alfredo Di Stéfano 25 goals and Héctor Rial 18 in the title season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1954%E2%80%9355_La_Liga"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "juan-arza-1923"
+    ],
+    "notes": "R-165: Juan Arza, 29 goals, top scorer 1954-55. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1954%E2%80%9355_La_Liga"
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "manuel-badenes-1928"
+    ],
+    "notes": "R-165: Manuel Badenes, 22 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1954%E2%80%9355_La_Liga"
   }
 ]

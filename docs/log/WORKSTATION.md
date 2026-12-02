@@ -489,3 +489,4 @@
 - 2026-12-02 · MERGE · R-163 @ 0f56c7d5, folded · Scotland/Wales/Ireland 1954-58; validate 0 errors. CLAIM R-165 Italy and Spain 1954-58.
 - 2026-12-02 · MERGE · R-161 @ 06562255, folded (17 corrections) · 1954 World Cup; Andrade slip noted; validate 0 errors. CLAIM R-166 continental Europe 1954-58.
 - 2026-12-02 · MERGE · R-164 @ 64dd0a43, folded · South America 1955-58; validate 0 errors. CLAIM R-167 1958 World Cup.
+- 2026-12-02 · MERGE · R-165 @ c5ebc146, folded · Italy and Spain 1954-58; validate 0 errors. CLAIM R-168 rest of the world 1950-58.
