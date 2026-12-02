@@ -138,6 +138,17 @@ public final class BodyParams {
     public double knockDownTicksPerDeltaV = 15;
     /** Speed kept per second while on the ground (sliding to a stop) (D). */
     public double groundFrictionPerS = 6.0;
+    /**
+     * E-21-PUSH (placeholder, D30): seconds a man injured off lies where he fell before he is helped off beyond the
+     * nearest touchline; until then he is an obstacle nobody pushes.
+     */
+    public double carryOffSeconds = 20;
+    /** E-21-PUSH (placeholder, D30): how far past the touchline a man helped off is laid down, m. */
+    public double carryOffBeyondTouchlineM = 2.5;
+    /** E-21-PUSH (placeholder, D30): a runner steers round a man lying within this distance ahead, m. */
+    public double avoidLyingLookaheadM = 2.5;
+    /** E-21-PUSH (placeholder, D30): extra clearance a runner keeps from a man lying on the ground, m. */
+    public double avoidLyingMarginM = 0.25;
     /** A charge is "from behind" when the contact comes within this angle of the victim's back, rad (D, 1869 law). */
     public double fromBehindHalfAngle = StrictMath.toRadians(60);
 
@@ -184,6 +195,8 @@ public final class BodyParams {
         }
         req(bootReferenceKg > 0, "boot reference");
         req(aerobicPowerShare > 0 && aerobicPowerShare < 1 && sprintDrainPerS >= 0 && recoverPerS >= 0, "stamina");
+        req(carryOffSeconds >= 0 && carryOffBeyondTouchlineM >= 0 && avoidLyingLookaheadM >= 0
+                && avoidLyingMarginM >= 0, "lying men");
         req(bodyRestitution >= 0 && bodyRestitution <= 1, "restitution");
         req(knockDownDeltaV > stumbleDeltaV && stumbleDeltaV > 0 && balanceSpread >= 0 && balanceSpread < 2, "falls");
         req(injuryThresholdNs > 0 && injuryRiskAtDouble >= 0 && injuryRiskMax <= 1, "injury risk");

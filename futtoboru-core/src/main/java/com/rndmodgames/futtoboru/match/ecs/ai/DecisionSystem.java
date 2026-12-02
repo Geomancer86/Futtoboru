@@ -131,6 +131,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     /** A forward's run beyond the line lasts until this tick. */
     private long[] runUntil = new long[0];
     private int[] index = new int[0];
+    /** E-21-PUSH: the men on the ground this tick ({@link #gatherLying}). */
+    private int[] lying = new int[0];
+    private int lyingCount;
     private int[] side = new int[0];
     /** [team][original slot] -> AI player order, -1 none. */
     private final int[][] member = new int[2][11];
@@ -222,6 +225,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             cancelNonTakers();
         }
         keeperHolding(tick);
+        gatherLying();
         // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
         int phase = (int) (tick % think);
         int stagger = 0;
@@ -1476,7 +1480,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         return rootOrInf(best);
     }
 
-    /** Move toward (x, y) at up to {@code speed}, slowing on arrival. */
+    /** Move toward (x, y) at up to {@code speed}, slowing on arrival; round a man lying in the way (E-21-PUSH). */
     private void go(int i, double x, double y, double speed) {
         BodyComponent b = body[i];
         double d = dist(b.x, b.y, x, y);
@@ -1484,7 +1488,65 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             move[i].set(0, 0);
             return;
         }
-        move[i].toward(b.x, b.y, x, y, Math.min(speed, 0.4 + 1.5 * d));
+        double s = Math.min(speed, 0.4 + 1.5 * d);
+        if (lyingCount > 0 && steerRound(i, x, y, d, s)) {
+            return;
+        }
+        move[i].toward(b.x, b.y, x, y, s);
+    }
+
+    /** The men on the ground this tick (knocked down, or injured off and not yet helped off). */
+    private void gatherLying() {
+        lyingCount = 0;
+        for (int j = 0; j < cached; j++) {
+            if (body[j].isDown() || injury[j] != null && injury[j].liesOnField()) {
+                lying[lyingCount++] = j;
+            }
+        }
+    }
+
+    /**
+     * E-21-PUSH: if a man lies on the ground on i's straight line to (x, y), within the look-ahead and closer than the
+     * target, i runs for a point beside him instead (the side he is already on; right when dead ahead). True if steered.
+     */
+    private boolean steerRound(int i, double x, double y, double d, double speed) {
+        BodyComponent b = body[i];
+        double ux = (x - b.x) / d;
+        double uy = (y - b.y) / d;
+        double reach = Math.min(d, bp.avoidLyingLookaheadM);
+        int best = -1;
+        double bestT = INF;
+        double bestCross = 0;
+        double bestClear = 0;
+        for (int k = 0; k < lyingCount; k++) {
+            int j = lying[k];
+            if (j == i) {
+                continue;
+            }
+            BodyComponent o = body[j];
+            double rx = o.x - b.x;
+            double ry = o.y - b.y;
+            double t = rx * ux + ry * uy;
+            if (t <= 0 || t > reach || t >= bestT) {
+                continue;
+            }
+            double cross = ux * ry - uy * rx; // > 0: he lies to the left of the line
+            double clear = b.radius + o.radius + bp.avoidLyingMarginM;
+            if (cross >= clear || cross <= -clear) {
+                continue;
+            }
+            best = j;
+            bestT = t;
+            bestCross = cross;
+            bestClear = clear;
+        }
+        if (best < 0) {
+            return false;
+        }
+        double side = bestCross > 0 ? -1 : 1; // pass on the side away from him: left normal is (-uy, ux)
+        BodyComponent o = body[best];
+        move[i].toward(b.x, b.y, o.x - side * uy * bestClear, o.y + side * ux * bestClear, speed);
+        return true;
     }
 
     private double sprint(int i) {
@@ -1547,6 +1609,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         believesOffside = new boolean[n];
         runUntil = new long[n];
         index = new int[n];
+        lying = new int[n];
+        lyingCount = 0;
         side = new int[n];
         for (int t = 0; t < 2; t++) {
             java.util.Arrays.fill(member[t], -1);

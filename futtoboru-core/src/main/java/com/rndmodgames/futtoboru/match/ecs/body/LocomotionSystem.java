@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 
 /**
  * Locomotion (E-13, §3.3): steers every body toward its {@link MoveCommand} velocity within its limits, once per
@@ -27,7 +28,8 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  * <li><b>Stamina:</b> above the aerobic level (v/top)^2 drains short-term stamina, below it refills; every step
  * drains the match reserve; drain x surface fatigue x boots.</li>
  * <li>A body on the ground slides to a stop; a stumbling one has half its limits; an injured one has reduced limits;
- * one that is off stands still.</li>
+ * one that is off lies still where he fell and, once the pitch is set, is helped off beyond the nearest touchline after
+ * {@link BodyParams#carryOffSeconds} (E-21-PUSH).</li>
  * </ul>
  * No allocation per tick: heading is a unit vector, turned with a short series ({@link #sinSmall}); StrictMath.atan2
  * only (on JDK 17 StrictMath.sin/cos allocate during argument reduction).
@@ -46,6 +48,8 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
     private final BodyParams p;
     private final double g;
     private final double dt;
+    private final int carryOffTicks;
+    private PitchGeometry pitch;
     private ImmutableArray<Entity> entities;
 
     public LocomotionSystem(MatchWorld world) {
@@ -54,6 +58,15 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         this.p = world.params().body;
         this.g = world.params().gravity;
         this.dt = world.tickSeconds();
+        this.carryOffTicks = (int) Math.ceil(p.carryOffSeconds / dt);
+    }
+
+    /** The pitch, so a man injured off can be helped off beyond the touchline; without it he lies where he fell. */
+    public void setPitch(PitchGeometry pitch) {
+        if (pitch == null) {
+            throw new IllegalArgumentException("pitch");
+        }
+        this.pitch = pitch;
     }
 
     /** The bodies this system moves: body, athlete, kit, injury and command. */
@@ -87,6 +100,9 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         if (inj.isOff()) {
             b.vx = 0;
             b.vy = 0;
+            if (!inj.carriedOff && ++inj.offTicks >= carryOffTicks && pitch != null) {
+                carryOff(b, inj);
+            }
             return;
         }
         BodyParams.SurfaceBody ground = p.surface(pitch.surfaceAt(b.x, b.y));
@@ -172,6 +188,17 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
         b.x += b.vx * dt;
         b.y += b.vy * dt;
         stamina(a, v, ground, excess);
+    }
+
+    /** Helped off: laid down beyond the nearest touchline, level with where he fell (E-21-PUSH). */
+    private void carryOff(BodyComponent b, InjuryComponent inj) {
+        double hl = pitch.halfLength();
+        double hw = pitch.halfWidth();
+        b.x = b.x < -hl ? -hl : (b.x > hl ? hl : b.x);
+        b.y = (b.y >= 0 ? 1 : -1) * (hw + p.carryOffBeyondTouchlineM);
+        b.prevX = b.x;
+        b.prevY = b.y;
+        inj.carriedOff = true;
     }
 
     private void stamina(AthleteComponent a, double v, BodyParams.SurfaceBody ground, double bootExcess) {

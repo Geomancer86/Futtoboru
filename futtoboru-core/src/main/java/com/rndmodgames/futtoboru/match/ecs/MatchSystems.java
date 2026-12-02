@@ -98,7 +98,7 @@ public final class MatchSystems {
         world.addSimulation(new PerceptionSystem(world));
         world.addSimulation(new DecisionSystem(world, pitch));
         world.addSimulation(new OfficialSystem(world));
-        world.addSimulation(new LocomotionSystem(world));
+        world.addSimulation(new LocomotionSystem(world)).setPitch(pitch);
         world.addSimulation(new ActionSystem(world));
         world.addSimulation(new BallSystem(world)).setPitch(pitch);
         world.addSimulation(new ContactSystem(world));
