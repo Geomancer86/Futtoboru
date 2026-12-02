@@ -6,6 +6,7 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.messages.WeeklyPaper;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.main.FindData;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -94,11 +95,16 @@ public final class InboxData {
         return m.getIsRead() == null || !m.getIsRead();
     }
 
-    /** The messages of a tab, in list order. Null and deleted messages are left out. */
+    /** QOL-14: true when the letter is filed away (out of the tray, in the Filed view). */
+    public static boolean isFiled(Message m) {
+        return m != null && Boolean.TRUE.equals(m.getIsFiled());
+    }
+
+    /** The messages of a tab, in list order. Null, deleted and filed (QOL-14) messages are left out. */
     public static List<Message> filter(List<Message> all, Tab tab) {
         List<Message> out = new ArrayList<>();
         for (Message m : live(all)) {
-            if (tab == Tab.ALL || tabOf(m) == tab) {
+            if (!isFiled(m) && (tab == Tab.ALL || tabOf(m) == tab)) {
                 out.add(m);
             }
         }
@@ -106,14 +112,14 @@ public final class InboxData {
         return out;
     }
 
-    /** Unread messages per tab; {@link Tab#ALL} counts them all. */
+    /** Unread messages per tab; {@link Tab#ALL} counts them all. Filed letters are not counted (QOL-14). */
     public static Map<Tab, Integer> unreadCounts(List<Message> all) {
         Map<Tab, Integer> counts = new EnumMap<>(Tab.class);
         for (Tab t : Tab.values()) {
             counts.put(t, 0);
         }
         for (Message m : live(all)) {
-            if (isUnread(m)) {
+            if (isUnread(m) && !isFiled(m)) {
                 counts.merge(Tab.ALL, 1, Integer::sum);
                 counts.merge(tabOf(m), 1, Integer::sum);
             }
@@ -135,7 +141,8 @@ public final class InboxData {
 
     /**
      * DESK-01b: the letters awaiting an answer on {@code today} ({@link ReplyMarks#awaiting}: marked, not lapsed, not
-     * answered), the one due first on top; letters with no date last, then oldest first.
+     * answered), the one due first on top; letters with no date last, then oldest first. Filed letters are left out
+     * (QOL-14).
      */
     public static List<Message> toAnswer(SaveGame game, List<Message> all, LocalDate today) {
         List<Message> out = new ArrayList<>();
@@ -143,12 +150,86 @@ public final class InboxData {
             return out;
         }
         for (Message m : live(all)) {
-            if (ReplyMarks.awaiting(game, m, today)) {
+            if (!isFiled(m) && ReplyMarks.awaiting(game, m, today)) {
                 out.add(m);
             }
         }
         out.sort(DUE_ORDER);
         return out;
+    }
+
+    /** QOL-14: the filed letters, newest first (ties: highest id first). */
+    public static List<Message> filed(List<Message> all) {
+        List<Message> out = new ArrayList<>();
+        for (Message m : live(all)) {
+            if (isFiled(m)) {
+                out.add(m);
+            }
+        }
+        out.sort(Comparator
+                .comparing(Message::getMessageTime, Comparator.nullsLast(Comparator.<LocalDateTime>reverseOrder()))
+                .thenComparing(Message::getId, Comparator.nullsLast(Comparator.<Long>reverseOrder())));
+        return out;
+    }
+
+    /**
+     * QOL-14: true when every typed word is in the letter's sender, subject or body (case and accents ignored, as the
+     * Find box); an empty query matches every letter.
+     */
+    public static boolean matches(Message m, String query) {
+        String q = FindData.fold(query);
+        if (q.isEmpty()) {
+            return true;
+        }
+        if (m == null) {
+            return false;
+        }
+        String text = FindData.fold(MessageView.senderName(m) + " " + (m.getTitle() != null ? m.getTitle() : "") + " "
+                + (m.getPlainTextMessage() != null ? m.getPlainTextMessage() : ""));
+        for (String word : q.split(" ")) {
+            if (!text.contains(word)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /** QOL-14: the letters of {@code shown} that {@link #matches} the query, in the same order. */
+    public static List<Message> search(List<Message> shown, String query) {
+        List<Message> out = new ArrayList<>();
+        for (Message m : shown) {
+            if (matches(m, query)) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * QOL-14: whether the letter may be filed away on {@code today}: not when it is already filed, and not while it
+     * still awaits an answer ({@link ReplyMarks#awaiting}); the answer has to be given first.
+     */
+    public static boolean canFile(SaveGame game, Message m, LocalDate today) {
+        return m != null && !isFiled(m) && (game == null || today == null || !ReplyMarks.awaiting(game, m, today));
+    }
+
+    /** QOL-14: files the letter away (it is marked read); false, and nothing changes, when {@link #canFile} says no. */
+    public static boolean file(SaveGame game, Message m, LocalDate today) {
+        if (!canFile(game, m, today)) {
+            return false;
+        }
+        m.setIsFiled(true);
+        m.setIsRead(true);
+        return true;
+    }
+
+    /** QOL-14: puts a filed letter back in the tray; false when it was not filed. */
+    public static boolean unfile(Message m) {
+        if (!isFiled(m)) {
+            return false;
+        }
+        m.setIsFiled(null);
+        return true;
     }
 
     /** DESK-01b: "Reply by 14 May 1889" for a marked letter with a date, "An answer is wanted" without one. */
