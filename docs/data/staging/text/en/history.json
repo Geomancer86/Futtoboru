@@ -8027,6 +8027,50 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1990",
         "https://en.wikipedia.org/wiki/1990_Campeonato_Brasileiro_S%C3%A9rie_A"
       ]
+    },
+    "puebla-fc": {
+      "hook": "The Mexican club that won its first league title in 1983 by beating Guadalajara on penalties.",
+      "history": [
+        "Puebla Futbol Club was founded on 7 May 1944 and plays at the Estadio Cuauhtemoc, which the club page gives a capacity of 51,726. Its colours are blue and white and its nicknames are Los Camoteros and La Franja.",
+        "In 1982-83 Puebla won its first league championship: after losing the first leg of the final 2-1 at Guadalajara it won the second leg 1-0 at home, and the tie went to a shoot-out that Puebla won 7-6. The club page also lists Copa Mexico wins in 1944-45, 1952-53, 1987-88 and 1989-90 and the Campeon de Campeones of 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Puebla",
+        "https://en.wikipedia.org/wiki/1982%E2%80%9383_Mexican_Primera_Divisi%C3%B3n_season"
+      ]
+    },
+    "tulsa-roughnecks": {
+      "hook": "The NASL side that won Soccer Bowl '83 and was gone by the summer of 1985.",
+      "history": [
+        "The Tulsa Roughnecks were founded on 15 November 1977 and played outdoors at Skelly Stadium, with a capacity of 40,000, and indoors at the Tulsa Assembly Center. Terry Hennessey coached them from 1981 to 1983.",
+        "In 1983 they won the Southern Division, beat Montreal in the semi-final and defeated the Toronto Blizzard 2-0 in Soccer Bowl '83 at BC Place, Vancouver, with Njego Pesa named the final's most valuable player. In 1984 they finished 10-14 under Wim Suurbier and missed the play-offs. After the Major Indoor Soccer League turned them down in August 1984 the owners folded the franchise; it came back as an independent side, played 11 matches and suspended operations on 17 July 1985."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tulsa_Roughnecks_(1978%E2%80%931984)",
+        "https://en.wikipedia.org/wiki/1983_North_American_Soccer_League_season"
+      ]
+    },
+    "al-mokawloon-al-arab-sc": {
+      "hook": "The Cairo club that won the African Cup Winners' Cup in 1982 and 1983.",
+      "history": [
+        "Al Mokawloon Al Arab, known as Al Mokawloon and nicknamed the Mountain Wolves, was founded in 1973 and is based in Nasr City, Cairo; it plays at the Osman Ahmed Osman Stadium, with a capacity of 35,000.",
+        "It won the first two of its African Cup Winners' Cup titles in 1982, beating Power Dynamos of Zambia 4-0 on aggregate, and in 1983, beating OC Agaza of Togo 1-0. The club page lists one Egyptian Premier League title, in 1982-83."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC",
+        "https://en.wikipedia.org/wiki/African_Cup_Winners%27_Cup"
+      ]
+    },
+    "africa-sports-national": {
+      "hook": "The Abidjan club that lost the 1986 African Cup of Champions Clubs final to Zamalek on penalties.",
+      "history": [
+        "Africa Sports d'Abidjan was founded in 1947 and plays at the Stade Robert Champroux, which the club page gives a capacity of 10,000. The page lists 18 Ivorian Premier Division titles and 21 national cups.",
+        "In 1986 the club reached the final of the African Cup of Champions Clubs, getting past Nkana Red Devils of Zambia on away goals (1-1 and 0-0). Zamalek won the first leg 2-0 in Cairo, Africa Sports won the second 2-0 in Abidjan with goals from Guede Gba and a Lue penalty, and Zamalek took the shoot-out."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Africa_Sports_d%27Abidjan",
+        "https://en.wikipedia.org/wiki/1986_African_Cup_of_Champions_Clubs"
+      ]
     }
   },
   "person": {

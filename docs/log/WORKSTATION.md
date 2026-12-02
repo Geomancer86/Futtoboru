@@ -543,3 +543,4 @@
 - 2026-12-02 · MERGE · R-219 @ 69acf1aa (partial), folded · continental Europe 1986-90; Gillhaus country fixed; new scans: 19 same-birthdate groups + 289 placeholder/dated name pairs. CLAIM R-221 duplicate review 2.
 - 2026-12-02 · MERGE · R-218 @ f64be228, folded (4 corrections) · South America 1987-90; validate 0 errors. CLAIM R-222 rest of the world 1982-86.
 - 2026-12-02 · MERGE · R-221 @ 6c3541c2, folded; 50 duplicate merges applied (19,243 people); Mendoza pair rejected; validate 0 errors. CLAIM R-223 rest of the world 1986-90.
+- 2026-12-02 · MERGE · R-222 @ ebe34c5a, folded · rest of the world 1982-86; validate 0 errors. CLAIM R-224 England 1990-94.

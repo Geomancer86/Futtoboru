@@ -40,3 +40,12 @@ en.wikipedia pages only: the 1984 Olympic football page and its squads page, 198
 1. Squads pages: Olympics 1984 (all teams), AFCON 1984/1986, Asian Cup 1984 with Wikidata births; Mexican and NASL title rosters.
 2. Mexican Segunda Division, Campeon de Campeones, Emperor's Cup and JSL Division 2, Turkish/Israeli cups.
 3. Iran, Egypt, Ghana, Nigeria and Algeria leagues 1982-86; CAF Cup (1992-) predecessors; OFC and CONCACAF club events.
+
+## Fold (R-222, 2026-12-02)
+- `incoming/R-222/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 184 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
