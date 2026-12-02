@@ -1,0 +1,986 @@
+[
+  {
+    "id": "jack-fairbrother-1917",
+    "firstName": "Jack",
+    "lastName": "Fairbrother",
+    "born": "1917-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6112408"
+    ],
+    "notes": "R-154: birth 1917-08-16 from Wikidata Q6112408 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final. No birthplace on Wikidata."
+  },
+  {
+    "id": "bobby-cowell-1922",
+    "firstName": "Bobby",
+    "lastName": "Cowell",
+    "born": "1922-12-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934884"
+    ],
+    "notes": "R-154: birth 1922-12-05, birthplace Trimdon from Wikidata Q4934884 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "bobby-corbett-1922",
+    "firstName": "Bobby",
+    "lastName": "Corbett",
+    "born": "1922-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10485867"
+    ],
+    "notes": "R-154: birth 1922-03-16, birthplace Newcastle upon Tyne from Wikidata Q10485867 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "joe-harvey-1918",
+    "firstName": "Joe",
+    "lastName": "Harvey",
+    "born": "1918-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210231"
+    ],
+    "notes": "R-154: birth 1918-06-11, birthplace Edlington from Wikidata Q6210231 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "charlie-crowe-1924",
+    "firstName": "Charlie",
+    "lastName": "Crowe",
+    "born": "1924-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5084744"
+    ],
+    "notes": "R-154: birth 1924-10-12, birthplace Newcastle upon Tyne from Wikidata Q5084744 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "tommy-walker-1923",
+    "firstName": "Tommy",
+    "lastName": "Walker",
+    "born": "1923-11-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819972"
+    ],
+    "notes": "R-154: birth 1923-11-14, birthplace Cramlington from Wikidata Q7819972 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "ernie-taylor-1925",
+    "firstName": "Ernie",
+    "lastName": "Taylor",
+    "born": "1925-09-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179019"
+    ],
+    "notes": "R-154: birth 1925-09-02, birthplace Sunderland from Wikidata Q1179019 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "bobby-mitchell-1924",
+    "firstName": "Bobby",
+    "lastName": "Mitchell",
+    "born": "1924-07-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2907983"
+    ],
+    "notes": "R-154: birth 1924-07-19, birthplace Glasgow from Wikidata Q2907983 (exact English label, footballer). Newcastle United XI, 1951 FA Cup final."
+  },
+  {
+    "id": "george-farm-1924",
+    "firstName": "George",
+    "lastName": "Farm",
+    "born": "1924-07-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5539187"
+    ],
+    "notes": "R-154: birth 1924-07-13, birthplace Edinburgh from Wikidata Q5539187 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
+  },
+  {
+    "id": "tommy-garrett-1926",
+    "firstName": "Tommy",
+    "lastName": "Garrett",
+    "born": "1926-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819438"
+    ],
+    "notes": "R-154: birth 1926-02-28, birthplace South Shields from Wikidata Q7819438 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
+  },
+  {
+    "id": "jackie-mudie-1930",
+    "firstName": "Jackie",
+    "lastName": "Mudie",
+    "born": "1930-04-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q466728"
+    ],
+    "notes": "R-154: birth 1930-04-10, birthplace Dundee from Wikidata Q466728 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
+  },
+  {
+    "id": "bill-slater-1927",
+    "firstName": "Bill",
+    "lastName": "Slater",
+    "born": "1927-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q862468"
+    ],
+    "notes": "R-154: birth 1927-04-29, birthplace Clitheroe from Wikidata Q862468 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
+  },
+  {
+    "id": "bill-perry-1930",
+    "firstName": "Bill",
+    "lastName": "Perry",
+    "born": "1930-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179053"
+    ],
+    "notes": "R-154: birth 1930-09-10, birthplace Johannesburg from Wikidata Q1179053 (exact English label, footballer). Blackpool XI, 1951 FA Cup final. Born in Johannesburg; played for England; country england."
+  },
+  {
+    "id": "ted-robledo-1928",
+    "firstName": "Ted",
+    "lastName": "Robledo",
+    "born": "1928-07-26",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7693674"
+    ],
+    "notes": "R-154: birth 1928-07-26, birthplace Iquique from Wikidata Q7693674 (exact English label, footballer). Newcastle United XI, 1952 FA Cup final. Born in Iquique, Chile; country chile."
+  },
+  {
+    "id": "billy-foulkes-1926",
+    "firstName": "Billy",
+    "lastName": "Foulkes",
+    "born": "1926-05-29",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912558"
+    ],
+    "notes": "R-154: birth 1926-05-29, birthplace Merthyr Tydfil from Wikidata Q4912558 (exact English label, footballer). Newcastle United XI, 1952 FA Cup final."
+  },
+  {
+    "id": "lionel-smith-1920",
+    "firstName": "Lionel",
+    "lastName": "Smith",
+    "born": "1920-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2903468"
+    ],
+    "notes": "R-154: birth 1920-08-23, birthplace Mexborough from Wikidata Q2903468 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
+  },
+  {
+    "id": "ray-daniel-1928",
+    "firstName": "Ray",
+    "lastName": "Daniel",
+    "born": "1928-11-02",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2898051"
+    ],
+    "notes": "R-154: birth 1928-11-02, birthplace Swansea from Wikidata Q2898051 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
+  },
+  {
+    "id": "cliff-holton-1929",
+    "firstName": "Cliff",
+    "lastName": "Holton",
+    "born": "1929-04-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q724985"
+    ],
+    "notes": "R-154: birth 1929-04-29, birthplace Oxford from Wikidata Q724985 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
+  },
+  {
+    "id": "doug-lishman-1923",
+    "firstName": "Doug",
+    "lastName": "Lishman",
+    "born": "1923-09-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q351584"
+    ],
+    "notes": "R-154: birth 1923-09-14, birthplace Birmingham from Wikidata Q351584 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
+  },
+  {
+    "id": "don-roper-1922",
+    "firstName": "Don",
+    "lastName": "Roper",
+    "born": "1922-12-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q352330"
+    ],
+    "notes": "R-154: birth 1922-12-14, birthplace Hampshire from Wikidata Q352330 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
+  },
+  {
+    "id": "ewan-fenton-1929",
+    "firstName": "Ewan",
+    "lastName": "Fenton",
+    "born": "1929-11-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5418907"
+    ],
+    "notes": "R-154: birth 1929-11-17, birthplace Dundee from Wikidata Q5418907 (exact English label, footballer). Blackpool XI, 1953 FA Cup final. Dundee-born."
+  },
+  {
+    "id": "cyril-robinson-1929",
+    "firstName": "Cyril",
+    "lastName": "Robinson",
+    "born": "1929-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5200861"
+    ],
+    "notes": "R-154: birth 1929-03-04, birthplace Nottingham from Wikidata Q5200861 (exact English label, footballer). Blackpool XI, 1953 FA Cup final."
+  },
+  {
+    "id": "stan-hanson-1915",
+    "firstName": "Stan",
+    "lastName": "Hanson",
+    "born": "1915-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597675"
+    ],
+    "notes": "R-154: birth 1915-12-27, birthplace Bootle from Wikidata Q7597675 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "john-ball-1925",
+    "firstName": "John",
+    "lastName": "Ball",
+    "born": "1925-03-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6220455"
+    ],
+    "notes": "R-154: birth 1925-03-13, birthplace Ince-in-Makerfield from Wikidata Q6220455 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "ralph-banks-1920",
+    "firstName": "Ralph",
+    "lastName": "Banks",
+    "born": "1920-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7287207"
+    ],
+    "notes": "R-154: birth 1920-06-20, birthplace Farnworth from Wikidata Q7287207 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "johnny-wheeler-1928",
+    "firstName": "Johnny",
+    "lastName": "Wheeler",
+    "born": "1928-07-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3182988"
+    ],
+    "notes": "R-154: birth 1928-07-26, birthplace Crosby from Wikidata Q3182988 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "eric-bell-1929",
+    "firstName": "Eric",
+    "lastName": "Bell",
+    "born": "1929-11-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q672281"
+    ],
+    "notes": "R-154: birth 1929-11-27, birthplace Manchester from Wikidata Q672281 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "doug-holden-1930",
+    "firstName": "Doug",
+    "lastName": "Holden",
+    "born": "1930-09-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4993159"
+    ],
+    "notes": "R-154: birth 1930-09-28, birthplace Manchester from Wikidata Q4993159 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final."
+  },
+  {
+    "id": "harold-hassall-1929",
+    "firstName": "Harold",
+    "lastName": "Hassall",
+    "born": "1929-03-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10397392"
+    ],
+    "notes": "R-154: birth 1929-03-04, birthplace Bolton from Wikidata Q10397392 (exact English label, footballer). Bolton Wanderers XI, 1953 FA Cup final. RSSSF prints Harry Hassall (Huddersfield Town at the time, Bolton Wanderers in 1953); one man, Wikidata label Harold Hassall."
+  },
+  {
+    "id": "jim-sanders-1932",
+    "firstName": "Jim",
+    "lastName": "Sanders",
+    "born": "1932-10-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q125958094"
+    ],
+    "notes": "R-154: birth 1932-10-15 from Wikidata Q125958094 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final. Wikidata Q125958094 lists no clubs and no birthplace: matched by exact name and birth year only (West Bromwich Albion goalkeeper of the 1954 final): review."
+  },
+  {
+    "id": "joe-kennedy-1925",
+    "firstName": "Joe",
+    "lastName": "Kennedy",
+    "born": "1925-11-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210663"
+    ],
+    "notes": "R-154: birth 1925-11-15, birthplace Cleator Moor from Wikidata Q6210663 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "len-millard-1919",
+    "firstName": "Len",
+    "lastName": "Millard",
+    "born": "1919-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521886"
+    ],
+    "notes": "R-154: birth 1919-03-07, birthplace Coseley from Wikidata Q6521886 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "jimmy-dudley-1928",
+    "firstName": "Jimmy",
+    "lastName": "Dudley",
+    "born": "1928-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10497272"
+    ],
+    "notes": "R-154: birth 1928-08-24, birthplace Gartcosh from Wikidata Q10497272 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "jimmy-dugdale-1932",
+    "firstName": "Jimmy",
+    "lastName": "Dugdale",
+    "born": "1932-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3808415"
+    ],
+    "notes": "R-154: birth 1932-01-15, birthplace Liverpool from Wikidata Q3808415 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "ray-barlow-1926",
+    "firstName": "Ray",
+    "lastName": "Barlow",
+    "born": "1926-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2133850"
+    ],
+    "notes": "R-154: birth 1926-08-17, birthplace Swindon from Wikidata Q2133850 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "frank-griffin-1928",
+    "firstName": "Frank",
+    "lastName": "Griffin",
+    "born": "1928-03-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5486960"
+    ],
+    "notes": "R-154: birth 1928-03-28, birthplace Pendlebury from Wikidata Q5486960 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "reg-ryan-1925",
+    "firstName": "Reg",
+    "lastName": "Ryan",
+    "born": "1925-10-30",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7307852"
+    ],
+    "notes": "R-154: birth 1925-10-30, birthplace Dublin from Wikidata Q7307852 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final. Born in Dublin; Republic of Ireland international; country ireland."
+  },
+  {
+    "id": "ronnie-allen-1929",
+    "firstName": "Ronnie",
+    "lastName": "Allen",
+    "born": "1929-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1399322"
+    ],
+    "notes": "R-154: birth 1929-01-15, birthplace Fenton from Wikidata Q1399322 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "johnny-nicholls-1931",
+    "firstName": "Johnny",
+    "lastName": "Nicholls",
+    "born": "1931-04-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6267389"
+    ],
+    "notes": "R-154: birth 1931-04-03, birthplace Wolverhampton from Wikidata Q6267389 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "george-lee-1919",
+    "firstName": "George",
+    "lastName": "Lee",
+    "born": "1919-06-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5541626"
+    ],
+    "notes": "R-154: birth 1919-06-04, birthplace York from Wikidata Q5541626 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
+  },
+  {
+    "id": "george-thompson-1926",
+    "firstName": "George",
+    "lastName": "Thompson",
+    "born": "1926-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5545182"
+    ],
+    "notes": "R-154: birth 1926-09-15, birthplace Maltby from Wikidata Q5545182 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "willie-cunningham-1925",
+    "firstName": "Willie",
+    "lastName": "Cunningham",
+    "born": "1925-02-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2581435"
+    ],
+    "notes": "R-154: birth 1925-02-22, birthplace Cowdenbeath from Wikidata Q2581435 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "tommy-docherty-1928",
+    "firstName": "Tommy",
+    "lastName": "Docherty",
+    "born": "1928-04-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q735009"
+    ],
+    "notes": "R-154: birth 1928-04-24, birthplace Glasgow from Wikidata Q735009 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "joe-marston-1926",
+    "firstName": "Joe",
+    "lastName": "Marston",
+    "born": "1926-01-07",
+    "country": "australia",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4282459"
+    ],
+    "notes": "R-154: birth 1926-01-07, birthplace Leichhardt from Wikidata Q4282459 (exact English label, footballer). Preston North End XI, 1954 FA Cup final. Australian international; country australia."
+  },
+  {
+    "id": "willie-forbes-1922",
+    "firstName": "Willie",
+    "lastName": "Forbes",
+    "born": "1922-05-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021509"
+    ],
+    "notes": "R-154: birth 1922-05-22, birthplace Glasgow from Wikidata Q8021509 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "bobby-foster-1929",
+    "firstName": "Bobby",
+    "lastName": "Foster",
+    "born": "1929-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18358902"
+    ],
+    "notes": "R-154: birth 1929-07-19, birthplace Sheffield from Wikidata Q18358902 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "charlie-wayman-1922",
+    "firstName": "Charlie",
+    "lastName": "Wayman",
+    "born": "1922-05-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q437105"
+    ],
+    "notes": "R-154: birth 1922-05-16, birthplace Bishop Auckland from Wikidata Q437105 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "jimmy-baxter-1925",
+    "firstName": "Jimmy",
+    "lastName": "Baxter",
+    "born": "1925-11-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6199598"
+    ],
+    "notes": "R-154: birth 1925-11-08, birthplace Dunfermline from Wikidata Q6199598 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "angus-morrison-1924",
+    "firstName": "Angus",
+    "lastName": "Morrison",
+    "born": "1924-04-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4764211"
+    ],
+    "notes": "R-154: birth 1924-04-26, birthplace Dingwall from Wikidata Q4764211 (exact English label, footballer). Preston North End XI, 1954 FA Cup final."
+  },
+  {
+    "id": "bill-watson-1865",
+    "firstName": "Bill",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-154: birth not found, placeholder 1865. England international, first staged in the XI v Wales, 1950-11-15. Sunderland left-half/centre-half, England 1950: Wikidata has only a Carlisle-era man (Q4911297, b. 1899) and a no-club man (Q109700183, b. 1916); not matched."
+  },
+  {
+    "id": "les-medley-1920",
+    "firstName": "Les",
+    "lastName": "Medley",
+    "born": "1920-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6529724"
+    ],
+    "notes": "R-154: birth 1920-09-30, birthplace London from Wikidata Q6529724 (exact English label, footballer). England international, first staged in the XI v Wales, 1950-11-15. RSSSF prints the name as Leslie Medley."
+  },
+  {
+    "id": "jimmy-taylor-1865",
+    "firstName": "Jimmy",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-154: birth not found, placeholder 1865. England international, first staged in the XI v Argentina, 1951-05-09. Fulham, England 1951: no Wikidata match under the exact label."
+  },
+  {
+    "id": "vic-metcalfe-1922",
+    "firstName": "Vic",
+    "lastName": "Metcalfe",
+    "born": "1922-02-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6621611"
+    ],
+    "notes": "R-154: birth 1922-02-03, birthplace Barrow-in-Furness from Wikidata Q6621611 (exact English label, footballer). England international, first staged in the XI v Argentina, 1951-05-09. RSSSF prints the name as Victor Metcalf."
+  },
+  {
+    "id": "arthur-willis-1920",
+    "firstName": "Arthur",
+    "lastName": "Willis",
+    "born": "1920-02-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4800705"
+    ],
+    "notes": "R-154: birth 1920-02-02, birthplace Denaby Main from Wikidata Q4800705 (exact English label, footballer). England international, first staged in the XI v France, 1951-10-03."
+  },
+  {
+    "id": "tommy-thompson-1928",
+    "firstName": "Tommy",
+    "lastName": "Thompson",
+    "born": "1928-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7819924"
+    ],
+    "notes": "R-154: birth 1928-11-10, birthplace Fence Houses from Wikidata Q7819924 (exact English label, footballer). England international, first staged in the XI v Wales, 1951-10-20. RSSSF prints the name as Thomas Thompson."
+  },
+  {
+    "id": "gil-merrick-1922",
+    "firstName": "Gil",
+    "lastName": "Merrick",
+    "born": "1922-01-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1523838"
+    ],
+    "notes": "R-154: birth 1922-01-26, birthplace Sparkhill from Wikidata Q1523838 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1951-11-14."
+  },
+  {
+    "id": "jackie-sewell-1927",
+    "firstName": "Jackie",
+    "lastName": "Sewell",
+    "born": "1927-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6116647"
+    ],
+    "notes": "R-154: birth 1927-01-24, birthplace Kells from Wikidata Q6116647 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1951-11-14."
+  },
+  {
+    "id": "len-phillips-1922",
+    "firstName": "Len",
+    "lastName": "Phillips",
+    "born": "1922-09-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521917"
+    ],
+    "notes": "R-154: birth 1922-09-11, birthplace Shoreditch from Wikidata Q6521917 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1951-11-14."
+  },
+  {
+    "id": "arthur-milton-1928",
+    "firstName": "Arthur",
+    "lastName": "Milton",
+    "born": "1928-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3531556"
+    ],
+    "notes": "R-154: birth 1928-03-10, birthplace Bedminster from Wikidata Q3531556 (exact English label, footballer). England international, first staged in the XI v Austria, 1951-11-28."
+  },
+  {
+    "id": "ivor-broadis-1922",
+    "firstName": "Ivor",
+    "lastName": "Broadis",
+    "born": "1922-12-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1775704"
+    ],
+    "notes": "R-154: birth 1922-12-18, birthplace Isle of Dogs from Wikidata Q1775704 (exact English label, footballer). England international, first staged in the XI v Austria, 1951-11-28."
+  },
+  {
+    "id": "billy-elliott-1925",
+    "firstName": "Billy",
+    "lastName": "Elliott",
+    "born": "1925-03-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179458"
+    ],
+    "notes": "R-154: birth 1925-03-20 from Wikidata Q1179458 (exact English label, footballer). England international, first staged in the XI v Italy, 1952-05-18. Printed William Elliott by RSSSF; birthplace not on Wikidata. RSSSF prints the name as William Elliott."
+  },
+  {
+    "id": "redfern-froggatt-1924",
+    "firstName": "Redfern",
+    "lastName": "Froggatt",
+    "born": "1924-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7305832"
+    ],
+    "notes": "R-154: birth 1924-08-23, birthplace Sheffield from Wikidata Q7305832 (exact English label, footballer). England international, first staged in the XI v Wales, 1952-11-12."
+  },
+  {
+    "id": "johnny-berry-1926",
+    "firstName": "Johnny",
+    "lastName": "Berry",
+    "born": "1926-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1702298"
+    ],
+    "notes": "R-154: birth 1926-06-01, birthplace Aldershot from Wikidata Q1702298 (exact English label, footballer). England international, first staged in the XI v Argentina, 1953-05-14."
+  },
+  {
+    "id": "tommy-taylor-1932",
+    "firstName": "Tommy",
+    "lastName": "Taylor",
+    "born": "1932-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q219350"
+    ],
+    "notes": "R-154: birth 1932-01-29, birthplace Barnsley from Wikidata Q219350 (exact English label, footballer). England international, first staged in the XI v Argentina, 1953-05-14."
+  },
+  {
+    "id": "albert-quixall-1933",
+    "firstName": "Albert",
+    "lastName": "Quixall",
+    "born": "1933-08-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2635506"
+    ],
+    "notes": "R-154: birth 1933-08-09, birthplace Sheffield from Wikidata Q2635506 (exact English label, footballer). England international, first staged in the XI v Wales, 1953-10-10."
+  },
+  {
+    "id": "dennis-wilshaw-1926",
+    "firstName": "Dennis",
+    "lastName": "Wilshaw",
+    "born": "1926-03-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1189604"
+    ],
+    "notes": "R-154: birth 1926-03-11, birthplace Stoke-on-Trent from Wikidata Q1189604 (exact English label, footballer). England international, first staged in the XI v Wales, 1953-10-10."
+  },
+  {
+    "id": "derek-ufton-1928",
+    "firstName": "Derek",
+    "lastName": "Ufton",
+    "born": "1928-05-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5262419"
+    ],
+    "notes": "R-154: birth 1928-05-31, birthplace Crayford from Wikidata Q5262419 (exact English label, footballer). England international, first staged in the XI v Rest of Europe, 1953-10-21."
+  },
+  {
+    "id": "stan-rickaby-1924",
+    "firstName": "Stan",
+    "lastName": "Rickaby",
+    "born": "1924-03-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7597849"
+    ],
+    "notes": "R-154: birth 1924-03-12, birthplace Stockton-on-Tees from Wikidata Q7597849 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1953-11-11."
+  },
+  {
+    "id": "george-robb-1926",
+    "firstName": "George",
+    "lastName": "Robb",
+    "born": "1926-06-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5543920"
+    ],
+    "notes": "R-154: birth 1926-06-01, birthplace London from Wikidata Q5543920 (exact English label, footballer). England international, first staged in the XI v Hungary, 1953-11-25."
+  },
+  {
+    "id": "ron-staniforth-1924",
+    "firstName": "Ron",
+    "lastName": "Staniforth",
+    "born": "1924-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2462268"
+    ],
+    "notes": "R-154: birth 1924-04-13, birthplace Newton Heath from Wikidata Q2462268 (exact English label, footballer). England international, first staged in the XI v Scotland, 1954-04-03."
+  },
+  {
+    "id": "roger-byrne-1929",
+    "firstName": "Roger",
+    "lastName": "Byrne",
+    "born": "1929",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q344862"
+    ],
+    "notes": "R-154: birth 1929, birthplace Gorton from Wikidata Q344862 (exact English label, footballer). England international, first staged in the XI v Scotland, 1954-04-03. Wikidata gives two birth values (1929-02-08 and 1929-09-08): staged as the year."
+  },
+  {
+    "id": "harry-clarke-1923",
+    "firstName": "Harry",
+    "lastName": "Clarke",
+    "born": "1923-02-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10446367"
+    ],
+    "notes": "R-154: birth 1923-02-23, birthplace Woodford from Wikidata Q10446367 (exact English label, footballer). England international, first staged in the XI v Scotland, 1954-04-03. RSSSF prints the name as Henry Clarke."
+  },
+  {
+    "id": "syd-owen-1922",
+    "firstName": "Syd",
+    "lastName": "Owen",
+    "born": "1922-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2421256"
+    ],
+    "notes": "R-154: birth 1922-02-28, birthplace Birmingham from Wikidata Q2421256 (exact English label, footballer). England international, first staged in the XI v Yugoslavia, 1954-05-16."
+  },
+  {
+    "id": "bedford-jezzard-1927",
+    "firstName": "Bedford",
+    "lastName": "Jezzard",
+    "born": "1927-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q813878"
+    ],
+    "notes": "R-154: birth 1927-10-19, birthplace London from Wikidata Q813878 (exact English label, footballer). England international, first staged in the XI v Hungary, 1954-05-23."
+  },
+  {
+    "id": "bill-mcgarry-1927",
+    "firstName": "Bill",
+    "lastName": "McGarry",
+    "born": "1927-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2461862"
+    ],
+    "notes": "R-154: birth 1927-06-10, birthplace Stoke-on-Trent from Wikidata Q2461862 (exact English label, footballer). England international, first staged in the XI v Switzerland, 1954-06-20."
+  },
+  {
+    "id": "ray-wood-1931",
+    "firstName": "Ray",
+    "lastName": "Wood",
+    "born": "1931-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1777890"
+    ],
+    "notes": "R-154: birth 1931-06-11, birthplace Hebburn from Wikidata Q1777890 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02."
+  },
+  {
+    "id": "bill-foulkes-1932",
+    "firstName": "Bill",
+    "lastName": "Foulkes",
+    "born": "1932-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q462111"
+    ],
+    "notes": "R-154: birth 1932-01, birthplace St Helens from Wikidata Q462111 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02. Wikidata gives two birth values (1932-01-05 and 1932-01-15): staged as the month."
+  },
+  {
+    "id": "johnny-haynes-1934",
+    "firstName": "Johnny",
+    "lastName": "Haynes",
+    "born": "1934-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q319193"
+    ],
+    "notes": "R-154: birth 1934-10-17, birthplace London from Wikidata Q319193 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02."
+  },
+  {
+    "id": "brian-pilkington-1933",
+    "firstName": "Brian",
+    "lastName": "Pilkington",
+    "born": "1933-02-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1179741"
+    ],
+    "notes": "R-154: birth 1933-02-12, birthplace Leyland from Wikidata Q1179741 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02."
+  },
+  {
+    "id": "don-revie-1927",
+    "firstName": "Don",
+    "lastName": "Revie",
+    "born": "1927-07-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q350795"
+    ],
+    "notes": "R-154: birth 1927-07-10, birthplace Middlesbrough from Wikidata Q350795 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02."
+  },
+  {
+    "id": "frank-blunstone-1934",
+    "firstName": "Frank",
+    "lastName": "Blunstone",
+    "born": "1934-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q350343"
+    ],
+    "notes": "R-154: birth 1934-10-17, birthplace Crewe from Wikidata Q350343 (exact English label, footballer). England international, first staged in the XI v Wales, 1954-11-10."
+  },
+  {
+    "id": "jozsef-toth-1929",
+    "firstName": "József",
+    "lastName": "Tóth",
+    "born": "1929-05-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q944590"
+    ],
+    "notes": "R-154: birth 1929-05-16, birthplace Mersevat from Wikidata Q944590 (exact English label, footballer). Hungary right-winger v England, 23 May 1954 (Budapest). Hungary RW in the 1954 match v England (Wikipedia Hungary v England 1954); Wikidata lists Csepel SC and Hungary."
+  }
+]

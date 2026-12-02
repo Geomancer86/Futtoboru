@@ -1,0 +1,38 @@
+[
+  {
+    "club": "blackpool",
+    "players": [
+      "george-farm-1924",
+      "eddie-shimwell-1920",
+      "tommy-garrett-1926",
+      "ewan-fenton-1929",
+      "harry-johnston-1919",
+      "cyril-robinson-1929",
+      "stanley-matthews-1915",
+      "ernie-taylor-1925",
+      "stan-mortensen-1921",
+      "jackie-mudie-1930",
+      "bill-perry-1930"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-154: the XI of the 1953 FA Cup final only (marked); winners 4-3; manager Joe Smith; Harry Johnston captain. The page's headings are swapped (Blackpool's XI sits under \"Bolton Wanderers\"): assigned by the scorers (Matthews, Mortensen, Perry v Lofthouse, Moir), Farm and the managers."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "stan-hanson-1915",
+      "john-ball-1925",
+      "ralph-banks-1920",
+      "johnny-wheeler-1928",
+      "malcolm-barrass-1924",
+      "eric-bell-1929",
+      "doug-holden-1930",
+      "willie-moir-1922",
+      "nat-lofthouse-1925",
+      "harold-hassall-1929",
+      "bobby-langton-1918"
+    ],
+    "ground": "burnden-park",
+    "notes": "R-154: the XI of the 1953 FA Cup final only (marked); runners-up; manager Bill Ridding."
+  }
+]
