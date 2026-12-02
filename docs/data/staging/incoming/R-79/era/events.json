@@ -1,0 +1,1242 @@
+[
+ {
+  "id": "press-1907-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-02-16",
+  "effective": "1907-02-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=89",
+   "http://nifootball.blogspot.com/2010/11/075-16-february-1907.html"
+  ],
+  "notes": "England 1-0 Ireland (England home), British Home Championship 1906-07, Goodison Park, Liverpool, attendance 22,235, referee Tom Robertson (Scotland). Scorers: England: Harold Hardman 53'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jack Carr (Newcastle United); Ben Warren (Derby County); Billy Wedlock (Bristol City); Bob Hawkes (Luton Town); Jock Rutherford (Newcastle United); Tim Coleman (Woolwich Arsenal); George Hilsdon (Chelsea); Joe Bache (Aston Villa); Harold Hardman (Everton). Ireland: Billy Scott; Billy McCracken; Alec McCartney; Jack Wright; Jimmy Connor; English McConnell; John Blair; Val Harris; Harold Sloan; Charlie O'Hagan; Sam Young. A man listed without a club: the source names none. Ireland XI printed without clubs (captain Harold Sloan)."
+ },
+ {
+  "id": "press-1907-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-02-23",
+  "effective": "1907-02-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=85",
+   "http://nifootball.blogspot.com/2010/11/076-23-february-1907.html"
+  ],
+  "notes": "Ireland 2-3 Wales (Ireland home), British Home Championship 1906-07, Solitude, Belfast, attendance 12,000, referee Fred Kirkham (England). Scorers: Ireland: Charlie O'Hagan 10', Harold Sloan 80'. Wales: Grenville Morris 12', Billy Meredith 78', Lot Jones 83'. Ireland: XI not printed in any reachable source. Wales: Leigh Richmond Roose (Stoke City); James Roberts (Bradford City); Lloyd Davies (Stoke City); George Latham (Liverpool); George O Williams (Wrexham); Llewelyn Davies (Wrexham); Billy Meredith (Manchester United); William Lot Jones (Manchester City); Arthur H Hughes (Chirk); Richard Morris (Grimsby Town); Gordon P Jones (Wrexham). Ireland XI not printed by any reachable source (captain J. Wright per the NI blog)."
+ },
+ {
+  "id": "press-1907-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-03-04",
+  "effective": "1907-03-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19070304.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=86"
+  ],
+  "notes": "Wales 1-0 Scotland (Wales home), British Home Championship 1906-07, Racecourse Ground, Wrexham, attendance 7,715, referee James Mason (England). Scorers: Wales: Grenville Morris 50'. Wales: Leigh Richmond Roose (Stoke City); Horace Elford Blew (Wrexham); Charles Richard Morris (Derby County); George Latham (Liverpool); Lloyd Davies (Stoke City); Ioan Haydn Price (Aston Villa); William Henry Meredith (Manchester United); William Jones (Manchester City); Hugh Morgan-Owen (Welshpool); Arthur Grenville Morris (Nottingham Forest); Gordon Peace Jones (Wrexham). Scotland: Peter McBride (Preston North End); Tom Jackson (St Mirren); James Sharp (Arsenal); Andrew Aitken (Middlesbrough); Charlie Thomson (Heart of Midlothian); Peter McWilliam (Newcastle United); George Stewart (Manchester City); George Livingstone (Rangers); Alex Young (Everton); Thomas Fitchie (Queen's Park); Alec Smith (Rangers)."
+ },
+ {
+  "id": "press-1907-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-03-16",
+  "effective": "1907-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19070316.html"
+  ],
+  "notes": "Scotland 3-0 Ireland (Scotland home), British Home Championship 1906-07, Celtic Park, Glasgow, attendance 26,000, referee John Lewis (England). Scorers: Scotland: Frank O'Rourke 40', Bobby Walker 48', Charlie Thomson 82' (pen). Scotland: Willie Muir (Dundee); Tom Jackson (St Mirren); William Agnew (Kilmarnock); William Key (Queen's Park); Charlie Thomson (Heart of Midlothian); Alec McNair (Celtic); Alexander Bennett (Celtic); Bobby Walker (Heart of Midlothian); Frank O'Rourke (Airdrieonians); Peter Somers (Celtic); John Fraser (Dundee). Ireland: William Scott (Everton); George Willis (Linfield); Alexander McCartney (Ulster); John Wright (Cliftonville); James Connor (Glentoran); George McClure (Cliftonville); John Blair (Cliftonville); James Maxwell (Linfield); Edward Maguire (Lisburn Distillery); Charles O'Hagan (Tottenham Hotspur); Samuel Young (Linfield)."
+ },
+ {
+  "id": "press-1907-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-03-18",
+  "effective": "1907-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=90",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=87"
+  ],
+  "notes": "England 1-1 Wales (England home), British Home Championship 1906-07, Craven Cottage, London, attendance 22,000, referee Robert Murray (Scotland). Scorers: England: Tadger Stewart 62'. Wales: William (Lot) Jones 25'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Derby County); Billy Wedlock (Bristol City); Colin Veitch (Newcastle United); Jock Rutherford (Newcastle United); Steve Bloomer (Middlesbrough); Irvine Thornley (Manchester City); Tadger Stewart (Sheffield Wednesday); George Wall (Manchester United). Wales: Leigh Richmond Roose (Stoke City); Lloyd Davies (Stoke City); Sam Meredith (Leyton); George Latham (Liverpool); Morgan Morgan-Owen (Corinthians); Edwin Hughes (Tottenham Hotspur); Billy Meredith (Manchester City); William Lot Jones (Manchester City); Arthur William Green (Nottingham Forest); Grenville Morris (Nottingham Forest); Robert Ernest Evans (Aston Villa)."
+ },
+ {
+  "id": "press-1907-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-04-06",
+  "effective": "1907-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=91",
+   "https://www.londonhearts.com/scotland/games/19070406.html"
+  ],
+  "notes": "England 1-1 Scotland (England home), British Home Championship 1906-07, St James' Park, Newcastle, attendance 35,829, referee Thomas Robertson (Scotland). Scorers: England: Steve Bloomer 42'. Scotland: Bob Crompton own goal 2'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Derby County); Billy Wedlock (Bristol City); Colin Veitch (Newcastle United); Jock Rutherford (Newcastle United); Steve Bloomer (Middlesbrough); Vivian Woodward (Tottenham Hotspur); Tadger Stewart (Sheffield Wednesday); Harold Hardman (Everton). Scotland: Peter McBride (Preston North End); Charlie Thomson (Heart of Midlothian); James Sharp (Arsenal); Andrew Aitken (Middlesbrough); Alex Raisbeck (Liverpool); Peter McWilliam (Newcastle United); George Stewart (Manchester City); Bobby Walker (Heart of Midlothian); Andrew Wilson (Sheffield Wednesday); Wattie White (Bolton Wanderers); George Wilson (Everton)."
+ },
+ {
+  "id": "press-1908-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-02-15",
+  "effective": "1908-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=92",
+   "http://nifootball.blogspot.com/2010/11/078-15-february-1908.html"
+  ],
+  "notes": "Ireland 1-3 England (Ireland home), British Home Championship 1907-08, Solitude, Belfast, attendance 22,600, referee Tom Robertson (Scotland). Scorers: Ireland: Denis Hannon 13'. England: George Hilsdon 7', 83', Vivian Woodward 80'. Ireland: Billy Scott (Everton); Sandy Craig (Rangers); Alec McCartney (Belfast Celtic); Val Harris (Shelbourne); Jimmy Connor (Belfast Celtic); George McClure (Cliftonville); John Blair (Belfast Celtic); Denis Hannon (Bohemians); Harry Mercer (Linfield); Sam Burnison (Lisburn Distillery); Sam Young (Linfield). England: Harry Maskrey (Derby County); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Derby County); Billy Wedlock (Bristol City); Evelyn Lintott (Queens Park Rangers); Jock Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur); George Hilsdon (Chelsea); Jimmy Windridge (Chelsea); George Wall (Manchester United)."
+ },
+ {
+  "id": "press-1908-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-03-07",
+  "effective": "1908-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19080307.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=88"
+  ],
+  "notes": "Scotland 2-1 Wales (Scotland home), British Home Championship 1907-08, Dens Park, Dundee, attendance 18,000, referee James Mason (England). Scorers: Scotland: Alexander Bennett 60', William Lennie 87'. Wales: Lot Jones 30'. Scotland: Harry Rennie (Hibernian); William Agnew (Kilmarnock); George Chaplin (Dundee); Alec McNair (Celtic); Charlie Thomson (Heart of Midlothian); James Galt (Rangers); Alexander Bennett (Celtic); Bobby Walker (Heart of Midlothian); James Speirs (Rangers); Sandy MacFarlane (Dundee); William Lennie (Aberdeen). Wales: Leigh Richmond Roose (Stoke City); Horace Elford Blew (Wrexham); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Edwin Hughes (Nottingham Forest); Lloyd Davies (Northampton Town); William Charles Davies (Crystal Palace); William Jones (Manchester City); William Davies (Blackburn Rovers); Arthur William Green (Nottingham Forest); Robert Ernest Evans (Aston Villa)."
+ },
+ {
+  "id": "press-1908-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-03-14",
+  "effective": "1908-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19080314.html"
+  ],
+  "notes": "Ireland 0-5 Scotland (Ireland home), British Home Championship 1907-08, Dalymount Park, Dublin, attendance 10,000, referee James T. Ibbotson (England). Scorers: Scotland: Jimmy Quinn 3', 55', 70', 75', James Galt 23'. Ireland: William Scott (Everton); Alexander Craig (Rangers); Alexander McCartney (Ulster); Valentine Harris (Shelbourne); James Connor (Glentoran); English McConnell (Cliftonville); John Blair (Cliftonville); Denis J. Hannon (Bohemians); William Andrews (Oldham Athletic); Charles O'Hagan (Tottenham Hotspur); Samuel Young (Linfield). Scotland: Harry Rennie (Hibernian); James Mitchell (Kilmarnock); William Agnew (Kilmarnock); John May (Rangers); Charlie Thomson (Heart of Midlothian); James Galt (Rangers); Bobby Templeton (Kilmarnock); Bobby Walker (Heart of Midlothian); Jimmy Quinn (Celtic); Bob McColl (Newcastle United); William Lennie (Aberdeen)."
+ },
+ {
+  "id": "press-1908-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-03-16",
+  "effective": "1908-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=93",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=89"
+  ],
+  "notes": "Wales 1-7 England (Wales home), British Home Championship 1907-08, Racecourse Ground, Wrexham, attendance 7,000, referee David Philp (Scotland). Scorers: Wales: William Davies 90'. England: Vivian Woodward 18', 70', 80', George Hilsdon 40', 63', Jimmy Windridge 25', Billy Wedlock 30'. Wales: Leigh Richmond Roose (Stoke City); Horace Blew (Wrexham); Charlie Morris (Derby County); Edwin Hughes (Nottingham Forest); George Latham (Liverpool); Maurice Parry (Liverpool); Billy Meredith (Manchester United); William H Matthews (Chester); Billy Davies (Blackburn Rovers); Grenville Morris (Nottingham Forest); Robert Ernest Evans (Aston Villa). England: Horace Bailey (Leicester Fosse); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Derby County); Billy Wedlock (Bristol City); Evelyn Lintott (Queens Park Rangers); Jock Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur); George Hilsdon (Chelsea); Jimmy Windridge (Chelsea); Harold Hardman (Everton). Sources differ: referee David Philp (Scotland) (wikipedia) against David Phillips (Scotland) (englandstats). Goalkeeper Roose went off at half-time and was replaced by Dai Davies of Bolton Wanderers (Welsh Soccer Archive)."
+ },
+ {
+  "id": "press-1908-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-04-04",
+  "effective": "1908-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=94",
+   "https://www.londonhearts.com/scotland/games/19080404.html"
+  ],
+  "notes": "Scotland 1-1 England (Scotland home), British Home Championship 1907-08, Hampden Park, Glasgow, attendance 121,452, referee James Mason (England). Scorers: Scotland: Andrew Wilson 27'. England: Jimmy Windridge 75'. Scotland: Peter McBride (Preston North End); Alec McNair (Celtic); James Sharp (Arsenal); Andrew Aitken (Middlesbrough); Charlie Thomson (Heart of Midlothian); John May (Rangers); Jimmy Howie (Newcastle United); Bobby Walker (Heart of Midlothian); Andrew Wilson (Sheffield Wednesday); Wattie White (Bolton Wanderers); Jimmy Quinn (Celtic). England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Derby County); Billy Wedlock (Bristol City); Evelyn Lintott (Queens Park Rangers); Jock Rutherford (Newcastle United); Vivian Woodward (Tottenham Hotspur); George Hilsdon (Chelsea); Jimmy Windridge (Chelsea); Arthur Bridgett (Sunderland)."
+ },
+ {
+  "id": "press-1908-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-04-11",
+  "effective": "1908-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=90",
+   "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html"
+  ],
+  "notes": "Wales 0-1 Ireland (Wales home), British Home Championship 1907-08, Athletic Ground, Aberdare, attendance 6,000, referee James Ibbotson (England). Scorers: Ireland: Harold Sloan 28'. Wales: Robert O Evans (Blackburn Rovers); Horace Blew (Wrexham); Jeff Jones (Llandrindod Wells); Ernest Peake (Aberystwyth Town); Maurice Parry (Liverpool); Haydn Price (Burton United); Billy Meredith (Manchester City); Richard Morris (Plymouth Argyle); Walter Martin Watkins (Stoke City); Albert V Hodgkinson (Southampton); Tommy D Jones (Aberdare). Ireland: XI not printed in any reachable source. Ireland XI not printed by any reachable source (captain A. B. Craig per the NI blog)."
+ },
+ {
+  "id": "press-1909-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-02-13",
+  "effective": "1909-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=99",
+   "http://nifootball.blogspot.com/2010/11/081-13-february-1909.html"
+  ],
+  "notes": "England 4-0 Ireland (England home), British Home Championship 1908-09, Park Avenue, Bradford, attendance 28,000, referee James Stark (Scotland). Scorers: England: George Hilsdon 50', 87' (pen), Vivian Woodward 60', 80'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Joe Cottle (Bristol City); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Evelyn Lintott (Bradford City); Arthur Berry (Oxford University); Vivian Woodward (Tottenham Hotspur); George Hilsdon (Chelsea); Jimmy Windridge (Chelsea); Arthur Bridgett (Sunderland). Ireland: Billy Scott; Jimmy Balfe; Alec McCartney; Val Harris; Johnny Darling; George McClure; Andy Hunter; Billy Lacey; Bill Greer; Charlie O'Hagan; Sam Young. A man listed without a club: the source names none. Ireland XI printed without clubs."
+ },
+ {
+  "id": "press-1909-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-03-01",
+  "effective": "1909-03-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19090301.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=91"
+  ],
+  "notes": "Wales 3-2 Scotland (Wales home), British Home Championship 1908-09, Racecourse Ground, Wrexham, attendance 6,000, referee Thomas P. Campbell (England). Scorers: Wales: William Davies 23', 39', Lot Jones 26'. Scotland: Bobby Walker 70', Harold Paul 73'. Wales: Leigh Richmond Roose (Sunderland); Horace Elford Blew (Wrexham); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Ernest Peake (Liverpool); Ioan Haydn Price (Wrexham); William Henry Meredith (Manchester United); George Arthur Wynn (Wrexham); William Davies (Blackburn Rovers); William Jones (Manchester City); Robert Ernest Evans (Sheffield United). Scotland: Peter McBride (Preston North End); Tom Collins (Heart of Midlothian); James Sharp (Fulham); John May (Rangers); Charlie Thomson (Sunderland); Peter McWilliam (Newcastle United); Alexander Bennett (Rangers); John Hunter (Dundee); Bobby Walker (Heart of Midlothian); Peter Somers (Celtic); Harold Paul (Queen's Park). Sources differ: attendance 6,000 (wikipedia) against 23,000 (londonhearts)."
+ },
+ {
+  "id": "press-1909-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-03-15",
+  "effective": "1909-03-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19090315.html"
+  ],
+  "notes": "Scotland 5-0 Ireland (Scotland home), British Home Championship 1908-09, Ibrox Park, Glasgow, attendance 24,000, referee James Mason (England). Scorers: Scotland: Jimmy McMenemy 15', 77', Sandy MacFarlane 20', Alexander Thomson 48', Harold Paul 84'. Scotland: Jimmy Brownlie (Third Lanark); James Main (Hibernian); Jimmy Watson (Middlesbrough); William Walker (Clyde); James Stark (Rangers); James Hay (Celtic); Alexander Bennett (Rangers); Jimmy McMenemy (Celtic); Alexander Thomson (Airdrieonians); Sandy MacFarlane (Dundee); Harold Paul (Queen's Park). Ireland: William Scott (Everton); Alexander Craig (Rangers); Alexander McCartney (Ulster); Valentine Harris (Shelbourne); English McConnell (Cliftonville); Harold Alexander De Barbizon Sloan (Bohemians); Andrew Hunter (Lisburn Distillery); William Lacey (Everton); William Greer (Queens Park Rangers); Charles Graham Webb (Brighton and Hove Albion); John Kirwan (Tottenham Hotspur)."
+ },
+ {
+  "id": "press-1909-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-03-15",
+  "effective": "1909-03-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=100",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=92"
+  ],
+  "notes": "England 2-0 Wales (England home), British Home Championship 1908-09, City Ground, Nottingham, attendance 11,500, referee David Philp (Scotland). Scorers: England: George Holley 15', Bert Freeman 42'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Colin Veitch (Newcastle United); Fred Pentland (Middlesbrough); Vivian Woodward (Tottenham Hotspur); Bert Freeman (Everton); George Holley (Sunderland); Arthur Bridgett (Sunderland). Wales: Leigh Richmond Roose (Sunderland); Horace Blew (Wrexham); Charlie Morris (Derby County); Maurice Parry (Liverpool); Ernest Peake (Liverpool); Haydn Price (Wrexham); Billy Meredith (Manchester United); George A Wynn (Wrexham); Billy Davies (Blackburn Rovers); William Lot Jones (Manchester City); William C Davies (West Bromwich Albion). Sources differ: referee David Philp (Scotland) (wikipedia) against David Phillips (Scotland) (englandstats). englandstats prints the two Davies the other way round on the wing and at centre-forward; the order of the Welsh Soccer Archive is followed."
+ },
+ {
+  "id": "press-1909-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-03-20",
+  "effective": "1909-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=93",
+   "http://nifootball.blogspot.com/2010/11/083-20-march-1909.html"
+  ],
+  "notes": "Ireland 2-3 Wales (Ireland home), British Home Championship 1908-09, Grosvenor Park, Belfast, attendance 8,000, referee James B. Stark (Scotland). Scorers: Ireland: Billy Lacey 30', Andy Hunter 75'. Wales: Lot Jones 42', George Wynn 62', Billy Meredith 67'. Ireland: XI not printed in any reachable source. Wales: Leigh Richmond Roose (Sunderland); Charlie Morris (Derby County); Jeff Jones (Llandrindod Wells); George Latham (Liverpool); Ernest Peake (Liverpool); Lloyd Davies (Northampton Town); Billy Meredith (Manchester United); George A Wynn (Wrexham); Billy Davies (Blackburn Rovers); William Lot Jones (Manchester City); Haydn Price (Wrexham). Sources differ: attendance 8,000 (wikipedia) against 10,000 (welshsoccerarchive). Ireland XI not printed by any reachable source (captain V. Harris per the NI blog)."
+ },
+ {
+  "id": "press-1909-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-04-03",
+  "effective": "1909-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=101",
+   "https://www.londonhearts.com/scotland/games/19090403.html"
+  ],
+  "notes": "England 2-0 Scotland (England home), British Home Championship 1908-09, The Crystal Palace, London, attendance 23,667, referee James B. Stark (Scotland). Scorers: England: George Wall 3', 10'. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Evelyn Lintott (Bradford City); Fred Pentland (Middlesbrough); Harold Fleming (Swindon Town); Bert Freeman (Everton); George Holley (Sunderland); George Wall (Manchester United). Scotland: Jimmy Brownlie (Third Lanark); Jock Cameron (Chelsea); Jimmy Watson (Middlesbrough); Alec McNair (Celtic); James Stark (Rangers); Peter McWilliam (Newcastle United); Alexander Bennett (Rangers); Bobby Walker (Heart of Midlothian); Jimmy Quinn (Celtic); George Wilson (Newcastle United); Harold Paul (Queen's Park). Sources differ: attendance 23,667 (wikipedia) against 35,000 (englandstats), 27,000 (londonhearts)."
+ },
+ {
+  "id": "press-1910-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-02-12",
+  "effective": "1910-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=105",
+   "http://nifootball.blogspot.com/2010/11/084-12-february-1910.html"
+  ],
+  "notes": "Ireland 1-1 England (Ireland home), British Home Championship 1909-10, Solitude, Belfast, attendance 8,000, referee Alex Jackson (Scotland). Scorers: Ireland: Frank Thompson 43'. England: Harold Fleming 51'. Ireland: Billy Scott; Sam Burnison; Pat McCann; Val Harris; English McConnell; Johnny Darling; William Renneville; Billy Lacey; James Murray; John Murphy; Frank Thompson. England: Sam Hardy (Liverpool); Bert Morley (Notts County); Arthur Cowell (Blackburn Rovers); Andy Ducat (Woolwich Arsenal); Billy Wedlock (Bristol City); Billy Bradshaw (Blackburn Rovers); Dicky Bond (Bradford City); Harold Fleming (Swindon Town); Vivian Woodward (Chelsea); Joe Bache (Aston Villa); Bert Hall (Aston Villa). A man listed without a club: the source names none. Sources differ: attendance 8,000 (wikipedia) against 25,000 (englandstats). Ireland XI printed without clubs here (the London Hearts match of 19 Mar 1910 gives clubs for the same side)."
+ },
+ {
+  "id": "press-1910-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-03-05",
+  "effective": "1910-03-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19100305.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=94"
+  ],
+  "notes": "Scotland 1-0 Wales (Scotland home), British Home Championship 1909-10, Rugby Park, Kilmarnock, attendance 22,000, referee Herbert S. Bamlett (England). Scorers: Scotland: Andrew Devine 86'. Scotland: Jimmy Brownlie (Third Lanark); George Law (Rangers); James Mitchell (Kilmarnock); Alec McNair (Celtic); William Loney (Celtic); James Hay (Celtic); Alexander Bennett (Rangers); Jimmy McMenemy (Celtic); Jimmy Quinn (Celtic); Andrew Devine (Falkirk); George Robertson (Motherwell). Wales: Leigh Richmond Roose (Sunderland); Jeffrey Woodward Jones (Llandrindod Wells); Charles Richard Morris (Derby County); Edwin Hughes (Nottingham Forest); Ernest Peake (Liverpool); Llewelyn Davies (Wrexham); William Henry Meredith (Manchester United); William Charles Davies (West Bromwich Albion); Evan Jones (Chelsea); Arthur Grenville Morris (Nottingham Forest); Robert Ernest Evans (Sheffield United). Sources differ: attendance 22,000 (wikipedia) against 18,411 (londonhearts)."
+ },
+ {
+  "id": "press-1910-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-03-14",
+  "effective": "1910-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=106",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=95"
+  ],
+  "notes": "Wales 0-1 England (Wales home), British Home Championship 1909-10, Cardiff Arms Park, Cardiff, attendance 20,000, referee James Stark (Scotland). Scorers: England: Andy Ducat 66'. Wales: Leigh Richmond Roose (Sunderland); Horace Blew (Wrexham); Charlie Morris (Derby County); Edwin Hughes (Nottingham Forest); George Latham (Liverpool); Llewelyn Davies (Wrexham); Billy Meredith (Manchester United); George A Wynn (Manchester City); William Lot Jones (Manchester City); Grenville Morris (Nottingham Forest); Robert Ernest Evans (Sheffield United). England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Andy Ducat (Woolwich Arsenal); Billy Wedlock (Bristol City); Billy Bradshaw (Blackburn Rovers); Dicky Bond (Bradford City); Harold Fleming (Swindon Town); Jack Parkinson (Liverpool); George Holley (Sunderland); George Wall (Manchester United). Sources differ: attendance 20,000 (wikipedia) against 22,000 (welshsoccerarchive)."
+ },
+ {
+  "id": "press-1910-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-03-19",
+  "effective": "1910-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19100319.html"
+  ],
+  "notes": "Ireland 1-0 Scotland (Ireland home), British Home Championship 1909-10, Windsor Park, Belfast, attendance 17,000, referee Jack Howcroft (England). Scorers: Ireland: Frank Thompson 54'. Ireland: William Scott (Everton); Samuel Burnison (Lisburn Distillery); Patrick McCann (Belfast Celtic); Valentine Harris (Shelbourne); English McConnell (Cliftonville); John Darling (Linfield); William Thomas James Renneville (Aston Villa); William Lacey (Everton); James Marshall Murray (Bradford City); John Murphy (Bradford City); Francis William Thompson (Linfield). Scotland: Jimmy Brownlie (Third Lanark); George Law (Rangers); James Mitchell (Kilmarnock); William Walker (Clyde); William Loney (Celtic); James Hay (Celtic); George Sinclair (Heart of Midlothian); John McTavish (Falkirk); Jimmy Quinn (Celtic); Alexander Higgins (Newcastle United); Bobby Templeton (Kilmarnock)."
+ },
+ {
+  "id": "press-1910-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-04-02",
+  "effective": "1910-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=107",
+   "https://www.londonhearts.com/scotland/games/19100402.html"
+  ],
+  "notes": "Scotland 2-0 England (Scotland home), British Home Championship 1909-10, Hampden Park, Glasgow, attendance 106,205, referee James Mason (England). Scorers: Scotland: Jimmy McMenemy 20', Jimmy Quinn 32'. Scotland: Jimmy Brownlie (Third Lanark); George Law (Rangers); James Hay (Celtic); Andrew Aitken (Leicester City); Charlie Thomson (Sunderland); Peter McWilliam (Newcastle United); Alexander Bennett (Rangers); Jimmy McMenemy (Celtic); Jimmy Quinn (Celtic); Alexander Higgins (Newcastle United); Bobby Templeton (Kilmarnock). England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Andy Ducat (Woolwich Arsenal); Billy Wedlock (Bristol City); Harry Makepeace (Everton); Dicky Bond (Bradford City); Billy Hibbert (Bury); Jack Parkinson (Liverpool); Wally Hardinge (Sheffield United); George Wall (Manchester United)."
+ },
+ {
+  "id": "press-1910-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-04-11",
+  "effective": "1910-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=96",
+   "http://nifootball.blogspot.com/2010/11/086-11-april-1910.html"
+  ],
+  "notes": "Wales 4-1 Ireland (Wales home), British Home Championship 1909-10, Racecourse Ground, Wrexham, attendance 8,000, referee James Mason (England). Scorers: Wales: Grenville Morris 45', 72', Bobby Evans 24', 30'. Ireland: Johnny Darling 47' (pen). Wales: Leigh Richmond Roose (Sunderland); Lloyd Davies (Northampton Town); Charlie Morris (Derby County); Edwin Hughes (Nottingham Forest); Ernest Peake (Liverpool); Llewelyn Davies (Wrexham); Billy Meredith (Manchester United); John Love Jones (Middlesbrough); Evan Jones (Chelsea); Grenville Morris (Nottingham Forest); Robert Ernest Evans (Sheffield United). Ireland: XI not printed in any reachable source. Ireland XI not printed by any reachable source (captain E. McConnell per the NI blog)."
+ },
+ {
+  "id": "press-1911-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-01-28",
+  "effective": "1911-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=97",
+   "http://nifootball.blogspot.com/2010/11/087-28-january-1911.html"
+  ],
+  "notes": "Ireland 1-2 Wales (Ireland home), British Home Championship 1910-11, Windsor Park, Belfast, attendance 12,109, referee Thomas Rowbotham (England). Scorers: Ireland: Billy Halligan 61'. Wales: Billy Davies 50', Grenville Morris 84'. Ireland: Billy Scott; Sam Burnison; Paddy Thunder; Val Harris; Jimmy Connor; Harry Hampton; William Renneville; Billy Lacey; Billy Halligan; James Macauley; Frank Thompson. Wales: Robert O. Evans (Coventry City); Thomas J. Hewitt (Wrexham); Charlie Morris (Derby County); Edwin Hughes (Nottingham Forest); Ernest Peake (Liverpool); Llewelyn Davies (Wrexham); Billy Meredith (Manchester United); George A. Wynn (Manchester City); Billy Davies (Blackburn Rovers); Grenville Morris (Nottingham Forest); Ted Vizard (Bolton Wanderers). A man listed without a club: the source names none. Sources differ: attendance 12,109 (wikipedia) against 15,000 (welshsoccerarchive). Ireland XI printed without clubs (NI blog)."
+ },
+ {
+  "id": "press-1911-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-02-11",
+  "effective": "1911-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=108",
+   "http://nifootball.blogspot.com/2010/11/088-11-february-1911.html"
+  ],
+  "notes": "England 2-1 Ireland (England home), British Home Championship 1910-11, Baseball Ground, Derby, attendance 20,000, referee David Philp (Scotland). Scorers: England: Albert Shepherd 18', Bobby Evans 87'. Ireland: Jim McAuley 88'. England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Albert Sturgess (Sheffield United); Jock Simpson (Blackburn Rovers); Harold Fleming (Swindon Town); Albert Shepherd (Newcastle United); Lady Woodger (Oldham Athletic); Bobby Evans (Sheffield United). Ireland: William Scott (Everton); Samuel Burnison (Bradford City); Patrick McCann (Glentoran); Valentine Harris (Everton); James Connor (Belfast Celtic); Harry Hampton (Bradford City); William Lacey (Everton); Denis Hannon (Bohemians); James McAuley (Huddersfield Town); John McDonnell (Bohemians); Frank Thompson (Bradford City). Sources differ: referee David Philp (Scotland) (wikipedia) against David Phillips (Scotland) (englandstats), D. Phillips (SCO) (NI blog). Irish XI and clubs from the NI blog (Burnison and Hampton as \"Bradford\", Thompson as \"Bradford\"); englandstats names the XI without clubs."
+ },
+ {
+  "id": "press-1911-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-03-06",
+  "effective": "1911-03-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19110306.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=98"
+  ],
+  "notes": "Wales 2-2 Scotland (Wales home), British Home Championship 1910-11, Ninian Park, Cardiff, attendance 14,000, referee James Mason (England). Scorers: Wales: Grenville Morris 20', 67'. Scotland: Bobby Hamilton 35', 89'. Wales: Leigh Richmond Roose (Sunderland); Charles Richard Morris (Derby County); Thomas John Hewitt (Wrexham); Edwin Hughes (Nottingham Forest); Lloyd Davies (Northampton Town); Llewelyn Davies (Wrexham); William Henry Meredith (Manchester United); Evan Jones (Chelsea); William Davies (Blackburn Rovers); Arthur Grenville Morris (Nottingham Forest); Edward Thomas Vizard (Bolton Wanderers). Scotland: Jimmy Brownlie (Third Lanark); Donald Colman (Aberdeen); Jock Walker (Swindon Town); Tommy Tait (Sunderland); Wilf Low (Newcastle United); Peter McWilliam (Newcastle United); Alexander Bennett (Rangers); Jimmy McMenemy (Celtic); William Reid (Rangers); Sandy MacFarlane (Dundee); Robert Hamilton (Dundee)."
+ },
+ {
+  "id": "press-1911-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-03-13",
+  "effective": "1911-03-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=109",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=99"
+  ],
+  "notes": "England 3-0 Wales (England home), British Home Championship 1910-11, The Den, London, attendance 22,000, referee James Stark (Scotland). Scorers: England: Vivian Woodward 65', 83', George Webb 67'. England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Kenneth Hunt (Leyton); Jock Simpson (Blackburn Rovers); Harold Fleming (Swindon Town); George Webb (West Ham United); Vivian Woodward (Chelsea); Bobby Evans (Sheffield United). Wales: Robert O Evans (Coventry City); Charlie Morris (Derby County); Thomas J Hewitt (Wrexham); Edwin Hughes (Nottingham Forest); Lloyd Davies (Northampton Town); William Lot Jones (Manchester City); Billy Meredith (Manchester United); Evan Jones (Oldham Athletic); Billy Davies (Blackburn Rovers); Grenville Morris (Nottingham Forest); Ted Vizard (Bolton Wanderers). Welsh clubs from the Welsh Soccer Archive; Evan Jones is Chelsea on its page for 6 Mar 1911 and Oldham Athletic on this one."
+ },
+ {
+  "id": "press-1911-scotland-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-03-18",
+  "effective": "1911-03-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-scotland-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19110318.html"
+  ],
+  "notes": "Scotland 2-0 Ireland (Scotland home), British Home Championship 1910-11, Celtic Park, Glasgow, attendance 32,000, referee Herbert S. Bamlett (England). Scorers: Scotland: Willie Reid 23', Jimmy McMenemy 53'. Scotland: Jimmy Brownlie (Third Lanark); Donald Colman (Aberdeen); Jock Walker (Swindon Town); Andrew Aitken (Leicester City); Charlie Thomson (Sunderland); James Hay (Celtic); Angus Douglas (Chelsea); Jimmy McMenemy (Celtic); William Reid (Rangers); Alexander Higgins (Newcastle United); Alec Smith (Rangers). Ireland: William Scott (Everton); Samuel Burnison (Lisburn Distillery); Patrick McCann (Belfast Celtic); Valentine Harris (Shelbourne); James Connor (Glentoran); Harold Hampton (Bradford City); William Lacey (Everton); Denis J. Hannon (Bohemians); John McDonnell (Bohemians); Charles Graham Webb (Brighton and Hove Albion). London Hearts prints only ten Irish names: the outside left is given as \"Jap (Bury)\" and is not staged."
+ },
+ {
+  "id": "press-1911-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-04-01",
+  "effective": "1911-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=110",
+   "https://www.londonhearts.com/scotland/games/19110401.html"
+  ],
+  "notes": "England 1-1 Scotland (England home), British Home Championship 1910-11, Goodison Park, Liverpool, attendance 38,000, referee William Nunnerley (Wales). Scorers: England: Tadger Stewart 20'. Scotland: Alex Higgins 88'. England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Ben Warren (Chelsea); Billy Wedlock (Bristol City); Kenneth Hunt (Leyton); Jock Simpson (Blackburn Rovers); Tadger Stewart (Newcastle United); George Webb (West Ham United); Joe Bache (Aston Villa); Bobby Evans (Sheffield United). Scotland: Jimmy Lawrence (Newcastle United); Donald Colman (Aberdeen); Jock Walker (Swindon Town); Andrew Aitken (Leicester City); Wilf Low (Newcastle United); James Hay (Celtic); Alexander Bennett (Rangers); Jimmy McMenemy (Celtic); William Reid (Rangers); Alexander Higgins (Newcastle United); Alec Smith (Rangers)."
+ },
+ {
+  "id": "press-1912-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-02-10",
+  "effective": "1912-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=111",
+   "http://nifootball.blogspot.com/2010/11/090-10-february-1912.html"
+  ],
+  "notes": "Ireland 1-6 England (Ireland home), British Home Championship 1911-12, Dalymount Park, Dublin, attendance 15,000, referee Alexander A. Jackson (Scotland). Scorers: Ireland: Mickey Hamill 35'. England: Harold Fleming 12', 40', 64', George Holley 17', Bert Freeman 50', Jock Simpson 85'. Ireland: Billy Scott; Sam Burnison; Pat McCann; Val Harris; Pat O'Connell; Harry Hampton; Billy Lacey; Mickey Hamill (Manchester United); Billy Halligan; Jim McAuley; Frank Thompson. England: Sam Hardy (Liverpool); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Tom Brittleton (Sheffield Wednesday); Billy Wedlock (Bristol City); Billy Bradshaw (Blackburn Rovers); Jock Simpson (Blackburn Rovers); Harold Fleming (Swindon Town); Bert Freeman (Burnley); George Holley (Sunderland); Jackie Mordue (Sunderland). A man listed without a club: the source names none. Ireland XI printed without clubs; the NI blog notes only that Hamill was from Manchester United."
+ },
+ {
+  "id": "press-1912-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-02",
+  "effective": "1912-03-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19120302.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=100"
+  ],
+  "notes": "Scotland 1-0 Wales (Scotland home), British Home Championship 1911-12, Tynecastle Park, Edinburgh, attendance 32,000, referee James Mason (England). Scorers: Scotland: Jimmy Quinn 87'. Scotland: Jimmy Brownlie (Third Lanark); Alec McNair (Celtic); Jock Walker (Swindon Town); Bob Mercer (Heart of Midlothian); Charlie Thomson (Sunderland); James Hay (Celtic); George Sinclair (Heart of Midlothian); Jimmy McMenemy (Celtic); Jimmy Quinn (Celtic); Bobby Walker (Heart of Midlothian); George Robertson (Sheffield Wednesday). Wales: Robert Owen Evans (Coventry City); Llewelyn Davies (Wrexham); Lloyd Davies (Northampton Town); Joseph Thomas Jones (Stoke City); Edwin Hughes (Wrexham); Moses Richard Russell (Merthyr Town); William Henry Meredith (Manchester United); George Arthur Wynn (Manchester City); Evan Jones (Oldham Athletic); John William Williams (Crystal Palace); Edward Thomas Vizard (Bolton Wanderers). Sources differ: attendance 32,000 (wikipedia) against 31,000 (londonhearts), 22,000 (welshsoccerarchive)."
+ },
+ {
+  "id": "press-1912-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-11",
+  "effective": "1912-03-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=112",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=101"
+  ],
+  "notes": "Wales 0-2 England (Wales home), British Home Championship 1911-12, Racecourse Ground, Wrexham, attendance 10,000, referee Tom Dougray (Scotland). Scorers: England: George Holley 2', Bert Freeman 41'. Wales: Robert O Evans (Coventry City); Llewelyn Davies (Wrexham); Lloyd Davies (Northampton Town); Edwin Hughes (Wrexham); Ernest Peake (Liverpool); Joseph T Jones (Stoke City); Billy Meredith (Manchester United); George A Wynn (Manchester City); Evan Jones (Oldham Athletic); Grenville Morris (Nottingham Forest); Ted Vizard (Bolton Wanderers). England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Tom Brittleton (Sheffield Wednesday); Billy Wedlock (Bristol City); Harry Makepeace (Everton); Jock Simpson (Blackburn Rovers); Frank Jefferis (Everton); Bert Freeman (Burnley); George Holley (Sunderland); Bobby Evans (Sheffield United)."
+ },
+ {
+  "id": "press-1912-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-16",
+  "effective": "1912-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19120316.html"
+  ],
+  "notes": "Ireland 1-4 Scotland (Ireland home), British Home Championship 1911-12, Windsor Park, Belfast, attendance 12,000, referee Herbert S. Bamlett (England). Scorers: Ireland: James McKnight 42' (pen). Scotland: Walter Aitkenhead 8', 23', Willie Reid 60', Bobby Walker 70'. Ireland: James Hanna (Nottingham Forest); George Willis (Linfield); Alexander Craig (Rangers); John Darling (Linfield); Patrick O'Connell (Hull City); Joseph Moran (Leeds City); John Houston (Everton); James McKnight (Glentoran); James Lowry McAuley (Brighton and Hove Albion); Joseph Enright (Leeds City); Samuel Young (Linfield). Scotland: Jimmy Brownlie (Third Lanark); Alec McNair (Celtic); Jock Walker (Swindon Town); James Gordon (Rangers); Wilf Low (Newcastle United); Alexander Bell (Manchester United); George Sinclair (Heart of Midlothian); Bobby Walker (Heart of Midlothian); William Reid (Rangers); Walter Aitkenhead (Blackburn Rovers); Bobby Templeton (Kilmarnock)."
+ },
+ {
+  "id": "press-1912-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-23",
+  "effective": "1912-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=113",
+   "https://www.londonhearts.com/scotland/games/19120323.html"
+  ],
+  "notes": "Scotland 1-1 England (Scotland home), British Home Championship 1911-12, Hampden Park, Glasgow, attendance 127,307, referee James Mason (England). Scorers: Scotland: Andrew Wilson 7'. England: George Holley 13'. Scotland: Jimmy Brownlie (Third Lanark); Alec McNair (Celtic); Jock Walker (Swindon Town); James Gordon (Rangers); Charlie Thomson (Sunderland); James Hay (Newcastle United); Bobby Templeton (Kilmarnock); Bobby Walker (Heart of Midlothian); David McLean (Sheffield Wednesday); Andrew Wilson (Sheffield Wednesday); Jimmy Quinn (Celtic). England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Tom Brittleton (Sheffield Wednesday); Billy Wedlock (Bristol City); Harry Makepeace (Everton); Jock Simpson (Blackburn Rovers); Frank Jefferis (Everton); Bert Freeman (Burnley); George Holley (Sunderland); George Wall (Manchester United)."
+ },
+ {
+  "id": "press-1912-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-04-13",
+  "effective": "1912-04-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=102",
+   "http://nifootball.blogspot.com/2010/11/092-13-april-1912.html"
+  ],
+  "notes": "Wales 2-3 Ireland (Wales home), British Home Championship 1911-12, Ninian Park, Cardiff, attendance 10,000, referee Herbert Bamlett (England). Scorers: Wales: Billy Davies 30', Dai Davies 53'. Ireland: Billy McCandless 61', Brennan 65', Frank Thompson 85'. Wales: Robert O Evans (Coventry City); Llewelyn Davies (Wrexham); Moses Russell (Merthyr Town); Edwin Hughes (Wrexham); Leo F Newton (Cardiff Corinthians); Joseph T Jones (Stoke City); Billy Meredith (Manchester United); James W Williams (Crystal Palace); Billy Davies (Blackburn Rovers); David Walter Davies (Treharris); Jack H Evans (Cardiff City). Ireland: XI not printed in any reachable source. Ireland XI not printed by any reachable source."
+ },
+ {
+  "id": "press-1913-ireland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-01-18",
+  "effective": "1913-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-ireland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
+   "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html"
+  ],
+  "notes": "Ireland 0-1 Wales (Ireland home), British Home Championship 1912-13, Grosvenor Park, Belfast, attendance 12,000, referee Arthur Adams (England). Scorers: Wales: James Roberts 15'. Ireland: Billy Scott (Leeds City); Sam Burnison (Lisburn Distillery); Pat McCann (Glentoran); Dave Rollo (Linfield); Larry Donnelly (Lisburn Distillery); Harry Hampton (Bradford City); John Houston (Linfield); Billy Lacey (Liverpool); John McDonnell (Bohemians); Jack McCandless (Bradford Park Avenue); Frank Thompson (Bradford City). Wales: William E Bailiff (Llanelly); Thomas J Hewitt (Chelsea); Llewelyn Davies (Wrexham); George Latham (Liverpool); Ernest Peake (Liverpool); Joseph T Jones (Stoke City); Billy Meredith (Manchester United); David Walter Davies (Oldham Athletic); Walter O Davis (Millwall Athletic); James Roberts (Wrexham); Jack H Evans (Cardiff City). Sources differ: attendance 12,000 (wikipedia) against 8,000 (welshsoccerarchive); referee Arthur Adams (England) (wikipedia) against J H Pearson (England) (welshsoccerarchive), John Hargreaves Pearson (ENG) (NI blog). Ireland XI and clubs from the NI blog."
+ },
+ {
+  "id": "press-1913-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-02-15",
+  "effective": "1913-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=114",
+   "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html"
+  ],
+  "notes": "Ireland 2-1 England (Ireland home), British Home Championship 1912-13, Windsor Park, Belfast, attendance 20,000, referee Alex Pearson (Scotland). Scorers: Ireland: Billy Gillespie 43', 75'. England: Charlie Buchan 10'. Ireland: Billy Scott (Leeds City); Billy McConnell (Bohemians); Peter Warren (Shelbourne); Harry Hampton (Bradford City); Val Harris (Everton); Billy Andrews (Grimsby Town); Johnny Houston (Everton); Denis Hannon (Bohemians); Billy Gillespie (Sheffield United); Jim McAuley (Huddersfield Town); Frank Thompson (Bradford City). England: Tim Williamson (Middlesbrough); Bob Crompton (Blackburn Rovers); Bob Benson (Sheffield United); Francis Cuggy (Sunderland); Tommy Boyle (Burnley); George Utley (Barnsley); Jackie Mordue (Sunderland); Charlie Buchan (Sunderland); George Elliott (Middlesbrough); Joe Smith (Bolton Wanderers); George Wall (Manchester United). Sources differ: referee Alex Pearson (Scotland) (wikipedia) against Alexander A. Jackson (Scotland) (englandstats), Alexander A. Jackson (SCO) (NI blog). Irish clubs from the NI blog (the London Hearts page of 15 Mar 1913 prints Warren as Millwall and Andrews as Oldham Athletic)."
+ },
+ {
+  "id": "press-1913-wales-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-03-03",
+  "effective": "1913-03-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-wales-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19130303.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=104"
+  ],
+  "notes": "Wales 0-0 Scotland (Wales home), British Home Championship 1912-13, Racecourse Ground, Wrexham, attendance 8,000, referee Isaac Baker (England). Scorers: No goals. Wales: William Ellis Bailiff (Llanelly); Thomas John Hewitt (Chelsea); Llewelyn Davies (Wrexham); Edwin Hughes (Manchester City); Lloyd Davies (Northampton Town); William Jones (Manchester City); William Henry Meredith (Manchester United); George Arthur Wynn (Manchester City); Walter Otto Davis (Millwall Athletic); James Roberts (Wrexham); Edward Thomas Vizard (Bolton Wanderers). Scotland: Jimmy Brownlie (Third Lanark); Bobby Orrock (Falkirk); Jock Walker (Swindon Town); James Gordon (Rangers); Charlie Thomson (Sunderland); Jimmy Campbell (Sheffield Wednesday); Andrew McAtee (Celtic); Bobby Walker (Heart of Midlothian); William Reid (Rangers); Andrew Wilson (Sheffield Wednesday); Bobby Templeton (Kilmarnock). Sources differ: attendance 8,000 (wikipedia) against 4,500 (londonhearts)."
+ },
+ {
+  "id": "press-1913-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-03-15",
+  "effective": "1913-03-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19130315.html"
+  ],
+  "notes": "Ireland 1-2 Scotland (Ireland home), British Home Championship 1912-13, Dalymount Park, Dublin, attendance 12,000, referee Arthur Adams (England). Scorers: Ireland: James McKnight 42'. Scotland: Willie Reid 16', Alexander Bennett 32'. Ireland: William Scott (Leeds City); William George McConnell (Bohemians); Peter Warren (Millwall); William Andrews (Oldham Athletic); Valentine Harris (Shelbourne); Harold Hampton (Bradford City); John Houston (Everton); James McKnight (Glentoran); William Gillespie (Sheffield United); James Lowry McAuley (Brighton and Hove Albion); Francis William Thompson (Linfield). Scotland: Jimmy Brownlie (Third Lanark); Donald Colman (Aberdeen); Jock Walker (Swindon Town); Bob Mercer (Heart of Midlothian); Tommy Logan (Falkirk); Peter Nellies (Heart of Midlothian); Alexander Bennett (Rangers); James Gordon (Rangers); William Reid (Rangers); James Croal (Falkirk); George Robertson (Sheffield Wednesday)."
+ },
+ {
+  "id": "press-1913-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-03-17",
+  "effective": "1913-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=115",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=105"
+  ],
+  "notes": "England 4-3 Wales (England home), British Home Championship 1912-13, Ashton Gate, Bristol, attendance 8,000, referee Alex Jackson (Scotland). Scorers: England: Harold Fleming 27', Eddie Latheron 30', Joe McCall 35', Harry Hampton 55'. Wales: Walter Davis 10', Billy Meredith 52', Ernest Peake 70'. England: Ernie Scattergood (Derby County); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Hugh Moffat (Oldham Athletic); Joe McCall (Preston North End); Billy Bradshaw (Blackburn Rovers); Charles Wallace (Aston Villa); Harold Fleming (Swindon Town); Harry Hampton (Aston Villa); Eddie Latheron (Blackburn Rovers); Joe Hodkinson (Blackburn Rovers). Wales: William E Bailiff (Llanelly); Thomas J Hewitt (Chelsea); Lloyd Davies (Northampton Town); Edwin Hughes (Manchester City); Ernest Peake (Liverpool); Joseph T Jones (Stoke City); Billy Meredith (Manchester United); George A Wynn (Manchester City); Walter O Davis (Millwall Athletic); William Lot Jones (Manchester City); Llewelyn Davies (Wrexham). englandstats gives the England goals at 15, 25, 35 and 55 minutes and half-time 3-3; the Welsh Soccer Archive half-time 3-1."
+ },
+ {
+  "id": "press-1913-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-04-05",
+  "effective": "1913-04-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=116",
+   "https://www.londonhearts.com/scotland/games/19130405.html"
+  ],
+  "notes": "England 1-0 Scotland (England home), British Home Championship 1912-13, Stamford Bridge, London, attendance 52,500, referee Alexander A. Jackson (Scotland). Scorers: England: Harry Hampton 37'. England: Sam Hardy (Aston Villa); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Tom Brittleton (Sheffield Wednesday); Joe McCall (Preston North End); Billy Watson (Burnley); Jock Simpson (Blackburn Rovers); Harold Fleming (Swindon Town); Harry Hampton (Aston Villa); George Holley (Sunderland); Joe Hodkinson (Blackburn Rovers). Scotland: Jimmy Brownlie (Third Lanark); Alec McNair (Celtic); Jock Walker (Swindon Town); James Gordon (Rangers); Charlie Thomson (Sunderland); Dave Wilson (Oldham Athletic); Joe Donnachie (Oldham Athletic); Bobby Walker (Heart of Midlothian); William Reid (Rangers); Andrew Wilson (Sheffield Wednesday); George Robertson (Sheffield Wednesday)."
+ },
+ {
+  "id": "press-1914-wales-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-01-19",
+  "effective": "1914-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-wales-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=106",
+   "http://nifootball.blogspot.com/2010/11/096-19-january-1914.html"
+  ],
+  "notes": "Wales 1-2 Ireland (Wales home), British Home Championship 1913-14, Racecourse Ground, Wrexham, attendance 5,000, referee Isaac Baker (England). Scorers: Wales: Lot Jones 80' (pen). Ireland: Billy Gillespie 11', 70'. Wales: Ted Peers (Wolverhampton Wanderers); Llewelyn Davies (Wrexham); Lloyd Davies (Northampton Town); Edwin Hughes (Manchester City); Ernest Peake (Liverpool); Joseph T Jones (Stoke City); Billy Meredith (Manchester United); Evan Jones (Bolton Wanderers); Walter O Davis (Millwall Athletic); William Lot Jones (Manchester City); Ted Vizard (Bolton Wanderers). Ireland: Fred McKee (Belfast Celtic); Billy McConnell (Bohemians); Sandy Craig (Morton); Val Harris (Everton); Pat O'Connell (Hull City); Dave Rollo (Linfield); Harry Seymour (Bohemians); Sam Young (Linfield); Billy Gillespie (Sheffield United); Billy Lacey (Liverpool); Louis Bookman (Bradford City). Irish XI and clubs from the NI blog, which credits Gillespie with goals at 25 and 65 minutes."
+ },
+ {
+  "id": "press-1914-england-v-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-02-14",
+  "effective": "1914-02-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-england-v-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=117",
+   "http://nifootball.blogspot.com/2010/11/097-14-february-1914.html"
+  ],
+  "notes": "England 0-3 Ireland (England home), British Home Championship 1913-14, Ayresome Park, Middlesbrough, attendance 25,000, referee Alex Jackson (Scotland). Scorers: Ireland: Billy Lacey 5', 80', Billy Gillespie 36'. England: Sam Hardy (Aston Villa); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Francis Cuggy (Sunderland); Frank Buckley (Derby County); Billy Watson (Burnley); Charles Wallace (Aston Villa); Danny Shea (Blackburn Rovers); George Elliott (Middlesbrough); Eddie Latheron (Blackburn Rovers); Henry Martin (Sunderland). Ireland: Fred McKee (Belfast Celtic); Billy McConnell (Bohemians); Sandy Craig (Morton); Harry Hampton (Bradford City); Pat O'Connell (Hull City); Mickey Hamill (Manchester United); Dave Rollo (Linfield); Sam Young (Linfield); Billy Gillespie (Sheffield United); Billy Lacey (Liverpool); Frank Thompson (Clyde). Irish clubs from the NI blog; englandstats gives Lacey's first goal at 6'."
+ },
+ {
+  "id": "press-1914-scotland-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-02-28",
+  "effective": "1914-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-scotland-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19140228.html",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=107"
+  ],
+  "notes": "Scotland 0-0 Wales (Scotland home), British Home Championship 1913-14, Celtic Park, Glasgow, attendance 10,000, referee Harold H. Taylor (England). Scorers: No goals. Scotland: Jimmy Brownlie (Third Lanark); Thomas Kelso (Dundee); Joseph Dodds (Celtic); Peter Nellies (Heart of Midlothian); Peter Pursell (Queen's Park); Harry Anderson (Raith Rovers); Alex Donaldson (Bolton Wanderers); Jimmy McMenemy (Celtic); James Reid (Airdrieonians); James Croal (Falkirk); John Browning (Celtic). Wales: Edward John Peers (Wolverhampton Wanderers); Thomas John Hewitt (South Liverpool); William Jennings (Bolton Wanderers); Thomas James Matthias (Wrexham); Lloyd Davies (Northampton Town); Joseph Thomas Jones (Stoke City); William Henry Meredith (Manchester United); George Arthur Wynn (Manchester City); Walter Otto Davis (Millwall Athletic); William Jones (Manchester City); John Hugh Evans (Cardiff City)."
+ },
+ {
+  "id": "press-1914-ireland-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-03-14",
+  "effective": "1914-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-ireland-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19140314.html"
+  ],
+  "notes": "Ireland 1-1 Scotland (Ireland home), British Home Championship 1913-14, Windsor Park, Belfast, attendance 31,000, referee Herbert S. Bamlett (England). Scorers: Ireland: Sam Young 89'. Scotland: Joe Donnachie 70'. Ireland: Frederick William McKee (Belfast Celtic); William George McConnell (Bohemians); Alexander Craig (Rangers); Valentine Harris (Shelbourne); Patrick O'Connell (Hull City); Michael Hamill (Manchester United); John Houston (Everton); Robert Nixon (Linfield); Samuel Young (Linfield); William Lacey (Everton); Francis William Thompson (Linfield). Scotland: Jimmy Brownlie (Third Lanark); Joseph Dodds (Celtic); Alec McNair (Celtic); James Gordon (Rangers); Charlie Thomson (Sunderland); James Hay (Newcastle United); Alex Donaldson (Bolton Wanderers); Jimmy McMenemy (Celtic); William Reid (Rangers); Andrew Wilson (Sheffield Wednesday); Joe Donnachie (Oldham Athletic)."
+ },
+ {
+  "id": "press-1914-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-03-16",
+  "effective": "1914-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=118",
+   "https://www.welshsoccerarchive.co.uk/international_details.php?id=108"
+  ],
+  "notes": "Wales 0-2 England (Wales home), British Home Championship 1913-14, Ninian Park, Cardiff, attendance 17,586, referee Jim Mason (England). Scorers: England: Joe Smith 50', Billy Wedlock 70'. Wales: Ted Peers (Wolverhampton Wanderers); Thomas J Hewitt (South Liverpool); Moses Russell (Merthyr Town); Thomas J Matthias (Wrexham); Lloyd Davies (Northampton Town); William Jennings (Bolton Wanderers); Billy Meredith (Manchester United); George A Wynn (Manchester City); Stan Rowlands (Tranmere Rovers); William C Davies (Crystal Palace); Ted Vizard (Bolton Wanderers). England: Sam Hardy (Aston Villa); Bob Crompton (Blackburn Rovers); Horace Colclough (Crystal Palace); Tom Brittleton (Sheffield Wednesday); Billy Wedlock (Bristol City); Bobby McNeal (West Bromwich Albion); Jock Simpson (Blackburn Rovers); Danny Shea (Blackburn Rovers); Harry Hampton (Aston Villa); Joe Smith (Bolton Wanderers); Eddie Mosscrop (Burnley)."
+ },
+ {
+  "id": "press-1914-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-04-04",
+  "effective": "1914-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+   "https://www.englandstats.com/matches.php?mid=119",
+   "https://www.londonhearts.com/scotland/games/19140404.html"
+  ],
+  "notes": "Scotland 3-1 England (Scotland home), British Home Championship 1913-14, Hampden Park, Glasgow, attendance 105,000, referee Herbert S. Bamlett (England). Scorers: Scotland: Charlie Thomson 2', Jimmy McMenemy 50', Willie Reid 67'. England: Harold Fleming 15'. Scotland: Jimmy Brownlie (Third Lanark); Alec McNair (Celtic); Joseph Dodds (Celtic); James Gordon (Rangers); Charlie Thomson (Sunderland); James Hay (Newcastle United); Alex Donaldson (Bolton Wanderers); Jimmy McMenemy (Celtic); William Reid (Rangers); James Croal (Falkirk); Joe Donnachie (Oldham Athletic). England: Sam Hardy (Aston Villa); Bob Crompton (Blackburn Rovers); Jesse Pennington (West Bromwich Albion); Albert Sturgess (Sheffield United); Joe McCall (Preston North End); Bobby McNeal (West Bromwich Albion); Fanny Walden (Tottenham Hotspur); Harold Fleming (Swindon Town); Harry Hampton (Aston Villa); Joe Smith (Bolton Wanderers); Eddie Mosscrop (Burnley)."
+ }
+]
