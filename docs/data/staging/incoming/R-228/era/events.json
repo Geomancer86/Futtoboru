@@ -1510,5 +1510,1425 @@
    "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
   ],
   "notes": "R-228: 1992 AFC Asian Cup final standings as printed: champions Japan (first title), runners-up Saudi Arabia, third China, fourth United Arab Emirates. Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts): Group A: Japan 3-1-2-0 2:1 4 ; UAE 3-1-2-0 2:1 4 ; Iran 3-1-1-1 2:1 3 ; North Korea 3-0-1-2 2:5 1 | Group B: Saudi Arabia 3-1-2-0 6:2 4 ; China 3-1-2-0 3:2 4 ; Qatar 3-0-2-1 3:4 2 ; Thailand 3-0-2-1 1:5 2. They agree with the printed points and goals (Group A: Japan and UAE 4, Iran 3, North Korea 1; Group B: Saudi Arabia and China 4, Qatar and Thailand 2). Top scorer Fahad Al-Bishi (Saudi Arabia) 3 goals; best player Kazuyoshi Miura (Japan) as listed in the infobox."
+ },
+ {
+  "id": "press-1992-0112-afcon-1992-group-a-nigeria-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-12",
+  "effective": "1992-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0112-afcon-1992-group-a-nigeria-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group A, 1992-01-12: Nigeria 2-1 Senegal at Stade de l'Amitie, Dakar. Goals: Siasia 13, Keshi 89 (Nigeria); Bocande 36 (Senegal). Att. 60,000. Ref. Nizar Watti (Syria)."
+ },
+ {
+  "id": "press-1992-0114-afcon-1992-group-a-nigeria-kenya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-14",
+  "effective": "1992-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "kenya"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0114-afcon-1992-group-a-nigeria-kenya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group A, 1992-01-14: Nigeria 2-1 Kenya at Stade de l'Amitie, Dakar. Goals: Yekini 7, 15 (Nigeria); Weche 89 pen. (Kenya). Att. 5,000. Ref. Kadry Abdelazim (Egypt)."
+ },
+ {
+  "id": "press-1992-0116-afcon-1992-group-a-senegal-kenya",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-16",
+  "effective": "1992-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "kenya"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0116-afcon-1992-group-a-senegal-kenya",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group A, 1992-01-16: Senegal 3-0 Kenya at Stade de l'Amitie, Dakar. Goals: Sane 46, Bocande 68, Diagne 89 (Senegal). Att. 50,000. Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1992-0112-afcon-1992-group-b-cameroon-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-12",
+  "effective": "1992-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0112-afcon-1992-group-b-cameroon-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group B, 1992-01-12: Cameroon 1-0 Morocco at Stade de l'Amitie, Dakar. Goals: Kana-Biyik 23 (Cameroon). Att. 60,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0114-afcon-1992-group-b-morocco-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-14",
+  "effective": "1992-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0114-afcon-1992-group-b-morocco-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group B, 1992-01-14: Morocco 1-1 Zaire at Stade de l'Amitie, Dakar. Goals: Rokbi 89 (Morocco); Kona 90 (Zaire). Att. 5,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0116-afcon-1992-group-b-cameroon-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-16",
+  "effective": "1992-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0116-afcon-1992-group-b-cameroon-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group B, 1992-01-16: Cameroon 1-1 Zaire at Stade de l'Amitie, Dakar. Goals: Omam-Biyik 15 (Cameroon); Tueba 1 (Zaire). Att. 10,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0113-afcon-1992-group-c-ivory-coast-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-13",
+  "effective": "1992-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0113-afcon-1992-group-c-ivory-coast-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group C, 1992-01-13: Ivory Coast 3-0 Algeria at Stade Aline Sitoe Diatta, Ziguinchor. Goals: A. Traore 14, Fofana 25, Tiehi 89 (Ivory Coast). Att. 5,000. Ref. Mohamed Hounnake-Kouassi (Togo)."
+ },
+ {
+  "id": "press-1992-0115-afcon-1992-group-c-ivory-coast-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-15",
+  "effective": "1992-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0115-afcon-1992-group-c-ivory-coast-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group C, 1992-01-15: Ivory Coast 0-0 Congo at Stade Aline Sitoe Diatta, Ziguinchor. Goals: no goals. Att. 5,000. Ref. Rafhidi Ali (Tanzania)."
+ },
+ {
+  "id": "press-1992-0117-afcon-1992-group-c-algeria-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-17",
+  "effective": "1992-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0117-afcon-1992-group-c-algeria-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group C, 1992-01-17: Algeria 1-1 Congo at Stade Aline Sitoe Diatta, Ziguinchor. Goals: Bouiche 44 (Algeria); Tchibota 6 (Congo). Att. 5,000. Ref. Christopher Musaabi (Uganda)."
+ },
+ {
+  "id": "press-1992-0113-afcon-1992-group-d-zambia-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-13",
+  "effective": "1992-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0113-afcon-1992-group-d-zambia-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group D, 1992-01-13: Zambia 1-0 Egypt at Stade Aline Sitoe Diatta, Ziguinchor. Goals: Kalusha 61 (Zambia). Att. 5,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0115-afcon-1992-group-d-ghana-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-15",
+  "effective": "1992-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0115-afcon-1992-group-d-ghana-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group D, 1992-01-15: Ghana 1-0 Zambia at Stade Aline Sitoe Diatta, Ziguinchor. Goals: Pele 64 (Ghana). Att. 5,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0117-afcon-1992-group-d-ghana-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-17",
+  "effective": "1992-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0117-afcon-1992-group-d-ghana-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Group D, 1992-01-17: Ghana 1-0 Egypt at Stade Aline Sitoe Diatta, Ziguinchor. Goals: Yeboah 89 (Ghana). Att. 5,000. Ref. not printed."
+ },
+ {
+  "id": "press-1992-0119-afcon-1992-quarter-final-nigeria-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-19",
+  "effective": "1992-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0119-afcon-1992-quarter-final-nigeria-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Quarter-final, 1992-01-19: Nigeria 1-0 Zaire at Stade de l'Amitie, Dakar. Goals: Yekini 22 (Nigeria). Att. 10,000. Ref. Idrissa Sarr (Mauritania)."
+ },
+ {
+  "id": "press-1992-0119-afcon-1992-quarter-final-cameroon-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-19",
+  "effective": "1992-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0119-afcon-1992-quarter-final-cameroon-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Quarter-final, 1992-01-19: Cameroon 1-0 Senegal at Stade de l'Amitie, Dakar. Goals: Ebongue 89 (Cameroon). Att. 35,000. Ref. Kiichiro Tachi (Japan)."
+ },
+ {
+  "id": "press-1992-0120-afcon-1992-quarter-final-ivory-coast-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-20",
+  "effective": "1992-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0120-afcon-1992-quarter-final-ivory-coast-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Quarter-final, 1992-01-20: Ivory Coast 1-0 Zambia at Stade de l'Amitie, Dakar. Goals: Sie 94 (Ivory Coast); after extra time. Att. 3,000. Ref. Pierre Mounguegui (Gabon)."
+ },
+ {
+  "id": "press-1992-0120-afcon-1992-quarter-final-ghana-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-20",
+  "effective": "1992-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0120-afcon-1992-quarter-final-ghana-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Quarter-final, 1992-01-20: Ghana 2-1 Congo at Stade de l'Amitie, Dakar. Goals: Yeboah 29, Pele 57 (Ghana); Tchibota 52 (Congo). Att. 7,500. Ref. Ibrahim Faye (Gambia)."
+ },
+ {
+  "id": "press-1992-0123-afcon-1992-semi-final-ghana-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-23",
+  "effective": "1992-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0123-afcon-1992-semi-final-ghana-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Semi-final, 1992-01-23: Ghana 2-1 Nigeria at Stade de l'Amitie, Dakar. Goals: Pele 43, Polley 54 (Ghana); Adepoju 11 (Nigeria). Att. 25,000. Ref. Neji Jouini (Tunisia)."
+ },
+ {
+  "id": "press-1992-0123-afcon-1992-semi-final-cameroon-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-23",
+  "effective": "1992-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0123-afcon-1992-semi-final-cameroon-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Semi-final, 1992-01-23: Cameroon 0-0 Ivory Coast at Stade de l'Amitie, Dakar. Goals: no goals after extra time; Ivory Coast won 3-1 on penalties as printed (1-3). Att. 35,000. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1992-0125-afcon-1992-third-place-match-nigeria-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-25",
+  "effective": "1992-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0125-afcon-1992-third-place-match-nigeria-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Third-place match, 1992-01-25: Nigeria 2-1 Cameroon at Stade de l'Amitie, Dakar. Goals: Ekpo 75, Yekini 88 (Nigeria); Maboang 85 (Cameroon). Att. 2,500. Ref. Sinko Zeli (Ivory Coast)."
+ },
+ {
+  "id": "press-1992-0126-afcon-1992-final-ivory-coast-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-26",
+  "effective": "1992-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0126-afcon-1992-final-ivory-coast-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal, 12 to 26 January 1992), Final, 1992-01-26: Ivory Coast 0-0 Ghana at Stade de l'Amitie, Dakar. Goals: no goals after extra time; Ivory Coast won 11-10 on penalties. The page lists Baffoe twice in the Ghana sequence (once scored, once missed), so the Ghana kick order is not staged. Att. 47,500. Ref. Badara Sene (Senegal). Line-ups, substitutes and coaches not printed on the page. Ivory Coast won their first title."
+ },
+ {
+  "id": "press-1992-0126-afcon-1992-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-26",
+  "effective": "1992-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "ghana",
+    "nigeria",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0126-afcon-1992-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1992 African Cup of Nations (Senegal) final standings as printed: champions Ivory Coast (first title), runners-up Ghana, third Nigeria, fourth Cameroon. Top scorer Rashidi Yekini (Nigeria) 4 goals; best player Abedi Pele (Ghana); best goalkeeper Alain Gouamene (Ivory Coast); 34 goals in 20 matches, total attendance 385,500 as printed. Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts; order by points, goal difference, goals for): Group A: Nigeria 2-2-0-0 4:2 4 ; Senegal 2-1-0-1 4:2 2 ; Kenya 2-0-0-2 1:5 0 | Group B: Cameroon 2-1-1-0 2:1 3 ; Zaire 2-0-2-0 2:2 2 ; Morocco 2-0-1-1 1:2 1 | Group C: Ivory Coast 2-1-1-0 3:0 3 ; Congo 2-0-2-0 1:1 2 ; Algeria 2-0-1-1 1:4 1 | Group D: Ghana 2-2-0-0 2:0 4 ; Zambia 2-1-0-1 1:1 2 ; Egypt 2-0-0-2 0:2 0. They agree with the printed tables in points and goals (Group A: Nigeria 4, Senegal 2, Kenya 0; Group B: Cameroon 3, Zaire 2, Morocco 1; Group C: Ivory Coast 3, Congo 2, Algeria 1; Group D: Ghana 4, Zambia 2, Egypt 0; the top two of each group advanced)."
+ },
+ {
+  "id": "press-1994-0326-afcon-1994-group-a-tunisia-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-26",
+  "effective": "1994-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0326-afcon-1994-group-a-tunisia-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group A, 1994-03-26: Tunisia 0-2 Mali at El Menzah Stadium, Tunis. Goals: Coulibaly 25, Sidibe 34 (Mali). Att. 45,000. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1994-0328-afcon-1994-group-a-mali-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-28",
+  "effective": "1994-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0328-afcon-1994-group-a-mali-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group A, 1994-03-28: Mali 0-1 Zaire at El Menzah Stadium, Tunis. Goals: Basaula 48 (Zaire). Att. 8,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1994-0330-afcon-1994-group-a-tunisia-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-30",
+  "effective": "1994-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0330-afcon-1994-group-a-tunisia-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group A, 1994-03-30: Tunisia 1-1 Zaire at El Menzah Stadium, Tunis. Goals: Rouissi 43 pen. (Tunisia); Ngoy 55 (Zaire). Att. 45,000. Ref. Jamal Al-Sharif (Syria)."
+ },
+ {
+  "id": "press-1994-0326-afcon-1994-group-b-nigeria-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-26",
+  "effective": "1994-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0326-afcon-1994-group-b-nigeria-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group B, 1994-03-26: Nigeria 3-0 Gabon at El Menzah Stadium, Tunis. Goals: Yekini 18, 88, Adepoju 72 (Nigeria). Att. 30,000. Ref. Mohamed Bahar (Morocco)."
+ },
+ {
+  "id": "press-1994-0328-afcon-1994-group-b-egypt-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-28",
+  "effective": "1994-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0328-afcon-1994-group-b-egypt-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group B, 1994-03-28: Egypt 4-0 Gabon at Chedly Zouiten Stadium, Tunis. Goals: Mansour 1, El-Gamal 22, Abdel Samad 55, 59 (Egypt). Att. 6,000. Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1994-0330-afcon-1994-group-b-nigeria-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-30",
+  "effective": "1994-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0330-afcon-1994-group-b-nigeria-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group B, 1994-03-30: Nigeria 0-0 Egypt at El Menzah Stadium, Tunis. Goals: no goals. Att. 30,000. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1994-0327-afcon-1994-group-c-ivory-coast-sierra-leone",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-27",
+  "effective": "1994-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "sierra-leone"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0327-afcon-1994-group-c-ivory-coast-sierra-leone",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group C, 1994-03-27: Ivory Coast 4-0 Sierra Leone at Sousse Olympic Stadium, Sousse. Goals: Tiehi 19, 63, 70, Guel 35 (Ivory Coast). Att. 10,000. Ref. Jamal Al-Sharif (Syria)."
+ },
+ {
+  "id": "press-1994-0329-afcon-1994-group-c-zambia-sierra-leone",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-29",
+  "effective": "1994-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "sierra-leone"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0329-afcon-1994-group-c-zambia-sierra-leone",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group C, 1994-03-29: Zambia 0-0 Sierra Leone at Sousse Olympic Stadium, Sousse. Goals: no goals. Att. 6,000. Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1994-0331-afcon-1994-group-c-zambia-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-31",
+  "effective": "1994-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0331-afcon-1994-group-c-zambia-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group C, 1994-03-31: Zambia 1-0 Ivory Coast at Sousse Olympic Stadium, Sousse. Goals: Malitoli 79 (Zambia). Att. 6,000. Ref. Petros Mathabela (South Africa)."
+ },
+ {
+  "id": "press-1994-0327-afcon-1994-group-d-ghana-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-27",
+  "effective": "1994-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0327-afcon-1994-group-d-ghana-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group D, 1994-03-27: Ghana 1-0 Guinea at Sousse Olympic Stadium, Sousse. Goals: Akunnor 87 (Ghana). Att. 10,000. Ref. Petros Mathabela (South Africa)."
+ },
+ {
+  "id": "press-1994-0329-afcon-1994-group-d-senegal-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-29",
+  "effective": "1994-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0329-afcon-1994-group-d-senegal-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group D, 1994-03-29: Senegal 2-1 Guinea at Sousse Olympic Stadium, Sousse. Goals: Gueye 46 pen., Tendeng 50 (Senegal); A. Camara 44 (Guinea). Att. 6,000. Ref. Hussein Ali Moussa (Egypt)."
+ },
+ {
+  "id": "press-1994-0331-afcon-1994-group-d-ghana-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-03-31",
+  "effective": "1994-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0331-afcon-1994-group-d-ghana-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Group D, 1994-03-31: Ghana 1-0 Senegal at Sousse Olympic Stadium, Sousse. Goals: Polley 42 (Ghana). Att. 6,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1994-0402-afcon-1994-quarter-final-zaire-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-02",
+  "effective": "1994-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0402-afcon-1994-quarter-final-zaire-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Quarter-final, 1994-04-02: Zaire 0-2 Nigeria at El Menzah Stadium, Tunis. Goals: Yekini 51, 71 pen. (Nigeria). Att. 1,000. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1994-0402-afcon-1994-quarter-final-egypt-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-02",
+  "effective": "1994-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0402-afcon-1994-quarter-final-egypt-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Quarter-final, 1994-04-02: Egypt 0-1 Mali at El Menzah Stadium, Tunis. Goals: S. Traore 64 (Mali). Att. 1,400. Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1994-0403-afcon-1994-quarter-final-zambia-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-03",
+  "effective": "1994-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0403-afcon-1994-quarter-final-zambia-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Quarter-final, 1994-04-03: Zambia 1-0 Senegal at Sousse Olympic Stadium, Sousse. Goals: Sakala 38 (Zambia). Att. 4,000. Ref. Jamal Al-Sharif (Syria)."
+ },
+ {
+  "id": "press-1994-0403-afcon-1994-quarter-final-ghana-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-03",
+  "effective": "1994-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0403-afcon-1994-quarter-final-ghana-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Quarter-final, 1994-04-03: Ghana 1-2 Ivory Coast at Sousse Olympic Stadium, Sousse. Goals: Akonnor 77 (Ghana); Tiehi 30, A. Traore 81 (Ivory Coast). Att. 8,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1994-0406-afcon-1994-semi-final-nigeria-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-06",
+  "effective": "1994-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0406-afcon-1994-semi-final-nigeria-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Semi-final, 1994-04-06: Nigeria 2-2 Ivory Coast at El Menzah Stadium, Tunis. Goals: Iroha 26, Yekini 40 (Nigeria); Bassole 19, 31 (Ivory Coast); after extra time, Nigeria won 4-2 on penalties (scored: Finidi, Amokachi, Iroha, Yekini, Siasia missed; Ivory Coast scored Kouame and Fallet, Bassole and Amani missed). Att. 3,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1994-0406-afcon-1994-semi-final-zambia-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-06",
+  "effective": "1994-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0406-afcon-1994-semi-final-zambia-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Semi-final, 1994-04-06: Zambia 4-0 Mali at El Menzah Stadium, Tunis. Goals: Litana 8, Saileti 30, K. Bwalya 47, Malitoli 73 (Zambia). Att. 2,000. Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1994-0410-afcon-1994-third-place-match-ivory-coast-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-10",
+  "effective": "1994-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0410-afcon-1994-third-place-match-ivory-coast-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Third-place match, 1994-04-10: Ivory Coast 3-1 Mali at El Menzah Stadium, Tunis. Goals: Kone 2, Ouattara 67, Sie 70 (Ivory Coast); Diallo 46 (Mali). Att. 15,000. Ref. Petros Mathabela (South Africa)."
+ },
+ {
+  "id": "press-1994-0410-afcon-1994-final-nigeria-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-10",
+  "effective": "1994-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0410-afcon-1994-final-nigeria-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia, 26 March to 10 April 1994), Final, 1994-04-10: Nigeria 2-1 Zambia at El Menzah Stadium, Tunis. Goals: Amuneke 5, 47 (Nigeria); Litana 3 (Zambia). Att. 25,000. Ref. Lim Kee Chong (Mauritius). Line-ups, substitutes and coaches not printed on the page. Nigeria won their second title."
+ },
+ {
+  "id": "press-1994-0410-afcon-1994-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-04-10",
+  "effective": "1994-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "zambia",
+    "ivory-coast",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0410-afcon-1994-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: 1994 African Cup of Nations (Tunisia) final standings as printed: champions Nigeria (second title), runners-up Zambia, third Ivory Coast, fourth Mali. Top scorer and best player Rashidi Yekini (Nigeria), 5 goals; Joel Tiehi (Ivory Coast) 4; Abdel Samad, Akonnor, Bassole, Amuneke, Litana, Malitoli 2 each; 20 matches, 44 goals, attendance 267,400 as printed. Group tables recomputed in code from the staged scores (3 points a win; pos team P-W-D-L GF:GA Pts; the groups had three teams): Group A: Zaire 2-1-1-0 2:1 4 ; Mali 2-1-0-1 2:1 3 ; Tunisia 2-0-1-1 1:3 1 | Group B: Egypt 2-1-1-0 4:0 4 ; Nigeria 2-1-1-0 3:0 4 ; Gabon 2-0-0-2 0:7 0 | Group C: Zambia 2-1-1-0 1:0 4 ; Ivory Coast 2-1-0-1 4:1 3 ; Sierra Leone 2-0-1-1 0:4 1 | Group D: Ghana 2-2-0-0 2:0 6 ; Senegal 2-1-0-1 2:2 3 ; Guinea 2-0-0-2 1:3 0. They agree with the printed tables in points and goals; Egypt and Nigeria level on 4 (Egypt first on goal difference as printed)."
+ },
+ {
+  "id": "press-1991-1123-african-cup-of-champions-clubs-1991-final-first-leg-club-africain-sc-villa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-11-23",
+  "effective": "1991-11-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "uganda"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1123-african-cup-of-champions-clubs-1991-final-first-leg-club-africain-sc-villa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1991 final, first leg: Club Africain 6-2 SC Villa at Stade El Menzah, Tunis (the page lists Club Africain first and does not label home and away). Goals: Mhaissi 30, 49, Touati 44, Sellimi 57, Rouissi 79, 84 pen. (Club Africain); Kato 33, Musisi 81 (SC Villa). Att. 40,000."
+ },
+ {
+  "id": "press-1991-1214-african-cup-of-champions-clubs-1991-final-second-leg-sc-villa-club-africain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-14",
+  "effective": "1991-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uganda",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1214-african-cup-of-champions-clubs-1991-final-second-leg-sc-villa-club-africain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1991 final, second leg: SC Villa 1-1 Club Africain at Nakivubo Stadium, Kampala. Goals: Butambuze 71 (SC Villa); Touati 51 (Club Africain). Att. 25,000. Club Africain won 7-3 on the sum of the legs (the page prints no aggregate), their first title and the first CAF club champions' title of the club."
+ },
+ {
+  "id": "press-1992-1129-african-cup-of-champions-clubs-1992-final-first-leg-wydad-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-29",
+  "effective": "1992-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "sudan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1129-african-cup-of-champions-clubs-1992-final-first-leg-wydad-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1992 final, first leg: Wydad AC 2-0 Al-Hilal at Stade Mohamed V, Casablanca. Goals: Rachid Daoudi 87 pen., Youssef Fertout 90 (Wydad). Attendance not printed."
+ },
+ {
+  "id": "press-1992-1213-african-cup-of-champions-clubs-1992-final-second-leg-al-hilal-wydad",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-13",
+  "effective": "1992-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sudan",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1213-african-cup-of-champions-clubs-1992-final-second-leg-al-hilal-wydad",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1992 final, second leg: Al-Hilal 0-0 Wydad AC at the Al-Hilal Stadium, Omdurman. Wydad won 2-0 on aggregate as the page says, their first CAF club title."
+ },
+ {
+  "id": "press-1993-1128-african-cup-of-champions-clubs-1993-final-first-leg-asante-kotoko-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-11-28",
+  "effective": "1993-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-1128-african-cup-of-champions-clubs-1993-final-first-leg-asante-kotoko-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1993 final, first leg: Asante Kotoko 0-0 Zamalek at Kumasi Sports Stadium (home and away not labelled on the page; the venue is in Kumasi). Ref. Petros Mathabela (South Africa). Attendance and scorers not printed."
+ },
+ {
+  "id": "press-1993-1210-african-cup-of-champions-clubs-1993-final-second-leg-zamalek-asante-kotoko",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-10",
+  "effective": "1993-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-1210-african-cup-of-champions-clubs-1993-final-second-leg-zamalek-asante-kotoko",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1993 final, second leg: Zamalek 0-0 Asante Kotoko at Cairo International Stadium. Ref. Neji Jouini (Tunisia). Zamalek won the penalty shoot-out 7-6 (as the page gives it) and the title, their third. Aggregate not printed (0-0 on legs)."
+ },
+ {
+  "id": "press-1994-1204-african-cup-of-champions-clubs-1994-final-first-leg-zamalek-esperance",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-04",
+  "effective": "1994-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1204-african-cup-of-champions-clubs-1994-final-first-leg-zamalek-esperance",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1994 final, first leg: Zamalek 0-0 Esperance de Tunis at Cairo International Stadium. Att. 90,000. Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1994-1217-african-cup-of-champions-clubs-1994-final-second-leg-esperance-zamalek",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-17",
+  "effective": "1994-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1217-african-cup-of-champions-clubs-1994-final-second-leg-esperance-zamalek",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs"
+  ],
+  "notes": "R-228: African Cup of Champions Clubs 1994 final, second leg: Esperance de Tunis 3-1 Zamalek at Stade El Menzah, Tunis. Goals as printed: Berkhissa 16, 62, Ben Neji 50 pen., Nssar 87 (four names for three goals; the Zamalek scorer is not printed, so the scorer list is left as printed and not reconciled). Att. 50,000. Ref. Lim Kee Chong (Mauritius). Esperance won the tie (the page's aggregate column is blank) and their first African title."
+ },
+ {
+  "id": "press-1991-1117-african-cup-winners-cup-1991-final-first-leg-bcc-lions-power-dynamos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-11-17",
+  "effective": "1991-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1117-african-cup-winners-cup-1991-final-first-leg-bcc-lions-power-dynamos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1991 final, first leg: BCC Lions 3-2 Power Dynamos at the National Stadium, Surulere, Lagos. Goals: Mancha 13, Angwe 55, Zaki 85 (BCC Lions); Nyirenda 16, Makwaza 76 (Power Dynamos). Att. 30,000."
+ },
+ {
+  "id": "press-1991-1201-african-cup-winners-cup-1991-final-second-leg-power-dynamos-bcc-lions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-12-01",
+  "effective": "1991-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1201-african-cup-winners-cup-1991-final-second-leg-power-dynamos-bcc-lions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1991 final, second leg: Power Dynamos 3-1 BCC Lions at Independence Stadium, Lusaka. Goals: Watiyakeni 41, Sikanyka 58, Makwaza 68 (Power Dynamos); Chilufya own goal 27 (BCC Lions, as printed). Power Dynamos won 5-4 on aggregate."
+ },
+ {
+  "id": "press-1992-african-cup-winners-cup-1992-final-vital-o-africa-sports",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-01",
+  "effective": "1992-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "burundi",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-african-cup-winners-cup-1992-final-vital-o-africa-sports",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1992 final (dates, venues and scorers not printed; the date here is a placeholder): Vital'O FC 1-1 Africa Sports (first leg) and Vital'O FC 0-4 Africa Sports (second leg); aggregate Vital'O 1-5 Africa Sports as printed. Africa Sports (Ivory Coast) won their first title in the competition."
+ },
+ {
+  "id": "press-1993-african-cup-winners-cup-1993-final-africa-sports-al-ahly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-01",
+  "effective": "1993-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-african-cup-winners-cup-1993-final-africa-sports-al-ahly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1993 final (dates, venues and scorers not printed; the date here is a placeholder): Africa Sports 1-1 Al Ahly (first leg) and Africa Sports 0-1 Al Ahly (second leg), as the page prints them; aggregate Africa Sports 1-2 Al Ahly. Al Ahly (Egypt) won, their fourth title as printed."
+ },
+ {
+  "id": "press-1994-1127-african-cup-winners-cup-1994-final-first-leg-dc-motema-pembe-kenya-breweries",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-11-27",
+  "effective": "1994-11-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "kenya"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1127-african-cup-winners-cup-1994-final-first-leg-dc-motema-pembe-kenya-breweries",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1994 final, first leg: DC Motema Pembe 2-2 Kenya Breweries at Stade des Martyrs, Kinshasa. Goals: Monka 16, Buawi 45 (Motema Pembe); Nachok 5, Motego 55 (Kenya Breweries)."
+ },
+ {
+  "id": "press-1994-1210-african-cup-winners-cup-1994-final-second-leg-kenya-breweries-dc-motema-pembe",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-10",
+  "effective": "1994-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kenya",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1210-african-cup-winners-cup-1994-final-second-leg-kenya-breweries-dc-motema-pembe",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_African_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-228: African Cup Winners' Cup 1994 final, second leg: Kenya Breweries 0-3 DC Motema Pembe at Moi International Sports Centre, Nairobi (scorers not printed). DC Motema Pembe won 5-2 on aggregate, their first title in the competition."
+ },
+ {
+  "id": "press-1992-caf-cup-1992-final-villa-shooting-stars",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-12-01",
+  "effective": "1992-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uganda",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-caf-cup-1992-final-villa-shooting-stars",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_CAF_Cup"
+  ],
+  "notes": "R-228: CAF Cup 1992 final (dates, venues and scorers not printed; the date here is a placeholder): Nakivubo Villa (Villa SC, Uganda) and Shooting Stars (Nigeria) drew 0-0 in the first leg and the second leg is printed 0-3 (Shooting Stars first or second is not labelled); aggregate 0-3 in favour of Shooting Stars, who won their first title."
+ },
+ {
+  "id": "press-1993-caf-cup-1993-final-stella-adjame-simba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-01",
+  "effective": "1993-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "tanzania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-caf-cup-1993-final-stella-adjame-simba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CAF_Cup"
+  ],
+  "notes": "R-228: CAF Cup 1993 final (dates, venues and scorers not printed; the date here is a placeholder): Stella Club d'Adjame (Ivory Coast) and Simba SC (Tanzania): first leg 0-0, second leg 2-0, aggregate 2-0 (Stella listed first). Stella Adjame won their first title."
+ },
+ {
+  "id": "press-1994-1203-caf-cup-1994-final-second-leg-primeiro-de-maio-bendel-insurance",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-03",
+  "effective": "1994-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1203-caf-cup-1994-final-second-leg-primeiro-de-maio-bendel-insurance",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_CAF_Cup"
+  ],
+  "notes": "R-228: CAF Cup 1994 final, second leg, 3 December 1994 (Primeiro de Maio listed first, 0-3 as printed; home and away, venue and scorers not printed). The first leg (date not printed) was 1-0 to Primeiro de Maio (Angola) as printed; aggregate 1-3. Bendel Insurance (Nigeria) won their first title."
  }
 ]
