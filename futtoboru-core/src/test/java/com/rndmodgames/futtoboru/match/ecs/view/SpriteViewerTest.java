@@ -338,6 +338,43 @@ class SpriteViewerTest {
     }
 
     @Test
+    void crowdStandsBehindBothGoalsFillWithTicketsSoldOverCapacity() {
+        MatchWorld w = bodiesWorld();
+        MatchViewer v = viewer(w, null, ActorSprites.NONE);
+        double hl = v.view().pitch().halfLength();
+        double hw = v.view().pitch().halfWidth();
+        v.view().setCrowdCapacity(10000);
+        v.view().setCrowdSize(9000);
+        v.frame(1.0 / 60);
+        CrowdPass far = w.engine().getSystem(CrowdPass.class);
+        int[] ends = endFigures(far, hl, hw);
+        assertTrue(ends[0] > 50 && ends[1] > 50, "figures behind both goals: " + ends[0] + "/" + ends[1]);
+        int fullFigures = far.figures();
+        v.view().setCrowdSize(2000);
+        v.frame(1.0 / 60);
+        assertTrue(endFigures(far, hl, hw)[0] < ends[0] / 2, "fewer tickets, fewer behind the goal");
+        assertTrue(far.figures() < fullFigures / 2);
+        v.view().setCrowdSize(9000);
+        v.view().setCrowdCapacity(30000);
+        v.frame(1.0 / 60);
+        assertTrue(far.figures() < fullFigures, "the same gate in a bigger ground looks emptier");
+        v.view().setCrowdSize(0);
+        v.frame(1.0 / 60);
+        assertEquals(0, far.figures());
+        assertTrue(fullFigures < 9000, "draw count bounded: " + fullFigures);
+    }
+
+    private static int[] endFigures(CrowdPass pass, double hl, double hw) {
+        int[] n = new int[2];
+        for (int i = 0; i < pass.figures(); i++) {
+            if (Math.abs(pass.figureY(i)) < hw && Math.abs(pass.figureX(i)) > hl) {
+                n[pass.figureX(i) < 0 ? 0 : 1]++;
+            }
+        }
+        return n;
+    }
+
+    @Test
     void drawingRealSpritesIntoABatchLeavesTheStateHashAlone() {
         NoGl.install();
         try {

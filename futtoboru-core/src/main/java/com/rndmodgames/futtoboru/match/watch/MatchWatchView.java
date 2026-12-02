@@ -318,8 +318,14 @@ public final class MatchWatchView {
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
     private PreMatchScene buildIntro(Futtoboru game) {
         PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff());
-        int gate = live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
+        // E-21-CROWD: the tickets sold for this match over the ground's capacity decide how full the stands are
+        int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
+                : live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
         frame.setCrowdSize(gate);
+        frame.setCrowdCapacity(com.rndmodgames.futtoboru.match.ecs.view.CrowdLayout.groundCapacity(
+                com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
+                id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
+                homeClub.getStadium()));
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
