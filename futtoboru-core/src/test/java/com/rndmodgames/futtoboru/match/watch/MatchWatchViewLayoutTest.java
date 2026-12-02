@@ -12,6 +12,14 @@ import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.engine.report.MatchVoices;
+import com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -123,6 +131,69 @@ class MatchWatchViewLayoutTest {
             assertEquals(pitch - (x + card), x, 1f, "centred over the pitch");
         }
         assertEquals(0f, MatchWatchView.minuteCardX(200f, 900f), 0f);
+    }
+
+    /**
+     * MD-02g: a voice's line sits in the strip after (above) its event, with its minute, its small label and the
+     * ticker's ink; at key level only the key voices show, at extended all of them.
+     */
+    @Test
+    void aVoiceLineSitsInTheStripWithItsLabel() {
+        MatchTickerText text = new MatchTickerText("Preston", "Wolves", ref -> "Ross");
+        MatchEvent goal = new MatchEvent(63 * 1800L, 63, MatchEventType.GOAL, Team.AWAY, 20, -1, 0, 0, 0);
+        LiveVoices.Line captain = new LiveVoices.Line(goal.tick(), 63, MatchVoices.Voice.CAPTAIN,
+                MatchVoices.Side.HOME, "Ross: heads up, men.", MatchEventLevel.KEY);
+        LiveVoices.Line crowd = new LiveVoices.Line(goal.tick() + 900, 63, MatchVoices.Voice.CROWD,
+                MatchVoices.Side.NONE, "Impatient voices along the ropes.", MatchEventLevel.EXTENDED);
+        java.util.ArrayDeque<MatchWatchView.Printed> printed = new java.util.ArrayDeque<>();
+        printed.addFirst(new MatchWatchView.Printed(goal, null));
+        printed.addFirst(new MatchWatchView.Printed(null, captain));
+        printed.addFirst(new MatchWatchView.Printed(null, crowd));
+
+        text.setLevel(MatchEventLevel.EXTENDED);
+        java.util.List<MatchWatchView.TickerRow> rows = MatchWatchView.rows(printed, text);
+        assertEquals(3, rows.size(), rows.toString());
+        assertEquals("voices_label_crowd", rows.get(0).labelKey());
+        MatchWatchView.TickerRow said = rows.get(1);
+        assertEquals("63'", said.minute());
+        assertEquals("voices_label_captain", said.labelKey());
+        assertEquals("Ross: heads up, men.", said.text());
+        assertFalse(said.strong());
+        assertEquals(null, rows.get(2).labelKey(), "the reporter's goal below it");
+        assertEquals("ticker.goal", rows.get(2).colour());
+        for (MatchWatchView.TickerRow row : rows) {
+            UiTheme.color(row.colour()); // a theme token, not a literal
+            if (row.labelKey() != null) {
+                String label = com.rndmodgames.localization.LanguageModLoader.getValue(row.labelKey());
+                assertFalse(label.equals(row.labelKey()), "label in the bundle: " + row.labelKey());
+            }
+        }
+        // key level: the goal and the captain's key line, not the crowd's
+        text.setLevel(MatchEventLevel.KEY);
+        rows = MatchWatchView.rows(printed, text);
+        assertEquals(2, rows.size(), rows.toString());
+        assertEquals("voices_label_captain", rows.get(0).labelKey());
+        assertTrue(MatchWatchView.showsVoice(MatchEventLevel.FULL, crowd));
+        assertFalse(MatchWatchView.showsVoice(MatchEventLevel.KEY, crowd));
+        // the voice's row is as wide as the reporter's: inside the column
+        assertTrue(UiTheme.size("ticker.line.w") - UiTheme.size("col.short") * 0.8f > 0);
+        assertTrue(UiTheme.size("ticker.line.w") <= UiTheme.size("ticker.w"));
+    }
+
+    /** MD-02g: every order button has words for the captain to pass on. */
+    @Test
+    void everyOrderHasWordsForTheCaptain() {
+        for (com.rndmodgames.futtoboru.match.ecs.body.Shape s : com.rndmodgames.futtoboru.match.ecs.body.Shape.values()) {
+            assertEquals(s.label(), MatchWatchView.orderLabel(MatchCommand.Kind.SHAPE, s.ordinal()));
+        }
+        for (TeamStyle s : TeamStyle.values()) {
+            assertFalse(MatchWatchView.orderLabel(MatchCommand.Kind.STYLE, s.ordinal()).startsWith("watch_"));
+        }
+        for (TeamInstruction i : new TeamInstruction[] { TeamInstruction.PRESS, TeamInstruction.KEEP_TIGHT,
+                TeamInstruction.WINGS }) {
+            assertFalse(MatchWatchView.orderLabel(MatchCommand.Kind.INSTRUCTION, i.ordinal()).startsWith("watch_"));
+        }
+        assertEquals(null, MatchWatchView.orderLabel(MatchCommand.Kind.INSTRUCTION, TeamInstruction.NONE.ordinal()));
     }
 
     @Test
