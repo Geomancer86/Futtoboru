@@ -229,6 +229,9 @@ public class SaveGame implements Serializable {
     /** DIS-01: discipline cases of every club (engine/discipline/DisciplineCases). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.DisciplineCase> disciplineCases = new ArrayList<>();
 
+    /** MOR-04: the minute book of promises of a place (engine/morale/Words). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.WordPromise> promises = new ArrayList<>();
+
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
@@ -507,6 +510,14 @@ public class SaveGame implements Serializable {
             disciplineCases = new ArrayList<>();
         }
         return disciplineCases;
+    }
+
+    /** @return the minute book of promises (never null) */
+    public List<com.rndmodgames.futtoboru.data.WordPromise> getPromises() {
+        if (promises == null) {
+            promises = new ArrayList<>();
+        }
+        return promises;
     }
 
     /** @return the close-season approaches (never null) */

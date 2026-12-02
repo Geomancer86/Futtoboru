@@ -71,6 +71,19 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("terms_yes"), action);
     }
 
+    /** MOR-04: "Have a word with X: praise him?" then {@code action} on Yes; {@code kind} is praise, warn or promise. */
+    public static void word(Stage stage, String kind, String man, Runnable action) {
+        boolean praise = com.rndmodgames.futtoboru.engine.morale.Words.PRAISE.equals(kind);
+        boolean warn = com.rndmodgames.futtoboru.engine.morale.Words.WARN.equals(kind);
+        String text = praise ? LanguageModLoader.format("word_text_praise", man)
+                : warn ? LanguageModLoader.format("word_text_warn", man)
+                : LanguageModLoader.format("word_text_promise", man,
+                        com.rndmodgames.futtoboru.engine.morale.Words.DEFAULT_MATCHES);
+        ask(stage, LanguageModLoader.getValue("word_title"), text,
+                LanguageModLoader.getValue(praise ? "word_yes_praise" : warn ? "word_yes_warn" : "word_yes_promise"),
+                action);
+    }
+
     /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
     public static void withdraw(Stage stage, String man, Runnable action) {
         ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),

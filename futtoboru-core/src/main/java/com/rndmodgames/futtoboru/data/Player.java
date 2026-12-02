@@ -145,6 +145,17 @@ public class Player implements Serializable {
         this.suspendedUntil = suspendedUntil;
     }
 
+    /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
+    private java.time.LocalDateTime lastWordOn;
+
+    public java.time.LocalDateTime getLastWordOn() {
+        return lastWordOn;
+    }
+
+    public void setLastWordOn(java.time.LocalDateTime lastWordOn) {
+        this.lastWordOn = lastWordOn;
+    }
+
     public Double getSpirits() {
         return spirits;
     }
