@@ -1,0 +1,36 @@
+[
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "lucien-schaeffer-1928",
+      "rene-demaret-1922",
+      "rene-hauss-1927",
+      "michal-wawrzyniak-1922",
+      "raymond-krug-1924",
+      "aleksandrs-vanags-1919",
+      "michel-jacques-1924",
+      "rene-bihel-1916",
+      "claude-battistella-1928",
+      "edmond-haan-1924",
+      "andre-nagy-1865"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1951 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "us-valenciennes-anzin",
+    "players": [
+      "felix-witkowski-1923",
+      "antoine-pazur-1931",
+      "simon-blaczyk-1928",
+      "marcel-gaillard-1923",
+      "gregoire-izidorzyk-1927",
+      "emile-wassmer-1930",
+      "marcel-leturgeon-1924",
+      "marius-roze-1928",
+      "carlos-verdeal-1865",
+      "emile-vrand-1928",
+      "pierre-goffart-1928"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1951 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951 ; see the final event for scorers, referee and coaches."
+  }
+]
