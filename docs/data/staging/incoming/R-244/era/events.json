@@ -1669,6 +1669,374 @@
   "notes": "R-244: 2001-02 Champions League semi-final (first legs 23-24 April, second legs 30 April and 1 May 2002 as printed): 1 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg are team-1 first as printed; the home side of each leg is not staged. Barcelona v Real Madrid: leg 1 0–2, leg 2 1–1, aggregate 1–3. The page printed Barcelona 1-3 on aggregate. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
  },
  {
+  "id": "press-19990523-serie-a-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-23",
+  "effective": "1999-05-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990523-serie-a-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Serie_A"
+  ],
+  "notes": "R-244: Serie A 1998-99 final table (pos club P W D L GF GA Pts), as printed: 1 Milan 34 20 10 4 59 34 70; 2 Lazio 34 20 9 5 65 31 69; 3 Fiorentina 34 16 8 10 55 41 56; 4 Parma 34 15 10 9 55 36 55; 5 Roma 34 15 9 10 69 49 54; 6 Udinese 34 16 6 12 52 52 54; 7 Juventus 34 15 9 10 42 36 54; 8 Internazionale 34 13 7 14 59 54 46; 9 Bologna 34 11 11 12 44 47 44; 10 Bari 34 9 15 10 39 44 42; 11 Venezia 34 11 9 14 38 45 42; 12 Piacenza 34 11 8 15 48 49 41; 13 Cagliari 34 11 8 15 49 50 41; 14 Perugia 34 11 6 17 43 61 39; 15 Salernitana 34 10 8 16 37 51 38; 16 Sampdoria 34 9 10 15 38 55 37; 17 Vicenza 34 8 9 17 27 47 33; 18 Empoli 34 4 10 20 26 63 20. Champions Milan (16th title); Salernitana, Sampdoria, Vicenza and Empoli relegated; top scorer Marcio Amoroso, 22 goals; UEFA Cup places for Roma, Udinese and Bologna after a decider for sixth and seventh place (Udinese 0-0 Juventus 28 May 1999, Juventus 1-1 Udinese 31 May 1999, as printed). Season dates 12 September 1998 to 23 May 1999 as printed. Table checked in code and left as printed; defects: Empoli: 3W+D=22 not 20 (a page misprint, a summariser slip or a points deduction the text read does not state; nothing inferred). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20000514-serie-a-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-14",
+  "effective": "2000-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000514-serie-a-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Serie_A"
+  ],
+  "notes": "R-244: Serie A 1999-2000 final table (pos club P W D L GF GA Pts), as printed: 1 Lazio 34 21 9 4 64 33 72; 2 Juventus 34 21 8 5 46 20 71; 3 Milan 34 16 13 5 65 40 61; 4 Internazionale 34 17 7 10 58 36 58; 5 Parma 34 16 10 8 52 37 58; 6 Roma 34 14 12 8 57 34 54; 7 Fiorentina 34 13 12 9 48 38 51; 8 Udinese 34 13 11 10 55 45 50; 9 Hellas Verona 34 10 13 11 40 45 43; 10 Perugia 34 12 6 16 36 52 42; 11 Reggina 34 9 13 12 31 42 40; 12 Bologna 34 9 13 12 32 39 40; 13 Lecce 34 10 10 14 33 49 40; 14 Bari 34 10 9 15 34 48 39; 15 Torino 34 8 12 14 35 47 36; 16 Venezia 34 6 8 20 30 60 26; 17 Cagliari 34 3 13 18 29 54 22; 18 Piacenza 34 4 9 21 19 45 21. Champions Lazio; Torino, Venezia, Cagliari and Piacenza relegated; top scorer Andriy Shevchenko, 24 goals; Internazionale 3-1 Parma on 23 May 2000 decided the last Champions League place (as printed). Season dates 28 August 1999 to 14 May 2000 as printed (the page does not label 14 May as the last matchday). Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20010617-serie-a-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-17",
+  "effective": "2001-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010617-serie-a-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Serie_A"
+  ],
+  "notes": "R-244: Serie A 2000-01 final table (pos club P W D L GF GA Pts), as printed: 1 Roma 34 22 9 3 68 33 75; 2 Juventus 34 21 10 3 61 27 73; 3 Lazio 34 21 6 7 65 36 69; 4 Parma 34 16 8 10 51 31 56; 5 Internazionale 34 14 9 11 47 47 51; 6 Milan 34 12 13 9 56 46 49; 7 Atalanta 34 10 14 10 38 34 44; 8 Brescia 34 10 14 10 44 42 44; 9 Fiorentina 34 10 13 11 53 52 43; 10 Bologna 34 11 10 13 49 53 43; 11 Perugia 34 10 12 12 49 53 42; 12 Udinese 34 11 5 18 49 59 38; 13 Lecce 34 8 13 13 40 54 37; 14 Hellas Verona 34 10 7 17 40 59 37; 15 Reggina 34 10 7 17 32 49 37; 16 Vicenza 34 9 9 16 37 51 36; 17 Napoli 34 8 12 14 35 51 36; 18 Bari 34 5 5 24 31 68 20. Champions Roma (3rd title); Vicenza, Napoli and Bari relegated, and Reggina after a tie-breaker with Hellas Verona which Verona won on away goals; top scorer Hernan Crespo (Lazio), 26 goals. Season dates 30 September 2000 to 17 June 2001 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20020505-serie-a-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-05",
+  "effective": "2002-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020505-serie-a-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Serie_A"
+  ],
+  "notes": "R-244: Serie A 2001-02 final table (pos club P W D L GF GA Pts), as printed: 1 Juventus 34 20 11 3 64 23 71; 2 Roma 34 19 13 2 58 24 70; 3 Internazionale 34 20 9 5 62 35 69; 4 Milan 34 14 13 7 47 33 55; 5 Chievo 34 14 12 8 57 52 54; 6 Lazio 34 14 11 9 50 37 53; 7 Bologna 34 15 7 12 40 40 52; 8 Perugia 34 13 7 14 38 46 46; 9 Atalanta 34 12 9 13 41 50 45; 10 Parma 34 12 8 14 43 47 44; 11 Torino 34 10 13 11 37 39 43; 12 Piacenza 34 11 9 14 49 43 42; 13 Brescia 34 9 13 12 43 52 40; 14 Udinese 34 11 7 16 41 52 40; 15 Hellas Verona 34 11 6 17 41 53 39; 16 Lecce 34 6 10 18 36 56 28; 17 Fiorentina 34 5 7 22 29 63 22; 18 Venezia 34 3 9 22 30 61 18. Champions Juventus (26th title); Hellas Verona, Lecce, Fiorentina and Venezia relegated; top scorers Dario Hubner and David Trezeguet, 24 goals each. Season end date 5 May 2002 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-19990620-la-liga-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-20",
+  "effective": "1999-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990620-la-liga-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_La_Liga"
+  ],
+  "notes": "R-244: La Liga 1998-99 final table (pos club P W D L GF GA Pts), as printed: 1 Barcelona 38 24 7 7 87 43 79; 2 Real Madrid 38 21 5 12 77 62 68; 3 Mallorca 38 20 6 12 48 31 66; 4 Valencia 38 19 8 11 63 39 65; 5 Celta Vigo 38 17 13 8 69 41 64; 6 Deportivo La Coruña 38 17 12 9 55 43 63; 7 Espanyol 38 16 13 9 49 38 61; 8 Athletic Bilbao 38 17 9 12 53 47 60; 9 Zaragoza 38 16 9 13 57 46 57; 10 Real Sociedad 38 14 12 12 47 43 54; 11 Real Betis 38 14 7 17 47 58 49; 12 Valladolid 38 13 9 16 35 44 48; 13 Atlético Madrid 38 12 10 16 54 50 46; 14 Oviedo 38 11 12 15 41 57 45; 15 Racing Santander 38 10 12 16 41 53 42; 16 Alavés 38 11 7 20 36 63 40; 17 Extremadura 38 9 12 17 27 53 39; 18 Villarreal 38 8 12 18 47 63 36; 19 Tenerife 38 7 13 18 41 63 34; 20 Salamanca 38 7 6 25 29 66 27. Champions Barcelona (16th title); Extremadura, Villarreal, Tenerife and Salamanca relegated; Pichichi Raul (Real Madrid), 25 goals. Season end date 20 June 1999 as printed (the page labels no last matchday). Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20000520-la-liga-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-20",
+  "effective": "2000-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000520-la-liga-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_La_Liga"
+  ],
+  "notes": "R-244: La Liga 1999-2000 final table (pos club P W D L GF GA Pts), as printed: 1 Deportivo La Coruña 38 21 6 11 66 44 69; 2 Barcelona 38 19 7 12 70 46 64; 3 Valencia 38 18 10 10 59 39 64; 4 Zaragoza 38 16 15 7 60 40 63; 5 Real Madrid 38 16 14 8 58 48 62; 6 Alavés 38 17 10 11 41 37 61; 7 Celta Vigo 38 15 8 15 45 43 53; 8 Valladolid 38 14 11 13 36 44 53; 9 Rayo Vallecano 38 15 7 16 51 53 52; 10 Mallorca 38 14 9 15 52 45 51; 11 Athletic Bilbao 38 12 14 12 47 57 50; 12 Málaga 38 11 15 12 55 50 48; 13 Real Sociedad 38 11 14 13 42 49 47; 14 Espanyol 38 12 11 15 51 48 47; 15 Racing Santander 38 10 16 12 52 50 46; 16 Oviedo 38 11 12 15 44 60 45; 17 Numancia 38 11 12 15 47 59 45; 18 Real Betis 38 11 9 18 33 56 42; 19 Atlético Madrid 38 9 11 18 48 64 38; 20 Sevilla 38 5 13 20 42 67 28. Champions Deportivo La Coruna; Real Betis, Atletico Madrid and Sevilla relegated; top scorer Salva (Racing Santander), 27 goals. Season dates 21 August 1999 to 20 May 2000 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20010617-la-liga-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-17",
+  "effective": "2001-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010617-la-liga-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_La_Liga"
+  ],
+  "notes": "R-244: La Liga 2000-01 final table (pos club P W D L GF GA Pts), as printed: 1 Real Madrid 38 24 8 6 81 40 80; 2 Deportivo La Coruña 38 22 7 9 73 44 73; 3 Mallorca 38 20 11 7 61 43 71; 4 Barcelona 38 17 12 9 80 57 63; 5 Valencia 38 18 9 11 55 34 63; 6 Celta Vigo 38 16 11 11 51 49 59; 7 Villarreal 38 16 9 13 58 52 57; 8 Málaga 38 16 8 14 60 61 56; 9 Espanyol 38 15 7 16 46 44 52; 10 Alavés 38 14 7 17 58 59 49; 11 Las Palmas 38 13 7 18 42 62 46; 12 Athletic Bilbao 38 11 10 17 44 60 43; 13 Real Sociedad 38 11 10 17 52 68 43; 14 Rayo Vallecano 38 10 13 15 56 68 43; 15 Osasuna 38 10 12 16 43 54 42; 16 Valladolid 38 9 15 14 42 50 42; 17 Zaragoza 38 9 15 14 54 57 42; 18 Oviedo 38 11 8 19 51 67 41; 19 Racing Santander 38 10 9 19 48 62 39; 20 Numancia 38 10 9 19 40 64 39. Champions Real Madrid (28th title); Oviedo, Racing Santander and Numancia relegated; Pichichi Raul (Real Madrid), 24 goals. Season dates 9 September 2000 to 17 June 2001 as printed (the page labels no last matchday). Table checked in code and left as printed; defects: wins 282 != losses 281 (a page misprint, a summariser slip or a points deduction the text read does not state; nothing inferred). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20020511-la-liga-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-11",
+  "effective": "2002-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020511-la-liga-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_La_Liga"
+  ],
+  "notes": "R-244: La Liga 2001-02 final table (pos club P W D L GF GA Pts), as printed: 1 Valencia 38 21 12 5 51 27 75; 2 Deportivo La Coruña 38 20 8 10 65 41 68; 3 Real Madrid 38 19 9 10 69 44 66; 4 Barcelona 38 18 10 10 65 37 64; 5 Celta Vigo 38 16 12 10 64 46 60; 6 Real Betis 38 15 14 9 42 34 59; 7 Alavés 38 17 3 18 41 44 54; 8 Sevilla 38 14 11 13 51 40 53; 9 Athletic Bilbao 38 14 11 13 54 66 53; 10 Málaga 38 13 14 11 44 44 53; 11 Rayo Vallecano 38 13 10 15 46 52 49; 12 Valladolid 38 13 9 16 45 58 48; 13 Real Sociedad 38 13 8 17 48 54 47; 14 Espanyol 38 13 8 17 47 56 47; 15 Villarreal 38 11 10 17 46 55 43; 16 Mallorca 38 11 10 17 40 52 43; 17 Osasuna 38 10 12 16 36 49 42; 18 Las Palmas 38 9 13 16 40 50 40; 19 Tenerife 38 10 8 20 32 58 38; 20 Zaragoza 38 9 10 19 35 54 37. Champions Valencia; Las Palmas, Tenerife and Zaragoza relegated; Pichichi Diego Tristan (Deportivo La Coruna), 21 goals. Season end date 11 May 2002 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-19990529-bundesliga-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-29",
+  "effective": "1999-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990529-bundesliga-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_Bundesliga"
+  ],
+  "notes": "R-244: Bundesliga 1998-99 final table (pos club P W D L GF GA Pts), as printed: 1 Bayern Munich 34 24 6 4 76 28 78; 2 Bayer Leverkusen 34 17 12 5 61 30 63; 3 Hertha BSC 34 18 8 8 59 32 62; 4 Borussia Dortmund 34 16 9 9 48 34 57; 5 1. FC Kaiserslautern 34 17 6 11 51 47 57; 6 VfL Wolfsburg 34 15 10 9 54 49 55; 7 Hamburger SV 34 13 11 10 47 46 50; 8 MSV Duisburg 34 13 10 11 48 45 49; 9 1860 Munich 34 11 8 15 49 56 41; 10 Schalke 04 34 10 11 13 41 54 41; 11 VfB Stuttgart 34 9 12 13 41 48 39; 12 SC Freiburg 34 10 9 15 36 44 39; 13 Werder Bremen 34 10 8 16 41 47 38; 14 Hansa Rostock 34 9 11 14 49 58 38; 15 Eintracht Frankfurt 34 9 10 15 44 54 37; 16 1. FC Nürnberg 34 7 16 11 40 50 37; 17 VfL Bochum 34 7 8 19 40 65 29; 18 Borussia Mönchengladbach 34 4 9 21 41 79 21. Champions Bayern Munich; Nurnberg, Bochum and Monchengladbach relegated; top scorer Michael Preetz (Hertha BSC), 23 goals. Season end date 29 May 1999 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20000520-bundesliga-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-20",
+  "effective": "2000-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000520-bundesliga-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_Bundesliga"
+  ],
+  "notes": "R-244: Bundesliga 1999-2000 final table (pos club P W D L GF GA Pts), as printed: 1 Bayern Munich 34 22 7 5 73 28 73; 2 Bayer Leverkusen 34 21 10 3 74 36 73; 3 Hamburger SV 34 16 11 7 63 39 59; 4 1860 Munich 34 14 11 9 55 48 53; 5 1. FC Kaiserslautern 34 15 5 14 54 59 50; 6 Hertha BSC 34 13 11 10 39 46 50; 7 VfL Wolfsburg 34 12 13 9 51 58 49; 8 VfB Stuttgart 34 14 6 14 44 47 48; 9 Werder Bremen 34 13 8 13 65 52 47; 10 SpVgg Unterhaching 34 12 8 14 40 42 44; 11 Borussia Dortmund 34 9 13 12 41 38 40; 12 SC Freiburg 34 10 10 14 45 50 40; 13 Schalke 04 34 8 15 11 42 44 39; 14 Eintracht Frankfurt 34 12 5 17 42 44 39; 15 Hansa Rostock 34 8 14 12 44 60 38; 16 SSV Ulm 1846 34 9 8 17 36 62 35; 17 Arminia Bielefeld 34 7 9 18 40 61 30; 18 MSV Duisburg 34 4 10 20 37 71 22. Champions Bayern Munich (15th Bundesliga title); SSV Ulm, Arminia Bielefeld and MSV Duisburg relegated; top scorer Martin Max (1860 Munich), 19 goals. Season end date 20 May 2000 as printed. Table checked in code and left as printed; defects: Eintracht Frankfurt: 3W+D=41 not 39 (a page misprint, a summariser slip or a points deduction the text read does not state; nothing inferred). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20010519-bundesliga-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-19",
+  "effective": "2001-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010519-bundesliga-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_Bundesliga"
+  ],
+  "notes": "R-244: Bundesliga 2000-01 final table (pos club P W D L GF GA Pts), as printed: 1 Bayern Munich 34 19 6 9 62 37 63; 2 Schalke 04 34 18 8 8 65 35 62; 3 Borussia Dortmund 34 16 10 8 62 42 58; 4 Bayer Leverkusen 34 17 6 11 54 40 57; 5 Hertha BSC 34 18 2 14 58 52 56; 6 SC Freiburg 34 15 10 9 54 37 55; 7 Werder Bremen 34 15 8 11 53 48 53; 8 1. FC Kaiserslautern 34 15 5 14 49 54 50; 9 VfL Wolfsburg 34 12 11 11 60 45 47; 10 1. FC Köln 34 12 10 12 59 52 46; 11 1860 Munich 34 12 8 14 43 55 44; 12 Hansa Rostock 34 12 7 15 34 47 43; 13 Hamburger SV 34 10 11 13 58 58 41; 14 Energie Cottbus 34 12 3 19 38 52 39; 15 VfB Stuttgart 34 9 11 14 42 49 38; 16 SpVgg Unterhaching 34 8 11 15 35 59 35; 17 Eintracht Frankfurt 34 10 5 19 41 68 35; 18 VfL Bochum 34 7 6 21 30 67 27. Champions Bayern Munich (16th Bundesliga title); Unterhaching, Eintracht Frankfurt and Bochum relegated; top scorers Sergej Barbarez (Hamburger SV) and Ebbe Sand (Schalke 04), 22 goals each. Season end date 19 May 2001 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20020504-bundesliga-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-04",
+  "effective": "2002-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020504-bundesliga-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_Bundesliga"
+  ],
+  "notes": "R-244: Bundesliga 2001-02 final table (pos club P W D L GF GA Pts), as printed: 1 Borussia Dortmund 34 21 7 6 62 33 70; 2 Bayer Leverkusen 34 21 6 7 77 38 69; 3 Bayern Munich 34 20 8 6 65 25 68; 4 Hertha BSC 34 18 7 9 61 38 61; 5 Schalke 04 34 18 7 9 52 36 61; 6 Werder Bremen 34 17 5 12 54 43 56; 7 1. FC Kaiserslautern 34 17 5 12 62 53 56; 8 VfB Stuttgart 34 13 11 10 47 43 50; 9 1860 Munich 34 15 5 14 59 59 50; 10 VfL Wolfsburg 34 13 7 14 57 49 46; 11 Hamburger SV 34 10 10 14 51 57 40; 12 Borussia Mönchengladbach 34 9 12 13 41 53 39; 13 Energie Cottbus 34 9 8 17 36 60 35; 14 Hansa Rostock 34 9 7 18 35 54 34; 15 1. FC Nürnberg 34 10 4 20 34 57 34; 16 SC Freiburg 34 7 9 18 37 64 30; 17 1. FC Köln 34 7 8 19 26 61 29; 18 FC St. Pauli 34 4 10 20 37 70 22. Champions Borussia Dortmund; SC Freiburg, 1. FC Koln and FC St. Pauli relegated; top scorers Marcio Amoroso (Borussia Dortmund) and Martin Max (1860 Munich), 18 goals each. Season end date 4 May 2002 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-19990529-ligue-1-1998-99-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-29",
+  "effective": "1999-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990529-ligue-1-1998-99-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998%E2%80%9399_French_Division_1"
+  ],
+  "notes": "R-244: French Division 1 1998-99 final table (pos club P W D L GF GA Pts), as printed: 1 Bordeaux 34 22 6 6 66 29 72; 2 Marseille 34 21 8 5 56 28 71; 3 Lyon 34 18 9 7 51 31 63; 4 Monaco 34 18 8 8 52 32 62; 5 Rennes 34 17 8 9 45 38 59; 6 Lens 34 14 7 13 46 43 49; 7 Nantes 34 12 12 10 40 34 48; 8 Montpellier 34 11 10 13 53 50 43; 9 Paris Saint-Germain 34 10 9 15 34 35 39; 10 Metz 34 9 12 13 28 37 39; 11 Nancy 34 10 9 15 35 45 39; 12 Strasbourg 34 8 14 12 30 36 38; 13 Bastia 34 10 8 16 37 46 38; 14 Auxerre 34 9 10 15 40 45 37; 15 Le Havre 34 8 11 15 23 38 35; 16 Lorient 34 8 11 15 33 49 35; 17 Sochaux 34 6 15 13 30 54 33; 18 Toulouse 34 6 11 17 24 53 29. Champions Bordeaux; Lorient, Sochaux and Toulouse relegated; top scorer Sylvain Wiltord (Bordeaux), 22 goals. Season end date 29 May 1999 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20000513-ligue-1-1999-2000-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-13",
+  "effective": "2000-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000513-ligue-1-1999-2000-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999%E2%80%932000_French_Division_1"
+  ],
+  "notes": "R-244: French Division 1 1999-2000 final table (pos club P W D L GF GA Pts), as printed: 1 Monaco 34 20 5 9 69 38 65; 2 Paris Saint-Germain 34 16 10 8 54 40 58; 3 Lyon 34 16 8 10 45 42 56; 4 Bordeaux 34 15 9 10 52 40 54; 5 Lens 34 14 7 13 42 41 49; 6 Saint-Étienne 34 13 9 12 46 47 48; 7 Sedan 34 13 9 12 43 44 48; 8 Auxerre 34 13 8 13 37 39 47; 9 Strasbourg 34 13 7 14 42 52 46; 10 Bastia 34 11 12 11 43 39 45; 11 Metz 34 9 17 8 38 33 44; 12 Nantes 34 12 7 15 39 40 43; 13 Rennes 34 12 7 15 44 48 43; 14 Troyes 34 13 4 17 36 52 43; 15 Marseille 34 9 15 10 45 45 42; 16 Nancy 34 11 9 14 43 45 42; 17 Le Havre 34 9 7 18 30 52 34; 18 Montpellier 34 7 10 17 39 50 31. Champions Monaco (7th title); Nancy, Le Havre and Montpellier relegated; top scorer Sonny Anderson (Lyon), 23 goals. Season end date 13 May 2000 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20010519-ligue-1-2000-01-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-19",
+  "effective": "2001-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010519-ligue-1-2000-01-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000%E2%80%9301_French_Division_1"
+  ],
+  "notes": "R-244: French Division 1 2000-01 final table (pos club P W D L GF GA Pts), as printed: 1 Nantes 34 21 5 8 58 36 68; 2 Lyon 34 17 13 4 57 30 64; 3 Lille 34 16 11 7 43 27 59; 4 Bordeaux 34 15 12 7 48 33 57; 5 Sedan 34 14 10 10 47 40 52; 6 Rennes 34 15 5 14 46 37 50; 7 Troyes 34 11 13 10 45 47 46; 8 Bastia 34 13 6 15 45 41 45; 9 Paris Saint-Germain 34 12 8 14 44 45 44; 10 Guingamp 34 11 11 12 40 48 44; 11 Monaco 34 12 7 15 53 50 43; 12 Metz 34 11 9 14 35 44 42; 13 Auxerre 34 11 8 15 31 41 41; 14 Lens 34 9 13 12 37 39 40; 15 Marseille 34 11 7 16 31 40 40; 16 Toulouse 34 9 10 15 34 49 37; 17 Saint-Étienne 34 8 10 16 42 56 34; 18 Strasbourg 34 7 8 19 28 61 29. Champions Nantes (8th title); Toulouse, Saint-Etienne and Strasbourg relegated; top scorer Sonny Anderson (Lyon), 22 goals. Season end date 19 May 2001 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-20020504-ligue-1-2001-02-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-04",
+  "effective": "2002-05-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020504-ligue-1-2001-02-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001%E2%80%9302_French_Division_1"
+  ],
+  "notes": "R-244: French Division 1 2001-02 final table (pos club P W D L GF GA Pts), as printed: 1 Lyon 34 20 6 8 62 32 66; 2 Lens 34 18 10 6 55 30 64; 3 Auxerre 34 16 11 7 48 38 59; 4 Paris Saint-Germain 34 15 13 6 43 24 58; 5 Lille 34 15 11 8 39 32 56; 6 Bordeaux 34 14 8 12 34 31 50; 7 Troyes 34 13 8 13 40 35 47; 8 Sochaux 34 12 10 12 41 40 46; 9 Marseille 34 11 11 12 34 39 44; 10 Nantes 34 12 7 15 35 41 43; 11 Bastia 34 12 5 17 38 44 41; 12 Rennes 34 11 8 15 40 51 41; 13 Montpellier 34 9 13 12 28 31 40; 14 Sedan 34 8 15 11 35 39 39; 15 Monaco 34 9 12 13 36 41 39; 16 Guingamp 34 9 8 17 34 57 35; 17 Metz 34 9 6 19 31 47 33; 18 Lorient 34 7 10 17 43 64 31. Champions Lyon (first league title); Metz and Lorient relegated; top scorer Djibril Cisse (Auxerre), 22 goals. Season end date 4 May 2002 as printed. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
   "id": "press-20000524-champions-league-final-real-madrid-valencia",
   "kind": "authority",
   "authority": "press",
