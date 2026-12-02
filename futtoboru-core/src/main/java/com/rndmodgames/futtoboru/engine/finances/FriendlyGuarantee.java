@@ -32,8 +32,10 @@ public final class FriendlyGuarantee {
                 || match.getMatchDateTime() == null) {
             return null;
         }
-        BigDecimal amount = ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate())
-                .visitorsTake(match.getMatchRevenue());
+        // FC-01a: the terms of the offer letter when there are any, else the visitors' economy figures
+        BigDecimal amount = match.getFriendlyTerms() != null ? match.getFriendlyTerms().take(match.getMatchRevenue())
+                : ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate())
+                        .visitorsTake(match.getMatchRevenue());
         match.setGuarantee(amount);
         if (amount.signum() <= 0) {
             return amount;

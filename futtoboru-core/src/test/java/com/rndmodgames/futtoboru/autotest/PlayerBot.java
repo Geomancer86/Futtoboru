@@ -298,6 +298,8 @@ public final class PlayerBot {
             } else if (type.equals(com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL)) {
                 decide("signings");
                 engine().getContractManager().answerProposal(null, false); // BUG-12: sign the men proposed
+            } else if (type.equals(FriendlyArranger.MESSAGE_INVITATION) && m.getActionData() instanceof Number) {
+                answerFixtureOffer(((Number) m.getActionData()).longValue()); // FC-01a: Accept / Decline
             } else if (type.startsWith("RECRUIT_")) {
                 actions.recruitmentLetters++;
                 decide("recruitment");
@@ -634,6 +636,16 @@ public final class PlayerBot {
     private static double ability(Club club, PlayerContract c) {
         Player p = ContractManager.playerOf(club, c);
         return p != null ? ContractTerms.ability(p) : 0;
+    }
+
+    /** FC-01a, the inbox's Accept / Decline of a fixture offer: seeded, three in four accepted (the arranger may still refuse). */
+    void answerFixtureOffer(long matchId) {
+        FriendlyArranger arranger = new FriendlyArranger(app);
+        if (!arranger.isOpenInvitation(matchId)) {
+            return;
+        }
+        decide("fixture-offer");
+        arranger.answerInvitation(matchId, dice("fixture-offer:" + matchId).nextDouble() < 0.75);
     }
 
     /** ArrangeFriendlyTable: a free Saturday ahead and a seeded opponent the arranger allows. */

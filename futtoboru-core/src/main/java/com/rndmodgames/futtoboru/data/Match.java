@@ -135,6 +135,9 @@ public class Match implements Serializable {
      */
     private java.math.BigDecimal guarantee;
 
+    /** FC-01a: the terms of the offer letter (guarantee, share of the gate); null for older saves and own proposals. */
+    private FriendlyTerms friendlyTerms;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -424,6 +427,14 @@ public class Match implements Serializable {
 
     public void setVenue(String venue) {
         this.venue = venue;
+    }
+
+    public FriendlyTerms getFriendlyTerms() {
+        return friendlyTerms;
+    }
+
+    public void setFriendlyTerms(FriendlyTerms friendlyTerms) {
+        this.friendlyTerms = friendlyTerms;
     }
 
     /** G-13: the visitors' guarantee of a played friendly in pounds; null until booked. */

@@ -232,6 +232,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
     /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
     private com.rndmodgames.futtoboru.data.SigningProposal proposedSignings;
+    /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
+    private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
 
@@ -461,6 +463,14 @@ public class SaveGame implements Serializable {
 
     public void setKnowledgeCounted(boolean knowledgeCounted) {
         this.knowledgeCounted = knowledgeCounted;
+    }
+
+    /** @return the FC-01a fixture offers (never null) */
+    public List<com.rndmodgames.futtoboru.data.FixtureOffer> getFixtureOffers() {
+        if (fixtureOffers == null) {
+            fixtureOffers = new ArrayList<>();
+        }
+        return fixtureOffers;
     }
 
     /** @return the offers made (never null) */
