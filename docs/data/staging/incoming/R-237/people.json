@@ -466,5 +466,122 @@
    "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
   ],
   "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 18, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team."
+ },
+ {
+  "id": "jaime-moreno-1974",
+  "firstName": "Jaime",
+  "lastName": "Moreno",
+  "born": "1974-01-19",
+  "country": "bolivia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaime_Moreno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1974-01-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the first goal in the MLS Cup 1997 final."
+ },
+ {
+  "id": "marco-etcheverry-1970",
+  "firstName": "Marco",
+  "lastName": "Etcheverry",
+  "born": "1970-09-26",
+  "country": "bolivia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Etcheverry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1970-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS Cup 1996 MVP."
+ },
+ {
+  "id": "roy-lassiter-1969",
+  "firstName": "Roy",
+  "lastName": "Lassiter",
+  "born": "1969-03-09",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roy_Lassiter",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1969-03-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tampa Bay Mutiny and D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS Golden Boot 1996 (27 goals)."
+ },
+ {
+  "id": "jerzy-podbrozny-1966",
+  "firstName": "Jerzy",
+  "lastName": "Podbrozny",
+  "born": "1966-12-17",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerzy_Podbro%C5%BCny",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1966-12-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the first goal of MLS Cup 1998."
+ },
+ {
+  "id": "piotr-nowak-1964",
+  "firstName": "Piotr",
+  "lastName": "Nowak",
+  "born": "1964-07-05",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piotr_Nowak",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1964-07-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: captain of Chicago Fire in MLS Cup 1998."
+ },
+ {
+  "id": "tony-sanneh-1971",
+  "firstName": "Tony",
+  "lastName": "Sanneh",
+  "born": "1971-06-01",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tony_Sanneh",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1971-06-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scorer in MLS Cup 1996 and 1997."
+ },
+ {
+  "id": "eddie-pope-1973",
+  "firstName": "Eddie",
+  "lastName": "Pope",
+  "born": "1973-12-24",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eddie_Pope",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1973-12-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the golden goal of MLS Cup 1996."
+ },
+ {
+  "id": "zach-thornton-1973",
+  "firstName": "Zach",
+  "lastName": "Thornton",
+  "born": "1973-10-10",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zach_Thornton",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1973-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: goalkeeper in MLS Cup 1998."
+ },
+ {
+  "id": "carlos-valderrama-1961",
+  "firstName": "Carlos",
+  "lastName": "Valderrama",
+  "born": "1961-09-02",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Valderrama",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-237: birth 1961-09-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tampa Bay Mutiny, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: MLS MVP 1996."
  }
 ]

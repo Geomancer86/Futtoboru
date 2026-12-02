@@ -6893,5 +6893,120 @@
    "https://en.wikipedia.org/wiki/1997%E2%80%9398_Asian_Club_Championship"
   ],
   "notes": "R-237: 1997-98 Asian Club Championship (Hong Kong Stadium). Semi-finals 3 April 1998: Persepolis 0-2 Dalian Wanda (Wang Tao 32', Hao Haidong 63'); Pohang Steelers 1-0 Al-Hilal (Park Tae-ha 45'). Third place 5 April 1998: Persepolis 1-4 Al-Hilal (scorers not listed). Final 5 April 1998: Dalian Wanda 0-0 Pohang Steelers after extra time; Pohang won 6-5 on penalties. Pohang Steelers champions for a second consecutive year. Attendances not listed."
+ },
+ {
+  "id": "press-1994-1231-us-open-cup-1994-final-greek-american-a-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-12-31",
+  "effective": "1994-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-1231-us-open-cup-1994-final-greek-american-a-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-237: U.S. Open Cup 1994 final: Greek-American A.C. 3-0 Bavarian Leinenkugel at UGH Field, Oakford, Pennsylvania. Att. 7,234. (second title as printed). Date and scorers not printed (list page; date is a placeholder, year certainty)."
+ },
+ {
+  "id": "press-1995-1231-us-open-cup-1995-final-richmond-kickers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-12-31",
+  "effective": "1995-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-1231-us-open-cup-1995-final-richmond-kickers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-237: U.S. Open Cup 1995 final: Richmond Kickers 1-1 El Paso Patriots at SISD Stadium, El Paso, Texas. Att. 7,378. after penalties 4-2; the page text calls Richmond the first professional winner of the modern era. Date and scorers not printed (list page; date is a placeholder, year certainty)."
+ },
+ {
+  "id": "press-1996-1231-us-open-cup-1996-final-d-c-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-31",
+  "effective": "1996-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1231-us-open-cup-1996-final-d-c-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-237: U.S. Open Cup 1996 final: D.C. United 3-0 Rochester Rhinos at Robert F. Kennedy Stadium, Washington, D.C.. Att. 7,234. MLS-and-Cup double; the attendance equals the 1994 figure on the page (possible copy error). Date and scorers not printed (list page; date is a placeholder, year certainty)."
+ },
+ {
+  "id": "press-1997-1231-us-open-cup-1997-final-dallas-burn",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-12-31",
+  "effective": "1997-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1231-us-open-cup-1997-final-dallas-burn",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-237: U.S. Open Cup 1997 final: Dallas Burn 0-0 D.C. United at Carroll Stadium, Indianapolis, Indiana. Att. 9,766. after penalties 5-3. Date and scorers not printed (list page; date is a placeholder, year certainty)."
+ },
+ {
+  "id": "press-1998-1231-us-open-cup-1998-final-chicago-fire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-31",
+  "effective": "1998-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1231-us-open-cup-1998-final-chicago-fire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-237: U.S. Open Cup 1998 final: Chicago Fire 2-1 Columbus Crew at Soldier Field, Chicago, Illinois. Att. 18,615. after extra time; Chicago's double with MLS Cup. Date and scorers not printed (list page; date is a placeholder, year certainty)."
  }
 ]
