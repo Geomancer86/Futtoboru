@@ -1,0 +1,462 @@
+[
+ {
+  "id": "press-19990620-brazil-paulista-1999-corinthians-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-20",
+  "effective": "1999-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990620-brazil-paulista-1999-corinthians-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1999"
+  ],
+  "notes": "R-243: Campeonato Paulista 1999: champion Corinthians ('23º título' as printed), runner-up Palmeiras; season 23 January to 20 June 1999, 162 matches, 555 goals (3.43 a match). Semi-finals (two legs): Palmeiras 3-3 Santos (2-1, 1-2; Palmeiras through 'for having a better season record' as printed), Corinthians 5-1 São Paulo (4-0, 1-1); no dates or venues printed. Final: first leg 13 June 1999, Estádio do Morumbi, São Paulo, Corinthians 3-0 Palmeiras (Edílson, Marcelinho Carioca, Dinei; Palmeiras 'poupou os titulares', rested its regulars); second leg 20 June 1999, Estádio do Morumbi, Corinthians 2-2 Palmeiras (Marcelinho Carioca 34', Edílson 74' for Corinthians; Evair 36' and 39' for Palmeiras), referee Paulo César de Oliveira; aggregate not printed. Top scorer Alex (Mogi Mirim), 12 goals. Relegated: Ituano and São José. The page prints no table for the first phase or the Quadrangular da Morte and none for second-phase groups 1 and 2; points a win not printed (3 assumed by the check only). Columns J, V, E, D, GP, GC. Segunda fase, Grupo 3 (1999) (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 16 12-3-1 46:18 39; 2. Palmeiras 16 9-5-2 32:22 32; 3. Portuguesa 16 9-3-4 29:25 30; 4. Rio Branco 16 6-1-9 36:31 19; 5. Inter de Limeira 16 5-4-7 27:36 19; 6. Matonense 16 5-2-9 25:32 17 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 195 differs from sum GA 164]. Segunda fase, Grupo 4 (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Santos 16 9-4-3 37:22 31; 2. Corinthians 16 8-2-6 31:27 26; 3. União Barbarense 16 6-3-7 29:26 21; 4. Mogi Mirim 16 4-5-7 18:32 17; 5. Guarani 16 3-3-10 21:32 12; 6. Portuguesa Santista 16 1-3-12 11:39 6 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 147 differs from sum GA 178]."
+ },
+ {
+  "id": "press-20000617-brazil-carioca-2000-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-17",
+  "effective": "2000-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000617-brazil-carioca-2000-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2000"
+  ],
+  "notes": "R-243: Campeonato Carioca 2000: champion Flamengo ('bicampeão', 26th title as printed), runner-up Vasco da Gama; season 11 March to 17 June, 113 matches, 345 goals (3.05 a match), 12 teams, organised by FERJ. Final at the Maracanã: first leg 11 June, 18:30, Flamengo 3-0 Vasco da Gama (referee Ubiraci Damásio; Athirson 74', Fábio Baiano 86', Beto 90' as listed); second leg 17 June, 16:00, Vasco da Gama 1-2 Flamengo (referee Aloísio Viug as listed; Viola 41', Reinaldo 49', Tuta 56' as listed). The page lists the scorers in the Vasco da Gama line-up of the first leg and does not say which team each scorer belongs to; the lead says Reinaldo and Tuta scored for Flamengo while the match box lists them with Vasco; kept as printed. Top scorer Romário (Vasco da Gama), 19 goals. Relegated: Serrano and Itaperuna. Biggest win Vasco da Gama 6-0 Americano, São Januário, 26 March. Points a win not printed. The year 2000 is from the page title; the fetch summary did not print the year of the dates. Columns GC for GA. Fase seletiva, Grupo A (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Madureira 8 5-2-1 16:10 17; 2. América 8 3-4-1 15:9 13; 3. Olaria 8 3-1-4 12:15 10; 4. Bangu 8 3-1-4 9:12 10; 5. Itaperuna 8 1-4-3 10:16 7 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Fase seletiva, Grupo B (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Americano 8 5-1-2 12:7 16; 2. Friburguense 8 4-2-2 13:7 14; 3. Volta Redonda 8 3-1-4 7:9 10; 4. Cabo Frio 8 2-2-4 7:11 8; 5. Serrano 8 2-2-4 8:13 8 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Taça Guanabara (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 11 10-1-0 35:5 31; 2. Botafogo 11 8-2-1 26:10 26; 3. Flamengo 11 7-2-2 31:12 23; 4. Americano 11 4-4-3 19:23 16; 5. Fluminense 11 3-4-4 13:12 13; 6. Madureira 11 3-4-4 14:18 13; 7. Olaria 11 4-1-6 15:23 13; 8. América 11 2-5-4 11:18 11; 9. Bangu 11 3-2-6 11:19 11; 10. Friburguense 11 2-5-4 10:18 11; 11. Volta Redonda 11 1-3-7 9:19 6; 12. Cabo Frio 11 0-5-6 4:21 5 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Taça Rio (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 9 7-1-1 25:12 22; 2. Vasco 9 5-2-2 21:10 17; 3. Botafogo 9 5-2-2 17:10 17; 4. Fluminense 9 5-1-3 17:16 16; 5. Bangu 9 2-4-3 13:16 10; 6. Americano 9 3-1-5 10:13 10; 7. Olaria 9 3-1-5 12:18 10; 8. Friburguense 9 2-3-4 9:13 9; 9. América 9 2-3-4 12:17 9; 10. Madureira 9 1-2-6 5:16 5 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-19991216-chile-chilean-primera-division-1999-universidad-de-chile-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-16",
+  "effective": "1999-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991216-chile-chilean-primera-division-1999-universidad-de-chile-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1999"
+  ],
+  "notes": "R-243: Primera División de Chile 1999: champion Universidad de Chile ('10º Título' as printed), runner-up Universidad Católica; third Cobreloa, fourth Colo-Colo; season 27 February to 16 December 1999 (the date used is the season end, no deciding match is dated), 352 matches, 1,126 goals (3.2 a match). Top scorer Mario Núñez (O'Higgins), 34 goals. Promoted directly: Unión Española and Santiago Wanderers. Relegated directly: Rangers and Deportes La Serena. Promotion play-off (19 and 22 December 1999): Provincial Osorno 4-3 Cobresal (Estadio Parque Schott, Osorno; Muñoz 41', Olea 65' and 66', Soto 83'; Retamal 24' and 69', Nuñez 59'; referee Eduardo Gamboa) and Cobresal 2-3 Provincial Osorno (Estadio El Cobre, El Salvador; Cisternas 15', Nuñez 70'; Olea 45', Díaz 51', Muñoz 60'; referee Rubén Selman), global 5-7, Osorno promoted and Cobresal relegated; Everton 1-0 Deportes Iquique (Estadio Sausalito, Viña del Mar; Riep 30') and Deportes Iquique 0-1 Everton (Estadio Tierra de Campeones, Iquique; Pereyra 7'), global 0-2, Everton promoted and Iquique relegated. Points a win not printed; no deduction printed. The liguilla tables print points and goals that run on from the regular season (goal columns cumulative, points not equal to 3W+D); the page does not explain and the flags are kept as printed. Columns PJ, G, E, P, GF, GC. Fase regular (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 30 23-6-1 66:27 75; 2. Universidad Católica 30 19-7-4 67:31 64; 3. Cobreloa 30 16-8-6 62:29 56; 4. Colo-Colo 30 13-10-7 45:37 49; 5. Audax Italiano 30 11-8-11 42:37 41; 6. Huachipato 30 11-8-11 46:47 41; 7. Palestino 30 11-6-13 48:53 39; 8. Santiago Morning 30 10-8-12 41:41 38; 9. Deportes Puerto Montt 30 10-8-12 52:55 38; 10. O'Higgins 30 11-5-14 47:59 38; 11. Deportes Concepción 30 9-8-13 38:41 35; 12. Cobresal 30 9-8-13 39:45 35; 13. Deportes Iquique 30 8-8-14 37:47 32; 14. Coquimbo Unido 30 6-10-14 44:70 28; 15. Rangers 30 6-6-18 26:52 24; 16. Deportes La Serena 30 4-12-14 30:59 24 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Liguilla por el campeonato (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 14 8-4-2 90:43 47; 2. Universidad Católica 14 8-4-2 102:50 44; 3. Cobreloa 14 8-2-4 94:49 40; 4. Colo-Colo 14 5-3-6 62:57 30; 5. Santiago Morning 14 3-6-5 65:66 25; 6. Palestino 14 4-3-7 73:88 25; 7. Audax Italiano 14 3-4-7 59:60 23; 8. Huachipato 14 2-4-8 62:79 20 [checked in code (3 points a win, draws 1); results=P holds; flags (kept as printed): points differ from the rule for Universidad de Chile printed 47, 3W+D=28; Universidad Católica printed 44, 3W+D=28; Cobreloa printed 40, 3W+D=26; Colo-Colo printed 30, 3W+D=18; Santiago Morning printed 25, 3W+D=15; Palestino printed 25, 3W+D=15; Audax Italiano printed 23, 3W+D=13; Huachipato printed 20, 3W+D=10; sum GF 607 differs from sum GA 492]. Liguilla por la permanencia (1999) (columns: team, played, W-D-L, GF:GA, points): 1. O'Higgins 44 18-8-18 77:86 62; 2. Deportes Concepción 44 16-12-16 60:59 60; 3. Coquimbo Unido 44 15-14-15 77:84 59; 4. Deportes Puerto Montt 44 14-12-18 71:84 54; 5. Cobresal 44 14-11-19 64:74 53; 6. Deportes Iquique 44 13-12-19 65:72 51; 7. Rangers 44 10-8-26 52:78 38; 8. Deportes La Serena 44 7-12-25 53:97 33 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 519 differs from sum GA 634]."
+ },
+ {
+  "id": "press-19991219-colombia-colombian-categoria-primera-a-1999-atletico-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-19",
+  "effective": "1999-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991219-colombia-colombian-categoria-primera-a-1999-atletico-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1999"
+  ],
+  "notes": "R-243: Campeonato colombiano 1999: champion Atlético Nacional ('7º título' as printed), after the annual final against América de Cali: first leg 16 December 1999, Estadio Pascual Guerrero, Cali, 42,000, América de Cali 1-1 Atlético Nacional (Jairo Castillo 34', Oswaldo Mackenzie 87'); second leg 19 December (the match box prints 20 December 1999), Estadio Atanasio Girardot, Medellín, 48,000, Atlético Nacional 0-0 América de Cali, Atlético Nacional winning the penalty shoot-out 4-2 (kickers in a table on the page, not staged). The Finalización final was Independiente Medellín 0-0 Atlético Nacional (8 December) and Atlético Nacional 1-0 Independiente Medellín (12 December, scorers not printed), both in Medellín. The page's infobox gives the season as 7 February to 12 December and the lead text up to 19 December; 380 matches, 997 goals (printed as 2.623 a match, 997/380 = 2.62). Top scorer Sergio Galván Rey (Once Caldas), 26 goals. The page lists two relegated clubs, Deportivo Unicosta ('peor promedio acumulado') and Unión Magdalena (category-change table), and two promoted, Deportivo Pasto and Real Cartagena; it does not reconcile them. Points a win not printed. Columns Pts, PJ, G, E, P. Torneo Apertura (1999) (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 22 11-7-4 42:27 40; 2. Atlético Nacional 22 9-9-4 25:18 36; 3. Once Caldas 22 9-7-6 35:19 34; 4. Junior 22 9-7-6 34:34 34; 5. Deportes Tolima 22 7-11-4 25:20 32; 6. Deportivo Cali 22 9-4-9 37:41 31; 7. Cortuluá 22 8-7-7 31:31 31; 8. Independiente Medellín 22 6-12-4 26:20 30; 9. Atlético Bucaramanga 22 5-12-5 30:24 27; 10. Santa Fe 22 6-8-8 23:26 26; 11. Millonarios 22 5-10-7 25:34 25; 12. Deportivo Pasto 22 4-13-5 32:32 25; 13. Deportes Quindío 22 6-6-10 32:40 24; 14. Envigado 22 6-4-12 21:32 22; 15. Unión Magdalena 22 4-10-8 31:38 22; 16. Atlético Huila 22 3-11-8 18:31 20 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Finalización (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Millonarios 22 10-12-0 31:14 42; 2. Cortuluá 22 10-8-4 29:19 38; 3. Independiente Medellín 22 10-5-7 32:29 35; 4. Junior 22 10-5-7 27:24 35; 5. Deportivo Cali 22 9-7-6 30:23 34; 6. Atlético Nacional 22 9-7-6 31:25 34; 7. Once Caldas 22 8-10-4 37:24 34; 8. Deportivo Pasto 22 10-2-10 33:33 32; 9. Atlético Bucaramanga 22 9-4-9 25:25 31; 10. América de Cali 22 7-8-7 28:26 29; 11. Envigado 22 8-4-10 25:33 28; 12. Deportes Tolima 22 8-3-11 26:27 27; 13. Santa Fe 22 5-8-9 25:30 23; 14. Unión Magdalena 22 5-7-10 22:31 22; 15. Deportes Quindío 22 4-6-12 25:45 18; 16. Atlético Huila 22 4-4-14 22:43 16 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 448 differs from sum GA 451]. Cuadrangulares semifinales, Grupo A (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 6 3-2-1 10:9 11; 2. Deportivo Cali 6 3-1-2 12:8 10; 3. Millonarios 6 1-2-3 7:10 5; 4. Once Caldas 6 0-5-1 5:7 5 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Cuadrangulares semifinales, Grupo B (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Atlético Nacional 6 5-0-1 14:10 15; 2. Junior 6 3-1-2 11:10 10; 3. Cortuluá 6 2-2-2 10:10 8; 4. Deportivo Pasto 6 0-1-5 7:12 1 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-19991231-uruguay-uruguayan-primera-division-1999-penarol-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-31",
+  "effective": "1999-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991231-uruguay-uruguayan-primera-division-1999-penarol-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-243: Uruguayan Primera División 1999 (en Wikipedia): champion Peñarol after a play-off with Nacional, the two level on 63 points in the overall table; the page prints the series as 1-1, 1-1 and 2-1 without dates or venues (the order of the scores and which side won each are not printed; Peñarol is the champion). Apertura won by Nacional (34 points), Clausura by Peñarol (38 points). The date is a year-end placeholder (no date printed). Runner-up, relegated, qualifiers and points a win are not printed; no deduction or footnote printed. Apertura (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 14 11-1-2 35:10 34; 2. Defensor Sporting 14 10-3-1 40:16 33; 3. Danubio 14 8-2-4 39:24 26; 4. Bella Vista 14 7-5-2 25:15 26; 5. Peñarol 14 7-4-3 24:13 25; 6. Cerro 14 7-0-7 24:30 21; 7. Rentistas 14 4-5-5 15:14 17; 8. Huracán Buceo 14 4-5-5 17:27 17; 9. Deportivo Maldonado 14 4-4-6 22:25 16; 10. River Plate 14 4-4-6 14:21 16; 11. Frontera Rivera 14 3-4-7 16:20 13; 12. Tacuarembó 14 4-1-9 12:23 13; 13. Paysandú Bella Vista 14 3-4-7 9:21 13; 14. Rampla Juniors 14 3-2-9 9:25 11; 15. Liverpool 14 0-8-6 5:22 8 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Clausura (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 14 12-2-0 47:12 38; 2. Nacional 14 9-2-3 30:17 29; 3. Danubio 14 8-4-2 25:16 28; 4. Defensor Sporting 14 7-4-3 20:14 25; 5. Huracán Buceo 14 7-3-4 17:17 24; 6. Liverpool 14 5-5-4 18:12 20; 7. River Plate 14 5-5-4 22:21 20; 8. Bella Vista 14 5-4-5 21:23 19; 9. Frontera Rivera 14 5-2-7 23:22 17; 10. Cerro 14 4-4-6 13:17 16; 11. Paysandú Bella Vista 14 3-6-5 16:26 15; 12. Rampla Juniors 14 5-0-9 19:31 15; 13. Deportivo Maldonado 14 3-5-6 17:29 14; 14. Tacuarembó 14 0-4-10 8:20 4; 15. Rentistas 14 0-4-10 8:27 4 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Overall table (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 28 19-6-3 71:25 63; 2. Nacional 28 20-3-5 65:27 63; 3. Defensor Sporting 28 17-7-4 60:30 58; 4. Danubio 28 16-6-6 64:40 54; 5. Bella Vista 28 12-9-7 46:38 45; 6. Huracán Buceo 28 11-8-9 34:44 41; 7. Cerro 28 11-4-13 37:47 37; 8. River Plate 28 9-9-10 36:42 36; 9. Frontera Rivera 28 8-6-14 39:42 30; 10. Deportivo Maldonado 28 7-9-12 39:54 30; 11. Liverpool 28 5-13-10 23:34 28; 12. Paysandú Bella Vista 28 6-10-12 25:47 28; 13. Rampla Juniors 28 8-2-18 28:56 26; 14. Rentistas 28 4-9-15 23:41 21; 15. Tacuarembó 28 4-5-19 20:43 17 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20001217-chile-chilean-primera-division-2000-universidad-de-chile-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-17",
+  "effective": "2000-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001217-chile-chilean-primera-division-2000-universidad-de-chile-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_2000"
+  ],
+  "notes": "R-243: Primera División de Chile 2000: champion Universidad de Chile ('11º Título' as printed), runner-up Cobreloa; season 15 April to 17 December 2000 (the date used is the season end, no deciding match is dated), 240 matches, 697 goals (printed 2.9 a match). Top scorer Pedro González (Universidad de Chile), 26 goals. Relegated: Everton and Provincial Osorno (infobox and text). Promoted: the infobox says Unión San Felipe and Rangers, while the 'Ascendidos' table on the same page lists Unión Española, Santiago Wanderers, Everton and Provincial Osorno; the page is inconsistent and nothing is resolved here. Liguilla Pre-Libertadores (bracket only, no dates or scorers): semi-finals Santiago Morning 1-2 Universidad Católica and Audax Italiano 0-1 Deportes Concepción; final in Talca, Universidad Católica 2-3 Deportes Concepción (Luis Chavarría the late goal in extra time, per the text). Points a win not printed. Columns PJ, G, E, P. Tabla final (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 30 18-7-5 62:27 61; 2. Cobreloa 30 15-7-8 53:36 52; 3. Colo-Colo 30 13-10-7 58:46 49; 4. Unión Española 30 13-9-8 43:38 48; 5. Universidad Católica 30 11-11-8 51:42 44; 6. Deportes Concepción 30 11-10-9 28:30 43; 7. Santiago Wanderers 30 10-11-9 47:46 41; 8. Audax Italiano 30 11-7-12 38:34 40; 9. Palestino 30 11-7-12 45:44 40; 10. Santiago Morning 30 10-8-12 47:54 38; 11. Coquimbo Unido 30 9-10-11 36:47 37; 12. O'Higgins 30 10-6-14 43:52 36; 13. Huachipato 30 9-7-14 44:48 34; 14. Deportes Puerto Montt 30 9-7-14 42:54 34; 15. Everton 30 8-9-13 41:53 33; 16. Provincial Osorno 30 5-8-17 37:64 23 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20011209-chile-chilean-primera-division-2001-santiago-wanderers-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-09",
+  "effective": "2001-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011209-chile-chilean-primera-division-2001-santiago-wanderers-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_2001"
+  ],
+  "notes": "R-243: Primera División de Chile 2001: champion Santiago Wanderers ('3º Título' as printed), runner-up Universidad Católica; season 3 March to 9 December 2001 (the date used is the season end, no deciding match is dated), 240 matches, goal total not printed. Top scorer Héctor Tapia (Colo-Colo), 24 goals. Liguilla Pre-Libertadores won by Cobreloa (Libertadores 2002); the printed bracket entries (Huachipato 3 0, Cobreloa 2 3, Cobreloa 4 2, Universidad de Chile 4 1, Palestino 1 1, Universidad de Chile 0 3) carry no round or leg labels, so no tie is paired. Relegated: the league table puts O'Higgins (15th) and Deportes Puerto Montt (16th) last, while the 'Ascensos y descensos' table names Everton and Provincial Osorno (15th and 16th); promoted: that table names Unión San Felipe and Rangers, the infobox Deportes Temuco and Cobresal; the page is inconsistent and nothing is resolved here. Points a win not printed. Columns PJ, G, E, P. Tabla de posiciones (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Santiago Wanderers 30 20-6-4 65:32 66; 2. Universidad Católica 30 18-6-6 60:29 60; 3. Universidad de Chile 30 17-6-7 53:33 57; 4. Colo-Colo 30 16-8-6 63:37 56; 5. Cobreloa 30 13-9-8 39:28 48; 6. Palestino 30 14-6-10 44:43 48; 7. Huachipato 30 12-10-8 58:42 46; 8. Unión San Felipe 30 10-10-10 45:39 40; 9. Unión Española 30 10-7-13 46:63 37; 10. Coquimbo Unido 30 9-8-13 29:39 35; 11. Audax Italiano 30 10-2-18 27:40 32; 12. Deportes Concepción 30 8-8-14 35:51 32; 13. Rangers 30 6-12-12 38:46 30; 14. Santiago Morning 30 7-7-16 47:67 28; 15. O'Higgins 30 7-4-19 39:64 25; 16. Deportes Puerto Montt 30 4-9-17 31:66 21 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20001217-colombia-colombian-categoria-primera-a-2000-america-de-cali-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-17",
+  "effective": "2000-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001217-colombia-colombian-categoria-primera-a-2000-america-de-cali-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_2000"
+  ],
+  "notes": "R-243: Campeonato colombiano 2000: champion América de Cali ('10.º título' as printed); the page names no runner-up in text. Season 12 February to 17 December 2000, 364 matches, 972 goals (printed 2.670 a match). Decided in a final cuadrangular of four (the deciding date, 17 December, is the last round): 29 November Santa Fe 2-1 Deportes Tolima, América de Cali 2-0 Junior; 3 December Junior 4-3 Santa Fe, Deportes Tolima 1-0 América de Cali; 6 December Santa Fe 1-0 América de Cali, Junior 1-0 Deportes Tolima; 10 December América de Cali 3-1 Santa Fe, Deportes Tolima 0-0 Junior; 13 December Junior 0-0 América de Cali, Deportes Tolima 3-1 Santa Fe; 17 December América de Cali 2-0 Deportes Tolima, Santa Fe 1-1 Junior (venues and scorers not printed). Top scorer Carlos Castro (Millonarios), 24 goals. Relegated: the 'Relevo anual de clubes' names Unión Magdalena, the 'Cambios de categoría' table and infobox Deportes Quindío; promoted: Real Cartagena (Relevo) or Deportivo Pereira (Cambios); not resolved. Points a win not printed. The Reclasificación is the sum of Apertura and Finalización. Columns PJ, G, E, P. Torneo Apertura (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Cali 22 11-7-4 36:22 40; 2. América de Cali 22 11-5-6 42:22 38; 3. Deportes Tolima 22 11-3-8 36:29 36; 4. Millonarios 22 8-9-5 32:27 33; 5. Atlético Nacional 22 9-5-8 35:29 32; 6. Junior 22 9-5-8 33:27 32; 7. Cortuluá 22 9-5-8 30:31 32; 8. Envigado 22 8-8-6 30:25 32; 9. Independiente Santa Fe 22 8-7-7 32:30 31; 10. Real Cartagena 22 7-6-9 21:23 27; 11. Atlético Huila 22 6-9-7 21:27 27; 12. Once Caldas 22 6-9-7 24:31 27; 13. Independiente Medellín 22 6-8-8 28:34 26; 14. Deportivo Pasto 22 6-4-12 27:44 22; 15. Atlético Bucaramanga 22 5-6-11 16:28 21; 16. Deportes Quindío 22 5-6-11 24:38 21 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Finalización (2000) (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 22 14-6-2 40:20 48; 2. Independiente Santa Fe 22 13-4-5 33:22 43; 3. Junior 22 10-8-4 37:23 38; 4. Millonarios 22 9-9-4 32:23 36; 5. Deportes Tolima 22 10-3-9 31:25 33; 6. Once Caldas 22 9-6-7 29:19 33; 7. Atlético Nacional 22 8-4-10 31:34 28; 8. Deportivo Pasto 22 7-7-8 29:28 28; 9. Independiente Medellín 22 7-6-9 28:30 27; 10. Atlético Bucaramanga 22 7-6-9 23:30 27; 11. Atlético Huila 22 8-2-12 29:39 26; 12. Envigado 22 7-5-10 31:38 26; 13. Real Cartagena 22 6-6-10 23:28 24; 14. Deportes Quindío 22 6-6-10 26:38 24; 15. Deportivo Cali 22 5-6-11 31:42 21; 16. Cortuluá 22 3-10-9 25:39 19 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Reclasificación (2000) (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 44 25-11-8 82:42 86; 2. Independiente Santa Fe 44 21-11-12 65:52 74; 3. Junior 44 19-13-12 70:50 70; 4. Deportes Tolima 44 21-6-17 67:54 69; 5. Millonarios 44 17-18-9 64:50 69; 6. Deportivo Cali 44 16-13-15 67:64 61; 7. Atlético Nacional 44 17-9-18 66:63 60; 8. Once Caldas 44 15-15-14 53:50 60; 9. Envigado 44 15-13-16 61:63 58; 10. Atlético Huila 44 14-11-19 50:66 53; 11. Independiente Medellín 44 13-14-17 56:64 53; 12. Real Cartagena 44 13-12-19 44:51 51; 13. Cortuluá 44 12-15-17 55:70 51; 14. Deportivo Pasto 44 13-11-20 56:72 50; 15. Atlético Bucaramanga 44 12-12-20 39:58 48; 16. Deportes Quindío 44 11-12-21 50:76 45 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Cuadrangular final (2000) (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 6 3-1-2 7:3 10; 2. Junior 6 2-3-1 6:6 9; 3. Deportes Tolima 6 2-1-3 5:6 7; 4. Independiente Santa Fe 6 2-1-3 9:12 7 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20011219-colombia-colombian-categoria-primera-a-2001-america-de-cali-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-19",
+  "effective": "2001-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011219-colombia-colombian-categoria-primera-a-2001-america-de-cali-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_2001"
+  ],
+  "notes": "R-243: Campeonato colombiano 2001: champion América de Cali ('11.º título' as printed; aggregate 3-0), runner-up Independiente Medellín. Final: 16 December 2001 in Medellín, Independiente Medellín 0-1 América de Cali; 19 December in Cali, América de Cali 2-0 Independiente Medellín (stadiums and scorers not printed). Season 10 February to 19 December 2001, 378 matches, 927 goals (printed 2.452 a match). Top scorers Carlos Castro (Millonarios) and Jorge Horacio Serna (Independiente Medellín), 29 each. Relegated: Deportes Quindío (Relevo section), while the 'Cambios de categoría' table lists 'Ninguno' and the infobox 'No hubo'; promoted: Deportivo Pereira (Relevo and infobox), while the table lists Deportes Quindío and Unión Magdalena; not resolved. Points a win not printed. The Reclasificación is the sum of both tournaments. Columns PJ, G, E, P. Torneo Apertura (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Cortuluá 22 12-6-4 30:19 42; 2. Deportivo Cali 22 11-5-6 31:21 38; 3. Once Caldas 22 11-5-6 35:27 38; 4. Deportes Tolima 22 11-3-8 34:28 36; 5. Independiente Medellín 22 9-7-6 40:25 34; 6. Independiente Santa Fe 22 9-7-6 28:23 34; 7. América de Cali 22 10-3-9 37:39 33; 8. Junior 22 8-7-7 22:23 31; 9. Millonarios 22 8-4-10 29:23 28; 10. Envigado 22 7-7-8 26:30 28; 11. Deportivo Pereira 22 8-3-11 26:34 27; 12. Atlético Nacional 22 7-5-10 18:28 26; 13. Real Cartagena 22 7-4-11 23:28 25; 14. Atlético Huila 22 6-4-12 28:40 22; 15. Atlético Bucaramanga 22 4-10-8 10:18 22; 16. Deportivo Pasto 22 5-6-11 23:34 21 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Finalización (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 22 12-7-3 36:16 43; 2. Millonarios 22 11-4-7 37:31 37; 3. Atlético Nacional 22 10-7-5 30:18 37; 4. Deportivo Cali 22 10-6-6 34:25 36; 5. América de Cali 22 10-5-7 31:23 35; 6. Deportivo Pasto 22 9-8-5 21:27 35; 7. Envigado 22 9-6-7 37:36 33; 8. Deportes Tolima 22 8-8-6 28:24 32; 9. Independiente Santa Fe 22 9-2-11 29:29 29; 10. Independiente Medellín 22 8-5-9 24:23 29; 11. Deportivo Pereira 22 7-5-10 19:31 26; 12. Junior 22 6-7-9 27:29 25; 13. Cortuluá 22 5-8-9 23:28 23; 14. Real Cartagena 22 4-9-9 20:31 21; 15. Atlético Huila 22 5-5-12 20:36 20; 16. Atlético Bucaramanga 22 4-6-12 17:26 18 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Reclasificación (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Once Caldas 44 23-12-9 71:43 81; 2. Deportivo Cali 44 21-11-12 65:46 74; 3. América de Cali 44 20-8-16 68:62 68; 4. Deportes Tolima 44 19-11-14 62:52 68; 5. Millonarios 44 19-8-17 66:54 65; 6. Cortuluá 44 17-14-13 53:47 65; 7. Independiente Santa Fe 44 18-9-17 57:52 63; 8. Independiente Medellín 44 17-12-15 64:48 63; 9. Atlético Nacional 44 17-12-15 48:46 63; 10. Envigado 44 16-13-15 63:66 61; 11. Junior 44 14-14-16 49:52 56; 12. Deportivo Pasto 44 14-14-16 44:61 56; 13. Deportivo Pereira 44 15-8-21 45:65 53; 14. Real Cartagena 44 11-13-20 43:59 46; 15. Atlético Huila 44 11-9-24 48:76 42; 16. Atlético Bucaramanga 44 8-16-20 27:44 40 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Cuadrangular semifinal, Grupo A (2001) (columns: team, played, W-D-L, GF:GA, points): 1. América de Cali 6 2-4-0 8:5 10; 2. Once Caldas 6 2-3-1 10:10 9; 3. Independiente Santa Fe 6 1-5-0 6:4 8; 4. Millonarios 6 0-2-4 3:8 2 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Cuadrangular semifinal, Grupo B (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Independiente Medellín 6 3-2-1 9:5 11; 2. Cortuluá 6 3-1-2 5:5 10; 3. Deportivo Cali 6 2-2-2 5:5 8; 4. Deportes Tolima 6 1-1-4 5:9 4 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20001231-uruguay-uruguayan-primera-division-2000-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-31",
+  "effective": "2000-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001231-uruguay-uruguayan-primera-division-2000-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-243: Uruguayan Primera División 2000 (en Wikipedia): champion Nacional, who beat Peñarol in a play-off printed as 'Nacional 1-0; 1-1 Peñarol' (no dates or venues); Nacional topped the overall table with 81 points against Peñarol 78. The date is a year-end placeholder (no date printed). Runner-up, relegated, qualifiers and points a win not printed. Villa Española withdrew in the Clausura (printed as '(W) Withdrew', 0 played, no results) and its overall row (17 played) is only the Apertura. The page prints no deduction. Apertura (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 17 14-2-1 42:14 44; 2. Danubio 17 11-3-3 45:22 36; 3. Defensor Sporting 17 11-3-3 40:22 36; 4. Peñarol 17 11-3-3 39:26 36; 5. Cerro 17 8-4-5 39:30 28; 6. Rentistas 17 8-4-5 31:24 28; 7. Bella Vista 17 6-5-6 29:27 23; 8. Tacuarembó 17 5-8-4 21:23 23; 9. Deportivo Maldonado 17 7-1-9 25:32 22; 10. River Plate 17 4-6-7 30:32 18; 11. Racing Montevideo 17 5-3-9 25:33 18; 12. Juventud Las Piedras 17 4-6-7 17:25 18; 13. Rocha 17 4-6-7 30:41 18; 14. Liverpool 17 5-3-9 19:30 18; 15. Paysandú Bella Vista 17 5-2-10 22:30 17; 16. Frontera Rivera 17 4-3-10 25:39 15; 17. Villa Española 17 3-5-9 24:40 14; 18. Huracán Buceo 17 3-3-11 20:33 12 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Clausura (2000), Villa Española withdrew (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 16 13-3-0 35:11 42; 2. Defensor Sporting 16 12-4-0 44:13 40; 3. Nacional 16 11-4-1 28:11 37; 4. Danubio 16 7-7-2 36:15 28; 5. Tacuarembó 16 7-4-5 23:17 25; 6. River Plate 16 6-4-6 25:30 22; 7. Cerro 16 5-5-6 23:24 20; 8. Racing Montevideo 16 5-5-6 21:24 20; 9. Bella Vista 16 5-4-7 27:34 19; 10. Rentistas 16 4-5-7 15:23 17; 11. Juventud Las Piedras 16 4-4-8 18:23 16; 12. Paysandú Bella Vista 16 3-6-7 18:24 15; 13. Huracán Buceo 16 3-5-8 17:26 14; 14. Deportivo Maldonado 16 3-5-8 17:27 14; 15. Frontera Rivera 16 4-2-10 21:37 14; 16. Rocha 16 4-2-10 20:36 14; 17. Liverpool 16 2-7-7 12:25 13 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Overall table (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 33 25-6-2 70:25 81; 2. Peñarol 33 24-6-3 74:37 78; 3. Defensor Sporting 33 23-7-3 84:35 76; 4. Danubio 33 18-10-5 81:37 64; 5. Cerro 33 13-9-11 62:54 48; 6. Tacuarembó 33 12-12-9 44:40 48; 7. Rentistas 33 12-9-12 46:47 45; 8. Bella Vista 33 11-9-13 56:61 42; 9. River Plate 33 10-10-13 55:61 40; 10. Racing Montevideo 33 10-8-15 46:57 38; 11. Deportivo Maldonado 33 10-6-17 42:60 36; 12. Juventud Las Piedras 33 8-10-15 35:48 34; 13. Paysandú Bella Vista 33 8-8-17 40:54 32; 14. Rocha 33 8-8-17 50:77 32; 15. Liverpool 33 7-10-16 31:55 31; 16. Frontera Rivera 33 8-5-20 46:76 29; 17. Huracán Buceo 33 6-8-19 37:59 26; 18. Villa Española 17 3-5-9 24:40 14 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20011231-uruguay-uruguayan-primera-division-2001-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-31",
+  "effective": "2001-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011231-uruguay-uruguayan-primera-division-2001-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-243: Uruguayan Primera División 2001 (en Wikipedia): champion Nacional, who beat Danubio in the championship play-off printed as 'Nacional 2-2; 2-1 Danubio' (no dates or venues; the order of the two scores is as printed). Format: Torneo Clasificatorio (three groups, then an overall table), a Champions group (Apertura and Clausura of ten teams) and a Relegation group; Danubio won the Champions Apertura (22 points), Nacional the Clausura (21 points). The date is a year-end placeholder (no date printed). Footnote on the Clausura table: Juventud Las Piedras (10 points) '3 points deducted?' (with the question mark). The page names no relegated or qualifying teams, no runner-up and no points a win. The three Clasificatorio group tables are not staged here (the overall table is). Torneo Clasificatorio, overall (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 17 12-3-2 30:16 39; 2. Danubio 17 11-5-1 42:24 38; 3. Defensor Sporting 17 11-3-3 42:22 36; 4. Nacional 17 8-7-2 37:20 31; 5. Bella Vista 17 9-4-4 36:24 31; 6. Fénix 17 9-2-6 31:21 29; 7. Montevideo Wanderers 17 7-6-4 27:20 27; 8. Tacuarembó 17 5-7-5 22:22 22; 9. Central Español 17 5-5-7 27:26 20; 10. Racing Montevideo 17 5-5-7 18:24 20; 11. Cerro 17 5-4-8 23:20 19; 12. Juventud Las Piedras 17 5-3-9 16:24 18; 13. Rentistas 17 5-3-9 14:29 18; 14. Paysandú Bella Vista 17 3-7-7 15:26 16; 15. Huracán Buceo 17 3-6-8 25:31 15; 16. River Plate 17 3-6-8 11:25 15; 17. Deportivo Maldonado 17 3-5-9 13:32 14; 18. Rocha 17 2-3-12 17:40 9 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Champions group, Apertura (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Danubio 9 7-1-1 17:4 22; 2. Peñarol 9 6-3-0 18:7 21; 3. Nacional 9 6-0-3 15:9 18; 4. Montevideo Wanderers 9 5-2-2 14:11 17; 5. Defensor Sporting 9 3-4-2 20:15 13; 6. Fénix 9 4-1-4 16:13 13; 7. Tacuarembó 9 2-2-5 9:14 8; 8. Bella Vista 9 2-0-7 12:20 6; 9. Paysandú Bella Vista 9 1-2-6 5:19 5; 10. Juventud Las Piedras 9 1-1-7 10:24 4 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Champions group, Clausura (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 9 6-3-0 19:7 21; 2. Danubio 9 6-0-3 19:13 18; 3. Peñarol 9 5-1-3 11:10 16; 4. Defensor Sporting 9 4-1-4 15:18 13; 5. Montevideo Wanderers 9 3-3-3 12:10 12; 6. Juventud Las Piedras 9 3-4-2 12:11 10; 7. Tacuarembó 9 3-1-5 9:9 10; 8. Fénix 9 2-4-3 10:12 10; 9. Paysandú Bella Vista 9 2-3-4 13:18 9; 10. Bella Vista 9 1-0-8 8:20 3 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Juventud Las Piedras printed 10, 3W+D=13]. Relegation group, A (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Central Español 31 13-9-9 49:35 48; 2. Cerro 31 12-8-11 48:36 44; 3. River Plate 31 8-13-10 25:37 37; 4. Racing Montevideo 31 7-12-12 32:45 33; 5. Rentistas 31 8-7-16 29:51 31; 6. Huracán Buceo 31 5-11-15 37:53 26 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 220 differs from sum GA 257]. Relegation group, B (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Maldonado 31 8-9-14 31:49 33; 2. Rocha 31 6-8-17 35:59 26 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 66 differs from sum GA 108]."
+ },
+ {
+  "id": "press-20021231-uruguay-uruguayan-primera-division-2002-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-31",
+  "effective": "2002-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021231-uruguay-uruguayan-primera-division-2002-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-243: Uruguayan Primera División 2002 (en Wikipedia): champion Nacional ('Nacional won the championship'), after a final against Danubio printed as 'Danubio 1-2; 1-2 Nacional' (no dates or venues; the order and sides of the two scores are as printed). 18 teams; Torneo Clasificatorio (groups A to C, then an overall table), a Champions group (Apertura and Clausura of ten teams) and a Relegation group. The date is a year-end placeholder (no date printed). Footnote on the Clausura table: Peñarol (19 points) '3 points deducted?' (with the question mark). The page names no relegated or qualifying teams, no runner-up and no points a win. The relegation tables as printed list five clubs in group A and three in group B; the Clasificatorio group tables are not staged here (the overall table is). Torneo Clasificatorio, overall (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 17 10-6-1 41:22 36; 2. Nacional 17 10-2-5 40:24 32; 3. Fénix 17 9-5-3 40:26 32; 4. Danubio 17 10-2-5 37:24 32; 5. Plaza Colonia 17 10-2-5 25:16 32; 6. Defensor Sporting 17 9-4-4 32:16 31; 7. Central Español 17 9-4-4 28:30 31; 8. Montevideo Wanderers 17 7-4-6 24:26 25; 9. Deportivo Maldonado 17 7-3-7 31:22 24; 10. Villa Española 17 6-4-7 27:29 22; 11. Tacuarembó 17 5-6-6 18:20 21; 12. River Plate 17 6-3-8 29:34 21; 13. Paysandú Bella Vista 17 6-1-10 17:29 19; 14. Cerro 17 4-6-7 20:27 18; 15. Bella Vista 17 4-4-9 23:30 16; 16. Racing Montevideo 17 4-4-9 19:33 16; 17. Juventud Las Piedras 17 3-3-11 19:38 12; 18. Progreso 17 0-5-12 17:41 5 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Champions group, Apertura (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 9 8-1-0 20:6 25; 2. Peñarol 9 7-0-2 25:12 21; 3. Fénix 9 6-0-3 22:11 18; 4. Deportivo Maldonado 9 4-2-3 10:17 14; 5. Montevideo Wanderers 9 3-3-3 8:9 12; 6. Defensor Sporting 9 4-0-5 15:17 12; 7. Danubio 9 3-2-4 12:14 11; 8. Plaza Colonia 9 2-2-5 10:13 8; 9. Central Español 9 2-1-6 13:21 7; 10. Villa Española 9 0-1-8 8:23 1 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Champions group, Clausura (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Danubio 9 6-2-1 16:8 20; 2. Peñarol 9 7-1-1 25:16 19; 3. Fénix 9 4-3-2 24:18 15; 4. Defensor Sporting 9 4-3-2 16:12 15; 5. Nacional 9 4-2-3 20:16 14; 6. Plaza Colonia 9 4-2-3 16:12 14; 7. Villa Española 9 1-4-4 10:21 7; 8. Montevideo Wanderers 9 1-3-5 8:12 6; 9. Deportivo Maldonado 9 2-0-7 8:21 6; 10. Central Español 9 1-2-6 9:16 5 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Peñarol printed 19, 3W+D=22]. Relegation group, A (2002) (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 31 12-6-13 47:50 42; 2. Cerro 31 10-11-10 43:40 41; 3. Bella Vista 31 10-8-13 41:46 38; 4. Racing Montevideo 31 7-11-13 38:50 32; 5. Progreso 31 7-8-16 34:58 29 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 203 differs from sum GA 244]. Relegation group, B (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Tacuarembó 31 11-9-11 33:36 42; 2. Juventud Las Piedras 31 7-8-16 37:58 29; 3. Paysandú Bella Vista 31 8-3-20 28:53 27 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 98 differs from sum GA 147]."
+ },
+ {
+  "id": "press-19991219-ecuador-ecuadorian-serie-a-1999-ldu-quito-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-19",
+  "effective": "1999-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991219-ecuador-ecuadorian-serie-a-1999-ldu-quito-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1999"
+  ],
+  "notes": "R-243: Campeonato Ecuatoriano de Fútbol 1999 (Serie A): champion LDU de Quito ('6º título' as printed), runner-up El Nacional; season 5 March to 19 December 1999, 12 teams, 254 matches, 691 goals (2.72 a match). Final: first leg 12 December 1999, Casa Blanca, LDU(Q) 1-0 El Nacional; second leg 19 December 1999, Olímpico Atahualpa, El Nacional 1-3 LDU(Q); aggregate LDU(Q) 4-1 El Nacional (scorers not printed). Top scorer Cristian Botero (Macará), 25 goals. Relegated: Delfín, Deportivo Cuenca and Audaz Octubrino (the Liguilla del No Descenso); promoted: Macará and Audaz Octubrino; Técnico Universitario and Panamá (relegated in 1998) replaced in Serie A. The final group qualified El Nacional and LDU(Q) to the final and Emelec also to the Libertadores 2000. The page prints bonus and penalty points (PB/PP) apart from the Pts column: Primera etapa El Nacional +3, Emelec +2, LDU(Q) +1, Deportivo Cuenca -1, Aucas -2, Audaz Octubrino -3; Segunda etapa Deportivo Quito +2, Delfín -2, Espoli +2, Deportivo Cuenca -2; No Descenso Aucas -2, Delfín -2, Deportivo Cuenca -3, Audaz Octubrino -3; Liguilla final El Nacional +3, LDU(Q) +1, Emelec +2, Deportivo Quito +2, Espoli +2. The cumulative table is cut off in the part of the page read (115,446 characters, first 100,000 read) and is not staged; points a win not printed. Columns PJ, G, E, P. Primera etapa (1999) (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 22 12-8-2 34:13 44; 2. Emelec 22 12-2-8 40:31 38; 3. LDU de Quito 22 12-2-8 31:27 38; 4. Barcelona 22 10-5-7 25:24 35; 5. Macará 22 9-5-8 28:30 32; 6. Olmedo 22 7-10-5 28:29 31; 7. Espoli 22 9-3-10 38:29 30; 8. Delfín 22 8-5-9 28:35 29; 9. Deportivo Quito 22 7-6-9 32:29 27; 10. Deportivo Cuenca 22 7-6-9 25:33 27; 11. Aucas 22 6-4-12 26:32 22; 12. Audaz Octubrino 22 4-2-16 15:38 14 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Segunda etapa, Grupo A (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 10 6-1-3 19:9 19; 2. Macará 10 5-0-5 15:16 15; 3. Audaz Octubrino 10 5-0-5 13:17 15; 4. El Nacional 10 4-2-4 18:15 14; 5. Barcelona 10 4-1-5 13:14 13; 6. Delfín 10 4-0-6 13:20 12 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Segunda etapa, Grupo B (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Espoli 10 7-1-2 15:11 22; 2. LDU de Quito 10 5-2-3 12:8 17; 3. Emelec 10 5-1-4 17:20 16; 4. Olmedo 10 3-2-5 11:14 11; 5. Aucas 10 2-3-5 11:9 9; 6. Deportivo Cuenca 10 2-3-5 8:12 9 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Liguilla del No Descenso (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Aucas 10 6-3-1 20:12 19; 2. Macará 10 4-4-2 19:15 16; 3. Olmedo 10 4-3-3 13:8 15; 4. Delfín 10 5-1-4 23:11 14; 5. Deportivo Cuenca 10 4-2-4 10:14 11; 6. Audaz Octubrino 10 0-1-9 4:29 -2 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Aucas printed 19, 3W+D=21; Delfín printed 14, 3W+D=16; Deportivo Cuenca printed 11, 3W+D=14; Audaz Octubrino printed -2, 3W+D=1]. Liguilla final (1999) (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 10 4-5-1 14:8 20; 2. LDU de Quito 10 5-3-2 15:11 19; 3. Emelec 10 5-1-4 15:11 18; 4. Deportivo Quito 10 3-3-4 16:20 14; 5. Espoli 10 2-3-5 11:15 11; 6. Barcelona 10 2-3-5 13:19 9 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for El Nacional printed 20, 3W+D=17; LDU de Quito printed 19, 3W+D=18; Emelec printed 18, 3W+D=16; Deportivo Quito printed 14, 3W+D=12; Espoli printed 11, 3W+D=9]."
+ },
+ {
+  "id": "press-20001223-ecuador-ecuadorian-serie-a-2000-olmedo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-23",
+  "effective": "2000-12-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001223-ecuador-ecuadorian-serie-a-2000-olmedo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2000"
+  ],
+  "notes": "R-243: Campeonato Ecuatoriano de Fútbol 2000 (Serie A): champion Olmedo of Riobamba ('1st title' as printed), runner-up El Nacional; season 12 February to 23 December 2000 (the date used is the season end), 210 matches, 559 goals (2.66 a match). Top scorer Alejandro Kenig (Emelec), 25 goals. The title was settled by Aucas 1-1 Olmedo (goal by Marcelo Fleitas, Olmedo, in the final minutes; undated on the page, which gives the venue as the Caldera de Chillogallo in one sentence and the Estadio del Aucas de Quito in another, and calls it both the third-last round and 'two rounds early'). Relegated: LDU(Q) and Técnico Universitario per the infobox and lead, while the 'Relevo anual' section lists Delfín, Deportivo Cuenca and Audaz Octubrino as relegated before the season and Técnico Universitario as promoted; the page is internally inconsistent. One deduction printed: 3 points for an ineligible player in round 16 of the second stage, the club not named. Bonus points (PB) are printed apart from the Pts column and are not staged. Points a win not printed. Columns PJ, G, E, P. Primera etapa (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olmedo 18 8-6-4 18:14 30; 2. Aucas 18 8-5-5 20:17 29; 3. El Nacional 18 7-6-5 34:26 27; 4. LDU de Quito 18 7-6-5 30:23 27; 5. Macará 18 6-7-5 25:25 25; 6. Emelec 18 7-3-8 23:22 24; 7. Espoli 18 6-6-6 19:20 24; 8. Deportivo Quito 18 4-8-6 24:24 20; 9. Barcelona 18 4-7-7 19:27 19; 10. Técnico Universitario 18 3-6-9 21:35 15 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Segunda etapa (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 18 10-2-6 36:25 32; 2. El Nacional 18 10-3-5 34:24 30; 3. Barcelona 18 8-5-5 25:17 29; 4. Espoli 18 8-4-6 24:16 28; 5. Deportivo Quito 18 8-4-6 28:25 28; 6. Macará 18 8-2-8 28:25 26; 7. Aucas 18 6-5-7 22:26 23; 8. Olmedo 18 6-4-8 15:21 22; 9. LDU de Quito 18 5-5-8 20:24 20; 10. Técnico Universitario 18 3-2-13 21:47 11 [checked in code (3 points a win, draws 1); results=P holds; flags (kept as printed): points differ from the rule for El Nacional printed 30, 3W+D=33; sum GF 253 differs from sum GA 250]. Tabla acumulada (2000) (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 36 17-9-10 68:50 57; 2. Emelec 36 17-5-14 59:47 56; 3. Espoli 36 14-10-12 43:36 52; 4. Aucas 36 14-10-12 42:43 52; 5. Olmedo 36 14-10-12 33:35 52; 6. Macará 36 14-9-13 50:50 51; 7. Deportivo Quito 36 12-12-12 52:49 48; 8. Barcelona 36 12-12-12 44:45 48; 9. LDU de Quito 36 12-11-13 50:47 47; 10. Técnico Universitario 36 6-8-22 42:82 26 [checked in code (3 points a win, draws 1); results=P holds; flags (kept as printed): points differ from the rule for El Nacional printed 57, 3W+D=60; sum GF 483 differs from sum GA 484]. Liguilla final (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olmedo 10 6-2-2 15:9 23; 2. El Nacional 10 5-2-3 15:11 20; 3. Emelec 10 5-2-3 13:13 20; 4. Aucas 10 2-5-3 10:13 13; 5. Barcelona 10 3-2-5 14:13 12; 6. Espoli 10 1-3-6 6:14 6 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Olmedo printed 23, 3W+D=20; El Nacional printed 20, 3W+D=17; Emelec printed 20, 3W+D=17; Aucas printed 13, 3W+D=11; Barcelona printed 12, 3W+D=11]."
+ },
+ {
+  "id": "press-20011223-ecuador-ecuadorian-serie-a-2001-emelec-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-23",
+  "effective": "2001-12-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011223-ecuador-ecuadorian-serie-a-2001-emelec-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2001"
+  ],
+  "notes": "R-243: Campeonato Ecuatoriano de Fútbol 2001 (Serie A, 43rd edition): champion Emelec ('9th title' as printed), runner-up El Nacional; season 17 February to 23 December 2001 (the date used is the season end; no match data is printed), 10 teams, 210 matches, 543 goals (2.59 a match). Top scorer Carlos Alberto Juárez (Emelec), 17 goals. Promoted to Serie A: LDU(P) (Serie B champion) and Delfín (Serie B runner-up); Delfín and LDU(P) are last in the cumulative table; the page's 'Relevo anual' text lists LDU(Q) and Técnico Universitario as relegated, which it says refers to the previous season. Libertadores 2002: Emelec, El Nacional, Olmedo. Points a win and deductions not printed. Columns PJ, G, E, P. Primera etapa (2001) (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 18 11-4-3 33:20 37; 2. Espoli 18 9-5-4 34:22 32; 3. Olmedo 18 10-2-6 27:23 32; 4. Macará 18 7-4-7 25:20 25; 5. Aucas 18 5-10-3 16:13 25; 6. Emelec 18 6-6-6 25:28 24; 7. Barcelona 18 5-6-7 18:18 21; 8. Delfín 18 5-5-8 22:31 20; 9. LDU de Portoviejo 18 4-4-10 17:25 16; 10. Deportivo Quito 18 3-4-11 16:33 13 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Segunda etapa (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 18 11-2-5 25:13 35; 2. Barcelona 18 9-7-2 23:13 34; 3. Deportivo Quito 18 10-3-5 35:25 33; 4. Macará 18 8-5-5 23:17 29; 5. El Nacional 18 7-7-4 31:20 28; 6. Aucas 18 7-3-8 22:22 24; 7. Olmedo 18 6-4-8 21:18 22; 8. Espoli 18 4-6-8 20:23 18; 9. Delfín 18 5-1-12 22:43 16; 10. LDU de Portoviejo 18 3-2-13 21:49 11 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Tabla acumulada (2001) (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 36 18-11-7 64:40 65; 2. Emelec 36 17-8-11 50:41 59; 3. Barcelona 36 14-13-9 41:31 55; 4. Macará 36 15-9-12 48:37 54; 5. Olmedo 36 16-6-14 48:41 54; 6. Espoli 36 13-11-12 54:45 50; 7. Aucas 36 12-13-11 38:35 49; 8. Deportivo Quito 36 13-7-16 51:58 46; 9. Delfín 36 10-6-20 44:74 36; 10. LDU de Portoviejo 36 7-6-23 38:74 27 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Liguilla final (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 10 6-1-3 13:11 22; 2. El Nacional 10 5-3-2 16:5 21; 3. Olmedo 10 5-4-1 15:8 20; 4. Barcelona 10 2-3-5 6:10 11; 5. Deportivo Quito 10 3-2-5 9:18 11; 6. Espoli 10 1-3-6 8:15 8 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Emelec printed 22, 3W+D=19; El Nacional printed 21, 3W+D=18; Olmedo printed 20, 3W+D=19; Barcelona printed 11, 3W+D=9; Espoli printed 8, 3W+D=6]."
+ },
+ {
+  "id": "press-20021222-ecuador-ecuadorian-serie-a-2002-emelec-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-22",
+  "effective": "2002-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021222-ecuador-ecuadorian-serie-a-2002-emelec-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_2002"
+  ],
+  "notes": "R-243: Campeonato Ecuatoriano de Fútbol 2002 (Serie A): champion Emelec ('10.º título' as printed), runner-up Barcelona; season 1 February to 22 December 2002 (the date used is the season end; no match data is printed), 210 matches, 566 goals (2.7 a match). Top scorer Cristian Carnero (Deportivo Quito), 26 goals. Promoted: LDU(Q) and Deportivo Cuenca; relegated: Olmedo and Macará. Bonus points (PB) are printed apart from the Pts column (Primera etapa Barcelona 3, Aucas 2, Emelec 1; Segunda etapa Deportivo Quito 3, El Nacional 2, LDU(Q) 1; Liguilla final Barcelona 3, Deportivo Quito 3, El Nacional 2, Aucas 2, LDU(Q) 1, Emelec 1) and are not staged; no deduction printed; points a win not printed. Columns PJ, G, E, P. Primera etapa (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 18 10-4-4 22:13 34; 2. Aucas 18 10-2-6 25:27 32; 3. Emelec 18 8-2-8 31:20 26; 4. Deportivo Quito 18 7-4-7 25:28 25; 5. El Nacional 18 6-5-7 23:15 23; 6. LDU de Quito 18 5-8-5 24:23 23; 7. Deportivo Cuenca 18 6-5-7 21:28 23; 8. Macará 18 4-9-5 20:22 21; 9. Espoli 18 6-3-9 19:29 21; 10. Olmedo 18 3-8-7 20:25 17 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Segunda etapa (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 18 10-7-1 34:21 37; 2. El Nacional 18 9-7-2 29:14 34; 3. LDU de Quito 18 9-4-5 30:19 31; 4. Deportivo Cuenca 18 9-4-5 27:21 31; 5. Emelec 18 6-4-8 27:30 22; 6. Barcelona 18 5-5-8 23:26 20; 7. Espoli 18 4-6-8 27:35 18; 8. Olmedo 18 3-9-6 18:27 18; 9. Aucas 18 3-8-7 26:35 17; 10. Macará 18 2-6-10 17:30 12 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Tabla acumulada (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Deportivo Quito 36 17-11-8 59:49 62; 2. El Nacional 36 15-12-9 52:29 57; 3. LDU de Quito 36 14-12-10 54:42 54; 4. Barcelona 36 15-9-12 45:39 54; 5. Deportivo Cuenca 36 15-9-12 48:49 54; 6. Aucas 36 13-10-13 51:62 49; 7. Emelec 36 14-6-16 58:50 48; 8. Espoli 36 10-9-17 46:64 39; 9. Olmedo 36 6-17-13 38:52 35; 10. Macará 36 6-15-15 37:52 33 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Liguilla final (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Emelec 10 6-1-3 15:14 20; 2. Barcelona 10 4-4-2 14:10 19; 3. El Nacional 10 5-1-4 12:12 18; 4. LDU de Quito 10 4-2-4 11:12 15; 5. Deportivo Quito 10 3-2-5 15:14 14; 6. Aucas 10 2-2-6 13:18 8 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Emelec printed 20, 3W+D=19; Barcelona printed 19, 3W+D=16; El Nacional printed 18, 3W+D=16; LDU de Quito printed 15, 3W+D=14; Deportivo Quito printed 14, 3W+D=11]."
+ },
+ {
+  "id": "press-19991205-paraguay-paraguayan-primera-division-1999-olimpia-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-05",
+  "effective": "1999-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991205-paraguay-paraguayan-primera-division-1999-olimpia-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1999"
+  ],
+  "notes": "R-243: Campeonato Paraguayo de Fútbol 1999 (Primera División): champion Olimpia ('título nº 37' in the text, which also calls it the 89th champion of the category), runner-up Cerro Porteño; season 12 February to 5 December 1999, 144 matches, 396 goals (2.75 a match). Apertura: semi-finals 30 May 1999 Olimpia 1-0 Cerro Porteño and Colegiales 1-0 12 de Octubre; final 4 June Colegiales 0-1 Olimpia and 6 June Olimpia 1-0 Colegiales (Olimpia Apertura champion). Clausura: semi-finals 7 November Olimpia 0-1 Cerro Corá and Cerro Porteño 1-1 Sportivo Luqueño (Cerro Porteño 4-3 on penalties); final 14 November Cerro Corá 0-3 Cerro Porteño (Campos, Alvarenga, Cohener) and 21 November Cerro Porteño 2-1 Cerro Corá (Cohener, Brítez Román, Pérez penalty). Libertadores 2000 play-off 26 November 1999, 21:00, Unicanal Plus: Cerro Corá 1-2 Colegiales. 'Finalísima' (Olimpia v Cerro Porteño): 28 November 1999, 18:30, Olimpia 1-0 Cerro Porteño (Valdez 38'); 5 December 1999, 18:30, Unicanal, Cerro Porteño 2-3 Olimpia (Peralta 15', Sara 30', Paredes 40', V. Cáceres 60', Ávalos 90' penalty; the side of each scorer not printed). Top scorer not printed. Descent: the infobox and descent section name Presidente Hayes and Resistencia; the 'Relevo anual' table lists Nacional (2nd worst average) and Libertad (worst average) and Resistencia as promoted (champion of the División Intermedia); the text also mentions Club Universal; the page is inconsistent and nothing is resolved here. Second-phase groups carry half points (as printed); points a win not printed; no deduction printed. Columns PJ, G, E, P. Torneo Apertura, primera fase (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 10 8-2-0 26:8 26; 2. Sportivo Luqueño 10 6-3-1 22:13 21; 3. Cerro Porteño 10 5-4-1 21:12 19; 4. Guaraní 10 4-4-2 16:12 16; 5. Sol de América 10 4-3-3 13:9 15; 6. San Lorenzo 10 3-4-3 15:14 13; 7. Colegiales 10 4-1-5 16:19 13; 8. 12 de Octubre 10 2-5-3 11:12 11; 9. Cerro Corá 10 2-3-5 17:23 9; 10. Presidente Hayes 10 0-4-6 10:22 4; 11. Resistencia 10 0-1-9 6:29 1 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Apertura, segunda fase Grupo A (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 3 2-1-0 9:5 10; 2. 12 de Octubre 3 2-0-1 5:3 6; 3. Sol de América 3 1-0-2 4:7 4; 4. San Lorenzo 3 0-1-2 3:6 1.5 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Olimpia printed 10, 3W+D=7; Sol de América printed 4, 3W+D=3; San Lorenzo printed 1.5, 3W+D=1]. Torneo Apertura, segunda fase Grupo B (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Colegiales 3 3-0-0 9:1 9; 2. Cerro Porteño 3 1-1-1 4:5 8; 3. Guaraní 3 1-0-2 3:5 4.5; 4. Sportivo Luqueño 3 0-1-2 2:5 3.5 [checked in code (3 points a win, draws 1); results=P holds; flags (kept as printed): points differ from the rule for Cerro Porteño printed 8, 3W+D=4; Guaraní printed 4.5, 3W+D=3; Sportivo Luqueño printed 3.5, 3W+D=1; sum GF 18 differs from sum GA 16]. Torneo Clausura, primera fase (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 10 7-1-2 25:8 22; 2. Sportivo Luqueño 10 5-3-2 23:14 18; 3. Olimpia 10 4-5-1 13:9 17; 4. San Lorenzo 10 3-7-0 11:8 16; 5. 12 de Octubre 10 3-7-0 16:10 16; 6. Guaraní 10 2-6-2 13:15 12; 7. Presidente Hayes 10 2-6-2 6:8 12; 8. Colegiales 10 2-3-5 9:12 9; 9. Cerro Corá 10 2-3-5 10:16 9; 10. Sol de América 10 1-3-6 5:13 6; 11. Resistencia 10 1-2-7 4:21 5 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 135 differs from sum GA 134]. Torneo Clausura, segunda fase Grupo A (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 3 2-1-0 6:2 10; 2. Cerro Corá 3 2-1-0 6:3 7; 3. San Lorenzo 3 1-0-2 4:7 4.5; 4. Guaraní 3 0-0-3 2:6 0.5 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Cerro Porteño printed 10, 3W+D=7; San Lorenzo printed 4.5, 3W+D=3; Guaraní printed 0.5, 3W+D=0]. Torneo Clausura, segunda fase Grupo B (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 3 2-0-1 5:3 8; 2. Sportivo Luqueño 3 1-1-1 5:4 6.5; 3. 12 de Octubre 3 1-1-1 2:2 5; 4. Colegiales 3 1-0-2 0:5 3 [checked in code (3 points a win, draws 1); results=P holds; flags (kept as printed): points differ from the rule for Olimpia printed 8, 3W+D=6; Sportivo Luqueño printed 6.5, 3W+D=4; 12 de Octubre printed 5, 3W+D=4; sum GF 12 differs from sum GA 14]. Puntaje acumulado, descent (1999) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 20 12-7-1 39:17 43; 2. Cerro Porteño 20 12-5-3 46:20 41; 3. Sportivo Luqueño 20 11-6-3 44:27 39; 4. San Lorenzo 20 6-11-3 26:22 29; 5. Guaraní 20 6-10-4 29:27 28; 6. 12 de Octubre 20 5-12-3 27:22 27; 7. Colegiales 20 6-4-10 25:31 22; 8. Sol de América 20 5-6-9 18:22 21; 9. Cerro Corá 20 4-6-10 27:39 18; 10. Presidente Hayes 20 2-10-8 16:30 16; 11. Resistencia 20 1-3-16 10:50 6 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20001203-paraguay-paraguayan-primera-division-2000-olimpia-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-03",
+  "effective": "2000-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001203-paraguay-paraguayan-primera-division-2000-olimpia-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2000"
+  ],
+  "notes": "R-243: Campeonato Paraguayo de Fútbol 2000 (Primera División): champion Olimpia ('38th title' as printed), absolute runner-up Guaraní; season February to 10 December 2000 (last listed match), match and goal totals and top scorer not printed. Semi-finals: 18 November 2000 Olimpia 2-2 12 de Octubre (Olimpia through on penalties; Félix Torres 61', Luis Monzón 89'; Néstor Cáceres 14', Aniceto Rivas 17'), 19 November Cerro Porteño 1-2 Guaraní (Jorge Campos 46'; Néstor Isasi 13', Néstor Espinoza 88'). Final: first leg 28 November 2000, Olimpia 1-0 Guaraní (Gustavo Badell, minute not printed); second leg 3 December 2000, Guaraní 1-3 Olimpia (Julio González Ferreira 3' penalty; Orlando Maturana 37' and 54', Raúl Otero 49'); venues not printed. Runner-up play-off: 7 December 2000 Sol de América 3-1 Guaraní (Roganovich 1', Centurión 36', Esquivel 50'; Morínigo 38') and 10 December Guaraní 4-1 Sol de América (Fernández 65', Morínigo 85', González 91' and 93'; Centurión 89'), aggregate Guaraní 5-4. Pre-Libertadores 2001 quadrangular with a first-place tie-break Cerro Porteño 4-2 12 de Octubre. Relegated Universal and promoted Libertad (champion of the División Intermedia) per the text; the 'Relevo anual' section lists Universal as promoted and Presidente Hayes and Resistencia as relegated, which the text does not mention; the page is inconsistent. Clausura final-phase bonus points (Bon column) are not staged, so the points do not equal 3W+D there; points a win not printed. Columns PJ, G, E, P. Torneo Apertura (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 18 11-5-2 38:20 38; 2. Sol de América 18 9-5-4 27:21 32; 3. Guaraní 18 9-5-4 28:16 32; 4. 12 de Octubre 18 8-3-7 21:22 27; 5. San Lorenzo 18 7-6-5 18:16 27; 6. Cerro Porteño 18 7-5-6 22:17 26; 7. Sportivo Luqueño 18 6-5-7 25:31 23; 8. Colegiales 18 6-2-10 20:25 20; 9. Cerro Corá 18 4-4-10 17:27 16; 10. Universal 18 2-2-14 20:41 8 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Clausura, primera fase (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 9 4-4-1 14:6 16; 2. 12 de Octubre 9 3-6-0 14:8 15; 3. Cerro Porteño 9 3-5-1 16:10 14; 4. Guaraní 9 3-5-1 8:6 14; 5. Cerro Corá 9 3-4-2 9:8 13; 6. Colegiales 9 3-4-2 9:9 13; 7. Sol de América 9 2-5-2 11:10 11; 8. San Lorenzo 9 3-1-5 13:18 10; 9. Universal 9 1-3-5 9:17 6; 10. Sportivo Luqueño 9 0-3-6 8:19 3 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Clausura, fase final Grupo A (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 6 5-0-1 13:3 18; 2. Guaraní 6 3-1-2 7:5 11.5; 3. Colegiales 6 1-2-3 5:9 5.5; 4. San Lorenzo 6 1-1-4 6:14 4 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Olimpia printed 18, 3W+D=15; Guaraní printed 11.5, 3W+D=10; Colegiales printed 5.5, 3W+D=5]. Torneo Clausura, fase final Grupo B (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 6 5-1-0 25:5 18; 2. 12 de Octubre 6 4-0-2 7:10 14.5; 3. Sol de América 6 1-2-3 11:13 5; 4. Cerro Corá 6 0-1-5 5:20 2 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Cerro Porteño printed 18, 3W+D=16; 12 de Octubre printed 14.5, 3W+D=12; Cerro Corá printed 2, 3W+D=1]. Puntaje acumulado (2000) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 27 15-9-3 52:26 54; 2. Guaraní 27 12-10-5 36:22 46; 3. Sol de América 27 11-10-6 38:31 43; 4. 12 de Octubre 27 11-9-7 35:30 42; 5. Cerro Porteño 27 10-10-7 38:27 40; 6. Sportivo San Lorenzo 27 10-7-10 31:34 37; 7. Atlético Colegiales 27 9-6-12 29:34 33; 8. Cerro Corá 27 7-8-12 26:35 29; 9. Sportivo Luqueño 27 6-8-13 33:50 26; 10. Universal 27 3-5-19 29:58 14 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ },
+ {
+  "id": "press-20011205-paraguay-paraguayan-primera-division-2001-cerro-porteno-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-05",
+  "effective": "2001-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011205-paraguay-paraguayan-primera-division-2001-cerro-porteno-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2001"
+  ],
+  "notes": "R-243: Campeonato Paraguayo de Fútbol 2001 (Primera División): champion Cerro Porteño ('por 25ª vez' as printed), runner-up Sportivo Luqueño, third 12 de Octubre; season 7 February to 5 December 2001 (the date used is the season end; the page does not date the deciding match). Apertura 3 March to 24 June (9 rounds); Apertura knock-out rounds 5-14 April (quarter-finals), 20-28 April (semi-finals), 4-11 May (final); Clausura quarter-finals 10-15 October, semi-finals 21-28 October, final 4-17 November (scores only, no dates, venues or scorers). Runner-up play-off: Sportivo Luqueño 2-2 (0-0), 4-3 on penalties, Guaraní at the Olimpia club stadium (stadium name not given; Victorino Peralta 53', Osvaldo Cohener 56'; Hugo Ovelar 58', Nery Ortiz 86'). Relegation play-off: Sport Colombia 1-0 Colegiales, and 4 November 2001 Colegiales 1-4 Sport Colombia (aggregate 5-1). Relegated: Cerro Corá (direct, average table) and Colegiales (lost the play-off); promoted: Deportivo Recoleta and Sport Colombia; the 'Relevo' table lists Libertad as promoted and Universal as relegated, while the text names Colegiales and Cerro Corá; the page is inconsistent. Top scorer, match and goal totals, points a win and deductions not printed. Columns PJ, G, E, P. Torneo Apertura, primera fase (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 9 6-2-1 16:8 20; 2. Sportivo Luqueño 9 6-1-2 26:14 19; 3. Olimpia 9 5-3-1 21:15 18; 4. Guaraní 9 5-3-1 14:9 18; 5. Cerro Porteño 9 3-3-3 17:13 12; 6. Sol de América 9 2-4-3 14:18 10; 7. Cerro Corá 9 2-3-4 13:17 9; 8. Colegiales 9 2-2-5 9:17 8; 9. San Lorenzo 9 1-2-6 13:23 5; 10. 12 de Octubre 9 0-3-6 11:20 3 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Clausura (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 9 5-2-2 14:7 17; 2. Libertad 9 4-4-1 12:4 16; 3. 12 de Octubre 9 5-1-3 15:10 16; 4. Cerro Corá 9 4-2-3 15:14 14; 5. San Lorenzo 9 3-3-3 17:13 12; 6. Sportivo Luqueño 9 2-4-3 14:18 10; 7. Guaraní 9 3-1-5 6:9 10; 8. Sol de América 9 2-3-4 11:16 9; 9. Colegiales 9 2-3-4 6:11 9; 10. Olimpia 9 2-1-6 6:13 7 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 116 differs from sum GA 115]. Liguilla Pre-Libertadores 2002 (2001) (columns: team, played, W-D-L, GF:GA, points): 1. 12 de Octubre 5 3-1-1 10:4 10; 2. Olimpia 5 3-1-1 8:5 10; 3. Libertad 5 2-1-2 11:11 7; 4. Guaraní 5 2-1-2 4:5 7; 5. Sportivo Luqueño 5 1-1-3 7:13 7; 6. Sol de América 5 1-1-3 8:10 4 [checked in code (3 points a win, draws 1); results=P holds, sum GF=sum GA holds; flags (kept as printed): points differ from the rule for Sportivo Luqueño printed 7, 3W+D=4]. Puntaje acumulado (2001) (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 18 10-6-2 28:12 36; 2. Cerro Porteño 18 8-5-5 31:20 29; 3. Sportivo Luqueño 18 8-5-5 32:23 29; 4. Guaraní 18 8-4-6 20:18 28; 5. Olimpia 18 7-4-7 27:28 25; 6. Cerro Corá 18 6-5-7 28:31 23; 7. 12 de Octubre 18 5-4-9 26:30 19; 8. Sol de América 18 4-7-7 25:34 19; 9. Colegiales 18 4-5-9 25:34 17; 10. San Lorenzo 18 4-5-9 20:36 17 [checked in code (3 points a win, draws 1); results=P holds, points hold; flags (kept as printed): sum GF 262 differs from sum GA 266]."
+ },
+ {
+  "id": "press-20021117-paraguay-paraguayan-primera-division-2002-libertad-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-11-17",
+  "effective": "2002-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021117-paraguay-paraguayan-primera-division-2002-libertad-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2002"
+  ],
+  "notes": "R-243: Campeonato Paraguayo de Fútbol 2002 (Primera División): champion Libertad ('9th title in its history' as printed), runner-up 12 de Octubre, third Cerro Porteño; season 8 February to 17 November 2002. Title decider (Definición del Campeonato): first leg 10 November 2002, Estadio Manuel Ferreira, Asunción, 12 de Octubre 1-2 Libertad (0-0; Raúl Arviniagaldez 16' for 12 de Octubre; Gustavo Morínigo 6' and Juan Samudio 42' for Libertad, as printed); second leg 17 November 2002, Estadio Defensores del Chaco, Asunción, Libertad 4-1 (0-1) 12 de Octubre (Juan Samudio 51' penalty, Pedrinho 71', Juan Samudio 73', Carlos Bonet 87'; Marcos Morínigo 4' for 12 de Octubre). Promotion play-off: 16 November 2002, Estadio Manuel Ferreira, Presidente Hayes 2-2 (0-1) San Lorenzo (Osvaldo Meza 56', Víctor Ávalos 80' penalty; Mauro Monges 24', Gustavo Funes 58'); 23 November 2002 San Lorenzo 2-1 (1-0) Presidente Hayes (Emilio Ibarra 31', Fabio Escobar 71'; Carlos Bogarín 65'); aggregate San Lorenzo 4-3, San Lorenzo stayed up. Relegated: Deportivo Recoleta; promoted: Tacuary (División Intermedia champion). Top scorer, match and goal totals, points a win and deductions not printed. Columns PJ, G, E, P. Torneo Apertura, primera fase (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Sportivo Luqueño 9 7-1-1 15:7 22; 2. 12 de Octubre 9 6-1-2 9:4 19; 3. Libertad 9 6-0-3 19:13 18; 4. Cerro Porteño 9 5-0-4 17:15 15; 5. Sport Colombia 9 4-2-3 23:13 14; 6. Olimpia 9 4-1-4 13:13 13; 7. Sol de América 9 3-2-4 13:15 11; 8. Guaraní 9 3-0-6 14:19 9; 9. San Lorenzo 9 0-4-5 7:14 4; 10. Deportivo Recoleta 9 0-3-6 8:25 3 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Torneo Clausura (2002) (columns: team, played, W-D-L, GF:GA, points): 1. 12 de Octubre 18 10-2-6 30:24 32; 2. Libertad 18 9-4-5 33:22 31; 3. Olimpia 18 8-6-4 33:25 30; 4. Sportivo Luqueño 18 7-6-5 19:17 27; 5. Guaraní 18 7-5-6 29:26 26; 6. Sport Colombia 18 8-2-8 23:27 26; 7. Cerro Porteño 18 5-6-7 20:19 21; 8. Deportivo Recoleta 18 5-6-7 17:22 21; 9. Sol de América 18 4-5-9 15:23 17; 10. San Lorenzo 18 5-2-11 15:29 17 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Liguilla Pre-Libertadores 2003 (2002) (columns: team, played, W-D-L, GF:GA, points): 1. Cerro Porteño 3 2-1-0 9:4 7; 2. Guaraní 3 2-0-1 5:4 6; 3. Sport Colombia 3 0-2-1 5:6 2; 4. Sportivo Luqueño 3 0-1-2 4:9 1 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]. Puntaje acumulado (2002) (columns: team, played, W-D-L, GF:GA, points): 1. 12 de Octubre 27 16-3-8 39:28 51; 2. Libertad 27 15-4-8 52:35 49; 3. Sportivo Luqueño 27 14-7-6 34:24 49; 4. Olimpia 27 11-8-8 46:40 41; 5. Sport Colombia 27 12-4-11 46:40 40; 6. Cerro Porteño 27 10-6-11 37:34 36; 7. Guaraní 27 10-5-12 43:45 35; 8. Sol de América 27 8-6-13 28:36 30; 9. Deportivo Recoleta 27 5-9-13 25:47 24; 10. San Lorenzo 27 5-6-16 22:43 21 [checked in code (3 points a win, draws 1): results=P, points and sum GF=sum GA all hold]."
+ }
+]
