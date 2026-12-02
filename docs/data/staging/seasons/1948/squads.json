@@ -1,0 +1,25 @@
+[
+  {
+    "club": "millonarios",
+    "players": [
+      "alfredo-castillo-1926",
+      "pedro-cabillon-1917"
+    ],
+    "notes": "R-141: men a fetched page places at this club in the 1948 Colombian championship (top scorers Castillo 31 and Cabillón 14); NOT a squad list. Sources: https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  },
+  {
+    "club": "santa-fe",
+    "players": [
+      "jesus-maria-lires-1920",
+      "hermenegildo-anton-1925"
+    ],
+    "notes": "R-141: men a fetched page places at this club in the 1948 Colombian championship (top scorers Lires 20 and Antón 18); NOT a squad list. Sources: https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  },
+  {
+    "club": "once-caldas",
+    "players": [
+      "jaime-cardona-1865"
+    ],
+    "notes": "R-141: men a fetched page places at this club in the 1948 Colombian championship (top scorer Cardona 14, club printed 'Deportes Caldas'); NOT a squad list. Sources: https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  }
+]

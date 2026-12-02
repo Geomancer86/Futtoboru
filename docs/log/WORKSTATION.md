@@ -465,3 +465,4 @@
 - 2026-12-02 · MERGE · R-138 @ 1e32898c, folded · South America 1946-50; validate 0 errors. CLAIM R-141 Colombia + smaller nations. Queued R-142 1950 World Cup (after R-140).
 - 2026-12-02 · MERGE · R-140 @ 2c130d58, folded · Italy 1939-50, Grande Torino, Superga; validate 0 errors. CLAIM R-142 1950 World Cup.
 - 2026-12-02 · MERGE · R-139 @ 89b119fe, folded (8 corrections) · Scotland/Wales/Ireland 1939-50; validate 0 errors. CLAIM R-143 Germany 1933-50.
+- 2026-12-02 · MERGE · R-141 @ f02d03fe, folded; Heleno duplicate merged · Colombia + smaller nations; validate 0 errors. CLAIM R-144 births sweep (Scotland, ~3,260 placeholders).

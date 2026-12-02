@@ -33,3 +33,24 @@ es 'Historia de Millonarios' prints that it was signed in October 1951, after FI
 1. Colombian club depth: Independiente Medellín, Atlético Municipal, Boca Juniors de Cali, Cúcuta, Pereira, Bucaramanga and Once Deportivo (club records + es histories), Adefútbol/Dimayor split, RSSSF Colombia 1948-53.
 2. Bolivia's 1950 professional start (La Paz championship 1950, Ferroviario, Litoral, Ingavi) and Ecuador's Guayas and Pichincha amateur champions 1940-50 (Norte América, 9 de Octubre, Patria).
 3. Millonarios 1951-53 (titles, Real Madrid jubilee 1952, the Pequeña Copa del Mundo 1953) and the Pacto de Lima day from a fetched page.
+
+## Fold (R-141, 2026-12-02)
+- `incoming/R-141/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1950/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -3843,5 +3843,15 @@
       "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
     ],
     "notes": "R-138: same name and country; the new id carries a printed birth, the old one is a 1865 placeholder."
+  },
+  {
+    "keep": "heleno-de-freitas-1920",
+    "drop": "heleno-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heleno_de_Freitas"
+    ],
+    "notes": "PM (R-141 flag): same man, Heleno de Freitas (Botafogo, Brazil), born 1920.",
+    "applied": true
   }
 ]

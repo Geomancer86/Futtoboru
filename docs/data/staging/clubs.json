@@ -10098,5 +10098,265 @@
       "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Piracicaba)"
     ],
     "notes": "R-138: founded 15 November 1913 in Piracicaba by the merger of the teams of the Pousa and Guerrini families, with dentist and National Guard captain Carlos Wingeter as president (named after the Proclamation of the Republic); black and white. Won the 1948 Paulista Second Division (first Second Division champion to be promoted) and made its first-division debut in 1949. The pt page is the only page read."
+  },
+  {
+    "id": "millonarios",
+    "name": "Millonarios",
+    "fullName": "Millonarios Fútbol Club",
+    "founded": 1946,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Millonarios_F%C3%BAtbol_Club",
+      "https://es.wikipedia.org/wiki/Historia_de_Millonarios_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-141: legally constituted 18 June 1946 in Bogotá as Club Deportivo Los Millonarios (theatre of the Colegio Mayor de San Bartolomé; first president Alfonso Senior Quevedo); blue and white. Professional debut 15 August 1948 (6-0 v Once Deportivo at El Campín, about 25,000 present per the Historia page), fourth in 1948, champions 1949 (final v Deportivo Cali), runners-up 1950, champions 1951-53. The 'Ballet Azul' of Pedernera, Di Stéfano and Rossi. Ground El Campín (opened 10 August 1938)."
+  },
+  {
+    "id": "santa-fe",
+    "name": "Santa Fe",
+    "fullName": "Club Independiente Santa Fe",
+    "founded": 1941,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+      "https://en.wikipedia.org/wiki/Neil_Franklin",
+      "https://en.wikipedia.org/wiki/Charlie_Mitten"
+    ],
+    "notes": "R-141: founded 28 February 1941 in the centre of Bogotá (café del Rhin, plazoleta del Rosario); red and white; ground El Campín. First champion of the professional league in 1948 (27 points from 18; most goals, 57, and fewest conceded, 29); third in 1949 (39 points). The page's text is cut before 1950; Neil Franklin and Charlie Mitten joined in 1950 per their en.wikipedia pages."
+  },
+  {
+    "id": "once-caldas",
+    "name": "Once Caldas",
+    "fullName": "Once Caldas",
+    "founded": 1947,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Once_Caldas"
+    ],
+    "notes": "R-141: founded 16 April 1947 in Manizales as Deportes Caldas; renamed Once Caldas on 16 January 1961 after a merger with Once Deportivo; ground Estadio Palogrande (inaugurated 1936). Champions of the 1950 professional league (45 points from 30, 91 goals) under the Argentine coach Alfredo Cuezzo, with the Argentine forward Julio Ávila ('El Relojito Cuezzo'). Third in 1948.",
+    "nameHistory": [
+      {
+        "name": "Deportes Caldas",
+        "from": 1947,
+        "to": 1961,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Once_Caldas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "junior-barranquilla",
+    "name": "Junior",
+    "fullName": "Atlético Junior",
+    "founded": 1924,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Junior"
+    ],
+    "notes": "R-141: founded 7 August 1924 in Barranquilla as Juventud Infantil (calle 30 con carrera 29, Rebolo and San Roque); Juventud Junior from 1929; red, white and blue. Runners-up of the first professional league in 1948 (23 points, four behind Santa Fe), sanctioned by Dimayor for two years in 1949 after its players were called up for the South American Championship in Rio de Janeiro (Deportivo Barranquilla played in its place), signed Heleno de Freitas in 1950. The page gives the present ground, Metropolitano Roberto Meléndez (1986), not that of the 1940s.",
+    "nameHistory": [
+      {
+        "name": "Juventud Infantil",
+        "from": 1924,
+        "to": 1929,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Junior"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "america-de-cali",
+    "name": "América de Cali",
+    "fullName": "América de Cali",
+    "founded": 1927,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Am%C3%A9rica_de_Cali"
+    ],
+    "notes": "R-141: 13 February 1927 is the date the page considers official (origins from 1918), Cali; scarlet red; ground Estadio Olímpico Pascual Guerrero (opened 20 July 1937). Established as a professional club on 16 February 1948 (the first in Colombia, per the page); first professional match 15 August 1948 (4-0 v Independiente Medellín), fifth in 1948, tenth in 1949, 1950: tenth (30 points). Signed Peruvians (1947) and Argentines (1949)."
+  },
+  {
+    "id": "atletico-nacional",
+    "name": "Atlético Nacional",
+    "fullName": "Club Atlético Nacional",
+    "founded": 1947,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Nacional"
+    ],
+    "notes": "R-141: founded 7 March 1947 as Club Atlético Municipal de Medellín (public deed 30 April 1947; the infobox gives 30 April), green and white; it absorbed the Unión Indulana club of the Liga Antioqueña. First professional match 15 August 1948 (2-0 v Universidad Nacional at the Hipódromo San Fernando, Itagüí; Rafael Serna scored first), sixth in 1948; renamed Atlético Nacional in August 1950 (Dimayor's records show the name from 1951); first title 1954. Ground Estadio Atanasio Girardot opened 19 March 1953 (46,000), so not the ground of 1948-50.",
+    "nameHistory": [
+      {
+        "name": "Atlético Municipal",
+        "from": 1947,
+        "to": 1950,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Nacional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deportivo-cali",
+    "name": "Deportivo Cali",
+    "fullName": "Asociación Deportivo Cali",
+    "founded": 1912,
+    "country": "colombia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Cali"
+    ],
+    "notes": "R-141: founded 23 November 1912 in Cali as The Cali Football Club by the Lalinde brothers (Nazario, Juan Pablo and Fidel); Deportivo Cali 'A' by 1927. Signed the Peruvian Valeriano López and other Peruvians in 1949, the 'Rodillo Negro de Cali' (the page dates it 1949, not 1950). Runners-up in 1949 (tied on 44 points with Millonarios, lost the two-legged final 0-1 and 2-3, 2-4 aggregate), third in 1950. The page gives the present ground (Palmaseca, 2010) and no colours."
+  },
+  {
+    "id": "the-strongest",
+    "name": "The Strongest",
+    "fullName": "Club The Strongest",
+    "founded": 1908,
+    "country": "bolivia",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_The_Strongest"
+    ],
+    "notes": "R-141: founded 8 April 1908 in La Paz as the Strong Foot Ball Club by twelve young students led by José Villamil; yellow and black (from the Chayñita bird and the defunct Thunder FBC). Won the Copa Prefectural of 1911 (the first tournament in Bolivian football per the page), co-founded the La Paz association in 1914 (first champion). First international win 5 June 1927 over Coquimbo Unido; first professional match 15 July 1950 (2-2 v Litoral). Ground Estadio Hernando Siles (opened 16 January 1930)."
+  },
+  {
+    "id": "bolivar-la-paz",
+    "name": "Bolívar",
+    "fullName": "Club Bolívar",
+    "founded": 1925,
+    "country": "bolivia",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Bol%C3%ADvar"
+    ],
+    "notes": "R-141: founded 12 April 1925 in a colonial house on calle Junín in La Paz, first president Carlos Terán, first named Club Atlético Literario Musical Bolívar; celeste. Entered the La Paz association in 1927 (runner-up in its first official tournament), first international win 1931 (2-1 v Gimnasia y Tiro de Salta), champion 1932 (halted by the Chaco War), 1937 and four times in a row 1939-42; won the first professional title in 1950. The page gives no 1940s ground date."
+  },
+  {
+    "id": "litoral-la-paz",
+    "name": "Litoral",
+    "fullName": "Club Deportivo y Cultural Litoral",
+    "founded": 1932,
+    "country": "bolivia",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Litoral_(La_Paz)"
+    ],
+    "notes": "R-141: founded 23 March 1932 in La Paz as Deportivo Saboya by workers of the Domingo Soligno textile factory (mostly of Italian origin, hence the green, white and red); activity stopped in the Chaco War, resumed 1936 (later Deportivo Calama); final name from 1938, honouring the coast lost to Chile. First national competition 1948 (Campeonato Sudamericano de Campeones). Ground Estadio Hernando Siles."
+  },
+  {
+    "id": "oruro-royal",
+    "name": "Oruro Royal",
+    "fullName": "Oruro Royal Club",
+    "founded": 1896,
+    "country": "bolivia",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Oruro_Royal_Club"
+    ],
+    "notes": "R-141: founded 26 May 1896 in Oruro as Oruro Football Club by workers of the Bolivian Railway Limited (act signed at the house of Leoncio Suaznábar); the British players called it Oruro Royal Club, a name kept since 1907; black and white. The page also mentions an 'Oruro Royal Foot Ball Club' in 1892 (conflicting date). Ground Estadio Jesús Bermúdez (33,000 per the infobox). Jesús Bermúdez and Jorge Luis Valderrama, in Bolivia's 1926 and 1927 South American Championship squads and its 1930 World Cup squad, are printed with this club."
+  },
+  {
+    "id": "aurora-cochabamba",
+    "name": "Aurora",
+    "fullName": "Club Aurora",
+    "founded": 1935,
+    "country": "bolivia",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Aurora"
+    ],
+    "notes": "R-141: founded 27 May 1935 in Cochabamba by students of the Instituto Americano led by Juan Cerruti (the name from the sky that day); celeste and white. Shares the Estadio Félix Capriles (construction from 1938, stands finished 1944). Arturo Tardío, in Bolivia's 1947 South American Championship squad, is printed with this club."
+  },
+  {
+    "id": "barcelona-sc",
+    "name": "Barcelona SC",
+    "fullName": "Barcelona Sporting Club",
+    "founded": 1925,
+    "country": "ecuador",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Barcelona_Sporting_Club"
+    ],
+    "notes": "R-141: founded 1 May 1925 in Guayaquil by young men of the barrio del Astillero (first president Carlos García Ríos); named in honour of the Catalan community's support; yellow and black ('oro y grana' from 1928 in the body text). Registered with the Federación Deportiva del Guayas in June 1925 (runner-up in Serie B that year), top division from 1926; played at the Estadio Municipal Guayaquil 1925-45; Serie A amateur champion 1950; left the federation in December 1950 over Emelec's withdrawal, helping create professional football in Guayas. Present ground Estadio Monumental (27 December 1987)."
+  },
+  {
+    "id": "emelec",
+    "name": "Emelec",
+    "fullName": "Club Sport Emelec",
+    "founded": 1929,
+    "country": "ecuador",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sport_Emelec"
+    ],
+    "notes": "R-141: founded 28 April 1929 in Guayaquil after a meeting of employees of the Empresa Eléctrica del Ecuador led by George Capwell; blue and silver; begun to promote baseball. Estadio George Capwell opened 21 October 1945 (the history section says 20 October; first football match 2 December 1945, 5-4 v Manta-Bahía); Guayaquil amateur champions 1946 and 1948."
+  },
+  {
+    "id": "aucas",
+    "name": "Aucas",
+    "fullName": "Sociedad Deportiva Aucas",
+    "founded": 1945,
+    "country": "ecuador",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sociedad_Deportiva_Aucas"
+    ],
+    "notes": "R-141: founded 6 February 1945 in Quito by Royal Dutch Shell (players largely Shell employees; Marius Hulswit behind it), accepted by the Pichincha association on 15 February 1945; gold and maroon. Pichincha champions 1945-49, about three years unbeaten in official matches (1945-48), nicknamed 'Papá Aucas' for its charity matches; the streak ended in 1950 at the hands of Sociedad Deportiva Argentina. Present ground Estadio Gonzalo Pozo Ripalda (1994)."
+  },
+  {
+    "id": "ldu-quito",
+    "name": "LDU Quito",
+    "fullName": "Liga Deportiva Universitaria",
+    "founded": 1930,
+    "country": "ecuador",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Deportiva_Universitaria_(Quito)"
+    ],
+    "notes": "R-141: activities began 23 October 1918 as Club Universitario, a team of students of the Universidad Central del Ecuador in Quito; officially founded as Liga Deportiva Universitaria on 11 January 1930 (convened by Bolívar León, presided by the rector Aurelio Mosquera Narváez). White. First recorded match against Aucas 18 February 1945 (2-2) at El Ejido. Present ground Casa Blanca (1997)."
+  },
+  {
+    "id": "deportivo-quito",
+    "name": "Deportivo Quito",
+    "fullName": "Sociedad Deportivo Quito",
+    "founded": 1940,
+    "country": "ecuador",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sociedad_Deportivo_Quito"
+    ],
+    "notes": "R-141: founded 9 July 1940 as Sociedad Deportiva Argentina; refounded as Sociedad Deportivo Quito on 27 February 1955; blue and red (from Quito's flag). Ended Aucas's run by winning the Pichincha championship in 1950 as Sociedad Deportiva Argentina (the 1945 squad page prints Guillermo Albornoz for 'Sociedad Deportiva Argentina'). Estadio Olímpico Atahualpa inaugurated 25 November 1951.",
+    "nameHistory": [
+      {
+        "name": "Sociedad Deportiva Argentina",
+        "from": 1940,
+        "to": 1955,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Sociedad_Deportivo_Quito"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "macara",
+    "name": "Macará",
+    "fullName": "Club Deportivo Macará",
+    "founded": 1939,
+    "country": "ecuador",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Macar%C3%A1"
+    ],
+    "notes": "R-141: founded 25 August 1939 in the Parque Montalvo, Ambato, by students of the Colegio Nacional Bolívar excluded from the provincial selection; the name from Captain Galo Molina, stationed in Macará (Loja); celeste and blue. Began with basketball, swimming and table tennis; Estadio Bellavista inaugurated 24 July 1945. The page records nothing else before 1950. The goalkeeper Luis Alfredo Carrillo of Ecuador's 1947 and 1949 squads is printed with this club."
+  },
+  {
+    "id": "panama-sporting-guayaquil",
+    "name": "Panamá",
+    "fullName": "Panamá Sporting Club",
+    "founded": 1923,
+    "country": "ecuador",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Panam%C3%A1_Sporting_Club"
+    ],
+    "notes": "R-141: founded 23 June 1923 in Guayaquil by boys who played near the Parque Montalvo and the San Alejo church (La Bahía); first called 'Flor de España', then renamed in honour of its benefactor, the Panamanian consul Ramón Vallarino; joined the Guayas federation 1926, won the 1933 Copa Janer, the Guayaquil amateur championship in 1938 and 1939. The page's colours conflict (yellow and black v striped kit); the page has a neutrality warning (fan-written)."
   }
 ]
