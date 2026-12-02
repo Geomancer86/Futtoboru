@@ -1,0 +1,14 @@
+[
+  {
+    "id": "riverside-stadium",
+    "name": "Riverside Stadium",
+    "capacity": 30000,
+    "opened": 1995,
+    "ownedByClub": true,
+    "description": "Middlesbrough's ground from 1995, replacing Ayresome Park; built at a cost of 16 million pounds (contractor Taylor Woodrow Construction, structural engineer Arup); opened with Middlesbrough 2-0 Chelsea (Hignett 39', Fjortoft 77'); coordinates 54.57833 N, 1.21694 W.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "notes": "R-231: opened 26 August 1995; original capacity 30,000 seats (the page's History text: 'the new 30,000 seater stadium'), current capacity 33,746 (not staged); owner Middlesbrough; record attendance 34,836 (Middlesbrough v Norwich City, 28 December 2004) and 35,000 (England v Slovakia, 11 June 2003). Fetch-tool read of the first 100,000 characters of the page, unverified."
+  }
+]

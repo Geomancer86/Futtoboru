@@ -1,0 +1,109 @@
+[
+  {
+    "club": "everton",
+    "players": [
+      "neville-southall-1958",
+      "gary-ablett-1965",
+      "dave-watson-1961",
+      "matt-jackson-1971",
+      "graham-stuart-1970",
+      "joe-parkinson-1971",
+      "barry-horne-1962",
+      "david-unsworth-1973",
+      "anders-limpar-1965",
+      "paul-rideout-1964",
+      "andy-hinchcliffe-1969",
+      "duncan-ferguson-1971",
+      "daniel-amokachi-1972",
+      "jason-kearton-1969"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-231: the 1994-95 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_FA_Cup_final."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "gary-neville-1975",
+      "steve-bruce-1960",
+      "gary-pallister-1965",
+      "denis-irwin-1965",
+      "roy-keane-1971",
+      "nicky-butt-1975",
+      "paul-ince-1967",
+      "lee-sharpe-1971",
+      "brian-mcclair-1963",
+      "mark-hughes-1963",
+      "ryan-giggs-1973",
+      "paul-scholes-1974",
+      "gary-walsh-1968"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-231: the 1994-95 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_FA_Cup_final."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "keith-branagan-1966",
+      "scott-green-1970",
+      "mark-seagraves-1966",
+      "alan-stubbs-1971",
+      "jimmy-phillips-1966",
+      "david-lee-1967",
+      "richard-sneekes-1968",
+      "jason-mcateer-1971",
+      "alan-thompson-1973",
+      "mixu-paatelainen-1967",
+      "john-mcginlay-1964",
+      "gu-ni-bergsson-1965",
+      "aidan-davison-1968",
+      "mark-patterson-1965"
+    ],
+    "ground": "burnden-park",
+    "notes": "R-231: the 1994-95 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "david-james-1970",
+      "rob-jones-1971",
+      "phil-babb-1970",
+      "john-scales-1966",
+      "neil-ruddock-1968",
+      "stig-inge-bjornebye-1969",
+      "john-barnes-1963",
+      "jamie-redknapp-1973",
+      "steve-mcmanaman-1972",
+      "ian-rush-1961",
+      "robbie-fowler-1975",
+      "alec-chamberlain-1964",
+      "mark-walters-1964",
+      "michael-thomas-1967"
+    ],
+    "ground": "anfield",
+    "notes": "R-231: the 1994-95 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_Football_League_Cup_final."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "tony-adams-1966",
+      "andy-linighan-1962",
+      "martin-keown-1966",
+      "lee-dixon-1964",
+      "ray-parlour-1973",
+      "stefan-schwarz-1969",
+      "nigel-winterburn-1963",
+      "paul-merson-1968",
+      "john-hartson-1975",
+      "ian-wright-1963",
+      "steve-morrow-1970",
+      "david-hillier-1969",
+      "eddie-mcgoldrick-1965",
+      "chris-kiwomya-1969",
+      "vince-bartram-1968"
+    ],
+    "ground": "highbury",
+    "notes": "R-231: the 1994-95 Cup Winners' Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_UEFA_Cup_Winners%27_Cup_final."
+  }
+]
