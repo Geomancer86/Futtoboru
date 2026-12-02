@@ -2037,5 +2037,171 @@
    "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
   ],
   "notes": "R-263: UEFA Euro 2008 semi-final: Russia 0-3 Spain, 26 June 2008, Ernst-Happel-Stadion, Vienna (51,428; referee Frank De Bleeckere, Belgium). Xavi 50', Güiza 73', Silva 82' (Spain). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20100522-champions-league-2009-10-final-internazionale-bayern-munich",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-05-22",
+  "effective": "2010-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20100522-champions-league-2009-10-final-internazionale-bayern-munich",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: 2009-10 Champions League final: Bayern Munich 0-2 Internazionale, 22 May 2010, Santiago Bernabeu, Madrid (73,490; referee Howard Webb, England). Diego Milito 35', 70'. Bayern Munich (manager Louis van Gaal, captain Mark van Bommel): Hans-Jörg Butt, Philipp Lahm, Daniel Van Buyten, Martín Demichelis, Holger Badstuber, Mark van Bommel, Bastian Schweinsteiger, Arjen Robben, Hamit Altıntop, Thomas Müller, Ivica Olić; substitutes used Miroslav Klose 63' for Hamit Altıntop, Mario Gómez 74' for Ivica Olić; unused Michael Rensing, Andreas Görlitz, Diego Contento, Danijel Pranjić, Anatoliy Tymoshchuk Internazionale (manager José Mourinho, captain Javier Zanetti): Júlio César, Maicon, Lúcio, Walter Samuel, Cristian Chivu, Javier Zanetti, Esteban Cambiasso, Wesley Sneijder, Samuel Eto'o, Diego Milito, Goran Pandev; substitutes used Dejan Stanković 68' for Cristian Chivu, Sulley Muntari 79' for Goran Pandev, Marco Materazzi 90+2' for Diego Milito; unused Francesco Toldo, Iván Córdoba, McDonald Mariga, Mario Balotelli The XIs are assigned by the managers (Van Gaal, Mourinho), the captains and the scorer (Milito). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20070516-2006-07-uefa-cup-final-espanyol-sevilla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-05-16",
+  "effective": "2007-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070516-2006-07-uefa-cup-final-espanyol-sevilla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: 2006-07 UEFA Cup final: Espanyol 2-2 Sevilla after extra time, Sevilla won 3-1 on penalties, 16 May 2007, Hampden Park, Glasgow (47,602; referee Massimo Busacca, Switzerland). Riera 28', Jonatas 115' (Espanyol); Adriano 18', Kanoute 105' (Sevilla). Penalties as printed (kicks listed per side, interleaved order not printed): Espanyol Luis Garcia missed, Pandiani scored, Jonatas missed, Torrejon missed; Sevilla Kanoute scored, Dragutinovic scored, Dani Alves missed, Puerta scored. Espanyol (manager Ernesto Valverde, captain Raúl Tamudo): Gorka Iraizoz, Pablo Zabaleta, Daniel Jarque, Marc Torrejón, David García, Moisés Hurtado, Francisco Rufete, Albert Riera, Iván de la Peña, Luis García, Raúl Tamudo; substitutes used Walter Pandiani 56' for Francisco Rufete, Jesús María Lacruz 73' for Raúl Tamudo, Jônatas 87' for Iván de la Peña; unused Carlos Kameni, Javi Chica, Eduardo Costa, Coro Sevilla (manager Juande Ramos, captain Javi Navarro): Andrés Palop, Dani Alves, Javi Navarro, Ivica Dragutinović, Antonio Puerta, Christian Poulsen, José Luis Martí, Adriano, Enzo Maresca, Frédéric Kanouté, Luís Fabiano; substitutes used Jesús Navas 46' for Enzo Maresca, Aleksandr Kerzhakov 64' for Luís Fabiano, Renato 76' for Adriano; unused David Cobeño, David Castedo, Aitor Ocio, Javier Chevantón The page headings were out of place against the line-up blocks; the XIs are assigned by the managers (Valverde, Ramos) and checked against the scorers and penalty takers. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20090520-2008-09-uefa-cup-final-shakhtar-donetsk-werder-bremen",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-05-20",
+  "effective": "2009-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090520-2008-09-uefa-cup-final-shakhtar-donetsk-werder-bremen",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: 2008-09 UEFA Cup final: Shakhtar Donetsk 2-1 Werder Bremen after extra time, 20 May 2009, Sukru Saracoglu Stadium, Istanbul (37,357; referee Luis Medina Cantalejo, Spain). Luiz Adriano 25', Jadson 97' (Shakhtar); Naldo 35' (Werder). Shakhtar Donetsk (manager Mircea Lucescu, captain Darijo Srna): Andriy Pyatov, Darijo Srna, Oleksandr Kucher, Dmytro Chyhrynskyi, Răzvan Raț, Mariusz Lewandowski, Fernandinho, Ilsinho, Jádson, Willian, Luiz Adriano; substitutes used Oleksandr Hladkyy 90' for Luiz Adriano, Oleksiy Gai 100' for Ilsinho, Igor Duljaj 112' for Jádson; unused Rustam Khudzhamov, Mykola Ischenko, Oleksandr Chyzhov, Marcelo Moreno Werder Bremen (manager Thomas Schaaf, captain Frank Baumann): Tim Wiese, Clemens Fritz, Sebastian Prödl, Naldo, Sebastian Boenisch, Torsten Frings, Frank Baumann, Peter Niemeyer, Mesut Özil, Markus Rosenberg, Claudio Pizarro; substitutes used Aaron Hunt 78' for Markus Rosenberg, Petri Pasanen 95' for Clemens Fritz, Alexandros Tziolis 103' for Peter Niemeyer; unused Christian Vander, Duško Tošić, Jurica Vranješ, Martin Harnik The XIs sit under their headings and are checked against the managers (Lucescu, Schaaf) and the scorers. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20060825-super-cup-sevilla-barcelona",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-08-25",
+  "effective": "2006-08-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060825-super-cup-sevilla-barcelona",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: 2006 UEFA Super Cup: Barcelona 0-3 Sevilla, 25 August 2006, Stade Louis II, Monaco (17,480; referee Stefano Farina, Italy). Renato 7', Kanoute 45', Maresca 89' pen. Barcelona (manager Frank Rijkaard, captain Carles Puyol): Víctor Valdés, Juliano Belletti, Rafael Márquez, Carles Puyol, Sylvinho, Deco, Xavi, Thiago Motta, Lionel Messi, Ronaldinho, Samuel Eto'o; substitutes used Andrés Iniesta 57', Eiður Guðjohnsen 57', Ludovic Giuly 72'; unused Albert Jorquera, Gianluca Zambrotta, Lilian Thuram, Oleguer Presas Sevilla (manager Juande Ramos, captain Javi Navarro): Andrés Palop, Dani Alves, Javi Navarro, Julien Escudé, David Castedo, Jesús Navas, Christian Poulsen, Renato, Adriano, Frédéric Kanouté, Luís Fabiano; substitutes used José Luis Martí 46', Enzo Maresca 75', Antonio Puerta 81'; unused David Cobeño, Ivica Dragutinović, Andreas Hinkel, Javier Chevantón The page headings sit above the wrong line-up blocks; the XIs are assigned by the managers (Rijkaard, Ramos) and the scorers. Which player each substitute replaced is not printed, so only the minutes are staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20070831-super-cup-milan-sevilla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-08-31",
+  "effective": "2007-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20070831-super-cup-milan-sevilla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: 2007 UEFA Super Cup: Milan 3-1 Sevilla, 31 August 2007, Stade Louis II, Monaco (17,822; referee Konrad Plautz, Austria). Renato 14' (Sevilla); Inzaghi 55', Jankulovski 62', Kaka 87' (Milan). Milan (manager Carlo Ancelotti, captain Massimo Ambrosini): Dida, Massimo Oddo, Kakha Kaladze, Alessandro Nesta, Marek Jankulovski, Massimo Ambrosini, Andrea Pirlo, Gennaro Gattuso, Kaká, Clarence Seedorf, Filippo Inzaghi; substitutes used Emerson 73' for Gennaro Gattuso, Alberto Gilardino 88' for Filippo Inzaghi, Cristian Brocchi 89' for Clarence Seedorf; unused Zeljko Kalac, Cafu, Giuseppe Favalli, Daniele Bonera Sevilla (manager Juande Ramos, captain José Luis Martí): Andrés Palop, Dani Alves, Julien Escudé, José Luis Martí, Ivica Dragutinović, Christian Poulsen, Jesús Navas, Duda, Renato, Seydou Keita, Frédéric Kanouté; substitutes used Aleksandr Kerzhakov 65' for José Luis Martí, Enzo Maresca 74' for Duda, Luís Fabiano 83' for Julien Escudé; unused Morgan De Sanctis, Aquivaldo Mosquera, Diego Capel, Tom De Mul The page labels sit above the wrong blocks; the XIs are assigned by the managers (Ancelotti, Ramos) and the scorers. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20090828-super-cup-barcelona-shakhtar-donetsk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-08-28",
+  "effective": "2009-08-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20090828-super-cup-barcelona-shakhtar-donetsk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: 2009 UEFA Super Cup: Barcelona 1-0 Shakhtar Donetsk after extra time, 28 August 2009, Stade Louis II, Monaco (17,738; referee Frank De Bleeckere, Belgium). Pedro 115'. Barcelona (manager Pep Guardiola, captain Carles Puyol): Víctor Valdés, Dani Alves, Carles Puyol, Gerard Piqué, Eric Abidal, Yaya Touré, Xavi, Seydou Keita, Lionel Messi, Thierry Henry, Zlatan Ibrahimović; substitutes used Pedro 81' for Zlatan Ibrahimović, Bojan Krkić 96' for Thierry Henry, Sergio Busquets 100' for Yaya Touré; unused José Manuel Pinto, Maxwell, Marc Muniesa, Eiður Guðjohnsen Shakhtar Donetsk (manager Mircea Lucescu, captain Darijo Srna): Andriy Pyatov, Darijo Srna, Oleksandr Kucher, Dmytro Chyhrynskyi, Răzvan Raț, Oleksiy Gai, Tomáš Hübschman, Ilsinho, Willian, Fernandinho, Luiz Adriano; substitutes used Jádson 80' for Fernandinho, Vasyl Kobin 80' for Oleksiy Gai, Julius Aghahowa 91' for Willian; unused Rustam Khudzhamov, Oleksandr Chyzhov, Oleksiy Polyanskyi, Oleksandr Hladkyy The XIs follow the page order and are assigned by the managers (Guardiola, Lucescu). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080629-euro-2008-final-germany-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-29",
+  "effective": "2008-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080629-euro-2008-final-germany-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final"
+  ],
+  "notes": "R-263: UEFA Euro 2008 final: Germany 0-1 Spain, 29 June 2008, Ernst-Happel-Stadion, Vienna (51,428; referee Roberto Rosetti, Italy). Fernando Torres 33'. Germany (manager Joachim Löw, captain Michael Ballack): Jens Lehmann, Arne Friedrich, Per Mertesacker, Christoph Metzelder, Philipp Lahm, Torsten Frings, Thomas Hitzlsperger, Bastian Schweinsteiger, Michael Ballack, Lukas Podolski, Miroslav Klose; substitutes used Marcell Jansen 46' for Philipp Lahm, Kevin Kurányi 58' for Thomas Hitzlsperger, Mario Gómez 79' for Miroslav Klose Spain (manager Luis Aragonés, captain Iker Casillas): Iker Casillas, Sergio Ramos, Carlos Marchena, Carles Puyol, Joan Capdevila, Marcos Senna, Andrés Iniesta, Xavi, Cesc Fàbregas, David Silva, Fernando Torres; substitutes used Xabi Alonso 63' for Cesc Fàbregas, Santi Cazorla 66' for David Silva, Dani Güiza 78' for Fernando Torres The page does not label the blocks clearly, so the XIs are assigned by the managers (Löw, Aragonés) and the scorer (Torres). The page prints no unused substitutes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
  }
 ]

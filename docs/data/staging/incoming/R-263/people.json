@@ -1,0 +1,1371 @@
+[
+ {
+  "id": "aaron-hunt-1986",
+  "firstName": "Aaron",
+  "lastName": "Hunt",
+  "born": "1986-09-04",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "albert-riera-1982",
+  "firstName": "Albert",
+  "lastName": "Riera",
+  "born": "1982-04-15",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "alberto-gilardino-1982",
+  "firstName": "Alberto",
+  "lastName": "Gilardino",
+  "born": "1982-07-05",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with ac-milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "alexandros-tziolis-1985",
+  "firstName": "Alexandros",
+  "lastName": "Tziolis",
+  "born": "1985-02-13",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "anatoliy-tymoshchuk-1865",
+  "firstName": "Anatoliy",
+  "lastName": "Tymoshchuk",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "andreas-gorlitz-1982",
+  "firstName": "Andreas",
+  "lastName": "Görlitz",
+  "born": "1982-01-31",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "andreas-hinkel-1982",
+  "firstName": "Andreas",
+  "lastName": "Hinkel",
+  "born": "1982-03-26",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "andriy-pyatov-1984",
+  "firstName": "Andriy",
+  "lastName": "Pyatov",
+  "born": "1984-06-28",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "aquivaldo-mosquera-1981",
+  "firstName": "Aquivaldo",
+  "lastName": "Mosquera",
+  "born": "1981-06-22",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "arjen-robben-1984",
+  "firstName": "Arjen",
+  "lastName": "Robben",
+  "born": "1984-01-23",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "arne-friedrich-1979",
+  "firstName": "Arne",
+  "lastName": "Friedrich",
+  "born": "1979-05-29",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "bastian-schweinsteiger-1984",
+  "firstName": "Bastian",
+  "lastName": "Schweinsteiger",
+  "born": "1984-08-01",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "bojan-krkic-1990",
+  "firstName": "Bojan",
+  "lastName": "Krkić",
+  "born": "1990-08-28",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "christian-vander-1980",
+  "firstName": "Christian",
+  "lastName": "Vander",
+  "born": "1980-10-24",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "clemens-fritz-1980",
+  "firstName": "Clemens",
+  "lastName": "Fritz",
+  "born": "1980-12-07",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "coro-1983",
+  "firstName": "",
+  "lastName": "Coro",
+  "born": "1983-01-05",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "cristian-chivu-1980",
+  "firstName": "Cristian",
+  "lastName": "Chivu",
+  "born": "1980-10-26",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "dani-guiza-1980",
+  "firstName": "Dani",
+  "lastName": "Güiza",
+  "born": "1980-08-17",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: birth date as printed on the UEFA Euro 2008 squads page (Wikidata returned no row for this label); Country = the national side."
+ },
+ {
+  "id": "daniel-jarque-1865",
+  "firstName": "Daniel",
+  "lastName": "Jarque",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "daniele-bonera-1981",
+  "firstName": "Daniele",
+  "lastName": "Bonera",
+  "born": "1981-05-31",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with ac-milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "danijel-pranjic-1981",
+  "firstName": "Danijel",
+  "lastName": "Pranjić",
+  "born": "1981-12-02",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "darijo-srna-1982",
+  "firstName": "Darijo",
+  "lastName": "Srna",
+  "born": "1982-05-01",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "david-cobeno-1982",
+  "firstName": "David",
+  "lastName": "Cobeño",
+  "born": "1982-04-06",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "david-garcia-1865",
+  "firstName": "David",
+  "lastName": "García",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "david-silva-1986",
+  "firstName": "David",
+  "lastName": "Silva",
+  "born": "1986-01-08",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Spain squad with his club; Country = the national side."
+ },
+ {
+  "id": "diego-capel-1988",
+  "firstName": "Diego",
+  "lastName": "Capel",
+  "born": "1988-02-16",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "diego-contento-1990",
+  "firstName": "Diego",
+  "lastName": "Contento",
+  "born": "1990-05-01",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "diego-milito-1979",
+  "firstName": "Diego",
+  "lastName": "Milito",
+  "born": "1979-06-12",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "dmytro-chyhrynskyi-1986",
+  "firstName": "Dmytro",
+  "lastName": "Chyhrynskyi",
+  "born": "1986-11-07",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "duda-1980",
+  "firstName": "",
+  "lastName": "Duda",
+  "born": "1980-06-27",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "dusko-tosic-1985",
+  "firstName": "Duško",
+  "lastName": "Tošić",
+  "born": "1985-01-19",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "eduardo-costa-1982",
+  "firstName": "Eduardo",
+  "lastName": "Costa",
+  "born": "1982-09-23",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "eric-abidal-1979",
+  "firstName": "Eric",
+  "lastName": "Abidal",
+  "born": "1979-09-11",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "fernando-torres-1984",
+  "firstName": "Fernando",
+  "lastName": "Torres",
+  "born": "1984-03-20",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Spain squad with his club; Country = the national side."
+ },
+ {
+  "id": "gerard-pique-1987",
+  "firstName": "Gerard",
+  "lastName": "Piqué",
+  "born": "1987-02-02",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "goran-pandev-1983",
+  "firstName": "Goran",
+  "lastName": "Pandev",
+  "born": "1983-07-27",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "gorka-iraizoz-1981",
+  "firstName": "Gorka",
+  "lastName": "Iraizoz",
+  "born": "1981-03-06",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "hamit-altntop-1982",
+  "firstName": "Hamit",
+  "lastName": "Altıntop",
+  "born": "1982-12-08",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "holger-badstuber-1989",
+  "firstName": "Holger",
+  "lastName": "Badstuber",
+  "born": "1989-03-13",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "igor-duljaj-1979",
+  "firstName": "Igor",
+  "lastName": "Duljaj",
+  "born": "1979-10-29",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "ivica-dragutinovic-1975",
+  "firstName": "Ivica",
+  "lastName": "Dragutinović",
+  "born": "1975-11-13",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "jadson-1983",
+  "firstName": "",
+  "lastName": "Jádson",
+  "born": "1983-10-05",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "javi-chica-1865",
+  "firstName": "Javi",
+  "lastName": "Chica",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "javier-chevanton-1865",
+  "firstName": "Javier",
+  "lastName": "Chevantón",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "jesus-maria-lacruz-1978",
+  "firstName": "Jesús",
+  "lastName": "María Lacruz",
+  "born": "1978-04-25",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "jonatas-1865",
+  "firstName": "",
+  "lastName": "Jônatas",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "jose-manuel-pinto-1975",
+  "firstName": "José",
+  "lastName": "Manuel Pinto",
+  "born": "1975-11-08",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "julio-cesar-1979",
+  "firstName": "Júlio",
+  "lastName": "César",
+  "born": "1979-09-03",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "kevin-kuranyi-1982",
+  "firstName": "Kevin",
+  "lastName": "Kurányi",
+  "born": "1982-03-02",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "lionel-messi-1987",
+  "firstName": "Lionel",
+  "lastName": "Messi",
+  "born": "1987-06-24",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "luis-garcia-1865",
+  "firstName": "Luis",
+  "lastName": "García",
+  "born": "1865-01-01",
+  "country": "spain",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: birth not sourced (the Wikidata query with the exact English label returned no row, or only a row whose date is implausible or whose club list does not hold the club the page places him at): placeholder. Country = the nation of his club or national side."
+ },
+ {
+  "id": "lukas-podolski-1985",
+  "firstName": "Lukas",
+  "lastName": "Podolski",
+  "born": "1985-06-04",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "maicon-1981",
+  "firstName": "",
+  "lastName": "Maicon",
+  "born": "1981-07-26",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "marc-muniesa-1992",
+  "firstName": "Marc",
+  "lastName": "Muniesa",
+  "born": "1992-03-27",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "marc-torrejon-1986",
+  "firstName": "Marc",
+  "lastName": "Torrejón",
+  "born": "1986-02-18",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "marcell-jansen-1985",
+  "firstName": "Marcell",
+  "lastName": "Jansen",
+  "born": "1985-11-04",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "marcelo-moreno-1987",
+  "firstName": "Marcelo",
+  "lastName": "Moreno",
+  "born": "1987-06-18",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "marek-jankulovski-1977",
+  "firstName": "Marek",
+  "lastName": "Jankulovski",
+  "born": "1977-05-09",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with ac-milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mario-balotelli-1990",
+  "firstName": "Mario",
+  "lastName": "Balotelli",
+  "born": "1990-08-12",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mario-gomez-1985",
+  "firstName": "Mario",
+  "lastName": "Gómez",
+  "born": "1985-07-10",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mariusz-lewandowski-1979",
+  "firstName": "Mariusz",
+  "lastName": "Lewandowski",
+  "born": "1979-05-18",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "markus-rosenberg-1982",
+  "firstName": "Markus",
+  "lastName": "Rosenberg",
+  "born": "1982-09-27",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "martin-demichelis-1980",
+  "firstName": "Martín",
+  "lastName": "Demichelis",
+  "born": "1980-12-20",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "martin-harnik-1987",
+  "firstName": "Martin",
+  "lastName": "Harnik",
+  "born": "1987-06-10",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "massimo-oddo-1976",
+  "firstName": "Massimo",
+  "lastName": "Oddo",
+  "born": "1976-06-14",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with ac-milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "maxwell-1981",
+  "firstName": "",
+  "lastName": "Maxwell",
+  "born": "1981-08-27",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mcdonald-mariga-1987",
+  "firstName": "McDonald",
+  "lastName": "Mariga",
+  "born": "1987-04-04",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mesut-ozil-1988",
+  "firstName": "Mesut",
+  "lastName": "Özil",
+  "born": "1988-10-15",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "michael-rensing-1984",
+  "firstName": "Michael",
+  "lastName": "Rensing",
+  "born": "1984-05-14",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "moises-hurtado-1981",
+  "firstName": "Moisés",
+  "lastName": "Hurtado",
+  "born": "1981-02-20",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "morgan-de-sanctis-1977",
+  "firstName": "Morgan",
+  "lastName": "De Sanctis",
+  "born": "1977-03-26",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "mykola-ischenko-1983",
+  "firstName": "Mykola",
+  "lastName": "Ischenko",
+  "born": "1983-03-09",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "naldo-1982",
+  "firstName": "",
+  "lastName": "Naldo",
+  "born": "1982-09-10",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleguer-presas-1980",
+  "firstName": "Oleguer",
+  "lastName": "Presas",
+  "born": "1980-02-02",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleksandr-chyzhov-1986",
+  "firstName": "Oleksandr",
+  "lastName": "Chyzhov",
+  "born": "1986-08-10",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleksandr-hladkyy-1987",
+  "firstName": "Oleksandr",
+  "lastName": "Hladkyy",
+  "born": "1987-08-24",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleksandr-kucher-1982",
+  "firstName": "Oleksandr",
+  "lastName": "Kucher",
+  "born": "1982-10-22",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleksiy-gai-1982",
+  "firstName": "Oleksiy",
+  "lastName": "Gai",
+  "born": "1982-11-06",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "oleksiy-polyanskyi-1986",
+  "firstName": "Oleksiy",
+  "lastName": "Polyanskyi",
+  "born": "1986-04-12",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "pablo-zabaleta-1985",
+  "firstName": "Pablo",
+  "lastName": "Zabaleta",
+  "born": "1985-01-16",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "pedro-1987",
+  "firstName": "",
+  "lastName": "Pedro",
+  "born": "1987-07-28",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "per-mertesacker-1984",
+  "firstName": "Per",
+  "lastName": "Mertesacker",
+  "born": "1984-09-29",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "peter-niemeyer-1983",
+  "firstName": "Peter",
+  "lastName": "Niemeyer",
+  "born": "1983-11-22",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "petri-pasanen-1980",
+  "firstName": "Petri",
+  "lastName": "Pasanen",
+  "born": "1980-09-24",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "philipp-lahm-1983",
+  "firstName": "Philipp",
+  "lastName": "Lahm",
+  "born": "1983-11-11",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "razvan-rat-1981",
+  "firstName": "Răzvan",
+  "lastName": "Raț",
+  "born": "1981-05-26",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "rustam-khudzhamov-1982",
+  "firstName": "Rustam",
+  "lastName": "Khudzhamov",
+  "born": "1982-10-05",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "santi-cazorla-1984",
+  "firstName": "Santi",
+  "lastName": "Cazorla",
+  "born": "1984-12-13",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Spain squad with his club; Country = the national side."
+ },
+ {
+  "id": "sebastian-boenisch-1987",
+  "firstName": "Sebastian",
+  "lastName": "Boenisch",
+  "born": "1987-02-01",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "sebastian-prodl-1987",
+  "firstName": "Sebastian",
+  "lastName": "Prödl",
+  "born": "1987-06-21",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "sergio-busquets-1988",
+  "firstName": "Sergio",
+  "lastName": "Busquets",
+  "born": "1988-07-16",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "sergio-ramos-1986",
+  "firstName": "Sergio",
+  "lastName": "Ramos",
+  "born": "1986-03-30",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: birth date as printed on the UEFA Euro 2008 squads page (Wikidata returned no row for this label); Country = the national side."
+ },
+ {
+  "id": "seydou-keita-1980",
+  "firstName": "Seydou",
+  "lastName": "Keita",
+  "born": "1980-01-16",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "sulley-muntari-1984",
+  "firstName": "Sulley",
+  "lastName": "Muntari",
+  "born": "1984-08-27",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "thomas-hitzlsperger-1982",
+  "firstName": "Thomas",
+  "lastName": "Hitzlsperger",
+  "born": "1982-04-05",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_squads"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54), equal to the date printed on the UEFA Euro 2008 squads page, which places him in the Germany squad with his club; Country = the national side."
+ },
+ {
+  "id": "thomas-muller-1989",
+  "firstName": "Thomas",
+  "lastName": "Müller",
+  "born": "1989-09-13",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-bayern-muenchen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "tim-wiese-1981",
+  "firstName": "Tim",
+  "lastName": "Wiese",
+  "born": "1981-12-17",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with werder-bremen in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "tom-de-mul-1986",
+  "firstName": "Tom",
+  "lastName": "De Mul",
+  "born": "1986-03-04",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with sevilla-fc in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "tomas-hubschman-1981",
+  "firstName": "Tomáš",
+  "lastName": "Hübschman",
+  "born": "1981-09-04",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "vasyl-kobin-1985",
+  "firstName": "Vasyl",
+  "lastName": "Kobin",
+  "born": "1985-05-24",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "walter-pandiani-1976",
+  "firstName": "Walter",
+  "lastName": "Pandiani",
+  "born": "1976-04-27",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with rcd-espanyol in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "wesley-sneijder-1984",
+  "firstName": "Wesley",
+  "lastName": "Sneijder",
+  "born": "1984-06-09",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with internazionale-milano in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "willian-1988",
+  "firstName": "",
+  "lastName": "Willian",
+  "born": "1988-08-09",
+  "country": "ukraine",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Cup_final"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-shakhtar-donetsk in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "yaya-toure-1983",
+  "firstName": "Yaya",
+  "lastName": "Touré",
+  "born": "1983-05-13",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with fc-barcelona in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ },
+ {
+  "id": "zeljko-kalac-1972",
+  "firstName": "Zeljko",
+  "lastName": "Kalac",
+  "born": "1972-12-16",
+  "country": "italy",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2007_UEFA_Super_Cup"
+  ],
+  "notes": "R-263: Wikidata birth date (SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, with ac-milan in the man's club list, the club the match page places him at; no Wikipedia article read). Country = the nation of his club (nationality not read)."
+ }
+]
