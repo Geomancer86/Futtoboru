@@ -1,0 +1,22 @@
+[
+  {
+    "id": "glenmalure-park",
+    "name": "Glenmalure Park",
+    "opened": 1926,
+    "description": "Shamrock Rovers' ground at Milltown, Dublin: first game 11 September 1926 v Dundalk, official opening 19 September 1926 v Belfast Celtic; capacity about 20,000 for most of its existence (Shamrock Rovers page, no capacity year). Earlier venues: Ringsend Park, Shelbourne Park, Windy Arbour, a pitch behind Milltown.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shamrock_Rovers_F.C."
+    ],
+    "notes": "R-117: coordinates not on the page read; none given."
+  },
+  {
+    "id": "willowfield-recreation-grounds",
+    "name": "Willowfield Recreation Grounds",
+    "opened": 1926,
+    "description": "Willowfield FC's ground, Belfast (now Gibson Park Avenue), opened 4 September 1926; Malone Rugby Club took it in 1935. Before it the club used Cregagh Recreation Grounds (1918-26). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willowfield_F.C."
+    ],
+    "notes": "R-117: coordinates and capacity not on the page read."
+  }
+]
