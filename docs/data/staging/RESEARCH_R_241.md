@@ -35,3 +35,20 @@ Dead (404): en "(football)" Intercontinental Cup titles; es Campeonato de Primer
 1. Paulista, Carioca and the eight small national leagues 1999-2002 from es/pt season pages (same page patterns as R-238), with the clubs they need.
 2. Brasileiro 2000 final phase from the Copa João Havelange page after character 200,000 or the 2000 Série A page, plus the 1999-2002 Argentine relegation play-offs.
 3. Wikidata second pass with full names for the left placeholders of R-232, R-235 and R-241.
+
+## Fold (R-241, 2026-12-02)
+- `incoming/R-241/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 169 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 190 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1999/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2000/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2001/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

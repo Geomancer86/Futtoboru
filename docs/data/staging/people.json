@@ -263330,9 +263330,12 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paulo_S%C3%A9rgio_(footballer,_born_June_1969)"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Bayer Leverkusen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Brazil (club Bayer Leverkusen as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate paulo-sergio-1865. R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (paulo-sergio-1954, paulo-sergio-1969)."
   },
   {
     "id": "ronaldo-1976",
@@ -273032,5 +273035,2444 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-237: birth 1973-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chicago Fire FC, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: goalkeeper in MLS Cup 1998."
+  },
+  {
+    "id": "adaozinho-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Adãozinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (adaozinho-1923)."
+  },
+  {
+    "id": "agnaldo-liz-1865",
+    "firstName": "Agnaldo",
+    "lastName": "Liz",
+    "born": "1968-06-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Agnaldo_Liz"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "agnaldo-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Agnaldo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ailton-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Ailton",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "aitor-karanka-1865",
+    "firstName": "Aitor",
+    "lastName": "Karanka",
+    "born": "1973-09-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Aitor_Karanka"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Alex",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (alex-1865)."
+  },
+  {
+    "id": "alexander-viveros-1865",
+    "firstName": "Alexander",
+    "lastName": "Viveros",
+    "born": "1977-10-08",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alexander_Viveros"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alou-diarra-1865",
+    "firstName": "Alou",
+    "lastName": "Diarra",
+    "born": "1981-07-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alou_Diarra"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "anailson-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Anaílson",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "andres-mosquera-1865",
+    "firstName": "Andrés",
+    "lastName": "Mosquera",
+    "born": "1978-07-09",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Mosquera_(footballer,_born_1978)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "angel-morales-1865",
+    "firstName": "Ángel",
+    "lastName": "Morales",
+    "born": "1975-06-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Morales"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "anibal-matellan-1865",
+    "firstName": "Aníbal",
+    "lastName": "Matellán",
+    "born": "1977-05-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/An%C3%ADbal_Matell%C3%A1n"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "antonio-barijho-1865",
+    "firstName": "Antonio",
+    "lastName": "Barijho",
+    "born": "1977-03-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Antonio_Barijho"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "argel-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Argel",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ariel-carreno-1865",
+    "firstName": "Ariel",
+    "lastName": "Carreño",
+    "born": "1979-03-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ariel_Carre%C3%B1o"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "arley-betancourt-1865",
+    "firstName": "Arley",
+    "lastName": "Betancourt",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-second-leg-palmeiras-v-deportiv (1999-06-16) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "basilio-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Basílio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-second-leg-palmeiras-v-boca-jun (2000-06-21) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "bernd-dreher-1865",
+    "firstName": "Bernd",
+    "lastName": "Dreher",
+    "born": "1966-11-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bernd_Dreher"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "bruno-quadros-1865",
+    "firstName": "Bruno",
+    "lastName": "Quadros",
+    "born": "1977-02-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Bruno_Quadros"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "carlos-castillo-1865",
+    "firstName": "Carlos",
+    "lastName": "Castillo",
+    "born": "1975-09-30",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Castillo_(Colombian_footballer)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "carlos-estigarribia-1865",
+    "firstName": "Carlos",
+    "lastName": "Estigarribia",
+    "born": "1974-11-21",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Estigarribia"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cesar-la-paglia-1865",
+    "firstName": "César La",
+    "lastName": "Paglia",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cesar-sampaio-1865",
+    "firstName": "César",
+    "lastName": "Sampaio",
+    "born": "1968-03-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_Sampaio"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "chininha-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Chininha",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "chiqui-arce-1865",
+    "firstName": "Chiqui",
+    "lastName": "Arce",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "christian-gimenez-1865",
+    "firstName": "Christian",
+    "lastName": "Giménez",
+    "born": "1981-02-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Christian_Gim%C3%A9nez_(footballer,_born_1981)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "claude-makelele-1865",
+    "firstName": "Claude",
+    "lastName": "Makélélé",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "claudio-pizarro-1865",
+    "firstName": "Claudio",
+    "lastName": "Pizarro",
+    "born": "1978-10-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Claudio_Pizarro"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cleber-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Cléber",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-second-leg-palmeiras-v-deportiv (1999-06-16) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "clemente-rodriguez-1865",
+    "firstName": "Clemente",
+    "lastName": "Rodríguez",
+    "born": "1981-07-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Clemente_Rodr%C3%ADguez"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cristian-traverso-1865",
+    "firstName": "Cristian",
+    "lastName": "Traverso",
+    "born": "1972-04-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cristian_Traverso"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "daniel-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Daniel",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "danilo-aceval-1865",
+    "firstName": "Danilo",
+    "lastName": "Aceval",
+    "born": "1975-09-15",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Danilo_Aceval"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "danny-higginbotham-1865",
+    "firstName": "Danny",
+    "lastName": "Higginbotham",
+    "born": "1978-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Danny_Higginbotham"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "dininho-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Dininho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "emiliano-rey-1865",
+    "firstName": "Emiliano",
+    "lastName": "Rey",
+    "born": "1975-01-05",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Emiliano_Rey"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "emilio-mora-1865",
+    "firstName": "Emilio",
+    "lastName": "Mora",
+    "born": "1978-03-07",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Emilio_Mora"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "esteban-cambiasso-1865",
+    "firstName": "Esteban",
+    "lastName": "Cambiasso",
+    "born": "1980-08-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Esteban_Cambiasso"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "euller-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Euller",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "evair-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Evair",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabian-dominguez-1865",
+    "firstName": "Fabián",
+    "lastName": "Domínguez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fernando-gaston-cordoba-1865",
+    "firstName": "Fernando Gastón",
+    "lastName": "Córdoba",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fernando-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Fernando",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (fernando-1906, fernando-1965)."
+  },
+  {
+    "id": "flavio-conceicao-1865",
+    "firstName": "Flávio",
+    "lastName": "Conceição",
+    "born": "1974-06-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fl%C3%A1vio_Concei%C3%A7%C3%A3o"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "francisco-esteche-1865",
+    "firstName": "Francisco",
+    "lastName": "Esteche",
+    "born": "1973-11-12",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Francisco_Esteche"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "francisco-pavon-1865",
+    "firstName": "Francisco",
+    "lastName": "Pavón",
+    "born": "1980-01-09",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Francisco_Pav%C3%B3n"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "freddy-hurtado-1865",
+    "firstName": "Freddy",
+    "lastName": "Hurtado",
+    "born": "1976-05-27",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Freddy_Hurtado"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "galeano-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Galeano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gaston-cordoba-1865",
+    "firstName": "Gastón",
+    "lastName": "Córdoba",
+    "born": "1974-06-12",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gast%C3%B3n_C%C3%B3rdoba"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "geovanny-cordoba-1865",
+    "firstName": "Geovanny",
+    "lastName": "Córdoba",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gerardo-bedoya-1865",
+    "firstName": "Gerardo",
+    "lastName": "Bedoya",
+    "born": "1975-11-26",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gerardo_Bedoya"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "geremi-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Geremi",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gilberto-palacios-1865",
+    "firstName": "Gilberto",
+    "lastName": "Palacios",
+    "born": "1980-01-08",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gilberto_Palacios"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "giovane-elber-1865",
+    "firstName": "Giovane",
+    "lastName": "Élber",
+    "born": "1972-07-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Giovane_%C3%89lber"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gonzalo-belloso-1865",
+    "firstName": "Gonzalo",
+    "lastName": "Belloso",
+    "born": "1974-03-30",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gonzalo_Belloso"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "guillermo-barros-schelotto-1865",
+    "firstName": "Guillermo Barros",
+    "lastName": "Schelotto",
+    "born": "1973-05-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Guillermo_Barros_Schelotto"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gustavo-barros-schelotto-1865",
+    "firstName": "Gustavo Barros",
+    "lastName": "Schelotto",
+    "born": "1973-05-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gustavo_Barros_Schelotto"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "gustavo-pinto-1865",
+    "firstName": "Gustavo",
+    "lastName": "Pinto",
+    "born": "1979-05-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gustavo_Pinto"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "guti-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Guti",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (guti-1865)."
+  },
+  {
+    "id": "hector-adomaitis-1865",
+    "firstName": "Héctor",
+    "lastName": "Adomaitis",
+    "born": "1970-06-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Adomaitis"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "henrique-da-silva-1865",
+    "firstName": "Henrique da",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "hernan-lopez-1865",
+    "firstName": "Hernán",
+    "lastName": "López",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "hugo-ibarra-1865",
+    "firstName": "Hugo",
+    "lastName": "Ibarra",
+    "born": "1974-04-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hugo_Ibarra"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "iker-casillas-1865",
+    "firstName": "Iker",
+    "lastName": "Casillas",
+    "born": "1981-05-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iker_Casillas"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ivan-helguera-1865",
+    "firstName": "Iván",
+    "lastName": "Helguera",
+    "born": "1975-03-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iv%C3%A1n_Helguera"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jaap-stam-1865",
+    "firstName": "Jaap",
+    "lastName": "Stam",
+    "born": "1972-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jaap_Stam"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jackson-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "javier-villarreal-1865",
+    "firstName": "Javier",
+    "lastName": "Villarreal",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jean-carlos-1865",
+    "firstName": "Jean",
+    "lastName": "Carlos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "joel-barbosa-1865",
+    "firstName": "Joel",
+    "lastName": "Barbosa",
+    "born": "1983-01-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Joel_Barbosa"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "john-perez-1865",
+    "firstName": "John",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jorge-martinez-1865",
+    "firstName": "Jorge",
+    "lastName": "Martínez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jose-amarilla-1865",
+    "firstName": "José",
+    "lastName": "Amarilla",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jose-maria-calvo-1865",
+    "firstName": "José María",
+    "lastName": "Calvo",
+    "born": "1981-07-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Calvo"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jose-pereda-1865",
+    "firstName": "José",
+    "lastName": "Pereda",
+    "born": "1973-09-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Pereda"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-carlos-franco-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Franco",
+    "born": "1973-04-17",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Carlos_Franco"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-mendoza-1865",
+    "firstName": "Juan",
+    "lastName": "Mendoza",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-second-leg-boca-juniors-v-cruz- (2001-06-28) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-palencia-1865",
+    "firstName": "Juan",
+    "lastName": "Palencia",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-ramon-jara-1865",
+    "firstName": "Juan Ramón",
+    "lastName": "Jara",
+    "born": "1970-08-06",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Ram%C3%B3n_Jara"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-reynoso-1865",
+    "firstName": "Juan",
+    "lastName": "Reynoso",
+    "born": "1969-12-28",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Reynoso_(footballer)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-riquelme-1865",
+    "firstName": "Juan",
+    "lastName": "Riquelme",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-roman-riquelme-1865",
+    "firstName": "Juan Román",
+    "lastName": "Riquelme",
+    "born": "1978-06-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-caceres-1865",
+    "firstName": "Julio",
+    "lastName": "Cáceres",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-cesar-caceres-1865",
+    "firstName": "Julio César",
+    "lastName": "Cáceres",
+    "born": "1979-10-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_C%C3%A1ceres"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-cesar-enciso-1865",
+    "firstName": "Julio César",
+    "lastName": "Enciso",
+    "born": "1974-08-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Enciso_(footballer,_born_1974)"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-enciso-1865",
+    "firstName": "Julio",
+    "lastName": "Enciso",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-marchant-1865",
+    "firstName": "Julio",
+    "lastName": "Marchant",
+    "born": "1980-01-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_Marchant"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-pinheiro-1865",
+    "firstName": "Julio",
+    "lastName": "Pinheiro",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "junior-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Júnior",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (junior-1954)."
+  },
+  {
+    "id": "luciano-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Luciano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "luiz-claudio-1865",
+    "firstName": "Luiz",
+    "lastName": "Cláudio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "manuel-valencia-1865",
+    "firstName": "Manuel",
+    "lastName": "Valencia",
+    "born": "1977-08-15",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Manuel_Valencia"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "marcos-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Marcos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (marcos-carneiro-de-mendonca-1894)."
+  },
+  {
+    "id": "marcos-senna-1865",
+    "firstName": "Marcos",
+    "lastName": "Senna",
+    "born": "1976-07-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcos_Senna"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mario-yepes-1865",
+    "firstName": "Mario",
+    "lastName": "Yepes",
+    "born": "1976-01-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mario_Yepes"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "marlon-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Marlon",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "martin-palermo-1865",
+    "firstName": "Martín",
+    "lastName": "Palermo",
+    "born": "1973-11-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mart%C3%ADn_Palermo"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "martin-zapata-1865",
+    "firstName": "Martín",
+    "lastName": "Zapata",
+    "born": "1970-10-28",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mart%C3%ADn_Zapata"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "massimo-taibi-1865",
+    "firstName": "Massimo",
+    "lastName": "Taibi",
+    "born": "1970-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Massimo_Taibi"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mauro-caballero-1865",
+    "firstName": "Mauro",
+    "lastName": "Caballero",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mayer-candelo-1865",
+    "firstName": "Mayer",
+    "lastName": "Candelo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "melvin-brown-1865",
+    "firstName": "Melvin",
+    "lastName": "Brown",
+    "born": "1979-01-28",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Melvin_Brown_(footballer)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "michel-salgado-1865",
+    "firstName": "Míchel",
+    "lastName": "Salgado",
+    "born": "1975-10-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/M%C3%ADchel_Salgado"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "miguel-angel-benitez-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Benítez",
+    "born": "1970-05-19",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Ben%C3%ADtez_(footballer)"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "miguel-benitez-1865",
+    "firstName": "Miguel",
+    "lastName": "Benítez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "miguel-marrero-1865",
+    "firstName": "Miguel",
+    "lastName": "Marrero",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mikael-silvestre-1865",
+    "firstName": "Mikaël",
+    "lastName": "Silvestre",
+    "born": "1977-08-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mika%C3%ABl_Silvestre"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nelson-zelaya-1865",
+    "firstName": "Nelson",
+    "lastName": "Zelaya",
+    "born": "1973-07-09",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nelson_Zelaya"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nenem-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Neném",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nestor-isasi-1865",
+    "firstName": "Néstor",
+    "lastName": "Isasi",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nicolas-burdisso-1865",
+    "firstName": "Nicolás",
+    "lastName": "Burdisso",
+    "born": "1981-04-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Burdisso"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "niko-kovac-1865",
+    "firstName": "Niko",
+    "lastName": "Kovač",
+    "born": "1971-10-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Niko_Kova%C4%8D"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "norberto-angeles-1865",
+    "firstName": "Norberto",
+    "lastName": "Ángeles",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ole-gunnar-solskj-r-1865",
+    "firstName": "Ole Gunnar",
+    "lastName": "Solskjær",
+    "born": "1973-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskj%C3%A6r"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "omar-perez-1865",
+    "firstName": "Omar",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "omar-rodriguez-1865",
+    "firstName": "Omar",
+    "lastName": "Rodríguez",
+    "born": "1975-08-15",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "oscar-cordoba-boca-juniors-1865",
+    "firstName": "Óscar",
+    "lastName": "Córdoba",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (oscar-cordoba-1970, oscar-cordoba-1865)."
+  },
+  {
+    "id": "oscar-minambres-1865",
+    "firstName": "Óscar",
+    "lastName": "Miñambres",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "oscar-perez-1865",
+    "firstName": "Oscar",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "oseas-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Oséas",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "owen-hargreaves-1865",
+    "firstName": "Owen",
+    "lastName": "Hargreaves",
+    "born": "1981-01-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Owen_Hargreaves"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pablo-galdames-1865",
+    "firstName": "Pablo",
+    "lastName": "Galdames",
+    "born": "1974-06-26",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Galdames_(footballer,_born_1974)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pablo-thiam-1865",
+    "firstName": "Pablo",
+    "lastName": "Thiam",
+    "born": "1974-01-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Thiam"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pena-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Pena",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "quinton-fortune-1865",
+    "firstName": "Quinton",
+    "lastName": "Fortune",
+    "born": "1977-05-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Quinton_Fortune"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rafael-dudamel-1865",
+    "firstName": "Rafael",
+    "lastName": "Dudamel",
+    "born": "1973-01-07",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rafael_Dudamel"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "raul-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Raúl",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (raul-1865)."
+  },
+  {
+    "id": "ricardo-tavarelli-1865",
+    "firstName": "Ricardo",
+    "lastName": "Tavarelli",
+    "born": "1970-08-02",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_Tavarelli"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "richard-baez-1865",
+    "firstName": "Richard",
+    "lastName": "Báez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "richart-baez-1865",
+    "firstName": "Richart",
+    "lastName": "Báez",
+    "born": "1973-07-31",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Richart_B%C3%A1ez"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "robert-kovac-1865",
+    "firstName": "Robert",
+    "lastName": "Kovač",
+    "born": "1974-04-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robert_Kova%C4%8D"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "robert-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Robert",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roberto-abbondanzieri-1865",
+    "firstName": "Roberto",
+    "lastName": "Abbondanzieri",
+    "born": "1972-08-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roberto_Abbondanzieri"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rodolfo-arruabarrena-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Arruabarrena",
+    "born": "1975-07-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rodolfo_Arruabarrena"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rodrigo-lopez-1865",
+    "firstName": "Rodrigo",
+    "lastName": "López",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rogerio-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Rogério",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rolando-schiavi-1865",
+    "firstName": "Rolando",
+    "lastName": "Schiavi",
+    "born": "1973-01-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rolando_Schiavi"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ronaldo-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Ronaldo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (ronaldo-1865, ronaldo-1976)."
+  },
+  {
+    "id": "ronnie-wallwork-1865",
+    "firstName": "Ronnie",
+    "lastName": "Wallwork",
+    "born": "1977-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronnie_Wallwork"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roque-junior-1865",
+    "firstName": "Roque",
+    "lastName": "Junior",
+    "born": "1976-08-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roque_J%C3%BAnior"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roque-junior-palmeiras-1865",
+    "firstName": "Roque",
+    "lastName": "Júnior",
+    "born": "1976-08-31",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roque_J%C3%BAnior"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rubens-cardoso-1865",
+    "firstName": "Rubens",
+    "lastName": "Cardoso",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rubens-junior-1865",
+    "firstName": "Rubens",
+    "lastName": "Júnior",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "russo-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Russo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (russo-1865, russo-1915)."
+  },
+  {
+    "id": "samuel-kuffour-1865",
+    "firstName": "Samuel",
+    "lastName": "Kuffour",
+    "born": "1976-09-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Samuel_Kuffour"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "santiago-solari-1865",
+    "firstName": "Santiago",
+    "lastName": "Solari",
+    "born": "1976-10-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Santiago_Solari"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "savio-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Sávio",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (savio-1865)."
+  },
+  {
+    "id": "sebastian-battaglia-1865",
+    "firstName": "Sebastián",
+    "lastName": "Battaglia",
+    "born": "1980-11-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Battaglia"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "serginho-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Serginho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (serginho-1953)."
+  },
+  {
+    "id": "sergio-almaguer-1865",
+    "firstName": "Sergio",
+    "lastName": "Almaguer",
+    "born": "1969-05-16",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sergio_Almaguer"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "sergio-orteman-1865",
+    "firstName": "Sergio",
+    "lastName": "Órteman",
+    "born": "1978-09-29",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sergio_%C3%93rteman"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "sergio-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Sérgio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "silvio-luiz-1865",
+    "firstName": "Silvio",
+    "lastName": "Luiz",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "somalia-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Somália",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "stefan-wessels-1865",
+    "firstName": "Stefan",
+    "lastName": "Wessels",
+    "born": "1979-02-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stefan_Wessels"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "thomas-linke-1865",
+    "firstName": "Thomas",
+    "lastName": "Linke",
+    "born": "1969-12-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thomas_Linke"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "thorsten-fink-1865",
+    "firstName": "Thorsten",
+    "lastName": "Fink",
+    "born": "1967-10-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Thorsten_Fink"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "tiago-silva-1865",
+    "firstName": "Tiago",
+    "lastName": "Silva",
+    "born": "1979-04-04",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Tiago_Silva_(footballer,_born_1979)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "tomas-campos-1865",
+    "firstName": "Tomás",
+    "lastName": "Campos",
+    "born": "1865",
+    "country": "mexico",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "victor-bonilla-1865",
+    "firstName": "Víctor",
+    "lastName": "Bonilla",
+    "born": "1971-01-23",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Bonilla"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "victor-gutierrez-1865",
+    "firstName": "Víctor",
+    "lastName": "Gutiérrez",
+    "born": "1978-01-27",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Guti%C3%A9rrez_(footballer)"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "victor-quintana-1865",
+    "firstName": "Victor",
+    "lastName": "Quintana",
+    "born": "1976-04-17",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Victor_Quintana"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-second-leg-sao-caetano-v-olimpi (2002-07-31) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wagner-sao-caetano-1865",
+    "firstName": "",
+    "lastName": "Wágner",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "walter-gaitan-1865",
+    "firstName": "Walter",
+    "lastName": "Gaitán",
+    "born": "1977-03-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2001",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Walter_Gait%C3%A1n"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "walter-samuel-1865",
+    "firstName": "Walter",
+    "lastName": "Samuel",
+    "born": "1978-03-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2000",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Walter_Samuel"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "willy-sagnol-1865",
+    "firstName": "Willy",
+    "lastName": "Sagnol",
+    "born": "1977-03-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Willy_Sagnol"
+    ],
+    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wilson-cano-1865",
+    "firstName": "Wilson",
+    "lastName": "Cano",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "zinho-palmeiras-1865",
+    "firstName": "",
+    "lastName": "Zinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+    ],
+    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (zinho-1967)."
   }
 ]
