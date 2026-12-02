@@ -2317,9 +2317,11 @@
       "https://en.wikipedia.org/wiki/1908_Copa_del_Rey",
       "https://en.wikipedia.org/wiki/1909_Copa_del_Rey",
       "https://en.wikipedia.org/wiki/1913_Copa_del_Rey",
-      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "https://es.wikipedia.org/wiki/Campo_de_O%27Donnell",
+      "https://es.wikipedia.org/wiki/Historia_del_Real_Madrid_Club_de_F%C3%BAtbol"
     ],
-    "notes": "Opening date not read."
+    "notes": "R-84: the Atlético page puts the opening of the Campo de O'Donnell on 9 February 1913 (4-0 loss to Athletic Club), capacity about 10,000, used 1913-1923 (last match 8 April 1923), on the block between Calle O'Donnell, Narváez, Lope de Rueda and Menorca; the Real Madrid history page says Madrid FC's first stadium there was from 1912, financed mostly by Pedro Parages (conflict 1912/1913). The Hipódromo (c. 1902-1911) was the Madrid FC home before it."
   },
   {
     "id": "campo-de-ondarreta-san-sebastian",
@@ -2327,9 +2329,10 @@
     "description": "San Sebastián ground of the 1910 UECF Copa (19-21 March 1910: Athletic, Vasconia, Madrid FC).",
     "sources": [
       "https://en.wikipedia.org/wiki/1910_Copa_del_Rey",
-      "https://en.wikipedia.org/wiki/List_of_Copa_del_Rey_finals"
+      "https://en.wikipedia.org/wiki/List_of_Copa_del_Rey_finals",
+      "https://es.wikipedia.org/wiki/Real_Sociedad_de_F%C3%BAtbol"
     ],
-    "notes": "Opening date not read."
+    "notes": "R-84: opened 1906 by the football section of the San Sebastián Recreation Club (also tennis and riding facilities); the Real Sociedad stopped using it in 1913 and it was demolished in 1920."
   },
   {
     "id": "campo-de-costorbe-irun",
@@ -2584,5 +2587,37 @@
       "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
     ],
     "notes": "R-82: after the 1900 Bedminster merger City played some games there in 1900-01 but stayed at St John's Lane until 1904. Early capacity, first match and lease not given."
+  },
+  {
+    "id": "solar-de-estrada-madrid",
+    "name": "Solar de Estrada",
+    "description": "Old field at the junction of what are now Calle de Ortega y Gasset and Calle de Velázquez, Madrid, used by the Madrid FC lineage after the club presided over by Luis Bermejillo.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Historia_del_Real_Madrid_Club_de_F%C3%BAtbol"
+    ],
+    "notes": "R-84: years of use, opening and capacity not given; the es history page names it \"Solar de Estrada\". The spelling \"Estrada\" is the page's."
+  },
+  {
+    "id": "campo-del-retiro-madrid",
+    "name": "Campo del Retiro",
+    "description": "Madrid pitch near the Retiro park: the page places Madrid FC's first recorded match here on 6 October 1901; Atlético (Athletic Club de Madrid) also played at the Campo del Retiro from 1903, and the 1910 FECF decider and the 1905 final are tied to Madrid venues listed separately (Tiro de Pichón).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Historia_del_Real_Madrid_Club_de_F%C3%BAtbol",
+      "https://es.wikipedia.org/wiki/Campo_de_O%27Donnell"
+    ],
+    "notes": "R-84: not the same as the Tiro de Pichón or the Hipódromo; one es Copa page (1905) prints \"Campo del Retiro\" for the 18 April 1905 final that the en page puts at the Tiro de Pichón (conflict, unresolved). Opening and capacity not given."
+  },
+  {
+    "id": "estadio-de-atocha",
+    "name": "Estadio de Atocha",
+    "capacity": 16700,
+    "opened": 1913,
+    "ownedByClub": true,
+    "description": "Real Sociedad's second home ground in the Eguía neighbourhood of San Sebastián, opened in October 1913 with a 3-3 draw against Athletic Club (Pichichi scored the first goal, for the visitors); used until 13 June 1993, demolished 1999.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_de_Atocha",
+      "https://es.wikipedia.org/wiki/Real_Sociedad_de_F%C3%BAtbol"
+    ],
+    "notes": "R-84: opening 4 October 1913 on the Atocha page, 5 October on the Real Sociedad page (conflict). Capacity 16,700 in the infobox against 26,700 in the history text (the staged 16,700 is the later figure). Ownership by the club is not stated (flag is a guess). The previous ground was Ondarreta (opened 1906 by the San Sebastián Recreation Club, left 1913, demolished 1920). Coordinates not read."
   }
 ]

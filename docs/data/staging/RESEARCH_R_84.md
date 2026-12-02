@@ -38,3 +38,24 @@ Both XIs of every final are in the `notes` of the staged final events (correctio
 1. RSSSF Spain / athletic-club.eus for first names of the surname-only men and Basque births (Belaunde, Garnica, Iza, Veitch, Retegui, Hurtado, Echebarría, Apón, Gómez-Acedo).
 2. Copa del Rey 1915-1928 and the 1920 Olympic squad (R-78 next 2), with the Zamora/Alcántara/Belauste caps.
 3. Catalan championship line-ups and Wallace brothers; Madrid FC early grounds from club history sites.
+
+## Fold (R-84, 2026-12-02)
+- `incoming/R-84/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 186 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `charles-wallace-1865` differs from the top-level record (top-level kept, sources/notes merged)

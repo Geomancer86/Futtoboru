@@ -5689,5 +5689,18 @@
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
     ],
     "notes": "R-82: founded 28 June 1904; friendlies (44) and the FA Cup in 1904-05 at the Boulevard (Hull F.C.'s ground), then the Circle (West Park cricket ground), then Anlaby Road from March 1906; elected to the Second Division for 1905-06 (5th, first League game 4-1 v Barnsley). Colours traditionally black and amber ('Tigers'); the page gives no earliest colours. First captain Tom Jones (1904-05 squad table); the page names no first manager (Ambrose Langley player-manager in the following years)."
+  },
+  {
+    "id": "club-vizcaya-bilbao",
+    "name": "Club Vizcaya",
+    "fullName": "Club Vizcaya (Bilbao)",
+    "founded": 1906,
+    "country": "spain",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Antonio_Neyra"
+    ],
+    "notes": "R-84: Vizcaya side of the 1907 Copa (Madrid FC 1-0 Vizcaya in the play-off of 30 March 1907), made up of Athletic, Bilbao and Madrid-loaned players (Murga and Hermenegildo Garcia came from Athletic Club de Madrid); Antonio Neyra is said to have played for a Club Vizcaya in 1906-07. Founding year 1906 is a placeholder from that season; not the 1902 Bizcaya selection (Bizcaya 2-1 Barcelona, Copa de la Coronacion)."
   }
 ]

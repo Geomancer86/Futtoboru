@@ -38544,5 +38544,231 @@
     ],
     "notes": "R-82",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1903-copa-del-rey-final-athletic-madrid",
+    "field": "notes",
+    "old": "First Copa del Rey (Copa del Ayuntamiento de Madrid): three-team round robin (Madrid FC 4-1 Español on 6 April; Athletic 4-0 Español on 7 April). Decider at the Hipódromo, Madrid, 8 April 1903: Athletic Bilbao 3-2 Madrid FC (Cazeaux 55', Montejo 70', de la Sota 80'; de Valdeterrazo 15', Neyra 40'), referee José María Soler. Line-ups not on the page.",
+    "new": "First Copa del Rey (Copa del Ayuntamiento de Madrid): three-team round robin (Madrid FC 4-1 Español on 6 April; Athletic 4-0 Español on 7 April). Decider at the Hipódromo, Madrid, 8 April 1903: Athletic Bilbao 3-2 Madrid FC (Cazeaux 55', Montejo 70', de la Sota 80'; de Valdeterrazo 15', Neyra 40'), referee José María Soler. Line-ups not on the page. Line-ups (es.wikipedia, final, 8 Apr 1903) - madrid-fc: Arthur Johnson, Rafael Molera, Mario Giralt, Armando Giralt, Patache Giralt, Enrique Normand, Pedro Parages, Miguel de Valdeterrazo, Antonio Neyra, Federico Revuelto, Manuel Vallarino | athletic-club: Alejandro Acha, Luis Silva, Amado Arana, Enrique Goiri, George Cockram, Manuel Ansoleaga, Alejandro de la Sota, Eduardo Montejo, Juan Astorquia, Raymond Cazeaux, Walter Evans.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-copa-del-rey-final-madrid-athletic",
+    "field": "notes",
+    "old": "Copa de Su Majestad el Rey Alfonso XIII (named from 1905): Madrid FC 1-0 Athletic, Tiro del Pichón, 18 April 1905 (Prast 70'), referee Forster; San Sebastián Recreation Club was third (lost 3-0 to Madrid on 16 April; Athletic declined the 20 April game); Catalonia sent nobody.",
+    "new": "Copa de Su Majestad el Rey Alfonso XIII (named from 1905): Madrid FC 1-0 Athletic, Tiro del Pichón, 18 April 1905 (Prast 70'), referee Forster; San Sebastián Recreation Club was third (lost 3-0 to Madrid on 16 April; Athletic declined the 20 April game); Catalonia sent nobody. Line-ups (es.wikipedia, final, 18 Apr 1905) - madrid-fc: Manuel Alcalde, José Ángel Berraondo, Telesforo Álvarez, Eugenio Bisbal, Luciano Lizárraga, Enrique Normand, Pedro Parages, Federico Revuelto, Antonio Alonso, Manuel Prast, Quincho Yarza | athletic-club: Javier Prado, Hermenegildo García, José Irízar, Charles Robert Ruesch, Tomás Murga, Luis Silva, Davies, Luis Romero de Tejada, William Llewellyn Dyer, Alejandro de la Sota, Benigno Larrea.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1906-copa-del-rey-final-madrid-athletic",
+    "field": "notes",
+    "old": "Madrid FC 4-1 Athletic, Hipódromo, 10 April 1906 (Prast, Parages; Uribe for Athletic; the page lists only three scorers); triangular with Recreativo de Huelva; referee William Waterson.",
+    "new": "Madrid FC 4-1 Athletic, Hipódromo, 10 April 1906 (Prast, Parages; Uribe for Athletic; the page lists only three scorers); triangular with Recreativo de Huelva; referee William Waterson. Line-ups (es.wikipedia, final, 10 Apr 1906) - madrid-fc: Manuel Alcalde, José Ángel Berraondo, Quincho Yarza, Patache Giralt, Enrique Normand, Manuel Yarza, Armando Giralt, Federico Revuelto, Antonio Alonso, Manuel Prast, Pedro Parages | athletic-club: Javier Prado, José Irízar, Remigio Eguren, Ignacio Allende, Miguel Ángel de Uribe, Tomás Murga, Joaquín Elósegui, Eustaquio Celada, Raimundo Moreno, Hermenegildo García, Pascual Manzárraga.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1907-copa-del-rey-final-madrid-bizcaya",
+    "field": "notes",
+    "old": "Playoff after Madrid FC and Club Vizcaya finished level on 6 points: Madrid FC 1-0 Vizcaya, Hipódromo, 30 March 1907 (Prast 80'), 6,000, referee Sidney.",
+    "new": "Playoff after Madrid FC and Club Vizcaya finished level on 6 points: Madrid FC 1-0 Vizcaya, Hipódromo, 30 March 1907 (Prast 80'), 6,000, referee Sidney. Line-ups (es.wikipedia, play-off, 30 Mar 1907) - madrid-fc: Manuel Alcalde, José Ángel Berraondo, Quincho Yarza, José Quirante, Enrique Normand, Manuel Yarza, Armando Giralt, Federico Revuelto, Patache Giralt, Manuel Prast, Pedro Parages | club-vizcaya-bilbao: Fernando Asuero, Alfonso Sena, José Irízar, Tomás Murga, Hermenegildo García, Remigio Eguren, Benigno Larrea, Juan Goyoaga, Juan Arzuaga, C. F. Simmons, Eranueva.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1908-copa-del-rey-final-madrid-vigo",
+    "field": "notes",
+    "old": "Only two teams entered (Athletic refused, X Sporting declined): Madrid FC 2-1 Real Vigo Sporting, O'Donnell, 12 April 1908 (Neyra 41', Revuelto; Posada 85'), 4,000, referee José María Ábalo; Madrid's fourth title in a row.",
+    "new": "Only two teams entered (Athletic refused, X Sporting declined): Madrid FC 2-1 Real Vigo Sporting, O'Donnell, 12 April 1908 (Neyra 41', Revuelto; Posada 85'), 4,000, referee José María Ábalo; Madrid's fourth title in a row. Line-ups (es.wikipedia, final, 12 Apr 1908) - madrid-fc: Lindsey, José Ángel Berraondo, Edmundo Novoa, José María Aspiunza, Enrique Normand, Manuel Yarza, Manuel Prast, Antonio Neyra, Federico Revuelto, Cipriano Prada, Pedro Parages | real-vigo-sporting: Raúl López, Quincho Yarza, Manuel Ocaña, César Rodríguez, Antonio Conde, Manuel Baraja, Adolfo Posada, Francisco Estévez, C. Were, Nagel, J. Rodríguez.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1909-copa-del-rey-final-ciclista-espanol",
+    "field": "notes",
+    "old": "Club Ciclista de San Sebastián 3-1 Español de Madrid, O'Donnell, 8 April 1909 (McGuinness pen 30', Simmons 47', Sena; Giralt), referee Alfonso Almasqué; five teams, 4-8 April; the club's only title.",
+    "new": "Club Ciclista de San Sebastián 3-1 Español de Madrid, O'Donnell, 8 April 1909 (McGuinness pen 30', Simmons 47', Sena; Giralt), referee Alfonso Almasqué; five teams, 4-8 April; the club's only title. Line-ups (es.wikipedia, final, 8 Apr 1909) - club-ciclista-san-sebastian: Pedro Bea, Alfonso Sena, Manuel Arocena, Domingo Arrillaga, Bonifacio Echeverría, José Rodríguez, Miguel Sena, Mariano Lacort, George McGuinness, C. F. Simmons, José Birebén | club-espanol-de-madrid: Pablo Lemmel, José Carruana, Méndez, Manuel Yarza, José Manuel Kindelán, Heredia, Armando Giralt, Patache Giralt, Antonio Neyra, Morales, Rodríguez.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-copa-del-rey-split-uecf-athletic-vasconia",
+    "field": "notes",
+    "old": "The holder Club Ciclista quarrelled with some invited clubs, so two Copas were held. UECF cup at Ondarreta (San Sebastián), 19-21 March: Athletic 2-0 Madrid FC, 1-0 Vasconia (Iza), Vasconia 2-0 Madrid FC (McGuinness); Athletic champion, referee D. Labat. Recognised by the RFEF (the main Copa page lists Athletic as 1910 winner; the finals list gives Vasconia as runner-up).",
+    "new": "The holder Club Ciclista quarrelled with some invited clubs, so two Copas were held. UECF cup at Ondarreta (San Sebastián), 19-21 March: Athletic 2-0 Madrid FC, 1-0 Vasconia (Iza), Vasconia 2-0 Madrid FC (McGuinness); Athletic champion, referee D. Labat. Recognised by the RFEF (the main Copa page lists Athletic as 1910 winner; the finals list gives Vasconia as runner-up). Line-ups (es.wikipedia, UECF decider, 20 Mar 1910 (Athletic 1-0 Vasconia)) - athletic-club: Luis Astorquia, Juan Arzuaga, José María Amann, Cameron, José María Belauste, Grapham, Luis Hurtado, Remigio Iza, Burns, A. Veitch, Luis Iceta | vasconia-sc: Pedro Bea, Domingo Arrillaga, Pérez, Bonifacio Echeverría, Goitisolo, Irureta, Manuel Prast, C. F. Simmons, George McGuinness, Mariano Lacort, Luis Saura.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1910-copa-del-rey-split-fecf-barcelona-espanol",
+    "field": "notes",
+    "old": "FECF cup at the Tiro de Pichón, 24-26 May: Barcelona 5-0 Deportivo (Wallace, Comamala, Forns, Wallace, Rodríguez), Español de Madrid 1-0 Deportivo, Barcelona 3-2 Español (Buylla 2; Wallace, Comamala, Rodríguez): Barcelona's first title, Comamala top scorer with 4.",
+    "new": "FECF cup at the Tiro de Pichón, 24-26 May: Barcelona 5-0 Deportivo (Wallace, Comamala, Forns, Wallace, Rodríguez), Español de Madrid 1-0 Deportivo, Barcelona 3-2 Español (Buylla 2; Wallace, Comamala, Rodríguez): Barcelona's first title, Comamala top scorer with 4. Line-ups (es.wikipedia, FECF decider, 26 May 1910 (Barcelona 3-2 Español)) - fc-barcelona: Joan Solá, Paco Bru, Manuel Amechazurra, Arsenio Comamala, Enric Peris, Joan Grau, Percy Wallace, Charles Wallace, Carles Comamala, José Rodríguez, Romà Forns | club-espanol-de-madrid: García, F. Álvarez, S. Navarro, Patache Giralt, Heredia, Manuel Yarza, Gregorio, Álvarez-Buylla, Antonio Neyra, Morales, Armando Giralt.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1911-copa-del-rey-final-athletic-espanol",
+    "field": "notes",
+    "old": "Athletic 3-1 Español, Josaleta (Getxo), 15 April 1911 (Veitch, Belaunde, Guernica; Neyra 70'), referee Scott Martyr; 13 entered, six withdrew.",
+    "new": "Athletic 3-1 Español, Josaleta (Getxo), 15 April 1911 (Veitch, Belaunde, Guernica; Neyra 70'), referee Scott Martyr; 13 entered, six withdrew. Line-ups (es.wikipedia, final, 15 Apr 1911) - athletic-club: Luis Astorquia, Juan Arzuaga, Roque Allende, Remigio Iza, José María Belauste, Perico Mandiola, Luis Belaunde, Severino Zuazo, Manolo Garnica, Andrew Veitch, Alejandro Smith Ybarra | rcd-espanyol: Pedro Gibert, Alfredo Massana, Álvarez, Heredia, Santiago Massana, Plácido Buylla, Beovide Barenys, Armando Giralt, Antonio Neyra, Manuel Castillo, Emilio Sempere.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1912-copa-del-rey-final-barcelona-gimnastica",
+    "field": "notes",
+    "old": "Barcelona 2-0 Sociedad Gimnástica, Camp de la Indústria, 7 April 1912 (Massana 43', Pepe Rodríguez 82'), referee John Hamilton; semi-finals 31 March (Barcelona 3-0 España) and 1 April (Gimnástica 4-2 Irún Sporting).",
+    "new": "Barcelona 2-0 Sociedad Gimnástica, Camp de la Indústria, 7 April 1912 (Massana 43', Pepe Rodríguez 82'), referee John Hamilton; semi-finals 31 March (Barcelona 3-0 España) and 1 April (Gimnástica 4-2 Irún Sporting). Line-ups (es.wikipedia, final, 7 Apr 1912) - fc-barcelona: Luis Reñé, José Irízar, Manuel Amechazurra, Berdié, Alfredo Massana, Enrique Peris, Romà Forns, Estévez, José Rodríguez Morales, Francisco Armet, Alejandro Smith Ybarra | sociedad-gimnastica-madrid: Pola, Roca, José Carruana, Francisco Baonza, José Manuel Kindelán, Montoto, Espinosa, Eulogio Uríbarri, Ricardo Uríbarri, Guzmán, Apolinario Rodríguez.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-copa-del-rey-split-uecf-barcelona-sociedad",
+    "field": "notes",
+    "old": "UECF cup at the Camp de la Indústria: Real Sociedad 2-2 Barcelona (16 March), Barcelona 0-0 Real Sociedad (17 March), play-off 23 March Barcelona 2-1 Real Sociedad (Berdié, Apolinario Rodríguez; Rezola pen), referee Eugenio Angosto; Pontevedra withdrew.",
+    "new": "UECF cup at the Camp de la Indústria: Real Sociedad 2-2 Barcelona (16 March), Barcelona 0-0 Real Sociedad (17 March), play-off 23 March Barcelona 2-1 Real Sociedad (Berdié, Apolinario Rodríguez; Rezola pen), referee Eugenio Angosto; Pontevedra withdrew. Line-ups (es.wikipedia, UECF play-off, 23 Mar 1913 (Barcelona 2-1 Real Sociedad)) - fc-barcelona: Luis Reñé, José Irízar, Manuel Amechazurra, Castejón, Alfredo Massana, Bori, Romà Forns, Oller, Berdié, Apolinario Rodríguez, Enrique Peris, Paulino Alcántara | real-sociedad: Agustín Eizaguirre, Eguía, Mariano Arrate, Arruti, Alberto Machimbarrena, Eusebio Leturia, Juan Artola, Alfonso Sena, Domingo Arrillaga, Eugenio Rezola, José Minondo.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1913-copa-del-rey-split-fecf-racing-athletic",
+    "field": "notes",
+    "old": "FECF cup at O'Donnell: Athletic 3-0 Madrid FC (Pichichi 2, Cortadi), Racing 1-0 España; final 22 March Racing 2-2 Athletic a.e.t. (Patricio, Retegui; Pichichi, Belauste II); replay 23 March Racing de Irún 1-0 Athletic (Retegui 70'), referee Manuel Prast: Racing's first title.",
+    "new": "FECF cup at O'Donnell: Athletic 3-0 Madrid FC (Pichichi 2, Cortadi), Racing 1-0 España; final 22 March Racing 2-2 Athletic a.e.t. (Patricio, Retegui; Pichichi, Belauste II); replay 23 March Racing de Irún 1-0 Athletic (Retegui 70'), referee Manuel Prast: Racing's first title. Line-ups (es.wikipedia, FECF final, 22 Mar 1913 (2-2; the 23 Mar replay differed: Echart for Rodríguez, Gómez-Acedo for Belauste II)) - racing-club-irun: Ayestarán, Manuel Carrasco, Arocena, Boada, Izaguirre, Rodríguez, San Bartolomé, Iñarra, Patricio Arabolaza, Retegui, Ignacio Arabolaza, Echart | athletic-club: Cecilio Ibarreche, Luis Hurtado, Luis María Solaun, Esteban Eguía, José María Belauste, Luis Iceta, Ramón Belauste, Severino Zuazo, Rafael Moreno, Cortadi, Pinillos, Aquilino Gómez-Acedo.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-copa-del-rey-final-athletic-espana",
+    "field": "notes",
+    "old": "Athletic 2-1 España FC, Costorbe (Irún), 10 May 1914 (Zuazo 20', 29'; Villena 88'), referee Rowland; the first two-legged semi-finals (Athletic 14-3 Vigo on aggregate; España beat Gimnástica 2-1).",
+    "new": "Athletic 2-1 España FC, Costorbe (Irún), 10 May 1914 (Zuazo 20', 29'; Villena 88'), referee Rowland; the first two-legged semi-finals (Athletic 14-3 Vigo on aggregate; España beat Gimnástica 2-1). Line-ups (es.wikipedia, final, 10 May 1914) - athletic-club: Cecilio Ibarreche, Luis María Solaun, Luis Hurtado, Esteban Eguía, José María Belauste, Luis Iceta, Germán Echebarría, Rafael Moreno, Severino Zuazo, Alfonso González, Ramón Belauste | fc-espanya-barcelona: Puig, Prat, Mariné, Salvo I, Casellas, Salvo II, Coletas, Baró, Bellavista, Passani, Villena.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "antonio-neyra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Antonio_Neyra"
+    ],
+    "notes": "R-84: Antonio Sanchez de Neyra y Castro, born Havana; died in Madrid (date unknown); Sky 1899-1900, Madrid FC 1900-03 and 1907-08, Espanol FC 1903-06 and 1908-10, Club Vizcaya 1906-07, CD Espanol from 1910.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "manuel-prast-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-11-10",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Manuel_Prast"
+    ],
+    "notes": "R-84: Manuel Prast y Rodriguez de Llano, born Madrid; died 1 Dec 1973 Madrid; Madrid FC 1903-14, one 1910 match for Vasconia.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "carles-comamala-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-04-17",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carles_Comamala"
+    ],
+    "notes": "R-84: Carlos Comamala Lopez del Pan, born Madrid; died Barcelona 1983 (8 April in the lead, 4 August in the infobox: conflict); FC Barcelona 1903-12.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roma-forns-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-09-09",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rom%C3%A0_Forns"
+    ],
+    "notes": "R-84: Roma Forns i Saldana, born Barcelona; died 26 Apr 1942 Barcelona; FC Barcelona 1904-13, coach 1926-29.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alejandro-de-la-sota-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alejandro_de_la_Sota"
+    ],
+    "notes": "R-84: Alejandro de la Sota Eizaguirre, footballer 1881-1963 (only the years are on the disambiguation page).",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "campo-de-odonnell-madrid",
+    "field": "notes",
+    "old": "Opening date not read.",
+    "new": "R-84: the Atlético page puts the opening of the Campo de O'Donnell on 9 February 1913 (4-0 loss to Athletic Club), capacity about 10,000, used 1913-1923 (last match 8 April 1923), on the block between Calle O'Donnell, Narváez, Lope de Rueda and Menorca; the Real Madrid history page says Madrid FC's first stadium there was from 1912, financed mostly by Pedro Parages (conflict 1912/1913). The Hipódromo (c. 1902-1911) was the Madrid FC home before it.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campo_de_O%27Donnell",
+      "https://es.wikipedia.org/wiki/Historia_del_Real_Madrid_Club_de_F%C3%BAtbol"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "campo-de-ondarreta-san-sebastian",
+    "field": "notes",
+    "old": "Opening date not read.",
+    "new": "R-84: opened 1906 by the football section of the San Sebastián Recreation Club (also tennis and riding facilities); the Real Sociedad stopped using it in 1913 and it was demolished in 1920.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Sociedad_de_F%C3%BAtbol"
+    ],
+    "applied": true
   }
 ]

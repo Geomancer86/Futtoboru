@@ -133,5 +133,39 @@
       "henry-robinson-paysandu-1865"
     ],
     "notes": "R-57: Henry (Harry) Robinson, top scorer of the 1912 LMSA Carioca (26 goals)."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "luis-rene-1865",
+      "jose-irizar-1865",
+      "manuel-amechazurra-1865",
+      "berdie-barcelona-1865",
+      "alfredo-massana-1891",
+      "enrique-peris-1865",
+      "roma-forns-1865",
+      "estevez-barcelona-1865",
+      "jose-rodriguez-morales-1865",
+      "francisco-armet-1865",
+      "alejandro-smith-ybarra-1865"
+    ],
+    "notes": "R-84: XI of the final, 7 Apr 1912 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "sociedad-gimnastica-madrid",
+    "players": [
+      "pola-gimnastica-1865",
+      "roca-gimnastica-1865",
+      "jose-carruana-gimnastica-1865",
+      "francisco-baonza-1865",
+      "jose-manuel-kindelan-1865",
+      "montoto-gimnastica-1865",
+      "espinosa-gimnastica-1865",
+      "eulogio-uribarri-1865",
+      "ricardo-uribarri-1865",
+      "guzman-gimnastica-1865",
+      "apolinario-rodriguez-gimnastica-1865"
+    ],
+    "notes": "R-84: XI of the final, 7 Apr 1912 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912); men printed by surname only have club-specific placeholder ids"
   }
 ]

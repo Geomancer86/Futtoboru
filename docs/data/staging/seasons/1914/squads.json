@@ -138,5 +138,39 @@
       "neco-corinthians-1865"
     ],
     "notes": "R-57: Neco, top scorer of the 1914 LPF (12 goals)."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "cecilio-ibarreche-1892",
+      "luis-maria-solaun-1893",
+      "luis-hurtado-1865",
+      "esteban-eguia-1890",
+      "jose-maria-belauste-1889",
+      "luis-iceta-1890",
+      "german-echebarria-1865",
+      "rafael-moreno-aranzadi-1892",
+      "severino-zuazo-1889",
+      "alfonso-gonzalez-1865",
+      "ramon-belauste-1891"
+    ],
+    "notes": "R-84: XI of the final, 10 May 1914 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "fc-espanya-barcelona",
+    "players": [
+      "puig-espanya-1865",
+      "prat-espanya-1865",
+      "marine-espanya-1865",
+      "salvo-i-espanya-1865",
+      "casellas-espanya-1865",
+      "salvo-ii-espanya-1865",
+      "coletas-espanya-1865",
+      "baro-espanya-1865",
+      "bellavista-espanya-1865",
+      "passani-espanya-1865",
+      "villena-espanya-1865"
+    ],
+    "notes": "R-84: XI of the final, 10 May 1914 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914); men printed by surname only have club-specific placeholder ids"
   }
 ]
