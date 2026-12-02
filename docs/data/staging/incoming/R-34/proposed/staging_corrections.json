@@ -1,0 +1,552 @@
+[
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-07-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-34: Robert Atherton, born Bethesda, Wales; Hearts 23 May 1895 to 26 Apr 1897 (0 league apps), Hibernian 1897-1903."
+  },
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "bobby-atherton-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-34: born in Wales per Wikipedia"
+  },
+  {
+    "kind": "person",
+    "id": "barney-battles-snr-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-01-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+    ],
+    "notes": "R-34: Bernard Battles, born Springburn, Glasgow; Hearts 1894-95, then Celtic."
+  },
+  {
+    "kind": "person",
+    "id": "barney-battles-snr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barney_Battles_Sr."
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "david-ellis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-04-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Ellis_(footballer)"
+    ],
+    "notes": "R-34: David Thomson Ellis, born West Calder; Mossend Swifts to 1892, Hearts 1892-93."
+  },
+  {
+    "kind": "person",
+    "id": "david-ellis-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Ellis_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "george-hogg-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-12-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hogg_(footballer)"
+    ],
+    "notes": "R-34: Born West Calder; Mossend Swifts, Hearts from 1892 (131 league apps)."
+  },
+  {
+    "kind": "person",
+    "id": "george-hogg-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hogg_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mackay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Mackay_(footballer)"
+    ],
+    "notes": "R-34: Hugh Graham Mackay, goalkeeper born Edinburgh (year only); Hearts 1887-90, Middlesbrough 1890-93 (the London Hearts pages show him in the Hearts goal to 1890-91 start)."
+  },
+  {
+    "kind": "person",
+    "id": "hugh-mackay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Mackay_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "robert-gordon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Gordon_(footballer)"
+    ],
+    "notes": "R-34: Robert Gordon, centre forward born Leith (July 1870); Leith Athletic 1890-91, Hearts 1891-92 and 1893-94."
+  },
+  {
+    "kind": "person",
+    "id": "robert-gordon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Gordon_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-11-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+    ],
+    "notes": "R-34: Henry James Hall Marshall, born Portobello; St Bernard's 1891-92, Hearts 1892 and 1896-99, Blackburn 1892-96. Same man as harry-marshall-1865-2 (St Bernard's 1891-92)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-11-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+    ],
+    "notes": "R-34: Henry James Hall Marshall, St Bernard's 1891-92 (the London Hearts page of 16 May 1892 and 1891-92 pages). Same man as harry-marshall-1865 (Hearts 1892)."
+  },
+  {
+    "kind": "person",
+    "id": "harry-marshall-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "tom-breckenridge-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-02-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Breckenridge"
+    ],
+    "notes": "R-34: Thomas Breckenridge, inside forward \"from Edinburgh\" (birthplace not given); Hearts, Leith Athletic, Scotland."
+  },
+  {
+    "kind": "person",
+    "id": "tom-breckenridge-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Breckenridge"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "johnny-walker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-08-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-34: John (Johnny) Walker, inside forward born Shotts; Armadale until 1893, Hearts 1893-98, then Liverpool. Taken as the Hearts man of 1892-93 to 1894-95 (not the other staged John/Johnny Walker ids)."
+  },
+  {
+    "kind": "person",
+    "id": "johnny-walker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "willie-michael-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Michael"
+    ],
+    "notes": "R-34: William Michael, centre forward born Wishaw (year only); Wishaw Thistle youth, Hearts 1893-96 and 1897-1900."
+  },
+  {
+    "kind": "person",
+    "id": "willie-michael-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Michael"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "willie-maxwell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-09-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+    ],
+    "notes": "R-34: William Sturrock Maxwell, forward born Arbroath; Dundee 1894, Hearts 1894 (briefly), Stoke 1895-1901. Fits the two Hearts pages of Aug-Oct 1894; probable."
+  },
+  {
+    "kind": "person",
+    "id": "willie-maxwell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "alexander-mcmahon-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-10-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_McMahon"
+    ],
+    "notes": "R-34: Alexander \"Sandy\" McMahon, born Selkirk; Hibernian, Burnley, Celtic 1890-1903. The Hibernian id alexander-mcmahon-1865 may be the same man (Hibs 1889-91 pages); not merged."
+  },
+  {
+    "kind": "person",
+    "id": "alexander-mcmahon-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_McMahon"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "james-blessington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blessington"
+    ],
+    "notes": "R-34: James Blessington, born Linlithgow; Hibernian 1890-92, Leith Athletic loan 1891-92, Celtic 1892-98. Same man as james-blessington-1865-2 (Hibernian 1890-91)."
+  },
+  {
+    "kind": "person",
+    "id": "james-blessington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blessington"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "james-blessington-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blessington"
+    ],
+    "notes": "R-34: James Blessington, Hibernian 1890-92 per Wikipedia (same man as james-blessington-1865)."
+  },
+  {
+    "kind": "person",
+    "id": "james-blessington-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blessington"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "charles-mceleny-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_McEleny"
+    ],
+    "notes": "R-34: Charles Richard McEleny, born Raymoghy, County Donegal (Ireland); Abercorn, Celtic (two spells), Burnley."
+  },
+  {
+    "kind": "person",
+    "id": "charles-mceleny-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_McEleny"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "charles-mceleny-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_McEleny"
+    ],
+    "notes": "R-34: born in Ireland per Wikipedia"
+  },
+  {
+    "kind": "person",
+    "id": "fred-spiksley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-01-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    ],
+    "notes": "R-34: Frederick Spiksley, born Gainsborough; Sheffield Wednesday 1891-1903."
+  },
+  {
+    "kind": "person",
+    "id": "fred-spiksley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "abe-hartley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abe_Hartley"
+    ],
+    "notes": "R-34: Abraham Hartley, born Dumbarton; Everton, Liverpool, Southampton."
+  },
+  {
+    "kind": "person",
+    "id": "abe-hartley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abe_Hartley"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "jack-earp-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-09-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Earp"
+    ],
+    "notes": "R-34: Martin John (Jack) Earp, born Nottingham; Nottingham Forest 1889-91, Everton 1891-92, Wednesday 1893-1900. Same man as jack-earp-1865-2."
+  },
+  {
+    "kind": "person",
+    "id": "jack-earp-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Earp"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "jack-earp-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-09-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Earp"
+    ],
+    "notes": "R-34: Martin John (Jack) Earp, Sheffield Wednesday 1893-1900 (same man as jack-earp-1865, Forest 1890)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-earp-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Earp"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "archie-montgomery-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-01-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Montgomery"
+    ],
+    "notes": "R-34: Archibald Montgomery, born Chryston; Manchester United, Rangers, Bury."
+  },
+  {
+    "kind": "person",
+    "id": "archie-montgomery-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Montgomery"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "kenneth-l-anderson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-07-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenneth_Anderson_(footballer)"
+    ],
+    "notes": "R-34: Kenneth Anderson, born Glasgow; Queen's Park 1894-1900, 3 Scotland caps. Only the Queen's Park id (1894-95); the Third Lanark 1893 \"Kenneth L Anderson\" is not matched."
+  },
+  {
+    "kind": "person",
+    "id": "kenneth-l-anderson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenneth_Anderson_(footballer)"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "daniel-mcarthur-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-08-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_McArthur"
+    ],
+    "notes": "R-34: Daniel McArthur, Celtic goalkeeper born Bargeddie; Celtic 1892-1903."
+  },
+  {
+    "kind": "person",
+    "id": "daniel-mcarthur-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_McArthur"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Dunlop"
+    ],
+    "notes": "R-34: Billy Dunlop, half-back (1869-1960; birth year only on the Wikipedia disambiguation entry, no exact date); Sunderland and Rangers in the 1890s. Probable."
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Dunlop"
+    ],
+    "notes": "R-34: birth from his Wikipedia page"
+  }
+]
