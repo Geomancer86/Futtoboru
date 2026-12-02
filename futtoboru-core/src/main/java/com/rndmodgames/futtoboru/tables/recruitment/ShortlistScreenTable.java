@@ -264,6 +264,7 @@ public class ShortlistScreenTable extends VisTable {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
                         draft = Signings.redraft(save, currentClub, p, last, today);
+                        NegotiationView.applyDefault(save, currentClub, p, draft, last, today);
                         result = null;
                         updateDynamicComponents();
                     }
