@@ -1,0 +1,463 @@
+[
+ {
+  "id": "sousse-olympic-stadium",
+  "name": "Sousse Olympic Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Étoile du Sahel as its club page prints it, capacity 50,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%89toile_Sportive_du_Sahel"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 50000
+ },
+ {
+  "id": "gradski-stadion-lovech",
+  "name": "Gradski Stadion Lovech",
+  "ownedByClub": false,
+  "description": "Home ground of Litex Lovech as its club page prints it, capacity 8,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Litex_Lovech"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 8000
+ },
+ {
+  "id": "shariati-stadium-karaj",
+  "name": "Shariati Stadium Karaj",
+  "ownedByClub": false,
+  "description": "Home ground of Bahman as its club page prints it, capacity 20,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bahman_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 20000
+ },
+ {
+  "id": "stade-de-l-abbe-deschamps",
+  "name": "Stade de l'Abbé-Deschamps",
+  "ownedByClub": false,
+  "description": "Home ground of Auxerre as its club page prints it, capacity 18,541 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AJ_Auxerre"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 18541
+ },
+ {
+  "id": "schucoarena",
+  "name": "SchücoArena",
+  "ownedByClub": false,
+  "description": "Home ground of Arminia Bielefeld as its club page prints it, capacity 27,332 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/DSC_Arminia_Bielefeld"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 27332
+ },
+ {
+  "id": "scottsmiracle-gro-field",
+  "name": "ScottsMiracle-Gro Field",
+  "ownedByClub": false,
+  "description": "Home ground of Columbus Crew as its club page prints it, capacity 20,371 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Columbus_Crew"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 20371
+ },
+ {
+  "id": "taieb-mhiri-stadium",
+  "name": "Taieb Mhiri Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of CS Sfaxien as its club page prints it, capacity 15,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CS_Sfaxien"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 15000
+ },
+ {
+  "id": "abe-lenstra-stadion",
+  "name": "Abe Lenstra Stadion",
+  "ownedByClub": false,
+  "description": "Home ground of Heerenveen as its club page prints it, capacity 26,100 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Heerenveen"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 26100
+ },
+ {
+  "id": "raiffeisen-arena",
+  "name": "Raiffeisen Arena",
+  "ownedByClub": false,
+  "description": "Home ground of LASK as its club page prints it, capacity 19,080 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/LASK"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 19080
+ },
+ {
+  "id": "san-lazaro",
+  "name": "San Lázaro",
+  "ownedByClub": false,
+  "description": "Home ground of Compostela as its club page prints it, capacity 16,666 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SD_Compostela"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 16666
+ },
+ {
+  "id": "vonovia-ruhrstadion",
+  "name": "Vonovia Ruhrstadion",
+  "ownedByClub": false,
+  "description": "Home ground of VfL Bochum as its club page prints it, capacity 27,599 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/VfL_Bochum"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 27599
+ },
+ {
+  "id": "fnb-stadium",
+  "name": "FNB Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Kaizer Chiefs as its club page prints it, capacity 94,797 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaizer_Chiefs_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 94797
+ },
+ {
+  "id": "estadio-15-de-abril",
+  "name": "Estadio 15 de Abril",
+  "ownedByClub": false,
+  "description": "Home ground of Unión de Santa Fe as its club page prints it, capacity 29,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uni%C3%B3n_de_Santa_Fe"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 29000
+ },
+ {
+  "id": "gwangyang-football-stadium",
+  "name": "Gwangyang Football Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Jeonnam Dragons as its club page prints it, capacity 13,496 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeonnam_Dragons"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 13496
+ },
+ {
+  "id": "cotroceni",
+  "name": "Cotroceni",
+  "ownedByClub": false,
+  "description": "Home ground of Național București as its club page prints it, capacity 14,542 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Na%C8%9Bional_Bucure%C8%99ti"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 14542
+ },
+ {
+  "id": "van-ataturk-stad",
+  "name": "Van Atatürk Stadı",
+  "ownedByClub": false,
+  "description": "Home ground of Vanspor as its club page prints it, capacity 10,500 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vanspor"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 10500
+ },
+ {
+  "id": "europa-park-stadion",
+  "name": "Europa-Park Stadion",
+  "ownedByClub": false,
+  "description": "Home ground of SC Freiburg as its club page prints it, capacity 34,700 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SC_Freiburg"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 34700
+ },
+ {
+  "id": "catherine-hall-sports-complex",
+  "name": "Catherine Hall Sports Complex",
+  "ownedByClub": false,
+  "description": "Home ground of Seba United as its club page prints it, capacity 7,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seba_United_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 7000
+ },
+ {
+  "id": "harbour-view-stadium",
+  "name": "Harbour View Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Harbour View as its club page prints it, capacity 7,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harbour_View_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 7000
+ },
+ {
+  "id": "jarrett-park",
+  "name": "Jarrett Park",
+  "ownedByClub": false,
+  "description": "Home ground of Wadadah as its club page prints it, capacity 4,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wadadah_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 4000
+ },
+ {
+  "id": "stadion-jos-van-wellen",
+  "name": "Stadion Jos Van Wellen",
+  "ownedByClub": false,
+  "description": "Home ground of Royal Cappellen as its club page prints it, capacity 3,506 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Cappellen_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 3506
+ },
+ {
+  "id": "el-bachir-stadium",
+  "name": "El Bachir Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Chabab Mohammédia as its club page prints it, capacity 10,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chabab_Mohammedia"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 10000
+ },
+ {
+  "id": "max-aicher-stadion",
+  "name": "Max Aicher Stadion",
+  "ownedByClub": false,
+  "description": "Home ground of Austria Salzburg as its club page prints it, capacity 1,566 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SV_Austria_Salzburg"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 1566
+ },
+ {
+  "id": "estadio-municipal-de-butarque",
+  "name": "Estadio Municipal de Butarque",
+  "ownedByClub": false,
+  "description": "Home ground of Leganés as its club page prints it, capacity 14,500 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Legan%C3%A9s"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 14500
+ },
+ {
+  "id": "estadi-ciutat-de-valencia",
+  "name": "Estadi Ciutat de València",
+  "ownedByClub": false,
+  "description": "Home ground of Levante as its club page prints it, capacity 26,354 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Levante_UD"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 26354
+ },
+ {
+  "id": "stade-roumde-adjia",
+  "name": "Stade Roumdé Adjia",
+  "ownedByClub": false,
+  "description": "Home ground of Coton Sport as its club page prints it, capacity 30,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coton_Sport_FC_de_Garoua"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 30000
+ },
+ {
+  "id": "parc-olympique-lyonnais",
+  "name": "Parc Olympique Lyonnais",
+  "ownedByClub": false,
+  "description": "Home ground of Lyon as its club page prints it, capacity 59,186 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympique_Lyonnais"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 59186
+ },
+ {
+  "id": "stade-d-honneur-de-settat",
+  "name": "Stade d'honneur de Settat",
+  "ownedByClub": false,
+  "description": "Home ground of RS Settat as its club page prints it, capacity 10,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RS_Settat"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 10000
+ },
+ {
+  "id": "giants-stadium",
+  "name": "Giants Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of MetroStars as its club page prints it (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_York_Red_Bulls"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "parken-stadium",
+  "name": "Parken Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Copenhagen as its club page prints it, capacity 38,065 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/F.C._Copenhagen"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 38065
+ },
+ {
+  "id": "jysk-park",
+  "name": "JYSK Park",
+  "ownedByClub": false,
+  "description": "Home ground of Silkeborg as its club page prints it, capacity 10,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Silkeborg_IF"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 10000
+ },
+ {
+  "id": "king-abdulaziz-sports-city-stadium",
+  "name": "King Abdulaziz Sports City Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Al-Wehda as its club page prints it, capacity 38,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Wehda_Club_(Mecca)"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 38000
+ },
+ {
+  "id": "aramco-stadium",
+  "name": "Aramco Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Al-Qadsiah as its club page prints it, capacity 47,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Qadsiah_FC"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 47000
+ },
+ {
+  "id": "loftus-versfeld-stadium",
+  "name": "Loftus Versfeld Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Mamelodi Sundowns as its club page prints it, capacity 51,762 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mamelodi_Sundowns_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 51762
+ },
+ {
+  "id": "athlone-stadium",
+  "name": "Athlone Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Cape Town Spurs as its club page prints it, capacity 24,200 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cape_Town_Spurs_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 24200
+ },
+ {
+  "id": "kadir-has-stadium",
+  "name": "Kadir Has Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Kayserispor as its club page prints it, capacity 31,856 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kayserispor"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 31856
+ },
+ {
+  "id": "chatsworth-stadium",
+  "name": "Chatsworth Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Manning Rangers as its club page prints it, capacity 22,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manning_Rangers_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 22000
+ },
+ {
+  "id": "lucas-moripe-stadium",
+  "name": "Lucas Moripe Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of SuperSport United as its club page prints it, capacity 28,900 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SuperSport_United_F.C."
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 28900
+ },
+ {
+  "id": "necmi-kad-oglu-stadium",
+  "name": "Necmi Kadıoğlu Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of İstanbulspor as its club page prints it, capacity 4,274 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C4%B0stanbulspor"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 4274
+ },
+ {
+  "id": "antalya-stadium",
+  "name": "Antalya Stadium",
+  "ownedByClub": false,
+  "description": "Home ground of Antalyaspor as its club page prints it, capacity 29,307 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antalyaspor"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 29307
+ },
+ {
+  "id": "estadio-general-andres-rodriguez",
+  "name": "Estadio General Andrés Rodríguez",
+  "ownedByClub": false,
+  "description": "Home ground of Cerro Corá as its club page prints it, capacity 6,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Club_Cerro_Cor%C3%A1"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 6000
+ },
+ {
+  "id": "estadio-23-de-agosto",
+  "name": "Estadio 23 de Agosto",
+  "ownedByClub": false,
+  "description": "Home ground of Gimnasia de Jujuy as its club page prints it, capacity 23,000 (no opening year read) (no coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+  ],
+  "notes": "R-245: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "capacity": 23000
+ }
+]
