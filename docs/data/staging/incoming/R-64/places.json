@@ -1,0 +1,26 @@
+[
+ {
+  "id": "airdrie",
+  "name": "Airdrie",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+  ],
+  "notes": "R-64: North Lanarkshire town; home of Airdrieonians (Broomfield Park from 1892). No census figure or coordinates read."
+ },
+ {
+  "id": "hamilton-scotland",
+  "name": "Hamilton",
+  "kind": "town",
+  "area": "scotland-other",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
+  ],
+  "notes": "R-64: Lanarkshire town; home of Hamilton Academical (Douglas Park from 1888). No census figure or coordinates read."
+ }
+]
