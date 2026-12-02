@@ -20,7 +20,7 @@ public final class PlayersListData {
 
     /** Every column of the list sorts. */
     public enum Column {
-        NAME, AGE, COUNTRY, POSITION, WAGE, CONTRACT, CONDITION, INJURY, FAN,
+        NAME, AGE, COUNTRY, POSITION, WAGE, CONTRACT, CONDITION, INJURY, FAN, SPIRITS,
         ACCELERATION, SPEED, STRENGTH, STAMINA, JUMPING, PASSING, LONG_SHOTS, HEADING, TACKLING, MARKING,
         DETERMINATION, POSITIONING, TEAMWORK;
 
@@ -40,9 +40,17 @@ public final class PlayersListData {
      * @param condition   0..100 (G-09)
      * @param injuryDays  days he is still out, 0 when fit
      * @param attributes  the attribute columns' values (a missing one counts as 0)
+     * @param spirits     0..100 (MOR-01b), sorted by the figure behind the word
      */
     public record Row<T>(T ref, String name, int age, String country, Position position, int weeklyPence,
-            long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes) {
+            long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes, double spirits) {
+
+        /** A row without spirits (level, 50). */
+        public Row(T ref, String name, int age, String country, Position position, int weeklyPence,
+                long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes) {
+            this(ref, name, age, country, position, weeklyPence, contractEnd, condition, injuryDays, fan, attributes,
+                    50);
+        }
 
         float attribute(Column c) {
             Float v = attributes != null ? attributes.get(c) : null;
@@ -70,9 +78,10 @@ public final class PlayersListData {
         return out;
     }
 
-    /** The first click's direction: wage, condition, fans and attributes high first; the rest low to high. */
+    /** The first click's direction: wage, condition, spirits, fans and attributes high first; the rest low to high. */
     public static boolean defaultDescending(Column column) {
-        return column == Column.WAGE || column == Column.CONDITION || column == Column.FAN || column.isAttribute();
+        return column == Column.WAGE || column == Column.CONDITION || column == Column.SPIRITS
+                || column == Column.FAN || column.isAttribute();
     }
 
     private static <T> Comparator<Row<T>> comparator(Column column) {
@@ -89,6 +98,7 @@ public final class PlayersListData {
             case CONDITION -> Comparator.comparingDouble(Row::condition);
             case INJURY -> Comparator.comparingInt(Row::injuryDays);
             case FAN -> Comparator.comparingInt(Row::fan);
+            case SPIRITS -> Comparator.comparingDouble(Row::spirits);
             default -> Comparator.comparingDouble(r -> r.attribute(column));
         };
         return main.thenComparing(byName);

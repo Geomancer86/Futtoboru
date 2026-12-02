@@ -68,4 +68,15 @@ class PlayersListDataTest {
         assertEquals(List.of("Trainer"), names(PlayersListData.apply(SQUAD, Column.NAME, false, Position.Line.GOAL)));
         assertEquals(List.of("Drummond"), names(PlayersListData.apply(SQUAD, Column.WAGE, true, Position.Line.HALF)));
     }
+
+    @Test
+    void sortsBySpiritsHighFirst() {
+        assertTrue(PlayersListData.defaultDescending(Column.SPIRITS));
+        assertFalse(Column.SPIRITS.isAttribute());
+        Row<String> low = new Row<>("Low", "Low", 25, "England", Position.FULL_BACK, 0, 1L, 80, 0, 1,
+                PlayersListData.attributes(), 20);
+        Row<String> high = new Row<>("High", "High", 25, "England", Position.FULL_BACK, 0, 1L, 80, 0, 1,
+                PlayersListData.attributes(), 90);
+        assertEquals(List.of("High", "Low"), names(PlayersListData.apply(List.of(low, high), Column.SPIRITS, true, null)));
+    }
 }
