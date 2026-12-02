@@ -195,3 +195,5 @@
 - 2026-12-01 · NOTE · screen audit: every menu entry and drill-down builds a real table; gaps = no list view for registrations/poaching approaches/open offers, and GameScreenId LEAGUE(500)/WORLD(600) fall to a blank default (old saves only). · CLAIM · UI-REG, MOR-01b1.
 - 2026-12-01 · MERGE · MOR-01b1 @ 3c972826 · Spirits row on the player page (In fine fettle / Content / Out of sorts / Sulking; bands placeholder), trainer's note names lowest and best spirits when they differ; SpiritsWords + SpiritsWordsTests; no re-pins.
 - 2026-12-01 · CLAIM · MOR-01b2 (team sheet + squad list, on top of WS PT-C02c/QOL-04).
+- 2026-12-01 · MERGE · UI-REG @ 3e5c9810 · menu 'Registrations' → Registrations and approaches (GameScreenId REGISTRATIONS 50000): pending registrations, approaches to our men, our offers, watchers out, each with a link to where the player acts; read-only (RegistrationsDataTests, ScreensReadOnlyTests). MainMenuManager default case now falls back to Home (LEAGUE/WORLD/unknown ids from old saves). Menu width at 1280x720 with the extra entry not looked at.
+- 2026-12-01 · CLAIM · SCT-03 (parity plan, AI side). Next: FAN-01, TRN-01, SQD-02/03, MOR-04.
