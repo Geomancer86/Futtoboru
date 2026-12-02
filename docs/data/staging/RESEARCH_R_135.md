@@ -40,3 +40,18 @@ Paraguay tables 1941 and 1944 (the pages print no table) and all Paraguay goals/
 1. South America 1946-50: Argentina (River, Boca, San Lorenzo, Racing), Copa América 1946 (Buenos Aires), 1947 (Guayaquil), 1949 (Brazil), Uruguay's Peñarol-Nacional years, Maracanazo build-up, Pedernera/Di Stéfano and Millonarios (Colombia 1948).
 2. Club histories and grounds for the clubs left as table names only (Sud América, Sol de América, Sucre, Telmo Carbajo), plus Estadio Centenario/Pacaembu opening dates and capacities for 1941-45.
 3. Brazil 1941-45 deepening: Leônidas and Domingos da Guia, Heleno and Ademir births via pt Wikipedia, the 1941-45 Torneio Rio-São Paulo and the São Paulo 'Rolo Compressor' squad.
+
+## Fold (R-135, 2026-12-02)
+- `incoming/R-135/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 93 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 281 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941/squads.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942/squads.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945/squads.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

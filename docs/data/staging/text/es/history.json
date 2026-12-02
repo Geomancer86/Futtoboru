@@ -4636,6 +4636,146 @@
         "https://en.wikipedia.org/wiki/Real_Murcia",
         "https://en.wikipedia.org/wiki/1939%E2%80%9340_Segunda_Divisi%C3%B3n"
       ]
+    },
+    "racing-club-montevideo": {
+      "hook": "Un club del Reducto de 1919 que descendió en 1944.",
+      "history": [
+        "El Racing Club de Montevideo se fundó el 6 de abril de 1919 en el barrio Reducto de Montevideo y se mudó a su propio campo en Sayago, inaugurado el 5 de mayo de 1941.",
+        "Jugó en Primera División hasta 1944, terminó último ese año y descendió a la B, donde pasó unos diez años."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Racing_Club_de_Montevideo"
+      ]
+    },
+    "sportivo-miramar-montevideo": {
+      "hook": "Un club montevideano de 1915 ascendido en 1943.",
+      "history": [
+        "El Sportivo Miramar se fundó el 17 de octubre de 1915 y jugaba en el Parque de las Espinas; en 1980 se fusionó con el Misiones FC para formar Miramar Misiones.",
+        "Campeón de la Segunda División de 1942, ascendió y terminó tercero en la Primera de 1943."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Miramar_Misiones"
+      ]
+    },
+    "liverpool-montevideo": {
+      "hook": "Un club del Prado de 1915 con campo en Belvedere.",
+      "history": [
+        "El Liverpool Fútbol Club se fundó el 15 de febrero de 1915 en la trastienda de un almacén de Montevideo y juega en el Estadio Belvedere.",
+        "Llegó a Primera División tras un desempate de ascenso contra Racing en 1938 y ganó su primer campeonato uruguayo recién en 2023."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liverpool_F%C3%BAtbol_Club"
+      ]
+    },
+    "santiago-national": {
+      "hook": "Un club santiaguino de 1900 que se fusionó con Juventus en 1940-42.",
+      "history": [
+        "El Santiago National Football Club se fundó el 10 de abril de 1900 y jugó como Santiago National Juventus tras una fusión en 1940-42.",
+        "Ganó el Campeonato de Apertura de 1942, pero terminó último en el campeonato oficial de ese año y también en 1943."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Santiago_National"
+      ]
+    },
+    "everton-vina-del-mar": {
+      "hook": "Un club de Valparaíso de 1909, en la liga santiaguina desde 1944.",
+      "history": [
+        "Everton se fundó el 24 de junio de 1909 en Valparaíso, en casa de David Foxley, y juega en el Estadio Sausalito.",
+        "Invitado a la Asociación Central de Fútbol en 1944, terminó último de doce ese año y noveno en 1945."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Everton_de_Vi%C3%B1a_del_Mar"
+      ]
+    },
+    "universidad-catolica": {
+      "hook": "El club de la Universidad Católica, oficialmente de 1937.",
+      "history": [
+        "El Club Deportivo Universidad Católica toma el 21 de abril de 1937 como fecha oficial de fundación.",
+        "En la Primera de 1941 a 1945 terminó cada año entre el quinto y el noveno lugar."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica"
+      ]
+    },
+    "green-cross-santiago": {
+      "hook": "Un club santiaguino de 1916, campeón de Chile en 1945.",
+      "history": [
+        "Green Cross fecha su fundación el 27 de junio de 1916 y ganó el campeonato de Primera División de 1945, su único título de Primera.",
+        "Se fusionó con Deportes Temuco en 1965."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Temuco"
+      ]
+    },
+    "nacional-asuncion": {
+      "hook": "Un club asunceno de 1904 fundado por estudiantes.",
+      "history": [
+        "El Nacional Foot Ball Club se fundó el 5 de junio de 1904 por estudiantes del Colegio Nacional de la Capital, en Asunción.",
+        "Ganó el campeonato de 1942 tras definir con Cerro Porteño."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Nacional_(Paraguay)"
+      ]
+    },
+    "guarani-asuncion": {
+      "hook": "El Cacique, club asunceno de 1903.",
+      "history": [
+        "El Club Guaraní se fundó el 12 de octubre de 1903 en la casa de Juan Patri Bello, en Asunción.",
+        "Terminó tercero en el campeonato de 1942, a un punto de Nacional y Cerro Porteño."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Guaran%C3%AD"
+      ]
+    },
+    "presidente-hayes-asuncion": {
+      "hook": "Los Yankees, club de Tacumbú fundado en 1907.",
+      "history": [
+        "El Club Presidente Hayes se fundó el 8 de noviembre de 1907 y juega en el Fortín de Tacumbú.",
+        "Ganó su único campeonato de Primera División en 1952."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Presidente_Hayes"
+      ]
+    },
+    "atlantida-sport-club-asuncion": {
+      "hook": "Un club asunceno de 1906 sin títulos de Primera.",
+      "history": [
+        "El Atlántida Sport Club se fundó el 23 de diciembre de 1906 y tiene su sede en el Barrio Obrero de Asunción.",
+        "Fue subcampeón en 1910, 1911 y 1936."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A1ntida_Sport_Club"
+      ]
+    },
+    "sportivo-luqueno": {
+      "hook": "El club de Luque, fundado en 1921.",
+      "history": [
+        "El Club Sportivo Luqueño se fundó el 1 de mayo de 1921 en Luque y juega en el Estadio Feliciano Cáceres.",
+        "Ganó el campeonato de Primera División en 1951 y 1953."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_Luque%C3%B1o"
+      ]
+    },
+    "sporting-tabaco-lima": {
+      "hook": "Un club del Rímac de 1926 que llegó a Primera antes de 1931.",
+      "history": [
+        "El Club Sporting Tabaco se fundó el 16 de noviembre de 1926 en el distrito del Rímac, en Lima.",
+        "Fue subcampeón de Primera en 1931 y se salvó del último puesto de 1944 ganando la promoción a Ciclista Lima."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sporting_Tabaco"
+      ]
+    },
+    "centro-iqueno-lima": {
+      "hook": "Un club limeño fundado en 1935 que ascendió en 1942.",
+      "history": [
+        "El Centro Iqueño se fundó el 12 de octubre de 1935 en el Rímac y ascendió a Primera División en 1942 al ganar el cuadrangular de revalidación.",
+        "Su primera etapa en Primera duró 26 temporadas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Iqueño"
+      ]
     }
   },
   "person": {
@@ -4939,6 +5079,18 @@
         "https://en.wikipedia.org/wiki/Le%C3%B4nidas_da_Silva",
         "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup",
         "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_knockout_stage"
+      ]
+    },
+    "juan-carlos-munoz-1919": {
+      "bio": "Nacido en Avellaneda el 6 de mayo de 1919, Muñoz ('Tomate') llegó a River Plate desde Dock Sud en 1939 y jugó allí hasta 1950 (184 partidos de liga y 39 goles), de puntero derecho de la delantera de 'La Máquina'; ganó el campeonato de Primera en 1941, 1942, 1945 y 1947 y el Sudamericano de 1945 con Argentina.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juan_Carlos_Mu%C3%B1oz"
+      ]
+    },
+    "felix-loustau-1922": {
+      "bio": "Nacido en Avellaneda el 25 de diciembre de 1922, Loustau jugó en River Plate de 1942 a 1957 (365 partidos de liga y 101 goles) y debutó el 28 de junio de 1942 en un 1-0 sobre Platense como puntero izquierdo de 'La Máquina'. Jugó 27 partidos (10 goles) con Argentina entre el 6 de enero de 1945 y el 14 de diciembre de 1952 y ganó el Sudamericano de 1945, 1946 y 1947. Murió en Avellaneda el 5 de enero de 2003.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%A9lix_Loustau"
       ]
     }
   }

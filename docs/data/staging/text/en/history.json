@@ -5172,6 +5172,196 @@
         "https://en.wikipedia.org/wiki/Real_Murcia",
         "https://en.wikipedia.org/wiki/1939%E2%80%9340_Segunda_Divisi%C3%B3n"
       ]
+    },
+    "racing-club-montevideo": {
+      "hook": "A Reducto club of 1919 that went down in 1944.",
+      "history": [
+        "Racing Club de Montevideo was founded on 6 April 1919 in the Reducto neighbourhood of Montevideo and moved to its own ground in Sayago, which opened on 5 May 1941.",
+        "It played in the Primera División through 1944, finishing last in 1944, and was relegated to the B, where it spent about ten years."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Racing_Club_de_Montevideo"
+      ]
+    },
+    "sportivo-miramar-montevideo": {
+      "hook": "A Montevideo club of 1915 promoted in 1943.",
+      "history": [
+        "Sportivo Miramar was founded on 17 October 1915 and played at the Parque de las Espinas; in 1980 it merged with Misiones FC to form Miramar Misiones.",
+        "As champion of the 1942 Segunda División it was promoted and finished third in the 1943 Primera."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Miramar_Misiones"
+      ]
+    },
+    "liverpool-montevideo": {
+      "hook": "A Belvedere club of 1915.",
+      "history": [
+        "Liverpool Fútbol Club was founded on 15 February 1915 in a Montevideo grocery's back room and plays at the Estadio Belvedere.",
+        "It reached the Primera División through a 1938 promotion play-off against Racing and won its first national title only in 2023."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liverpool_F%C3%BAtbol_Club"
+      ]
+    },
+    "canto-do-rio-niteroi": {
+      "hook": "A Niterói club admitted to the Rio championship in 1941.",
+      "history": [
+        "Canto do Rio was founded on 14 November 1913 in Niterói.",
+        "It joined the Campeonato Carioca in 1941 by special licence and stayed until 1964, winning the Niterói city championship in 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Canto_do_Rio_Foot-Ball_Club"
+      ]
+    },
+    "bonsucesso-rio": {
+      "hook": "A Leopoldina club of 1913 from the Rio suburbs.",
+      "history": [
+        "Bonsucesso Futebol Clube was founded on 12 October 1913 in Rio de Janeiro's Leopoldina zone and plays at the Teixeira de Castro ground.",
+        "It finished last or next to last in the Carioca of 1941-45."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Bonsucesso_Futebol_Clube"
+      ]
+    },
+    "portuguesa-santista-santos": {
+      "hook": "The Santos-based Portuguese club of 1917.",
+      "history": [
+        "Associação Atlética Portuguesa, known as Portuguesa Santista, was founded on 20 November 1917 in Santos.",
+        "It was one of the founders of the Federação Paulista de Futebol in 1941."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_Santista"
+      ]
+    },
+    "juventus-sao-paulo": {
+      "hook": "A Mooca club of 1924 with a ground on Rua Javari.",
+      "history": [
+        "Clube Atlético Juventus was founded on 20 April 1924 in the Mooca district of São Paulo and plays at the Rua Javari ground.",
+        "Its best Paulista result of 1941-45 was fourth place in 1943."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Juventus"
+      ]
+    },
+    "jabaquara-atletico-clube-santos": {
+      "hook": "A Santos club of 1914, born Hespanha.",
+      "history": [
+        "Jabaquara Atlético Clube was founded on 15 November 1914 in Santos as Hespanha Foot Ball Club and plays at the Estádio Espanha.",
+        "It had the best attack of the 1944 Paulista and a heavy financial crisis in 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "santiago-national": {
+      "hook": "A Santiago club of 1900 that merged with Juventus in 1940-42.",
+      "history": [
+        "Santiago National Football Club was founded on 10 April 1900 and played as Santiago National Juventus after a merger in 1940-42.",
+        "It won the 1942 Campeonato de Apertura but finished last in the official championship that year and again in 1943."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Santiago_National"
+      ]
+    },
+    "everton-vina-del-mar": {
+      "hook": "A Valparaíso club of 1909, in the Santiago league from 1944.",
+      "history": [
+        "Everton was founded on 24 June 1909 in Valparaíso at the house of David Foxley and plays at the Estadio Sausalito.",
+        "Invited into the Asociación Central de Fútbol in 1944, it finished last of twelve that year and ninth in 1945."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Everton_de_Vi%C3%B1a_del_Mar"
+      ]
+    },
+    "universidad-catolica": {
+      "hook": "The Catholic University's club, officially of 1937.",
+      "history": [
+        "Club Deportivo Universidad Católica counts 21 April 1937 as its founding date.",
+        "In the 1941-45 Primera it finished between fifth and ninth each year."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica"
+      ]
+    },
+    "green-cross-santiago": {
+      "hook": "A Santiago club of 1916, champion of Chile in 1945.",
+      "history": [
+        "Green Cross dates its foundation to 27 June 1916 and won the 1945 Chilean Primera División, its only top-flight title.",
+        "It merged with Deportes Temuco in 1965."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Temuco"
+      ]
+    },
+    "nacional-asuncion": {
+      "hook": "An Asunción club of 1904 founded by schoolboys.",
+      "history": [
+        "Nacional Foot Ball Club was founded on 5 June 1904 by students of the Colegio Nacional de la Capital in Asunción.",
+        "It won the 1942 title after a play-off against Cerro Porteño."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Nacional_(Paraguay)"
+      ]
+    },
+    "guarani-asuncion": {
+      "hook": "An Asunción club of 1903, the 'Cacique'.",
+      "history": [
+        "Club Guaraní was founded on 12 October 1903 at the house of Juan Patri Bello in Asunción.",
+        "It finished third in the 1942 championship, a point behind Nacional and Cerro Porteño."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Guaran%C3%AD"
+      ]
+    },
+    "presidente-hayes-asuncion": {
+      "hook": "A Tacumbú club of 1907, the 'Yankees'.",
+      "history": [
+        "Club Presidente Hayes was founded on 8 November 1907 and plays at the Fortín de Tacumbú.",
+        "It won its only first-division title in 1952."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Presidente_Hayes"
+      ]
+    },
+    "atlantida-sport-club-asuncion": {
+      "hook": "An Asunción club of 1906 that never won the title.",
+      "history": [
+        "Atlántida Sport Club was founded on 23 December 1906 in Asunción's Barrio Obrero district.",
+        "It was runner-up in 1910, 1911 and 1936."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A1ntida_Sport_Club"
+      ]
+    },
+    "sportivo-luqueno": {
+      "hook": "A club of Luque, near Asunción, founded in 1921.",
+      "history": [
+        "Club Sportivo Luqueño was founded on 1 May 1921 in Luque and plays at the Estadio Feliciano Cáceres.",
+        "It won the first division in 1951 and 1953."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_Luque%C3%B1o"
+      ]
+    },
+    "sporting-tabaco-lima": {
+      "hook": "A Rímac club of 1926 that went to the top flight by 1931.",
+      "history": [
+        "Club Sporting Tabaco was founded on 16 November 1926 in the Rímac district of Lima.",
+        "It was first-division runner-up in 1931 and survived a last place in 1944 by beating Ciclista Lima in a promotion play-off."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sporting_Tabaco"
+      ]
+    },
+    "centro-iqueno-lima": {
+      "hook": "A Lima club founded in 1935 that went up in 1942.",
+      "history": [
+        "Centro Iqueño was founded on 12 October 1935 in Lima's Rímac district and won promotion to the Primera División in 1942.",
+        "Its first spell in the top flight ran for 26 seasons."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Centro_Iqueño"
+      ]
     }
   },
   "person": {
@@ -5539,6 +5729,18 @@
         "https://en.wikipedia.org/wiki/Le%C3%B4nidas_da_Silva",
         "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup",
         "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_knockout_stage"
+      ]
+    },
+    "juan-carlos-munoz-1919": {
+      "bio": "Born in Avellaneda on 6 May 1919, Muñoz ('Tomate') joined River Plate from Dock Sud in 1939 and played there until 1950 (184 league matches, 39 goals), the right winger of the 'La Máquina' forward line; he won the Primera División in 1941, 1942, 1945 and 1947 and the 1945 South American Championship with Argentina.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juan_Carlos_Mu%C3%B1oz"
+      ]
+    },
+    "felix-loustau-1922": {
+      "bio": "Born in Avellaneda on 25 December 1922, Loustau played for River Plate from 1942 to 1957 (365 league matches, 101 goals), debuting on 28 June 1942 in a 1-0 win over Platense as the left winger of 'La Máquina'. He played 27 matches (10 goals) for Argentina from 6 January 1945 to 14 December 1952 and won the South American Championship in 1945, 1946 and 1947. He died in Avellaneda on 5 January 2003.",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%A9lix_Loustau"
       ]
     }
   }
