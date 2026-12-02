@@ -406,11 +406,16 @@ class ContractsTests extends BaseTest {
         BigDecimal asking = ContractTerms.askingWage(p, league, day);
         assertTrue(asking.compareTo(league.getSeasonWageMin()) >= 0 && asking.compareTo(league.getSeasonWageMax()) <= 0,
                 "asks inside the band: " + asking);
-        double fair = ContractTerms.acceptChance(c, asking, BigDecimal.ZERO, asking, 24);
-        double more = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(2)), BigDecimal.ZERO, asking, 24);
-        double less = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 24);
-        double summer = ContractTerms.acceptChance(c, asking, ContractBand.ofShillings(20), asking, 24);
-        double veteran = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 32);
+        double fair = ContractTerms.acceptChance(c, asking, BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double more = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(2)), BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double less = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double summer = ContractTerms.acceptChance(c, asking, ContractBand.ofShillings(20), asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double veteran = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 32,
+                ContractTerms.Standing.NEUTRAL);
         assertTrue(more > fair && fair > less, more + " > " + fair + " > " + less);
         assertTrue(summer > fair, "summer pay makes an offer better");
         assertTrue(veteran > less, "an older man is more willing");

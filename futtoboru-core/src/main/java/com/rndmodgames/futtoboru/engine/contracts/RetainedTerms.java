@@ -1,13 +1,16 @@
 package com.rndmodgames.futtoboru.engine.contracts;
 
 import java.math.BigDecimal;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * RET-02d (docs/design/RETAINED_LIST.md 3.2): one man's place on the open April list, headless. His decision state
@@ -207,9 +210,13 @@ public final class RetainedTerms {
                         : chance >= DOUBTFUL ? "retained_likely_doubtful" : "retained_likely_refuse";
     }
 
-    /** @return the chance he takes the terms drafted, as his answer will draw it */
-    public static double chance(PlayerContract c, BigDecimal asking, int age) {
-        return ContractTerms.acceptChance(c, offeredWage(c), offeredSummer(c), asking, age);
+    /**
+     * @return the chance he takes the terms drafted, as his answer will draw it (RET-02f: the same
+     *         {@link ContractTerms#odds(SaveGame, Club, Player, PlayerContract, BigDecimal, LocalDate)}, so his
+     *         spirits, place, the crowd and a summer cut move the word as they move the answer)
+     */
+    public static double chance(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
+        return ContractTerms.odds(g, club, p, c, asking, day).chance();
     }
 
     /** Where the offer and his ask stand in the band, as shares of floor..ceiling (0..1) for the band bar */
