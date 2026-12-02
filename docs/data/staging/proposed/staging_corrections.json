@@ -80433,5 +80433,208 @@
       "https://www.fussballdaten.de/freundschaftsspiele/1950/deutschland-schweiz/aufstellung/"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "antoine-cuissard-1924",
+    "field": "born",
+    "old": "1924",
+    "new": "1924-07-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "branko-kralj-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1924-03-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: birth from the 1954 World Cup squads page (en.wikipedia); replaces the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bela-karpati-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1929-09-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: birth from the 1954 World Cup squads page (en.wikipedia); replaces the 1865 placeholder.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ferenc-szojka-1931",
+    "field": "born",
+    "old": "1931",
+    "new": "1931-04-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "richard-herrmann-1923",
+    "field": "born",
+    "old": "1923",
+    "new": "1923-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "karl-koller-1929",
+    "field": "born",
+    "old": "1929",
+    "new": "1929-02-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roger-byrne-1929",
+    "field": "born",
+    "old": "1929",
+    "new": "1929-09-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-dickinson-1925",
+    "field": "born",
+    "old": "1925-04",
+    "new": "1925-04-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: full birth date from the 1954 World Cup squads page (en.wikipedia).",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0617-world-cup-england-v-belgium",
+    "field": "notes",
+    "old": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): England 4-4 Belgium, 1954-06-17, St. Jakob Stadium, Basle, attendance 29,000 (half-time 2-1). 1954 World Cup finals. Scorers: England: Ivor Broadis 25', 62'; Nat Lofthouse 37', 92'. Belgium: Anoul 5', 74'; Coppens 77'; Dickinson 93' (own goal). After extra time. Referee: Schmetzer (West Germany). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Syd Owen (Luton Town); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); Ivor Broadis (Newcastle United); Nat Lofthouse (Bolton Wanderers); Tommy Taylor (Manchester United); Tom Finney (Preston North End). 1954 World Cup finals, group 4, played in Basle (extra time).",
+    "new": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): England 4-4 Belgium, 1954-06-17, St. Jakob Stadium, Basle, attendance 29,000 (half-time 2-1). 1954 World Cup finals. Scorers: England: Ivor Broadis 25', 62'; Nat Lofthouse 37', 92'. Belgium: Anoul 5', 74'; Coppens 77'; Dickinson 93' (own goal). After extra time. Referee: Schmetzer (West Germany). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Syd Owen (Luton Town); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); Ivor Broadis (Newcastle United); Nat Lofthouse (Bolton Wanderers); Tommy Taylor (Manchester United); Tom Finney (Preston North End). 1954 World Cup finals, group 4, played in Basle (extra time). R-161 (Wikipedia Group 4 page, cross-check): referee Emil Schmetzer (West Germany); attendance 14,000 (RSSSF above says 29,000); scorers Broadis 26', 63', Lofthouse 36', 91' and Anoul 5', 71', Coppens 67', Dickinson 94' (own goal), i.e. one or two minutes later than RSSSF. Belgium XI (manager Doug Livingstone; position labels as printed): GK Léopold Gernaey; Marcel Dries; Alfons Van Brandt; Constant Huysmans; Louis Carré; Victor Mees; OR Joseph Mermans (c); Denis Houf; Henri Coppens; Léopold Anoul; Pieter van den Bosch. England manager Walter Winterbottom; Wikipedia's England XI is the same eleven as above (Tommy Taylor at inside left).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_4",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0620-world-cup-switzerland-v-england",
+    "field": "notes",
+    "old": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): Switzerland 0-2 England, 1954-06-20, Wankdorf Stadium, Berne, attendance 43,500 (half-time 0-1). 1954 World Cup finals. Scorers: England: Jimmy Mullen 43'; Dennis Wilshaw 69'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Dennis Wilshaw (Wolverhampton Wanderers); Jimmy Dickinson (Portsmouth); Bill McGarry (Huddersfield Town); Ivor Broadis (Newcastle United); Jimmy Mullen (Wolverhampton Wanderers); Tommy Taylor (Manchester United); Tom Finney (Preston North End). 1954 World Cup finals, group 4.",
+    "new": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): Switzerland 0-2 England, 1954-06-20, Wankdorf Stadium, Berne, attendance 43,500 (half-time 0-1). 1954 World Cup finals. Scorers: England: Jimmy Mullen 43'; Dennis Wilshaw 69'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Dennis Wilshaw (Wolverhampton Wanderers); Jimmy Dickinson (Portsmouth); Bill McGarry (Huddersfield Town); Ivor Broadis (Newcastle United); Jimmy Mullen (Wolverhampton Wanderers); Tommy Taylor (Manchester United); Tom Finney (Preston North End). 1954 World Cup finals, group 4. R-161 (Wikipedia Group 4 page, cross-check): Wankdorfstadion, attendance 43,500 (the Wankdorf page prints 43,119), referee István Zsolt (Hungary). Switzerland XI (manager Karl Rappan; position labels as printed): GK Eugène Parlier; André Neury; Roger Bocquet (c); Willy Kernen; Oliver Eggimann; Heinz Bigler; Eugen Meier; Roger Vonlanthen; Charles Antenen; Robert Ballaman; Jacques Fatton. England manager Walter Winterbottom.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_4",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0626-world-cup-england-v-uruguay",
+    "field": "notes",
+    "old": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): England 2-4 Uruguay, 1954-06-26, St. Jakob Stadium, Basle, attendance 28,000 (half-time 1-2). 1954 World Cup finals. Scorers: England: Nat Lofthouse 15'; Tom Finney 68'. Uruguay: Borges 5', Varela 38', Schiaffino 46', Ambrois 77'. Referee: Steiner (Austria). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Dennis Wilshaw (Wolverhampton Wanderers); Jimmy Dickinson (Portsmouth); Bill McGarry (Huddersfield Town); Stanley Matthews (Blackpool); Nat Lofthouse (Bolton Wanderers); Ivor Broadis (Newcastle United); Tom Finney (Preston North End). 1954 World Cup finals, quarter-final.",
+    "new": "R-154: OFFICIAL England international (RSSSF: England international results 1950s): England 2-4 Uruguay, 1954-06-26, St. Jakob Stadium, Basle, attendance 28,000 (half-time 1-2). 1954 World Cup finals. Scorers: England: Nat Lofthouse 15'; Tom Finney 68'. Uruguay: Borges 5', Varela 38', Schiaffino 46', Ambrois 77'. Referee: Steiner (Austria). England XI (as RSSSF prints it, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; the printed names William Elliott = Billy Elliott, Ronald Allen = Ronnie Allen, Ted Baily = Eddie Baily, Thomas Thompson = Tommy Thompson, Leslie Medley = Les Medley, Victor Metcalf = Vic Metcalfe, Henry Clarke = Harry Clarke, Harry Hassall = Harold Hassall, John Nicholls = Johnny Nicholls, John Wheeler = Johnny Wheeler): Gil Merrick (Birmingham City); Ron Staniforth (Huddersfield Town); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Dennis Wilshaw (Wolverhampton Wanderers); Jimmy Dickinson (Portsmouth); Bill McGarry (Huddersfield Town); Stanley Matthews (Blackpool); Nat Lofthouse (Bolton Wanderers); Ivor Broadis (Newcastle United); Tom Finney (Preston North End). 1954 World Cup finals, quarter-final. R-161 (knockout-stage page, cross-check): referee Carl Erich Steiner (Austria); scorers per Wikipedia Borges 5', Varela 39', Schiaffino 46', Ambrois 78' and Lofthouse 16', Finney 67' (a minute later than RSSSF). Uruguay XI (manager Juan López; position labels as printed): GK Roque Máspoli; RB Víctor Rodríguez Andrade; CB José Santamaría; CB William Martínez; LWB Luis Cruz; CH Obdulio Varela (c); OR Julio Abbadie; IR Javier Ambrois; CF Oscar Míguez; IL Juan Schiaffino; OL Carlos Borges.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0616-world-cup-scotland-v-austria",
+    "field": "notes",
+    "old": "R-158: Scotland 0-1 Austria, 1954-06-16, Hardturm, Zurich, attendance 30,000, half-time 0-1, referee Laurent Franken (Belgium). 1954 World Cup finals, Group 3 (Scotland FA match 236). Goals: Austria: Erich Probst 35'. Scotland XI (staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Willie Cunningham): Fred Martin (Aberdeen); Willie Cunningham (c) (Preston North End); Jock Aird (Burnley); Tommy Docherty (Preston North End); Jimmy Davidson (Partick Thistle); Doug Cowie (Dundee); Johnny McKenzie (Partick Thistle); Willie Fernie (Celtic); Neil Mochan (Celtic); Allan Brown (Blackpool); Willie Ormond (Hibernian). Austria XI (as printed, not staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Ernst Ocwirk): Kurt Schmied (First Vienna); Gerhard Hanappi (Rapid Wien); Ernst Happel (Racing Club de Paris); Leopold Barschandt (WAC); Ernst Ocwirk (c) (Austria Wien); Karl Koller (First Vienna); Robert Korner (Rapid Wien); Walter Schleger (WAC); Robert Dienst (Rapid Wien); Erich Probst (Rapid Wien); Alfred Korner (Rapid Wien). Scotland's first World Cup finals match; manager Andy Beattie (five changes from the Finland match).",
+    "new": "R-158: Scotland 0-1 Austria, 1954-06-16, Hardturm, Zurich, attendance 30,000, half-time 0-1, referee Laurent Franken (Belgium). 1954 World Cup finals, Group 3 (Scotland FA match 236). Goals: Austria: Erich Probst 35'. Scotland XI (staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Willie Cunningham): Fred Martin (Aberdeen); Willie Cunningham (c) (Preston North End); Jock Aird (Burnley); Tommy Docherty (Preston North End); Jimmy Davidson (Partick Thistle); Doug Cowie (Dundee); Johnny McKenzie (Partick Thistle); Willie Fernie (Celtic); Neil Mochan (Celtic); Allan Brown (Blackpool); Willie Ormond (Hibernian). Austria XI (as printed, not staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Ernst Ocwirk): Kurt Schmied (First Vienna); Gerhard Hanappi (Rapid Wien); Ernst Happel (Racing Club de Paris); Leopold Barschandt (WAC); Ernst Ocwirk (c) (Austria Wien); Karl Koller (First Vienna); Robert Korner (Rapid Wien); Walter Schleger (WAC); Robert Dienst (Rapid Wien); Erich Probst (Rapid Wien); Alfred Korner (Rapid Wien). Scotland's first World Cup finals match; manager Andy Beattie (five changes from the Finland match). R-161 (Wikipedia Group 3 page, cross-check): attendance 25,000 (the Scotland source above says 30,000), referee Laurent Franken (Belgium); Probst 33' (above 35'). Austria manager Walter Nausch. Wikipedia's Austria XI: Kurt Schmied; Gerhard Hanappi; Ernst Happel; Leopold Barschandt; Ernst Ocwirk (c); Karl Koller; Robert Körner; Walter Schleger; Robert Dienst; Erich Probst; Alfred Körner (same eleven as above); Scotland XI per Wikipedia: Fred Martin; Willie Cunningham (c); Jock Aird; Tommy Docherty; Jimmy Davidson; Doug Cowie; John Mackenzie; Willie Fernie; Neil Mochan; Allan Brown; Willie Ormond.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0619-world-cup-scotland-v-uruguay",
+    "field": "notes",
+    "old": "R-158: Scotland 0-7 Uruguay, 1954-06-19, St Jakob Stadium, Basel, attendance 43,000, half-time 0-2, referee Vincenzo Orlandini (Italy). 1954 World Cup finals, Group 3 (Scotland FA match 237). Goals: Uruguay: Carlos Borges 17', 47' and 60'; Omar Miguez 30' and 83'; Julio Abbadie 55' and 85'. Scotland XI (staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Willie Cunningham): Fred Martin (Aberdeen); Willie Cunningham (c) (Preston North End); Jock Aird (Burnley); Tommy Docherty (Preston North End); Jimmy Davidson (Partick Thistle); Doug Cowie (Dundee); Johnny McKenzie (Partick Thistle); Willie Fernie (Celtic); Neil Mochan (Celtic); Allan Brown (Blackpool); Willie Ormond (Hibernian). Uruguay XI (as printed, not staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Obdulio Varela): Roque Maspoli (Penarol); Jose Santamaria (Nacional); William Martinez (Rampla Juniors); Jose Leandro Andrade (Penarol); Obdulio Varela (c) (Penarol); Luis Cruz (Nacional); Julio Abbadie (Penarol); Javier Ambrois (Nacional); Omar Miguez (Penarol); Juan Schiaffino (Penarol); Carlos Borges (Penarol). Same XI as against Austria; manager Andy Beattie.",
+    "new": "R-158: Scotland 0-7 Uruguay, 1954-06-19, St Jakob Stadium, Basel, attendance 43,000, half-time 0-2, referee Vincenzo Orlandini (Italy). 1954 World Cup finals, Group 3 (Scotland FA match 237). Goals: Uruguay: Carlos Borges 17', 47' and 60'; Omar Miguez 30' and 83'; Julio Abbadie 55' and 85'. Scotland XI (staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Willie Cunningham): Fred Martin (Aberdeen); Willie Cunningham (c) (Preston North End); Jock Aird (Burnley); Tommy Docherty (Preston North End); Jimmy Davidson (Partick Thistle); Doug Cowie (Dundee); Johnny McKenzie (Partick Thistle); Willie Fernie (Celtic); Neil Mochan (Celtic); Allan Brown (Blackpool); Willie Ormond (Hibernian). Uruguay XI (as printed, not staged as men; GK, backs, half-backs, forwards; clubs at the match; captain Obdulio Varela): Roque Maspoli (Penarol); Jose Santamaria (Nacional); William Martinez (Rampla Juniors); Jose Leandro Andrade (Penarol); Obdulio Varela (c) (Penarol); Luis Cruz (Nacional); Julio Abbadie (Penarol); Javier Ambrois (Nacional); Omar Miguez (Penarol); Juan Schiaffino (Penarol); Carlos Borges (Penarol). Same XI as against Austria; manager Andy Beattie. R-161 (Wikipedia Group 3 page, cross-check): St. Jakob Stadium, attendance 34,000 (the Scotland source above says 43,000); Uruguay's number 4 is Víctor Rodríguez Andrade (the XI above prints 'Jose Leandro Andrade', a different man who played in the 1920s) and the scorers are Borges 17', 47', 57', Míguez 30', 83', Abbadie 54', 85'; the page lists 'selection committee' for the Scotland side (manager Andy Beattie per the squads page). Uruguay XI (manager Juan López): Roque Máspoli; Víctor Rodríguez Andrade; José Santamaría; William Martínez; Luis Cruz; Obdulio Varela (c); Julio Abbadie; Javier Ambrois; Oscar Míguez; Juan Schiaffino; Carlos Borges.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0620-italy-v-belgium",
+    "field": "notes",
+    "old": "R-157: Italy match, 1954-06-20: Italy 4-1 Belgium, Stadio di Cornaredo, Lugano, 1954 World Cup group 4, 24,000, referee Carl Erich Steiner (Austria). Scorers: Pandolfini 41' (pen.), Galli 48', Frignani 58', Lorenzi 78' for Italy; Anoul 81' for Belgium. Italy (manager Lajos Czeizler; Pandolfini captain): Ghezzi; Magnini; Giacomazzi; Neri; Tognon; Nesti; Frignani; Cappello; Galli; Pandolfini; Lorenzi. Belgium (manager Doug Livingstone): Gernaey, Dries, Van Brandt, Huysmans, Carré, Mees, Mermans (captain), Anoul, Coppens, Hippolyte Van den Bosch, Pieter van den Bosch. The en page headings are mismatched; assigned by names and managers. Sources: en.wikipedia 1954 FIFA World Cup Group 4 and squads pages and the Italy results list.",
+    "new": "R-157: Italy match, 1954-06-20: Italy 4-1 Belgium, Stadio di Cornaredo, Lugano, 1954 World Cup group 4, 24,000, referee Carl Erich Steiner (Austria). Scorers: Pandolfini 41' (pen.), Galli 48', Frignani 58', Lorenzi 78' for Italy; Anoul 81' for Belgium. Italy (manager Lajos Czeizler; Pandolfini captain): Ghezzi; Magnini; Giacomazzi; Neri; Tognon; Nesti; Frignani; Cappello; Galli; Pandolfini; Lorenzi. Belgium (manager Doug Livingstone): Gernaey, Dries, Van Brandt, Huysmans, Carré, Mees, Mermans (captain), Anoul, Coppens, Hippolyte Van den Bosch, Pieter van den Bosch. The en page headings are mismatched; assigned by names and managers. Sources: en.wikipedia 1954 FIFA World Cup Group 4 and squads pages and the Italy results list. R-161 (Lugano page cross-check): the Stadio Cornaredo page prints the attendance as 26,000 and the Group 4 page 24,000; shirt-number labels on the Group 4 page show Cappello at inside right and Frignani at outside right. Belgium's XI with the Wikipedia numbers: Gernaey 1, Dries 2, Van Brandt 3, Huysmans 4, Carré 5, Mees 6, Mermans 11 (c), Anoul 10, Coppens 9, Hippolyte Van den Bosch 15, Pieter van den Bosch 16.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_4",
+      "https://en.wikipedia.org/wiki/Stadio_Cornaredo"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1954-0317-turkey-v-spain-playoff-99",
+    "field": "notes",
+    "old": "R-157: Spain match no. 99, 1954-03-17: Turkey 2-2 Spain, Olímpico, Rome, 1954 World Cup qualification play-off (\"desempate\"). Scorers: Arteche 18', Escudero 79' for Spain; Burhan 32', Suat 65' for Turkey. Debutant: Arteche (Athletic). The page does not print how the tie was settled and Spain did not reach the finals (they are not in the 1954 squads page). Source: es.wikipedia list of Spain matches (bold figure = Spain; the page prints no line-ups or referees, so no XI is staged; matches v England skipped).",
+    "new": "R-157: Spain match no. 99, 1954-03-17: Turkey 2-2 Spain, Olímpico, Rome, 1954 World Cup qualification play-off (\"desempate\"). Scorers: Arteche 18', Escudero 79' for Spain; Burhan 32', Suat 65' for Turkey. Debutant: Arteche (Athletic). The page does not print how the tie was settled and Spain did not reach the finals (they are not in the 1954 squads page). Source: es.wikipedia list of Spain matches (bold figure = Spain; the page prints no line-ups or referees, so no XI is staged; matches v England skipped). R-161 (qualification page): the play-off in Rome was decided by a drawing of lots won by Turkey (see press-1954-0317-world-cup-qualifying-lots-turkey-spain); the qualification page prints the scorers as Artetxe 11' and Escudero 78' for Spain and Burhan 25' and Suat 64' for Turkey.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ferenc-puskas-1927",
+    "field": "born",
+    "old": "1927-04-02",
+    "new": "1927-04-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s"
+    ],
+    "notes": "R-161: the Puskás article prints 1 April 1927 (Budapest); the Olympic squads page had 2 April.",
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "stade-des-charmilles",
+    "field": "capacity",
+    "old": 14000,
+    "new": 35997,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup"
+    ],
+    "notes": "R-161: capacity of the Stade des Charmilles for the 1954 World Cup as printed on the main tournament page (35,997); the 14,000 staged was the first-day crowd of 1930.",
+    "applied": true
   }
 ]

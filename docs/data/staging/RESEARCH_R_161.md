@@ -32,3 +32,26 @@ Dead: none. Wikidata was not used (the squads page prints every birth). "Battle 
 1. New club records (en + es histories) for the clubs of the gap list that supplied three or more men: Palmeiras/São Paulo FC split check, La Chaux-de-Fonds, Rapid/Wacker, ÚDA Prague, Karagücü, the Mexican clubs.
 2. The 1954 group fixtures' referees as person records and the 1954 qualifying referees from a federation page.
 3. 1958 World Cup (Sweden) as the next in the series.
+
+## Fold (R-161, 2026-12-02)
+- `incoming/R-161/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 162 new, 0 identical, 4 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1954/squads.json`: 86 new, 0 identical, 6 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `ferenc-machos-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-henderson-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ken-green-1924` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ken-armstrong-1924` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `internazionale-milano` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `ac-milan` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `juventus` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `as-roma` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `bologna-fc-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1954/squads.json: `acf-fiorentina` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: person `fritz-walter-1920` differs (the longer text kept, sources unioned)
+  - text/es/history.json: person `fritz-walter-1920` differs (the longer text kept, sources unioned)
