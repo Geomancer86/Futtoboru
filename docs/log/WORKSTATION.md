@@ -322,3 +322,5 @@
 - 2026-12-01 · CLAIM · ws/PT1-nav, ws/PT1-flow, ws/PT1-help, ws/PT1-design.
 - 2026-12-01 · MERGE · R-78 @ 87dc320d, folded · Spain 1889-1914 (new country); validate 0 errors. CLAIM R-81 births 4. Queued R-84.
 - 2026-12-01 · MERGE · R-80 @ b2cd4146, folded (16 corrections) · English grounds 1895-1914; PM applied 16 squad ground fixes from RESEARCH_R_80.md; validate 0 errors. CLAIM R-82 seasons 1903-05.
+- 2026-12-02 · MERGE · PT1-nav @ 57313379 (PT1-05 preview reachable, PT1-07 mouse Back), PT1-flow @ b739f041 (PT1-11 ticker Skip: fitContent's scroll-pane move fired setStage(null) and dropped the ticker → TickerFlow; PT1-08 draw on the single main button, league draw too), PT1-design @ 520841b6 (docs/design/RETAINED_LIST.md: buttons are disabled outside 16-30 April and the pre-season letter sends the player there in August; docs/design/MATCH_DAY.md). Guards + lane tests green on the train (e4a6ff45).
+- 2026-12-02 · DECISION · D45 full engine push (producer): D40-2/D41-3 freeze lifted; ECS, viewer, calibration (CAL-01) and instant-result changes allowed toward E-06; instant result stays default until the producer flips it.
