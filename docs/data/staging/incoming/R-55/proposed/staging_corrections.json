@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "person",
+    "id": "thomas-hutchinson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Hutchinson_(Scottish_footballer)"
+    ],
+    "notes": "R-55: Thomas Hutchinson, born 20 June 1872 in Glasgow; Darlington, Newcastle United 1893-94, West Bromwich Albion 1894-96 (played the 1895 final), Celtic 1896, Abercorn, Stockport County. The Celtic spell matches the staged 1896-97 Celtic man, so the id is reused for the Albion XI.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "thomas-hutchinson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Hutchinson_(Scottish_footballer)"
+    ],
+    "notes": "R-55: born year sourced.",
+    "applied": false
+  }
+]

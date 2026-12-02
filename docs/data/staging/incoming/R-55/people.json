@@ -1,0 +1,765 @@
+[
+  {
+    "id": "tom-wilkes-1874",
+    "firstName": "Tom",
+    "lastName": "Wilkes",
+    "born": "1874-05-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Wilkes_(footballer)",
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: Thomas Henry Wilkes, goalkeeper, born Alcester; Redditch Town, Aston Villa 1894-97, Stoke 1897-1903. Villa goalkeeper in the 1895 FA Cup final (final page)."
+  },
+  {
+    "id": "billy-williams-1876",
+    "firstName": "Billy",
+    "lastName": "Williams",
+    "born": "1876-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Williams_(footballer,_born_1876)",
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: William Williams, full back, born Smethwick; West Bromwich Albion from May 1894 (page: scored a penalty in the 1895 semi-final); England 6 caps 1897-99. Named in the 1895 final XI on the final page (his own page does not list the XI)."
+  },
+  {
+    "id": "tom-higgins-1874",
+    "firstName": "Tom",
+    "lastName": "Higgins",
+    "born": "1874",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Higgins_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: John Thomas Higgins, born 1874 in Halesowen (day and month not given); Albion Swifts, Stourbridge, West Bromwich Albion 1894-98; page: played in the 1895 FA Cup final."
+  },
+  {
+    "id": "billy-richards-1874",
+    "firstName": "Billy",
+    "lastName": "Richards",
+    "born": "1874-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Richards_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: William Richards, forward, born West Bromwich; West Bromwich Albion 1894-1901, Newton Heath 1901-02. Page: runners-up medal 1895 (the final page lists him at inside right)."
+  },
+  {
+    "id": "jack-banks-1865",
+    "firstName": "Jack",
+    "lastName": "Banks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Named last in the West Bromwich Albion XI of the 1895 final with no position code (final page); the Roddy McLeod page names no team-mate Banks; no player page found."
+  },
+  {
+    "id": "george-russell-1865-2",
+    "firstName": "George",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+    ],
+    "notes": "R-55: Aston Villa half-back in the 1895 final (final page); no birth source; nationality guessed. Not assumed to be staged george-russell-1865 (Rangers 1895-96, Scottish)."
+  },
+  {
+    "id": "billy-meredith-1874",
+    "firstName": "Billy",
+    "lastName": "Meredith",
+    "born": "1874-07-30",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Meredith",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: William Henry Meredith, born Chirk; joined Manchester City 1894 as an amateur, debut Nov 1894, professional Jan 1895; Wales 48 caps."
+  },
+  {
+    "id": "pat-finnerhan-1872",
+    "firstName": "Pat",
+    "lastName": "Finnerhan",
+    "born": "1872-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Finnerhan",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: Patrick Finnerhan, forward, born March 1872 (day and birthplace not given), Northwich Victoria 1891 then Manchester City from 1894 (leading scorer 1894-95 with 15); Liverpool 1897."
+  },
+  {
+    "id": "charlie-williams-1873",
+    "firstName": "Charlie",
+    "lastName": "Williams",
+    "born": "1873-11-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873)",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: Charles Albert Williams, goalkeeper, born Welling, Kent; Woolwich Arsenal 1891-94, Manchester City 1894-1902."
+  },
+  {
+    "id": "mitchell-calvey-1865",
+    "firstName": "Mitchell",
+    "lastName": "Calvey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not assumed to be the Blackburn 'Calvey' of the unresolved R-43 list."
+  },
+  {
+    "id": "george-hutchinson-1865",
+    "firstName": "George",
+    "lastName": "Hutchinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Goalkeeper, 7 apps."
+  },
+  {
+    "id": "tommy-little-1865",
+    "firstName": "Tommy",
+    "lastName": "Little",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "george-mann-1865-2",
+    "firstName": "George",
+    "lastName": "Mann",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not assumed to be george-mann-1865 (Leith Athletic 1893-94)."
+  },
+  {
+    "id": "james-mcbride-1865-2",
+    "firstName": "James",
+    "lastName": "McBride",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not assumed to be james-mcbride-1865 (born 1873-12-30, Liverpool): the Liverpool season page lists a James McBride there in the same season."
+  },
+  {
+    "id": "joseph-nash-1865",
+    "firstName": "Joseph",
+    "lastName": "Nash",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "james-sharples-1865",
+    "firstName": "James",
+    "lastName": "Sharples",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "henry-smith-1865",
+    "firstName": "Henry",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Defender, 18 apps."
+  },
+  {
+    "id": "harry-tompkinson-1865",
+    "firstName": "Harry",
+    "lastName": "Tompkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "john-walker-1865-5",
+    "firstName": "John",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Defender, 19 apps."
+  },
+  {
+    "id": "alec-wallace-1865",
+    "firstName": "Alec",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not staged alex-wallace-1865 (Abercorn, Scottish)."
+  },
+  {
+    "id": "frank-dyer-1865",
+    "firstName": "Frank",
+    "lastName": "Dyer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Possibly the staged frank-dyer-1867 (Bolton 1888-89, Scottish, born 1867-02-04); no source joins them."
+  },
+  {
+    "id": "robert-jones-1865",
+    "firstName": "Robert",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Welsh defender, 18 apps; possibly robert-jones-1868 (Welsh, Everton to 1892-93); no source joins them."
+  },
+  {
+    "id": "john-hynd-1865",
+    "firstName": "John",
+    "lastName": "Hynd",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joe-ryder-1865",
+    "firstName": "Joe",
+    "lastName": "Ryder",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "robert-mcdermid-1865-3",
+    "firstName": "Robert",
+    "lastName": "McDermid",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Possibly robert-mcdermid-1865 (Lincoln City 1892-93); no source joins them."
+  },
+  {
+    "id": "thomas-rogers-1865",
+    "firstName": "Thomas",
+    "lastName": "Rogers",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "thomas-rendell-1865",
+    "firstName": "Thomas",
+    "lastName": "Rendell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "charles-dickson-1865-2",
+    "firstName": "Charles",
+    "lastName": "Dickson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not staged charles-dickson-1865 (Dundee, same season)."
+  },
+  {
+    "id": "richard-hedley-1865",
+    "firstName": "Richard",
+    "lastName": "Hedley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "john-mcnee-1865-2",
+    "firstName": "Jack",
+    "lastName": "McNee",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Possibly john-mcnee-1865 (Renton 1893-94); no source joins them."
+  },
+  {
+    "id": "william-milne-1865",
+    "firstName": "William",
+    "lastName": "Milne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "patrick-o-brien-1865-2",
+    "firstName": "Patrick",
+    "lastName": "O'Brien",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not assumed to be patrick-o-brien-1865 (Hibernian 1888-89)."
+  },
+  {
+    "id": "john-smith-1865-4",
+    "firstName": "John",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Forward, 25 league apps, 10 goals."
+  },
+  {
+    "id": "willie-thompson-1865",
+    "firstName": "Willie",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Top scorer 1894-95 (18 league goals)."
+  },
+  {
+    "id": "robert-willis-1865",
+    "firstName": "Robert",
+    "lastName": "Willis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "tom-baddeley-1865",
+    "firstName": "Tom",
+    "lastName": "Baddeley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalkeeper, 34 apps."
+  },
+  {
+    "id": "albert-boardman-1865",
+    "firstName": "Albert",
+    "lastName": "Boardman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "george-eccles-1865",
+    "firstName": "George",
+    "lastName": "Eccles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
+  },
+  {
+    "id": "teddy-morse-1865",
+    "firstName": "Teddy",
+    "lastName": "Morse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dick-ray-1865",
+    "firstName": "Dick",
+    "lastName": "Ray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jim-beech-1865",
+    "firstName": "Jim",
+    "lastName": "Beech",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess."
+  },
+  {
+    "id": "joseph-boughey-1865",
+    "firstName": "Joseph",
+    "lastName": "Boughey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "james-holdcroft-1865",
+    "firstName": "James",
+    "lastName": "Holdcroft",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ted-mcdonald-1865",
+    "firstName": "Ted",
+    "lastName": "McDonald",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess."
+  },
+  {
+    "id": "eric-regan-1865",
+    "firstName": "Eric",
+    "lastName": "Regan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess."
+  },
+  {
+    "id": "jack-smith-1865-2",
+    "firstName": "Jack",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Not staged jack-smith-1865 (Halliwell 1888-89)."
+  },
+  {
+    "id": "fred-belfield-1865",
+    "firstName": "Fred",
+    "lastName": "Belfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "billy-eardley-1865",
+    "firstName": "Billy",
+    "lastName": "Eardley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "dick-evans-1865",
+    "firstName": "Dick",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "frederick-marple-1865",
+    "firstName": "Frederick",
+    "lastName": "Marple",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "charlie-mason-1865",
+    "firstName": "Charlie",
+    "lastName": "Mason",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Not staged charlie-mason-1863 (Wolves, born 1863-04-13)."
+  },
+  {
+    "id": "jim-mason-1865",
+    "firstName": "Jim",
+    "lastName": "Mason",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess."
+  },
+  {
+    "id": "john-edwards-1865",
+    "firstName": "John",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Left during the season."
+  },
+  {
+    "id": "frank-haslam-1865",
+    "firstName": "Frank",
+    "lastName": "Haslam",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Left during the season."
+  },
+  {
+    "id": "walter-wilson-1865",
+    "firstName": "Walter",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Left during the season; not assumed to be walter-wilson-1864 (Everton 1888-89)."
+  },
+  {
+    "id": "dick-smith-1865",
+    "firstName": "Dick",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Top scorer 1894-95 (19 league goals); nationality not on the page, guessed."
+  },
+  {
+    "id": "john-dow-1865",
+    "firstName": "John",
+    "lastName": "Dow",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Not assumed to be john-m-dow-1865 (Dundee 1893-94, born 1873)."
+  },
+  {
+    "id": "john-clarkin-1865-2",
+    "firstName": "John",
+    "lastName": "Clarkin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Possibly john-clarkin-1865 (Bootle 1892-93); no source joins them."
+  },
+  {
+    "id": "john-mccartney-1865-2",
+    "firstName": "John",
+    "lastName": "McCartney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Not john-mccartney-1865 (Liverpool, born 1870, played 31 games there in 1894-95)."
+  },
+  {
+    "id": "william-davidson-1865-3",
+    "firstName": "Will",
+    "lastName": "Davidson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Surname 'Davidson' is among the unresolved Newton Heath names of R-43."
+  },
+  {
+    "id": "jack-peters-1865",
+    "firstName": "Jack",
+    "lastName": "Peters",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). "
+  },
+  {
+    "id": "george-millar-1865-2",
+    "firstName": "George",
+    "lastName": "Millar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). Not assumed to be george-millar-1865 (Sunderland 1889-90)."
+  },
+  {
+    "id": "charles-rothwell-1865",
+    "firstName": "Charles",
+    "lastName": "Rothwell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). "
+  }
+]
