@@ -145,11 +145,10 @@ public class CommitteeScreenTable extends VisTable {
             if (pence > 0) {
                 what = what + " (" + Money.format(Shortlists.pounds(pence)) + ")";
             }
+            // TEST-01 sweep: motion and button on one line, the leaning under it (three columns ran past 1280)
             card.add(Cards.prose(what, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"));
             String leaning = why != null ? LanguageModLoader.getValue(why)
                     : LanguageModLoader.getValue(Motions.forecast(currentGame, club, kind, now));
-            card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).left()
-                    .width(UiTheme.size("text.wrap.narrow"));
             VisTextButton put = new VisTextButton(LanguageModLoader.getValue("motion_put"));
             put.setDisabled(why != null);
             put.addListener(new ChangeListener() {
@@ -164,13 +163,16 @@ public class CommitteeScreenTable extends VisTable {
                     });
                 }
             });
-            card.add(put).left();
+            card.add(put).left().top();
             card.row();
+            card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).colspan(2).left()
+                    .width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm"))
+                    .row();
         }
         int shown = 0;
         for (CommitteeMotion m : c.getMotions()) {
             if (shown++ == 0) {
-                Cards.section(card, LanguageModLoader.getValue("motion_minutes"), 3);
+                Cards.section(card, LanguageModLoader.getValue("motion_minutes"), 2);
             }
             if (shown > 3) {
                 break;
@@ -182,11 +184,11 @@ public class CommitteeScreenTable extends VisTable {
             card.add(Cards.prose(LanguageModLoader.format(m.isPassed() ? "motion_minute_carried" : "motion_minute_lost",
                     GameFormat.mediumDate(m.getPutOn().toLocalDate()),
                     LanguageModLoader.getValue(Motions.kindKey(m.getKind())), GameFormat.integer(yes),
-                    GameFormat.integer(m.getVotes().size() - yes)), "text.primary")).colspan(3).left().row();
+                    GameFormat.integer(m.getVotes().size() - yes)), "text.primary")).colspan(2).left().row();
             for (CommitteeMotion.MemberVote v : m.getVotes()) {
                 card.add(Cards.prose(LanguageModLoader.format(v.isYes() ? "motion_vote_yes" : "motion_vote_no",
                         v.getName(), LanguageModLoader.getValue(Committee.roleKey(v.getRole())),
-                        LanguageModLoader.getValue(v.getReason())), "text.secondary")).colspan(3).left()
+                        LanguageModLoader.getValue(v.getReason())), "text.secondary")).colspan(2).left()
                         .padLeft(UiTheme.space("lg")).row();
             }
         }
