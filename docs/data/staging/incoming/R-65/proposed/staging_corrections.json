@@ -1,0 +1,13 @@
+[
+ {
+  "kind": "event",
+  "id": "press-1898-fa-cup-final-forest-derby",
+  "field": "notes",
+  "old": "FA Cup final, 16 April 1898, Crystal Palace, attendance 62,017, referee John Lewis (Market Drayton): Nottingham Forest 3-1 Derby County (Arthur Capes 2, John McPherson; Steve Bloomer for Derby).",
+  "new": "FA Cup final, 16 April 1898, Crystal Palace, attendance 62,017, referee John Lewis (Market Drayton): Nottingham Forest 3-1 Derby County (Arthur Capes 2, John McPherson; Steve Bloomer for Derby). Nottingham Forest (First Division, 8th; captain Frank Forman, secretary Harry Hallam): Dan Allsopp; Archie Ritchie, Adam Scott; Frank Forman, John McPherson, Willie Wragg; Tom McInnes, Charlie Richards, Len Benbow, Arthur Capes, Alf Spouncer. Derby County (First Division, 10th; secretary Harry Newbould): Jack Fryer; Jimmy Methven, Joe Leiper; John Cox, Archie Goodall, Jimmy Turner; John Goodall, Steve Bloomer, John Boag, Jimmy Stevenson, Hugh McQueen. Goals: Capes 19 and 42, Bloomer 31, McPherson 86. The page names no manager for either side (committee selection, secretary in charge on match days) and prints the line-ups without clear team headers; assigned by scorers and the secretary labels.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+  ],
+  "notes": "R-65: both XIs, secretaries, goal minutes and the positions in the League added to the event."
+ }
+]
