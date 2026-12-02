@@ -241,6 +241,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_spirits"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(currentPlayer))).left();
         infoTable.row();
+        addWordRows(infoTable);
 
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
         infoTable.add(new VisLabel(currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
@@ -483,6 +484,88 @@ public class PlayerDetailScreenTable extends VisTable {
         place(contractTable);
     }
     
+    /**
+     * MOR-04: "A word with him" on one of the player's own men: praise, warn, or promise him a place in the eleven for
+     * a few matches. Each asks first (nothing changes until yes); one word a week; his promises are listed under it
+     * (the minute book).
+     */
+    private void addWordRows(VisTable infoTable) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || currentPlayer.getId() == null
+                || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, squadOf(currentPlayer))) {
+            return;
+        }
+        final Player man = currentPlayer;
+        final String name = man.getPerson().getName() + " " + man.getPerson().getLastname();
+        java.time.LocalDateTime now = save.getGameDate();
+        String why = com.rndmodgames.futtoboru.engine.morale.Words.whyNot(save, mine, man, now);
+        String whyPromise = com.rndmodgames.futtoboru.engine.morale.Words.whyNotPromise(save, mine, man, now);
+        VisTable buttons = new VisTable(true);
+        String[] kinds = { com.rndmodgames.futtoboru.engine.morale.Words.PRAISE,
+                com.rndmodgames.futtoboru.engine.morale.Words.WARN,
+                com.rndmodgames.futtoboru.engine.morale.Words.PROMISE };
+        for (String kind : kinds) {
+            final String k = kind;
+            boolean off = (com.rndmodgames.futtoboru.engine.morale.Words.PROMISE.equals(k) ? whyPromise : why) != null;
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.morale.Words.PRAISE.equals(k) ? "word_button_praise"
+                            : com.rndmodgames.futtoboru.engine.morale.Words.WARN.equals(k) ? "word_button_warn"
+                                    : "word_button_promise"));
+            b.setDisabled(off);
+            b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (b.isDisabled()) {
+                        return;
+                    }
+                    com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.word(b.getStage(), k, name, () -> {
+                        com.rndmodgames.futtoboru.engine.morale.Words.speak(save, mine, man, k,
+                                com.rndmodgames.futtoboru.engine.morale.Words.DEFAULT_MATCHES, save.getGameDate());
+                        updateDynamicComponents(man);
+                    });
+                }
+            });
+            buttons.add(b);
+        }
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("word_title"))).left().width(UiTheme.size("col.label"));
+        infoTable.add(buttons).left();
+        infoTable.row();
+        String reason = why != null ? why : null;
+        if (reason != null) {
+            VisLabel whyLabel = new VisLabel(LanguageModLoader.getValue(reason));
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("state.negative"));
+            infoTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
+            infoTable.row();
+        }
+        for (com.rndmodgames.futtoboru.data.WordPromise p
+                : com.rndmodgames.futtoboru.engine.morale.Words.minuteBook(save, mine)) {
+            if (man.getId().equals(p.getPlayerId())) {
+                infoTable.add(Cards.dim(LanguageModLoader.getValue("word_minute_book"))).left()
+                        .width(UiTheme.size("col.label"));
+                infoTable.add(new VisLabel(LanguageModLoader.format("word_minute_line", p.getMatches(),
+                        dateFormatter.format(p.getGivenOn()),
+                        LanguageModLoader.getValue(stateKey(p)))))
+                        .left();
+                infoTable.row();
+            }
+        }
+    }
+
+    private static String stateKey(com.rndmodgames.futtoboru.data.WordPromise p) {
+        if (com.rndmodgames.futtoboru.data.WordPromise.KEPT.equals(p.getState())) {
+            return "word_state_KEPT";
+        }
+        if (com.rndmodgames.futtoboru.data.WordPromise.BROKEN.equals(p.getState())) {
+            return "word_state_BROKEN";
+        }
+        if (com.rndmodgames.futtoboru.data.WordPromise.VOID.equals(p.getState())) {
+            return "word_state_VOID";
+        }
+        return "word_state_OPEN";
+    }
+
     /**
      * SQD-01: "Release him" on one of the player's own men, in any month: the cost and the balance after are shown
      * first (SpendConfirm); nothing changes until the answer is yes. Off with the reason when the club cannot pay or
