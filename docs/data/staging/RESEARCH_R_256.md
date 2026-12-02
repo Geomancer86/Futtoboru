@@ -45,3 +45,8 @@
 
 ## Sources (fetch tool)
 en.wikipedia season pages of each league and cup and season named above (URLs in each event's `sources`).
+
+## Fold (R-256, 2026-12-02)
+- `incoming/R-256/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 149 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
