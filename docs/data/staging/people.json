@@ -1000,7 +1000,7 @@
     "lastName": "McColl",
     "born": "1865-02-19",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
       "https://en.wikipedia.org/wiki/William_McColl_(footballer)",
@@ -3782,14 +3782,15 @@
     "id": "hugh-morris-1865",
     "firstName": "Hugh",
     "lastName": "Morris",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1872",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season",
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872)"
     ],
     "notes": "Forward 23 apps 1891-92. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (3): 24 Mar 1894 v Scotland (Rugby Park) for Sheffield United; 16 Mar 1896 v England (Arms Park) for Manchester City; 29 Mar 1897 v England (Bramall Lane) for Grimsby Town."
   },
@@ -15562,11 +15563,12 @@
     "id": "bob-hill-1865",
     "firstName": "Bob",
     "lastName": "Hill",
-    "born": "1865",
+    "born": "1867-07-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
     ],
     "notes": "Forward; Sheffield United 1892-93 (9 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15674,11 +15676,12 @@
     "id": "edward-mettam-1865",
     "firstName": "Edward",
     "lastName": "Mettam",
-    "born": "1865",
+    "born": "1868-08-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Ned_Mettam"
     ],
     "notes": "Half back; Lincoln City 1892-93 (18 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -15935,11 +15938,12 @@
     "id": "isaac-moore-1865",
     "firstName": "Isaac",
     "lastName": "Moore",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1867-04-08",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Isaac_Moore_(footballer,_born_1867)"
     ],
     "notes": "Forward; Lincoln City 1892-93 (26 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Not staged ike-moore-1867: identity unchecked."
   },
@@ -16008,11 +16012,12 @@
     "id": "james-fleming-1865-2",
     "firstName": "James",
     "lastName": "Fleming",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1864-09",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Jock_Fleming"
     ],
     "notes": "Forward; Lincoln City 1892-93 (11 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -16257,11 +16262,12 @@
     "id": "john-irving-1865",
     "firstName": "John",
     "lastName": "Irving",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1867",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Irving_(footballer,_born_1867)"
     ],
     "notes": "Forward; Lincoln City 1892-93 (25 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -16433,11 +16439,12 @@
     "id": "quentin-neill-1865",
     "firstName": "Quentin",
     "lastName": "Neill",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1866-04-16",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Quentin_Neill"
     ],
     "notes": "Full back; Lincoln City 1892-93 (27 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -16679,11 +16686,12 @@
     "id": "william-gresham-1865",
     "firstName": "William",
     "lastName": "Gresham",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season",
+      "https://en.wikipedia.org/wiki/William_Gresham_(footballer)"
     ],
     "notes": "Goalkeeper; Lincoln City 1892-93 (27 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
@@ -19324,11 +19332,12 @@
     "id": "adam-scott-1865",
     "firstName": "Adam",
     "lastName": "Scott",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1871",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189101031.html"
+      "https://londonhearts.com/scores/games/189101031.html",
+      "https://en.wikipedia.org/wiki/Adam_Scott_(footballer)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (nottingham-forest, 1890-91); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -19373,11 +19382,12 @@
     "id": "arthur-shaw-1865",
     "firstName": "Arthur",
     "lastName": "Shaw",
-    "born": "1865",
+    "born": "1869-08-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189101031.html"
+      "https://londonhearts.com/scores/games/189101031.html",
+      "https://en.wikipedia.org/wiki/Arthur_Shaw_(footballer,_born_1869)"
     ],
     "notes": "R-26: named in a Hearts match page line-up (nottingham-forest, 1890-91); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -19637,11 +19647,12 @@
     "id": "billy-dorrell-1865",
     "firstName": "Billy",
     "lastName": "Dorrell",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf"
+      "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
+      "https://en.wikipedia.org/wiki/Billy_Dorrell"
     ],
     "notes": "William 'Billy' Dorrell, winger signed from Singers (Coventry) in the 1892 close season; to Aston Villa for 250 pounds in May 1894, back at the Fosse March 1896. No birth year in the source; 1865 placeholder."
   },
@@ -20093,11 +20104,12 @@
     "id": "harry-gardiner-1865",
     "firstName": "Harry",
     "lastName": "Gardiner",
-    "born": "1865",
+    "born": "1868",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/Harry_Gardiner_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender; Bolton 1890-94 (84 apps) per the Wikipedia 25-99 apps list."
   },
@@ -20117,11 +20129,12 @@
     "id": "handel-bentley-1865",
     "firstName": "Handel",
     "lastName": "Bentley",
-    "born": "1865",
+    "born": "1871-11-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)",
+      "https://en.wikipedia.org/wiki/Handel_Bentley"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1891-95 (50 apps) per the Wikipedia 25-99 apps list."
   },
@@ -20203,12 +20216,13 @@
     "id": "harry-brandon-1865",
     "firstName": "Harry",
     "lastName": "Brandon",
-    "born": "1865",
+    "born": "1870-03-26",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
-      "https://londonhearts.com/scores/games/189411121.html"
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Harry_Brandon_(footballer)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1891-98 (170 apps), Scotland, per the Wikipedia players list. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -20228,11 +20242,12 @@
     "id": "jack-darroch-1865",
     "firstName": "Jack",
     "lastName": "Darroch",
-    "born": "1865",
+    "born": "1871-01-28",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (18 apps) per the Wikipedia players list (Scotland). Staged `john-darroch-1865` (Vale of Leven 1890-91) may be the same man: not merged."
   },
@@ -21529,11 +21544,12 @@
     "id": "walter-cox-1865-2",
     "firstName": "Walter",
     "lastName": "Cox",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1863",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189009151.html"
+      "https://londonhearts.com/scores/games/189009151.html",
+      "https://en.wikipedia.org/wiki/Walter_Cox_(footballer,_born_1863)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -22377,11 +22393,12 @@
     "id": "john-walker-1865-2",
     "firstName": "John",
     "lastName": "Walker",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1866",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189309181.html"
+      "https://londonhearts.com/scores/games/189309181.html",
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -22389,12 +22406,13 @@
     "id": "peter-meehan-1865-2",
     "firstName": "Peter",
     "lastName": "Meehan",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1872-02-28",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189309181.html",
-      "https://londonhearts.com/scores/games/189401031.html"
+      "https://londonhearts.com/scores/games/189401031.html",
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -23655,11 +23673,12 @@
     "id": "jimmy-massey-1865",
     "firstName": "Jimmy",
     "lastName": "Massey",
-    "born": "1865",
+    "born": "1869-01-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189411121.html"
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -23711,11 +23730,12 @@
     "id": "alec-brady-1865-2",
     "firstName": "Alec",
     "lastName": "Brady",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1870-02-09",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189411121.html"
+      "https://londonhearts.com/scores/games/189411121.html",
+      "https://en.wikipedia.org/wiki/Alec_Brady"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
@@ -26474,11 +26494,12 @@
     "id": "lawrence-bell-1865-3",
     "firstName": "Lawrence",
     "lastName": "Bell",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1872-12-31",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189604291.html"
+      "https://londonhearts.com/scores/games/189604291.html",
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
     ],
     "notes": "R-40: named in the printed line-up of a London Hearts match page (sheffield-wednesday, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -27920,11 +27941,12 @@
     "id": "joe-taylor-1865",
     "firstName": "Joe",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1874",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+      "https://en.wikipedia.org/wiki/Joe_Taylor_(footballer,_born_1874)"
     ],
     "notes": "R-46: Burnley 1893-1907 per the list (352 apps); no player page found, birth unknown (1865 placeholder, Burnley precedent)."
   },
@@ -33910,11 +33932,12 @@
     "id": "jack-fryer-1865",
     "firstName": "Jack",
     "lastName": "Fryer",
-    "born": "1865",
+    "born": "1877",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189904261.html"
+      "https://londonhearts.com/scores/games/189904261.html",
+      "https://en.wikipedia.org/wiki/Jack_Fryer_(footballer,_born_1877)"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (derby-county, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -33960,11 +33983,12 @@
     "id": "thomas-arkesden-1865",
     "firstName": "Thomas",
     "lastName": "Arkesden",
-    "born": "1865",
+    "born": "1878-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://londonhearts.com/scores/games/189904261.html"
+      "https://londonhearts.com/scores/games/189904261.html",
+      "https://en.wikipedia.org/wiki/Tommy_Arkesden"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (derby-county, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Country is the club's (not sourced; many of these men were Scots)."
   },
@@ -38239,12 +38263,13 @@
     "id": "arthur-watson-1865-2",
     "firstName": "Arthur",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1937)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: right wing, 1894 final (scored)."
   },
@@ -38583,11 +38608,12 @@
     "id": "alex-paton-1865",
     "firstName": "Alex",
     "lastName": "Paton",
-    "born": "1865",
+    "born": "1869-08-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Alex_Paton"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: half-back."
   },
@@ -38595,11 +38621,12 @@
     "id": "archie-hughes-1865",
     "firstName": "Archie",
     "lastName": "Hughes",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1871",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: half-back."
   },
@@ -38759,11 +38786,12 @@
     "id": "jack-banks-1865",
     "firstName": "Jack",
     "lastName": "Banks",
-    "born": "1865",
+    "born": "1875-06-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/John_Banks_(footballer)"
     ],
     "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Nationality not given on the page (placeholder flag): england is a guess. Named last in the West Bromwich Albion XI of the 1895 final with no position code (final page); the Roddy McLeod page names no team-mate Banks; no player page found."
   },
@@ -38771,11 +38799,12 @@
     "id": "george-russell-1865-2",
     "firstName": "George",
     "lastName": "Russell",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1869-08",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/George_Russell_(footballer,_born_1869)"
     ],
     "notes": "R-55: Aston Villa half-back in the 1895 final (final page); no birth source; nationality guessed. Not assumed to be staged george-russell-1865 (Rangers 1895-96, Scottish)."
   },
@@ -40603,9 +40632,9 @@
     "id": "jack-jones-1865",
     "firstName": "Jack",
     "lastName": "Jones",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1869",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
@@ -40615,7 +40644,8 @@
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
     ],
     "notes": "R-60: name as printed on the 1895-96 Small Heath season page; first name and birth not given there; placeholder 1865. Nationality not shown on the page; the club's country is used. No birth year found, 1865 is a placeholder (Burnley precedent). R-61: capped for Wales in the Home Championship 1892-93 to 1899-1900 (15): 16 Mar 1895 v Ireland (Solitude) for Sheffield United; 18 Mar 1895 v England (Queen's Club) for Sheffield United; 23 Mar 1895 v Scotland (Racecourse Ground) for Sheffield United; 29 Feb 1896 v Ireland (Racecourse Ground) for Sheffield United; 16 Mar 1896 v England (Arms Park) for Sheffield United; 21 Mar 1896 v Scotland (Carolina Port) for Sheffield United; 6 Mar 1897 v Ireland (Solitude) for Sheffield United; 20 Mar 1897 v Scotland (Racecourse Ground) for Sheffield United; 29 Mar 1897 v England (Bramall Lane) for Sheffield United; 19 Feb 1898 v Ireland (The Oval (Council Field)) for Tottenham Hotspur; 19 Mar 1898 v Scotland (Fir Park) for Tottenham Hotspur; 28 Mar 1898 v England (Racecourse Ground) for Tottenham Hotspur; 4 Mar 1899 v Ireland (Grosvenor Park) for Tottenham Hotspur; 18 Mar 1899 v Scotland (Racecourse Ground) for Tottenham Hotspur; 3 Feb 1900 v Scotland (Pittodrie) for Tottenham Hotspur. | R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (6): 22 Feb 1902 v Ireland (Cardiff Arms Park, Cardiff) for Tottenham Hotspur; 3 Mar 1902 v England (Racecourse Ground, Wrexham) for Tottenham Hotspur; 15 Mar 1902 v Scotland (Cappielow Park, Greenock) for Tottenham Hotspur; 29 Feb 1904 v England (Racecourse Ground, Wrexham) for Tottenham Hotspur; 12 Mar 1904 v Scotland (Dens Park, Dundee) for Tottenham Hotspur; 21 Mar 1904 v Ireland (Penrhyn Park (Cricket Ground), Bangor) for Tottenham Hotspur."
   },
@@ -41979,11 +42009,12 @@
     "id": "jimmy-whitehouse-1865",
     "firstName": "Jimmy",
     "lastName": "Whitehouse",
-    "born": "1865",
+    "born": "1873-04-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
   },
@@ -41991,11 +42022,12 @@
     "id": "albert-evans-1865",
     "firstName": "Albert",
     "lastName": "Evans",
-    "born": "1865",
+    "born": "1874-03-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Albert_Evans_(footballer,_born_1874)"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used."
   },
@@ -42016,9 +42048,9 @@
     "id": "john-campbell-1865",
     "firstName": "John",
     "lastName": "Campbell",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1872-08-19",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1897_FA_Cup_final",
       "https://londonhearts.com/scores/games/190308221.html",
@@ -42044,11 +42076,12 @@
     "id": "john-cowan-1865-3",
     "firstName": "John",
     "lastName": "Cowan",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1870-12-12",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1897_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1897_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (john-cowan-1865, john-cowan-1865-2)."
   },
@@ -44399,15 +44432,16 @@
     "id": "peter-boyle-1865-2",
     "firstName": "Peter",
     "lastName": "Boyle",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1876-04-26",
+    "country": "ireland",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/190304271.html",
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Peter_Boyle_(footballer,_born_1876)"
     ],
     "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: sheffield-united 1902-03. Kept apart from same-name men at other clubs (not merged by name alone): peter-boyle-1865. | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (4): 9 Mar 1901 v England (The Dell, Southampton); 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Sheffield United; 12 Mar 1904 v England (Solitude, Belfast)."
   },
@@ -44453,12 +44487,13 @@
     "id": "bert-lipsham-1865",
     "firstName": "Bert",
     "lastName": "Lipsham",
-    "born": "1865",
+    "born": "1878-04-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/190304271.html",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Bert_Lipsham"
     ],
     "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: sheffield-united 1902-03. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 3 Mar 1902 v Wales (Racecourse Ground, Wrexham) for Sheffield United."
   },
@@ -49127,11 +49162,12 @@
     "id": "john-boag-1865",
     "firstName": "John",
     "lastName": "Boag",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1874-04-06",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/John_Boag_(footballer,_born_1874)"
     ],
     "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used."
   },
@@ -49139,14 +49175,15 @@
     "id": "frank-forman-1865",
     "firstName": "Frank",
     "lastName": "Forman",
-    "born": "1865",
+    "born": "1875-05-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Frank_Forman"
     ],
     "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (frank-forman-1875). | R-67: England caps in the Home Championship 1900-01 to 1905-06 (4): 30 Mar 1901 v Scotland (The Crystal Palace, London) for Nottingham Forest; 22 Mar 1902 v Ireland (Balmoral Showgrounds, Belfast) for Nottingham Forest; 3 May 1902 v Scotland (Villa Park, Birmingham) for Nottingham Forest; 2 Mar 1903 v Wales (Fratton Park, Portsmouth) for Nottingham Forest."
   },
@@ -49166,11 +49203,12 @@
     "id": "charlie-richards-1865-2",
     "firstName": "Charlie",
     "lastName": "Richards",
-    "born": "1865",
+    "born": "1875-08-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Charlie_Richards"
     ],
     "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (charlie-richards-1865)."
   },
@@ -49178,11 +49216,12 @@
     "id": "len-benbow-1865",
     "firstName": "Len",
     "lastName": "Benbow",
-    "born": "1865",
+    "born": "1876-05-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Len_Benbow"
     ],
     "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used."
   },
@@ -50805,11 +50844,12 @@
     "id": "johnny-may-1865",
     "firstName": "Johnny",
     "lastName": "May",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1878-04-15",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
     ],
     "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used."
   },
@@ -50817,11 +50857,12 @@
     "id": "billy-macdonald-1865",
     "firstName": "Billy",
     "lastName": "MacDonald",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1877",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)"
     ],
     "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used."
   },
@@ -50829,11 +50870,12 @@
     "id": "harry-allen-1865",
     "firstName": "Harry",
     "lastName": "Allen",
-    "born": "1865",
+    "born": "1879",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Harry_Allen_(footballer,_born_1879)"
     ],
     "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-allen-1866."
   },
@@ -50841,11 +50883,12 @@
     "id": "harry-johnson-1865",
     "firstName": "Harry",
     "lastName": "Johnson",
-    "born": "1865",
+    "born": "1876-01-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)"
     ],
     "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-johnson-1876."
   },
@@ -50853,11 +50896,12 @@
     "id": "billy-beer-1865",
     "firstName": "Billy",
     "lastName": "Beer",
-    "born": "1865",
+    "born": "1879-01-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Billy_Beer_(footballer)"
     ],
     "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used."
   },
@@ -52045,11 +52089,12 @@
     "id": "sid-cavendish-1865",
     "firstName": "Sid",
     "lastName": "Cavendish",
-    "born": "1865",
+    "born": "1876-02-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Sid_Cavendish"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52057,11 +52102,12 @@
     "id": "arthur-chadwick-1865-2",
     "firstName": "Arthur",
     "lastName": "Chadwick",
-    "born": "1865",
+    "born": "1875-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Chadwick"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (arthur-chadwick-1865)."
   },
@@ -52081,11 +52127,12 @@
     "id": "peter-durber-1865-2",
     "firstName": "Peter",
     "lastName": "Durber",
-    "born": "1865",
+    "born": "1873-05-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Peter_Durber"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (peter-durber-1865)."
   },
@@ -52093,11 +52140,12 @@
     "id": "frank-englefield-1865",
     "firstName": "Frank",
     "lastName": "Englefield",
-    "born": "1865",
+    "born": "1878-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Frank_Englefield"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52105,11 +52153,12 @@
     "id": "jack-farrell-1865-2",
     "firstName": "Jack",
     "lastName": "Farrell",
-    "born": "1865",
+    "born": "1873",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Farrell_(footballer,_born_1873)"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (jack-farrell-1865)."
   },
@@ -52129,11 +52178,12 @@
     "id": "ernest-gill-1865",
     "firstName": "Ernest",
     "lastName": "Gill",
-    "born": "1865",
+    "born": "1877-08-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Ernest_Gill"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52141,11 +52191,12 @@
     "id": "don-greenlees-1865",
     "firstName": "Don",
     "lastName": "Greenlees",
-    "born": "1865",
+    "born": "1875-01-14",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52153,11 +52204,12 @@
     "id": "harry-haynes-1865-2",
     "firstName": "Harry",
     "lastName": "Haynes",
-    "born": "1865",
+    "born": "1873-04-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Haynes"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (harry-haynes-1865)."
   },
@@ -52165,11 +52217,12 @@
     "id": "john-joyce-1865",
     "firstName": "John",
     "lastName": "Joyce",
-    "born": "1865",
+    "born": "1877-06-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Joyce_(footballer)"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52177,11 +52230,12 @@
     "id": "watty-keay-1865",
     "firstName": "Watty",
     "lastName": "Keay",
-    "born": "1865",
+    "born": "1871-01-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Watty_Keay"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52189,11 +52243,12 @@
     "id": "roddy-mcleod-1865-2",
     "firstName": "Roddy",
     "lastName": "McLeod",
-    "born": "1865",
+    "born": "1872-02-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (roddy-mcleod-1865)."
   },
@@ -52225,11 +52280,12 @@
     "id": "alf-milward-1865-2",
     "firstName": "Alf",
     "lastName": "Milward",
-    "born": "1865",
+    "born": "1870-09-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Alf_Milward"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (alf-milward-1865)."
   },
@@ -52237,11 +52293,12 @@
     "id": "bob-petrie-1865-2",
     "firstName": "Bob",
     "lastName": "Petrie",
-    "born": "1865",
+    "born": "1874-10-25",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (bob-petrie-1865)."
   },
@@ -52249,11 +52306,12 @@
     "id": "victor-smith-1865",
     "firstName": "Victor",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Victor_Smith_(footballer,_born_1878)"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52261,11 +52319,12 @@
     "id": "harry-wood-1865",
     "firstName": "Harry",
     "lastName": "Wood",
-    "born": "1865",
+    "born": "1868-06-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (harry-wood-1868)."
   },
@@ -52273,11 +52332,12 @@
     "id": "jimmy-yates-1865-2",
     "firstName": "Jimmy",
     "lastName": "Yates",
-    "born": "1865",
+    "born": "1869-11-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Yates"
     ],
     "notes": "R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (jimmy-yates-1865)."
   },
@@ -52285,11 +52345,12 @@
     "id": "fred-thompson-1865-3",
     "firstName": "Fred",
     "lastName": "Thompson",
-    "born": "1865",
+    "born": "1873",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Fred_Thompson_(footballer,_born_c._1873)"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (fred-thompson-1865, fred-thompson-1865-2)."
   },
@@ -52309,11 +52370,12 @@
     "id": "tommy-davidson-1865",
     "firstName": "Tommy",
     "lastName": "Davidson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1873-04-30",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52321,11 +52383,12 @@
     "id": "jack-pray-1865-2",
     "firstName": "Jack",
     "lastName": "Pray",
-    "born": "1865",
+    "born": "1872-03-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jack_Pray"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (jack-pray-1865)."
   },
@@ -52333,11 +52396,12 @@
     "id": "joe-leeming-1865",
     "firstName": "Joe",
     "lastName": "Leeming",
-    "born": "1865",
+    "born": "1876-09-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Joe_Leeming"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -52345,11 +52409,12 @@
     "id": "billy-richards-1865",
     "firstName": "Billy",
     "lastName": "Richards",
-    "born": "1865",
+    "born": "1878-03-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Billy_Richards_(footballer,_born_1878)"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (billy-richards-1874)."
   },
@@ -52373,20 +52438,23 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Jasper_McLuckie"
     ],
-    "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
+    "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Merged duplicate jasper-mcluckie-1865-2. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
     "id": "charlie-sagar-1865",
     "firstName": "Charlie",
     "lastName": "Sagar",
-    "born": "1865",
+    "born": "1878-03-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Charlie_Sagar"
     ],
     "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 3 Mar 1902 v Wales (Racecourse Ground, Wrexham) for Bury."
   },
@@ -55230,11 +55298,12 @@
     "id": "arthur-blackburn-1865",
     "firstName": "Arthur",
     "lastName": "Blackburn",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Blackburn_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55242,11 +55311,12 @@
     "id": "edgar-chadwick-1865",
     "firstName": "Edgar",
     "lastName": "Chadwick",
-    "born": "1865",
+    "born": "1869-06-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55254,11 +55324,12 @@
     "id": "c-b-fry-1865",
     "firstName": "C. B.",
     "lastName": "Fry",
-    "born": "1865",
+    "born": "1872-04-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/C._B._Fry"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55266,12 +55337,13 @@
     "id": "fred-harrison-1865",
     "firstName": "Fred",
     "lastName": "Harrison",
-    "born": "1865",
+    "born": "1880-07-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Fred_Harrison_(footballer,_born_1880)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55279,11 +55351,12 @@
     "id": "ted-killean-1865",
     "firstName": "Ted",
     "lastName": "Killean",
-    "born": "1865",
+    "born": "1874",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Ted_Killean"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55304,12 +55377,13 @@
     "id": "harry-moger-1865",
     "firstName": "Harry",
     "lastName": "Moger",
-    "born": "1865",
+    "born": "1878-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Moger"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55317,12 +55391,13 @@
     "id": "george-molyneux-1865-2",
     "firstName": "George",
     "lastName": "Molyneux",
-    "born": "1865",
+    "born": "1875-07-31",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Molyneux"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55330,12 +55405,13 @@
     "id": "bert-paddington-1865",
     "firstName": "Bert",
     "lastName": "Paddington",
-    "born": "1865",
+    "born": "1881-06-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Bert_Paddington"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55343,11 +55419,12 @@
     "id": "bertram-sharp-1865",
     "firstName": "Bertram",
     "lastName": "Sharp",
-    "born": "1865",
+    "born": "1876-01-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Bertram_Sharp"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55355,11 +55432,12 @@
     "id": "wilf-toman-1865",
     "firstName": "Wilf",
     "lastName": "Toman",
-    "born": "1865",
+    "born": "1874-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Wilf_Toman"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55367,11 +55445,12 @@
     "id": "wilf-waller-1865",
     "firstName": "Wilf",
     "lastName": "Waller",
-    "born": "1865",
+    "born": "1877-07-27",
     "country": "south-africa",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Wilf_Waller"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55612,12 +55691,13 @@
     "id": "billy-garraty-1865",
     "firstName": "Billy",
     "lastName": "Garraty",
-    "born": "1865",
+    "born": "1878-10-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Garraty"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55625,12 +55705,13 @@
     "id": "billy-george-1865",
     "firstName": "Billy",
     "lastName": "George",
-    "born": "1865",
+    "born": "1874-06-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_George_(footballer,_born_1874)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55638,11 +55719,12 @@
     "id": "steve-smith-1865",
     "firstName": "Steve",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1874-01-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55650,12 +55732,13 @@
     "id": "tommy-bowman-1865-2",
     "firstName": "Tommy",
     "lastName": "Bowman",
-    "born": "1865",
+    "born": "1873-10-26",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Tommy_Bowman"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55663,12 +55746,13 @@
     "id": "george-johnson-1865",
     "firstName": "George",
     "lastName": "Johnson",
-    "born": "1865",
+    "born": "1871-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Johnson_(footballer,_born_1871)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55676,11 +55760,12 @@
     "id": "charlie-aston-1865",
     "firstName": "Charlie",
     "lastName": "Aston",
-    "born": "1865",
+    "born": "1875",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Charlie_Aston"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55688,12 +55773,13 @@
     "id": "albert-wilkes-1865",
     "firstName": "Albert",
     "lastName": "Wilkes",
-    "born": "1865",
+    "born": "1875-09-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Albert_Wilkes"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55701,12 +55787,13 @@
     "id": "bobby-templeton-1865-2",
     "firstName": "Bobby",
     "lastName": "Templeton",
-    "born": "1865",
+    "born": "1880-03-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55714,11 +55801,12 @@
     "id": "chris-mann-1865",
     "firstName": "Chris",
     "lastName": "Mann",
-    "born": "1865",
+    "born": "1872-03-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Chris_Mann_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55726,12 +55814,13 @@
     "id": "micky-noon-1865",
     "firstName": "Micky",
     "lastName": "Noon",
-    "born": "1865",
+    "born": "1875-08-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Micky_Noon"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55739,11 +55828,12 @@
     "id": "willie-mcaulay-1865",
     "firstName": "Willie",
     "lastName": "McAulay",
-    "born": "1865",
+    "born": "1879-11-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/William_McAulay"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55751,12 +55841,13 @@
     "id": "joe-pearson-1865",
     "firstName": "Joe",
     "lastName": "Pearson",
-    "born": "1865",
+    "born": "1877-09-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Pearson_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55764,12 +55855,13 @@
     "id": "joe-bache-1865",
     "firstName": "Joe",
     "lastName": "Bache",
-    "born": "1865",
+    "born": "1880-02-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Bache"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55777,12 +55869,13 @@
     "id": "frank-lloyd-1865-2",
     "firstName": "Frank",
     "lastName": "Lloyd",
-    "born": "1865",
+    "born": "1876-09-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Frank_Lloyd_(footballer,_born_1876)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55790,12 +55883,13 @@
     "id": "alf-wood-1865-3",
     "firstName": "Alf",
     "lastName": "Wood",
-    "born": "1865",
+    "born": "1876-06-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55803,12 +55897,13 @@
     "id": "jimmy-murray-1865",
     "firstName": "Jimmy",
     "lastName": "Murray",
-    "born": "1865",
+    "born": "1880-06-09",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55828,12 +55923,13 @@
     "id": "jack-whitley-1865",
     "firstName": "Jack",
     "lastName": "Whitley",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Whitley"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55841,12 +55937,13 @@
     "id": "tommy-wilson-1865",
     "firstName": "Tommy",
     "lastName": "Wilson",
-    "born": "1865",
+    "born": "1877-10-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Tommy_Wilson_(footballer,_born_1877)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55854,12 +55951,13 @@
     "id": "arthur-millar-1865",
     "firstName": "Arthur",
     "lastName": "Millar",
-    "born": "1865",
+    "born": "1877-01-26",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Millar_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55867,11 +55965,12 @@
     "id": "george-clawley-1865-2",
     "firstName": "George",
     "lastName": "Clawley",
-    "born": "1865",
+    "born": "1875-04-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Clawley"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55879,11 +55978,12 @@
     "id": "david-haddow-1865",
     "firstName": "David",
     "lastName": "Haddow",
-    "born": "1865",
+    "born": "1869-06-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/David_Haddow"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55891,11 +55991,12 @@
     "id": "harry-erentz-1865",
     "firstName": "Harry",
     "lastName": "Erentz",
-    "born": "1865",
+    "born": "1874-09-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Erentz"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55903,11 +56004,12 @@
     "id": "sandy-tait-1865",
     "firstName": "Sandy",
     "lastName": "Tait",
-    "born": "1865",
+    "born": "1871-12-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Sandy_Tait"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55915,11 +56017,12 @@
     "id": "jimmy-melia-1865",
     "firstName": "Jimmy",
     "lastName": "Melia",
-    "born": "1865",
+    "born": "1874-04-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/James_Melia_(footballer,_born_1874)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55939,11 +56042,12 @@
     "id": "john-burton-1865",
     "firstName": "John",
     "lastName": "Burton",
-    "born": "1865",
+    "born": "1875-08-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1875)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55951,11 +56055,12 @@
     "id": "tom-morris-1865",
     "firstName": "Tom",
     "lastName": "Morris",
-    "born": "1865",
+    "born": "1875-02-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Morris_(footballer,_born_1875)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55963,11 +56068,12 @@
     "id": "ted-hughes-1865",
     "firstName": "Ted",
     "lastName": "Hughes",
-    "born": "1865",
+    "born": "1876",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Ted_Hughes_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55987,11 +56093,12 @@
     "id": "robert-stormont-1865-2",
     "firstName": "Robert",
     "lastName": "Stormont",
-    "born": "1865",
+    "born": "1872-04-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55999,11 +56106,12 @@
     "id": "tom-pangborn-1865",
     "firstName": "Tom",
     "lastName": "Pangborn",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Pangborn"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56035,11 +56143,12 @@
     "id": "james-mcnaught-1865",
     "firstName": "James",
     "lastName": "McNaught",
-    "born": "1865",
+    "born": "1870-06-08",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/James_McNaught"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56047,11 +56156,12 @@
     "id": "tom-smith-1865",
     "firstName": "Tom",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1876-11-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1876)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56059,11 +56169,12 @@
     "id": "jack-kirwan-1865",
     "firstName": "Jack",
     "lastName": "Kirwan",
-    "born": "1865",
+    "born": "1872-12-02",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56083,11 +56194,12 @@
     "id": "joe-moffatt-1865",
     "firstName": "Joe",
     "lastName": "Moffatt",
-    "born": "1865",
+    "born": "1875",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Moffatt"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56107,11 +56219,12 @@
     "id": "sandy-brown-1865",
     "firstName": "Sandy",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1877-12-21",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Sandy_Brown_(footballer,_born_1877)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56119,11 +56232,12 @@
     "id": "john-cameron-1865-6",
     "firstName": "John",
     "lastName": "Cameron",
-    "born": "1865",
+    "born": "1872-04-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1872)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56131,11 +56245,12 @@
     "id": "david-copeland-1865",
     "firstName": "David",
     "lastName": "Copeland",
-    "born": "1865",
+    "born": "1875-04-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/David_Copeland_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56143,11 +56258,12 @@
     "id": "vivian-woodward-1865-2",
     "firstName": "Vivian",
     "lastName": "Woodward",
-    "born": "1865",
+    "born": "1879-06-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
+      "https://en.wikipedia.org/wiki/Vivian_Woodward"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56155,11 +56271,12 @@
     "id": "willie-foulke-1865",
     "firstName": "Willie",
     "lastName": "Foulke",
-    "born": "1865",
+    "born": "1874-04-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1901_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
@@ -56167,12 +56284,13 @@
     "id": "oakey-field-1865",
     "firstName": "Oakey",
     "lastName": "Field",
-    "born": "1865",
+    "born": "1878-12-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1901_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://en.wikipedia.org/wiki/Oakey_Field"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -56972,11 +57090,12 @@
     "id": "albert-brown-1865",
     "firstName": "Albert",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1879-04-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Albert_Brown_(footballer,_born_1879)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56984,11 +57103,12 @@
     "id": "bill-henderson-1865",
     "firstName": "Bill",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1878",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Bill_Henderson_(footballer,_born_1878)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57008,11 +57128,12 @@
     "id": "alex-mcdonald-1865-3",
     "firstName": "Alex",
     "lastName": "McDonald",
-    "born": "1865",
+    "born": "1878-04-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Alex_McDonald_(footballer,_born_1878)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57032,11 +57153,12 @@
     "id": "henry-small-1865",
     "firstName": "Henry",
     "lastName": "Small",
-    "born": "1865",
+    "born": "1881",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Henry_Small_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57044,11 +57166,12 @@
     "id": "walter-triggs-1865",
     "firstName": "Walter",
     "lastName": "Triggs",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Triggs"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57056,11 +57179,12 @@
     "id": "joe-turner-1865-2",
     "firstName": "Joe",
     "lastName": "Turner",
-    "born": "1865",
+    "born": "1872-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Southampton_F.C._season",
+      "https://en.wikipedia.org/wiki/Joe_Turner_(footballer,_born_1872)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57080,11 +57204,12 @@
     "id": "jack-shutt-1865",
     "firstName": "Jack",
     "lastName": "Shutt",
-    "born": "1865",
+    "born": "1874-11-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Jack_Shutt_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57092,23 +57217,12 @@
     "id": "tom-perry-1865",
     "firstName": "Tom",
     "lastName": "Perry",
-    "born": "1865",
+    "born": "1871-08-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
-    ],
-    "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
-  },
-  {
-    "id": "jasper-mcluckie-1865-2",
-    "firstName": "Jasper",
-    "lastName": "McLuckie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Perry_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57116,11 +57230,12 @@
     "id": "willie-clarke-1865",
     "firstName": "Willie",
     "lastName": "Clarke",
-    "born": "1865",
+    "born": "1878-03-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Willie_Clarke_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57128,11 +57243,12 @@
     "id": "tommy-niblo-1865-2",
     "firstName": "Tommy",
     "lastName": "Niblo",
-    "born": "1865",
+    "born": "1878-09-24",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Tom_Niblo"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57140,11 +57256,12 @@
     "id": "billy-marriott-1865",
     "firstName": "Billy",
     "lastName": "Marriott",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Bill_Marriott_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57152,11 +57269,12 @@
     "id": "bert-banks-1865-2",
     "firstName": "Bert",
     "lastName": "Banks",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
+    "born": "1874-06-19",
+    "country": "england",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57164,11 +57282,12 @@
     "id": "george-smith-1865-3",
     "firstName": "George",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1879-07-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1879)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57176,11 +57295,12 @@
     "id": "george-harris-1865-2",
     "firstName": "George",
     "lastName": "Harris",
-    "born": "1865",
+    "born": "1878-01-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Harris_(footballer,_born_1878)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57188,11 +57308,12 @@
     "id": "billy-brawn-1865",
     "firstName": "Billy",
     "lastName": "Brawn",
-    "born": "1865",
+    "born": "1878-08-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Brawn"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57212,11 +57333,12 @@
     "id": "alex-leake-1865-2",
     "firstName": "Alex",
     "lastName": "Leake",
-    "born": "1865",
+    "born": "1871-07-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Alex_Leake"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57236,11 +57358,12 @@
     "id": "albert-fisher-1865",
     "firstName": "Albert",
     "lastName": "Fisher",
-    "born": "1865",
+    "born": "1881-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Albert_Fisher_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57260,11 +57383,12 @@
     "id": "arthur-lockett-1865-2",
     "firstName": "Arthur",
     "lastName": "Lockett",
-    "born": "1865",
+    "born": "1877-03-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57476,11 +57600,12 @@
     "id": "alf-common-1865",
     "firstName": "Alf",
     "lastName": "Common",
-    "born": "1865",
+    "born": "1880-05-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1902_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Alf_Common"
     ],
     "notes": "R-75: name as printed on the 1901-02 FA Cup final page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57488,11 +57613,12 @@
     "id": "billy-barnes-1865",
     "firstName": "Billy",
     "lastName": "Barnes",
-    "born": "1865",
+    "born": "1877-07-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1902_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Billy_Barnes_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1901-02 FA Cup final page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57500,11 +57626,12 @@
     "id": "hugh-monteith-1865",
     "firstName": "Hugh",
     "lastName": "Monteith",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1874-08-14",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Hugh_Monteith"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57512,11 +57639,12 @@
     "id": "jimmy-lindsay-1865-2",
     "firstName": "Jimmy",
     "lastName": "Lindsay",
-    "born": "1865",
+    "born": "1880-08-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jimmy_Lindsay_(footballer,_born_1880)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57524,11 +57652,12 @@
     "id": "james-mcewen-1865",
     "firstName": "James",
     "lastName": "McEwen",
-    "born": "1865",
+    "born": "1872-10-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/James_McEwen_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57536,11 +57665,12 @@
     "id": "john-johnston-1865",
     "firstName": "John",
     "lastName": "Johnston",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1876-07-12",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/John_Johnston_(footballer,_born_1878)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57548,11 +57678,12 @@
     "id": "frank-thorpe-1865",
     "firstName": "Frank",
     "lastName": "Thorpe",
-    "born": "1865",
+    "born": "1879-11-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Frank_Thorpe"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57560,11 +57691,12 @@
     "id": "charlie-morris-1865",
     "firstName": "Charlie",
     "lastName": "Morris",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1880-08-29",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57608,11 +57740,12 @@
     "id": "george-richards-1865-2",
     "firstName": "George",
     "lastName": "Richards",
-    "born": "1865",
+    "born": "1880-05-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/George_Richards_(footballer,_born_1880)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57620,11 +57753,12 @@
     "id": "george-davis-1865-2",
     "firstName": "George",
     "lastName": "Davis",
-    "born": "1865",
+    "born": "1881-06-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/George_Davis_(footballer,_born_1881)"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },

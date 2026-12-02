@@ -3011,7 +3011,9 @@
     "sources": [
       "https://en.wikipedia.org/wiki/William_McColl_(footballer)"
     ],
-    "applied": true
+    "applied": true,
+    "kind": "person",
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Burnley); intro extract only; real 1865 birth"
   },
   {
     "id": "john-walker-1865",
@@ -32949,6 +32951,3822 @@
     "sources": [
       "https://en.wikipedia.org/wiki/White_Hart_Lane"
     ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-evans-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-03-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Evans_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-evans-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Evans_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-whitehouse-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-04-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-whitehouse-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-campbell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Celtic, Villa, Third Lanark",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-campbell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-campbell-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cowan-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-12-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; name match only; Jimmy Cowan b.1868 also a Villa man",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cowan-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cowan-1865-3",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-garraty-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-10-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Garraty"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-garraty-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Garraty"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-george-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-06-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_George_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-george-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_George_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "steve-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; born Abbots Bromley, Staffordshire",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "steve-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-bowman-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-10-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Bowman"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Villa category; extract names Southampton; staged at Villa 1900-01 and Southampton 1901-02",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-bowman-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Bowman"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-johnson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Johnson_(footballer,_born_1871)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Villa, Walsall",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-johnson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Johnson_(footballer,_born_1871)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-aston-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Aston"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-aston-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Aston"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-wilkes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-09-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Wilkes"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-wilkes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Wilkes"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bobby-templeton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "chris-mann-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-03-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Mann_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "chris-mann-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Mann_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "micky-noon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-08-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Micky_Noon"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "micky-noon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Micky_Noon"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-mcaulay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-11-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-mcaulay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-pearson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-09-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Pearson_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-pearson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Pearson_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Bache"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Bache"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-lloyd-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-09-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Lloyd_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; born London",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-lloyd-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Lloyd_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-wood-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-06-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Villa, Port Vale, Derby, Stoke",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-wood-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-murray-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-06-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-murray-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-whitley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Whitley"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-whitley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Whitley"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-wilson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-10-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Wilson_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; born Preston",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-wilson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Wilson_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-millar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-01-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Millar_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-millar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Millar_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-shutt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-11-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Shutt_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-shutt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Shutt_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-perry-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-08-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Perry_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-perry-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Perry_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jasper-mcluckie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jasper_McLuckie"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Bury and Villa; same man as jasper-mcluckie-1865",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jasper-mcluckie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jasper_McLuckie"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-clarke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-03-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Clarke_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-clarke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Clarke_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-niblo-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-09-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Niblo"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-niblo-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Niblo"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-marriott-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Marriott_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-marriott-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Marriott_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-banks-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-06-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Herbert Banks; staged Scotland",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-banks-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-banks-1865-2",
+    "field": "country",
+    "old": "scotland",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-smith-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-07-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-smith-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Smith_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-harris-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-01-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Harris_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Villa, West Bromwich; a second George Harris b.1875 exists",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-harris-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Harris_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-brawn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Brawn"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-brawn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Brawn"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-leake-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-07-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Leake"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; Small Heath, Villa, Burnley",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-leake-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Leake"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-fisher-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Fisher_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-fisher-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Fisher_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lockett-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lockett-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-russell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Russell_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Aston Villa); intro extract only; month only; Scottish, staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-russell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Russell_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-russell-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Russell_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sid-cavendish-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sid_Cavendish"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sid-cavendish-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sid_Cavendish"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-chadwick-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Chadwick"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-chadwick-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Chadwick"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-durber-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-05-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Durber"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-durber-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Durber"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-englefield-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Englefield"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-englefield-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Englefield"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-farrell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Farrell_(footballer,_born_1873)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-farrell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Farrell_(footballer,_born_1873)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernest-gill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-08-24",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernest_Gill"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ernest-gill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernest_Gill"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "don-greenlees-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-01-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "don-greenlees-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-haynes-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-04-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Haynes"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-haynes-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Haynes"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-joyce-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-06-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Joyce_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; Southampton category; extract names no clubs",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-joyce-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Joyce_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "watty-keay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-01-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watty_Keay"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "watty-keay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watty_Keay"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roddy-mcleod-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "roddy-mcleod-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-milward-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-09-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Milward"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-milward-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Milward"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-petrie-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-petrie-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "victor-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Smith_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "victor-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victor_Smith_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-wood-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-06-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; Wolves, Southampton",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-wood-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-yates-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-11-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Yates"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-yates-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Yates"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-blackburn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Blackburn_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-blackburn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Blackburn_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edgar-chadwick-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; Everton man; Southampton category",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edgar-chadwick-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "c-b-fry-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._B._Fry"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "c-b-fry-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._B._Fry"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-harrison-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-07-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Harrison_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-harrison-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Harrison_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-killean-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Killean"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-killean-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Killean"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-moger-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Moger"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-moger-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Moger"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-molyneux-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-07-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Molyneux"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-molyneux-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Molyneux"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-paddington-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-06-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Paddington"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-paddington-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Paddington"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertram-sharp-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-01-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertram_Sharp"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bertram-sharp-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertram_Sharp"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wilf-toman-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Toman"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wilf-toman-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Toman"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wilf-waller-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-07-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Waller"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "wilf-waller-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Waller"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-brown-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-04-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Brown_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "albert-brown-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Brown_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-henderson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Henderson_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bill-henderson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Henderson_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-mcdonald-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_McDonald_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-mcdonald-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_McDonald_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-small-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Small_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only (page: c. 1881)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "henry-small-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Small_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-triggs-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Triggs"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-triggs-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Triggs"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-turner-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Turner_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Southampton); intro extract only; month only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-turner-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Turner_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-clawley-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-04-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Clawley"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-clawley-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Clawley"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-haddow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-06-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Haddow"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-haddow-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Haddow"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-erentz-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-09-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Erentz"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; Henry Bernt Erentz",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-erentz-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Erentz"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-tait-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-12-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Tait"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; Alexander Gilchrist Tait",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-tait-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Tait"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-melia-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Melia_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-melia-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Melia_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-burton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-08-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1875)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; John Henry Burton",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-burton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1875)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-morris-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-02-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Morris_(footballer,_born_1875)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-morris-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Morris_(footballer,_born_1875)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-hughes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Hughes_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ted-hughes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Hughes_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stormont-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-stormont-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-pangborn-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Pangborn"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-pangborn-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Pangborn"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcnaught-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-06-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McNaught"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcnaught-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McNaught"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-smith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-11-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; Preston, Spurs, Carlisle",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tom-smith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Smith_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-kirwan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-kirwan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-moffatt-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Moffatt"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-moffatt-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Moffatt"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-brown-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-12-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Brown_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "sandy-brown-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Brown_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cameron-1865-6",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-04-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only; Queen's Park, Everton, Spurs player-manager",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-cameron-1865-6",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-copeland-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-04-02",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Copeland_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-copeland-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Copeland_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "vivian-woodward-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivian_Woodward"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Tottenham Hotspur); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "vivian-woodward-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivian_Woodward"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-common-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-05-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Common"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; Sunderland, Middlesbrough on extract; Sheffield United category",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-common-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Common"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-lipsham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lipsham"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bert-lipsham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lipsham"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-barnes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-07-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Barnes_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-barnes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Barnes_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-beer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Beer_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-beer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Beer_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "oakey-field-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-12-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakey_Field"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "oakey-field-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakey_Field"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-boyle-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-04-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Boyle_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; born Carlingford, Ireland",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-boyle-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Boyle_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-boyle-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Boyle_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-johnson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-01-04",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-johnson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morris-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; born Chirk, Wales; Man City, Sheffield United, Grimsby",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morris-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-morris-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-jones-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; Grimsby, Sheffield United, Tottenham...",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-jones-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-jones-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-foulke-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-foulke-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-hill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-07-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield United); intro extract only; born Forfar; extract names Glentoran/Linfield, page is in the Sheffield United category",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-hill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-brady-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-02-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Brady"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only; Scottish; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-brady-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Brady"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alec-brady-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Brady"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-brandon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-03-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Brandon_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-brandon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Brandon_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lawrence-bell-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-12-31",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only; Wednesday, Bolton; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lawrence-bell-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lawrence-bell-1865-3",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-massey-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-01-26",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only; born Monmore Green, Wolverhampton",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-massey-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Massey_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-darroch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-01-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sheffield Wednesday); intro extract only; Wednesday category; the same page is in the Bury category (see dedupe, probable)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-darroch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-mccoll-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McColl_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-taylor-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Taylor_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Burnley); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-taylor-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Taylor_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "quentin-neill-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1866-04-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quentin_Neill"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; Queen's Park, Lincoln; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "quentin-neill-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quentin_Neill"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "quentin-neill-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quentin_Neill"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "isaac-moore-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-04-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Moore_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; born Dundee; Villa, Lincoln, Burton Wanderers",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "isaac-moore-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Moore_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "isaac-moore-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Moore_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edward-mettam-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-08-18",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ned_Mettam"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; Ned = Edward; page names Lincoln as hometown",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "edward-mettam-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ned_Mettam"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-irving-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Irving_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-irving-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Irving_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-irving-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Irving_(footballer,_born_1867)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-gresham-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gresham_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "william-gresham-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gresham_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-fleming-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Fleming"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Lincoln City); intro extract only; month only; Southampton St Mary's, Villa, Lincoln",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-fleming-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Fleming"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-fleming-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Fleming"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-watson-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1937)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Notts County); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-watson-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1937)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-davidson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-04-30",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-davidson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "tommy-davidson-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dorrell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dorrell"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Leicester Fosse); intro extract only; year only; Leicester City category",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dorrell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dorrell"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-thompson-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1873",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Thompson_(footballer,_born_c._1873)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only; year only (page: c. 1873)",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "fred-thompson-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Thompson_(footballer,_born_c._1873)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-pray-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-03-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only; Falkirk, Rangers, St Bernard's, Bury; nationality not stated, left as staged",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-pray-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-monteith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-08-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Monteith"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-monteith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Monteith"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-monteith-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Monteith"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-lindsay-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-08-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Lindsay_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-lindsay-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Lindsay_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcewen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-10-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McEwen_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-mcewen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McEwen_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-johnston-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-07-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Johnston_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only; page title says 1878, text 12 July 1876",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-johnston-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Johnston_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-johnston-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Johnston_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-thorpe-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-11-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thorpe"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only; Southampton, Bury",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-thorpe-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thorpe"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-leeming-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-09-22",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Leeming"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-leeming-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Leeming"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-richards-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-03-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Richards_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-richards-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Richards_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-sagar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-03-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Sagar"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bury); intro extract only; born Edgworth, Lancashire",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-sagar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Sagar"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adam-scott-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Scott_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only; year only; Scottish, staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adam-scott-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Scott_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "adam-scott-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adam_Scott_(footballer)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-shaw-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-08-01",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Shaw_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only; Loughborough, Notts County, Forest",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-shaw-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Shaw_(footballer,_born_1869)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-forman-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-05-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Forman"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only; Derby, Forest",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-forman-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Forman"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "len-benbow-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1876-05-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Benbow"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "len-benbow-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Benbow"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-richards-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-08-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Richards"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only; born Burton upon Trent",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-richards-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Richards"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-cox-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1863",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Cox_(footballer,_born_1863)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Nottingham Forest); intro extract only; year only; Forest category; extract names Burnley, Everton",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-cox-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Cox_(footballer,_born_1863)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-cox-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Cox_(footballer,_born_1863)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-meehan-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sunderland); intro extract only; Sunderland, Celtic, Everton, Southampton; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-meehan-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "peter-meehan-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1866",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Sunderland); intro extract only; year only; Scottish, staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-walker-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1866)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-paton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-08-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Paton"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bolton Wanderers); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alex-paton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Paton"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-hughes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bolton Wanderers); intro extract only; year only; Bolton, Leicester Fosse; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-hughes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "archie-hughes-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Hughes_(footballer,_born_1871)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "handel-bentley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-11-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Handel_Bentley"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bolton Wanderers); intro extract only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "handel-bentley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Handel_Bentley"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-gardiner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Gardiner_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Bolton Wanderers); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-gardiner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Gardiner_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-arkesden-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-07",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Arkesden"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; month only; born Warwick",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-arkesden-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Arkesden"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-boag-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-04-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Boag_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-boag-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Boag_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "john-boag-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Boag_(footballer,_born_1874)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-fryer-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Fryer_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; year only",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-fryer-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Fryer_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-allen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Allen_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; year only; Derby, Leicester Fosse",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "harry-allen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Allen_(footballer,_born_1879)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-davis-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1881-06-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Davis_(footballer,_born_1881)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; Derby County; England caps",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-davis-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Davis_(footballer,_born_1881)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-macdonald-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1877",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; year only; Dundee, Derby, Stoke; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-macdonald-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-macdonald-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_MacDonald_(footballer,_born_1877)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-morris-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-08-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; Derby, Huddersfield; Wales caps; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-morris-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-morris-1865",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-richards-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-05-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Richards_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; born Castle Donington, Leicestershire",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-richards-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Richards_(footballer,_born_1880)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johnny-may-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-04-15",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (Derby County); intro extract only; Abercorn, Derby, Rangers, Morton; staged England",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johnny-may-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: sourced birth",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "johnny-may-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-81: nationality stated on the page",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-banks-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-06-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Banks_(footballer)"
+    ],
+    "notes": "R-81: Wikipedia club player-category page match by surname, first name and club (West Bromwich Albion); intro extract only; Jack Banks redirects to John Banks; WBA, Man United",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jack-banks-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Banks_(footballer)"
+    ],
+    "notes": "R-81: sourced birth",
     "applied": true
   }
 ]

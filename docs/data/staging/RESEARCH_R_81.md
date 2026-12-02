@@ -24,3 +24,10 @@ The WebFetch summariser reads only the intro: birthplaces are mostly absent, so 
 ## Next
 1. A second pass for the "not reached" lists above (title lookups with the exact page names).
 2. Heritage-site pass (club-history sites) for the men with pages but no date.
+
+## Fold (R-81, 2026-12-02)
+- `incoming/R-81/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 318 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'william-mccoll-1865', 'born', '"1865-02-19"')` differs from the top-level record (top-level kept, sources/notes merged)
