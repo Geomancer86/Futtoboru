@@ -41,6 +41,7 @@ words
 words.ai
 motions.ai
 discipline
+fa-commission
 unrest
 messages.deliver
 messages.paper

@@ -15,6 +15,7 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.PlayerContract;
@@ -122,6 +123,66 @@ class AiRetainedListTests extends BaseTest {
         }
         assertTrue(trainer > 0);
         assertTrue(differs > 0, "the trainer's list is not the committee's");
+    }
+
+    /**
+     * FIX-DEBT (D31): a club whose last year lost money offers less, whichever voice it follows: next season's bill as
+     * the list stands fits what its books carry (or every professional is down to the least wage).
+     */
+    @Test
+    void aClubThatLostMoneyTrimsItsOffersToItsBooks() {
+        for (int trust : new int[] { AiRetainedList.TRUST_FROM + 10, AiRetainedList.TRUST_FROM - 10 }) {
+            setUp();
+            confidence(ai, trust);
+            double bill = ContractTerms.wageBill(ai, false).doubleValue();
+            // a year that cost the men their bill every playing week and lost half of what they were paid
+            com.rndmodgames.futtoboru.engine.finances.ClubBooksTests.booked(ai, 300,
+                    -com.rndmodgames.futtoboru.engine.finances.ClubBooksTests.paid(bill, 0) / 2, bill, 0);
+            ai.setClubBalance(java.math.BigDecimal.ONE);
+            java.math.BigDecimal means = com.rndmodgames.futtoboru.engine.finances.ClubBooks.means(ai, MAY_DAY);
+            assertTrue(means.doubleValue() < bill * 0.6, "the books carry about half: " + means + " of " + bill);
+            decide(ai);
+            java.math.BigDecimal next = java.math.BigDecimal.ZERO;
+            boolean allAtLeast = true;
+            for (PlayerContract c : ContractManager.endingOf(ai, 1888)) {
+                if (c.getRetain() != PlayerContract.Retain.RETAINED) {
+                    continue;
+                }
+                next = next.add(c.getOfferedWage()).add(c.getWeeklyExpenses());
+                if (!c.isAmateur() && ContractBand.shillings(c.getOfferedWage()) > StartingTerms.MIN_WAGE_SHILLINGS) {
+                    allAtLeast = false;
+                }
+            }
+            assertTrue(next.compareTo(means.add(java.math.BigDecimal.ONE)) <= 0 || allAtLeast,
+                    "trust " + trust + ": next bill " + next + " within the means " + means);
+        }
+    }
+
+    /** FIX-DEBT (D31): a club with nothing left to pay a professional fills its squad with amateurs at 1 May */
+    @Test
+    void aClubWithNoMeansLeftSignsAmateurs() {
+        Club poor = world.club(2);
+        FollowAdviceTests.squad(world, poor, 6); // short of men: the committee must sign some
+        confidence(poor, AiRetainedList.TRUST_FROM - 10);
+        com.rndmodgames.futtoboru.engine.finances.ClubBooksTests.booked(poor, 0, -400, 5, 0);
+        poor.setClubBalance(new java.math.BigDecimal("-400"));
+        assertEquals(0, java.math.BigDecimal.ZERO.compareTo(
+                com.rndmodgames.futtoboru.engine.finances.ClubBooks.means(poor, MAY_DAY)));
+        java.util.Set<Long> before = new java.util.HashSet<>();
+        for (PlayerContract c : poor.getPlayerContracts()) {
+            before.add(c.getPlayerId());
+        }
+        LocalDateTime may = LocalDateTime.of(1889, 5, 1, 4, 0);
+        world.game.setGameDate(may);
+        world.engine.getContractManager().afterDay(may);
+        int signed = 0;
+        for (PlayerContract c : poor.getPlayerContracts()) {
+            if (!before.contains(c.getPlayerId())) {
+                signed++;
+                assertTrue(c.isAmateur(), "a man signed with no means left is an amateur");
+            }
+        }
+        assertTrue(signed > 0, "the committee signed men: " + poor.getPlayerContracts().size());
     }
 
     @Test

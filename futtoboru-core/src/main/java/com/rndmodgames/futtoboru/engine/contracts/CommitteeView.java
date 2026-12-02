@@ -224,7 +224,7 @@ public final class CommitteeView {
                 kept++;
             }
         }
-        BigDecimal means = StartingTerms.meansOf(g, club, season + 1);
+        BigDecimal means = StartingTerms.engagingMeans(g, club, season + 1, day); // FIX-DEBT: and its books
         BigDecimal offered = BigDecimal.ZERO;
         for (Choice c : offers) {
             offered = offered.add(c.wage);
@@ -266,6 +266,55 @@ public final class CommitteeView {
                     .add(c.getWeeklyExpenses() != null ? c.getWeeklyExpenses() : BigDecimal.ZERO);
         }
         return spent;
+    }
+
+    /**
+     * FIX-DEBT (D31): an AI club that followed its trainer still pays no more than its means: the offers drafted for
+     * {@code offered} (professionals retained at a wage) are cut by the same share as the committee cuts its own,
+     * so the club's whole bill next season (its other men at their offer or wage) fits {@code means}. No draw.
+     *
+     * @return how many offers were lowered
+     */
+    static int trimOffers(Club club, List<PlayerContract> offered, BigDecimal means) {
+        if (means == null || offered.isEmpty()) {
+            return 0;
+        }
+        java.util.Set<PlayerContract> mine = java.util.Collections.newSetFromMap(new IdentityHashMap<>());
+        List<PlayerContract> ordered = new ArrayList<>(); // list order, never the set's
+        BigDecimal sum = BigDecimal.ZERO;
+        for (PlayerContract c : offered) {
+            if (c != null && !c.isAmateur() && c.getOfferedWage() != null && c.getOfferedWage().signum() > 0
+                    && mine.add(c)) {
+                ordered.add(c);
+                sum = sum.add(c.getOfferedWage());
+            }
+        }
+        BigDecimal others = BigDecimal.ZERO;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c == null || !Boolean.TRUE.equals(c.getIsActive()) || mine.contains(c)
+                    || c.getRetain() == PlayerContract.Retain.NOT_RETAINED) {
+                continue;
+            }
+            BigDecimal wage = c.getRetain() == PlayerContract.Retain.RETAINED && c.getOfferedWage() != null
+                    ? c.getOfferedWage() : c.getWeeklyWage();
+            others = others.add(wage != null ? wage : BigDecimal.ZERO)
+                    .add(c.getWeeklyExpenses() != null ? c.getWeeklyExpenses() : BigDecimal.ZERO);
+        }
+        BigDecimal room = means.subtract(others);
+        if (sum.signum() <= 0 || sum.compareTo(room) <= 0) {
+            return 0;
+        }
+        double share = Math.max(0, room.doubleValue()) / sum.doubleValue();
+        int cut = 0;
+        for (PlayerContract c : ordered) {
+            BigDecimal wage = StartingTerms.cutWage(c.getOfferedWage(), share);
+            if (wage.compareTo(c.getOfferedWage()) < 0) {
+                cut++;
+            }
+            c.setOfferedSummerWage(StartingTerms.cutSummer(c.getOfferedSummerWage(), share, wage));
+            c.setOfferedWage(wage);
+        }
+        return cut;
     }
 
     /** The same share less for every offer (no draw), never below {@link StartingTerms#MIN_WAGE_SHILLINGS} */

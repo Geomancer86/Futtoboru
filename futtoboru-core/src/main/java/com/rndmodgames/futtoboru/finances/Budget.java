@@ -47,6 +47,8 @@ public class Budget implements Serializable {
     private boolean committeeConcern;
     private boolean spendWarned;
     private boolean gatesWarned;
+    /** FIX-DEBT: the season's call on the guarantors was made (once a season, from the retained list's day) */
+    private boolean guarantorsCalled;
 
     public boolean isPlanned() {
         return season != null;
@@ -251,5 +253,13 @@ public class Budget implements Serializable {
 
     public void setGatesWarned(boolean gatesWarned) {
         this.gatesWarned = gatesWarned;
+    }
+
+    public boolean isGuarantorsCalled() {
+        return guarantorsCalled;
+    }
+
+    public void setGuarantorsCalled(boolean guarantorsCalled) {
+        this.guarantorsCalled = guarantorsCalled;
     }
 }

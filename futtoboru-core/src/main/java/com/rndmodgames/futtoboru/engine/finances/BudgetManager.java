@@ -71,6 +71,7 @@ public class BudgetManager {
     public static final String MESSAGE_DEBT = "FINANCE_DEBT_";
     public static final String MESSAGE_SPEND = "FINANCE_BUDGET_SPEND";
     public static final String MESSAGE_GATES = "FINANCE_BUDGET_GATES";
+    public static final String MESSAGE_GUARANTORS = "FINANCE_GUARANTORS";
 
     /** A club's debt level changed (G-05 listens for level 3: the committee's concern) */
     public interface DebtListener {
@@ -141,6 +142,7 @@ public class BudgetManager {
         budget.setActualOther(budget.getActualOther()
                 .add(week.getTotalExpenses().subtract(week.getPlayerWages()).subtract(ground).subtract(interest)));
         budget.setActualGates(club.getSeasonIncome());
+        callGuarantors(club, budget, now);
 
         int previous = budget.getLastLevel();
         int to = debtLevel(club);
@@ -160,6 +162,35 @@ public class BudgetManager {
         }
         budget.setLastLevel(to);
         warnBudget(club, budget, now);
+    }
+
+    /**
+     * FIX-DEBT (D31): once a season, from the day the retained list opens, a club in debt calls on its guarantors
+     * ({@link Guarantors}); the player's club reads what they paid in a letter.
+     */
+    private void callGuarantors(Club club, Budget budget, LocalDateTime now) {
+        if (budget.isGuarantorsCalled() || !Guarantors.due(now.toLocalDate()) || debt(club).signum() <= 0) {
+            return;
+        }
+        budget.setGuarantorsCalled(true);
+        SaveGame g = game != null ? game.get() : null;
+        String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
+                budget.getSeason()) : null;
+        BigDecimal paid = Guarantors.amount(club, standing);
+        if (paid.signum() <= 0) {
+            return;
+        }
+        BigDecimal owed = debt(club);
+        Guarantors.book(club, paid, now);
+        Log.info(Log.ENGINE_GAME, "BudgetManager", club.getName() + "'s guarantors paid in " + Money.format(paid)
+                + " of a debt of " + Money.format(owed));
+        if (messages != null && mine(club)) {
+            Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
+                    Money.format(paid), Money.format(owed), Money.format(debt(club)) };
+            send(MESSAGE_GUARANTORS, MessagePriority.NORMAL,
+                    LanguageModLoader.format("finances_msg_guarantors_title", args),
+                    LanguageModLoader.format("finances_msg_guarantors_body", args), now);
+        }
     }
 
     // ------------------------------------------------------------------------------------------- planning

@@ -924,6 +924,14 @@ public class ContractManager {
         }
         RandomSource rng = random().fork("contracts:sign:" + season + ":" + club.getId() + ":" + idOf(p));
         boolean professional = band.getProfessionalShare() > 0 && rng.nextDouble() < band.getProfessionalShare();
+        // FIX-DEBT (D31): what the ground and last year's books let the club pay; a club with no room left for even
+        // the least wage engages him as an amateur (expenses only)
+        LocalDate today = g.getGameDate() != null ? g.getGameDate().toLocalDate() : start.toLocalDate();
+        BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
+        BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
+        if (room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
+            professional = false;
+        }
         PlayerContract c = new PlayerContract();
         c.setId(g.getIdAllocator().nextId());
         c.setPlayerId(idOf(p));
@@ -936,9 +944,7 @@ public class ContractManager {
         if (professional) {
             c.setContractType(ContractType.PROFESSIONAL);
             BigDecimal wage = ContractTerms.askingWage(p, band, start.toLocalDate());
-            BigDecimal means = StartingTerms.meansOf(g, club, season);
-            if (means != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
-                BigDecimal room = means.subtract(ContractTerms.wageBill(club, false));
+            if (room != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
                 wage = ContractBand.ofShillings(Math.max(StartingTerms.MIN_WAGE_SHILLINGS,
                         Math.min(ContractBand.shillings(wage), ContractBand.shillings(room))));
             }
