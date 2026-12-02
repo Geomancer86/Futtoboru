@@ -1,0 +1,1446 @@
+[
+ {
+  "id": "press-1914-championship-36-clubs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-10-01",
+  "effective": "1914-10-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-championship-36-clubs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Prima_Categoria"
+  ],
+  "notes": "1914-15 Prima Categoria: expanded to 36 clubs (Acqui, Valenzana, Savoia Milan and FC Chiasso invited; Savoia Milano forfeited before the start). Preliminary regional phase of ten matchdays in six groups of six, semi-finals in four groups of four, then a four-club northern final round; fourth place and below went to a new Category B. Group winners: Genoa, Torino, Pro Vercelli, Milan, Inter, Vicenza."
+ },
+ {
+  "id": "press-1915-0524-italy-war-championship-suspended",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-05-24",
+  "effective": "1915-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-0524-italy-war-championship-suspended",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+  ],
+  "notes": "Italy entered the First World War on 24 May 1915 and the championship was suspended. Northern final round: Genoa 7 points (13-11), Torino 5, Inter 5, Milan 3; Genoa-Torino and Milan-Inter unplayed or unscored on the page, Genoa one game short. The Central and Southern final and the national finals were never played (Lazio won the Central semi-final round)."
+ },
+ {
+  "id": "press-1921-genoa-awarded-1914-15-title",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-01-01",
+  "effective": "1921-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-genoa-awarded-1914-15-title",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Prima_Categoria",
+   "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+  ],
+  "notes": "The FIGC declared Genoa champions of 1914-15 (their seventh title) after the war, on the strength of leading the northern final round; Torino and Inter appealed in 1920 and the FIGC rejected the appeal in 1922. The English page gives no year of the award, the Italian Genoa page says 1921; the brief said 1919 (conflict, year left at 1921). Genoa's Gnecco and Casanova had died in the war."
+ },
+ {
+  "id": "press-1916-0430-milan-coppa-federale",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1916-04-30",
+  "effective": "1916-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1916-0430-milan-coppa-federale",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season",
+   "https://en.wikipedia.org/wiki/Modena_F.C."
+  ],
+  "notes": "Coppa Federale 1915-16: the FIGC's wartime substitute for the championship, played by northern clubs (Milan, Inter, US Milanese, Modena, Juventus, Casale, Genoa) with many players at the front; Lombardy group then a national phase. Milan won it, ahead of Juventus, Modena and Genoa, beating Genoa 3-1 at the Velodromo Sempione on 30 April 1916 (Morandi, Cevenini pen; De Vecchi for Genoa); Aldo Cevenini scored 10. The FIGC does not count it as an official title. The Modena club page says Modena won it (conflict)."
+ },
+ {
+  "id": "press-1919-20-reorganised-championship",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1919-10-01",
+  "effective": "1919-10-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1919-20-reorganised-championship",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria"
+  ],
+  "notes": "1919-20 Prima Categoria, first after the war: planned split into two national leagues dropped, regional federations in charge, 48 clubs in eight regional groups (top two plus Piedmont's third, Torino), three national semi-final groups of six, a three-club final round (Inter 3 points, Juventus 2, Genoa 1: Juventus 3-2 Genoa, Inter 1-0 Juventus, Inter 1-1 Genoa). Six clubs had collapsed in the war."
+ },
+ {
+  "id": "press-1920-0620-inter-champion-1920",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-06-20",
+  "effective": "1920-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0620-inter-champion-1920",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria",
+   "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+  ],
+  "notes": "Internazionale champions (second title): national final at Bologna, Inter 3-2 Livorno (Agradi 2, Aebi; Magnozzi and a Campelli own goal for Livorno). Livorno had won the Southern group 3-2 v Fortitudo Roma on 13 June 1920 in Bologna."
+ },
+ {
+  "id": "press-1921-0724-pro-vercelli-champion-1921",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-07-24",
+  "effective": "1921-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0724-pro-vercelli-champion-1921",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria"
+  ],
+  "notes": "Pro Vercelli champions (sixth title), national final in Turin 2-1 v Pisa, who had beaten Livorno 1-0 in the Southern final (3 July, Bologna). 64 clubs, regional rounds then four groups of four; Torino and Legnano (level on 8, 1-1 a.e.t. play-off on 26 June at Vercelli) both retired and resigned from the FIGC, sending Bologna through; Alessandria beat Modena 4-0 in a play-off (3 July, Milan), lost 0-4 to Pro Vercelli (10 July, Turin); Bologna lost 1-2 a.e.t. to Pro Vercelli (17 July, Livorno)."
+ },
+ {
+  "id": "press-1921-figc-cci-split",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-07-01",
+  "effective": "1921-07-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-figc-cci-split",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Divisione"
+  ],
+  "notes": "The split: in summer 1921 the biggest clubs asked the FIGC to cut the number of Prima Categoria clubs; Vittorio Pozzo drafted a plan but the smaller clubs, fearing for their survival, voted it down, and the Confederazione Calcistica Italiana (CCI) was founded to run its own Prima Divisione (24 northern clubs in two groups of 12, the richest of 1920-21) while the FIGC kept a Prima Categoria with 48 regional clubs."
+ },
+ {
+  "id": "press-1922-0514-cci-final-pro-vercelli-genoa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-05-14",
+  "effective": "1922-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0514-cci-final-pro-vercelli-genoa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Divisione"
+  ],
+  "notes": "CCI Prima Divisione: Pro Vercelli (Group A, 36 points) beat Genoa (Group B, 37 points) in the northern final, 0-0 on 7 May and 2-1 on 14 May 1922, then won the national final 8-2 on aggregate v Fortitudo Roma, winners of the separate Southern league (3-0 on 11 June, 5-2 on 18 June). Pro Vercelli's seventh title; Vicenza and Venezia relegated after play-offs."
+ },
+ {
+  "id": "press-1922-0528-novese-champion-figc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-05-28",
+  "effective": "1922-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0528-novese-champion-figc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria",
+   "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+  ],
+  "notes": "FIGC Prima Categoria: Novese won its only title, beating Sampierdarenese 2-1 a.e.t. in a replay at Cremona after 0-0 draws on 7 May (Villa Scassi) and 14 May (Piazza d'Armi, Novi). The Novese club page dates the replay 28 May; the English season page says 21 May (conflict, 28 May used). Tuscany was added as sixth region; regional winners went to two semi-final groups (Novese, Sampierdarenese v SPAL play-off 2-1 a.e.t. on 30 April, Milan)."
+ },
+ {
+  "id": "press-1922-06-colombo-compromise",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-06-25",
+  "effective": "1922-06-25",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-06-colombo-compromise",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/Football_in_Italy"
+  ],
+  "notes": "The Colombo Compromise (named after the head of La Gazzetta dello Sport) reunited the game in late June 1922: the FIGC, near bankruptcy and holding the FIFA membership, accepted fewer clubs in the top flight (from 1923 a 24-club First Division and a 48-club Second Division) and recognised the CCI title; the FIGC clubs got a special 36-club 1922-23 championship, with qualifying matches in July (e.g. Pastore Torino 4-0 Viareggio, 2 July; Brescia, Inter, Livorno, Rivarolese, Spezia, Pastore Torino and Derthona qualified). Both Pro Vercelli and Novese are counted as 1922 champions."
+ },
+ {
+  "id": "press-1923-genoa-champion-1923",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-06-24",
+  "effective": "1923-06-24",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-genoa-champion-1923",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1922%E2%80%9323_Prima_Divisione"
+  ],
+  "notes": "Genoa champions (eighth title) under the reunited FIGC: Northern League cut to three groups of 12 by a July qualifying tournament; Genoa won Group B and the four-match final round (7 points; Pro Vercelli 3, Padova 2, Padova having beaten Alessandria 2-1 a.e.t. on 3 June in Milan), then Lazio (Southern league) 6-1 on aggregate (4-1, 2-0)."
+ },
+ {
+  "id": "press-1924-0907-genoa-champion-1924",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-09-07",
+  "effective": "1924-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0907-genoa-champion-1924",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione",
+   "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924"
+  ],
+  "notes": "Genoa champions again (ninth title): Northern League of 24 in two groups of 12 (Genoa 33 points, Bologna 31); Genoa beat Bologna 1-0 (15 June, Genoa, Neri) and was awarded the second leg 2-0 after the 1-1 at Bologna (22 June) was stopped after incidents; the final round was held after a break for the Paris Olympics; national final v Savoia of Torre Annunziata 3-1 (31 August, Genoa) and 1-1 (7 September, Torre Annunziata). Top scorer Heinrich Schönfeld (Torino, 22). The first scudetto was worn the next year."
+ },
+ {
+  "id": "press-1925-0823-bologna-champion-1925",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-08-23",
+  "effective": "1925-08-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0823-bologna-champion-1925",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione"
+  ],
+  "notes": "Bologna's first title: Northern final v Genoa decided after tie-breakers (1-2, 2-1, then annulled or extra-time meetings, Bologna won the decisive match 2-0); national final v Alba Roma (Southern league winners) 4-0 on 16 August and 2-0 on 23 August 1925. Top scorer Mario Magnozzi (Livorno, 19); Della Valle 17 and Schiavio 16 for Bologna. The scudetto patch began to be worn."
+ },
+ {
+  "id": "press-1926-0808-juventus-champion-1926",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-08-22",
+  "effective": "1926-08-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0808-juventus-champion-1926",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+  ],
+  "notes": "Juventus' second title and first with the scudetto: group winners Bologna (Group A, 38 points) and Juventus (Group B, 37) drew 2-2 and 0-0, Juventus won the tie-break 2-1 on 1 August 1926 in Milan, then beat Alba Roma 7-1 (8 August) and 5-0 (22 August). Top scorers Hirzer (Juventus, 35), Schiavio (Bologna, 28), Pastore (Juventus, 26). Goal average replaced tie-breakers; the planned 16-team Serie A was postponed by the fascists in favour of a National Division."
+ },
+ {
+  "id": "press-1926-viareggio-charter",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-07-01",
+  "effective": "1926-07-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-viareggio-charter",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+  ],
+  "notes": "The Viareggio Charter (Carta di Viareggio): after the Federation Board resigned following a referees' strike, a commission named by Lando Ferretti, president of CONI, drafted the charter. It recognised players as 'non-amateurs' entitled to claim refunds for lost earnings, who signed declarations that they were not professionals so the FIGC could still present them as amateurs to FIFA: the beginning of professionalism in Italy. It cut foreign players to one per match (most Hungarians lost their places and went home). Dated 1926 only; the exact day is not on the page. The 1922-26 rules before it (residence and transfer controls) had failed to stop secret payments."
+ },
+ {
+  "id": "press-1926-arpinati-figc-president",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-07-01",
+  "effective": "1926-07-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-arpinati-figc-president",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italian_Football_Federation",
+   "https://en.wikipedia.org/wiki/Leandro_Arpinati"
+  ],
+  "notes": "Leandro Arpinati became president of the FIGC (1926-33), following Luigi Bozino (1924-26). Presidents of the period per the FIGC page: Carlo Montu 1914-15, Francesco Mauro 1915-19, Montu 1919-20, Mauro 1920, Luigi Bozino 1920-21, Giovanni Lombardi 1922-23, Bozino 1923-24, a Directory in 1924, Bozino 1924-26."
+ },
+ {
+  "id": "press-1926-divisione-nazionale",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-10-03",
+  "effective": "1926-10-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-divisione-nazionale",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Divisione_Nazionale",
+   "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+  ],
+  "notes": "Divisione Nazionale 1926-27 (3 October 1926 to 10 July 1927): after the Charter the Northern League was disbanded and replaced by the Higher Divisions Directory; 20 clubs, including three from the South, in two non-geographic groups of 10 (Alessandria won the 20th place in a qualification round), the top three of each in a final round. Torino won but the title was later revoked over a derby fixing allegation (Bologna second)."
+ },
+ {
+  "id": "press-1920-0902-olympic-final-abandoned",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-09-02",
+  "effective": "1920-09-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0902-olympic-final-abandoned",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+  ],
+  "notes": "Antwerp Olympics: the final was abandoned at 2-0 to Belgium (Coppee penalty, Larnoe) in the 39th minute when Czechoslovakia walked off after Karel Steiner was sent off; Czechoslovakia was disqualified and Belgium got the gold. 15 teams entered; Italy lost 1-3 to France in the quarter-final (29 August), beat Norway 2-1 a.e.t. and lost 0-2 to Spain in the silver/bronze rounds. Italy's place: 4th on one page, 5th on the Italy at the Games page. Coach Giuseppe Milano."
+ },
+ {
+  "id": "press-1924-olympic-tournament-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-06-09",
+  "effective": "1924-06-09",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-olympic-tournament-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+  ],
+  "notes": "Paris Olympics: 22 teams in a knockout, Uruguay won gold 3-0 v Switzerland. Italy (coach Vittorio Pozzo, 22 men) beat Spain 1-0 (own goal), Luxembourg 2-0 and lost the quarter-final 1-2 to Switzerland; fifth place on the page. Squad clubs: Torino, Pro Vercelli, Bologna, Alessandria, Genoa, Juventus, Casale, Inter, Padova, Livorno, Vado."
+ },
+ {
+  "id": "press-1914-0405-italy-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-04-05",
+  "effective": "1914-04-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0405-italy-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 1-1 Switzerland, friendly, Stadio Marassi, Genoa (Mattea 26'; Wyss 32')."
+ },
+ {
+  "id": "press-1914-0517-switzerland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-05-17",
+  "effective": "1914-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-0517-switzerland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Switzerland 0-1 Italy, friendly, Stadion Neufeld, Bern (Barbesino 25')."
+ },
+ {
+  "id": "press-1915-0131-italy-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-01-31",
+  "effective": "1915-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-0131-italy-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-1 Switzerland, friendly, Piazza d'Armi, Turin (Aldo Cevenini 2', 54'; Luigi Cevenini 42' pen; Wyss 12'): the last Italy match before the war."
+ },
+ {
+  "id": "press-1920-0118-italy-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-01-18",
+  "effective": "1920-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0118-italy-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 9-4 France, friendly, Velodromo Sempione, Milan (Cevenini 7', 18'; Aebi 18', 62', 70'; Brezzi 32', 52', 84'; Carcano 72'; France: Nicolas, Bard 2, Dubly): first Italy match after the war."
+ },
+ {
+  "id": "press-1920-0328-switzerland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-03-28",
+  "effective": "1920-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0328-switzerland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Switzerland 3-0 Italy, friendly, Stadion Neufeld, Bern (Merkt 11', 70'; Kramer 59')."
+ },
+ {
+  "id": "press-1920-0513-italy-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-05-13",
+  "effective": "1920-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0513-italy-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 1-1 Netherlands, friendly, Stadio Marassi, Genoa (Sardi 83'; Kessler 43')."
+ },
+ {
+  "id": "press-1920-0828-italy-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-08-28",
+  "effective": "1920-08-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0828-italy-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+  ],
+  "notes": "Italy 2-1 Egypt, Olympic first round, Jules Ottenstadion, Ghent, 2,000 (Baloncieri 25', Brezzi 57'; Osman 30')."
+ },
+ {
+  "id": "press-1920-0829-france-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-08-29",
+  "effective": "1920-08-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0829-france-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+  ],
+  "notes": "France 3-1 Italy, Olympic quarter-final, Olympic Stadium, Antwerp, 10,000 (Boyer, Nicolas, Bard; Brezzi 33' pen)."
+ },
+ {
+  "id": "press-1920-0831-italy-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-08-31",
+  "effective": "1920-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0831-italy-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+  ],
+  "notes": "Italy 2-1 Norway a.e.t., Olympic silver/bronze repechage first round, Stadion Broodstraat, Antwerp, 500 (Sardi 46', Badini 96' on the results page, 123' on the Olympics page; Andersen 41')."
+ },
+ {
+  "id": "press-1921-0220-france-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-02-20",
+  "effective": "1921-02-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0220-france-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "France 1-2 Italy, friendly, Stade de l'Huveaune, Marseille (Cevenini 53', Santamaria 63'; Devic 22')."
+ },
+ {
+  "id": "press-1921-0306-italy-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-03-06",
+  "effective": "1921-03-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0306-italy-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 2-1 Switzerland, friendly, Milan (Migliavacca 5', Cevenini 58'; Fontana 53')."
+ },
+ {
+  "id": "press-1921-0505-belgium-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-05-05",
+  "effective": "1921-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0505-belgium-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Belgium 2-3 Italy, friendly, Olympic Stadium, Antwerp (Migliavacca 65', Forlivesi 80', Ferraris 89'; Larnoe 38', Bragard 62')."
+ },
+ {
+  "id": "press-1921-0508-netherlands-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-05-08",
+  "effective": "1921-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0508-netherlands-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Netherlands 2-2 Italy, friendly, Old Stadion, Amsterdam (Forlivesi 2', Cevenini 49'; van Gendt 80', Kessler 84')."
+ },
+ {
+  "id": "press-1921-1106-switzerland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-11-06",
+  "effective": "1921-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-1106-switzerland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Switzerland 1-1 Italy, friendly, Geneva (Moscardini 53'; Pache 56')."
+ },
+ {
+  "id": "press-1922-0115-italy-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-01-15",
+  "effective": "1922-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0115-italy-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-3 Austria, friendly, Velodromo Sempione, Milan (Moscardini 16', 46'; Santamaria 26')."
+ },
+ {
+  "id": "press-1922-0226-italy-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-02-26",
+  "effective": "1922-02-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0226-italy-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 1-1 Czechoslovakia, friendly, Motovelodromo, Turin (Baloncieri 52')."
+ },
+ {
+  "id": "press-1922-0521-italy-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-05-21",
+  "effective": "1922-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0521-italy-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 4-2 Belgium, friendly, Viale Lombardia, Milan (Baloncieri 42', 58'; Moscardini 56'; Burlando 58')."
+ },
+ {
+  "id": "press-1922-1203-italy-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-12-03",
+  "effective": "1922-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-1203-italy-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 2-2 Switzerland, friendly, Motovelodromo, Bologna (Luigi Cevenini 10', 30')."
+ },
+ {
+  "id": "press-1923-0101-italy-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-01-01",
+  "effective": "1923-01-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0101-italy-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-1 Germany, friendly, Viale Lombardia, Milan (Luigi Cevenini 79', Santamaria 85', Migliavacca 88'): Italy's first match v Germany."
+ },
+ {
+  "id": "press-1923-0304-italy-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-03-04",
+  "effective": "1923-03-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0304-italy-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 0-0 Hungary, friendly, Stadio Marassi, Genoa."
+ },
+ {
+  "id": "press-1923-0415-austria-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-04-15",
+  "effective": "1923-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0415-austria-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Austria 0-0 Italy, friendly, Hohe Warte, Vienna."
+ },
+ {
+  "id": "press-1923-0527-czechoslovakia-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-05-27",
+  "effective": "1923-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0527-czechoslovakia-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Czechoslovakia 5-1 Italy, friendly, Stadion Letna, Prague (Moscardini 52')."
+ },
+ {
+  "id": "press-1924-0120-italy-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-01-20",
+  "effective": "1924-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0120-italy-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 0-4 Austria, friendly, Stadio Marassi, Genoa (the results page labels it 'away' but gives Genoa as the venue)."
+ },
+ {
+  "id": "press-1924-0309-italy-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-03-09",
+  "effective": "1924-03-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0309-italy-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 0-0 Spain, friendly, Viale Lombardia, Milan."
+ },
+ {
+  "id": "press-1924-0406-hungary-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-06",
+  "effective": "1924-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0406-hungary-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Hungary 7-1 Italy, friendly, Budapest (Luigi Cevenini 76' pen)."
+ },
+ {
+  "id": "press-1924-0525-italy-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-25",
+  "effective": "1924-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0525-italy-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics"
+  ],
+  "notes": "Italy 1-0 Spain, Olympic first round, Stade Olympique, Colombes (Vallana own goal 84')."
+ },
+ {
+  "id": "press-1924-0529-italy-luxembourg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-29",
+  "effective": "1924-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0529-italy-luxembourg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics"
+  ],
+  "notes": "Italy 2-0 Luxembourg, Olympic second round, Stade Pershing (Baloncieri 20', Della Valle 38')."
+ },
+ {
+  "id": "press-1924-0602-switzerland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-06-02",
+  "effective": "1924-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0602-switzerland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics"
+  ],
+  "notes": "Switzerland 2-1 Italy, Olympic quarter-final, Stade Bergeyre, Paris (Della Valle 52'; Sturzenegger 47', Abegglen 60')."
+ },
+ {
+  "id": "press-1924-1116-italy-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-11-16",
+  "effective": "1924-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-1116-italy-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 2-2 Sweden, friendly, Viale Lombardia, Milan (Magnozzi 12', 54')."
+ },
+ {
+  "id": "press-1924-1123-germany-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-11-23",
+  "effective": "1924-11-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-1123-germany-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Germany 0-1 Italy, friendly, Wedaustadion, Duisburg (Janni 56')."
+ },
+ {
+  "id": "press-1925-0118-italy-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-01-18",
+  "effective": "1925-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0118-italy-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 1-2 Hungary, friendly, Viale Lombardia, Milan (Conti 17')."
+ },
+ {
+  "id": "press-1925-0322-italy-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-03-22",
+  "effective": "1925-03-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0322-italy-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 7-0 France, friendly, Corso Marsiglia, Turin (Conti 4'; Baloncieri 47', 59'; Levratto 52', 88'; Moscardini 65', 78')."
+ },
+ {
+  "id": "press-1925-0614-spain-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-06-14",
+  "effective": "1925-06-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0614-spain-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Spain 1-0 Italy, friendly, Mestalla, Valencia."
+ },
+ {
+  "id": "press-1925-0618-portugal-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-06-18",
+  "effective": "1925-06-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0618-portugal-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Portugal 1-0 Italy, friendly, Lumiar, Lisbon."
+ },
+ {
+  "id": "press-1925-1104-italy-yugoslavia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-11-04",
+  "effective": "1925-11-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-1104-italy-yugoslavia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 2-1 Yugoslavia, friendly, Stadio Appiani, Padua (Schiavio 33', 44')."
+ },
+ {
+  "id": "press-1925-1108-hungary-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-11-08",
+  "effective": "1925-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-1108-hungary-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Hungary 1-1 Italy, friendly, Ulloi ut, Budapest (Della Valle 21')."
+ },
+ {
+  "id": "press-1926-0117-italy-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-01-17",
+  "effective": "1926-01-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0117-italy-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-1 Czechoslovakia, friendly, Motovelodromo, Turin (Della Valle 16', Conti 77', Magnozzi 89')."
+ },
+ {
+  "id": "press-1926-0321-italy-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-03-21",
+  "effective": "1926-03-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0321-italy-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-0 Republic of Ireland, friendly, Corso Marsiglia, Turin (Baloncieri 13', Magnozzi 36', Bernardini 44')."
+ },
+ {
+  "id": "press-1926-0418-switzerland-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-04-18",
+  "effective": "1926-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0418-switzerland-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Switzerland 1-1 Italy, friendly, Letzigrund, Zurich (Magnozzi 8')."
+ },
+ {
+  "id": "press-1926-0509-italy-switzerland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-05-09",
+  "effective": "1926-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0509-italy-switzerland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Italy 3-2 Switzerland, friendly, Arena Civica, Milan (Della Valle 11', 38'; Schiavio 17')."
+ },
+ {
+  "id": "press-1926-0718-sweden-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-07-18",
+  "effective": "1926-07-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0718-sweden-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Sweden 5-3 Italy, friendly, Tranebergs, Stockholm (Levratto 32', 85'; Luigi Cevenini 57')."
+ },
+ {
+  "id": "press-1926-1028-czechoslovakia-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-10-28",
+  "effective": "1926-10-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-1028-czechoslovakia-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+  ],
+  "notes": "Czechoslovakia 3-1 Italy, friendly, Stadion Slavia, Prague (Levratto 18')."
+ }
+]
