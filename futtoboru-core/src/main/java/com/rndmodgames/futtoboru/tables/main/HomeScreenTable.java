@@ -161,7 +161,8 @@ public class HomeScreenTable extends VisTable {
         case SHEET_EMPTY:
             return format("desk_sheet_empty", item.subject());
         case RETAINED_LIST:
-            return text("desk_retained_list");
+            return "0".equals(item.subject()) ? text("desk_retained_list_done")
+                    : format("desk_retained_list_count", item.subject());
         default:
             return item.subject() != null ? format("desk_offer", item.subject()) : text("desk_offer_unknown");
         }

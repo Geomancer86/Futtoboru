@@ -146,6 +146,8 @@ public class PlayerContract implements Serializable {
     private Integer offers = 0;
     /** RET-01: why he declined the terms ({@code ContractTerms.REFUSED_*}; null otherwise; optional in saves) */
     private String refusalReason;
+    /** RET-02e: the shillings a week more he said he wants when he declined for money (null otherwise; optional) */
+    private Integer refusalShillings;
 
     // ========================================
     // CONSTRUCTORS
@@ -722,6 +724,15 @@ public class PlayerContract implements Serializable {
         this.refusalReason = refusalReason;
     }
 
+    /** @return RET-02e: the shillings a week more he wants (a money refusal), or null */
+    public Integer getRefusalShillings() {
+        return refusalShillings;
+    }
+
+    public void setRefusalShillings(Integer refusalShillings) {
+        this.refusalShillings = refusalShillings;
+    }
+
     public int getOffers() {
         return offers != null ? offers : 0;
     }
@@ -739,6 +750,7 @@ public class PlayerContract implements Serializable {
         answer = null;
         offers = 0;
         refusalReason = null;
+        refusalShillings = null;
     }
 
     public boolean isOpenToOffers() {
