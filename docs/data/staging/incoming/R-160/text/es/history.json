@@ -1,0 +1,56 @@
+{
+  "club": {
+    "ogc-nice": {
+      "hook": "El club de la Riviera que ganó la liga en 1951 y 1952 y la copa en 1952 y 1954.",
+      "history": [
+        "El Niza se fundó el 9 de julio de 1904 en el barrio de Les Baumettes como Gymnaste Club y pasó a llamarse Olympique Gymnaste Club de Nice el 22 de diciembre de 1924. Viste el rojo y negro adoptado tras la fusión de 1919 con el Gallia Football Athlétic Club y juega en el Stade du Ray desde 1927.",
+        "Con Numa Andoire ganó la Division 1 en 1950-51 y de nuevo en 1951-52, cuando añadió la Copa de Francia con un 5-3 al Burdeos, y volvió a ganar la copa en 1954 (2-1 al Marsella). Luis Carniglia y Victor Nurenberg marcaron en las dos finales."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/OGC_Nice",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952"
+      ]
+    },
+    "fc-nancy": {
+      "hook": "El club de Lorena que perdió la final de la Copa de Francia de 1953 ante el Lille.",
+      "history": [
+        "La página remonta el club a 1910 como Union sportive Frontière; en 1928 pasó a ser Association Sportive Lorraine y en 1967 AS Nancy Lorraine, y en los años cincuenta era el FC Nancy. Juega en el Stade Marcel Picot, inaugurado el 8 de agosto de 1926.",
+        "Ganó la segunda división en 1946 y llegó a la final de la Copa de Francia el 31 de mayo de 1953, que perdió 2-1 ante el Lille con un gol de Bachir Belaid; en el equipo jugaba Roger Piantoni, máximo goleador de la Division 1 en 1951 con 28 goles."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Nancy",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953"
+      ]
+    },
+    "us-valenciennes-anzin": {
+      "hook": "El club de segunda del norte que llegó a la final de la Copa de Francia de 1951.",
+      "history": [
+        "El club se fundó en 1913, tomó el nombre de Union Sportive de Valenciennes Anzin tras una fusión completada en 1916 y se hizo profesional en 1933. Jugó dos temporadas en la Division 1 en los años treinta y pasó una década en la Division 2 después de la guerra.",
+        "Con Charles Demeillez llegó a la final de la Copa de Francia el 6 de mayo de 1951, siendo de segunda, y perdió 3-0 ante el Estrasburgo en Colombes. Ascendió a la máxima categoría para 1956-57."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valenciennes_FC",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951"
+      ]
+    },
+    "evv-eindhoven": {
+      "hook": "El club de Eindhoven que ganó el último campeonato neerlandés amateur en 1954.",
+      "history": [
+        "El EVV se fundó el 16 de noviembre de 1909 de la fusión del Sparta y el Eindhovia y adoptó el nombre EVV Eindhoven al fusionarse con el Gestel en 1921. Ganó la Copa KNVB en 1937 y dio a los Países Bajos su primer internacional, Noud van Melis, en 1950.",
+        "En 1953-54, la última temporada amateur, ganó su división y la ronda por el título, tras vencer al DOS, al PSV y al DWS, para lograr su primer campeonato. Se hizo profesional en 1954 y jugó en la Eredivisie desde 1956-57 hasta su descenso en 1957."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Eindhoven",
+        "https://en.wikipedia.org/wiki/1953%E2%80%9354_Netherlands_Football_League_Championship"
+      ]
+    }
+  },
+  "person": {
+    "raymond-kopa-1931": {
+      "bio": "Nacido Raymond Kopaszewski en Nœux-les-Mines el 13 de octubre de 1931 en una familia de origen polaco, Kopa jugó en el Angers (1949-51) y el Stade de Reims (1951-56) antes de fichar por el Real Madrid. Fue 45 veces internacional con Francia entre 1952 y 1962, marcó dos goles en el 6-1 a Gales en 1953 y ganó el Balón de Oro en 1958. Murió en Angers el 3 de marzo de 2017.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raymond_Kopa"
+      ]
+    }
+  }
+}

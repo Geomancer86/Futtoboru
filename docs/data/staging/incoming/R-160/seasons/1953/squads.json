@@ -1,0 +1,36 @@
+[
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "jose-de-bastos-1929",
+      "angelo-martins-1930",
+      "joaquim-fernandes-1926",
+      "artur-santos-1865",
+      "felix-antunes-1865",
+      "rogerio-pipi-1922",
+      "francisco-moreira-1915",
+      "rosario-1865",
+      "vieirinha-1865",
+      "arsenio-duarte-1865",
+      "jose-aguas-1930"
+    ],
+    "notes": "R-160: the XI of the Taça de Portugal final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1953_Ta%C3%A7a_de_Portugal_final ; see the final event for scorers, referee and coaches. The en page prints the club headings mismatched to the lineups; assigned by the scorers."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "frederico-barrigana-1922",
+      "carlos-vieira-1865",
+      "virgilio-1926",
+      "angelo-carvalho-1925",
+      "joao-correia-1911",
+      "antonio-eleuterio-1865",
+      "pinto-vieira-1865",
+      "monteiro-da-costa-1928",
+      "antonio-teixeira-1865",
+      "carlos-duarte-1865",
+      "jose-maria-porto-1865"
+    ],
+    "notes": "R-160: the XI of the Taça de Portugal final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1953_Ta%C3%A7a_de_Portugal_final ; see the final event for scorers, referee and coaches. The en page prints the club headings mismatched to the lineups; assigned by the scorers."
+  }
+]
