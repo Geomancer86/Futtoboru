@@ -170,5 +170,95 @@
       "carlo-sartori-1948"
     ],
     "notes": "R-184: men printed in the XI of Intercontinental Cup 1968, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1968, second leg (not a full club squad)."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "gert-bals-1936",
+      "wim-suurbier-1945",
+      "barry-hulshoff-1946",
+      "velibor-vasovic-1939",
+      "theo-van-duivenbode-1943",
+      "henk-groot-1938",
+      "ton-pronk-ajax-1865",
+      "sjaak-swart-1938",
+      "inge-danielsson-1941",
+      "johan-cruyff-1947",
+      "piet-keizer-1943",
+      "klaas-nuninga-1940",
+      "bennie-muller-1938"
+    ],
+    "notes": "R-185: 1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46′); the page does not say which of Suurbier and Groot they replaced. Event press-1969-0528-european-cup-final-milan-ajax. Unused: Stuy, Muhren, Suurendonk (not staged)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "fabio-cudicini-1935",
+      "angelo-anquilletti-1943",
+      "karl-heinz-schnellinger-1939",
+      "roberto-rosato-1943",
+      "saul-malatrasi-1938",
+      "giovanni-trapattoni-1939",
+      "kurt-hamrin-1934",
+      "giovanni-lodetti-1942",
+      "angelo-sormani-1939",
+      "gianni-rivera-1943",
+      "pierino-prati-1946"
+    ],
+    "notes": "R-185: XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco); event press-1969-0528-european-cup-final-milan-ajax."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "salvador-sadurni-1941",
+      "josep-franch-barcelona-1865",
+      "eladio-silvestre-1940",
+      "joaquim-rife-1942",
+      "ferran-olivella-1936",
+      "pedro-zabalza-barcelona-1865",
+      "carlos-pellicer-barcelona-1865",
+      "santiago-castro-1947",
+      "jose-antonio-zaldua-1941",
+      "josep-maria-fuste-1941",
+      "carles-rexach-1947",
+      "chus-pereda-real-madrid-1865",
+      "jorge-alberto-mendonca-1938"
+    ],
+    "notes": "R-185: XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, Basel; manager Salvador Artigas); event press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona."
+  },
+  {
+    "club": "slovan-bratislava",
+    "players": [
+      "alexander-vencel-1944",
+      "jozef-fillo-1945",
+      "vladimir-hrivnak-1945",
+      "jan-zlocha-1942",
+      "alexander-horvath-1938",
+      "ivan-hrdlicka-1943",
+      "ludovit-cvetler-1938",
+      "ladislav-moder-1945",
+      "jozef-capkovic-1948",
+      "karol-jokl-1945",
+      "jan-capkovic-1948",
+      "bohumil-bizon-1949"
+    ],
+    "notes": "R-185: XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona; manager Michal Vican, captain Alexander Horvath); event press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-angel-iribar-1943",
+      "inaki-saez-1943",
+      "luis-maria-echeberria-1940",
+      "jesus-aranguren-1944",
+      "jose-maria-igartua-1950",
+      "jose-larrauri-athletic-club-1865",
+      "jose-argoitia-1940",
+      "fidel-uriarte-athletic-club-1865",
+      "anton-arieta-athletic-club-1865",
+      "javier-clemente-1950",
+      "txetxu-rojo-athletic-club-1865"
+    ],
+    "notes": "R-185: XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche; manager Rafael Iriondo); event press-1969-0615-copa-del-generalisimo-final-athletic-bilbao-elche. Headings swapped on the page; assigned by the scorer Arieta."
   }
 ]

@@ -37,3 +37,17 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Celtic 1967/
 1. Austria, Switzerland, Hungary, Romania, Bulgaria, East Germany, Greece, Turkey and Nordic league tables 1966-70; KNVB Cup and Belgian Cup finals.
 2. Cup Winners' Cup and Fairs Cup 1966-70 ties (non-British) round by round.
 3. Club-season squads from the season pages of Bayern 1968-69, Gladbach 1969-70, Cagliari 1969-70, Feyenoord 1969-70 (squad tables place men at a club, so Wikidata births apply).
+
+## Fold (R-185, 2026-12-02)
+- `incoming/R-185/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 153 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 86 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1966-67/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1967-68/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968-69/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969-70/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `theo-van-duivenbode-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fabio-cudicini-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `angelo-anquilletti-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pierino-prati-1946` differs from the top-level record (top-level kept, sources/notes merged)

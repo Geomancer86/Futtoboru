@@ -128,5 +128,73 @@
       "willie-oneill-1940"
     ],
     "notes": "R-184: men printed in the XI of Intercontinental Cup 1967, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1967, play-off (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1967, second leg (not a full club squad)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "fabio-cudicini-1935",
+      "angelo-anquilletti-1943",
+      "karl-heinz-schnellinger-1939",
+      "roberto-rosato-1943",
+      "nevio-scala-1947",
+      "giovanni-trapattoni-1939",
+      "giovanni-lodetti-1942",
+      "kurt-hamrin-1934",
+      "angelo-sormani-1939",
+      "gianni-rivera-1943",
+      "pierino-prati-1946"
+    ],
+    "notes": "R-185: XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam); event press-1968-0523-cup-winners-cup-final-milan-hamburg."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "ozcan-arkoc-1939",
+      "helmut-sandmann-1944",
+      "willi-schulz-1938",
+      "egon-horst-1938",
+      "jurgen-kurbjuhn-1940",
+      "holger-dieckmann-1943",
+      "werner-kramer-1940",
+      "bernd-dorfel-1944",
+      "uwe-seeler-1936",
+      "franz-josef-honig-1942",
+      "charly-dorfel-hamburg-1865"
+    ],
+    "notes": "R-185: XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan; manager Kurt Koch, captain Uwe Seeler); event press-1968-0523-cup-winners-cup-final-milan-hamburg."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "salvador-sadurni-1941",
+      "antonio-torres-barcelona-1865",
+      "gallego-1944",
+      "eladio-silvestre-1940",
+      "pedro-zabalza-barcelona-1865",
+      "josep-maria-fuste-1941",
+      "joaquim-rife-1942",
+      "jose-antonio-zaldua-1941",
+      "jorge-alberto-mendonca-1938",
+      "chus-pereda-real-madrid-1865",
+      "carles-rexach-1947"
+    ],
+    "notes": "R-185: XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final; manager Salvador Artigas); event press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid. Headings swapped on the page; assigned by the own goal."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "antonio-betancort-1938",
+      "vicente-miera-1940",
+      "fernando-zunzunegui-1943",
+      "manuel-sanchis-1938",
+      "pirri-madrid-fc-1865",
+      "ignacio-zoco-1939",
+      "fernando-serena-1941",
+      "jose-luis-real-madrid-1865",
+      "amancio-amaro-1939",
+      "ramon-grosso-1943",
+      "miguel-perez-real-madrid-1865"
+    ],
+    "notes": "R-185: XI of the 1968 Copa del Generalisimo final (lost 0-1 to Barcelona; manager Miguel Munoz); event press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid. Headings swapped on the page."
   }
 ]

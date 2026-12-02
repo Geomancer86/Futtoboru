@@ -186867,5 +186867,3632 @@
       "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
     ],
     "notes": "R-184: Bolivian Primera Division 1970: Chaco Petrolero won the 1970 Bolivian championship; runner-up The Strongest (champion list only). "
+  },
+  {
+    "id": "press-1966-0914-european-cup-prelim-cska-sofia-sliema-wanderers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-09-14",
+    "effective": "1966-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0914-european-cup-prelim-cska-sofia-sliema-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, preliminary round: CSKA Red Flag beat Sliema Wanderers 6-1 on aggregate. First leg: Sliema Wanderers 1-2 CSKA, 7 September 1966, Empire Stadium, Gzira, attendance 8,202 (Cini 58'; Yakimov 20' pen., 54'). Second leg: CSKA 4-0 Sliema Wanderers, 14 September, Narodna Armia, Sofia, attendance 14,513 (Zafirov 37', Yakimov 41' pen., Nikodimov 54', Tsanev 78')."
+  },
+  {
+    "id": "press-1966-1012-european-cup-r1-atletico-madrid-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-12",
+    "effective": "1966-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1012-european-cup-r1-atletico-madrid-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Atletico Madrid beat Malmo FF 5-1 on aggregate. First leg: Malmo 0-2 Atletico, 28 September 1966, Malmo Stadion, attendance 3,776 (Cardona 41', Aragones 44'). Second leg: Atletico 3-1 Malmo, 12 October, Estadio Manzanares, attendance 23,869 (Aragones 18', Mendonca 57', Urtiaga 66'; Svahn 23')."
+  },
+  {
+    "id": "press-1966-0920-european-cup-r1-vojvodina-admira-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-09-20",
+    "effective": "1966-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0920-european-cup-r1-vojvodina-admira-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Vojvodina beat Admira Wien 1-0 on aggregate. First leg: Admira 0-1 Vojvodina, 7 September 1966, Praterstadion, attendance 8,639 (Takac 79'). Second leg: Vojvodina 0-0 Admira, 20 September, Novi Sad, attendance 11,822."
+  },
+  {
+    "id": "press-1966-1005-european-cup-r1-nantes-kr-reykjavik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-05",
+    "effective": "1966-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1005-european-cup-r1-nantes-kr-reykjavik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Nantes beat KR Reykjavik 8-4 on aggregate. First leg: KR 2-3 Nantes, 7 September 1966, Laugardalsvollur, attendance 2,332 (Schram 43' pen., 82'; Gondet 6', 62', Simon 10'). Second leg: Nantes 5-2 KR, 5 October, Stade Marcel Saupin, attendance 8,087 (Suaudeau 8', Simon 9', Magny 42', 65', Michel 63'; Baldvinsson 58', Markan 77')."
+  },
+  {
+    "id": "press-1966-0928-european-cup-r1-anderlecht-haka",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-09-28",
+    "effective": "1966-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0928-european-cup-r1-anderlecht-haka",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Anderlecht beat Haka 12-1 on aggregate. First leg: Haka 1-10 Anderlecht, 14 September 1966, Valkeakoski, attendance 2,742 (Makila 5'; Van Himst 6', 12', 26', 52', 58', Devrindt 16', 42', 75', Puis 31', Cayuela 40'). Second leg: Anderlecht 2-0 Haka, 28 September, Emile Verse stadium, attendance 15,933 (Van Himst 25', Devrindt 61')."
+  },
+  {
+    "id": "press-1966-1005-european-cup-r1-ajax-besiktas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-05",
+    "effective": "1966-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1005-european-cup-r1-ajax-besiktas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Ajax beat Besiktas 4-1 on aggregate. First leg: Ajax 2-0 Besiktas, 28 September 1966, Olympisch Stadion, attendance 50,651 (Keizer 16', Muller 85'). Second leg: Besiktas 1-2 Ajax, 5 October, Mithat Pasa Stadyumu, attendance 34,119 (Karadogan 53'; Swart 61', Keizer 89')."
+  },
+  {
+    "id": "press-1966-1012-european-cup-r1-inter-torpedo-moscow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-12",
+    "effective": "1966-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1012-european-cup-r1-inter-torpedo-moscow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Internazionale beat Torpedo Moscow 1-0 on aggregate. First leg: Inter 1-0 Torpedo, 28 September 1966, San Siro, attendance 55,055 (Mazzola 63'). Second leg: Torpedo 0-0 Inter, 12 October, Central Lenin Stadium, attendance 75,618."
+  },
+  {
+    "id": "press-1966-1012-european-cup-r1-vasas-sporting",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-12",
+    "effective": "1966-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1012-european-cup-r1-vasas-sporting",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Vasas beat Sporting CP 7-0 on aggregate. First leg: Vasas 5-0 Sporting, 5 October 1966, Nepstadion, attendance 65,218 (Bakos 29', Puskas 37', 89', Farkas 52', 64'). Second leg: Sporting 0-2 Vasas, 12 October, Estadio Jose Alvalade, attendance 11,852 (Pal 80', Puskas 88')."
+  },
+  {
+    "id": "press-1966-1004-european-cup-r1-dukla-prague-esbjerg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-04",
+    "effective": "1966-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1004-european-cup-r1-dukla-prague-esbjerg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Dukla Prague beat Esbjerg 6-0 on aggregate. First leg: Esbjerg 0-2 Dukla, 28 September 1966, attendance 6,363 (Enemark o.g. 63', Dvorak 67'). Second leg: Dukla 4-0 Esbjerg, 4 October, Juliska, attendance 1,827 (Strunc 17', Vacenovsky 44', 57', Mraz 47')."
+  },
+  {
+    "id": "press-1966-1005-european-cup-r1-cska-sofia-olympiacos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-05",
+    "effective": "1966-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1005-european-cup-r1-cska-sofia-olympiacos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: CSKA Red Flag beat Olympiacos 3-2 on aggregate. First leg: CSKA 3-1 Olympiacos, 28 September 1966, Sofia, attendance 15,736 (Penev 64', Vasilev 71', Tsanev 90'; Papazoglou 31'). Second leg: Olympiacos 1-0 CSKA, 5 October, Karaiskakis, attendance 40,000 (Sideris 15' pen.)."
+  },
+  {
+    "id": "press-1966-1026-european-cup-r1-gornik-zabrze-vorwarts-berlin",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-26",
+    "effective": "1966-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1026-european-cup-r1-gornik-zabrze-vorwarts-berlin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, first round: Gornik Zabrze and Vorwarts Berlin finished 3-3 on aggregate; Gornik won the play-off 3-1. First leg: Gornik 2-1 Vorwarts, 28 September 1966, Zabrze, attendance 18,023 (Pohl 38', 71'; Frassdorf 57'). Second leg: Vorwarts 2-1 Gornik, 12 October, Friedrich-Ludwig-Jahn-Sportpark, attendance 17,879 (Piepenburg 24', Noldner 31'; Lubanski 38'). Play-off: Gornik 3-1 Vorwarts, 26 October, Budapest, attendance 6,215 (Lubanski 7', 54', Pohl 22'; Kalinke 74')."
+  },
+  {
+    "id": "press-1966-1221-european-cup-r2-vojvodina-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-21",
+    "effective": "1966-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1221-european-cup-r2-vojvodina-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, second round: Vojvodina beat Atletico Madrid in a play-off after 3-3 on aggregate. First leg: Vojvodina 3-1 Atletico, 16 November 1966, Novi Sad, attendance 9,488 (Takac 13', Pantelic 73' pen., Brzic 80'; Aragones 55' pen.). Second leg: Atletico 2-0 Vojvodina, 14 December, Manzanares, attendance 34,172 (Aragones 33' pen., Adelardo 43'). Play-off: Atletico 2-3 Vojvodina after extra time, 21 December, Manzanares, attendance 38,172 (Adelardo 3', Collar 6'; Takac 28', 102', Radovic 65')."
+  },
+  {
+    "id": "press-1966-1208-european-cup-r2-inter-vasas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-08",
+    "effective": "1966-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1208-european-cup-r2-inter-vasas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, second round: Internazionale beat Vasas 4-1 on aggregate. First leg: Inter 2-1 Vasas, 16 November 1966, San Siro, attendance 29,207 (Soldo 59', Corso 85'; Puskas 82'). Second leg: Vasas 0-2 Inter, 8 December, Nepstadion, attendance 67,013 (Mazzola 40', 67')."
+  },
+  {
+    "id": "press-1966-1207-european-cup-r2-cska-sofia-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-07",
+    "effective": "1966-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1207-european-cup-r2-cska-sofia-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, second round: CSKA Red Flag beat Gornik Zabrze 4-3 on aggregate. First leg: CSKA 4-0 Gornik, 16 November 1966, Sofia, attendance 27,829 (Marashliev 31', 44', Tsanev 71' pen., Vasilev 89'). Second leg: Gornik 3-0 CSKA, 7 December, Zabrze, attendance 15,613 (Szoltysik 1', Pohl 26', 44')."
+  },
+  {
+    "id": "press-1966-1207-european-cup-r2-dukla-prague-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-07",
+    "effective": "1966-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1207-european-cup-r2-dukla-prague-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, second round: Dukla Prague beat Anderlecht 6-2 on aggregate. First leg: Dukla 4-1 Anderlecht, 16 November 1966, Juliska, attendance 7,917 (Masopust 27', Nedorost 44', 56', Mraz 49'; Mulder 16'). Second leg: Anderlecht 1-2 Dukla, 7 December, Emile Verse stadium, attendance 31,418 (Mulder 59'; Nedorost 42', Mraz 69')."
+  },
+  {
+    "id": "press-1966-1130-european-cup-r2-real-madrid-1860-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-11-30",
+    "effective": "1966-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1130-european-cup-r2-real-madrid-1860-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, second round: Real Madrid beat 1860 Munich 3-2 on aggregate. First leg: 1860 Munich 1-0 Real Madrid, 16 November 1966, Grunwalder Stadion, attendance 30,901 (Kuppers 39'). Second leg: Real Madrid 3-1 1860, 30 November, Santiago Bernabeu, attendance 26,151 (Grosso 21', Veloso 34', Pirri 52'; Brunnenmeier 13')."
+  },
+  {
+    "id": "press-1967-0308-european-cup-qf-dukla-prague-ajax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-08",
+    "effective": "1967-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0308-european-cup-qf-dukla-prague-ajax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, quarter-final: Dukla Prague beat Ajax 3-2 on aggregate. First leg: Ajax 1-1 Dukla, 1 March 1967, Olympisch Stadion, attendance 55,765, referee Tofik Bakhramov (Swart 50'; Mraz 61'). Second leg: Dukla 2-1 Ajax, 8 March, Juliska, attendance 18,419, referee Kurt Tschenscher (Strunc 72' pen., Soetekouw o.g. 87'; Swart 65')."
+  },
+  {
+    "id": "press-1967-0301-european-cup-qf-inter-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-01",
+    "effective": "1967-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0301-european-cup-qf-inter-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, quarter-final: Internazionale beat Real Madrid 3-0 on aggregate. First leg: Inter 1-0 Real Madrid, 15 February 1967, San Siro, attendance 52,726, referee Istvan Zsolt (Cappellini 54'). Second leg: Real Madrid 0-2 Inter, 1 March, Santiago Bernabeu, attendance 88,934, referee Gottfried Dienst (Cappellini 24', Zoco o.g. 57')."
+  },
+  {
+    "id": "press-1967-0503-european-cup-sf-inter-cska-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-03",
+    "effective": "1967-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0503-european-cup-sf-inter-cska-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup"
+    ],
+    "notes": "R-185: 1966-67 European Cup, semi-final: Internazionale beat CSKA Red Flag in a play-off after 2-2 on aggregate. First leg: Inter 1-1 CSKA, 19 April 1967, San Siro, attendance 67,103 (Facchetti 44'; Tsanev 65'). Second leg: CSKA 1-1 Inter, 26 April, Vasil Levski National Stadium, attendance 51,557 (Radlev 77'; Facchetti 62'). Play-off: Inter 1-0 CSKA, 3 May, Stadio Comunale, Bologna, attendance 29,251, referee Gottfried Dienst (Cappellini 12'). Inter then met Celtic in the final (staged elsewhere)."
+  },
+  {
+    "id": "press-1967-1004-european-cup-r1-gornik-zabrze-djurgarden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-04",
+    "effective": "1967-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1004-european-cup-r1-gornik-zabrze-djurgarden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Gornik Zabrze beat Djurgarden 4-0 on aggregate. First leg: Gornik 3-0 Djurgarden, 20 September 1967, Chorzow, attendance 35,665 (Lubanski 41', 86', Lentner 88'). Second leg: Djurgarden 0-1 Gornik, 4 October, Stockholm Olympic Stadium, attendance 1,364 (Musialek 35')."
+  },
+  {
+    "id": "press-1967-1018-european-cup-r1-hvidovre-basel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-18",
+    "effective": "1967-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1018-european-cup-r1-hvidovre-basel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Hvidovre beat Basel 5-4 on aggregate. First leg: Basel 1-2 Hvidovre, 20 September 1967, St. Jakob, attendance 13,344 (Hauser 17'; Larsen 58', Sorensen 80'). Second leg: Hvidovre 3-3 Basel, 18 October, Idraetsparken, Copenhagen, attendance 9,363 (scorers printed Hauser 2', Benthaus 78', Wenger 85' for Basel and Hansen 18', Sorensen 39', Olsen for Hvidovre; the page does not say which side each of the first three played for)."
+  },
+  {
+    "id": "press-1967-1011-european-cup-r1-real-madrid-ajax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-11",
+    "effective": "1967-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1011-european-cup-r1-real-madrid-ajax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Real Madrid beat Ajax 3-2 on aggregate. First leg: Ajax 1-1 Real Madrid, 20 September 1967, Olympisch Stadion, attendance 55,940 (Cruyff 17'; Pirri 35'). Second leg: Real Madrid 2-1 Ajax after extra time, 11 October, Santiago Bernabeu, attendance 39,244 (Gento 58', Veloso 99'; Groot 69')."
+  },
+  {
+    "id": "press-1967-1004-european-cup-r1-sparta-prague-skeid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-04",
+    "effective": "1967-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1004-european-cup-r1-sparta-prague-skeid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Sparta Prague beat Skeid 2-1 on aggregate. First leg: Skeid 0-1 Sparta, 20 September 1967, Bislett, attendance 16,123 (Mraz 7'). Second leg: Sparta 1-1 Skeid, 4 October, Letna, attendance 4,000 (Mraz 58'; Sjoberg 38')."
+  },
+  {
+    "id": "press-1967-1018-european-cup-r1-anderlecht-karl-marx-stadt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-18",
+    "effective": "1967-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1018-european-cup-r1-anderlecht-karl-marx-stadt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Anderlecht beat Karl-Marx-Stadt 5-2 on aggregate. First leg: Karl-Marx-Stadt 1-3 Anderlecht, 20 September 1967, attendance 29,260 (Steinmann 41'; Mulder 3', 35', Van Himst 38'). Second leg: Anderlecht 2-1 Karl-Marx-Stadt, 18 October, Emile Verse stadium, attendance 28,831 (Bergholtz 33', Van Himst 38'; Schuster 11')."
+  },
+  {
+    "id": "press-1967-1001-european-cup-r1-jeunesse-esch-valur",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-01",
+    "effective": "1967-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1001-european-cup-r1-jeunesse-esch-valur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Valur beat Jeunesse Esch on away goals after 4-4 on aggregate. First leg: Valur 1-1 Jeunesse, 17 September 1967, Laugardalsvollur, attendance 3,125 (Gunnarsson 38'; Di Genova 25'). Second leg: Jeunesse 3-3 Valur, 1 October, Esch-sur-Alzette, attendance 4,552 (Hnatow 56', Di Genova 86', Langer 89'; Jonsson 10', Gunnarsson 36', 60')."
+  },
+  {
+    "id": "press-1967-1004-european-cup-r1-saint-etienne-kups",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-04",
+    "effective": "1967-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1004-european-cup-r1-saint-etienne-kups",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Saint-Etienne beat KuPS 5-0 on aggregate. First leg: Saint-Etienne 2-0 KuPS, 20 September 1967, Geoffroy-Guichard, attendance 18,948 (Herbin 43', Jacquet 47'). Second leg: KuPS 0-3 Saint-Etienne, 4 October, Kuopio, attendance 5,279 (Herbin 5', Bosquier 25', Revelli 84' pen.)."
+  },
+  {
+    "id": "press-1967-0919-european-cup-r1-rapid-wien-besiktas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-09-19",
+    "effective": "1967-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0919-european-cup-r1-rapid-wien-besiktas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Rapid Wien beat Besiktas 4-0 on aggregate. First leg: Besiktas 0-1 Rapid, 13 September 1967, Istanbul, attendance 31,208 (Floegel 22'). Second leg: Rapid 3-0 Besiktas, 19 September, Praterstadion, attendance 27,783 (Seitl 9', Grausam 43', Floegel 75')."
+  },
+  {
+    "id": "press-1967-1011-european-cup-r1-juventus-olympiacos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-11",
+    "effective": "1967-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1011-european-cup-r1-juventus-olympiacos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Juventus beat Olympiacos 2-0 on aggregate. First leg: Olympiacos 0-0 Juventus, 20 September 1967, Piraeus, attendance 35,702. Second leg: Juventus 2-0 Olympiacos, 11 October, Stadio Comunale, attendance 31,878 (Zigoni 12', Menichelli 49')."
+  },
+  {
+    "id": "press-1967-1018-european-cup-r1-rapid-bucuresti-botev-plovdiv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-18",
+    "effective": "1967-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1018-european-cup-r1-rapid-bucuresti-botev-plovdiv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, first round: Rapid Bucuresti beat Botev Plovdiv 3-2 on aggregate. First leg: Botev 2-0 Rapid, 27 September 1967, Plovdiv, attendance 11,600 (Dermendzhiev 54' pen., Popov 70'). Second leg: Rapid 3-0 Botev after extra time, 18 October, Bucharest, attendance 20,179 (Codreanu 25', 70', Ionescu 108')."
+  },
+  {
+    "id": "press-1967-1129-european-cup-r2-gornik-zabrze-dynamo-kyiv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-29",
+    "effective": "1967-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1129-european-cup-r2-gornik-zabrze-dynamo-kyiv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Gornik Zabrze beat Dynamo Kyiv 3-2 on aggregate (Dynamo played as Soviet champions). First leg: Dynamo 1-2 Gornik, 17 November 1967, Central Stadium, attendance 57,038 (Olek o.g. 12'; Szoltysik 15', Lubanski 61'). Second leg: Gornik 1-1 Dynamo, 29 November, Chorzow, attendance 71,145 (Szoltysik 43'; Turyanchik 37'). The page prints Dynamo as Kyiv; the staged country is russia for the USSR."
+  },
+  {
+    "id": "press-1967-1129-european-cup-r2-real-madrid-hvidovre",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-29",
+    "effective": "1967-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1129-european-cup-r2-real-madrid-hvidovre",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Real Madrid beat Hvidovre 6-3 on aggregate. First leg: Hvidovre 2-2 Real Madrid, 15 November 1967, Copenhagen, attendance 40,663 (Hansen 25', Petersen 71'; Gento 35', Pirri 47'). Second leg: Real Madrid 4-1 Hvidovre, 29 November, Santiago Bernabeu, attendance 26,263 (Velazquez 16', Grosso 19', 30', Gento 75'; Petersen 28')."
+  },
+  {
+    "id": "press-1967-1206-european-cup-r2-sparta-prague-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-12-06",
+    "effective": "1967-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1206-european-cup-r2-sparta-prague-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Sparta Prague beat Anderlecht 6-5 on aggregate. First leg: Sparta 3-2 Anderlecht, 29 November 1967, Prague, attendance 10,071 (Masek 25', 32' pen., 62'; Jurion 35', Van Himst 55'). Second leg: Anderlecht 3-3 Sparta, 6 December, Emile Verse stadium, attendance 31,466 (Van Himst 60', 65', Devrindt 83'; Masek 30', 85', Mraz 89')."
+  },
+  {
+    "id": "press-1967-1117-european-cup-r2-vasas-valur",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-17",
+    "effective": "1967-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1117-european-cup-r2-vasas-valur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Vasas beat Valur 11-1 on aggregate. First leg: Vasas 6-0 Valur, 15 November 1967, Nepstadion, attendance 27,797 (Bergsson o.g. 5', Pal 14', Radics 37', 44', 50', Puskas 47'). Second leg: Valur 1-5 Vasas, 17 November, Varpalota, attendance 2,773 (Gunnarsson 85'; Molnar 11', Pal 13', Mathesz 30', Varadi 53', Kovacs 72')."
+  },
+  {
+    "id": "press-1967-1130-european-cup-r2-benfica-saint-etienne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-30",
+    "effective": "1967-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1130-european-cup-r2-benfica-saint-etienne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Benfica beat Saint-Etienne 2-1 on aggregate. First leg: Benfica 2-0 Saint-Etienne, 16 November 1967, Estadio da Luz, attendance 22,804 (Jose Augusto 28', Eusebio 59' pen.). Second leg: Saint-Etienne 1-0 Benfica, 30 November, Geoffroy-Guichard, attendance 24,480 (Bereta 10')."
+  },
+  {
+    "id": "press-1967-1129-european-cup-r2-eintracht-braunschweig-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-29",
+    "effective": "1967-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1129-european-cup-r2-eintracht-braunschweig-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Eintracht Braunschweig beat Rapid Wien 2-1 on aggregate. First leg: Rapid 1-0 Braunschweig, 15 November 1967, Praterstadion, attendance 51,181 (Hasil 54'). Second leg: Braunschweig 2-0 Rapid, 29 November, Eintracht-Stadion, attendance 30,507 (Grzyb 38', Saborowski 43')."
+  },
+  {
+    "id": "press-1967-1213-european-cup-r2-juventus-rapid-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-12-13",
+    "effective": "1967-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1213-european-cup-r2-juventus-rapid-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, second round: Juventus beat Rapid Bucuresti 1-0 on aggregate. First leg: Juventus 1-0 Rapid, 29 November 1967, Stadio Comunale, attendance 19,452 (Magnusson 57'). Second leg: Rapid 0-0 Juventus, 13 December, Bucharest, attendance 5,510."
+  },
+  {
+    "id": "press-1968-0320-european-cup-qf-real-madrid-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-03-20",
+    "effective": "1968-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0320-european-cup-qf-real-madrid-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, quarter-final: Real Madrid beat Sparta Prague 4-2 on aggregate. First leg: Real Madrid 3-0 Sparta, 6 March 1968, Santiago Bernabeu, attendance 35,250 (Amancio 61', 62', 68'). Second leg: Sparta 2-1 Real Madrid, 20 March, Prague, attendance 40,431 (Kvasnak 36', Dyba 45'; Gento 57')."
+  },
+  {
+    "id": "press-1968-0314-european-cup-qf-benfica-vasas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-03-14",
+    "effective": "1968-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0314-european-cup-qf-benfica-vasas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, quarter-final: Benfica beat Vasas 3-0 on aggregate. First leg: Vasas 0-0 Benfica, 6 March 1968, Nepstadion, attendance 36,394. Second leg: Benfica 3-0 Vasas, 14 March, Estadio da Luz, attendance 49,336 (Eusebio 48', 70', Torres 77')."
+  },
+  {
+    "id": "press-1968-0320-european-cup-qf-juventus-eintracht-braunschweig",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-03-20",
+    "effective": "1968-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0320-european-cup-qf-juventus-eintracht-braunschweig",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, quarter-final: Juventus beat Eintracht Braunschweig in a play-off after 3-3 on aggregate. First leg: Braunschweig 3-2 Juventus, 31 January 1968, attendance 29,963 (Kaack 28', Dulz 37', Berg 38'; Kaack o.g. 10', Sacco 81'). Second leg: Juventus 1-0 Braunschweig, 28 February, Stadio Comunale, attendance 37,918 (Bercellino 88' pen.). Play-off: Juventus 1-0 Braunschweig, 20 March, Wankdorf Stadium, Bern, attendance 44,701 (Magnusson 56')."
+  },
+  {
+    "id": "press-1968-0515-european-cup-sf-benfica-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-15",
+    "effective": "1968-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0515-european-cup-sf-benfica-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-185: 1967-68 European Cup, semi-final: Benfica beat Juventus 3-0 on aggregate. First leg: Benfica 2-0 Juventus, 9 May 1968, Estadio da Luz, attendance 69,375 (Torres 64', Eusebio 70'). Second leg: Juventus 0-1 Benfica, 15 May, Stadio Comunale, attendance 62,570 (Eusebio 66'). Benfica then met Manchester United in the final (British, staged elsewhere)."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-milan-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-milan-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Milan beat Malmo FF 5-3 on aggregate. First leg: Malmo 2-1 Milan, 18 September 1968, Malmo Stadion, attendance 23,118 (Olsberg 45', Elmstedt 50'; Rivera 58'). Second leg: Milan 4-1 Malmo, 2 October, San Siro, attendance 61,932 (Prati 32', 69', Sormani 62', Rivera 88'; Ljungberg 16')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-rapid-wien-rosenborg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-rapid-wien-rosenborg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Rapid Wien beat Rosenborg 6-4 on aggregate. First leg: Rosenborg 1-3 Rapid, 18 September 1968, Lerkendal, attendance 22,321 (Iversen 16'; Bjerregaard 28', Kaltenbrunner 65', Grausam 86'). Second leg: Rapid 3-3 Rosenborg, 2 October, Praterstadion, attendance 1,570 (Kaltenbrunner 17', Lindman 10', 80' for Rapid per the first-leg text; Iversen 21', 34', 87' for Rosenborg; the page scorer lists conflict, kept as printed)."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-ajax-nurnberg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-ajax-nurnberg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Ajax beat 1. FC Nurnberg 5-1 on aggregate (Nurnberg were the Bundesliga entry as printed on the season page). First leg: Nurnberg 1-1 Ajax, 18 September 1968, Nuremberg, attendance 45,090 (Volkert 6'; Cruyff 80'). Second leg: Ajax 4-0 Nurnberg, 2 October, Olympisch Stadion, attendance 54,579 (Swart 22', 51', Groot 86' pen., Cruyff 89')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-benfica-valur",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-benfica-valur",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Benfica beat Valur 8-1 on aggregate. First leg: Valur 0-0 Benfica, 18 September 1968, Laugardalsvollur, attendance 18,243. Second leg: Benfica 8-1 Valur, 2 October, Estadio da Luz, attendance 24,389 (Simoes 4', Jacinto 7', Torres 11', 47', 79', Eusebio 20', Coluna 27', Jose Augusto 48'; Gunnarsson 68')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-reipas-lahti-floriana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-reipas-lahti-floriana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Reipas Lahti beat Floriana 3-1 on aggregate. First leg: Floriana 1-1 Reipas, 18 September 1968, Gzira, attendance 10,162 (Galea 37' pen.; Aalto 28'). Second leg: Reipas 2-0 Floriana, 2 October, Olympic Stadium Helsinki, attendance 2,212 (Holtari 56', 57')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-spartak-trnava-steaua-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-spartak-trnava-steaua-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: Spartak Trnava beat Steaua Bucuresti 5-3 on aggregate. First leg: Steaua 3-1 Trnava, 18 September 1968, Bucharest, attendance 3,227 (Creiniceanu 18', Voinea 30', Constantin 51'; Kuna 75'). Second leg: Trnava 4-0 Steaua, 2 October, Trnava, attendance 11,879 (Svec 4', Adamec 58', 76', 80')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-aek-athens-jeunesse-esch",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-aek-athens-jeunesse-esch",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: AEK Athens beat Jeunesse Esch 5-3 on aggregate. First leg: AEK 3-0 Jeunesse, 18 September 1968, Athens, attendance 16,205 (Papaioannou 27', Papageorgiou 58', Karafeskos 60' pen.). Second leg: Jeunesse 3-2 AEK, 2 October, Esch-sur-Alzette, attendance 3,213 (Hoffmann 6', Drouet 40', Langer 77'; Ventouris 16', 33')."
+  },
+  {
+    "id": "press-1968-1002-european-cup-r1-ab-copenhagen-zurich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-02",
+    "effective": "1968-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1002-european-cup-r1-ab-copenhagen-zurich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, first round: AB Copenhagen beat Zurich 4-3 on aggregate. First leg: Zurich 1-3 AB, 18 September 1968, Letzigrund, attendance 17,000 (Winiger 50'; Hansen 22', Wiberg 25', Petersen 62'). Second leg: AB 1-2 Zurich, 2 October, Copenhagen, attendance 9,557 (Petersen 53'; Kunzli 42', 80'). Dynamo Kyiv v Ruch Chorzow, Levski-Spartak v Ferencvaros and Red Star Belgrade v Carl Zeiss Jena were walkovers (no legs)."
+  },
+  {
+    "id": "press-1968-1204-european-cup-r2-rapid-wien-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-12-04",
+    "effective": "1968-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1204-european-cup-r2-rapid-wien-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, second round: Rapid Wien beat Real Madrid on away goals after 2-2 on aggregate. First leg: Rapid 1-0 Real Madrid, 20 November 1968, Praterstadion (Kaltenbrunner 55'). Second leg: Real Madrid 2-1 Rapid, 4 December, Santiago Bernabeu (Velazquez 41', Pirri 83'; Bjerregaard 48')."
+  },
+  {
+    "id": "press-1968-1127-european-cup-r2-ajax-fenerbahce",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-11-27",
+    "effective": "1968-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1127-european-cup-r2-ajax-fenerbahce",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, second round: Ajax beat Fenerbahce 4-0 on aggregate. First leg: Ajax 2-0 Fenerbahce, 13 November 1968, Olympisch Stadion (Nuninga 14', Muller 74'). Second leg: Fenerbahce 0-2 Ajax, 27 November, Istanbul (Keizer 55', Nuninga 88')."
+  },
+  {
+    "id": "press-1968-1127-european-cup-r2-spartak-trnava-reipas-lahti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-11-27",
+    "effective": "1968-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1127-european-cup-r2-spartak-trnava-reipas-lahti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, second round: Spartak Trnava beat Reipas Lahti 16-2 on aggregate. First leg: Reipas 1-9 Trnava, 20 November 1968, Praterstadion, Vienna (Hyvarinen 90'; Hagara 14', Kabat 22', 80', Svec 25', 60', Kuna 52', Martinkovic 57', 65', Adamec 65'). Second leg: Trnava 7-1 Reipas, 27 November, Trnava (Hagara 10', Dobias 21', 49' pen., 64', Kuna 26', Adamec 38', Hrusecky 58'; Niskakoski 71')."
+  },
+  {
+    "id": "press-1968-1127-european-cup-r2-aek-athens-ab-copenhagen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-11-27",
+    "effective": "1968-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1127-european-cup-r2-aek-athens-ab-copenhagen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, second round: AEK Athens beat AB 2-0 on aggregate. First leg: AEK 0-0 AB, 13 November 1968, Athens. Second leg: AB 0-2 AEK, 27 November, Copenhagen (Stamatiadis 25', Papaioannou 81'). Milan and Benfica had byes."
+  },
+  {
+    "id": "press-1969-0305-european-cup-qf-ajax-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-03-05",
+    "effective": "1969-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0305-european-cup-qf-ajax-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, quarter-final: Ajax beat Benfica in a play-off after 4-4 on aggregate. First leg: Ajax 1-3 Benfica, 12 February 1969, Olympisch Stadion (Danielsson 48'; Santos 31' pen., Torres 36', Jose Augusto 61'). Second leg: Benfica 1-3 Ajax, 19 February, Estadio da Luz (Torres 70'; Danielsson 9', Cruyff 12', 32'). Play-off: Ajax 3-0 Benfica after extra time, 5 March, Stade Yves-du-Manoir, Paris (Cruyff 93', Danielsson 105', 108')."
+  },
+  {
+    "id": "press-1969-0312-european-cup-qf-spartak-trnava-aek-athens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-03-12",
+    "effective": "1969-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0312-european-cup-qf-spartak-trnava-aek-athens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, quarter-final: Spartak Trnava beat AEK Athens 3-2 on aggregate. First leg: Trnava 2-1 AEK, 26 February 1969, Trnava (Jarabek 25', Kabat 44'; Sevastopoulos 60'). Second leg: AEK 1-1 Trnava, 12 March, Athens (Papaioannou 77'; Svec 22')."
+  },
+  {
+    "id": "press-1969-0424-european-cup-sf-ajax-spartak-trnava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-04-24",
+    "effective": "1969-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0424-european-cup-sf-ajax-spartak-trnava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup, semi-final: Ajax beat Spartak Trnava 3-2 on aggregate. First leg: Ajax 3-0 Trnava, 13 April 1969, Olympisch Stadion (Cruyff 25', Swart 50', Keizer 65'). Second leg: Trnava 2-0 Ajax, 24 April, Trnava (Kuna 28', 49'). Milan beat Manchester United 2-1 on aggregate in the other semi-final (British, staged elsewhere)."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-spartak-trnava-hibernians-malta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-spartak-trnava-hibernians-malta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Spartak Trnava beat Hibernians (Malta) 6-2 on aggregate. First leg: Hibernians 2-2 Trnava, 17 September 1969, Gzira, attendance 8,675 (Cassar 57', Bonello 80'; Adamec 59', Martinkovic 75'). Second leg: Trnava 4-0 Hibernians, 1 October, Trnava, attendance 9,612 (Hrusecky 12', Adamec 64', 84', Azzopardi o.g. 78')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-legia-warsaw-uta-arad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-legia-warsaw-uta-arad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Legia Warsaw beat UTA Arad 10-1 on aggregate. First leg: UTA 1-2 Legia, 17 September 1969, Arad, attendance 12,781 (Domide 8'; Zmijewski 67', Gadocha 75'). Second leg: Legia 8-0 UTA, 1 October, Warsaw, attendance 7,665 (Blaut 50', Gadocha 70', 74', Brychczy 73', Stachurski 78', Deyna 81', Zmijewski 82', Pieszko 85' pen.)."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-saint-etienne-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-saint-etienne-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Saint-Etienne beat Bayern Munich 3-2 on aggregate. First leg: Bayern 2-0 Saint-Etienne, 17 September 1969, Grunwalder Stadion, attendance 38,275 (Brenninger 22', Roth 53'). Second leg: Saint-Etienne 3-0 Bayern, 1 October, Geoffroy-Guichard, attendance 33,716 (H. Revelli 2', 59', Keita 81')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-vorwarts-berlin-panathinaikos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-vorwarts-berlin-panathinaikos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Vorwarts Berlin beat Panathinaikos 3-1 on aggregate. First leg: Vorwarts 2-0 Panathinaikos, 17 September 1969, Berlin, attendance 11,022 (Piepenburg 54', 63'). Second leg: Panathinaikos 1-1 Vorwarts, 1 October, Athens, attendance 22,042 (Antoniadis 10'; Laslop 82')."
+  },
+  {
+    "id": "press-1969-0924-european-cup-r1-milan-avenir-beggen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-09-24",
+    "effective": "1969-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0924-european-cup-r1-milan-avenir-beggen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Milan beat Avenir Beggen 8-0 on aggregate. First leg: Milan 5-0 Avenir, 10 September 1969, San Siro, attendance 46,569 (Prati 15', 63', Rivera 59' pen., Rognoni 61', Combin 79'). Second leg: Avenir 0-3 Milan, 24 September, Luxembourg, attendance 10,454 (Combin 19', Sormani 73', Rivera 89')."
+  },
+  {
+    "id": "press-1969-0930-european-cup-r1-feyenoord-kr-reykjavik",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-09-30",
+    "effective": "1969-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "iceland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0930-european-cup-r1-feyenoord-kr-reykjavik",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Feyenoord beat KR Reykjavik 16-2 on aggregate. First leg: 17 September 1969, Feijenoord Stadion, Rotterdam (listed KR 2-12 Feyenoord; the page gives a Rotterdam venue, so the home side is unclear), attendance 54,656 (Baldvinsson 75', Bjornsson 83'; Kindvall 3', 31', 65', Romeijn 13', Van Duivenbode 16', Wery 25', Geels 33', 62', 73', 88', Van Hanegem 39', 87'). Second leg: Feyenoord 4-0 KR, 30 September, Rotterdam, attendance 37,917 (Kindvall 11', 14', Geels 65', 84')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-ferencvaros-cska-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-ferencvaros-cska-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Ferencvaros beat CSKA Sofia 5-3 on aggregate. First leg: CSKA 2-1 Ferencvaros, 17 September 1969, Sofia, attendance 22,615 (Zhekov 9', 53'; Rakosi 83'). Second leg: Ferencvaros 4-1 CSKA, 1 October, Nepstadion, attendance 24,015 (Szoke 3', 83' pen., Branikovits 16', Rakosi 60'; Marashliev 27')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-benfica-kobenhavns-boldklub",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-benfica-kobenhavns-boldklub",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Benfica beat Kjobenhavns Boldklub 5-2 on aggregate. First leg: Benfica 2-0 KB, 17 September 1969, Estadio da Luz, attendance 35,928 (Eusebio 39', 40'). Second leg: KB 2-3 Benfica, 1 October, Copenhagen, attendance 31,528 (Skouborg 30', 90' pen.; Eusebio 1', 21', Diamantino 4')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-dynamo-kyiv-austria-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-dynamo-kyiv-austria-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Dynamo Kyiv beat Austria Wien 5-2 on aggregate (USSR, staged as russia). First leg: Austria 1-2 Dynamo, 17 September 1969 (Riedl 27'; Serebryanikov). Second leg: Dynamo 3-1 Austria, 1 October, Central Stadium, attendance 75,206 (Muntyan 47', Byshovets 86', Puzach 88'; Parits 18')."
+  },
+  {
+    "id": "press-1969-1001-european-cup-r1-fiorentina-oster",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-10-01",
+    "effective": "1969-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1001-european-cup-r1-fiorentina-oster",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, first round: Fiorentina beat Oster 3-1 on aggregate. First leg: Fiorentina 1-0 Oster, 17 September 1969, Stadio Comunale, attendance 36,840 (Maraschi 65'). Second leg: Oster 1-2 Fiorentina, 1 October, Vaxjo, attendance 13,612 (Fjordestam 5'; Amarildo 43', Esposito 71')."
+  },
+  {
+    "id": "press-1969-1126-european-cup-r2-galatasaray-spartak-trnava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-26",
+    "effective": "1969-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1126-european-cup-r2-galatasaray-spartak-trnava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Galatasaray beat Spartak Trnava on a coin toss after 1-1 on aggregate. First leg: Trnava 1-0 Galatasaray, 12 November 1969, Trnava, attendance 11,202 (Kabat 53'). Second leg: Galatasaray 1-0 Trnava after extra time, 26 November, Istanbul, attendance 25,879 (Acuner 63')."
+  },
+  {
+    "id": "press-1969-1124-european-cup-r2-legia-warsaw-saint-etienne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-24",
+    "effective": "1969-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1124-european-cup-r2-legia-warsaw-saint-etienne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Legia Warsaw beat Saint-Etienne 3-1 on aggregate. First leg: Legia 2-1 Saint-Etienne, 12 November 1969, Warsaw, attendance 11,647 (Pieszko 78', Deyna 82'; H. Revelli 38'). Second leg: Saint-Etienne 0-1 Legia, 24 November, Geoffroy-Guichard, attendance 38,309 (Deyna 85')."
+  },
+  {
+    "id": "press-1969-1126-european-cup-r2-vorwarts-berlin-red-star-belgrade",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-26",
+    "effective": "1969-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1126-european-cup-r2-vorwarts-berlin-red-star-belgrade",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Vorwarts Berlin beat Red Star Belgrade on away goals after 4-4 on aggregate. First leg: Vorwarts 2-1 Red Star, 12 November 1969, Berlin, attendance 7,000 (Frassdorf 31', Begerad 67'; Antonijevic 15'). Second leg: Red Star 3-2 Vorwarts, 26 November, Belgrade, attendance 8,407 (Karasi 35', 64', Acimovic 60'; Begerad 12', 56')."
+  },
+  {
+    "id": "press-1969-1126-european-cup-r2-feyenoord-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-26",
+    "effective": "1969-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1126-european-cup-r2-feyenoord-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Feyenoord beat Milan 2-1 on aggregate. First leg: Milan 1-0 Feyenoord, 12 November 1969, San Siro, attendance 17,037 (Combin 9'). Second leg: Feyenoord 2-0 Milan, 26 November, Rotterdam, attendance 62,806 (Jansen 6', Van Hanegem 82')."
+  },
+  {
+    "id": "press-1969-1203-european-cup-r2-standard-liege-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-03",
+    "effective": "1969-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1203-european-cup-r2-standard-liege-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Standard Liege beat Real Madrid 4-2 on aggregate. First leg: Standard 1-0 Real Madrid, 19 November 1969, Liege, attendance 34,310 (Kostedde 42'). Second leg: Real Madrid 2-3 Standard, 3 December, Santiago Bernabeu, attendance 80,000 (Velazquez 20', Gento 47' pen.; Pilot 8', Depireux 25', Galic 69')."
+  },
+  {
+    "id": "press-1969-1126-european-cup-r2-fiorentina-dynamo-kyiv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-26",
+    "effective": "1969-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1126-european-cup-r2-fiorentina-dynamo-kyiv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, second round: Fiorentina beat Dynamo Kyiv 2-1 on aggregate. First leg: Dynamo 1-2 Fiorentina, 12 November 1969, Kyiv, attendance 84,238 (Serebryanikov 57'; Chiarugi 36', Maraschi 69'). Second leg: Fiorentina 0-0 Dynamo, 26 November, Stadio Comunale, attendance 28,726."
+  },
+  {
+    "id": "press-1970-0318-european-cup-qf-legia-warsaw-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-03-18",
+    "effective": "1970-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0318-european-cup-qf-legia-warsaw-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, quarter-final: Legia Warsaw beat Galatasaray 3-1 on aggregate. First leg: Galatasaray 1-1 Legia, 4 March 1970, Istanbul, attendance 30,635 (Elmastasoglu 47'; Brychczy 37'). Second leg: Legia 2-0 Galatasaray, 18 March, Warsaw, attendance 18,374 (Brychczy 10', 55')."
+  },
+  {
+    "id": "press-1970-0318-european-cup-qf-feyenoord-vorwarts-berlin",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-03-18",
+    "effective": "1970-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0318-european-cup-qf-feyenoord-vorwarts-berlin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, quarter-final: Feyenoord beat Vorwarts Berlin 2-1 on aggregate. First leg: Vorwarts 1-0 Feyenoord, 4 March 1970, Berlin, attendance 19,500 (Piepenburg 59'). Second leg: Feyenoord 2-0 Vorwarts, 18 March, Rotterdam, attendance 62,806 (Kindvall 47', Wery 69')."
+  },
+  {
+    "id": "press-1970-0415-european-cup-sf-feyenoord-legia-warsaw",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-04-15",
+    "effective": "1970-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0415-european-cup-sf-feyenoord-legia-warsaw",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: 1969-70 European Cup, semi-final: Feyenoord beat Legia Warsaw 2-0 on aggregate. First leg: Legia 0-0 Feyenoord, 1 April 1970, Warsaw, attendance 23,760. Second leg: Feyenoord 2-0 Legia, 15 April, Rotterdam, attendance 62,995 (Van Hanegem 3', Hasil 30'). Fiorentina v Celtic is staged elsewhere; Feyenoord then met Celtic in the final (British, staged elsewhere)."
+  },
+  {
+    "id": "press-1969-0528-european-cup-final-milan-ajax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-28",
+    "effective": "1969-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0528-european-cup-final-milan-ajax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_European_Cup"
+    ],
+    "notes": "R-185: 1968-69 European Cup final: Milan 4-1 Ajax, 28 May 1969 (19:30), Santiago Bernabeu, Madrid, attendance 31,782, referee Jose Maria Ortiz de Mendibil (Spain). Scorers: Prati 7', 39' (the season page prints 40'), 74' (75'), Sormani 66' (67'); Vasovic 60' pen. (61'). Half-time score not on the page. Milan (manager Nereo Rocco, captain Gianni Rivera): Cudicini, Anquilletti, Schnellinger, Rosato, Malatrasi, Trapattoni, Hamrin, Lodetti, Sormani, Rivera, Prati; no substitutes. Ajax (manager Rinus Michels, captain Velibor Vasovic): Bals, Suurbier, Hulshoff, Vasovic, Van Duivenbode, Groot, Pronk, Swart, Danielsson, Cruyff, Keizer; Nuninga and Muller came on at 46' for Suurbier and Groot (the page does not say which for which); unused: Stuy, Muhren, Suurendonk. Route: Milan beat Malmo (5-3), had a second-round bye, beat Celtic and Manchester United (2-1) ; Ajax beat Nurnberg (5-1), Fenerbahce (4-0), Benfica (4-4, play-off 3-0 in Paris) and Spartak Trnava (3-2)."
+  },
+  {
+    "id": "press-1967-0630-bundesliga-1966-67-eintracht-braunschweig-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-bundesliga-1966-67-eintracht-braunschweig-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Bundesliga"
+    ],
+    "notes": "R-185: 1966-67 Bundesliga final table (P W D L GF GA Pts): Eintracht Braunschweig 34 17 9 8 49 27 43; 1860 Munich 34 17 7 10 60 47 41; Borussia Dortmund 34 15 9 10 70 41 39; Eintracht Frankfurt 34 15 9 10 66 49 39; 1. FC Kaiserslautern 34 13 12 9 43 42 38; Bayern Munich 34 16 5 13 62 47 37; 1. FC Koln 34 14 9 11 48 48 37; Borussia Monchengladbach 34 12 10 12 70 49 34; Hannover 96 34 13 8 13 40 46 34; 1. FC Nurnberg 34 12 10 12 43 50 34; MSV Duisburg 34 10 13 11 40 42 33; VfB Stuttgart 34 10 13 11 48 54 33; Karlsruher SC 34 11 9 14 54 62 31; Hamburger SV 34 10 10 14 37 53 30; Schalke 04 34 12 6 16 37 63 30; Werder Bremen 34 10 9 15 49 56 29; Fortuna Dusseldorf 34 9 7 18 44 66 25; Rot-Weiss Essen 34 6 13 15 35 53 25. Champions Eintracht Braunschweig (first title, manager Helmuth Johannsen); Fortuna Dusseldorf and Rot-Weiss Essen relegated. Top scorers Lothar Emmerich (Borussia Dortmund) and Gerd Muller (Bayern Munich), 28 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-bundesliga-1967-68-nurnberg-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-bundesliga-1967-68-nurnberg-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Bundesliga"
+    ],
+    "notes": "R-185: 1967-68 Bundesliga final table (P W D L GF GA Pts): 1. FC Nurnberg 34 19 9 6 71 37 47; Werder Bremen 34 18 8 8 68 51 44; Borussia Monchengladbach 34 15 12 7 77 45 42; 1. FC Koln 34 17 4 13 68 52 38; Bayern Munich 34 16 6 12 68 58 38; Eintracht Frankfurt 34 15 8 11 58 51 38; MSV Duisburg 34 13 10 11 69 58 36; VfB Stuttgart 34 14 7 13 65 54 35; Eintracht Braunschweig 34 15 5 14 37 39 35; Hannover 96 34 12 10 12 48 52 34; Alemannia Aachen 34 13 8 13 52 66 34; 1860 Munich 34 11 11 12 55 39 33; Hamburger SV 34 11 11 12 51 54 33; Borussia Dortmund 34 12 7 15 60 59 31; Schalke 04 34 11 8 15 42 48 30; 1. FC Kaiserslautern 34 8 12 14 39 67 28; Borussia Neunkirchen 34 7 5 22 33 93 19; Karlsruher SC 34 6 5 23 32 70 17. Champions 1. FC Nurnberg (manager Max Merkel); Borussia Neunkirchen and Karlsruher SC relegated. Top scorer Hannes Lohr (1. FC Koln), 27 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-bundesliga-1968-69-bayern-munich-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-bundesliga-1968-69-bayern-munich-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Bundesliga"
+    ],
+    "notes": "R-185: 1968-69 Bundesliga final table (P W D L GF GA Pts): Bayern Munich 34 18 10 6 61 31 46; Alemannia Aachen 34 16 6 12 57 51 38; Borussia Monchengladbach 34 13 11 10 61 46 37; Eintracht Braunschweig 34 13 11 10 46 43 37; VfB Stuttgart 34 14 8 12 60 54 36; Hamburger SV 34 13 10 11 55 55 36; Schalke 04 34 14 7 13 45 40 35; Eintracht Frankfurt 34 13 8 13 46 43 34; Werder Bremen 34 14 6 14 59 59 34; 1860 Munich 34 15 4 15 44 59 34; Hannover 96 34 9 14 11 47 45 32; MSV Duisburg 34 8 16 10 33 37 32; 1. FC Koln 34 13 6 15 47 56 32; Hertha BSC 34 12 8 14 31 39 32; 1. FC Kaiserslautern 34 12 6 16 45 47 30; Borussia Dortmund 34 11 8 15 49 54 30; 1. FC Nurnberg 34 9 11 14 45 55 29; Kickers Offenbach 34 10 8 16 42 59 28. Champions Bayern Munich (first Bundesliga title, manager Branko Zebec); 1. FC Nurnberg (the holders) and Kickers Offenbach relegated. Top scorer Gerd Muller (Bayern Munich), 30 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-bundesliga-1969-70-borussia-monchengladbach-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-bundesliga-1969-70-borussia-monchengladbach-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga"
+    ],
+    "notes": "R-185: 1969-70 Bundesliga final table (P W D L GF GA Pts): Borussia Monchengladbach 34 23 5 6 71 29 51; Bayern Munich 34 21 5 8 88 37 47; Hertha BSC 34 20 5 9 67 41 45; 1. FC Koln 34 20 3 11 83 38 43; Borussia Dortmund 34 14 8 12 60 67 36; Hamburger SV 34 12 11 11 57 54 35; VfB Stuttgart 34 14 7 13 59 62 35; Eintracht Frankfurt 34 12 10 12 54 54 34; Schalke 04 34 11 12 11 43 54 34; 1. FC Kaiserslautern 34 10 12 12 44 55 32; Werder Bremen 34 10 11 13 38 47 31; Rot-Weiss Essen 34 8 15 11 41 54 31; Hannover 96 34 11 8 15 49 61 30; Rot-Weiss Oberhausen 34 11 7 16 50 62 29; MSV Duisburg 34 9 11 14 35 48 29; Eintracht Braunschweig 34 9 10 15 40 49 28; 1860 Munich 34 9 7 18 41 56 25; Alemannia Aachen 34 5 7 22 31 83 17. Champions Borussia Monchengladbach (first title, manager Hennes Weisweiler); 1860 Munich and Alemannia Aachen relegated. Top scorer Gerd Muller (Bayern Munich), 38 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-serie-a-1966-67-juventus-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-serie-a-1966-67-juventus-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Serie_A"
+    ],
+    "notes": "R-185: 1966-67 Serie A final table (P W D L GF GA Pts): Juventus 34 18 13 3 44 19 49; Internazionale 34 19 10 5 59 22 48; Bologna 34 18 9 7 48 27 45; Napoli 34 17 10 7 46 23 44; Fiorentina 34 15 13 6 53 29 43; Cagliari 34 13 14 7 35 17 40; Torino 34 10 18 6 33 26 38; Milan 34 11 15 8 36 32 37; Mantova 34 6 22 6 22 23 34; Roma 34 11 11 12 35 39 33; Atalanta 34 9 13 12 28 43 31; SPAL 34 8 13 13 28 36 29; Vicenza 34 7 14 13 26 39 28; Brescia 34 7 14 13 22 40 28; Lazio 34 6 15 13 20 35 27; Foggia 34 7 10 17 28 49 24; Venezia 34 4 9 21 29 57 17; Lecco 34 3 11 20 21 57 17. Champions Juventus (13th title); Lazio, Foggia, Venezia and Lecco relegated. Top scorer Gigi Riva (Cagliari), 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-serie-a-1967-68-milan-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-serie-a-1967-68-milan-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Serie_A"
+    ],
+    "notes": "R-185: 1967-68 Serie A final table (P W D L GF GA Pts): Milan 30 18 10 2 53 24 46; Napoli 30 13 11 6 34 24 37; Juventus 30 13 10 7 33 29 36; Fiorentina 30 13 9 8 35 23 35; Internazionale 30 13 7 10 46 34 33; Bologna 30 11 11 8 30 23 33; Torino 30 12 8 10 44 31 32; Varese 30 12 8 10 28 27 32; Cagliari 30 12 7 11 44 38 31; Sampdoria 30 6 15 9 27 34 27; Roma 30 7 13 10 25 35 27; Vicenza 30 8 9 13 22 30 25; Atalanta 30 10 5 15 26 42 25; SPAL 30 10 2 18 24 38 22; Brescia 30 8 6 16 20 35 22; Mantova 30 3 11 16 13 37 17. Champions Milan (ninth title); SPAL, Brescia and Mantova relegated. Top scorer Pierino Prati (Milan), 15 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-serie-a-1968-69-fiorentina-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-serie-a-1968-69-fiorentina-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Serie_A"
+    ],
+    "notes": "R-185: 1968-69 Serie A final table (P W D L GF GA Pts): Fiorentina 30 16 13 1 38 18 45; Cagliari 30 14 13 3 41 18 41; Milan 30 14 13 3 31 12 41; Internazionale 30 14 8 8 55 26 36; Juventus 30 12 11 7 32 24 35; Torino 30 11 11 8 33 24 33; Napoli 30 10 12 8 26 25 32; Roma 30 10 10 10 35 35 30; Bologna 30 10 9 11 27 36 29; Hellas Verona 30 9 8 13 40 49 26; Palermo 30 7 11 12 21 32 25; Sampdoria 30 5 13 12 21 27 23; Vicenza 30 8 7 15 26 39 23; Varese 30 5 12 13 20 43 22; Pisa 30 6 8 16 26 44 20; Atalanta 30 4 11 15 25 45 19. Champions Fiorentina (second title); Varese, Pisa and Atalanta relegated. Top scorer Gigi Riva (Cagliari): 21 goals in the top-scorers table, 20 in the infobox (page inconsistent). Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-serie-a-1969-70-cagliari-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-serie-a-1969-70-cagliari-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Serie_A"
+    ],
+    "notes": "R-185: 1969-70 Serie A final table (P W D L GF GA Pts): Cagliari 30 17 11 2 42 11 45; Internazionale 30 16 9 5 41 19 41; Juventus 30 15 8 7 43 20 38; Milan 30 13 10 7 38 24 36; Fiorentina 30 15 6 9 40 33 36; Napoli 30 10 11 9 24 21 31; Torino 30 11 8 11 20 31 30; Lazio 30 11 7 12 33 32 29; Vicenza 30 11 7 12 32 31 29; Bologna 30 6 16 8 22 24 28; Roma 30 8 12 10 27 36 28; Hellas Verona 30 8 10 12 26 30 26; Sampdoria 30 6 12 12 22 37 24; Brescia 30 5 10 15 20 35 20; Palermo 30 5 10 15 23 45 20; Bari 30 5 9 16 11 35 19. Champions Cagliari (first title) with top scorer Gigi Riva, 21 goals; Brescia, Palermo and Bari relegated. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-la-liga-1966-67-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-la-liga-1966-67-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_La_Liga"
+    ],
+    "notes": "R-185: 1966-67 La Liga final table (P W D L GF GA Pts): Real Madrid 30 19 9 2 58 22 47; Barcelona 30 20 2 8 58 29 42; Espanyol 30 15 7 8 50 40 37; Atletico Madrid 30 14 7 9 57 30 35; Zaragoza 30 14 6 10 51 50 34; Valencia 30 14 4 12 58 37 32; Athletic Bilbao 30 11 9 10 43 36 31; Sabadell 30 11 8 11 35 38 30; Elche 30 9 9 12 41 50 27; Pontevedra 30 9 9 12 28 32 27; Las Palmas 30 8 10 12 32 38 26; Cordoba 30 9 8 13 28 44 26; Sevilla 30 9 7 14 28 47 25; Granada 30 8 7 15 32 46 23; Hercules 30 6 8 16 32 60 20; Deportivo La Coruna 30 7 4 19 25 57 18. Champions Real Madrid (12th title); Granada, Hercules and Deportivo La Coruna relegated (Sevilla survived the play-off). Pichichi Waldo (Valencia), 24 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-la-liga-1967-68-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-la-liga-1967-68-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_La_Liga"
+    ],
+    "notes": "R-185: 1967-68 La Liga final table (P W D L GF GA Pts): Real Madrid 30 16 10 4 55 26 42; Barcelona 30 15 9 6 48 29 39; Las Palmas 30 17 4 9 56 41 38; Valencia 30 13 8 9 52 38 34; Zaragoza 30 13 7 10 43 34 33; Atletico Madrid 30 12 9 9 38 32 33; Athletic Bilbao 30 11 10 9 51 28 32; Pontevedra 30 12 7 11 36 41 31; Espanyol 30 12 5 13 48 44 29; Elche 30 9 9 12 29 37 27; Malaga 30 11 5 14 30 39 27; Sabadell 30 10 6 14 34 51 26; Cordoba 30 11 3 16 35 57 25; Real Sociedad 30 9 6 15 38 43 24; Real Betis 30 8 4 18 30 58 20; Sevilla 30 6 8 16 31 56 20. Champions Real Madrid (13th title); Real Betis and Sevilla relegated. Pichichi Fidel Uriarte (Athletic Bilbao), 22 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-la-liga-1968-69-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-la-liga-1968-69-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_La_Liga"
+    ],
+    "notes": "R-185: 1968-69 La Liga final table (P W D L GF GA Pts): Real Madrid 30 18 11 1 46 21 47; Las Palmas 30 15 8 7 45 34 38; Barcelona 30 13 10 7 40 18 36; Sabadell 30 10 12 8 33 34 32; Valencia 30 10 11 9 36 39 31; Atletico Madrid 30 10 10 10 40 37 30; Real Sociedad 30 10 9 11 36 33 29; Granada 30 11 7 12 26 38 29; Elche 30 7 15 8 25 23 29; Deportivo La Coruna 30 11 6 13 39 44 28; Athletic Bilbao 30 10 8 12 42 46 28; Pontevedra 30 7 13 10 20 23 27; Zaragoza 30 8 10 12 36 36 26; Malaga 30 9 7 14 37 42 25; Espanyol 30 8 8 14 29 36 24; Cordoba 30 5 11 14 31 57 21. Champions Real Madrid (14th title); Malaga, Espanyol and Cordoba relegated. Pichichi Amancio (Real Madrid) and Jose Eulogio Garate (Atletico Madrid), 14 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-la-liga-1969-70-atletico-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-la-liga-1969-70-atletico-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_La_Liga"
+    ],
+    "notes": "R-185: 1969-70 La Liga final table (P W D L GF GA Pts): Atletico Madrid 30 18 6 6 53 22 42; Athletic Bilbao 30 17 7 6 44 20 41; Sevilla 30 14 7 9 39 32 35; Barcelona 30 13 9 8 40 31 35; Valencia 30 15 5 10 35 23 35; Real Madrid 30 13 9 8 50 42 35; Real Sociedad 30 15 3 12 47 37 33; Zaragoza 30 13 7 10 35 39 33; Las Palmas 30 10 7 13 32 40 27; Celta Vigo 30 10 7 13 31 39 27; Elche 30 8 10 12 32 44 26; Granada 30 8 10 12 20 31 26; Sabadell 30 10 5 15 31 37 25; Deportivo La Coruna 30 8 9 13 25 32 25; Mallorca 30 7 8 15 33 52 22; Pontevedra 30 4 5 21 20 46 13. Champions Atletico Madrid (sixth title); Deportivo La Coruna, Mallorca and Pontevedra relegated. Pichichi Amancio (Real Madrid), Luis Aragones and Jose Eulogio Garate (Atletico Madrid), 16 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-eredivisie-1966-67-ajax-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-eredivisie-1966-67-ajax-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Eredivisie"
+    ],
+    "notes": "R-185: 1966-67 Eredivisie final table (P W D L GF GA Pts): Ajax 34 26 4 4 122 34 56; Feyenoord 34 21 9 4 81 33 51; Sparta Rotterdam 34 20 8 6 50 25 48; ADO Den Haag 34 18 10 6 70 40 46; Go Ahead 34 17 6 11 57 37 40; PSV Eindhoven 34 13 11 10 64 59 37; Sittardia 34 13 9 12 34 40 35; DWS 34 13 8 13 56 51 34; GVAV 34 13 8 13 48 44 34; Xerxes 34 13 8 13 47 48 34; MVV Maastricht 34 9 12 13 43 59 30; NAC 34 10 9 15 44 50 29; FC Twente 34 9 11 14 47 62 29; Fortuna 54 34 8 9 17 44 66 25; DOS 34 10 5 19 50 83 25; Telstar 34 8 8 18 44 68 24; Elinkwijk 34 7 8 19 35 84 22; Willem II 34 2 9 23 27 80 13. Champions Ajax (12th title); Elinkwijk and Willem II relegated. Top scorer Johan Cruijff (Ajax), 33 goals. The page prints the Feyenoord side as Feijenoord. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-eredivisie-1967-68-ajax-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-eredivisie-1967-68-ajax-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Eredivisie"
+    ],
+    "notes": "R-185: 1967-68 Eredivisie final table (P W D L GF GA Pts): Ajax 34 27 4 3 96 19 58; Feyenoord 34 25 5 4 84 21 55; Go Ahead 34 17 8 9 65 41 42; ADO Den Haag 34 15 11 8 53 34 41; Sparta Rotterdam 34 15 10 9 53 33 40; GVAV 34 10 16 8 38 35 36; Xerxes/DHC 34 13 9 12 45 47 35; FC Twente 34 13 8 13 56 58 34; DWS 34 12 8 14 47 57 32; NEC Nijmegen 34 9 13 12 41 51 31; Telstar 34 11 7 16 43 55 29; FC Volendam 34 8 13 13 39 56 29; MVV Maastricht 34 8 12 14 37 50 28; PSV Eindhoven 34 9 9 16 43 54 27; NAC 34 9 8 17 25 56 26; DOS 34 6 13 15 40 64 25; Fortuna 54 34 6 13 15 37 70 25; Sittardia 34 6 7 21 38 79 19. Champions Ajax (13th title); no club relegated. Top scorer Ove Kindvall (Feyenoord), 28 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-eredivisie-1968-69-feyenoord-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-eredivisie-1968-69-feyenoord-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Eredivisie"
+    ],
+    "notes": "R-185: 1968-69 Eredivisie final table (P W D L GF GA Pts): Feyenoord 34 26 5 3 73 21 57; Ajax 34 25 4 5 90 34 54; FC Twente 34 21 5 8 69 38 47; Go Ahead 34 19 7 8 63 34 45; PSV Eindhoven 34 17 10 7 54 36 44; ADO Den Haag 34 12 13 9 45 37 37; NAC 34 10 15 9 50 48 35; Sparta Rotterdam 34 11 12 11 45 33 34; DWS 34 13 8 13 42 41 34; Holland Sport 34 12 9 13 32 45 33; GVAV 34 8 12 14 32 48 28; NEC 34 9 9 16 29 38 27; MVV Maastricht 34 7 12 15 34 46 26; Telstar 34 7 10 17 33 65 24; FC Volendam 34 6 11 17 24 45 23; AZ 67 34 5 13 16 27 53 23; DOS 34 7 9 18 37 74 23; Fortuna SC 34 3 12 19 18 61 18. Champions Feyenoord (ninth title); FC Volendam and Fortuna SC relegated (Volendam lost a play-off with AZ 67 and DOS, all level on points; DOS finished first in it). Top scorers Dick van Dijk (FC Twente) and Ove Kindvall (Feyenoord), 30 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-eredivisie-1969-70-ajax-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-eredivisie-1969-70-ajax-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Eredivisie"
+    ],
+    "notes": "R-185: 1969-70 Eredivisie final table (P W D L GF GA Pts): Ajax 34 27 6 1 100 23 60; Feyenoord 34 22 11 1 81 22 55; PSV Eindhoven 34 19 8 7 70 34 46; FC Twente 34 17 8 9 62 43 42; Sparta Rotterdam 34 16 9 9 56 41 41; ADO Den Haag 34 14 12 8 56 33 40; Go Ahead 34 11 13 10 40 42 35; MVV Maastricht 34 10 14 10 45 45 34; Holland Sport 34 13 7 14 48 63 33; NAC 34 11 10 13 40 54 32; NEC 34 8 15 11 31 39 31; AZ 67 34 8 12 14 31 48 28; HFC Haarlem 34 6 15 13 23 36 27; Telstar 34 5 14 15 33 48 24; DWS 34 9 6 19 26 50 24; DOS 34 7 9 18 27 64 23; GVAV 34 7 8 19 20 45 22; SVV 34 5 5 24 31 90 15. Champions Ajax (14th title); GVAV (Groningen) and SVV relegated. Top scorer Willy van der Kuijlen (PSV Eindhoven), 26 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-primeira-divisao-1966-67-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-primeira-divisao-1966-67-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-185: 1966-67 Primeira Divisao final table (P W D L GF GA Pts): Benfica 26 20 3 3 64 19 43; Academica 26 18 4 4 50 18 40; Porto 26 17 5 4 56 22 39; Sporting CP 26 11 8 7 36 24 30; Vitoria de Setubal 26 10 7 9 27 25 27; Vitoria de Guimaraes 26 11 4 11 35 40 26; Leixoes 26 8 8 10 23 29 24; CUF Barreiro 26 9 5 12 27 43 23; Braga 26 9 5 12 33 33 23; Varzim 26 8 6 12 29 42 22; Belenenses 26 7 6 13 26 34 20; Sanjoanense 26 4 11 11 23 39 19; Atletico CP 26 5 4 17 29 55 14; Beira-Mar 26 5 4 17 23 58 14. Champions Benfica (15th title); Atletico CP and Beira-Mar relegated. Top scorer Eusebio, 31 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-primeira-divisao-1967-68-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-primeira-divisao-1967-68-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-185: 1967-68 Primeira Divisao final table (P W D L GF GA Pts): Benfica 26 18 5 3 75 19 41; Sporting CP 26 17 3 6 48 24 37; Porto 26 16 4 6 60 24 36; Academica 26 15 5 6 53 24 35; Vitoria de Setubal 26 14 6 6 43 20 34; Vitoria de Guimaraes 26 12 3 11 31 34 27; Belenenses 26 10 5 11 38 40 25; Leixoes 26 10 4 12 29 39 24; Braga 26 9 3 14 29 48 21; Sanjoanense 26 7 7 12 22 40 21; CUF Barreiro 26 7 7 12 28 37 21; Varzim 26 7 3 16 27 50 17; Tirsense 26 5 5 16 17 53 15; Barreirense 26 3 4 19 24 72 10. Champions Benfica (16th title); Tirsense and Barreirense relegated. Top scorer Eusebio, 42 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-primeira-divisao-1968-69-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-primeira-divisao-1968-69-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-185: 1968-69 Primeira Divisao final table (P W D L GF GA Pts): Benfica 26 16 7 3 49 17 39; Porto 26 15 7 4 39 23 37; Vitoria de Guimaraes 26 13 10 3 46 17 36; Vitoria de Setubal 26 13 9 4 45 20 35; Sporting CP 26 11 8 7 35 20 30; Academica 26 12 6 8 48 32 30; CUF Barreiro 26 8 11 7 32 30 27; Belenenses 26 8 10 8 31 33 26; Varzim 26 7 8 11 32 49 22; Uniao de Tomar 26 7 7 12 27 47 21; Leixoes 26 7 7 12 21 30 21; Braga 26 6 7 13 20 47 19; Atletico CP 26 5 2 19 26 49 12; Sanjoanense 26 3 3 20 15 52 9. Champions Benfica (17th title); Atletico CP and Sanjoanense relegated. The page names no top scorer. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-primeira-divisao-1969-70-sporting-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-primeira-divisao-1969-70-sporting-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-185: 1969-70 Primeira Divisao final table (P W D L GF GA Pts): Sporting CP 26 21 4 1 61 17 46; Benfica 26 17 4 5 58 14 38; Vitoria de Setubal 26 16 4 6 58 26 36; Barreirense 26 11 6 9 42 33 28; Vitoria de Guimaraes 26 12 4 10 38 36 28; Varzim 26 10 8 8 31 26 28; Belenenses 26 9 5 12 23 34 23; CUF Barreiro 26 9 5 12 24 38 23; Porto 26 8 6 12 30 37 22; Academica 26 8 6 12 42 46 22; Leixoes 26 10 1 15 33 47 21; Boavista 26 6 6 14 35 61 18; Braga 26 6 5 15 25 52 17; Uniao de Tomar 26 5 4 17 20 53 14. Champions Sporting CP (13th title); Braga and Uniao de Tomar relegated. Top scorer Eusebio, 20 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-division-1-1966-67-saint-etienne-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-division-1-1966-67-saint-etienne-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_French_Division_1"
+    ],
+    "notes": "R-185: 1966-67 French Division 1 final table (P W D L GF GA Pts): Saint-Etienne 38 24 6 8 82 37 54; Nantes 38 17 16 5 81 51 50; Angers 38 14 16 8 66 46 44; Bordeaux 38 16 11 11 53 43 43; RC Paris-Sedan 38 13 16 9 58 50 42; Nice 38 17 7 14 53 55 41; Valenciennes 38 15 10 13 42 37 40; Lens 38 15 10 13 58 55 40; Marseille 38 13 13 12 44 45 39; Lille 38 15 8 15 48 50 38; Rennes 38 14 9 15 59 56 37; Strasbourg 38 14 8 16 54 52 36; Sochaux 38 11 13 14 43 53 35; Monaco 38 10 14 14 44 44 34; Lyon 38 10 14 14 40 56 34; Rouen 38 11 11 16 37 44 33; Toulouse 38 10 12 16 40 52 32; Nimes 38 12 8 18 43 64 32; Reims 38 11 8 19 40 66 30; Stade Francais 38 6 14 18 18 47 26. Champions Saint-Etienne (third title); Nimes, Reims and Stade Francais relegated (Toulouse went to a play-off). Top scorer Herve Revelli (Saint-Etienne), 31 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-division-1-1967-68-saint-etienne-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-division-1-1967-68-saint-etienne-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_French_Division_1"
+    ],
+    "notes": "R-185: 1967-68 French Division 1 final table (P W D L GF GA Pts): Saint-Etienne 38 24 9 5 78 30 57; Nice 38 18 10 10 49 41 46; Sochaux 38 16 11 11 48 39 43; Marseille 38 17 9 12 49 46 43; Valenciennes 38 17 8 13 42 34 42; Metz 38 15 12 11 49 44 42; Nantes 38 15 11 12 55 50 41; Bordeaux 38 18 4 16 57 44 40; Ajaccio 38 16 7 15 59 59 39; RC Paris-Sedan 38 15 8 15 56 47 38; Monaco 38 15 7 16 45 48 37; Lyon 38 12 12 14 53 51 36; Red Star 38 12 12 14 44 43 36; Rennes 38 13 10 15 49 57 36; Rouen 38 15 5 18 48 51 35; Strasbourg 38 13 8 17 34 40 34; Lens 38 13 8 17 48 61 34; Angers 38 12 10 16 56 70 34; Lille 38 9 9 20 35 52 27; Aix-en-Provence 38 6 8 24 48 95 20. Champions Saint-Etienne (fourth title); Lens, Angers, Lille and Aix-en-Provence relegated (the page marks Strasbourg as play-off winner and has a relegation play-off section in which Lens finished last). Top scorer Etienne Sansonetti (Ajaccio), 26 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-division-1-1968-69-saint-etienne-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-division-1-1968-69-saint-etienne-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_French_Division_1"
+    ],
+    "notes": "R-185: 1968-69 French Division 1 final table (P W D L GF GA Pts): Saint-Etienne 34 24 5 5 70 26 53; Bordeaux 34 22 7 5 77 34 51; Metz 34 16 10 8 41 27 42; Rouen 34 16 8 10 44 43 40; RC Paris-Sedan 34 15 9 10 49 35 39; Bastia 34 13 8 13 50 66 34; Marseille 34 12 9 13 51 48 33; Valenciennes 34 10 13 11 38 37 33; Lyon 34 13 6 15 53 51 32; Nantes 34 13 6 15 44 45 32; Rennes 34 12 7 15 50 57 31; Sochaux 34 11 7 16 49 55 29; Strasbourg 34 10 9 15 34 41 29; Nimes 34 8 13 13 32 39 29; Red Star 34 8 13 13 35 48 29; Ajaccio 34 10 8 16 36 53 28; Monaco 34 7 13 14 33 50 27; Nice 34 6 9 19 30 61 21. Champions Saint-Etienne (fifth title); Nice relegated directly, Monaco lost a relegation play-off 4-2 on aggregate to Angouleme. Top scorer Andre Guy (Lyon), 25 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-division-1-1969-70-saint-etienne-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-division-1-1969-70-saint-etienne-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_French_Division_1"
+    ],
+    "notes": "R-185: 1969-70 French Division 1 final table (P W D L GF GA Pts): Saint-Etienne 34 25 6 3 88 30 56; Marseille 34 18 9 7 75 41 45; RC Paris-Sedan 34 17 8 9 54 42 42; Angouleme 34 12 14 8 53 43 38; Strasbourg 34 15 6 13 65 55 36; Bordeaux 34 13 10 11 54 48 36; Angers 34 13 9 12 53 53 35; Metz 34 13 8 13 50 44 34; Sochaux 34 12 10 12 48 55 34; Nantes 34 13 7 14 62 56 33; Nimes 34 13 6 15 60 55 32; Rouen 34 10 12 12 41 45 32; Red Star 34 11 8 15 45 67 30; Rennes 34 9 11 14 52 73 29; Lyon 34 12 4 18 57 78 28; Ajaccio 34 11 4 19 34 51 26; Bastia 34 10 4 20 50 74 24; Valenciennes 34 8 6 20 32 63 22. Champions Saint-Etienne (sixth title); Rouen relegated (they gave up professional status), Ajaccio and Valenciennes were spared when the division grew to 20 clubs. Top scorer Herve Revelli (Saint-Etienne), 28 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-yugoslav-first-league-1966-67-sarajevo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-yugoslav-first-league-1966-67-sarajevo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Yugoslav_First_League"
+    ],
+    "notes": "R-185: 1966-67 Yugoslav First League final table (P W D L GF GA Pts): Sarajevo 30 18 6 6 51 29 42; Dinamo Zagreb 30 15 10 5 42 21 40; Partizan 30 14 10 6 52 28 38; Vojvodina 30 12 9 9 40 39 33; Red Star Belgrade 30 12 8 10 53 46 32; Zeljeznicar 30 14 4 12 43 42 32; Hajduk Split 30 12 7 11 43 28 31; Vardar 30 13 5 12 41 44 31; Radnicki Nis 30 13 4 13 32 35 30; Velez 30 9 10 11 35 41 28; Rijeka 30 9 9 12 37 39 27; NK Zagreb 30 10 7 13 34 48 27; OFK Belgrade 30 8 7 15 36 37 23; Olimpija 30 9 5 16 33 47 23; Sutjeska Niksic 30 8 6 16 30 58 22; Celik 30 7 7 16 20 40 17. Champions Sarajevo (first title); Sutjeska Niksic and Celik Zenica relegated. Celik were docked 4 points (7 wins and 7 draws = 21, printed 17). Top scorer Mustafa Hasanagic (Partizan), 18 goals. Yugoslavia is staged as serbia. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-yugoslav-first-league-1967-68-red-star-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-yugoslav-first-league-1967-68-red-star-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Yugoslav_First_League"
+    ],
+    "notes": "R-185: 1967-68 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 30 16 11 3 64 30 43; Partizan 30 15 8 7 45 31 38; Dinamo Zagreb 30 12 11 7 45 33 35; Hajduk Split 30 12 10 8 44 37 34; Zeljeznicar 30 12 9 9 44 34 33; Vardar 30 10 10 10 31 37 30; Sarajevo 30 13 3 14 46 39 29; Proleter Zrenjanin 30 10 9 11 35 44 29; Radnicki Nis 30 13 2 15 36 48 28; NK Zagreb 30 10 7 13 53 54 27; Olimpija 30 9 9 12 33 46 27; Maribor 30 8 11 11 38 53 27; Vojvodina 30 7 12 11 28 30 26; Velez 30 9 8 13 33 40 26; OFK Belgrade 30 9 7 14 38 46 25; Rijeka 30 8 7 15 37 48 23. Champions Red Star Belgrade (eighth title); nobody relegated (the league grew to 18 clubs). Top scorer Slobodan Santrac (OFK Belgrade), 22 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-yugoslav-first-league-1968-69-red-star-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-yugoslav-first-league-1968-69-red-star-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Yugoslav_First_League"
+    ],
+    "notes": "R-185: 1968-69 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 34 18 12 4 75 30 48; Dinamo Zagreb 34 20 5 9 75 33 45; Partizan 34 13 14 7 55 40 40; Vojvodina 34 15 9 10 42 44 39; Zeljeznicar 34 15 8 11 51 38 38; Hajduk Split 34 11 16 7 47 38 38; Radnicki Nis 34 12 10 12 35 36 34; Velez 34 9 16 9 41 45 34; Celik 34 11 11 12 42 41 33; Vardar 34 12 9 13 37 36 33; Sarajevo 34 10 13 11 38 44 33; Olimpija 34 11 11 12 32 41 33; Bor 34 9 13 12 35 46 31; OFK Belgrade 34 13 4 17 43 52 30; NK Zagreb 34 11 7 16 41 59 29; Maribor 34 7 14 13 33 57 28; Rijeka 34 9 5 20 31 52 23; Proleter Zrenjanin 34 7 9 18 24 45 23. Champions Red Star Belgrade (ninth title); Rijeka and Proleter Zrenjanin relegated. Top scorer Vojin Lazarevic (Red Star), 22 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-yugoslav-first-league-1969-70-red-star-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-yugoslav-first-league-1969-70-red-star-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Yugoslav_First_League"
+    ],
+    "notes": "R-185: 1969-70 Yugoslav First League final table (P W D L GF GA Pts): Red Star Belgrade 34 20 6 8 67 37 46; Partizan 34 16 12 6 47 27 44; Velez 34 17 9 8 64 44 43; Zeljeznicar 34 17 9 8 52 33 43; OFK Belgrade 34 13 12 9 53 32 38; Dinamo Zagreb 34 13 12 9 47 42 38; Hajduk Split 34 16 5 13 51 37 37; Radnicki Nis 34 14 9 11 36 33 37; Sloboda Tuzla 34 11 13 10 35 34 35; Maribor 34 13 7 14 40 51 33; Vojvodina 34 11 10 13 38 42 32; Sarajevo 34 9 12 13 32 42 30; Celik 34 10 10 14 35 48 30; Bor 34 6 16 12 32 47 28; Radnicki Kragujevac 34 11 5 18 34 42 27; Olimpija 34 13 4 17 43 52 27; Vardar 34 9 8 17 25 46 26; NK Zagreb 34 4 7 23 22 64 15. Champions Red Star Belgrade (tenth title); Vardar and NK Zagreb relegated. Olimpija had three points docked after a disciplinary ruling tied to a match-fixing attempt (13 wins and 4 draws = 30, printed 27). Top scorers Dusan Bajevic (Velez) and Slobodan Santrac (OFK Belgrade), 20 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-czechoslovak-first-league-1966-67-sparta-prague-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-czechoslovak-first-league-1966-67-sparta-prague-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Czechoslovak_First_League"
+    ],
+    "notes": "R-185: 1966-67 Czechoslovak First League final table (P W D L GF GA Pts): Sparta Prague 26 18 3 5 53 21 39; Slovan Bratislava 26 14 7 5 33 17 35; Spartak Trnava 26 16 2 8 53 26 34; Dukla Prague 26 15 3 8 52 27 33; Slavia Prague 26 12 6 8 39 37 30; Jednota Trencin 26 11 7 8 40 29 29; Jednota Zilina 26 9 8 9 43 41 26; VSS Kosice 26 9 6 11 27 26 24; Sklo Union Teplice 26 9 4 13 23 36 22; Inter Bratislava 26 9 3 14 36 36 21; Bohemians Prague 26 8 4 14 24 52 20; Lokomotiva Kosice 26 6 6 14 16 46 18; Spartak ZJS Brno 26 7 3 16 24 49 17; Spartak Hradec Kralove 26 5 6 15 28 48 16. Champions Sparta Prague; Spartak ZJS Brno and Spartak Hradec Kralove relegated. Top scorer Jozef Adamec (Spartak Trnava), 21 goals (the page text names Adamec without a club). Czechoslovakia is staged as czech-republic. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-czechoslovak-first-league-1967-68-spartak-trnava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-czechoslovak-first-league-1967-68-spartak-trnava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Czechoslovak_First_League"
+    ],
+    "notes": "R-185: 1967-68 Czechoslovak First League final table (P W D L GF GA Pts): Spartak Trnava 26 15 5 6 57 26 35; Slovan Bratislava 26 13 4 9 36 20 30; Jednota Trencin 26 12 6 8 37 29 30; Dukla Prague 26 14 2 10 44 40 30; VSS Kosice 26 12 5 9 43 33 29; Inter Bratislava 26 11 6 9 49 38 28; Sparta Prague 26 12 4 10 38 33 28; Slavia Prague 26 11 6 9 39 38 28; Sklo Union Teplice 26 10 5 11 25 32 25; Lokomotiva Kosice 26 7 11 8 22 31 25; Banik Ostrava 26 7 8 11 27 31 22; Jednota Zilina 26 8 6 12 32 47 22; Skoda Plzen 26 4 10 12 26 46 18; Bohemians Prague 26 3 8 15 23 54 14. Champions Spartak Trnava; Skoda Plzen and Bohemians Prague relegated. Top scorer Jozef Adamec, 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-czechoslovak-first-league-1968-69-spartak-trnava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-czechoslovak-first-league-1968-69-spartak-trnava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Czechoslovak_First_League"
+    ],
+    "notes": "R-185: 1968-69 Czechoslovak First League final table (P W D L GF GA Pts): Spartak Trnava 26 17 5 4 50 21 39; Slovan Bratislava 26 12 10 4 35 18 34; Sparta Prague 26 12 5 9 36 27 29; Inter Bratislava 26 8 10 8 35 26 26; Dukla Prague 26 10 5 11 52 37 25; Jednota Trencin 26 9 7 10 35 35 25; ZVL Zilina 26 9 7 10 29 38 25; VSS Kosice 26 10 4 12 32 28 24; Banik Ostrava 26 8 8 10 22 37 24; Lokomotiva Kosice 26 9 6 11 23 39 24; Slavia Prague 26 10 3 13 26 37 23; Sklo Union Teplice 26 9 4 13 34 40 22; Dukla Banska Bystrica 26 10 3 13 39 41 21; VCHZ Pardubice 26 7 7 12 23 47 21. Champions Spartak Trnava; Dukla Banska Bystrica (two points deducted: 10 wins and 3 draws = 23, printed 21) and VCHZ Pardubice relegated. Top scorer Ladislav Petras, 20 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-czechoslovak-first-league-1969-70-slovan-bratislava-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-czechoslovak-first-league-1969-70-slovan-bratislava-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Czechoslovak_First_League"
+    ],
+    "notes": "R-185: 1969-70 Czechoslovak First League final table (P W D L GF GA Pts): Slovan Bratislava 30 16 11 3 39 15 43; Spartak Trnava 30 15 10 5 55 23 40; Sparta Prague 30 15 8 7 40 25 38; Inter Bratislava 30 14 8 8 45 32 36; Sklo Union Teplice 30 11 11 8 26 19 33; Lokomotiva Kosice 30 12 8 10 36 25 32; Dukla Prague 30 10 12 8 34 31 32; VSS Kosice 30 10 10 10 32 31 30; Tatran Presov 30 9 12 9 22 22 30; Jednota Trencin 30 8 11 11 35 29 27; Banik Ostrava 30 7 12 11 26 32 26; ZVL Zilina 30 9 8 13 34 42 26; Slavia Prague 30 7 12 11 29 42 26; TJ Gottwaldov 30 8 7 15 28 45 23; SONP Kladno 30 7 7 16 29 61 21; Bohemians Prague 30 3 11 16 23 59 17. Champions Slovan Bratislava; SONP Kladno and Bohemians Prague relegated. Top scorer Jozef Adamec, 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0630-ekstraklasa-1966-67-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-ekstraklasa-1966-67-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Ekstraklasa"
+    ],
+    "notes": "R-185: 1966-67 Ekstraklasa final table (P W D L GF GA Pts): Gornik Zabrze 26 16 5 5 44 20 37; Zaglebie Sosnowiec 26 14 6 6 45 25 34; Ruch Chorzow 26 13 4 9 44 30 30; Legia Warsaw 26 9 10 7 35 22 28; LKS Lodz 26 10 8 8 29 28 28; Polonia Bytom 26 11 5 10 35 34 27; GKS Katowice 26 11 5 10 29 32 27; Stal Rzeszow 26 9 8 9 24 30 26; Pogon Szczecin 26 10 4 12 30 39 24; Wisla Krakow 26 8 7 11 30 36 23; Szombierki Bytom 26 10 3 13 29 37 23; Slask Wroclaw 26 8 5 13 23 28 21; Zawisza Bydgoszcz 26 6 7 13 20 35 19; Cracovia 26 7 3 16 27 48 17. Champions Gornik Zabrze (eighth title); Zawisza Bydgoszcz and Cracovia relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-ekstraklasa-1967-68-ruch-chorzow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-ekstraklasa-1967-68-ruch-chorzow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Ekstraklasa"
+    ],
+    "notes": "R-185: 1967-68 Ekstraklasa final table (P W D L GF GA Pts): Ruch Chorzow 26 14 10 2 56 26 38; Legia Warsaw 26 13 9 4 36 15 35; Gornik Zabrze 26 13 7 6 52 27 33; Polonia Bytom 26 9 8 9 31 31 26; Zaglebie Sosnowiec 26 10 6 10 28 29 26; Pogon Szczecin 26 10 6 10 23 28 26; Slask Wroclaw 26 8 9 9 22 22 25; GKS Katowice 26 8 9 9 29 34 25; Szombierki Bytom 26 10 3 13 37 40 23; Odra Opole 26 7 9 10 20 33 23; Stal Rzeszow 26 8 7 11 24 39 23; Wisla Krakow 26 5 11 10 18 24 21; LKS Lodz 26 7 7 12 22 38 21; Gwardia Warsaw 26 7 5 14 32 44 19. Champions Ruch Chorzow (10th title); LKS Lodz and Gwardia Warsaw relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 24 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-ekstraklasa-1968-69-legia-warsaw-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-ekstraklasa-1968-69-legia-warsaw-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Ekstraklasa"
+    ],
+    "notes": "R-185: 1968-69 Ekstraklasa final table (P W D L GF GA Pts): Legia Warsaw 26 16 7 3 51 16 39; Gornik Zabrze 26 15 7 4 49 21 37; Polonia Bytom 26 8 12 9 30 23 28; Szombierki Bytom 26 11 6 9 35 35 28; Zaglebie Sosnowiec 26 12 4 10 32 33 28; Ruch Chorzow 26 9 9 8 34 34 27; Wisla Krakow 26 9 7 10 25 32 25; GKS Katowice 26 6 12 8 21 21 24; Odra Opole 26 8 8 10 28 33 24; Zaglebie Walbrzych 26 10 3 13 21 29 23; Pogon Szczecin 26 7 8 11 24 31 22; Stal Rzeszow 26 7 8 11 18 31 22; Slask Wroclaw 26 7 7 12 19 30 21; ROW Rybnik 26 3 10 13 23 41 16. Champions Legia Warsaw (third title); Slask Wroclaw and ROW Rybnik relegated. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 22 goals. The page prints 29 games for Polonia Bytom against 26 for every other club (8 wins, 12 draws, 9 losses, 28 points); kept as printed and flagged by the check. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; defects as printed by the page: Polonia Bytom games 29, W!=L 128 131.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-ekstraklasa-1969-70-legia-warsaw-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-ekstraklasa-1969-70-legia-warsaw-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Ekstraklasa"
+    ],
+    "notes": "R-185: 1969-70 Ekstraklasa final table (P W D L GF GA Pts): Legia Warsaw 26 17 6 3 43 17 40; Ruch Chorzow 26 12 11 3 42 20 35; Gornik Zabrze 26 13 9 4 35 20 35; Polonia Bytom 26 11 9 6 27 22 31; Zaglebie Sosnowiec 26 11 5 10 36 32 27; Gwardia Warsaw 26 9 8 9 26 23 26; GKS Katowice 26 8 10 8 19 18 26; Wisla Krakow 26 7 10 9 20 28 24; Stal Rzeszow 26 9 5 12 30 36 23; Szombierki Bytom 26 7 8 11 25 33 22; Zaglebie Walbrzych 26 6 10 10 20 28 22; Pogon Szczecin 26 6 9 11 21 31 21; Odra Opole 26 6 9 11 22 36 21; Cracovia 26 2 7 17 16 38 11. Champions Legia Warsaw (fourth title); Odra Opole and Cracovia relegated. Top scorer Andrzej Jarosik (Zaglebie Sosnowiec), 18 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-1231-soviet-top-league-1967-dynamo-kyiv-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-12-31",
+    "effective": "1967-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1231-soviet-top-league-1967-dynamo-kyiv-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Soviet_Top_League"
+    ],
+    "notes": "R-185: 1967 Soviet Top League final table (P W D L GF GA Pts): Dynamo Kyiv 36 21 12 3 51 11 54; Dynamo Moscow 36 18 13 5 55 28 49; Dinamo Tbilisi 36 16 13 7 53 33 45; Dinamo Minsk 36 13 17 6 47 31 43; Neftyanik Baku 36 16 10 10 51 33 42; Shakhtar Donetsk 36 13 16 7 43 38 42; Spartak Moscow 36 13 14 9 38 30 40; Ararat Yerevan 36 13 10 13 40 38 36; CSKA Moscow 36 12 12 12 35 35 36; SKA Rostov-on-Don 36 13 8 15 39 42 34; Krylya Sovetov Kuybyshev 36 8 18 10 23 28 34; Torpedo Moscow 36 12 9 15 38 47 33; Torpedo Kutaisi 36 8 15 13 37 50 31; Kairat Alma-Ata 36 10 11 15 27 47 31; Pakhtakor Tashkent 36 5 19 12 31 42 29; Zarya Luhansk 36 8 13 15 27 42 29; Lokomotiv Moscow 36 7 14 15 33 37 28; Chornomorets Odessa 36 8 11 17 25 46 27; Zenit Leningrad 36 6 9 21 28 63 21. Champions Dynamo Kyiv; the page names no relegated clubs. Top scorer Mikhail Mustygin (Dinamo Minsk), 19 goals. USSR is staged as russia. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-1231-soviet-top-league-1968-dynamo-kyiv-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-12-31",
+    "effective": "1968-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1231-soviet-top-league-1968-dynamo-kyiv-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Soviet_Top_League"
+    ],
+    "notes": "R-185: 1968 Soviet Class A, first group final table (P W D L GF GA Pts): Dynamo Kyiv 38 21 15 2 58 25 57; Spartak Moscow 38 21 10 7 64 43 52; Torpedo Moscow 38 18 14 6 60 32 50; CSKA Moscow 38 20 10 8 50 30 50; Dynamo Moscow 38 19 9 10 58 32 47; Dinamo Minsk 38 17 12 9 52 36 46; Dinamo Tbilisi 38 16 13 9 53 29 45; Chornomorets Odessa 38 11 16 11 47 49 38; Neftchi Baku 38 13 12 13 42 48 38; Lokomotiv Moscow 38 10 17 11 35 39 37; Zenit Leningrad 38 10 14 14 35 49 34; SKA Rostov-on-Don 38 11 11 16 44 48 33; Zarya Voroshilovgrad 38 10 13 15 23 41 33; Shakhtar Donetsk 38 9 14 15 38 42 32; Kairat Alma-Ata 38 12 8 18 33 42 32; Ararat Yerevan 38 11 9 18 34 46 31; Pakhtakor Tashkent 38 9 11 18 42 61 29; Krylya Sovetov Kuybyshev 38 9 11 18 24 45 29; Torpedo Kutaisi 38 9 10 19 27 48 28; Dynamo Kirovobad 38 5 9 24 25 59 19. Champions Dynamo Kyiv; Dynamo Kirovobad relegated to the Class A Second Group. Top scorers Berador Abduraimov (Pakhtakor) and Georgi Gavasheli (Dinamo Tbilisi), 22 goals each. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-1231-soviet-top-league-1969-spartak-moscow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-31",
+    "effective": "1969-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1231-soviet-top-league-1969-spartak-moscow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Soviet_Top_League"
+    ],
+    "notes": "R-185: 1969 Soviet Top League (two stages): Spartak Moscow champions. Top-14 table after the first stage (P W D L GF GA Pts): Spartak Moscow 26 19 5 2 40 11 43; Dynamo Kyiv 26 16 7 3 37 13 39; Dinamo Tbilisi 26 12 11 3 34 17 35; Dynamo Moscow 26 12 7 7 44 28 31; Torpedo Moscow 26 11 9 6 29 19 31; CSKA Moscow 26 10 9 7 19 14 29; Neftchi Baku 26 6 11 9 26 27 23; Chornomorets Odessa 26 7 7 12 17 26 21; Zenit Leningrad 26 6 9 11 21 34 21; Shakhtar Donetsk 26 6 8 12 20 28 20; Zarya Voroshilovgrad 26 5 9 12 21 30 19; SKA Rostov-on-Don 26 6 7 13 23 37 19; Dinamo Minsk 26 5 9 12 14 31 19; Torpedo Kutaisi 26 4 6 16 20 50 14. Second-stage table for places 15-20 (34 games each): Ararat Yerevan 13 11 10 48 40 37; Pakhtakor Tashkent 13 9 12 35 37 35; Kairat Alma-Ata 12 10 12 29 31 34; Lokomotiv Moscow 8 9 17 33 47 25; Krylya Sovetov Kuybyshev 8 8 18 34 48 24; Uralmash Sverdlovsk 7 8 19 19 39 22. Kairat, Lokomotiv, Krylya Sovetov and Uralmash relegated. Joint top scorers Dzhemal Kherhadze (Torpedo Kutaisi), Nikolai Osyanin (Spartak Moscow) and Vladimir Proskurin (SKA Rostov-on-Don), 16 each. The page mixes the two stages in one table; not checked in code because the stages carry different game counts. Dated by season."
+  },
+  {
+    "id": "press-1970-1231-soviet-top-league-1970-cska-moscow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-soviet-top-league-1970-cska-moscow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Soviet_Top_League"
+    ],
+    "notes": "R-185: 1970 Soviet Top League final table (P W D L GF GA Pts): CSKA Moscow 32 20 5 7 46 17 45; Dynamo Moscow 32 19 7 6 50 22 45; Spartak Moscow 32 12 14 6 43 25 38; Dinamo Tbilisi 32 14 8 10 43 30 36; Zarya Voroshilovgrad 32 10 14 8 27 25 34; Torpedo Moscow 32 12 10 10 36 38 34; Dynamo Kyiv 32 14 5 13 36 32 33; SKA Rostov-on-Don 32 9 15 8 28 29 33; Dinamo Minsk 32 11 10 11 33 29 32; Shakhtar Donetsk 32 11 8 13 35 50 30; Neftchi Baku 32 9 11 12 27 28 29; Ararat Yerevan 32 10 9 13 31 34 29; Pakhtakor Tashkent 32 8 12 12 28 46 28; Zenit Leningrad 32 10 7 15 30 40 27; Chornomorets Odessa 32 8 10 14 25 38 26; Torpedo Kutaisi 32 6 11 15 24 42 23; Spartak Ordzhonikidze 32 7 8 17 31 48 22. Champions CSKA Moscow, level on 45 points with Dynamo Moscow and winners of the championship play-off (0-0 and 4-3, Tashkent, 5-6 December 1970); Chornomorets Odessa, Torpedo Kutaisi and Spartak Ordzhonikidze relegated. Top scorer Givi Nodia (Dinamo Tbilisi), 17 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1967-0521-coupe-de-france-final-lyon-sochaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-21",
+    "effective": "1967-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0521-coupe-de-france-final-lyon-sochaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Coupe_de_France"
+    ],
+    "notes": "R-185: 1966-67 Coupe de France final: Olympique Lyonnais 3-1 Sochaux, 21 May 1967, Parc des Princes, Paris, attendance 32,523, referee Robert Lacoste. Scorers: Rambert 22', Perrin 81', Di Nallo 89' (Lyon; the page tags the line citation needed); Leclerc 33' (Sochaux). No XIs on the page. Semi-finals: Sochaux 0-0 Rennes after extra time (21 April) and 4-3 in the replay (29 April; Schmit 26', 45', 57', Lassalette 37'; Takac 15', 83', Prigent 84'); Lyon v Angouleme 3-3 after extra time (23 April; Di Nallo 12', 41', Palka 36'; Goujon 34', 51', Phelipon 77'), 1-1 (3 May; Rambert 3'; Edom 8') and 1-1 (10 May; Di Nallo 55'; Goujon 34'), Lyon going through on a toss."
+  },
+  {
+    "id": "press-1968-0512-coupe-de-france-final-saint-etienne-bordeaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-12",
+    "effective": "1968-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0512-coupe-de-france-final-saint-etienne-bordeaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Coupe_de_France"
+    ],
+    "notes": "R-185: 1967-68 Coupe de France final: Saint-Etienne 2-1 Bordeaux, 12 May 1968, Stade Yves-du-Manoir, Colombes, attendance 33,959, referee Roger Barde. Scorers: Rachid Mekhloufi 30', 78' (Saint-Etienne); Edouard Wojciak 5' (Bordeaux). No XIs on the page. Semi-finals: Saint-Etienne 1-1 Angouleme (17 April; Mekhloufi 29'; Grizzetti 33'), replay 2-1 (1 May; Herbin 26', Revelli 70'; Grizzetti 83'); Bordeaux 2-1 Quevilly after extra time (20 April; Masse 34', Duhayot 99'; Leroy 13')."
+  },
+  {
+    "id": "press-1969-0518-coupe-de-france-final-marseille-bordeaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-18",
+    "effective": "1969-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0518-coupe-de-france-final-marseille-bordeaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Coupe_de_France"
+    ],
+    "notes": "R-185: 1968-69 Coupe de France final: Marseille 2-0 Bordeaux, 18 May 1969, Stade Yves-du-Manoir, Colombes, attendance 39,460, referee Roger Machin. Scorers: Papin o.g. 82', Yegba Maya 89'. No XIs on the page. Semi-finals: Angers 0-0 Marseille and Paris-Sedan 0-0 Bordeaux (26 April), replays Bordeaux 4-3 Sedan (3 May; Chorda 10' pen., 77', Petyt 48', Ruiter 69'; Salem 28', Dellamore 47', Levavasseur 58') and Marseille 2-1 Angers (4 May; Magnusson 11', Bonnel 90'; Deloffre 16')."
+  },
+  {
+    "id": "press-1970-0531-coupe-de-france-final-saint-etienne-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-05-31",
+    "effective": "1970-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0531-coupe-de-france-final-saint-etienne-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Coupe_de_France"
+    ],
+    "notes": "R-185: 1969-70 Coupe de France final: Saint-Etienne 5-0 Nantes, 31 May 1970, Stade Yves-du-Manoir, Colombes, attendance 32,894, referee Robert Helies. Scorers: Parizon 26', Bereta 40', Herbin 51', Revelli 74', 87' (Saint-Etienne completed the league and cup double). No XIs on the page. Semi-finals (9 and 15 May 1970): Rennes 0-1 Saint-Etienne (Keita 4'), Saint-Etienne 1-1 Rennes (Larque 10'; Lenoir 79'); Valenciennes 0-2 Nantes (Levavasseur 66', Gondet 69'), Nantes 0-0 Valenciennes."
+  },
+  {
+    "id": "press-1967-0709-taca-de-portugal-final-vitoria-setubal-academica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-07-09",
+    "effective": "1967-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0709-taca-de-portugal-final-vitoria-setubal-academica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-185: 1966-67 Taca de Portugal final: Vitoria de Setubal 3-2 Academica de Coimbra after extra time, 9 July 1967, Estadio Nacional, Oeiras, referee Heliodoro Garcia (Lisbon). Scorers: Celestino 5', Ernesto 117' (Academica); Jose Maria 43', Guerreiro 97', Joao 144' (Setubal; the 144th minute is as printed, which cannot be a minute of a 120-minute match, so treat the minute as unverified). No XIs, no attendance, no replay on the page."
+  },
+  {
+    "id": "press-1968-0616-taca-de-portugal-final-porto-vitoria-setubal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-16",
+    "effective": "1968-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0616-taca-de-portugal-final-porto-vitoria-setubal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-185: 1967-68 Taca de Portugal final: Porto 2-1 Vitoria de Setubal, 16 June 1968, Estadio Nacional, Oeiras, referee Joaquim Campos (Lisbon). Scorers: Valdemar 15', Nobrega 23' (Porto); Pedras 5' (Setubal). No XIs, attendance or replay on the page."
+  },
+  {
+    "id": "press-1969-0622-taca-de-portugal-final-benfica-academica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-22",
+    "effective": "1969-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0622-taca-de-portugal-final-benfica-academica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-185: 1968-69 Taca de Portugal final: Benfica 2-1 Academica de Coimbra after extra time, 22 June 1969, Estadio Nacional, Oeiras, referee Ismael Baltazar (Setubal). Scorers: Simoes 85', Eusebio 109' (Benfica); Antonio 1' (Academica). No XIs, attendance or replay on the page."
+  },
+  {
+    "id": "press-1967-0630-belgian-first-division-1966-67-anderlecht-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-belgian-first-division-1966-67-anderlecht-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Belgian_First_Division"
+    ],
+    "notes": "R-185: 1966-67 Belgian First Division final table (P W D L GF GA Pts): Anderlecht 30 20 7 3 63 12 47; Club Brugge 30 21 3 6 62 33 45; RFC Liege 30 16 7 7 43 27 39; Standard Liege 30 15 7 8 50 34 37; Royal Antwerp 30 11 10 9 34 27 32; Sint-Truidense 30 12 7 11 43 41 31; Waregem 30 9 12 9 28 27 30; Daring Club Bruxelles 30 8 11 11 41 47 27; Lierse 30 9 8 13 34 39 26; Beerschot 30 9 8 13 47 55 26; Beringen 30 7 12 11 43 46 26; KV Mechelen 30 7 12 11 36 45 26; Racing White 30 7 11 12 35 48 25; Charleroi 30 7 11 12 32 49 25; La Gantoise 30 7 8 15 31 56 22; Tilleur-Saint-Nicolas 30 6 4 20 26 62 16. Champions Anderlecht. The page marks La Gantoise (15th) as relegated and does not mark Tilleur-Saint-Nicolas (16th), so which clubs went down is unclear on the page. No top scorer on the page. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0630-belgian-first-division-1967-68-anderlecht-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-belgian-first-division-1967-68-anderlecht-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Belgian_First_Division"
+    ],
+    "notes": "R-185: 1967-68 Belgian First Division final table (P W D L GF GA Pts): Anderlecht 30 20 6 4 67 24 46; Club Brugge 30 19 7 4 53 21 45; Standard Liege 30 16 8 6 53 31 40; Waregem 30 14 8 8 42 35 36; Sint-Truidense 30 14 6 10 52 38 34; Beerschot 30 11 7 12 42 38 29; Lierse 30 12 3 15 50 66 27; Charleroi 30 11 5 14 33 39 27; Daring Club Bruxelles 30 11 5 14 39 54 27; RFC Liege 30 10 7 13 32 41 27; Racing White 30 9 9 12 41 44 27; Beringen 30 11 4 15 42 50 26; Beveren 30 9 7 14 30 42 25; KV Mechelen 30 9 5 16 32 41 23; Royal Antwerp 30 6 9 15 23 42 21; ROC Charleroi-Marchienne 30 8 4 18 29 54 20. Champions Anderlecht. The page marks Royal Antwerp (15th) as relegated. No top scorer on the page. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1969-0630-belgian-first-division-1968-69-standard-liege-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-belgian-first-division-1968-69-standard-liege-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Belgian_First_Division"
+    ],
+    "notes": "R-185: 1968-69 Belgian First Division final table (P W D L GF GA Pts): Standard Liege 30 19 7 4 62 18 45; Charleroi 30 17 6 7 42 26 40; Lierse 30 13 10 7 49 36 36; Anderlecht 30 12 12 6 59 33 36; Club Brugge 30 13 9 8 55 33 35; Beveren 30 12 9 9 45 44 33; Sint-Truidense 30 11 11 8 44 41 33; Waregem 30 12 5 13 50 50 29; Beringen 30 10 9 11 32 41 29; RFC Liege 30 12 4 14 35 44 28; La Gantoise 30 8 12 10 33 39 28; Union Saint-Gilloise 30 8 9 13 30 42 25; Racing White 30 8 9 13 29 43 25; Beerschot 30 8 7 15 39 51 23; KV Mechelen 30 6 8 16 32 57 20; Daring Club Bruxelles 30 5 5 20 27 65 15. Champions Standard Liege. The page marks KV Mechelen (15th) as relegated and does not mark Daring Club Bruxelles (16th). No top scorer on the page. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1970-0630-belgian-first-division-1969-70-standard-liege-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-belgian-first-division-1969-70-standard-liege-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Belgian_First_Division"
+    ],
+    "notes": "R-185: 1969-70 Belgian First Division final table (P W D L GF GA Pts): Standard Liege 30 22 5 3 64 24 49; Club Brugge 30 20 5 5 75 36 45; La Gantoise 30 16 7 7 49 35 39; Anderlecht 30 15 6 9 64 29 36; Beveren 30 14 8 8 45 29 36; Beerschot 30 14 7 9 42 26 35; Lierse 30 12 8 10 39 42 32; Racing White 30 10 10 10 36 41 30; Charleroi 30 13 3 14 42 43 29; Waregem 30 8 9 13 35 51 25; RFC Liege 30 8 7 15 34 44 23; Sint-Truidense 30 8 7 15 36 57 23; Crossing Schaerbeek 30 8 7 15 29 50 23; Union Saint-Gilloise 30 6 10 14 26 45 22; Beringen 30 4 10 16 27 49 18; Oostende 30 4 7 19 24 66 15. Champions Standard Liege. The page labels a relegation to Division II between the Beringen and Oostende rows without saying clearly which clubs went down. No top scorer on the page. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects.  Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1968-0523-cup-winners-cup-final-milan-hamburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-23",
+    "effective": "1968-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0523-cup-winners-cup-final-milan-hamburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-185: 1967-68 European Cup Winners' Cup final: Milan 2-0 Hamburger SV, 23 May 1968 (19:00), Feijenoord Stadion, Rotterdam, attendance 53,276 (infobox 53,000), referee Jose Maria Ortiz de Mendibil (Spain). Scorer: Kurt Hamrin 3', 19'. Half-time score not on the page. Milan (manager Nereo Rocco, captain Gianni Rivera): Cudicini, Anquilletti, Schnellinger, Rosato, Scala, Trapattoni, Lodetti, Hamrin, Sormani, Rivera, Prati. Hamburg (manager Kurt Koch, captain Uwe Seeler): Arkoc, Sandmann, Schulz, Horst, Kurbjuhn, Dieckmann, Kramer, Bernd Dorfel, Seeler, Honig, Charly Dorfel. The page prints the Hamburg XI under a Milan heading (layout error); assigned by order, manager and captain. No substitutes listed. The semi-final Hamburg v Cardiff City is British (staged elsewhere)."
+  },
+  {
+    "id": "press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-21",
+    "effective": "1969-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-185: 1968-69 European Cup Winners' Cup final: Slovan Bratislava 3-2 Barcelona, 21 May 1969 (19:00), St. Jakob Stadium, Basel, attendance 19,478, referee Laurens van Ravens (Netherlands). Scorers: Cvetler 2', Hrivnak 30', Jan Capkovic 42' (Slovan); Zaldua 16', Rexach 52' (Barcelona). Half-time score not on the page. Slovan (manager Michal Vican, captain Alexander Horvath): Vencel, Fillo, Hrivnak, Zlocha, Horvath, Hrdlicka, Cvetler, Moder, Jozef Capkovic, Jokl, Jan Capkovic; substitute Bizon for Moder 67'. Barcelona (manager Salvador Artigas, captain Ferran Olivella): Sadurni, Franch, Eladio, Rife, Olivella, Zabalza, Pellicer, Castro, Zaldua, Fuste, Rexach; substitutes Chus Pereda for Franch 11', Jorge Mendonca for Castro 46'."
+  },
+  {
+    "id": "press-1967-0702-copa-del-generalisimo-final-valencia-athletic-bilbao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-07-02",
+    "effective": "1967-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0702-copa-del-generalisimo-final-valencia-athletic-bilbao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: 1967 Copa del Generalisimo final: Valencia 2-1 Athletic Bilbao, 2 July 1967 (20:00), Santiago Bernabeu, Madrid, attendance 100,000, referee Jaime Oliva. Scorers: Jara 45', Paquito 55' (Valencia); Argoitia 63' (Athletic). Half-time not on the page. The page prints the XIs under swapped headings; assigned by scorers and managers. Valencia (manager Edmundo Suarez 'Mundo', captain Roberto): Abelardo, Juan Sol, Manuel Mestre, Tatono, Paquito, Roberto, Poli, Vicente Guillot, Waldo, Jose Claramunt, Vicente Jara. Athletic (manager Agustin Gainza, captain Jose Orue): Iribar, Orue, Echeberria, Aranguren, Zugazaga, Larrauri, Inaki Saez, Argoitia, Arieta, Uriarte, Txetxu Rojo. No substitutes listed."
+  },
+  {
+    "id": "press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-07-11",
+    "effective": "1968-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: 1968 Copa del Generalisimo final (the 'bottle final'): Barcelona 1-0 Real Madrid, 11 July 1968 (21:00), Santiago Bernabeu, Madrid, attendance 100,000, referee Antonio Rigo. Scorer: Zunzunegui o.g. 6'. Half-time not on the page. Headings are swapped on the page; assigned by the own goal. Barcelona (manager Salvador Artigas, captain Zaldua): Sadurni, Antonio Torres, Gallego, Eladio, Zabalza, Fuste, Rife, Zaldua, Mendonca, Pereda, Rexach. Real Madrid (manager Miguel Munoz, captain Miera): Betancort, Miera, Zunzunegui, Sanchis, Pirri, Zoco, Serena, Jose Luis, Amancio, Grosso, Miguel Perez. No substitutes listed."
+  },
+  {
+    "id": "press-1969-0615-copa-del-generalisimo-final-athletic-bilbao-elche",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-15",
+    "effective": "1969-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0615-copa-del-generalisimo-final-athletic-bilbao-elche",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: 1969 Copa del Generalisimo final: Athletic Bilbao 1-0 Elche, 15 June 1969 (20:00), Santiago Bernabeu, Madrid, attendance 120,000, referee Antonio Camacho. Scorer: Arieta 82'. Half-time not on the page. Headings swapped on the page; assigned by the scorer, the managers and the Elche manager's nationality. Athletic (manager Rafael Iriondo, captain Echeberria): Iribar, Inaki Saez, Echeberria, Aranguren, Igartua, Larrauri, Argoitia, Uriarte, Arieta, Javier Clemente, Txetxu Rojo. Elche (manager Roque Maspoli; no club record, so no squad is staged): Araquistain, Ballester, Iborra, Ricardo Gonzalez, Lezcano, Llompart, Asensi, Curro, Vava II, Serena, Casco. No substitutes listed."
+  },
+  {
+    "id": "press-1970-0628-copa-del-generalisimo-final-real-madrid-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-28",
+    "effective": "1970-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0628-copa-del-generalisimo-final-real-madrid-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: 1970 Copa del Generalisimo final: Real Madrid 3-1 Valencia, 28 June 1970 (20:00), Camp Nou, Barcelona, attendance 80,000, referee Jose Maria Ortiz de Mendibil. Scorers: Pirri 34' pen., Planelles 60', Fleitas 65' (Real Madrid); Jara 38' pen. (Valencia). Half-time not on the page. Headings swapped on the page; assigned by scorers and managers. Real Madrid (manager Miguel Munoz, captain Gento): Junquera, Jose Luis, Gregorio Benito, Zoco, Sanchis, Toni Grande, Pirri, Velazquez, Amancio, Grosso, Gento; substitutes Fleitas for Grosso 10', Planelles for Amancio 19'. Valencia (manager Enrique Buque, captain Paquito): Abelardo, Tatono, Anibal Perez, Juan Sol, Anton, Claramunt I, Paquito, Jose Nebot, Vicente Jara, Poli, Fernando Ansola; substitute Jose Ramon Fuertes for Poli 71'."
+  },
+  {
+    "id": "press-1967-0610-dfb-pokal-final-bayern-munich-hamburger-sv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-10",
+    "effective": "1967-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0610-dfb-pokal-final-bayern-munich-hamburger-sv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_DFB-Pokal"
+    ],
+    "notes": "R-185: 1966-67 DFB-Pokal final: Bayern Munich 4-0 Hamburger SV, 10 June 1967 (16:00), Neckarstadion, Stuttgart, attendance 68,000, referee Karl Niemeyer (Bad Godesberg). Scorers: Muller 23', 76', Ohlhauser 72', Brenninger 85' pen. No XIs on the page. Semi-finals (6 May 1967): Hamburg 3-1 Alemannia Aachen (Pohlschmidt 24', C. Dorfel 29', B. Dorfel 90'; Hermandung 29'; attendance 34,000); Bayern 3-1 1860 Munich (Ohlhauser 63', 75', Kupferschmidt 65'; Brundl 78'; attendance 42,000)."
+  },
+  {
+    "id": "press-1968-0609-dfb-pokal-final-koln-vfl-bochum",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-09",
+    "effective": "1968-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0609-dfb-pokal-final-koln-vfl-bochum",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_DFB-Pokal"
+    ],
+    "notes": "R-185: 1967-68 DFB-Pokal final: 1. FC Koln 4-1 VfL Bochum, 9 June 1968 (16:00), Sudweststadion, Ludwigshafen, attendance 60,000, referee Karl Riegg (Augsburg). Scorers: Jablonski o.g. 22', Ruhl 38', 57', Lohr 70'; Bottcher 37' (Bochum). No XIs on the page. Semi-finals: Koln 3-0 Borussia Dortmund (3 May 1968, attendance 53,000; Thielen 11', Lohr 24', 58'); Bochum 2-1 Bayern Munich (15 May, Bochum, attendance 40,000; Jansen 5', Balte 56'; Ohlhauser 90')."
+  },
+  {
+    "id": "press-1969-0614-dfb-pokal-final-bayern-munich-schalke-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-14",
+    "effective": "1969-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0614-dfb-pokal-final-bayern-munich-schalke-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_DFB-Pokal"
+    ],
+    "notes": "R-185: 1968-69 DFB-Pokal final: Bayern Munich 2-1 Schalke 04, 14 June 1969 (16:00), Waldstadion, Frankfurt, attendance 64,000, referee Helmut Fritz (Ludwigshafen). Scorers: Gerd Muller 12', 35'; Pohlschmidt 20' (Schalke). No XIs on the page. Semi-finals: Bayern 2-0 1. FC Nurnberg (3 May 1969); Kaiserslautern 1-1 Schalke after extra time (3 May), replay Schalke 3-1 Kaiserslautern (13 May)."
+  },
+  {
+    "id": "press-1970-0829-dfb-pokal-final-kickers-offenbach-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-08-29",
+    "effective": "1970-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0829-dfb-pokal-final-kickers-offenbach-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_DFB-Pokal"
+    ],
+    "notes": "R-185: 1969-70 DFB-Pokal final: Kickers Offenbach 2-1 1. FC Koln, 29 August 1970 (16:00), Niedersachsenstadion, Hanover, attendance 50,000, referee Gerhard Schulenburg (Hamburg). Scorers: Winkler 27', Gecks 64' (Offenbach); Lohr 73' (the page prints no team; the score makes it Koln). No XIs on the page. Semi-finals (19 August 1970): Alemannia Aachen 0-4 Koln; Offenbach 4-2 Nurnberg after extra time."
+  },
+  {
+    "id": "press-1967-0614-coppa-italia-final-milan-padova",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-14",
+    "effective": "1967-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0614-coppa-italia-final-milan-padova",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Coppa_Italia"
+    ],
+    "notes": "R-185: 1966-67 Coppa Italia final: Milan 1-0 Padova, 14 June 1967, Stadio Olimpico, Rome, referee Mario Bernardis. Scorer: Amarildo 49' (Milan's first Coppa Italia). Semi-finals (single matches, no dates on the page): Juventus 1-2 Milan after extra time; Padova 3-2 Internazionale."
+  },
+  {
+    "id": "press-1968-0630-coppa-italia-1967-68-torino-winners",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-coppa-italia-1967-68-torino-winners",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Coppa_Italia"
+    ],
+    "notes": "R-185: 1967-68 Coppa Italia: Torino won (third title) by finishing first in the final group, 9 points from 3 wins and 3 draws, 9 goals for and 2 against; Milan 7 points, Internazionale 4, Bologna 4. Quarter-finals, two legs (Serie B side first): Bari 2-5 Milan (1-1, 1-4); Catanzaro 0-2 Torino (0-0, 0-2); Reggina 2-7 Bologna (2-3, 0-4); Pisa 1-2 Internazionale (1-1, 0-1). Top scorer Lucio Mujesan (Bari), 6. The page gives no date, no scorers and no final match; dated by season."
+  },
+  {
+    "id": "press-1969-0629-coppa-italia-1968-69-roma-winners",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-29",
+    "effective": "1969-06-29",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0629-coppa-italia-1968-69-roma-winners",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Coppa_Italia"
+    ],
+    "notes": "R-185: 1968-69 Coppa Italia: Roma won (second title) by finishing first in the final group with 9 points; Cagliari 6, Foggia 5, Torino 4. Quarter-finals (aggregate, legs): Torino 2-0 Milan (1-0, 1-0); Brescia 1-3 Roma (1-0, 0-3); Foggia 4-1 Napoli (2-1, 2-0); Cagliari 2-1 Juventus (1-0, 1-1). Top scorers Gigi Riva (Cagliari) 8, Joaquin Peiro (Roma) 6, Nello Saltutti (Foggia) 5, Carlo Facchin (Torino) 4. The page gives no dates for the final stage; dated by season."
+  },
+  {
+    "id": "press-1970-0520-coppa-italia-1969-70-bologna-winners",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-05-20",
+    "effective": "1970-05-20",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0520-coppa-italia-1969-70-bologna-winners",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Coppa_Italia"
+    ],
+    "notes": "R-185: 1969-70 Coppa Italia: Bologna won (first title) by finishing first in the final group (P W D L GF GA Pts): Bologna 6 4 1 1 11 2 9; Torino 6 4 0 2 9 6 8; Cagliari 6 1 3 2 5 9 5; Varese 6 0 2 4 2 10 2 (checked in code: 2W+D = points, wins = losses = 9, goals for = goals against = 27). Tournament ran 30 August 1969 to 20 May 1970. Top scorers Giuseppe Savoldi (Bologna) 6, Giacomo Bulgarelli (Bologna) 5, Emiliano Mondonico (Torino) 4, Luigi Riva (Cagliari) 4. Individual scores of the final group not on the page."
+  },
+  {
+    "id": "press-1968-0605-euro-1968-semi-final-italy-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-05",
+    "effective": "1968-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0605-euro-1968-semi-final-italy-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://es.wikipedia.org/wiki/Eurocopa_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 semi-final: Italy 0-0 Soviet Union after extra time, 5 June 1968 (18:00), Stadio San Paolo, Naples, attendance 68,582 (es.wikipedia 68,600), referee Kurt Tschenscher (West Germany). No goals; Italy went through on a coin toss (the page: 'Italy won on coin toss'). The other semi-final, Yugoslavia 1-0 England (Dzajic 86'), and the third-place match v England are British and staged elsewhere. No XIs printed on either page for this match."
+  },
+  {
+    "id": "press-1968-0608-euro-1968-final-italy-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-08",
+    "effective": "1968-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0608-euro-1968-final-italy-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://es.wikipedia.org/wiki/Eurocopa_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final: Italy 1-1 Yugoslavia after extra time, 8 June 1968 (21:15), Stadio Olimpico, Rome, attendance 68,817, referee Gottfried Dienst (Switzerland). Scorers: Dzajic 39' (Yugoslavia); Domenghini 80' (Italy). Replay on 10 June. Italy (manager Ferruccio Valcareggi, captain Giacinto Facchetti), numbers as printed: 22 Zoff, 7 Castano, 5 Burgnich, 12 Guarneri, 10 Facchetti, 9 Domenghini, 14 Lodetti, 11 Ferrini, 13 Juliano, 2 Anastasi, 16 Prati. Yugoslavia (manager Rajko Mitic, captain Mirsad Fazlagic): 1 Pantelic, 6 Holcer, 2 Fazlagic, 5 Paunovic, 3 Damjanovic, 15 Pavlovic, 21 Trivic, 10 Acimovic, 7 Petkovic, 11 Dzajic, 9 Musemic. The XIs come from the English page only (the Italian and Spanish pages print none); the printed numbers do not follow the usual shirt-number order, so treat as unverified. No substitutes printed."
+  },
+  {
+    "id": "press-1968-0610-euro-1968-final-replay-italy-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-10",
+    "effective": "1968-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0610-euro-1968-final-replay-italy-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://es.wikipedia.org/wiki/Eurocopa_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final replay: Italy 2-0 Yugoslavia, 10 June 1968 (21:15), Stadio Olimpico, Rome, attendance 32,886 (the match summary prints 32,866), referee Jose Maria Ortiz de Mendibil (Spain). Scorers: Riva 12', Anastasi 31'. Italy won their first European title. Italy (Valcareggi, captain Facchetti; five changes from the final), numbers as printed: 22 Zoff, 20 Salvadore, 12 Guarneri, 19 Rosato, 5 Burgnich, 10 Facchetti, 15 Mazzola, 8 De Sisti, 9 Domenghini, 2 Anastasi, 17 Riva. Yugoslavia (Mitic, captain Fazlagic; one change, Hosic for Petkovic): 1 Pantelic, 6 Holcer, 2 Fazlagic, 5 Paunovic, 3 Damjanovic, 15 Pavlovic, 21 Trivic, 10 Acimovic, 22 Hosic, 11 Dzajic, 9 Musemic. English page only; unverified."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-1-spain-czechoslovakia-turkey",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "spain",
+        "czech-republic",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-1-spain-czechoslovakia-turkey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 1 results: Spain 2-1 Czechoslovakia, Czechoslovakia 1-0 Spain, Spain 2-0 Turkey, Turkey 0-0 Spain, Czechoslovakia 3-0 Turkey, Turkey 0-0 Czechoslovakia. Spain won the group (6 played, 3 won, 2 drawn, 1 lost, 6-2, 8 points) ahead of Czechoslovakia (7) with the Republic of Ireland third; Spain then met England in the quarter-final (British, staged elsewhere). The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-2-bulgaria-portugal-sweden-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "portugal",
+        "sweden",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-2-bulgaria-portugal-sweden-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 2 results: Bulgaria 1-0 Portugal, Portugal 0-0 Bulgaria, Bulgaria 3-0 Sweden, Sweden 0-2 Bulgaria, Bulgaria 4-2 Norway, Norway 0-0 Bulgaria, Portugal 1-2 Sweden, Sweden 1-1 Portugal, Portugal 2-1 Norway, Norway 1-2 Portugal, Sweden 5-2 Norway, Norway 3-1 Sweden. Table (P W D L GF-GA Pts): Bulgaria 6 4 2 0 10-2 10; Portugal 6 2 2 2 6-6 6; Sweden 6 2 1 3 9-12 5; Norway 6 1 1 4 9-14 3. Bulgaria qualified for the quarter-final v Italy. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-3-soviet-union-greece-austria-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "russia",
+        "greece",
+        "austria",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-3-soviet-union-greece-austria-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 3 results: Soviet Union 4-0 Greece, Greece 0-1 Soviet Union, Soviet Union 4-3 Austria, Austria 1-0 Soviet Union, Soviet Union 2-0 Finland, Finland 2-5 Soviet Union, Greece 4-1 Austria, Austria v Greece abandoned at 1-1 in the 86th minute after a crowd disturbance and declared void, Greece 2-1 Finland, Finland 1-1 Greece, Austria 2-1 Finland, Finland 0-0 Austria. Table: Soviet Union 6 5 0 1 16-6 10; Greece 5 2 1 2 7-8 5; Austria 5 2 1 2 7-9 5; Finland 6 0 2 4 5-12 2. Soviet Union qualified for the quarter-final v Hungary. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-4-yugoslavia-west-germany-albania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "serbia",
+        "germany",
+        "albania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-4-yugoslavia-west-germany-albania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 4 results: Yugoslavia 1-0 West Germany, West Germany 3-1 Yugoslavia, Yugoslavia 4-0 Albania, Albania 0-2 Yugoslavia, West Germany 6-0 Albania, Albania 0-0 West Germany. Table: Yugoslavia 4 3 0 1 8-3 6; West Germany 4 2 1 1 9-2 5; Albania 4 0 1 3 0-12 1. Yugoslavia qualified for the quarter-final v France. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-5-hungary-east-germany-netherlands-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "hungary",
+        "germany",
+        "netherlands",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-5-hungary-east-germany-netherlands-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 5 results: Hungary 3-1 East Germany, East Germany 1-0 Hungary, Hungary 2-1 Netherlands, Netherlands 2-2 Hungary, Hungary 6-0 Denmark, Denmark 0-2 Hungary, East Germany 4-3 Netherlands, Netherlands 1-0 East Germany, East Germany 3-2 Denmark, Denmark 1-1 East Germany, Netherlands 2-0 Denmark, Denmark 3-2 Netherlands. Table: Hungary 6 4 1 1 15-5 9; East Germany 6 3 1 2 10-10 7; Netherlands 6 2 1 3 11-11 5; Denmark 6 1 1 4 6-16 3. Hungary qualified for the quarter-final v Soviet Union. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-6-italy-romania-switzerland-cyprus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "italy",
+        "romania",
+        "switzerland",
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-6-italy-romania-switzerland-cyprus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 6 results: Italy 3-1 Romania, Romania 0-1 Italy, Italy 4-0 Switzerland, Switzerland 2-2 Italy, Italy 5-0 Cyprus, Cyprus 0-2 Italy, Romania 4-2 Switzerland, Switzerland 7-1 Romania, Romania 7-0 Cyprus, Cyprus 1-5 Romania, Switzerland 5-0 Cyprus, Cyprus 2-1 Switzerland. Table: Italy 6 5 1 0 17-3 11; Romania 6 3 0 3 18-14 6; Switzerland 6 2 1 3 17-13 5; Cyprus 6 1 0 5 3-25 2. Italy qualified for the quarter-final v Bulgaria. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-group-7-france-belgium-poland-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium",
+        "poland",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-group-7-france-belgium-poland-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying, group 7 results: France 1-1 Belgium, Belgium 2-1 France, France 2-1 Poland, Poland 1-4 France, France 3-1 Luxembourg, Luxembourg 0-3 France, Belgium 2-4 Poland, Poland 3-1 Belgium, Belgium 3-0 Luxembourg, Luxembourg 0-5 Belgium, Poland 4-0 Luxembourg, Luxembourg 0-0 Poland. Table: France 6 4 1 1 14-6 9; Belgium 6 3 1 2 14-9 7; Poland 6 3 1 2 13-9 7; Luxembourg 6 0 1 5 1-18 1. France qualified for the quarter-final v Yugoslavia. The page prints no match dates, venues or scorers for the group games (dated by the day the group was decided); matches v England, Scotland, Wales, Northern Ireland and Ireland are left out, so the printed group tables (which include those sides) are not repeated."
+  },
+  {
+    "id": "press-1968-0420-euro-1968-qualifying-quarter-final-italy-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-04-20",
+    "effective": "1968-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0420-euro-1968-qualifying-quarter-final-italy-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying quarter-final: Italy beat Bulgaria 4-3 on aggregate (Bulgaria 3-2 Italy, Italy 2-0 Bulgaria; home-first order derived from the page's match links; one Italy goal was an own goal by Dimitar Penev). Italy qualified on 20 April 1968 as hosts. Leg dates and venues are not on the page."
+  },
+  {
+    "id": "press-1968-0511-euro-1968-qualifying-quarter-final-soviet-union-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-euro-1968-qualifying-quarter-final-soviet-union-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying quarter-final: Soviet Union beat Hungary 3-2 on aggregate (Hungary 2-0 Soviet Union, Soviet Union 3-0 Hungary; one Hungary goal was an own goal by Erno Solymosi). Decided 11 May 1968. Leg dates and venues are not on the page."
+  },
+  {
+    "id": "press-1968-0424-euro-1968-qualifying-quarter-final-yugoslavia-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-04-24",
+    "effective": "1968-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0424-euro-1968-qualifying-quarter-final-yugoslavia-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+    ],
+    "notes": "R-185: UEFA Euro 1968 qualifying quarter-final: Yugoslavia beat France 6-2 on aggregate (France 1-1 Yugoslavia, Yugoslavia 5-1 France). Decided 24 April 1968. Leg dates, venues and scorers are not on the page."
   }
 ]

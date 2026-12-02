@@ -3968,5 +3968,15 @@
       "https://en.wikipedia.org/wiki/Willie_Wallace_(footballer,_born_1940)"
     ],
     "notes": "PM (R-183 flag): the Hearts placeholder from R-171 is probably the 1940-born Hearts and Celtic forward; check the Hearts seasons before merging."
+  },
+  {
+    "keep": "paco-gento-1933",
+    "drop": "francisco-gento-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Gento"
+    ],
+    "notes": "PM (R-185 flag): Francisco (Paco) Gento, Real Madrid winger, born 1933; the 1865 placeholder is the same man.",
+    "applied": true
   }
 ]

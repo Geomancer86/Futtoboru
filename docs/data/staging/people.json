@@ -181456,9 +181456,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q493081",
-      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final",
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960"
     ],
-    "notes": "R-165: Real Madrid left-winger Francisco Gento; scored the second goal in the 1957 final (75') and the extra-time winner in the 1958 final (107'). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+    "notes": "R-165: Real Madrid left-winger Francisco Gento; scored the second goal in the 1957 final (75') and the extra-time winner in the 1958 final (107'). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). Merged duplicate francisco-gento-1865. R-170: in the XI printed for the 1960 Intercontinental Cup (ic60-rma); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
   },
   {
     "id": "enrique-mateos-1934",
@@ -189756,18 +189757,6 @@
     "id": "chus-herrera-1865",
     "firstName": "Chus",
     "lastName": "Herrera",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960"
-    ],
-    "notes": "R-170: in the XI printed for the 1960 Intercontinental Cup (ic60-rma); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned."
-  },
-  {
-    "id": "francisco-gento-1865",
-    "firstName": "Francisco",
-    "lastName": "Gento",
     "born": "1865",
     "country": "spain",
     "confidence": "placeholder",
@@ -208551,9 +208540,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Fabio_Cudicini",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. R-185: named in the XI/substitutes of ac-milan 1968-69 (XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco)); birth 1935-10-20 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1935-10-20 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan)."
   },
   {
     "id": "angelo-anquilletti-1943",
@@ -208564,9 +208555,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Angelo_Anquilletti",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. R-185: named in the XI/substitutes of ac-milan 1968-69 (XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco)); birth 1943-04-25 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1943-04-25 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan)."
   },
   {
     "id": "pierino-prati-1946",
@@ -208577,9 +208570,13 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Pierino_Prati",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. R-185: named in the XI/substitutes of ac-milan 1968-69 (XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan). R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1946-12-13 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
   },
   {
     "id": "giorgio-rognoni-1946",
@@ -208754,9 +208751,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Theo_van_Duivenbode",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final"
     ],
-    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg. R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1943-11-01 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
   },
   {
     "id": "franz-hasil-1944",
@@ -209335,5 +209333,1113 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
     ],
     "notes": "R-184: printed in Copa Libertadores 1970 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "gert-bals-1936",
+    "firstName": "Gert",
+    "lastName": "Bals",
+    "born": "1936-10-18",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1936-10-18 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "wim-suurbier-1945",
+    "firstName": "Wim",
+    "lastName": "Suurbier",
+    "born": "1945-01-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1945-01-16 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "barry-hulshoff-1946",
+    "firstName": "Barry",
+    "lastName": "Hulshoff",
+    "born": "1946-09-30",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1946-09-30 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "henk-groot-1938",
+    "firstName": "Henk",
+    "lastName": "Groot",
+    "born": "1938-04-22",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1938-04-22 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "ton-pronk-ajax-1865",
+    "firstName": "Ton",
+    "lastName": "Pronk",
+    "born": "1865-01-01",
+    "country": "netherlands",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "sjaak-swart-1938",
+    "firstName": "Sjaak",
+    "lastName": "Swart",
+    "born": "1938-07-03",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1938-07-03 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "inge-danielsson-1941",
+    "firstName": "Inge",
+    "lastName": "Danielsson",
+    "born": "1941-06-14",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1941-06-14 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "johan-cruyff-1947",
+    "firstName": "Johan",
+    "lastName": "Cruyff",
+    "born": "1947-04-25",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1947-04-25 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "piet-keizer-1943",
+    "firstName": "Piet",
+    "lastName": "Keizer",
+    "born": "1943-06-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1943-06-14 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "klaas-nuninga-1940",
+    "firstName": "Klaas",
+    "lastName": "Nuninga",
+    "born": "1940-11-07",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1940-11-07 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "bennie-muller-1938",
+    "firstName": "Bennie",
+    "lastName": "Muller",
+    "born": "1938-08-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ajax-amsterdam 1968-69 (1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46')); birth 1938-08-14 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ajax-amsterdam)."
+  },
+  {
+    "id": "nevio-scala-1947",
+    "firstName": "Nevio",
+    "lastName": "Scala",
+    "born": "1947-11-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of ac-milan 1967-68 (XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam)); birth 1947-11-22 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (ac-milan)."
+  },
+  {
+    "id": "ozcan-arkoc-1939",
+    "firstName": "Özcan",
+    "lastName": "Arkoç",
+    "born": "1939-10-02",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1939-10-02 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "helmut-sandmann-1944",
+    "firstName": "Helmut",
+    "lastName": "Sandmann",
+    "born": "1944-12-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1944-12-21 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "egon-horst-1938",
+    "firstName": "Egon",
+    "lastName": "Horst",
+    "born": "1938-11-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1938-11-25 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "holger-dieckmann-1943",
+    "firstName": "Holger",
+    "lastName": "Dieckmann",
+    "born": "1943-02-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1943-02-05 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "bernd-dorfel-1944",
+    "firstName": "Bernd",
+    "lastName": "Dörfel",
+    "born": "1944-12-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1944-12-18 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "franz-josef-honig-1942",
+    "firstName": "Franz-Josef",
+    "lastName": "Hönig",
+    "born": "1942-07-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); birth 1942-07-10 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (hamburger-sv)."
+  },
+  {
+    "id": "charly-dorfel-hamburg-1865",
+    "firstName": "Charly",
+    "lastName": "Dörfel",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of hamburger-sv 1967-68 (XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "josep-franch-barcelona-1865",
+    "firstName": "Josep",
+    "lastName": "Franch",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "joaquim-rife-1942",
+    "firstName": "Joaquim",
+    "lastName": "Rifé",
+    "born": "1942-02-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); birth 1942-02-04 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (fc-barcelona). R-185: named in the XI/substitutes of fc-barcelona 1967-68 (XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final); birth 1942-02-04 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (fc-barcelona)."
+  },
+  {
+    "id": "pedro-zabalza-barcelona-1865",
+    "firstName": "Pedro",
+    "lastName": "Zabalza",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of fc-barcelona 1967-68 (XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "carlos-pellicer-barcelona-1865",
+    "firstName": "Carlos",
+    "lastName": "Pellicer",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "santiago-castro-1947",
+    "firstName": "Santiago",
+    "lastName": "Castro",
+    "born": "1947-05-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); birth 1947-05-16 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (fc-barcelona)."
+  },
+  {
+    "id": "carles-rexach-1947",
+    "firstName": "Carles",
+    "lastName": "Rexach",
+    "born": "1947-01-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1968-69 (XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, ); birth 1947-01-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (fc-barcelona). R-185: named in the XI/substitutes of fc-barcelona 1967-68 (XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final); birth 1947-01-13 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (fc-barcelona)."
+  },
+  {
+    "id": "alexander-vencel-1944",
+    "firstName": "Alexander",
+    "lastName": "Vencel",
+    "born": "1944-02-08",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1944-02-08 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "jozef-fillo-1945",
+    "firstName": "Jozef",
+    "lastName": "Fillo",
+    "born": "1945-04-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-04-07 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "vladimir-hrivnak-1945",
+    "firstName": "Vladimír",
+    "lastName": "Hrivnák",
+    "born": "1945-04-23",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-04-23 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "jan-zlocha-1942",
+    "firstName": "Ján",
+    "lastName": "Zlocha",
+    "born": "1942-03-24",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1942-03-24 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "alexander-horvath-1938",
+    "firstName": "Alexander",
+    "lastName": "Horváth",
+    "born": "1938-12-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1938-12-28 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "ivan-hrdlicka-1943",
+    "firstName": "Ivan",
+    "lastName": "Hrdlička",
+    "born": "1943-11-20",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1943-11-20 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "ludovit-cvetler-1938",
+    "firstName": "Ľudovít",
+    "lastName": "Cvetler",
+    "born": "1938-09-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1938-09-17 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "ladislav-moder-1945",
+    "firstName": "Ladislav",
+    "lastName": "Móder",
+    "born": "1945-12-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-12-02 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "jozef-capkovic-1948",
+    "firstName": "Jozef",
+    "lastName": "Čapkovič",
+    "born": "1948-01-11",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1948-01-11 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "karol-jokl-1945",
+    "firstName": "Karol",
+    "lastName": "Jokl",
+    "born": "1945-08-29",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1945-08-29 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "jan-capkovic-1948",
+    "firstName": "Ján",
+    "lastName": "Čapkovič",
+    "born": "1948-01-11",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1948-01-11 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "bohumil-bizon-1949",
+    "firstName": "Bohumil",
+    "lastName": "Bizoň",
+    "born": "1949-03-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of slovan-bratislava 1968-69 (XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona); birth 1949-03-28 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (slovan-bratislava)."
+  },
+  {
+    "id": "abelardo-valencia-1865",
+    "firstName": "",
+    "lastName": "Abelardo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "juan-sol-valencia-1865",
+    "firstName": "Juan",
+    "lastName": "Sol",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "manuel-mestre-valencia-1865",
+    "firstName": "Manuel",
+    "lastName": "Mestre",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "tatono-valencia-1865",
+    "firstName": "",
+    "lastName": "Tatono",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "paquito-valencia-1865",
+    "firstName": "",
+    "lastName": "Paquito",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "roberto-valencia-1865",
+    "firstName": "",
+    "lastName": "Roberto",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "poli-valencia-1865",
+    "firstName": "",
+    "lastName": "Poli",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "vicente-guillot-1941",
+    "firstName": "Vicente",
+    "lastName": "Guillot",
+    "born": "1941-07-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); birth 1941-07-15 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (valencia-cf)."
+  },
+  {
+    "id": "waldo-valencia-1865",
+    "firstName": "",
+    "lastName": "Waldo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "jose-claramunt-1946",
+    "firstName": "José",
+    "lastName": "Claramunt",
+    "born": "1946-07-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); birth 1946-07-16 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (valencia-cf)."
+  },
+  {
+    "id": "vicente-jara-valencia-1865",
+    "firstName": "Vicente",
+    "lastName": "Jara",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1966-67 (XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "jesus-aranguren-1944",
+    "firstName": "Jesús",
+    "lastName": "Aranguren",
+    "born": "1944-12-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of athletic-club 1966-67 (XI of the 1967 Copa del Generalisimo final (lost 1-2 to Valencia); birth 1944-12-26 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club). R-185: named in the XI/substitutes of athletic-club 1968-69 (XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche); birth 1944-12-26 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club)."
+  },
+  {
+    "id": "inaki-saez-1943",
+    "firstName": "Iñaki",
+    "lastName": "Sáez",
+    "born": "1943-04-23",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1969_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of athletic-club 1966-67 (XI of the 1967 Copa del Generalisimo final (lost 1-2 to Valencia); birth 1943-04-23 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club). R-185: named in the XI/substitutes of athletic-club 1968-69 (XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche); birth 1943-04-23 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club)."
+  },
+  {
+    "id": "antonio-torres-barcelona-1865",
+    "firstName": "Antonio",
+    "lastName": "Torres",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of fc-barcelona 1967-68 (XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "fernando-zunzunegui-1943",
+    "firstName": "Fernando",
+    "lastName": "Zunzunegui",
+    "born": "1943-10-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1967-68 (XI of the 1968 Copa del Generalisimo final (lost 0-1 to Barcelona); birth 1943-10-05 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (madrid-fc)."
+  },
+  {
+    "id": "jose-luis-real-madrid-1865",
+    "firstName": "José",
+    "lastName": "Luis",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final",
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1967-68 (XI of the 1968 Copa del Generalisimo final (lost 0-1 to Barcelona); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder. R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "miguel-perez-real-madrid-1865",
+    "firstName": "Miguel",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1967-68 (XI of the 1968 Copa del Generalisimo final (lost 0-1 to Barcelona); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "jose-maria-igartua-1950",
+    "firstName": "José María",
+    "lastName": "Igartua",
+    "born": "1950-03-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of athletic-club 1968-69 (XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche); birth 1950-03-06 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club)."
+  },
+  {
+    "id": "javier-clemente-1950",
+    "firstName": "Javier",
+    "lastName": "Clemente",
+    "born": "1950-03-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of athletic-club 1968-69 (XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche); birth 1950-03-12 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (athletic-club)."
+  },
+  {
+    "id": "andres-junquera-real-madrid-1865",
+    "firstName": "Andrés",
+    "lastName": "Junquera",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "gregorio-benito-real-madrid-1865",
+    "firstName": "Gregorio",
+    "lastName": "Benito",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "toni-grande-real-madrid-1865",
+    "firstName": "Toni",
+    "lastName": "Grande",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "sebastian-fleitas-1947",
+    "firstName": "Sebastián",
+    "lastName": "Fleitas",
+    "born": "1947-02-25",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); birth 1947-02-25 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (madrid-fc)."
+  },
+  {
+    "id": "juan-planelles-1951",
+    "firstName": "Juan",
+    "lastName": "Planelles",
+    "born": "1951-01-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of madrid-fc 1969-70 (XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 ); birth 1951-01-26 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (madrid-fc)."
+  },
+  {
+    "id": "anibal-perez-valencia-1865",
+    "firstName": "Aníbal",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "anton-valencia-1865",
+    "firstName": "",
+    "lastName": "Antón",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "claramunt-i-valencia-1865",
+    "firstName": "Claramunt",
+    "lastName": "I",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "jose-nebot-valencia-1865",
+    "firstName": "José",
+    "lastName": "Nebot",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "fernando-ansola-1940",
+    "firstName": "Fernando",
+    "lastName": "Ansola",
+    "born": "1940-01-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); birth 1940-01-27 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding the club the page places him at (valencia-cf)."
+  },
+  {
+    "id": "jose-ramon-fuertes-valencia-1865",
+    "firstName": "José Ramón",
+    "lastName": "Fuertes",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_del_Generalísimo_final"
+    ],
+    "notes": "R-185: named in the XI/substitutes of valencia-cf 1969-70 (XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid); no qualifying Wikidata row (no exact label, or the club list holds no club a page places him at), placeholder."
+  },
+  {
+    "id": "dino-zoff-italy-euro-1865",
+    "firstName": "Dino",
+    "lastName": "Zoff",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "ernesto-castano-italy-euro-1865",
+    "firstName": "Ernesto",
+    "lastName": "Castano",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "pietro-anastasi-italy-euro-1865",
+    "firstName": "Pietro",
+    "lastName": "Anastasi",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "giancarlo-de-sisti-italy-euro-1865",
+    "firstName": "Giancarlo De",
+    "lastName": "Sisti",
+    "born": "1865-01-01",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "gigi-riva-1944",
+    "firstName": "Gigi",
+    "lastName": "Riva",
+    "born": "1944-11-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-185: Serie A top scorer for Cagliari 1966-67, 1968-69, 1969-70 (league events); birth 1944-11-07 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+  },
+  {
+    "id": "ilija-pantelic-yugoslavia-euro-1865",
+    "firstName": "Ilija",
+    "lastName": "Pantelić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "dragan-holcer-yugoslavia-euro-1865",
+    "firstName": "Dragan",
+    "lastName": "Holcer",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "mirsad-fazlagic-yugoslavia-euro-1865",
+    "firstName": "Mirsad",
+    "lastName": "Fazlagić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "blagoje-paunovic-yugoslavia-euro-1865",
+    "firstName": "Blagoje",
+    "lastName": "Paunović",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "milan-damjanovic-yugoslavia-euro-1865",
+    "firstName": "Milan",
+    "lastName": "Damjanović",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "miroslav-pavlovic-yugoslavia-euro-1865",
+    "firstName": "Miroslav",
+    "lastName": "Pavlović",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "dobrivoje-trivic-yugoslavia-euro-1865",
+    "firstName": "Dobrivoje",
+    "lastName": "Trivić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "jovan-acimovic-1948",
+    "firstName": "Jovan",
+    "lastName": "Aćimović",
+    "born": "1948-06-21",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_European_Cup"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1948-06-21 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). R-185: UEFA Euro 1968 final / replay XI (national side, no club record); birth 1948-06-21 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at). Placed at Red Star Belgrade by the 1969-70 European Cup second round (scorer v Vorwarts Berlin, 26 November 1969)."
+  },
+  {
+    "id": "ilija-petkovic-yugoslavia-euro-1865",
+    "firstName": "Ilija",
+    "lastName": "Petković",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "dragan-dzajic-yugoslavia-euro-1865",
+    "firstName": "Dragan",
+    "lastName": "Džajić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "vahidin-musemic-yugoslavia-euro-1865",
+    "firstName": "Vahidin",
+    "lastName": "Musemić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder. R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "idriz-hosic-yugoslavia-euro-1865",
+    "firstName": "Idriz",
+    "lastName": "Hošić",
+    "born": "1865-01-01",
+    "country": "serbia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968"
+    ],
+    "notes": "R-185: UEFA Euro 1968 final / replay XI (national side, no club record); no club a staged page places him at, so placeholder."
+  },
+  {
+    "id": "gerd-muller-1945",
+    "firstName": "Gerd",
+    "lastName": "Müller",
+    "born": "1945-11-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: Bundesliga top scorer for Bayern Munich 1966-67 to 1969-70 (league events); birth 1945-11-03 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
+  },
+  {
+    "id": "herve-revelli-1946",
+    "firstName": "Hervé",
+    "lastName": "Revelli",
+    "born": "1946-05-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Bundesliga",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-185: Saint-Etienne forward and French top scorer (league events, 1969-70 European Cup first round); birth 1946-05-05 from Wikidata via a SPARQL query on the exact English label (footballer, club list checked against the clubs a staged page places him at)."
   }
 ]
