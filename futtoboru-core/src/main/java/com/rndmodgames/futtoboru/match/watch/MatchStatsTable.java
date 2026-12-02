@@ -29,10 +29,22 @@ public final class MatchStatsTable extends VisTable {
         home.setColor(UiTheme.color(ink));
         VisLabel away = new VisLabel(awayName);
         away.setColor(UiTheme.color(ink));
-        add(home).width(UiTheme.size("col.club")).right();
-        add().width(UiTheme.size("col.value"));
-        add(away).width(UiTheme.size("col.club")).left().row();
         List<MatchStats.Row> unknown = stats.unknownRows(year);
+        // the centre column fits its widest stat name (capped at the club column; a longer name is cut with an ellipsis),
+        // so a label never draws over the away column (PT-FIX-STATS)
+        float centre = UiTheme.size("col.value");
+        for (MatchStats.Row row : MatchStats.rows(year)) {
+            if (!unknown.contains(row)) {
+                centre = Math.max(centre, new VisLabel(LanguageModLoader.getValue(row.labelKey())).getPrefWidth()
+                        + 2 * UiTheme.space("md"));
+            }
+        }
+        centre = Math.min(centre, UiTheme.size("col.club"));
+        home.setEllipsis(true);
+        away.setEllipsis(true);
+        add(home).width(UiTheme.size("col.club")).right();
+        add().width(centre);
+        add(away).width(UiTheme.size("col.club")).left().row();
         for (MatchStats.Row row : MatchStats.rows(year)) {
             if (unknown.contains(row)) {
                 continue;
@@ -40,11 +52,13 @@ public final class MatchStatsTable extends VisTable {
             int h = stats.value(row, true);
             int a = stats.value(row, false);
             boolean percent = row.percent();
-            add(value(h, percent, h > a, ink, soft)).right();
+            add(value(h, percent, h > a, ink, soft)).right().padRight(UiTheme.space("xs"));
             VisLabel label = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
             label.setColor(UiTheme.color(soft));
-            add(label).center().width(UiTheme.size("col.value"));
-            add(value(a, percent, a > h, ink, soft)).left().row();
+            label.setEllipsis(true);
+            label.setAlignment(com.badlogic.gdx.utils.Align.center);
+            add(label).center().width(centre);
+            add(value(a, percent, a > h, ink, soft)).left().padLeft(UiTheme.space("xs")).row();
         }
         String note = noCountLine(unknown);
         if (note != null) {
