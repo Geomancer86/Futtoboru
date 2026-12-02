@@ -24,3 +24,16 @@ Validated: `python tools/data/staging.py validate --incoming R-260` -> 0 errors;
 1. Wikidata births (club check, `p:P54/ps:P54`) for the MLS Cup 2003-06, A-League Grand Final and Athens-final men; club pages (en + es) for Pachuca, Toluca, Monterrey, Morelia, Enyimba, Al-Ittihad, Al Ain, Jeonbuk, Sydney FC, Gamba Osaka, Urawa, Maccabi Haifa and the MLS clubs.
 2. J.League 2003-04 stages/championships, K League tables, Israeli tables, A-League founding and finals series, Gold Cup 2003/2005 matches only if the brief later allows South American sides.
 3. CONCACAF Champions' Cup 2003-06 and the Copa Merconorte-style cups are not in any queue row.
+
+## Fold (R-260, 2026-12-02)
+- `incoming/R-260/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 231 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 6 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'nicolas-burdisso-1865', 'born', '"1981-04-12"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'nicolas-burdisso-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'carlos-tevez-1865', 'born', '"1984-02-05"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'carlos-tevez-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'clemente-rodriguez-1865', 'born', '"1981-07-31"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'clemente-rodriguez-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
