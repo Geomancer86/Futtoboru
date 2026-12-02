@@ -1,0 +1,56 @@
+[
+ {
+  "id": "toyo-industries-sc",
+  "name": "Toyo Industries",
+  "fullName": "Toyo Kogyo Soccer Club (Toyo Industries, later Mazda SC)",
+  "founded": 1938,
+  "country": "japan",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sanfrecce_Hiroshima",
+   "https://en.wikipedia.org/wiki/1965_Japan_Soccer_League",
+   "https://en.wikipedia.org/wiki/1966_Japan_Soccer_League"
+  ],
+  "notes": "R-181: founded in 1938 as the company team of Toyo Kogyo (now Mazda) in Hiroshima (the page names the city as the home town but gives no founding place); names printed: Toyo Kogyo Shukyu Club 1938-70 (football suspended 1943-46), Toyo Kogyo Soccer Club 1971-80, Mazda Sports Club Toyo Kogyo Soccer Club 1981-83, Mazda Sports Club Soccer Club 1984-85, Mazda Soccer Club 1986-92, Sanfrecce Hiroshima from 1992. One of the eight original clubs of the Japan Soccer League (1965); as Toyo Industries won the first JSL title in 1965 (12-2-0, 44-9, 26 points) and the second in 1966 (12-1-1, 43-6, 25 points), and the page says the side also won the Emperor's Cup, completing the first double in Japanese football (no year printed); in 1969 the club finished third in the Asian Club Championship, the first Japanese club to take part. Played earlier at the Hiroshima General Ground Main Stadium (dates not printed)."
+ },
+ {
+  "id": "hapoel-ramat-gan",
+  "name": "Hapoel Ramat Gan",
+  "fullName": "Hapoel Ramat Gan F.C.",
+  "founded": 1927,
+  "country": "israel",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hapoel_Ramat_Gan_Givatayim_F.C.",
+   "https://en.wikipedia.org/wiki/1963%E2%80%9364_Liga_Leumit"
+  ],
+  "notes": "R-181: founded in 1927 in Ramat Gan, in the Mandate era, by Jewish settlers. Relegated to the second division in 1959-60 after finishing bottom, promoted in 1962-63, and champions of 1963-64 (their first title, 17-6-5, 52-33, 40 points, one ahead of Maccabi Jaffa): the first team to win the title in its first season after promotion; the deciding match against Hapoel Petah Tikva on 28 March 1964 drew a record crowd of 9,000. City rival Hakoah Ramat Gan took the title the next season. Relegated at the end of 1968-69."
+ },
+ {
+  "id": "philadelphia-ukrainian-nationals",
+  "name": "Philadelphia Ukrainian Nationals",
+  "fullName": "Philadelphia Ukrainian Nationals",
+  "founded": 1950,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philadelphia_Ukrainian_Nationals",
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals",
+   "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+  ],
+  "notes": "R-181: founded in 1950 (infobox year; the page names no founding place, only that the club is based in Philadelphia, Pennsylvania). American Soccer League champions in 1960-61, 1961-62, 1962-63, 1963-64, 1967-68 and 1970 (the league page prints the 1962-63 and 1963-64 titles as their third and fourth). US Open Cup: the final list prints their wins in 1963 (1-0 after extra time over Los Angeles Armenians at Edison Field, Philadelphia, 4,000) and 1966 (their fourth cup, 1-0 and 3-0 over Orange County SC), and the runner-up place in 1964 (2-2 then 0-2 against Los Angeles Kickers); the club page's own honours list prints different seasons (1959-60, 1960-61, 1962-63, 1965-66), a conflict left as printed."
+ },
+ {
+  "id": "olympic-club-alexandria",
+  "name": "Olympic Club",
+  "fullName": "Olympic Club (Alexandria)",
+  "founded": 1905,
+  "country": "egypt",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympic_Club_(Egypt)",
+   "https://en.wikipedia.org/wiki/1965%E2%80%9366_Egyptian_Premier_League"
+  ],
+  "notes": "R-181: founded on 17 April 1905 as Red Star Club and renamed Olympic Club in 1924; based in Alexandria (the page gives no founding location). Egyptian Premier League champions once, in 1965-66 (13-4-4, 40-21, 30 points over 21 games, four ahead of Zamalek). In the 1967 African Cup of Champions Clubs it beat Al Hilal (Sudan) 4-1 on aggregate (3-1 home, 1-0 away) in the first round and withdrew from the second round against Saint George (Ethiopia) after the first leg, a footnote giving the Six-Day War as the reason."
+ }
+]

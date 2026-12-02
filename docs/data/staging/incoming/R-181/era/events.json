@@ -1,0 +1,3675 @@
+[
+ {
+  "id": "press-1963-0225-concacaf-1963-haiti-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-02-25",
+  "effective": "1963-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0225-concacaf-1963-haiti-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, qualifying round: Haiti 1-3 Netherlands Antilles. Jamaica (as listed). Goals: scorers not listed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0302-concacaf-1963-netherlands-antilles-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-02",
+  "effective": "1963-03-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0302-concacaf-1963-netherlands-antilles-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, qualifying round: Netherlands Antilles 1-0 Haiti. Jamaica (as listed). Goals: scorers not listed. Netherlands Antilles qualified (4-1 on aggregate). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0323-concacaf-1963-panama-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-23",
+  "effective": "1963-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0323-concacaf-1963-panama-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Panama 2-2 Guatemala. Estadio Flor Blanca, San Salvador. Goals: Vega 73' (pen.), Diaz Gaez 82'; Roldan 48', de Leon 59'. Referee Fernando Buergo (Mexico). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0323-concacaf-1963-el-salvador-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-23",
+  "effective": "1963-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0323-concacaf-1963-el-salvador-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: El Salvador 6-1 Nicaragua. Estadio Flor Blanca, San Salvador. Goals: Hernandez 4', Monge 21', 63', Ruiz 75', 87', Ruano 81'; Mendieta 89' (Nicaragua). Referee Juan Soto Paris (Costa Rica). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0325-concacaf-1963-honduras-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-25",
+  "effective": "1963-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0325-concacaf-1963-honduras-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Honduras 1-0 Nicaragua. Estadio Flor Blanca, San Salvador. Goals: Rodriguez Reyes 31'. Referee Ricardo Mendez (El Salvador). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0325-concacaf-1963-el-salvador-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-25",
+  "effective": "1963-03-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0325-concacaf-1963-el-salvador-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: El Salvador 1-1 Panama. Estadio Flor Blanca, San Salvador. Goals: Hernandez 87'; Velasco 82' (own goal, for Panama's score). Referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0327-concacaf-1963-guatemala-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-27",
+  "effective": "1963-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0327-concacaf-1963-guatemala-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Guatemala 3-1 Nicaragua. Estadio Flor Blanca, San Salvador. Goals: de Leon 14' (pen.), Ewing 71', Juarez 85'; Silva 39' (Nicaragua). Referee Fernando Buergo (Mexico). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0327-concacaf-1963-el-salvador-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-27",
+  "effective": "1963-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0327-concacaf-1963-el-salvador-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: El Salvador 2-2 Honduras. Estadio Flor Blanca, San Salvador. Goals: Reynosa 30', Hernandez 65'; Guerra 16', Suazo 27' (Honduras). Referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0329-concacaf-1963-panama-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-29",
+  "effective": "1963-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nicaragua",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0329-concacaf-1963-panama-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Panama 5-0 Nicaragua. Estadio Flor Blanca, San Salvador. Goals: Goyez 11', Valderrama 41', Santamaria 45', 58', Ponce 71'. Referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0329-concacaf-1963-honduras-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-29",
+  "effective": "1963-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0329-concacaf-1963-honduras-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Honduras 2-1 Guatemala. Estadio Flor Blanca, San Salvador. Goals: Barahona 28', Guerra 42'; Lopez Contreras 9' (Guatemala). Referee Juan Soto Paris (Costa Rica). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0331-concacaf-1963-honduras-panama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-31",
+  "effective": "1963-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0331-concacaf-1963-honduras-panama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: Honduras 1-0 Panama. Estadio Flor Blanca, San Salvador. Goals: Edwards 46'. Referee Carlos Luis Monge (Costa Rica). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0331-concacaf-1963-el-salvador-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-31",
+  "effective": "1963-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0331-concacaf-1963-el-salvador-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group A: El Salvador 1-1 Guatemala. Estadio Flor Blanca, San Salvador. Goals: Hernandez 24'; Pena 28' (Guatemala). Referee Fernando Buergo (Mexico). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0324-concacaf-1963-costa-rica-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-24",
+  "effective": "1963-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0324-concacaf-1963-costa-rica-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Costa Rica 6-0 Jamaica. Estadio Santaneco, Santa Ana. Goals: Marin 29', 35', Gamez 37', 77', Gonzalez 73', Vazquez 83'. Referee Jorge Mendez Montes de Oca (Guatemala). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0324-concacaf-1963-netherlands-antilles-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-24",
+  "effective": "1963-03-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0324-concacaf-1963-netherlands-antilles-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Netherlands Antilles 2-1 Mexico. Estadio Santaneco, Santa Ana. Goals: Delanoy 12', del Muro 80' (own goal, for Netherlands Antilles); Ortiz Camargo 24' (Mexico). Referee Jose Isabel Moran (Panama). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0328-concacaf-1963-mexico-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-28",
+  "effective": "1963-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0328-concacaf-1963-mexico-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Mexico 8-0 Jamaica. Estadio Santaneco, Santa Ana. Goals: Pereda 4', Garrido 17', Ortiz Camargo 27', 35' (pen.), Cuenca 49', Diaz 77', 88', Morales 80'. Referee Jose Urtecho Gutierrez (Nicaragua). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0328-concacaf-1963-costa-rica-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-28",
+  "effective": "1963-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0328-concacaf-1963-costa-rica-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Costa Rica 1-0 Netherlands Antilles. Estadio Santaneco, Santa Ana. Goals: Cordero 38' (pen.). Referee Pedro da Cunha (Brazil). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0330-concacaf-1963-costa-rica-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-30",
+  "effective": "1963-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0330-concacaf-1963-costa-rica-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Costa Rica 0-0 Mexico. Estadio Santaneco, Santa Ana. Goals: no goals. Referee Marco Tulio Carcamo (Honduras). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0330-concacaf-1963-netherlands-antilles-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-03-30",
+  "effective": "1963-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0330-concacaf-1963-netherlands-antilles-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, first round, Group B: Netherlands Antilles 2-1 Jamaica. Estadio Santaneco, Santa Ana. Goals: Briesen 8', D. Pablo 73'; Dunkley 24' (Jamaica). Referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0403-concacaf-1963-netherlands-antilles-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-03",
+  "effective": "1963-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0403-concacaf-1963-netherlands-antilles-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: Netherlands Antilles 4-1 Honduras. Estadio Flor Blanca, San Salvador. Goals: Testing 2', Sillie 21', Brandborg 75', 89'; Suazo 32' (Honduras). Attendance 35,000; referee Jorge Mendez Montes de Oca (Guatemala). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0403-concacaf-1963-el-salvador-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-03",
+  "effective": "1963-04-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0403-concacaf-1963-el-salvador-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: El Salvador 1-4 Costa Rica. Estadio Flor Blanca, San Salvador. Goals: Chacon 49'; Gonzalez 17', 22', 72', Pearson 76' (Costa Rica). Attendance 35,000; referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0405-concacaf-1963-costa-rica-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-05",
+  "effective": "1963-04-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0405-concacaf-1963-costa-rica-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: Costa Rica 1-0 Netherlands Antilles. Estadio Flor Blanca, San Salvador. Goals: Pearson 54'. Attendance 35,000; referee Jorge Mendez Montes de Oca (Guatemala). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0405-concacaf-1963-el-salvador-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-05",
+  "effective": "1963-04-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0405-concacaf-1963-el-salvador-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: El Salvador 3-0 Honduras. Estadio Flor Blanca, San Salvador. Goals: Monge 10', Hernandez 13', 34'. Attendance 35,000; referee Saul de la Rosa (Colombia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0407-concacaf-1963-costa-rica-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-07",
+  "effective": "1963-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0407-concacaf-1963-costa-rica-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: Costa Rica 2-1 Honduras. Estadio Flor Blanca, San Salvador. Goals: Cordoba 52', Jimenez 59'; Cruz 49' (Honduras). Attendance 35,000; referee Jorge Mendez Montes de Oca (Guatemala). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-0407-concacaf-1963-el-salvador-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-07",
+  "effective": "1963-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0407-concacaf-1963-el-salvador-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first), El Salvador, final round: El Salvador 3-2 Netherlands Antilles. Estadio Flor Blanca, San Salvador. Goals: Hernandez 14', 80', Gonzalez 60'; Testing 7', J.M. Pablo 78' (Netherlands Antilles). Attendance 35,000; referee Juan Jose Corado (Guatemala). Costa Rica were champions with three wins. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0307-concacaf-1965-el-salvador-nicaragua",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-07",
+  "effective": "1965-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0307-concacaf-1965-el-salvador-nicaragua",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, Central American qualifying zone: El Salvador 4-0 Nicaragua. Estadio Nacional Flor Blanca, San Salvador. Goals: Gonzalez 49', 67', 84', Barraza 63'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0311-concacaf-1965-nicaragua-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-11",
+  "effective": "1965-03-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0311-concacaf-1965-nicaragua-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, Central American qualifying zone: Nicaragua 2-0 Honduras. Estadio Nacional Flor Blanca, San Salvador. Goals: Jiron 36', Barrios 87'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0314-concacaf-1965-el-salvador-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-14",
+  "effective": "1965-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0314-concacaf-1965-el-salvador-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, Central American qualifying zone: El Salvador 3-1 Honduras. Estadio Nacional Flor Blanca, San Salvador. Goals: Monge 33', Mendez 48', Lievano 90'; Castillo 84' (Honduras). El Salvador qualified; Panama withdrew before the zone began. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0328-concacaf-1965-mexico-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-28",
+  "effective": "1965-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0328-concacaf-1965-mexico-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Mexico 2-0 El Salvador. Estadio Mateo Flores, Guatemala City. Goals: Diaz 22', Valdivia 55'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0328-concacaf-1965-guatemala-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-28",
+  "effective": "1965-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "haiti"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0328-concacaf-1965-guatemala-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Guatemala 3-0 Haiti. Estadio Mateo Flores, Guatemala City. Goals: Pena 12', Lopez 24', Valdez 67'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0328-concacaf-1965-costa-rica-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-28",
+  "effective": "1965-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0328-concacaf-1965-costa-rica-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Costa Rica 6-0 Netherlands Antilles. Estadio Mateo Flores, Guatemala City. Goals: Hernandez 16', Pena 30', 42', 44', 67', Quiros 51'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0330-concacaf-1965-costa-rica-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-30",
+  "effective": "1965-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "haiti"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0330-concacaf-1965-costa-rica-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Costa Rica 3-1 Haiti. Estadio Mateo Flores, Guatemala City. Goals: Marin 8', Hernandez 26', 85'; Saint-Vil 67' (Haiti).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0330-concacaf-1965-el-salvador-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-03-30",
+  "effective": "1965-03-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0330-concacaf-1965-el-salvador-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: El Salvador 1-1 Netherlands Antilles. Estadio Mateo Flores, Guatemala City. Goals: Hernandez 8'; Sillie 59' (Netherlands Antilles).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0401-concacaf-1965-mexico-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-01",
+  "effective": "1965-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0401-concacaf-1965-mexico-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Mexico 5-0 Netherlands Antilles. Estadio Mateo Flores, Guatemala City. Goals: Fragoso 57', 85', Cisneros 71', 86', 89'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0401-concacaf-1965-guatemala-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-01",
+  "effective": "1965-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0401-concacaf-1965-guatemala-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Guatemala 0-0 Costa Rica. Estadio Mateo Flores, Guatemala City. Goals: no goals.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0404-concacaf-1965-guatemala-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-04",
+  "effective": "1965-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0404-concacaf-1965-guatemala-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Guatemala 4-1 El Salvador. Estadio Mateo Flores, Guatemala City. Goals: De Paz 16', De Leon 31', Valdez 40', Clark 88'; Mendez 58' (El Salvador).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0404-concacaf-1965-mexico-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-04",
+  "effective": "1965-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0404-concacaf-1965-mexico-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Mexico 3-0 Haiti. Estadio Mateo Flores, Guatemala City. Goals: Cisneros 30', 39', Fragoso 41'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0406-concacaf-1965-guatemala-netherlands-antilles",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-06",
+  "effective": "1965-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0406-concacaf-1965-guatemala-netherlands-antilles",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Guatemala 3-2 Netherlands Antilles. Estadio Mateo Flores, Guatemala City. Goals: Pena 10', 49', Bertrand 65' (own goal); Loran 26', Sillie 47' (Netherlands Antilles).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0406-concacaf-1965-mexico-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-06",
+  "effective": "1965-04-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0406-concacaf-1965-mexico-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Mexico 1-1 Costa Rica. Estadio Mateo Flores, Guatemala City. Goals: Ruvalcaba 45'; Zuniga 9' (Costa Rica). Referee Aguilar (Guatemala). The match was suspended at 70 minutes after a fight between the teams; the organizing committee ended it and the result stood. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0408-concacaf-1965-netherlands-antilles-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-08",
+  "effective": "1965-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0408-concacaf-1965-netherlands-antilles-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Netherlands Antilles 1-1 Haiti. Estadio Mateo Flores, Guatemala City. Goals: Testing 62'; Obas 84' (Haiti).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0408-concacaf-1965-costa-rica-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-08",
+  "effective": "1965-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0408-concacaf-1965-costa-rica-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Costa Rica 1-2 El Salvador. Estadio Mateo Flores, Guatemala City. Goals: Hernandez 63' (pen.); Rodriguez 44', 60' (El Salvador).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0411-concacaf-1965-el-salvador-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-11",
+  "effective": "1965-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "haiti"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0411-concacaf-1965-el-salvador-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: El Salvador 3-1 Haiti. Estadio Mateo Flores, Guatemala City. Goals: Mendez 34', Barraza 49', Gonzalez 79'; Saint-Vil 22' (Haiti).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-0411-concacaf-1965-guatemala-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-11",
+  "effective": "1965-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0411-concacaf-1965-guatemala-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship, Guatemala, final round: Guatemala 1-2 Mexico. Estadio Mateo Flores, Guatemala City. Goals: Roldan 7'; Cisneros 24', Fragoso 35' (Mexico). Mexico won the title (first). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1124-afcon-1963-ghana-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-24",
+  "effective": "1963-11-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1124-afcon-1963-ghana-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group A: Ghana 1-1 Tunisia. Accra Sports Stadium, Accra. Goals: Mfum 9'; Jedidi 36' (Tunisia). Referee Mahmoud Hussein Imam (United Arab Republic). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1126-afcon-1963-ghana-ethiopia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-26",
+  "effective": "1963-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ethiopia",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1126-afcon-1963-ghana-ethiopia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group A: Ghana 2-0 Ethiopia. Accra Sports Stadium, Accra. Goals: Acquah (2, minutes not printed).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1128-afcon-1963-ethiopia-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-28",
+  "effective": "1963-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ethiopia",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1128-afcon-1963-ethiopia-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group A: Ethiopia 4-2 Tunisia. Accra Sports Stadium, Accra. Goals: Worku, Zeleke, Tesfaye (the page notes the sources differ on these scorers; one more goal not named); Chetali 15', Jedidi 67' (Tunisia).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1124-afcon-1963-united-arab-republic-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-24",
+  "effective": "1963-11-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1124-afcon-1963-united-arab-republic-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group B: United Arab Republic 6-3 Nigeria. Kumasi Sports Stadium, Kumasi. Goals: Reda 30', 32', 82', El-Shazly 42', 44', 81'; Ekpe 78', Bassey 82', Onyeawuna 89' (Nigeria).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1126-afcon-1963-united-arab-republic-sudan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-26",
+  "effective": "1963-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "sudan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1126-afcon-1963-united-arab-republic-sudan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group B: United Arab Republic 2-2 Sudan. Kumasi Sports Stadium, Kumasi. Goals: El-Shazly 5', Reda 7'; Jaksa 60', 75' (Sudan).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1128-afcon-1963-sudan-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-28",
+  "effective": "1963-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "sudan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1128-afcon-1963-sudan-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, Group B: Sudan 4-0 Nigeria. Kumasi Sports Stadium, Kumasi. Goals: Jaksa, Al-Kawarti, Weza (minutes not printed; four goals, three names).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1130-afcon-1963-united-arab-republic-ethiopia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-11-30",
+  "effective": "1963-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ethiopia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1130-afcon-1963-united-arab-republic-ethiopia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, third-place match: United Arab Republic 3-0 Ethiopia. Accra Sports Stadium, Accra. Goals: El-Shazly 6', 9', Yaqoub 56'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1963-1201-afcon-1963-ghana-sudan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-12-01",
+  "effective": "1963-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "sudan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1201-afcon-1963-ghana-sudan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations, Ghana, final: Ghana 3-0 Sudan. Accra Sports Stadium, Accra. Goals: Aggrey-Fynn 62' (pen.), Acquah 72', 82'. Referee Hedi Ben Abdelkader (Tunisia). Ghana won their first title. The page prints no line-ups and no attendance. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1112-afcon-1965-tunisia-ethiopia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-12",
+  "effective": "1965-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ethiopia",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1112-afcon-1965-tunisia-ethiopia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group A: Tunisia 4-0 Ethiopia. Chedly Zouiten Stadium, Tunis. Goals: Chaibi 32', Jedidi 62', Delhoum 80', Lahmar 84'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1114-afcon-1965-senegal-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-14",
+  "effective": "1965-11-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1114-afcon-1965-senegal-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group A: Senegal 0-0 Tunisia. Chedly Zouiten Stadium, Tunis. Goals: no goals.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1119-afcon-1965-senegal-ethiopia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-19",
+  "effective": "1965-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ethiopia",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1119-afcon-1965-senegal-ethiopia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group A: Senegal 5-1 Ethiopia. Chedly Zouiten Stadium, Tunis. Goals: Camara 3', 52', Gueye 37', Niang 48', 53'; Vassallo 12' (pen.) (Ethiopia).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1112-afcon-1965-ghana-congo-leopoldville",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-12",
+  "effective": "1965-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1112-afcon-1965-ghana-congo-leopoldville",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group B: Ghana 5-2 Congo-Leopoldville. Bou Ali Lahouar Stadium, Sousse. Goals: Kofi 13', Acheampong 18', 59', Attuquayefio 84', 89'; Kalala Mukendi 43', 45' (pen.).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1114-afcon-1965-ivory-coast-congo-leopoldville",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-14",
+  "effective": "1965-11-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1114-afcon-1965-ivory-coast-congo-leopoldville",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group B: Ivory Coast 3-0 Congo-Leopoldville. Taieb Mhiri Stadium, Sfax. Goals: Mangle 14', 59', 80'.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1119-afcon-1965-ghana-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-19",
+  "effective": "1965-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1119-afcon-1965-ghana-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, Group B: Ghana 4-1 Ivory Coast. Stade Ahmed Bsiri, Bizerte. Goals: Acheampong 20', Nti 43', Lutterodt 52', Kofi 70'; Bleziri 66' (Ivory Coast).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1965-1121-afcon-1965-senegal-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-21",
+  "effective": "1965-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1121-afcon-1965-senegal-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations, Tunisia, third-place match: Senegal 0-1 Ivory Coast. Chedly Zouiten Stadium, Tunis. Goals: Yoboue 35' (Ivory Coast). Referee Mohamed Mezahi (Algeria). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0526-asian-cup-1964-israel-hong-kong",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-05-26",
+  "effective": "1964-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0526-asian-cup-1964-israel-hong-kong",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: Israel 1-0 Hong Kong. Ramat Gan Stadium, Ramat Gan. Goals: Spiegler 76'. Attendance 25,000; referee Patrick Nice (Malaysia); 16:30. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0527-asian-cup-1964-south-korea-india",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-05-27",
+  "effective": "1964-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0527-asian-cup-1964-south-korea-india",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: South Korea 0-2 India. Kiryat Eliezer Stadium, Haifa. Goals: Appalaraju 2', I. Singh 57' (India). Attendance 7,000; referee Davoud Nassiri (Iran); 16:30. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0529-asian-cup-1964-israel-india",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-05-29",
+  "effective": "1964-05-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0529-asian-cup-1964-israel-india",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: Israel 2-0 India. Bloomfield Stadium, Tel Aviv. Goals: Spiegler 29' (pen.), Aharoni 76'. Attendance 20,000; referee Li Pak Tung (Malaysia); 16:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0530-asian-cup-1964-south-korea-hong-kong",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-05-30",
+  "effective": "1964-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0530-asian-cup-1964-south-korea-hong-kong",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: South Korea 1-0 Hong Kong. Hebrew University Stadium, Jerusalem. Goals: Park Seung-ok 74'. Attendance 7,000; referee Pisit Ngarampanich (Thailand); 16:30. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0602-asian-cup-1964-india-hong-kong",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-06-02",
+  "effective": "1964-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0602-asian-cup-1964-india-hong-kong",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: India 3-1 Hong Kong. Bloomfield Stadium, Tel Aviv. Goals: I. Singh 45', Samajapati 60', Goswami 77'; Cheung Yiu Kwok 39' (Hong Kong). Attendance 5,000; referee Patrick Nice (Malaysia); 16:30. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-0603-asian-cup-1964-south-korea-israel",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-06-03",
+  "effective": "1964-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "israel",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0603-asian-cup-1964-south-korea-israel",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup, Israel, round robin: South Korea 1-2 Israel. Ramat Gan Stadium, Ramat Gan. Goals: Lee Soon-myung 79'; Leon 20', Tish 38' (Israel). Attendance 35,000; referee Davoud Nassiri (Iran); 16:00. Israel won all three matches and the title. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1210-asian-games-1966-thailand-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-10",
+  "effective": "1966-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1210-asian-games-1966-thailand-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group A: Thailand 3-0 South Korea. Bangkok (venue not printed). Goals: scorers not printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1212-asian-games-1966-south-korea-burma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-12",
+  "effective": "1966-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "myanmar",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1212-asian-games-1966-south-korea-burma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group A: South Korea 0-1 Burma. Bangkok (venue not printed). Goals: scorers not printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1214-asian-games-1966-burma-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-14",
+  "effective": "1966-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "myanmar",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1214-asian-games-1966-burma-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group A: Burma 1-1 Thailand. Bangkok (venue not printed). Goals: scorers not printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1210-asian-games-1966-japan-india",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-10",
+  "effective": "1966-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1210-asian-games-1966-japan-india",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: Japan 2-1 India. Chulalongkorn University Stadium, Bangkok. Goals: Teruki Miyamoto 50', 53'; Ashok Chatterjee 48' (India). Attendance 10,000. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1210-asian-games-1966-iran-malaysia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-10",
+  "effective": "1966-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "malaysia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1210-asian-games-1966-iran-malaysia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: Iran 2-0 Malaysia. Bangkok (venue not printed). Goals: Shirzadegan 28', Behzadi 50'. Attendance 15,000. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1211-asian-games-1966-iran-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-11",
+  "effective": "1966-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1211-asian-games-1966-iran-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: Iran 1-3 Japan. Bangkok (venue not printed). Goals: Shirzadegan 37'; Kamamoto 56', Sugiyama 84', Ogi 90' (pen.) (Japan). Attendance 10,000; referee Rodfetton (Thailand). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1212-asian-games-1966-malaysia-india",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-12",
+  "effective": "1966-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "malaysia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1212-asian-games-1966-malaysia-india",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: Malaysia 1-2 India. venue and time not printed. Goals: Inder Singh; Jarnail Singh (pen.) (as printed, minutes not printed, India both).  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1213-asian-games-1966-india-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-13",
+  "effective": "1966-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1213-asian-games-1966-india-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: India 1-4 Iran. Bangkok (venue not printed). Goals: Jarnail Singh 12' (pen.); Esmaeili 20', 85', Talebi 25', Jabbari 87' (Iran). Attendance 10,000. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1214-asian-games-1966-malaysia-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-14",
+  "effective": "1966-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "malaysia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1214-asian-games-1966-malaysia-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group B: Malaysia 0-1 Japan. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1210-asian-games-1966-indonesia-singapore",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-10",
+  "effective": "1966-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "singapore"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1210-asian-games-1966-indonesia-singapore",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: Indonesia 3-0 Singapore. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1211-asian-games-1966-indonesia-south-vietnam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-11",
+  "effective": "1966-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1211-asian-games-1966-indonesia-south-vietnam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: Indonesia 0-0 South Vietnam. Bangkok (venue not printed). Goals: no goals.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1212-asian-games-1966-south-vietnam-taiwan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-12",
+  "effective": "1966-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "taiwan",
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1212-asian-games-1966-south-vietnam-taiwan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: South Vietnam 2-1 Taiwan. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1213-asian-games-1966-singapore-taiwan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-13",
+  "effective": "1966-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "singapore",
+    "taiwan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1213-asian-games-1966-singapore-taiwan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: Singapore 3-3 Taiwan. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1214-asian-games-1966-taiwan-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-14",
+  "effective": "1966-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "taiwan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1214-asian-games-1966-taiwan-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: Taiwan 1-3 Indonesia. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1214-asian-games-1966-singapore-south-vietnam",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-14",
+  "effective": "1966-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "singapore",
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1214-asian-games-1966-singapore-south-vietnam",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, first group stage, Group C: Singapore 5-0 South Vietnam. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1215-asian-games-1966-thailand-singapore",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-15",
+  "effective": "1966-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "singapore",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1215-asian-games-1966-thailand-singapore",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group A: Thailand 0-2 Singapore. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1216-asian-games-1966-japan-singapore",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-16",
+  "effective": "1966-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "singapore"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1216-asian-games-1966-japan-singapore",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group A: Japan 5-1 Singapore. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1217-asian-games-1966-thailand-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-17",
+  "effective": "1966-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1217-asian-games-1966-thailand-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group A: Thailand 1-5 Japan. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1215-asian-games-1966-burma-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-15",
+  "effective": "1966-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "myanmar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1215-asian-games-1966-burma-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group B: Burma 2-2 Indonesia. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1216-asian-games-1966-iran-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-16",
+  "effective": "1966-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1216-asian-games-1966-iran-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group B: Iran 1-0 Indonesia. Bangkok (venue not printed). Goals: Behzadi 27'. Attendance 5,000; referee Tom Kay (Singapore). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1217-asian-games-1966-burma-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-17",
+  "effective": "1966-12-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "myanmar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1217-asian-games-1966-burma-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, second group stage, Group B: Burma 1-0 Iran. Bangkok (venue not printed). Goals: Tain Ay 27'. Attendance 12,000. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1218-asian-games-1966-japan-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-18",
+  "effective": "1966-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1218-asian-games-1966-japan-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, semi-final: Japan 0-1 Iran. Bangkok (venue not printed). Goals: Esmaili 33' (Iran). Attendance 20,000; referee N. Chaterjee (India). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1218-asian-games-1966-burma-singapore",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-18",
+  "effective": "1966-12-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "myanmar",
+    "singapore"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1218-asian-games-1966-burma-singapore",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, semi-final: Burma 2-0 Singapore. Bangkok (venue not printed). Goals: no scorers printed.  The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1219-asian-games-1966-japan-singapore",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-19",
+  "effective": "1966-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "singapore"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1219-asian-games-1966-japan-singapore",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, bronze-medal match: Japan 2-0 Singapore. Bangkok (venue not printed). Goals: no scorers printed. Japan took the bronze. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1966-1220-asian-games-1966-iran-burma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-20",
+  "effective": "1966-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "myanmar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1220-asian-games-1966-iran-burma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: 1966 Asian Games football, Bangkok, gold-medal match: Iran 0-1 Burma. Bangkok (venue not printed). Goals: Aung Khin 67' (Burma). Attendance 35,000. Burma won the gold, Iran the silver. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1011-olympics-1964-united-team-of-germany-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-11",
+  "effective": "1964-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1011-olympics-1964-united-team-of-germany-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: United Team of Germany 4-0 Iran. Mitsuzawa, Yokohama. Goals: Bauchspiess 7', Vogel 20', 63', Frenzel 44'. Attendance 12,671; referee Eunapio de Queiroz (Brazil). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1011-olympics-1964-romania-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-11",
+  "effective": "1964-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1011-olympics-1964-romania-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: Romania 3-1 Mexico. Omiya Ground, Saitama. Goals: Creiniceanu 20', Parcalab 33', Ionescu 47'; Fragoso 73' (Mexico). Attendance 12,932; referee Yozo Yokoyama (Japan). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1013-olympics-1964-united-team-of-germany-romania",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-13",
+  "effective": "1964-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1013-olympics-1964-united-team-of-germany-romania",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: United Team of Germany 1-1 Romania. Komazawa, Tokyo. Goals: Frenzel 22'; Pavlovici 27' (Romania). Attendance 18,970; referee Vaclav Korelusz (Czechoslovakia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1013-olympics-1964-iran-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-13",
+  "effective": "1964-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1013-olympics-1964-iran-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: Iran 1-1 Mexico. Chichibu Stadium, Tokyo. Goals: Nirlou 59'; Gonzalez 54' (Mexico). Attendance 15,938; referee John Stanley Wontumi (Ghana). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1015-olympics-1964-united-team-of-germany-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-15",
+  "effective": "1964-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1015-olympics-1964-united-team-of-germany-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: United Team of Germany 2-0 Mexico. Mitsuzawa, Yokohama. Goals: Barthels 37', Noldner 66'. Attendance 12,814; referee Gregg de Silva (Malaysia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1015-olympics-1964-romania-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-15",
+  "effective": "1964-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1015-olympics-1964-romania-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group A: Romania 1-0 Iran. Omiya Ground, Saitama. Goals: Pavlovici 26'. Attendance 13,026; referee Miguel Comesana (Argentina). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1011-olympics-1964-hungary-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-11",
+  "effective": "1964-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1011-olympics-1964-hungary-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group B: Hungary 6-0 Morocco. National Olympic Stadium, Tokyo. Goals: Bene 13', 38' (pen.), 70', 74', 78', 87'. Attendance 65,793; referee Kim Duk-chun (South Korea). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1013-olympics-1964-yugoslavia-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-13",
+  "effective": "1964-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1013-olympics-1964-yugoslavia-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group B: Yugoslavia 3-1 Morocco. Mitsuzawa, Yokohama. Goals: Samardzic 8', Belin 12', 59'; Bouachra 2' (Morocco). Attendance 12,765; referee Hussein Imam (as printed, United Arab Emirates). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1015-olympics-1964-yugoslavia-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-15",
+  "effective": "1964-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1015-olympics-1964-yugoslavia-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group B: Yugoslavia 5-6 Hungary. Komazawa, Tokyo. Goals: Osim 1', 82', Belin 12', 35', Zambata 31'; Csernai 5', 11', 44', 63' (pen.), Farkas 18', Bene 25' (pen.) (Hungary). Attendance 19,316; referee Genishi Fukushima (Japan). North Korea withdrew from the group. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1012-olympics-1964-czechoslovakia-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-12",
+  "effective": "1964-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1012-olympics-1964-czechoslovakia-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: Czechoslovakia 6-1 South Korea. Omiya Park Soccer Stadium, Saitama. Goals: Lichtnegl 25', Vojta 26', Mraz 32', 68', Masny 43', 71'; Lee Yi-woo 59' (South Korea). Attendance 12,943; referee Rafael Valenzuela (Mexico). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1012-olympics-1964-brazil-united-arab-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-12",
+  "effective": "1964-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1012-olympics-1964-brazil-united-arab-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: Brazil 1-1 United Arab Republic. Komazawa, Tokyo. Goals: Roberto 10'; Shanin 88' (United Arab Republic). Attendance 16,450; referee Rudi Gloeckner (Germany). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1014-olympics-1964-czechoslovakia-united-arab-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-14",
+  "effective": "1964-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1014-olympics-1964-czechoslovakia-united-arab-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: Czechoslovakia 5-1 United Arab Republic. Chichibunomiya Rugby Stadium, Tokyo. Goals: Vojta 5', 27', Urban 36', Mraz 83', Cvetler 84'; Riad 53' (United Arab Republic). Attendance 15,903; referee Istvan Zsolt (Hungary). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1014-olympics-1964-brazil-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-14",
+  "effective": "1964-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1014-olympics-1964-brazil-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: Brazil 4-0 South Korea. Mitsuzawa, Yokohama. Goals: Ze Roberto 30', Elizeu 44', 54', Roberto 73'. Attendance 12,672; referee Salih Mohamed Boukkili (Morocco). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1016-olympics-1964-czechoslovakia-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-16",
+  "effective": "1964-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1016-olympics-1964-czechoslovakia-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: Czechoslovakia 1-0 Brazil. Omiya Park Soccer Stadium, Saitama. Goals: Valosek 77'. Attendance 13,120; referee Hussein Tehrani (Iran). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1016-olympics-1964-united-arab-republic-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-16",
+  "effective": "1964-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1016-olympics-1964-united-arab-republic-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group C: United Arab Republic 10-0 South Korea. Chichibunomiya Rugby Stadium, Tokyo. Goals: Riad 14', 17', 40', 48', 72', 77', Mohamed 50', El-Fanagily 61', Etman 66', Hassan 78'. Attendance 16,039; referee Glockner (Germany). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1012-olympics-1964-argentina-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-12",
+  "effective": "1964-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1012-olympics-1964-argentina-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group D: Argentina 1-1 Ghana. Mitsuzawa, Yokohama. Goals: Bulla 26'; Acquah 80' (Ghana). Attendance 12,452; referee Menachem Ashkenazi (Israel). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1014-olympics-1964-japan-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-14",
+  "effective": "1964-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1014-olympics-1964-japan-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group D: Japan 3-2 Argentina. Komazawa, Tokyo. Goals: Sugiyama 54', Kawabuchi 81', Ogi 82'; Dominguez 24', 62' (Argentina). Attendance 19,049; referee Aleksandar Skoric (Yugoslavia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1016-olympics-1964-ghana-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-16",
+  "effective": "1964-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1016-olympics-1964-ghana-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, Group D: Ghana 3-2 Japan. Komazawa, Tokyo. Goals: Agyemang-Gyau 27', Acquah 69', Aggrey-Fynn 80'; Sugiyama 12', Yaegashi 52' (Japan). Attendance not shown; referee Cornel Nitescu (Romania). Italy withdrew from the group. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1018-olympics-1964-yugoslavia-united-team-of-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-18",
+  "effective": "1964-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1018-olympics-1964-yugoslavia-united-team-of-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, quarter-final: Yugoslavia 0-1 United Team of Germany. Chichibunomiya Rugby Stadium, Tokyo. Goals: Frenzel 1' (Germany). Attendance 15,767; referee Gregg de Silva (Malaysia). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1018-olympics-1964-romania-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-18",
+  "effective": "1964-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1018-olympics-1964-romania-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, quarter-final: Romania 0-2 Hungary. Mitsuzawa, Yokohama. Goals: Csernai 2', 84' (pen.) (Hungary). Attendance 12,841; referee Menachem Ashkenazi (Israel). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1018-olympics-1964-czechoslovakia-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-18",
+  "effective": "1964-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1018-olympics-1964-czechoslovakia-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, quarter-final: Czechoslovakia 4-0 Japan. Komazawa, Tokyo. Goals: Brumovsky 43', 59', Vojta 69' (pen.), Mraz 86'. Attendance 18,940; referee Eunapio de Queiroz (Brazil). The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1018-olympics-1964-united-arab-republic-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-18",
+  "effective": "1964-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1018-olympics-1964-united-arab-republic-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, quarter-final: United Arab Republic 5-1 Ghana. Omiya Park Soccer Stadium, Saitama. Goals: Badawi 42', 61', Reyadh 65', El-Fanagily 69', 85'; Mfum 37' (Ghana). Attendance 13,121; referee Rudi Gloeckner (Germany); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1020-olympics-1964-czechoslovakia-united-team-of-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-20",
+  "effective": "1964-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1020-olympics-1964-czechoslovakia-united-team-of-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, semi-final: Czechoslovakia 2-1 United Team of Germany. Komazawa Olympic Park Stadium, Tokyo. Goals: Lichtnegl 47', Mraz 89'; Noldner 25' (Germany). Attendance 19,435; referee Menachem Ashkenazi (Israel); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1020-olympics-1964-hungary-united-arab-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-20",
+  "effective": "1964-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1020-olympics-1964-hungary-united-arab-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, semi-final: Hungary 6-0 United Arab Republic. Chichibunomiya Rugby Stadium, Tokyo. Goals: Bene 7', 20', 66', 77', Komora 29', 58'. Attendance not listed; referee Miguel Comesana (Argentina); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1020-olympics-1964-japan-yugoslavia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-20",
+  "effective": "1964-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1020-olympics-1964-japan-yugoslavia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, first consolation round: Japan 1-6 Yugoslavia. Nagai Stadium, Osaka. Goals: Kamamoto 61'; Zambata 3', 5', 43', 63', Osim 28', 60' (Yugoslavia). Attendance 20,000; referee Hussein Imam (as printed, United Arab Emirates); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1020-olympics-1964-romania-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-20",
+  "effective": "1964-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1020-olympics-1964-romania-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, first consolation round: Romania 4-2 Ghana. Nishikyogoku Athletic Stadium, Kyoto. Goals: Pavlovici 12', 19', 74', Creiniceanu 41'; Aggrey-Fynn 25', 44' (Ghana). Attendance 10,000; referee Gregg de Silva (Malaysia); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1022-olympics-1964-yugoslavia-romania",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-22",
+  "effective": "1964-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "romania",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1022-olympics-1964-yugoslavia-romania",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, fifth-place match: Yugoslavia 0-3 Romania. Nagai Stadium, Osaka. Goals: Pavlovici 50', Parcalab 72', Constantin 78' (Romania). Attendance 10,000; referee Istvan Zsolt (Hungary); 15:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1023-olympics-1964-united-team-of-germany-united-arab-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-23",
+  "effective": "1964-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1023-olympics-1964-united-team-of-germany-united-arab-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, bronze-medal match: United Team of Germany 3-1 United Arab Republic. Olympic Stadium, Tokyo. Goals: Frenzel 17', Vogel 48', Stocker 56'; Attia 75' (pen.) (United Arab Republic). Attendance 65,610 (the hu.wikipedia page prints 60,000 for this match); referee Yozo Yokoyama (Japan); 13:00. The page prints no line-ups for this match."
+ },
+ {
+  "id": "press-1964-1023-olympics-1964-final-hungary-czechoslovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-23",
+  "effective": "1964-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1023-olympics-1964-final-hungary-czechoslovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics",
+   "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1964/Fußball",
+   "https://hu.wikipedia.org/wiki/Labdarúgás_az_1964._évi_nyári_olimpiai_játékokon",
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics_–_Men%27s_team_squads"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament, gold-medal match: Hungary 2-1 Czechoslovakia, Olympic Stadium, Tokyo, 23 October 1964 (17:30), referee Menachem Ashkenazi (Israel). Hungary won their second Olympic title; Czechoslovakia took the silver and the United Team of Germany the bronze (3-1 over the United Arab Republic, 23 October 1964, 13:00). Goals (en.wikipedia): Weiss 47' (own goal, for Hungary) and Bene 59' (Hungary); Brumovský 80' (Czechoslovakia). The hu.wikipedia page credits the 47' goal to Farkas. Attendance: 65,610 on en.wikipedia, 75,000 on de.wikipedia (the en page prints the same 65,610 for the bronze match, hu.wikipedia 60,000 for it). Hungary XI as printed in the de.wikipedia line-up (goalkeeper, then the printed rows; the page labels no positions; coach printed there Lajos Baróti, while en.wikipedia names Károly Lakat as head coach and hu.wikipedia Lakat and Károly Sós): Antal Szentmihályi; Dezső Novák; Kálmán Ihász; Gusztáv Szepesi; Árpád Orbán; Ferenc Nógrádi; Tibor Csernai; Imre Komora; János Farkas; Ferenc Bene; Sándor Katona. Czechoslovakia XI (same page; coach Rudolf Vytlačil): František Schmucker; Anton Urban; Zdeněk Pičman; Josef Vojta; Vladimír Weiss; Ján Geleta; Ivan Mráz; Karel Lichtnégl; Jan Brumovský; Vojtech Masný; František Valošek. No substitutions are printed. The de page spells Brumovský as Ján; en and the squads page print Jan. Squad pages of both teams (19 and 17 men with clubs and birth dates) are on the en.wikipedia team-squads page, which prints no line-up. Tournament route: Hungary won Group B (6-0 Morocco, 6-5 Yugoslavia; North Korea withdrew), beat Romania 2-0 in the quarter-final and the United Arab Republic 6-0 in the semi-final; Czechoslovakia won Group C, beat Japan 4-0 and the United Team of Germany 2-1 (after 25' Nöldner). Bene's printed goals for Hungary: 6 v Morocco, 1 v Yugoslavia, 4 v UAR and 1 in the final (12, computed from the printed scorers)."
+ },
+ {
+  "id": "press-1965-1121-afcon-1965-final-ghana-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-21",
+  "effective": "1965-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1121-afcon-1965-final-ghana-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations (Tunisia), final: Ghana 3-2 Tunisia after extra time, Chedly Zouiten Stadium, Tunis, 21 November 1965, attendance 16,000, referee Abdelaziz Chekaïmi (Algeria). Goals: Odoi 37', 96', Kofi 79' (Ghana); Chetali 47', Chaïbi 67' (Tunisia). Ghana won their second title. Ghana XI (manager Charles Gyamfi, no substitutions printed): John Bortey Naawu (GK); Willie Evans, Charles Addo Odametey (c), Sam Acquah, Ben Kusi (DF); Oman Mensah, Kofi Pare, Kwame Nti, Frank Odoi (MF); Cecil Jones Attuquayefio, Osei Kofi (FW). Tunisia XI (manager Mokhtar Ben Nacef): Sadok Sassi (GK); Mahfoudh Benzarti, Hédi Douiri, Mohsen Habacha (DF); Ahmed Lamine, Abdelmajid Chetali (c), Tahar Chaïbi, Moncef Ajel (MF); Aleya Sassi, Rachid Gribaâ, Salah Jedidi (FW); substitute Abdelwahab Lahmar for Jedidi. Page conflict: the rankings table prints Ethiopia 1 goal against 3, but the group table and match results give 9 (Tunisia 4-0 and Senegal 5-1). Top scorers Acheampong, Kofi (Ghana) and Manglé (Ivory Coast) with 3 each; best player Osei Kofi."
+ },
+ {
+  "id": "press-1963-0407-concacaf-1963-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-07",
+  "effective": "1963-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "el-salvador",
+    "guatemala",
+    "haiti",
+    "honduras",
+    "jamaica",
+    "mexico",
+    "netherlands",
+    "nicaragua",
+    "panama"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-0407-concacaf-1963-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1963 CONCACAF Championship (the first, El Salvador, San Salvador and Santa Ana): Costa Rica champions (three wins, 7-2), El Salvador runners-up, Netherlands Antilles third, Honduras fourth. Qualifying: Netherlands Antilles beat Haiti 3-1 and 1-0 (Jamaica listed as venue). Group A (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Honduras 3-1-0 6-3 7; 2 El Salvador 1-3-0 10-5 5; 3 Panama 1-2-1 8-4 4; 4 Guatemala 1-2-1 7-6 4; 5 Nicaragua 0-0-4 2-15 0. Group B (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Costa Rica 2-1-0 7-0 5; 2 Netherlands Antilles 2-0-1 4-3 4; 3 Mexico 1-1-1 9-2 3; 4 Jamaica 0-0-3 1-16 0. Final round (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Costa Rica 3-0-0 7-2 6; 2 El Salvador 2-0-1 7-6 4; 3 Netherlands Antilles 1-0-2 6-5 2; 4 Honduras 0-0-3 2-9 0. The page prints no line-ups; its RSSSF team of the tournament was Asdrúbal Meneses (CRC, GK); Benjamín Velasco (SLV), Mario Cordero (CRC), Juan Pablo (ANT), Federico Budde (HON); César Reynosa (SLV), Ruben Brandborg (ANT), Mario Monge (SLV); Juan González (CRC), Eduardo Hernández (SLV), Guillermo Ortiz (MEX). Group A order as printed: Honduras 7, El Salvador 5, Panama 4, Guatemala 4 (the page prints no tie-break). 'Jamaica (as listed)' and 'Netherlands Antilles' are scoped netherlands."
+ },
+ {
+  "id": "press-1965-0411-concacaf-1965-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-11",
+  "effective": "1965-04-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "el-salvador",
+    "guatemala",
+    "haiti",
+    "honduras",
+    "mexico",
+    "netherlands",
+    "nicaragua"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-0411-concacaf-1965-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_CONCACAF_Championship"
+  ],
+  "notes": "R-181: 1965 CONCACAF Championship (Guatemala City, 28 March to 11 April 1965; 15 matches, 49 goals): Mexico champions (first title), Guatemala runners-up, Costa Rica third, El Salvador fourth. Final round (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Mexico 4-1-0 13-2 9; 2 Guatemala 3-1-1 11-5 7; 3 Costa Rica 2-2-1 11-4 6; 4 El Salvador 2-1-2 7-9 5; 5 Netherlands Antilles 0-2-3 4-16 2; 6 Haiti 0-1-4 3-13 1. Central American qualifying zone (San Salvador; Panama withdrew) (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 El Salvador 2-0-0 7-1 4; 2 Nicaragua 1-0-1 2-4 2; 3 Honduras 0-0-2 1-5 0. Caribbean zone: Jamaica, Trinidad and the Dominican Republic withdrew, Cuba withdrew after Guatemala refused its visas, Haiti and Netherlands Antilles qualified without playing; the United States withdrew so Mexico qualified without playing. Team of the tournament printed (RSSSF): Emilio Sagot (CRC, GK); Alberto López (GUA), Gustavo Peña (MEX), Jesús del Muro (MEX), Álvaro McDonald (CRC); Alberto Villalta (SLV), Juan José Gámez (CRC), Ernesto Cisneros (MEX); Guido Peña (CRC), Javier Fragoso (MEX), Hugo Peña (GUA). The page prints no match line-ups and no attendances."
+ },
+ {
+  "id": "press-1963-1201-afcon-1963-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-12-01",
+  "effective": "1963-12-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "ethiopia",
+    "ghana",
+    "nigeria",
+    "sudan",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-1201-afcon-1963-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1963 African Cup of Nations (Ghana: Accra and Kumasi, 24 November to 1 December 1963; six nations): Ghana champions (first title), Sudan runners-up, United Arab Republic third, Ethiopia fourth. Top scorer and best player Hassan El-Shazly (UAR), 6 goals; Edward Acquah, Nasr Eddin 'Jaksa' Abbas and Mohamed Morsi Hussein 'Reda' 4 each. 33 goals in 8 matches. Group A (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Ghana 1-1-0 3-1 3; 2 Ethiopia 1-0-1 4-4 2; 3 Tunisia 0-1-1 3-5 1. Group B (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Sudan 1-1-0 6-2 3; 2 United Arab Republic 1-1-0 8-5 3; 3 Nigeria 0-0-2 3-10 0. Sudan went through on goal average over the UAR (both on 3 points); the tie-break rule printed is goal average, then drawing of lots. Squads (en.wikipedia 1963 squads page, no match line-ups, no shirt numbers): Ghana (coach Charles Gyamfi, captain Edward Aggrey-Fynn): Dodoo Ankrah, Ernest Joe de-Graft (GK); Charles Addo Odametey, Joe Aikins, Atta Kwame, Agyemang Gyau, Franklin Crentsil, Emmanuel Oblitey (DF); Ben Acheampong, Kofi Pare, Ofei Dodoo, Kwame Adarkwa, Edward Aggrey-Fynn (MF); Edward Acquah, Osei Kofi, Wilberforce Mfum, Leonard Acquah, Mohamadu Salisu (FW); clubs printed: Real Republicans for most, Asante Kotoko for Adarkwa, Osei Kofi, Mfum and Salisu, Cornerstones Kumasi, Brong-Ahafo United, Ghana Army for others. Sudan (coach Lozan Kotsev, captain Sabit Dudu) names printed on the same page (Al-Hilal, Al-Merrikh, Al-Mourada, Al Ahli Khartoum, Al-Ittihad Wad Madani men). The page prints referees only for Ghana-Tunisia and the final, and the 4-2 Ethiopia win over Tunisia has scorers Worku, Zeleke, Tesfaye with sources differing."
+ },
+ {
+  "id": "press-1965-1121-afcon-1965-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-11-21",
+  "effective": "1965-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ethiopia",
+    "ghana",
+    "ivory-coast",
+    "senegal",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-1121-afcon-1965-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_African_Cup_of_Nations"
+  ],
+  "notes": "R-181: 1965 African Cup of Nations (Tunisia, 12-21 November 1965): Ghana champions (second title), Tunisia runners-up, Ivory Coast third, Senegal fourth. Group A (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Tunisia 1-1-0 4-0 3; 2 Senegal 1-1-0 5-1 3; 3 Ethiopia 0-0-2 1-9 0. Group B (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Ghana 2-0-0 9-3 4; 2 Ivory Coast 1-0-1 4-4 2; 3 Congo-Leopoldville 0-0-2 2-8 0. Tunisia went through ahead of Senegal on goal average (4-0 and 5-1 on equal points, as printed). Final: Ghana 3-2 Tunisia after extra time (see the final event)."
+ },
+ {
+  "id": "press-1964-0603-asian-cup-1964-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-06-03",
+  "effective": "1964-06-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "israel",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-0603-asian-cup-1964-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup",
+   "https://en.wikipedia.org/wiki/1964_AFC_Asian_Cup_squads"
+  ],
+  "notes": "R-181: 1964 AFC Asian Cup (Israel, 26 May to 3 June 1964; round robin of four, 6 matches, 13 goals, 99,000 attendance): Israel champions (first title, three wins), India runners-up, South Korea third, Hong Kong fourth. Final table (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Israel 3-0-0 5-1 6; 2 India 2-0-1 5-3 4; 3 South Korea 1-0-2 2-4 2; 4 Hong Kong 0-0-3 1-5 0. Top scorers Inder Singh (India) and Mordechai Spiegler (Israel) with 2 each. Hong Kong has no country slug in core (left out of scopes). The page prints no match line-ups; the squads page prints the Israel squad (head coach Yosef Merimovich), name, caps, goals, club: Haim Levin 1/0 Maccabi Tel Aviv, Itzhak Vissoker 4/0 Hapoel Petah Tikva (GK); Avraham Kalmi 1/0 Maccabi Jaffa, David Primo 2/0 Hapoel Tel Aviv, Haim Bahar 0/0 Hapoel Petah Tikva, Moshe Leon 7/0 Maccabi Jaffa, Shaul Matania 17/0 Maccabi Tel Aviv (DF); Amatzia Levkovich 36/1 Hapoel Tel Aviv, Gideon Tish 34/0 Hapoel Tel Aviv, Mordechai Spiegler 4/1 Maccabi Netanya, Nahum Stelmach 45/20 Hapoel Petah Tikva, Yehezkel Katsav 0/0 Maccabi Jaffa, Yosef Mahalal 4/2 Bnei Yehuda (MF); Einstein Kalish 2/0 Maccabi Jaffa, Rahamim Talbi 0/0 Maccabi Tel Aviv, Roby Young 13/2 Hapoel Haifa, Shlomo Levi 11/6 Hapoel Ramat Gan, Yohai Aharoni 0/0 Hapoel Mahane Yehuda (FW). India squad (captain Chuni Goswami) and the South Korea and Hong Kong squads are names only on that page."
+ },
+ {
+  "id": "press-1966-1220-asian-games-1966-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-20",
+  "effective": "1966-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "india",
+    "indonesia",
+    "iran",
+    "japan",
+    "malaysia",
+    "myanmar",
+    "singapore",
+    "south-korea",
+    "taiwan",
+    "thailand",
+    "vietnam"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-1220-asian-games-1966-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1966_Asian_Games"
+  ],
+  "notes": "R-181: Football at the 1966 Asian Games (Bangkok, 9-20 December 1966): Burma gold (1-0 Iran in the final, Aung Khin 67', attendance 35,000), Iran silver, Japan bronze (2-0 Singapore). The page prints no line-ups, no shootouts and no fourth place. First group stage: Group A (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Thailand 1-1-0 4-1 3; 2 Burma 1-1-0 2-1 3; 3 South Korea 0-0-2 0-4 0. Group B (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Japan 3-0-0 6-2 6; 2 Iran 2-0-1 7-4 4; 3 India 1-0-2 4-7 2; 4 Malaysia 0-0-3 1-5 0. Group C (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Indonesia 2-1-0 6-1 5; 2 Singapore 1-1-1 8-6 3; 3 South Vietnam 1-1-1 2-6 3; 4 Taiwan 0-1-2 5-8 1. Second group stage: Group A (Japan, Singapore, Thailand) (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Japan 2-0-0 10-2 4; 2 Singapore 1-0-1 3-5 2; 3 Thailand 0-0-2 1-7 0. Group B (Burma, Iran, Indonesia) (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Burma 1-1-0 3-2 3; 2 Iran 1-0-1 1-1 2; 3 Indonesia 0-1-1 2-3 1. Semi-finals: Japan 0-1 Iran and Burma 2-0 Singapore (18 December); Singapore reached the semi-finals as second of its second group. Points are 2 for a win; the page prints no P column (derived). Burma = myanmar, Taiwan = taiwan, South Vietnam = vietnam."
+ },
+ {
+  "id": "press-1964-1023-olympics-1964-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-10-23",
+  "effective": "1964-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil",
+    "czech-republic",
+    "egypt",
+    "germany",
+    "ghana",
+    "hungary",
+    "iran",
+    "japan",
+    "mexico",
+    "morocco",
+    "romania",
+    "serbia",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-1023-olympics-1964-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1964_Summer_Olympics"
+  ],
+  "notes": "R-181: 1964 Tokyo Olympic football tournament (11-23 October 1964; 14 teams, North Korea withdrew from Group B and Italy from Group D): Hungary gold, Czechoslovakia silver, United Team of Germany bronze, United Arab Republic fourth, Romania fifth, Yugoslavia sixth, Ghana seventh, Japan eighth, then Brazil, Argentina, Mexico, Iran, Morocco, South Korea. Group A (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 United Team of Germany 2-1-0 7-1 5; 2 Romania 2-1-0 5-2 5; 3 Mexico 0-1-2 2-6 1; 4 Iran 0-1-2 1-6 1. Group B (Hungary, Yugoslavia, Morocco) (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Hungary 2-0-0 12-5 4; 2 Yugoslavia 1-0-1 8-7 2; 3 Morocco 0-0-2 1-9 0. Group C (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Czechoslovakia 3-0-0 12-2 6; 2 United Arab Republic 1-1-1 12-6 3; 3 Brazil 1-1-1 5-2 3; 4 South Korea 0-0-3 1-20 0. Group D (Ghana, Japan, Argentina) (pos team W-D-L GF-GA Pts; recomputed from the staged scores, every row agrees with the printed table): 1 Ghana 1-1-0 4-3 3; 2 Japan 1-0-1 5-5 2; 3 Argentina 0-1-1 3-4 1. Quarter-finals (18 October): Germany 1-0 Yugoslavia, Hungary 2-0 Romania, Czechoslovakia 4-0 Japan, UAR 5-1 Ghana; semi-finals (20 October): Czechoslovakia 2-1 Germany, Hungary 6-0 UAR; consolation (20 and 22 October): Yugoslavia 6-1 Japan, Romania 4-2 Ghana, Romania 3-0 Yugoslavia. Final standings (RSSSF, as printed): Hungary 5 played 22-6, Czechoslovakia 6 played 19-5, Germany 6 12-4, UAR 6 18-16, Romania 6 12-6, Yugoslavia 5 14-12, Ghana 4 7-12, Japan 4 6-15; the page's own points column ties Hungary and Czechoslovakia on 10 and is not used. Group A: Germany and Romania level on 5 points (printed order; Germany advanced). Country slugs: Czechoslovakia = czech-republic, Yugoslavia = serbia, United Team of Germany = germany, UAR = egypt."
+ },
+ {
+  "id": "press-1963-mexico-primera-division-1962-63-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-04-30",
+  "effective": "1963-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-mexico-primera-division-1962-63-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-181: Oro (first title) won the 1962-63 Mexican Primera Division. Fourteen clubs, 26 games each (the page's table note says it was updated to 23 December 1962); Oro 36 points, Guadalajara 35; Tampico relegated. The page prints no top scorer. (Guadalajara runners-up, one point behind.) Full table (pos club W-D-L GF-GA Pts; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Oro 15-6-5 55-35 36; 2 Guadalajara 12-11-3 39-25 35; 3 América 11-9-6 42-24 31; 4 Atlas 11-9-6 38-31 31; 5 Monterrey 8-12-6 42-38 28; 6 Nacional 9-9-8 37-33 27; 7 Toluca 8-10-8 32-31 26; 8 Necaxa 9-7-10 47-51 25; 9 León 6-13-7 35-41 25; 10 Atlante 6-10-10 34-38 22; 11 Irapuato 8-6-12 32-48 22; 12 UNAM 6-9-11 32-41 21; 13 Morelia 5-8-13 29-47 18; 14 Tampico 5-7-14 39-50 17."
+ },
+ {
+  "id": "press-1964-mexico-primera-division-1963-64-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-04-30",
+  "effective": "1964-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-mexico-primera-division-1963-64-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963%E2%80%9364_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-181: Guadalajara (sixth title) won the 1963-64 Mexican Primera Division. Fourteen clubs, 26 games each; América second on 33. No final. Promotion tournament to grow the league to sixteen: Nacional 3 games 1-2-0 4-3 4 points (stays up), Veracruz 1-1-1 4-4 3 (promoted), Ciudad Madero 1-1-1 3-7 3, Poza Rica 1-0-2 9-6 2 (1963-64 promotion table as printed; Poza Rica's 9-6 with 2 points is as printed). Full table (pos club W-D-L GF-GA Pts; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Guadalajara 16-5-5 43-25 37; 2 América 11-11-4 46-24 33; 3 Monterrey 12-8-6 40-26 32; 4 Irapuato 12-8-6 40-35 32; 5 Zacatepec 11-6-9 44-35 28; 6 Necaxa 11-5-10 42-31 27; 7 UNAM 9-7-10 36-33 25; 8 Oro 9-7-10 53-49 25; 9 León 9-7-10 34-33 25; 10 Atlas 6-13-7 35-42 25; 11 Toluca 6-10-10 31-35 22; 12 Morelia 6-9-11 28-50 21; 13 Atlante 6-8-12 30-39 20; 14 Nacional 4-4-18 26-71 12."
+ },
+ {
+  "id": "press-1965-mexico-primera-division-1964-65-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-30",
+  "effective": "1965-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-mexico-primera-division-1964-65-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964%E2%80%9365_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-181: Guadalajara (seventh title) won the 1964-65 Mexican Primera Division. Sixteen clubs, 30 games each (Cruz Azul and Veracruz joined); Oro second on 38; Nacional relegated. Full table (pos club W-D-L GF-GA Pts; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Guadalajara 15-10-5 47-29 40; 2 Oro 16-6-8 60-40 38; 3 Monterrey 17-3-10 45-27 37; 4 América 10-14-6 36-23 34; 5 Atlante 10-13-7 28-25 33; 6 UNAM 11-9-10 39-39 31; 7 León 12-6-12 37-35 30; 8 Cruz Azul 10-9-11 45-42 29; 9 Atlas 10-9-11 37-45 29; 10 Veracruz 10-8-12 41-44 28; 11 Toluca 8-11-11 31-34 27; 12 Necaxa 9-9-12 34-43 27; 13 Morelia 10-6-14 44-52 26; 14 Zacatepec 8-10-12 29-37 26; 15 Irapuato 7-9-14 29-46 23; 16 Nacional 6-10-14 29-50 22."
+ },
+ {
+  "id": "press-1966-mexico-primera-division-1965-66-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-04-30",
+  "effective": "1966-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-mexico-primera-division-1965-66-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965%E2%80%9366_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-181: América (first title) won the 1965-66 Mexican Primera Division. Sixteen clubs, 30 games each; Atlas and Guadalajara level on 40 behind América's 42; Zacatepec relegated to the Segunda Division. Full table (pos club W-D-L GF-GA Pts; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 América 18-6-6 56-28 42; 2 Atlas 17-6-7 55-31 40; 3 Guadalajara 17-6-7 47-34 40; 4 Monterrey 13-7-10 41-37 33; 5 Atlante 13-7-10 43-47 33; 6 UNAM 13-5-12 51-50 31; 7 Necaxa 10-9-11 35-40 29; 8 Morelia 13-3-14 46-61 29; 9 León 10-8-12 34-37 28; 10 Irapuato 11-5-14 41-39 27; 11 Veracruz 12-3-15 40-41 27; 12 Toluca 7-12-11 39-37 26; 13 Cruz Azul 7-12-11 49-54 26; 14 Ciudad Madero 7-10-13 39-48 24; 15 Oro 6-12-12 36-50 24; 16 Zacatepec 7-7-16 29-47 21."
+ },
+ {
+  "id": "press-1966-mexico-copa-mexico-finals-1962-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-04-30",
+  "effective": "1966-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-mexico-copa-mexico-finals-1962-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+  ],
+  "notes": "R-181: Copa Mexico finals as printed (no dates or venues on the page): 1962-63 Guadalajara 2-1 Atlante; 1963-64 America 0-0 and 1-1 Monterrey, America won 5-4 on penalties; 1964-65 America 4-0 Morelia; 1965-66 Necaxa 3-3 and 1-0 Leon (Necaxa winners). The 1963-64 to 1965-66 editions fall in the Copa Presidente period (1963-70). Season labels only; the event date is a season placeholder."
+ },
+ {
+  "id": "press-1966-usa-open-cup-finals-1962-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-31",
+  "effective": "1966-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-usa-open-cup-finals-1962-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+  ],
+  "notes": "R-181: US Open Cup finals as printed (the page prints years, not dates): 1962 New York Hungaria 3-2 San Francisco Scots (Eintracht Oval, Queens); 1963 Philadelphia Ukrainian Nationals 1-0 after extra time over Los Angeles Armenians (Edison Field, Philadelphia, 4,000; their third cup); 1964 Los Angeles Kickers 2-2 after extra time with Philadelphia Ukrainian Nationals (Cambria Field, Philadelphia), replay 2-0 at Wrigley Field, Los Angeles (Kickers' second cup); 1965 New York Ukrainians 1-1 after extra time with Chicago Hansa (Ukrainians Field, New York), replay 4-1 at Hanson Stadium, Chicago; 1966 Philadelphia Ukrainian Nationals (their fourth) beat Orange County SC 1-0 at Rancho Cienega, Los Angeles, and 3-0 at Edison Field, Philadelphia (5,000) in a two-leg final. The page lists the 1966 final as two rows (the legs)."
+ },
+ {
+  "id": "press-1967-usa-asl-champions-1962-67",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1967-06-30",
+  "effective": "1967-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1967-usa-asl-champions-1962-67",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+  ],
+  "notes": "R-181: American Soccer League champions (and runners-up) as printed: 1962-63 Ukrainian Nationals (third title; Inter SC); 1963-64 Ukrainian Nationals (fourth; Boston Metros); 1964-65 Hartford SC (first; Newark Portuguese); 1965-66 Roma SC (first; Newark Ukrainian Sitch); 1966-67 Baltimore St. Gerards (first; Newark Ukrainian Sitch). The page prints no format or tables for these seasons and notes New York Inter began play in 1965-66; the league operated mainly in the north-east. Season labels only."
+ },
+ {
+  "id": "press-1963-isl-1963-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-07-31",
+  "effective": "1963-07-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-isl-1963-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/International_Soccer_League"
+  ],
+  "notes": "R-181: International Soccer League 1963: West Ham United beat Gornik Zabrze 2-1 on aggregate (1-1, 1-0) at the Polo Grounds; league MVP Bobby Moore. The American Challenge Cup went to Dukla Prague over West Ham 2-1 on aggregate (1-0, 1-1). Fifteen clubs: Belenenses, Club Deportivo Oro, Dinamo Zagreb, Dukla Prague, Gornik Zabrze, Helsingborgs IF, Kilmarnock, Mantova, Preussen Munster, Real Valladolid, Sport Recife, Ujpest, Valenciennes, West Ham United, Wiener AC. The page prints no dates, group tables or scores except the finals; sections I and II were single round robins whose winners met in the final, all finals in New York."
+ },
+ {
+  "id": "press-1964-isl-1964-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-07-31",
+  "effective": "1964-07-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-isl-1964-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/International_Soccer_League"
+  ],
+  "notes": "R-181: International Soccer League 1964: Zaglebie Sosnowiec beat Werder Bremen 5-0 on aggregate (4-0, 1-0) at Downing Stadium; MVP Gerhard Zebrowski (Werder). Challenge Cup: Dukla Prague over Zaglebie 4-2 on aggregate (3-1, 1-1). Eleven clubs: AEK Athens, EC Bahia, Blackburn Rovers, Dukla Prague, Heart of Midlothian, Lanerossi-Vicenza, Red Star Belgrade, Schwechat, Vitoria de Guimaraes, Werder Bremen, Zaglebie Sosnowiec. The page prints no dates, group tables or scores except the finals; sections I and II were single round robins whose winners met in the final, all finals in New York."
+ },
+ {
+  "id": "press-1965-isl-1965-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-07-31",
+  "effective": "1965-07-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-isl-1965-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/International_Soccer_League"
+  ],
+  "notes": "R-181: International Soccer League 1965: Polonia Bytom beat the New York Americans 5-1 on aggregate (3-0, 2-1); the venue is Randall's Island Stadium in the text and Downing Stadium in the link. Challenge Cup: Polonia Bytom over Dukla Prague 3-1 on aggregate (2-0, 1-1). MVP Uwe Schwart (New York Americans). The league then folded. Ten clubs in the table (the infobox says nine): Dukla Prague, Ferencvaros, Kilmarnock, New York Americans, Polonia Bytom, Portuguesa, TSV 1860 Munich, Varese, West Bromwich Albion, West Ham United. The page attributes the end to the US Soccer Football Association's hostility to organizer William D. Cox (it barred him from importing teams in 1965 and threatened to call the league outlaw) more than to the losses (about 100,000 dollars over five seasons); Cox folded the league and later won an antitrust suit. The import model was reused by the United Soccer Association (1967) and the NASL (1969). The page prints no dates, group tables or scores except the finals; sections I and II were single round robins whose winners met in the final, all finals in New York."
+ },
+ {
+  "id": "press-1966-usa-npsl-usa-plans-note",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-31",
+  "effective": "1966-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-usa-npsl-usa-plans-note",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/United_Soccer_Association"
+  ],
+  "notes": "R-181: one-line note on the 1966-67 plans: a consortium led by Jack Kent Cooke (with Lamar Hunt and Steve Stavro) formed the United Soccer Association (the page's name for the group that formed a North American Soccer League in 1966), to import whole European and South American clubs as its 1967 teams, while the rival National Professional Soccer League secured a CBS television contract and announced it was ready to launch in 1967. The page prints no exact announcement dates and no planned club list for the NPSL (its navigation box lists NPSL 1967 clubs such as Atlanta Chiefs, Baltimore Bays, Toronto Falcons). Season label only."
+ },
+ {
+  "id": "press-1963-egypt-tersana-champions-1962-63",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-06-30",
+  "effective": "1963-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-egypt-tersana-champions-1962-63",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Egyptian_Premier_League"
+  ],
+  "notes": "R-181: Tersana won the 1962-63 Egyptian Premier League (first title) through a four-club championship play-off: Tersana 2-1-0 7-4 7 points, Zamalek 1-2-0 6-5 5, Al Ahly 0-2-1 2-4 2, El Qanah 0-1-2 3-5 1 (three points for a win, as on the page; played by the two group winners and runners-up; GF = GA = 18 checked). Twenty-four clubs in two groups of twelve (22 games each); top scorer Hassan El-Shazly (Tersana), 29 goals; El Minya relegated. Group 1 (pos club W-D-L GF-GA Pts, 3 for a win, checked in code): 1 Al Ahly 19-2-1 55-11 59; 2 El Qanah 12-2-8 44-19 38; 3 Olympic 8-10-4 35-24 34; 4 Suez 9-8-5 30-23 35; 5 Tanta 9-8-5 28-22 35; 6 El Sekka El Hadid 9-4-9 29-22 31; 7 Damietta 7-8-7 26-28 29; 8 El Baharia 7-7-8 27-31 28; 9 Port Fouad 8-3-11 26-40 27; 10 Maleyat Kafr El Zayat 7-4-11 27-30 25; 11 Suez Petroleum 2-6-14 16-54 12; 12 El Minya 2-4-16 12-51 10. Group 2: 1 Zamalek 16-2-4 56-23 50; 2 Tersana 16-2-4 58-36 50; 3 Ismaily 15-4-3 46-15 49; 4 Al Ittihad 15-3-4 51-33 48; 5 Al Masry 12-2-8 44-25 38; 6 Ghazl El Mahalla 8-8-6 32-25 32; 7 Suez B 8-1-13 29-39 25; 8 Damanhour 6-3-13 25-49 21; 9 Beni Suef 5-2-15 21-37 17; 10 Aviation 3-6-13 17-41 15; 11 El Teram 4-4-14 22-61 16; 12 El Mansoura 2-7-13 12-29 13. Group 2 prints a club 'Suez' twice across the groups (second one entered as Suez B here, a label of this note). Page footnote mentions a relegation play-off but marks no Group 2 club relegated; the standings are uncited on the page."
+ },
+ {
+  "id": "press-1964-egypt-zamalek-champions-1963-64",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-06-30",
+  "effective": "1964-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-egypt-zamalek-champions-1963-64",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963%E2%80%9364_Egyptian_Premier_League"
+  ],
+  "notes": "R-181: Zamalek won the 1963-64 Egyptian Premier League (second title), beating Tersana 4-2 and 3-1 (7-3 on aggregate) in the championship play-off. Twenty-four clubs in two groups; top scorer Moustafa Reyadh (Tersana), 26 goals; twelve clubs relegated or sent to a relegation play-off (Ithad Suez and Damietta went down from it: Suez 6 games 3-1-2 10-7 7, Ghazl El Mahalla 3-1-2 12-12 7, Ithad Suez 2-1-3 8-8 5, Damietta 2-1-3 8-11 5). Group 1 (2 for a win): 1 Tersana 16-3-3 68-27 35; 2 Ismaily 14-4-4 46-17 32; 3 Olympic 13-5-4 47-30 31; 4 Al Masry 14-2-6 54-25 30; 5 Al Ahly 14-1-7 43-25 29; 6 Suez 8-7-7 29-28 23; 7 Damietta 9-1-12 26-40 19; 8 Beni Suef 7-5-10 25-40 19; 9 Aviation 5-4-13 23-39 14; 10 Damanhour 6-2-14 25-53 14; 11 El Teram 3-6-13 22-38 12; 12 El Mansoura 2-2-18 11-57 6. Group 2: 1 Zamalek 14-7-1 42-18 35; 2 Al Ittihad 12-5-5 42-23 29; 3 El Qanah 11-6-5 44-21 28; 4 El Sekka El Hadid 11-6-5 39-18 28; 5 El-Sawahel 11-6-5 39-31 28; 6 Ithad Suez 10-6-6 32-22 26; 7 Ghazl El Mahalla 9-7-6 26-29 25; 8 Port Fouad 6-6-10 27-30 18; 9 Tanta 6-6-10 22-34 18; 10 El Baharia 4-5-13 29-48 13; 11 Maleyat Kafr El Zayat 4-3-15 18-46 11; 12 Suez Petroleum 2-1-19 14-53 5. Check in code: Group 2 goals for 374 against 373, so one row on the page (or the fetch) is off by a goal; left as printed. Every other row is W+D+L = 22 and 2W+D = points."
+ },
+ {
+  "id": "press-1965-egypt-zamalek-champions-1964-65",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-06-30",
+  "effective": "1965-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-egypt-zamalek-champions-1964-65",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964%E2%80%9365_Egyptian_Premier_League"
+  ],
+  "notes": "R-181: Zamalek won the 1964-65 Egyptian Premier League (third title), single league of twelve, 22 games each; top scorer Hassan El-Shazly (Tersana), 23 goals; Suez and El-Sawahel relegated. Table (2 for a win, checked in code): 1 Zamalek 15-5-2 41-15 35; 2 Ismaily 13-2-7 35-28 28; 3 Tersana 10-7-5 48-28 27; 4 Al Ahly 9-7-6 26-25 25; 5 Olympic 8-6-8 26-24 22; 6 Ghazl El Mahalla 7-8-7 20-23 22; 7 Al Masry 7-6-9 17-26 20; 8 Al Ittihad 7-5-10 31-32 19; 9 El Sekka El Hadid 5-8-9 19-24 18; 10 El Qanah 4-8-10 17-27 16; 11 Suez 7-2-13 16-27 16; 12 El-Sawahel 5-6-11 17-34 16."
+ },
+ {
+  "id": "press-1966-egypt-olympic-champions-1965-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-06-30",
+  "effective": "1966-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-egypt-olympic-champions-1965-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965%E2%80%9366_Egyptian_Premier_League"
+  ],
+  "notes": "R-181: Olympic Club (Alexandria) won the 1965-66 Egyptian Premier League, their only title; twelve clubs, 21 games (El Qanah withdrew from their last match and their second-round results were cancelled, 11 games printed); Ittihad Suez and El Qanah relegated; top scorer Hassan El-Shazly (Tersana), 18 goals in the table and 19 in the infobox. Table (2 for a win, checked in code): 1 Olympic Club 13-4-4 40-21 30; 2 Zamalek 10-6-5 37-19 26; 3 Ismaily 9-7-5 32-27 25; 4 Tersana 9-5-7 37-27 23; 5 Ghazl El Mahalla 7-8-6 20-17 22; 6 Al Ahly 7-7-7 27-25 21; 7 Al Masry 8-4-9 23-28 20; 8 El Sekka El Hadid 5-9-7 25-29 19; 9 Al Ittihad 6-6-9 21-25 18; 10 Aviation 2-10-9 8-30 14; 11 Ittihad Suez 4-5-12 16-38 13; 12 El Qanah 4-3-4 11-11 11."
+ },
+ {
+  "id": "press-1966-ghana-league-champions-1962-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-31",
+  "effective": "1966-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-ghana-league-champions-1962-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ghana_Premier_League"
+  ],
+  "notes": "R-181: Ghanaian league champions as printed: 1961-62 Hearts of Oak (second title); 1962-63 Real Republicans (first); 1963-64 Asante Kotoko (second); 1964-65 Asante Kotoko (third); 1966 Mysterious Dwarfs (first). No runners-up are printed; the page lists the 1964-65 season as one entry with no separate 1965 row, and puts Real Republicans in Accra and Mysterious Dwarfs in Cape Coast. Season labels only; the 1966 row has no 1965-66 label."
+ },
+ {
+  "id": "press-1963-israel-hapoel-petah-tikva-champions-1962-63",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-06-30",
+  "effective": "1963-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-israel-hapoel-petah-tikva-champions-1962-63",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Liga_Leumit",
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-181: Hapoel Petah Tikva won the 1962-63 Liga Leumit. Sixth title; twelve clubs, 22 games; top scorer Zecharia Ratzabi, 12 goals. The table is the final standing after a court ruling that reinstated Maccabi Petah Tikva's win over Maccabi Jaffa. Table (pos club W-D-L GF-GA Pts; 2 for a win; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Hapoel Petah Tikva 13-6-3 38-17 32; 2 Hapoel Tel Aviv 9-9-4 31-16 27; 3 Maccabi Jaffa 10-4-8 36-27 24; 4 Shimshon Tel Aviv 9-6-7 32-33 24; 5 Bnei Yehuda 9-4-9 30-33 22; 6 Hapoel Jerusalem 9-3-10 21-24 21; 7 Maccabi Tel Aviv 7-7-8 22-26 21; 8 Hapoel Tiberias 8-4-10 26-29 20; 9 Maccabi Haifa 7-5-10 36-41 19; 10 Maccabi Petah Tikva 7-5-10 22-31 19; 11 Hakoah Ramat Gan 5-8-9 20-31 18; 12 Hapoel Haifa 6-5-11 20-26 17."
+ },
+ {
+  "id": "press-1964-israel-hapoel-ramat-gan-champions-1963-64",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-06-30",
+  "effective": "1964-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-israel-hapoel-ramat-gan-champions-1963-64",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963%E2%80%9364_Liga_Leumit",
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-181: Hapoel Ramat Gan won the 1963-64 Liga Leumit. First title, won in their first season after promotion (the title-deciding match against Hapoel Petah Tikva on 28 March 1964 drew their record crowd of 9,000); fifteen clubs, 28 games; top scorer Israel Ashkenazi (Maccabi Jaffa), 21; Hapoel Lod relegated. Table (pos club W-D-L GF-GA Pts; 2 for a win; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Hapoel Ramat Gan 17-6-5 52-33 40; 2 Maccabi Jaffa 15-9-4 51-26 39; 3 Hapoel Petah Tikva 15-8-5 50-29 38; 4 Hapoel Tel Aviv 12-10-6 48-34 34; 5 Maccabi Tel Aviv 13-5-10 40-32 31; 6 Hapoel Haifa 11-7-10 41-31 29; 7 Maccabi Petah Tikva 12-4-12 46-39 28; 8 Hakoah Ramat Gan 11-5-12 36-41 27; 9 Shimshon Tel Aviv 7-10-11 44-46 24; 10 Hapoel Tiberias 10-4-14 41-52 24; 11 Maccabi Sha'arayim 10-4-14 29-44 24; 12 Bnei Yehuda 8-7-13 36-46 23; 13 Maccabi Haifa 8-7-13 31-47 23; 14 Hapoel Jerusalem 6-8-14 27-46 20; 15 Hapoel Lod 5-6-17 17-43 16."
+ },
+ {
+  "id": "press-1965-israel-hakoah-ramat-gan-champions-1964-65",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-06-30",
+  "effective": "1965-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-israel-hakoah-ramat-gan-champions-1964-65",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964%E2%80%9365_Liga_Leumit",
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-181: Hakoah Ramat Gan won the 1964-65 Liga Leumit. First title, level on 37 points with Hapoel Petah Tikva (the better goal record of 42-24 is as printed; the page prints no tie-break); sixteen clubs, 30 games; top scorers Israel Ashkenazi (Maccabi Jaffa) and Zaki Mizrahi (Bnei Yehuda), 18 each; Maccabi Haifa and Hapoel Tiberias relegated. Table (pos club W-D-L GF-GA Pts; 2 for a win; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Hakoah Ramat Gan 13-11-6 42-24 37; 2 Hapoel Petah Tikva 15-7-8 54-42 37; 3 Hapoel Tel Aviv 15-6-9 48-30 36; 4 Maccabi Tel Aviv 14-5-11 46-31 33; 5 Hapoel Haifa 12-8-10 48-38 32; 6 Maccabi Sha'arayim 12-7-11 28-32 31; 7 Maccabi Netanya 14-3-13 46-56 31; 8 Hapoel Ramat Gan 12-6-12 34-34 30; 9 Shimshon Tel Aviv 9-12-9 38-39 30; 10 Maccabi Petah Tikva 10-9-11 39-42 29; 11 Bnei Yehuda 9-10-11 48-48 28; 12 Maccabi Jaffa 11-6-13 44-49 28; 13 Hapoel Jerusalem 9-10-11 32-39 28; 14 Beitar Tel Aviv 10-7-13 33-39 27; 15 Maccabi Haifa 8-8-14 42-44 24; 16 Hapoel Tiberias 6-7-17 34-69 19."
+ },
+ {
+  "id": "press-1966-israel-hapoel-tel-aviv-champions-1965-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-06-30",
+  "effective": "1966-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-israel-hapoel-tel-aviv-champions-1965-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liga_Leumit",
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-181: Hapoel Tel Aviv won the 1965-66 Liga Leumit. Sixth title; sixteen clubs, 30 games; top scorers Moshe Romano and Mordechai Spiegler, 17 each. Runners-up Maccabi Tel Aviv, third Hapoel Petah Tikva (same points as the next two). Table (pos club W-D-L GF-GA Pts; 2 for a win; checked in code: games each, W+D+L = games, 2W+D = points, goals for = goals against): 1 Hapoel Tel Aviv 12-14-4 36-23 38; 2 Maccabi Tel Aviv 14-6-10 45-29 34; 3 Hapoel Petah Tikva 10-14-6 42-29 34; 4 Maccabi Netanya 13-8-9 49-35 34; 5 Hapoel Ramat Gan 12-10-8 40-32 34; 6 Shimshon Tel Aviv 12-8-10 37-31 32; 7 Hapoel Haifa 12-8-10 31-32 32; 8 Hapoel Mahane Yehuda 11-9-10 36-38 31; 9 Hakoah Ramat Gan 9-12-9 37-34 30; 10 Bnei Yehuda 9-10-11 31-38 28; 11 Maccabi Jaffa 9-10-11 33-41 28; 12 Hapoel Jerusalem 9-10-11 29-40 28; 13 Hapoel Be'er Sheva 9-9-12 21-25 27; 14 Maccabi Sha'arayim 10-7-13 33-40 27; 15 Maccabi Petah Tikva 7-9-14 26-43 23; 16 Beitar Tel Aviv 5-10-15 21-37 20."
+ },
+ {
+  "id": "press-1963-turkey-galatasaray-champions-1962-63",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1963-05-31",
+  "effective": "1963-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1963-turkey-galatasaray-champions-1962-63",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1962%E2%80%9363_Turkish_National_League"
+  ],
+  "notes": "R-181: Galatasaray won the 1962-63 Turkish National League (the page says their second title and the first club to win back-to-back titles; the list of Turkish champions prints it as the third, a conflict left as printed). Eighteen clubs: twelve in the championship group (22 games each) and six in a classification group (10 games each), the printed final standings put the second group below the first; top scorer Metin Oktay, 38 goals; Karagumruk, Seker Hilal, Vefa and Yesildirek relegated. Championship group (pos club W-D-L GF-GA Pts, checked in code): 1 Galatasaray 14-7-1 54-14 35; 2 Beşiktaş 14-6-2 45-12 34; 3 Fenerbahçe 11-6-5 33-19 28; 4 Altay 8-8-6 23-25 24; 5 İstanbulspor 7-9-6 29-27 23; 6 Gençlerbirliği 5-11-6 32-30 21; 7 Hacettepe 8-4-10 34-41 20; 8 İzmirspor 7-6-9 27-38 20; 9 Beykoz 5-8-9 25-28 18; 10 Ankara Demirspor 6-6-10 34-41 18; 11 Karşıyaka 3-7-12 26-57 13; 12 Kasımpaşa 2-6-14 17-47 10. Classification group (positions 13-18): 1 Göztepe 7-1-2 25-11 15; 2 Altınordu 4-3-3 16-11 11; 3 Feriköy 4-2-4 9-8 10; 4 MKE Ankaragücü 4-1-5 12-14 9; 5 PTT 4-0-6 12-22 8; 6 Beyoğluspor 2-3-5 10-18 7."
+ },
+ {
+  "id": "press-1964-turkey-fenerbahce-champions-1963-64",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1964-05-31",
+  "effective": "1964-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1964-turkey-fenerbahce-champions-1963-64",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1963%E2%80%9364_1.Lig"
+  ],
+  "notes": "R-181: Fenerbahce won the 1963-64 Turkish first division (1.Lig). Eighteen clubs, 34 games each; Fenerbahce 53 points, Besiktas 52; top scorer Guven Onut (Besiktas), 19; Karsiyaka, Beyoglu and Kasimpasa relegated. The printed order is not strictly by points (Karsiyaka 28 points is listed 16th, below Beykoz on 27); all rows pass the 2W+D check. The page prints it as the champions' third title, the list of champions as their twelfth, a different count. Table (pos club W-D-L GF-GA Pts, 2 for a win; checked in code): 1 Fenerbahçe 21-11-2 55-14 53; 2 Beşiktaş 22-8-4 57-19 52; 3 Galatasaray 16-10-8 49-27 42; 4 MKE Ankaragücü 17-8-9 52-38 42; 5 Göztepe 14-12-8 39-31 40; 6 İstanbulspor 13-10-11 42-36 36; 7 Altay 9-15-10 31-31 33; 8 Feriköy 11-11-12 29-30 33; 9 Gençlerbirliği 9-15-10 28-38 33; 10 Ankara Demirspor 11-9-14 43-37 31; 11 PTT 8-15-11 25-31 31; 12 Altınordu 9-12-13 28-38 30; 13 İzmirspor 8-12-14 28-35 28; 14 Hacettepe 9-10-15 26-42 28; 15 Beykoz 8-11-15 25-33 27; 16 Karşıyaka 11-6-17 32-50 28; 17 Beyoğluspor 5-14-15 26-40 24; 18 Kasımpaşa 6-9-19 16-61 21."
+ },
+ {
+  "id": "press-1965-turkey-fenerbahce-champions-1964-65",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-05-31",
+  "effective": "1965-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-turkey-fenerbahce-champions-1964-65",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1964%E2%80%9365_1.Lig"
+  ],
+  "notes": "R-181: Fenerbahce won the 1964-65 Turkish first division (1.Lig). Sixteen clubs, 30 games each; Besiktas second on 41; top scorer Metin Oktay, 17; Altinordu relegated. Beykoz and Izmirspor tied for 12th on points and goal ratio (as printed). Table (pos club W-D-L GF-GA Pts, 2 for a win; checked in code): 1 Fenerbahçe 18-11-1 52-13 47; 2 Beşiktaş 16-9-5 46-17 41; 3 Galatasaray 14-11-5 51-31 39; 4 Göztepe 11-9-10 31-33 31; 5 İstanbulspor 10-10-10 28-29 30; 6 MKE Ankaragücü 11-8-11 30-35 30; 7 PTT 8-11-11 37-37 27; 8 Hacettepe 6-15-9 23-28 27; 9 Altay 7-13-10 21-27 27; 10 Ankara Demirspor 7-13-10 34-47 27; 11 Feriköy 7-13-10 18-28 27; 12 Beykoz 8-10-12 26-36 26; 13 İzmirspor 8-10-12 26-36 26; 14 Gençlerbirliği 10-6-14 33-47 26; 15 Şeker Hilal 7-11-12 32-39 25; 16 Altınordu 8-8-14 28-33 24."
+ },
+ {
+  "id": "press-1966-turkey-besiktas-champions-1965-66",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-05-31",
+  "effective": "1966-05-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-turkey-besiktas-champions-1965-66",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+  ],
+  "notes": "R-181: Besiktas won the 1965-66 Turkish first division (1.Lig). Sixteen clubs, 30 games each; Galatasaray second on 42; top scorer Ertan Adatepe, 20; Sekerspor (Beypazari) and Beykoz relegated. Several clubs on 27 points, listed as printed. Table (pos club W-D-L GF-GA Pts, 2 for a win; checked in code): 1 Beşiktaş 20-8-2 52-16 48; 2 Galatasaray 17-8-5 53-20 42; 3 Gençlerbirliği 15-8-7 32-24 38; 4 Fenerbahçe 10-12-8 32-25 32; 5 Göztepe 12-8-10 33-27 32; 6 Altay 10-8-12 28-28 28; 7 MKE Ankaragücü 10-7-13 52-52 27; 8 Feriköy 7-13-10 28-32 27; 9 Türk Telekomspor 9-9-12 30-39 27; 10 Vefa 9-9-12 26-36 27; 11 Ankara Demirspor 8-11-11 32-43 27; 12 İzmirspor 11-5-14 33-46 27; 13 Hacettepe 8-9-13 26-35 25; 14 İstanbulspor 10-5-15 28-45 25; 15 Beypazarı Şekerspor 7-10-13 40-47 24; 16 Beykoz 6-12-12 22-32 24."
+ },
+ {
+  "id": "press-1965-japan-soccer-league-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-04-30",
+  "effective": "1965-04-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-japan-soccer-league-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Japan_Soccer_League",
+   "https://en.wikipedia.org/wiki/1965_Japan_Soccer_League"
+  ],
+  "notes": "R-181: the Japan Soccer League was founded in 1965 (it ran to 1992) as a single division of eight company clubs: Furukawa Electric, Hitachi, Mitsubishi Motors, Toyoda Automatic Loom Works (Toyota Industries, 1965-68), Nagoya Mutual Bank (1965-66), Yanmar Diesel, Toyo Industries (later Mazda) and Yawata Steel (later Nippon Steel). Players were officially amateur employees of the parent companies and promotion and relegation applied. The page names no founder and no exact month; the event date is a season placeholder. 1965: 56 matches, 216 goals (3.86 per match), average crowd 3,706; relegation play-off Nagoya Mutual Bank (8th) beat Nippon Kokan 6-3 on aggregate (5-1, 1-2) and stayed up; the JSL XI drew 2-2 with AIK of Sweden in an All-Star Game at Mitsuzawa Stadium, Yokohama, on 2 December 1965."
+ },
+ {
+  "id": "press-1965-japan-toyo-industries-jsl-champions-1965",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1965-12-31",
+  "effective": "1965-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1965-japan-toyo-industries-jsl-champions-1965",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1965_Japan_Soccer_League",
+   "https://en.wikipedia.org/wiki/Japan_Soccer_League"
+  ],
+  "notes": "R-181: Toyo Industries won the first Japan Soccer League (1965), 12 wins 2 draws, 44-9, 26 points, two ahead of Yawata Steel; top scorer Mutsuhiko Nomura (Hitachi), 15. The page marks the table as needing a citation. Table (pos club W-D-L GF-GA Pts, 14 games each, 2 for a win; checked in code): 1 Toyo Industries 12-2-0 44-9 26; 2 Yawata Steel 11-2-1 40-14 24; 3 Furukawa Electric 10-0-4 32-20 20; 4 Hitachi 8-1-5 35-19 17; 5 Mitsubishi Motors 4-1-9 24-39 9; 6 Toyoda Automatic Loom Works 2-3-9 16-31 7; 7 Yanmar Diesel 2-1-11 9-41 5; 8 Nagoya Mutual Bank 1-2-11 16-43 4. The page prints no dates for the season."
+ },
+ {
+  "id": "press-1966-japan-toyo-industries-jsl-champions-1966",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1966-12-31",
+  "effective": "1966-12-31",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1966-japan-toyo-industries-jsl-champions-1966",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1966_Japan_Soccer_League",
+   "https://en.wikipedia.org/wiki/Japan_Soccer_League"
+  ],
+  "notes": "R-181: Toyo Industries won the 1966 Japan Soccer League (second title), 12-1-1, 43-6, 25 points, four ahead of Yawata Steel; top scorer Aritatsu Ogi, 14. Nagoya Mutual Bank (7th) lost 2-3 and 1-2 to Nippon Kokan, the Senior Cup runner-up, and became the first original JSL club to be relegated; Yanmar Diesel (8th) won 1-0 and drew 1-1 with Urawa SC, the Senior Cup winner, and stayed up. Table (14 games each, checked in code): 1 Toyo Industries 12-1-1 43-6 25; 2 Yawata Steel 10-1-3 33-16 21; 3 Furukawa Electric 9-2-3 30-17 20; 4 Mitsubishi Motors 8-2-4 24-24 18; 5 Hitachi 5-3-6 24-28 13; 6 Toyoda Automatic Loom Works 2-3-9 10-29 7; 7 Nagoya Mutual Bank 2-0-12 12-34 4; 8 Yanmar Diesel 1-2-11 7-29 4. Nagoya and Yanmar share 4 points as printed."
+ }
+]
