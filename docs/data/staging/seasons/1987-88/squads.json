@@ -77,5 +77,49 @@
     ],
     "ground": "highbury",
     "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1987-88 as printed on https://en.wikipedia.org/wiki/1988_Football_League_Cup_final."
+  },
+  {
+    "club": "psv-eindhoven",
+    "players": [
+      "hans-van-breukelen-1956",
+      "eric-gerets-1954",
+      "ivan-nielsen-1956",
+      "ronald-koeman-1963",
+      "jan-heintze-1963",
+      "soren-lerby-1958",
+      "berry-van-aerle-1962",
+      "gerald-vanenburg-1964",
+      "edward-linskens-1968",
+      "wim-kieft-1962",
+      "hans-gillhaus-1963",
+      "adick-koot-1963",
+      "eric-viscaal-1968",
+      "anton-janssen-1963",
+      "willy-van-de-kerkhof-1951",
+      "patrick-lodewijks-1967"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1987-88 European Cup final as printed on https://en.wikipedia.org/wiki/1988_European_Cup_final (managers are not staged as men)."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "silvino-sport-lisboa-e-benfica-1865",
+      "antonio-veloso-1957",
+      "dito-1962",
+      "alvaro-sport-lisboa-e-benfica-1865",
+      "carlos-mozer-1960",
+      "elzo-1961",
+      "chiquinho-carlos-1963",
+      "antonio-pacheco-1966",
+      "rui-aguas-1960",
+      "sheu-1953",
+      "mats-magnusson-1963",
+      "manuel-bento-1948",
+      "samuel-sport-lisboa-e-benfica-1865",
+      "adelino-nunes-1960",
+      "hajry-redouane-1964",
+      "wando-1963"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1987-88 European Cup final as printed on https://en.wikipedia.org/wiki/1988_European_Cup_final (managers are not staged as men)."
   }
 ]

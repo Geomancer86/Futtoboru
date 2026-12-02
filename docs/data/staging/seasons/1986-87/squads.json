@@ -78,5 +78,49 @@
     ],
     "ground": "anfield",
     "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_Football_League_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "jean-marie-pfaff-1953",
+      "norbert-nachtweih-1957",
+      "helmut-winklhofer-1961",
+      "norbert-eder-1955",
+      "hans-pflugler-1960",
+      "hansi-flick-1965",
+      "lothar-matthaus-1961",
+      "andreas-brehme-1960",
+      "michael-rummenigge-1964",
+      "dieter-hoeness-1953",
+      "ludwig-kogl-1966",
+      "raimond-aumann-1963",
+      "uli-bayerschmidt-1967",
+      "alexander-kutschera-1968",
+      "holger-willmer-1958",
+      "lars-lunde-1964"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1986-87 European Cup final as printed on https://en.wikipedia.org/wiki/1987_European_Cup_final (managers are not staged as men)."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "jozef-mlynarczyk-1953",
+      "joao-pinto-futebol-clube-do-porto-1865",
+      "eduardo-luis-1955",
+      "celso-1956",
+      "augusto-inacio-1955",
+      "jaime-magalhaes-1962",
+      "quim-1959",
+      "antonio-sousa-1957",
+      "antonio-andre-1957",
+      "paulo-futre-1966",
+      "rabah-madjer-1958",
+      "ze-beto-1960",
+      "festas-futebol-clube-do-porto-1865",
+      "antonio-frasco-1955",
+      "walter-casagrande-1963",
+      "juary-1959"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1986-87 European Cup final as printed on https://en.wikipedia.org/wiki/1987_European_Cup_final (managers are not staged as men)."
   }
 ]

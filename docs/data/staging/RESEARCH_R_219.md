@@ -38,3 +38,13 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Celtic, Rang
 1. Cup Winners' Cup and UEFA Cup 1986-87 to 1989-90 non-British ties round by round; Eastern European league tables 1986-90; Coppa Italia and Coupe de France finals.
 2. Euro 1988 squads page (national-team men with Wikidata births) and the group-match XIs; KNVB Cup, Taca de Portugal and Belgian Cup finals.
 3. Full club squads for Milan 1987-90, Real Madrid 1986-90 (Quinta del Buitre), PSV 1987-89, Napoli 1986-87 and 1989-90 with Maradona.
+
+## Fold (R-219, 2026-12-02)
+- `incoming/R-219/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 171 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 76 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1986-87/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1987-88/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1988-89/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1989-90/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

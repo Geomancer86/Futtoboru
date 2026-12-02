@@ -249973,13 +249973,13 @@
     "firstName": "Hans",
     "lastName": "Gillhaus",
     "born": "1963-11-05",
-    "country": "scotland",
+    "country": "netherlands",
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1337178",
       "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
     ],
-    "notes": "R-217: birth 1963-11-05 from Wikidata Q1337178 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final."
+    "notes": "R-217: birth 1963-11-05 from Wikidata Q1337178 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final. PM (R-219 flag): Dutch international (Netherlands at the 1990 World Cup); country was staged as scotland from his Aberdeen club — corrected."
   },
   {
     "id": "dave-beaumont-1963",
@@ -251487,5 +251487,1070 @@
       "https://en.wikipedia.org/wiki/1988_FA_Cup_final"
     ],
     "notes": "R-216: birth 1965-01-05 from Wikidata Q296822 (exact English label, footballer, a club of the match in his Wikidata club list: Wimbledon F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Wimbledon 1987-88."
+  },
+  {
+    "id": "adelino-nunes-1960",
+    "firstName": "Adelino",
+    "lastName": "Nunes",
+    "born": "1960-09-06",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4681979",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1960-09-06 from Wikidata Q4681979 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "adick-koot-1963",
+    "firstName": "Adick",
+    "lastName": "Koot",
+    "born": "1963-08-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2393047",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-08-16 from Wikidata Q2393047 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "adrian-negrau-1968",
+    "firstName": "Adrian",
+    "lastName": "Negrău",
+    "born": "1968-03-17",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q56314189",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1968-03-17 from Wikidata Q56314189 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "alberico-evani-1963",
+    "firstName": "Alberico",
+    "lastName": "Evani",
+    "born": "1963",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q458474",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963 from Wikidata Q458474 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at) (Wikidata gives 1 January: year only). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "aldair-1965",
+    "firstName": "",
+    "lastName": "Aldair",
+    "born": "1965-11-30",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q297721",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1965-11-30 from Wikidata Q297721 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "alessandro-costacurta-1966",
+    "firstName": "Alessandro",
+    "lastName": "Costacurta",
+    "born": "1966-04-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q213828",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-04-24 from Wikidata Q213828 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "alexander-kutschera-1968",
+    "firstName": "Alexander",
+    "lastName": "Kutschera",
+    "born": "1968-03-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q826919",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1968-03-21 from Wikidata Q826919 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "alvaro-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Álvaro",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1987-88."
+  },
+  {
+    "id": "andrea-pazzagli-1960",
+    "firstName": "Andrea",
+    "lastName": "Pazzagli",
+    "born": "1960-01-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1975623",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1960-01-18 from Wikidata Q1975623 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "angelo-colombo-1961",
+    "firstName": "Angelo",
+    "lastName": "Colombo",
+    "born": "1961-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q526672",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1961-02-24 from Wikidata Q526672 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "anton-janssen-1963",
+    "firstName": "Anton",
+    "lastName": "Janssen",
+    "born": "1963-08-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2589326",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-08-10 from Wikidata Q2589326 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "antonio-andre-1957",
+    "firstName": "António",
+    "lastName": "André",
+    "born": "1957-12-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q610623",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1957-12-24 from Wikidata Q610623 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "antonio-pacheco-1966",
+    "firstName": "António",
+    "lastName": "Pacheco",
+    "born": "1966-12-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3620472",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-12-01 from Wikidata Q3620472 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "augusto-inacio-1955",
+    "firstName": "Augusto",
+    "lastName": "Inácio",
+    "born": "1955-02-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2629216",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1955-02-01 from Wikidata Q2629216 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "berry-van-aerle-1962",
+    "firstName": "Berry",
+    "lastName": "van Aerle",
+    "born": "1962-12-08",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q549270",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-12-08 from Wikidata Q549270 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "carlos-mozer-1960",
+    "firstName": "Carlos",
+    "lastName": "Mozer",
+    "born": "1960-09-19",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q927507",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1960-09-19 from Wikidata Q927507 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "celso-1956",
+    "firstName": "",
+    "lastName": "Celso",
+    "born": "1956-02-28",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3664311",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1956-02-28 from Wikidata Q3664311 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "cesar-brito-1964",
+    "firstName": "César",
+    "lastName": "Brito",
+    "born": "1964-10-21",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3700024",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-10-21 from Wikidata Q3700024 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "chiquinho-carlos-1963",
+    "firstName": "Chiquinho",
+    "lastName": "Carlos",
+    "born": "1963-04-26",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3675129",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-04-26 from Wikidata Q3675129 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "dan-petrescu-steaua-bucuresti-1865",
+    "firstName": "Dan",
+    "lastName": "Petrescu",
+    "born": "1865",
+    "country": "romania",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: steaua-bucuresti 1988-89."
+  },
+  {
+    "id": "daniel-minea-1961",
+    "firstName": "Daniel",
+    "lastName": "Minea",
+    "born": "1961-12-26",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3701682",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1961-12-26 from Wikidata Q3701682 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "davide-pinato-1964",
+    "firstName": "Davide",
+    "lastName": "Pinato",
+    "born": "1964-03-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3703601",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-03-15 from Wikidata Q3703601 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "diamantino-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Diamantino",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1989-90."
+  },
+  {
+    "id": "dito-1962",
+    "firstName": "",
+    "lastName": "Dito",
+    "born": "1962-01-18",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3719813",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-01-18 from Wikidata Q3719813 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "edward-linskens-1968",
+    "firstName": "Edward",
+    "lastName": "Linskens",
+    "born": "1968-11-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q24294",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1968-11-06 from Wikidata Q24294 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "eric-viscaal-1968",
+    "firstName": "Eric",
+    "lastName": "Viscaal",
+    "born": "1968-03-20",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q672118",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1968-03-20 from Wikidata Q672118 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "fernando-mendes-1966",
+    "firstName": "Fernando",
+    "lastName": "Mendes",
+    "born": "1966-11-05",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5444829",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-11-05 from Wikidata Q5444829 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "festas-futebol-clube-do-porto-1865",
+    "firstName": "",
+    "lastName": "Festas",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: futebol-clube-do-porto 1986-87."
+  },
+  {
+    "id": "filippo-galli-1963",
+    "firstName": "Filippo",
+    "lastName": "Galli",
+    "born": "1963-05-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q923781",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-05-19 from Wikidata Q923781 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "frank-rijkaard-1962",
+    "firstName": "Frank",
+    "lastName": "Rijkaard",
+    "born": "1962-09-30",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q169098",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-09-30 from Wikidata Q169098 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "gerald-vanenburg-1964",
+    "firstName": "Gerald",
+    "lastName": "Vanenburg",
+    "born": "1964-03-05",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q448291",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-03-05 from Wikidata Q448291 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "gheorghe-hagi-1965",
+    "firstName": "Gheorghe",
+    "lastName": "Hagi",
+    "born": "1965-02-05",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q189892",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1965-02-05 from Wikidata Q189892 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "gheorghe-liliac-1959",
+    "firstName": "Gheorghe",
+    "lastName": "Liliac",
+    "born": "1959-04-22",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1521576",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1959-04-22 from Wikidata Q1521576 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "hajry-redouane-1964",
+    "firstName": "Hajry",
+    "lastName": "Redouane",
+    "born": "1964-03-05",
+    "country": "morocco",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3125822",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-03-05 from Wikidata Q3125822 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "hans-van-breukelen-1956",
+    "firstName": "Hans",
+    "lastName": "van Breukelen",
+    "born": "1956-10-04",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q319257",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1956-10-04 from Wikidata Q319257 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "hansi-flick-1965",
+    "firstName": "Hansi",
+    "lastName": "Flick",
+    "born": "1965-02-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q577384",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1965-02-24 from Wikidata Q577384 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "helmut-winklhofer-1961",
+    "firstName": "Helmut",
+    "lastName": "Winklhofer",
+    "born": "1961-08-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q317597",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1961-08-27 from Wikidata Q317597 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "hernani-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Hernâni",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1989-90."
+  },
+  {
+    "id": "holger-willmer-1958",
+    "firstName": "Holger",
+    "lastName": "Willmer",
+    "born": "1958-09-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q238962",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1958-09-25 from Wikidata Q238962 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "iosif-rotariu-1962",
+    "firstName": "Iosif",
+    "lastName": "Rotariu",
+    "born": "1962-09-27",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1378336",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-09-27 from Wikidata Q1378336 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "jan-heintze-1963",
+    "firstName": "Jan",
+    "lastName": "Heintze",
+    "born": "1963-08-17",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q446107",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-08-17 from Wikidata Q446107 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "jonas-thern-1967",
+    "firstName": "Jonas",
+    "lastName": "Thern",
+    "born": "1967-03-20",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q535027",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1967-03-20 from Wikidata Q535027 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "jose-carlos-sport-lisboa-e-benfica-1865",
+    "firstName": "José",
+    "lastName": "Carlos",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1989-90."
+  },
+  {
+    "id": "juary-1959",
+    "firstName": "",
+    "lastName": "Juary",
+    "born": "1959-06-16",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1071060",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1959-06-16 from Wikidata Q1071060 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "lars-lunde-1964",
+    "firstName": "Lars",
+    "lastName": "Lunde",
+    "born": "1964-03-21",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q127320",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-03-21 from Wikidata Q127320 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "ludwig-kogl-1966",
+    "firstName": "Ludwig",
+    "lastName": "Kögl",
+    "born": "1966-03-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q64074",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-03-07 from Wikidata Q64074 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "marco-simone-1969",
+    "firstName": "Marco",
+    "lastName": "Simone",
+    "born": "1969-01-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q439332",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1969-01-07 from Wikidata Q439332 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "marco-van-basten-1964",
+    "firstName": "Marco",
+    "lastName": "van Basten",
+    "born": "1964-10-31",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q483629",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-10-31 from Wikidata Q483629 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "mats-magnusson-1963",
+    "firstName": "Mats",
+    "lastName": "Magnusson",
+    "born": "1963-07-10",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1758025",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-07-10 from Wikidata Q1758025 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "mauro-tassotti-1960",
+    "firstName": "Mauro",
+    "lastName": "Tassotti",
+    "born": "1960-01-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312999",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1960-01-19 from Wikidata Q312999 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "michael-rummenigge-1964",
+    "firstName": "Michael",
+    "lastName": "Rummenigge",
+    "born": "1964-02-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q686183",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-02-03 from Wikidata Q686183 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "nicolae-ungureanu-1956",
+    "firstName": "Nicolae",
+    "lastName": "Ungureanu",
+    "born": "1956-10-11",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1377702",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1956-10-11 from Wikidata Q1377702 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "paolo-maldini-1968",
+    "firstName": "Paolo",
+    "lastName": "Maldini",
+    "born": "1968-06-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q483027",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1968-06-26 from Wikidata Q483027 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "patrick-lodewijks-1967",
+    "firstName": "Patrick",
+    "lastName": "Lodewijks",
+    "born": "1967-02-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1367244",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1967-02-21 from Wikidata Q1367244 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "paulo-futre-1966",
+    "firstName": "Paulo",
+    "lastName": "Futre",
+    "born": "1966-02-28",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q363829",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-02-28 from Wikidata Q363829 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "petre-bunaciu-steaua-bucuresti-1865",
+    "firstName": "Petre",
+    "lastName": "Bunaciu",
+    "born": "1865",
+    "country": "romania",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: steaua-bucuresti 1988-89."
+  },
+  {
+    "id": "pietro-paolo-virdis-1957",
+    "firstName": "Pietro Paolo",
+    "lastName": "Virdis",
+    "born": "1957-06-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q719481",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1957-06-26 from Wikidata Q719481 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "quim-1959",
+    "firstName": "",
+    "lastName": "Quim",
+    "born": "1959-08-23",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7272038",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1959-08-23 from Wikidata Q7272038 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "raimond-aumann-1963",
+    "firstName": "Raimond",
+    "lastName": "Aumann",
+    "born": "1963-10-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q380629",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-10-12 from Wikidata Q380629 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "ricardo-gomes-1964",
+    "firstName": "Ricardo",
+    "lastName": "Gomes",
+    "born": "1964-12-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q440999",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-12-13 from Wikidata Q440999 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "roberto-donadoni-1963",
+    "firstName": "Roberto",
+    "lastName": "Donadoni",
+    "born": "1963-09-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q294718",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-09-09 from Wikidata Q294718 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "roberto-mussi-1963",
+    "firstName": "Roberto",
+    "lastName": "Mussi",
+    "born": "1963-08-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q552965",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-08-25 from Wikidata Q552965 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "ronald-koeman-1963",
+    "firstName": "Ronald",
+    "lastName": "Koeman",
+    "born": "1963-03-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q192635",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-03-21 from Wikidata Q192635 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "rui-aguas-1960",
+    "firstName": "Rui",
+    "lastName": "Águas",
+    "born": "1960-04-28",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q964562",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1960-04-28 from Wikidata Q964562 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "ruud-gullit-1962",
+    "firstName": "Ruud",
+    "lastName": "Gullit",
+    "born": "1962-09-01",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q173972",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-09-01 from Wikidata Q173972 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "samuel-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Samuel",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1987-88."
+  },
+  {
+    "id": "silvino-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Silvino",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1987-88."
+  },
+  {
+    "id": "silviu-lung-1956",
+    "firstName": "Silviu",
+    "lastName": "Lung",
+    "born": "1956-09-09",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q941402",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1956-09-09 from Wikidata Q941402 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "stefano-borgonovo-1964",
+    "firstName": "Stefano",
+    "lastName": "Borgonovo",
+    "born": "1964-03-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q538794",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1964-03-17 from Wikidata Q538794 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "tudorel-stoica-1954",
+    "firstName": "Tudorel",
+    "lastName": "Stoica",
+    "born": "1954-09-07",
+    "country": "romania",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q596952",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1954-09-07 from Wikidata Q596952 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "uli-bayerschmidt-1967",
+    "firstName": "Uli",
+    "lastName": "Bayerschmidt",
+    "born": "1967-03-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q325052",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1967-03-03 from Wikidata Q325052 (exact English label, footballer, the club list holds FC Bayern Munich, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "vata-sport-lisboa-e-benfica-1865",
+    "firstName": "",
+    "lastName": "Vata",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: printed in a lineup on the source page; no Wikidata row for the exact English label whose club list holds the club (or no usable row), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: sport-lisboa-e-benfica 1989-90."
+  },
+  {
+    "id": "vitor-paneira-1966",
+    "firstName": "Vítor",
+    "lastName": "Paneira",
+    "born": "1966-02-16",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2718715",
+      "https://en.wikipedia.org/wiki/1990_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1966-02-16 from Wikidata Q2718715 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "walter-casagrande-1963",
+    "firstName": "Walter",
+    "lastName": "Casagrande",
+    "born": "1963-04-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1378124",
+      "https://en.wikipedia.org/wiki/1987_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-04-15 from Wikidata Q1378124 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "wando-1963",
+    "firstName": "",
+    "lastName": "Wando",
+    "born": "1963-03-13",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3760829",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1963-03-13 from Wikidata Q3760829 (exact English label, footballer, the club list holds S.L. Benfica, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+  },
+  {
+    "id": "wim-kieft-1962",
+    "firstName": "Wim",
+    "lastName": "Kieft",
+    "born": "1962-11-12",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q350625",
+      "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-219: birth 1962-11-12 from Wikidata Q350625 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
   }
 ]
