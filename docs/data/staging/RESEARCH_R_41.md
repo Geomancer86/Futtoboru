@@ -17,3 +17,7 @@ No records staged. `python tools/data/validate_staging.py --incoming R-41` has n
 ## Gaps and next
 1. The site prints opposing XIs as surnames; new men can only come from clubs not already filled in core/staging (Alliance, non-League, 1893-95 League clubs). A better pass: 1893-94 and 1894-95 pages against the staged squads for those seasons, resolving names via Wikipedia list pages.
 2. Remaining chunks of 1892-93 (Oct 100k+, Nov 100k+, Jan 100k+, Feb-Apr) for the five Cup clubs.
+
+## Fold (R-41, 2026-12-01)
+- `incoming/R-41/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- No conflicts.

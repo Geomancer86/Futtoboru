@@ -273,3 +273,4 @@
 - 2026-12-01 · MERGE · R-37 @ 90ad3e68, folded (4 corrections) · 1892-93 squads rebuilt from allowed sources; validate_staging 0 errors. NOTE: birth dates taken from national-football-teams.com in FOLD-02/SQUADS-02 (before the site added its bot check) were fetched normally and stay; only R-31's bypass content was dropped. CLAIM R-39 `ws/R-R-39`.
 - 2026-12-01 · MERGE · R-36 @ 18dce014, folded (4 corrections) · Argentina 1906-10 internationals, champions 1901-10; validate_staging 0 errors. CLAIM R-40 `ws/R-R-40`.
 - 2026-12-01 · MERGE · R-38 @ ff83e9ee, folded (3 corrections) · 18 single-cap clubs; validate_staging 0 errors. CLAIM R-41 `ws/R-R-41` Blue Correspondent pass.
+- 2026-12-01 · MERGE · R-41 @ f6e5db99, folded · notes only (no new records). CLAIM R-42 `ws/R-R-42` Argentina 8.
