@@ -47,6 +47,7 @@ public class PreferencesManager {
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
 	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
 	public static final String GAME_LABEL_MODE_PREF = "game.label_mode";
+	public static final String GAME_FOLLOW_MODE_PREF = "game.follow_mode";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -252,6 +253,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setFeedLevel(level);
 		updateUserPreference(GAME_FEED_LEVEL_PREF, com.rndmodgames.futtoboru.system.GameOptions.feedLevel().name());
+	}
+
+	/** MD-01e: the saved way to follow a match; minute by minute when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.FollowMode getFollowMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.FollowMode.parse(prefs.getString(GAME_FOLLOW_MODE_PREF, null));
+	}
+
+	/** MD-01e: saves the way to follow a match and applies it at once */
+	public void updateFollowMode(com.rndmodgames.futtoboru.system.GameOptions.FollowMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setFollowMode(mode);
+		updateUserPreference(GAME_FOLLOW_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.followMode().name());
 	}
 
 	/** MD-02b: the saved name-label mode of the watched match; BALL when none or unknown */

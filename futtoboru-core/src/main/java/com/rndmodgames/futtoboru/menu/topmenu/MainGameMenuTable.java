@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.AutoAdvanceStop;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.messages.AwaySummary;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.UnsavedProgress;
 import com.rndmodgames.futtoboru.screens.SettingsScreen;
@@ -750,7 +751,11 @@ public class MainGameMenuTable extends VisTable {
        
         //
         Log.info(Log.UI_MENU, "LOADING MATCH RESULT SCREEN!");
-        
+
+        // MD-01e: the remembered way to follow the match; Watch opens the match screen (recorded when it ends)
+        if (watchInstead()) {
+            return;
+        }
         if (!beginBusy()) {
             return; // PT1-13: a match or a day is already being played
         }
@@ -758,12 +763,42 @@ public class MainGameMenuTable extends VisTable {
         startFailsafeTimer();
         playPlayerMatch(() -> {
             matchResultButton.setDisabled(false);
-            // CMP-01: the instant result is told minute by minute first (one press skips to the report)
-            mainMenuManager.showLatestMatchResultWithTicker();
+            // CMP-01 / MD-01e: minute by minute (one press skips to the report), or the report at once
+            showPlayedMatch();
             resetProcessingState("Match result");
             mainButtonContainer.clear();
             mainButtonContainer.add(continueGameButton);
         });
+    }
+
+    /**
+     * MD-01e: the way a one-press play follows the match: the remembered choice, minute by minute when that is Watch
+     * and the match cannot be watched.
+     */
+    private GameOptions.FollowMode followMode() {
+        return GameOptions.followModeFor(GameOptions.followMode(),
+                mainMenuManager != null && mainMenuManager.canWatchMatch());
+    }
+
+    /** MD-01e: Watch remembered and possible: the match screen opens; @return true when it did */
+    private boolean watchInstead() {
+        if (followMode() != GameOptions.FollowMode.WATCH || busy.busy() || autoAdvancing) {
+            return false;
+        }
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Watch match (remembered way to follow)");
+        return mainMenuManager.watchMatch();
+    }
+
+    /** MD-01e: the match just played, told minute by minute or straight to the report */
+    private void showPlayedMatch() {
+        if (mainMenuManager == null) {
+            return;
+        }
+        if (followMode() == GameOptions.FollowMode.RESULT) {
+            mainMenuManager.showLatestMatchResult();
+        } else {
+            mainMenuManager.showLatestMatchResultWithTicker();
+        }
     }
 
     /**
@@ -829,10 +864,14 @@ public class MainGameMenuTable extends VisTable {
     
     /**
      * DESK-01d: "Play match and continue": the player's match is played (instant result), the day is advanced as
-     * Continue does, then the result screen tells the match with the minute ticker (CMP-01).
+     * Continue does, then the result screen tells the match the remembered way (MD-01e: minute by minute, CMP-01, or
+     * the report at once); with Watch remembered and possible, the match screen opens instead.
      */
     public void playMatchAndContinue() {
         if (busy.busy() || autoAdvancing || playAndContinueButton.isDisabled()) {
+            return;
+        }
+        if (watchInstead()) { // MD-01e: watched, the day goes on with Continue after the result
             return;
         }
         if (!beginBusy()) {
@@ -843,9 +882,7 @@ public class MainGameMenuTable extends VisTable {
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
         playPlayerMatch(() -> continueGame(() -> {
-            if (mainMenuManager != null) {
-                mainMenuManager.showLatestMatchResultWithTicker();
-            }
+            showPlayedMatch();
             return false;
         }));
     }

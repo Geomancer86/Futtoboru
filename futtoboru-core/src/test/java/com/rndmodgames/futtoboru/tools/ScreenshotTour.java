@@ -311,7 +311,7 @@ public final class ScreenshotTour extends Futtoboru {
             // on the instant one): preview with its Watch button, the viewer with the ticker, the result after Skip
             once(null, () -> MatchEngines.select(MatchEngine.ECS));
             once("game-match-preview", () -> topMenu().matchPreview());
-            once(null, () -> click(LanguageModLoader.getValue("watch_match")));
+            once(null, () -> click(LanguageModLoader.getValue("follow_watch")));
             waitFrames(60);
             once(null, () -> playWatched(30 * 60 * 30)); // the first 30 minutes, to have a ticker
             once("game-match-watch", () -> { });
