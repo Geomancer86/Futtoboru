@@ -789,7 +789,7 @@
     "id": "harry-hammond-1865",
     "firstName": "Harry",
     "lastName": "Hammond",
-    "born": "1868",
+    "born": "1866-11-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
@@ -6566,7 +6566,7 @@
   },
   {
     "id": "ernesto-brown-1865",
-    "firstName": "Ernesto A.",
+    "firstName": "Ernesto Alejandro",
     "lastName": "Brown",
     "born": "1885-01-07",
     "country": "argentina",

@@ -34,7 +34,9 @@ def key_of(rec):
     # A correction row is one field of one record: (kind, id, field) is its identity, so two fixes of the same
     # man (born + country) both survive the fold.
     if "field" in rec and "new" in rec:
-        return (rec.get("kind", "person"), rec.get("id"), rec.get("field"))
+        # (kind, id, field, new): two different values for one field both survive and apply in order.
+        return (rec.get("kind", "person"), rec.get("id"), rec.get("field"),
+                json.dumps(rec.get("new"), sort_keys=True, ensure_ascii=False))
     # A dedupe row is one (keep, drop, mode) decision.
     if "drop" in rec or "keep" in rec:
         return ("dedupe", rec.get("keep"), rec.get("drop"), rec.get("mode"))
