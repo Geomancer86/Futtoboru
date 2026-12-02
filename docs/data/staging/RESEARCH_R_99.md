@@ -40,3 +40,18 @@ No XIs for the 13 matches without Argentina (Wikipedia pages carry none; the Uru
 1. Brazil 1921-1925 and Argentine/Uruguayan champions to 1925 (Copa América 1921 Buenos Aires, 1922 Rio, 1923, 1924, 1925); CONMEBOL's early Copa Aldao finals (1913 on, Racing and Nacional) and the Argentine Copa de Competencia.
 2. Capped men of the 1916-20 Brazil, Chile, Uruguay XIs with births (pt/es Wikipedia, Wikidata), plus Nacional/Peñarol squads 1915-20.
 3. Estudiantil Porteño, Sportivo Barracas, Defensores de Belgrano, Columbian, Villa Isabel, Mangueira and Charley club records; Paulista and Carioca match-level line-ups 1915-20 (Paulistano, Corinthians, Palestra Itália).
+
+## Fold (R-99, 2026-12-02)
+- `incoming/R-99/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 55 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

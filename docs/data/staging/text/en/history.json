@@ -3244,6 +3244,72 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
       ]
+    },
+    "club-atletico-tigre": {
+      "hook": "A river-town club from north of Buenos Aires that reached the first division in 1913 and sent men to the Argentina side of 1916-17.",
+      "history": [
+        "Tigre was founded on 3 August 1902 in the town of Tigre as Club Atlético Juventud del Tigre; a group of young men led by José Dellagiovanna, its first president, chose the French blue and vermilion red. It entered the Argentine Football Association in 1911, won the intermediate division in 1912 and made its first division debut on 1 May 1913 in a goalless draw with Porteño.",
+        "In 1913 Dellagiovanna rented a plot by the Reconquista river that became the Lechero Ahogado ground; the first home match there was a 3-2 win over Atlanta on 12 April 1914. That October a match against Independiente was stopped by a pitch invasion and the federation expelled the club. Adolfo Heisinger and Alfredo Martín of the club played for Argentina in the South American Championships of 1916 and 1917."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
+      ]
+    },
+    "velez-sarsfield": {
+      "hook": "A club from the Floresta railway district that rose from a neighbourhood side in 1910 to the dissident league runner-up of 1919.",
+      "history": [
+        "Vélez Sarsfield was founded on 1 January 1910 near the Floresta station in western Buenos Aires as Argentinos de Vélez Sarsfield, with Luis Barredo and Alejandro Doldaín among its founders. The word Argentinos was dropped in 1913, and its first shirts were green and red stripes, a nod to its Italian-descended members. In 1915 the board settled the club in Villa Luro.",
+        "It reached the first division in 1919 through the dissident Asociación Amateurs de Football, finishing second to an unbeaten Racing Club, and in 1920 Santiago Carreras was the top scorer of that league with 19 goals."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
+        "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "gimnasia-y-esgrima-la-plata": {
+      "hook": "The navy and white club of La Plata, founded in 1887, which reached the Argentine first division in 1916.",
+      "history": [
+        "Gimnasia y Esgrima La Plata was founded on 3 June 1887 by Saturnino Perdriel, its first president, and its statutes fix the colours navy blue and white; from 1910 the shirt carries a navy horizontal stripe on white. Football was one of several sports of the club.",
+        "After playing the second division in 1915 it was promoted and finished fourth in its first first-division season, 1916. It then stayed in the top flight and joined the dissident association in 1919. Roberto Felices of the club played for Argentina against Chile on 22 May 1919."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
+        "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "san-lorenzo-de-almagro": {
+      "hook": "A boys' club of Almagro, helped by a Salesian priest, that reached the first division in 1915 and sided with the dissident league in 1919.",
+      "history": [
+        "San Lorenzo was founded on 1 April 1908 in the Almagro district of Buenos Aires by local boys with the support of the Salesian priest Lorenzo Massa, after whom it is named; its colours are blue and red. Activity stopped in late 1911, but nine players regrouped, entered the second division of 1914 and won promotion in a final played on 1 January 1915.",
+        "It played its first first-division season in 1915, finished mid-table in the following years and left the official association in 1919 with the clubs that formed the Asociación Amateurs de Football. In 1916 it began using rented land on Avenida La Plata, its home until 1979."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro",
+        "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "defensor-montevideo": {
+      "hook": "The violet and white club of Parque Rodó that played three seasons in the Uruguayan first division, 1915-17.",
+      "history": [
+        "Defensor was founded on 15 March 1913 in Punta Carretas, Montevideo, with Nicolás Podestá as first president; it chose violet because Belgrano already wore green and no other league club had registered that colour. It played at Parque Ricci and rose to the first division for 1915, ending fourth in its first Copa Uruguaya.",
+        "In 1917 it finished last of ten and was relegated, and in 1918 the club dissolved, most of its players joining Universal. The name returned in 1989, when the club of that name merged with Sporting Club Uruguay to become Defensor Sporting."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensor",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+      ]
+    },
+    "andarahy-rio": {
+      "hook": "A green and white club of the Andaraí district of Rio that spent the 1910s and early 1920s in the Carioca first division.",
+      "history": [
+        "Andarahy Athletico Club was founded on 9 November 1909 in the Andaraí district of northern Rio de Janeiro; its colours were green and white, its mascot the parakeet. It won the second division in 1915 and then beat Rio Cricket in the promotion match, taking a place in the first division of the Metropolitan League.",
+        "It finished in the middle of the table in the following seasons, fifth or sixth in 1916 and 1917 and fifth again in 1920. After the two Rio leagues merged in 1937 the club left the Carioca championship; America bought its field in 1961 for the Volney Braune stadium."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Andarahy_Atl%C3%A9tico_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1915"
+      ]
     }
   },
   "person": {

@@ -93648,5 +93648,600 @@
       "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; inside-left, Huddersfield Town."
+  },
+  {
+    "id": "adolfo-heisinger-1898",
+    "firstName": "Adolfo",
+    "lastName": "Heisinger",
+    "born": "1898-05-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Adolfo_Heisinger",
+      "https://albicelestes.com/1916/argentina-chile"
+    ],
+    "notes": "R-99: Tigre; in the Argentina XI of 6, 10, 17 Jul 1916 (South American Championship). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "claudio-bincaz-1897",
+    "firstName": "Claudio",
+    "lastName": "Bincaz",
+    "born": "1897-05-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-brazil"
+    ],
+    "notes": "R-99: San Isidro; Argentina XI 10 Jul 1916 v Brazil. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer); no Wikipedia article found, so the albicelestes page is the source."
+  },
+  {
+    "id": "pedro-martinez-1893",
+    "firstName": "Pedro",
+    "lastName": "Martinez",
+    "born": "1893-05-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-chile",
+      "https://albicelestes.com/1917/argentina-chile",
+      "https://albicelestes.com/1919/argentina-chile"
+    ],
+    "notes": "R-99: Huracán; Argentina XI 6, 10, 17 Jul 1916, 6 Oct and 14 Oct 1917, 13 and 18 and 22 May 1919. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (one Argentine footballer of the name found, no Wikipedia article)."
+  },
+  {
+    "id": "francisco-olazar-1865",
+    "firstName": "Francisco",
+    "lastName": "Olazar",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-chile",
+      "https://albicelestes.com/1917/argentina-brazil"
+    ],
+    "notes": "R-99: Racing Club; Argentina XI 6, 10 and 17 Jul 1916 and 3, 6, 14 Oct 1917. Birth not found on Wikidata under this label: placeholder year."
+  },
+  {
+    "id": "juan-perinetti-1891",
+    "firstName": "Juan",
+    "lastName": "Perinetti",
+    "born": "1891",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Perinetti",
+      "https://albicelestes.com/1916/argentina-chile"
+    ],
+    "notes": "R-99: Racing Club inside forward (full name Juan Nelusco Perinetti on Wikidata); Argentina XI 6 and 17 Jul 1916, 1917 and 1919 matches. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "armando-reyes-1865",
+    "firstName": "Armando",
+    "lastName": "Reyes",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-chile",
+      "https://albicelestes.com/1917/argentina-brazil"
+    ],
+    "notes": "R-99: Racing Club; Argentina XI 1916 to 1919 (about ten matches). Wikidata holds two Argentine footballers of the name (1893-04-28 and 1894-01-01) and es Wikipedia one article: left as a placeholder year until checked."
+  },
+  {
+    "id": "jose-durand-laguna-1865",
+    "firstName": "Jose",
+    "lastName": "Durand Laguna",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Manuel_Durand_Laguna",
+      "https://albicelestes.com/1916/argentina-brazil"
+    ],
+    "notes": "R-99: Huracán forward, scored for Argentina v Brazil 10 Jul 1916 (albicelestes prints José Laguna). Wikidata gives 1889-11-07 and 1885-11-07 for José Manuel Durand Laguna: left as a placeholder year until checked."
+  },
+  {
+    "id": "ennis-hayes-1896",
+    "firstName": "Ennis",
+    "lastName": "Hayes",
+    "born": "1896",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ennis_Hayes",
+      "https://albicelestes.com/1916/argentina-uruguay",
+      "https://albicelestes.com/1917/uruguay-argentina-3"
+    ],
+    "notes": "R-99: Rosario Central; Argentina XI 17 Jul 1916 and 14 Oct 1917. Wikidata lists 1896-10-05 and 1896-05-10 (probably day and month swapped): year only."
+  },
+  {
+    "id": "carlos-isola-1865",
+    "firstName": "Carlos",
+    "lastName": "Isola",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carlos_Isola",
+      "https://albicelestes.com/1916/argentina-uruguay",
+      "https://albicelestes.com/1919/uruguay-argentina"
+    ],
+    "notes": "R-99: River Plate; Argentina XI 17 Jul 1916, 3, 6, 14 Oct 1917, 13, 18, 22 May 1919. Wikidata lists 1896-03-06 and 1897-03-06 for the footballer: placeholder year until checked."
+  },
+  {
+    "id": "antonio-blanco-1896",
+    "firstName": "Antonio",
+    "lastName": "Blanco",
+    "born": "1896-04-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Antonio_Blanco_(futbolista)",
+      "https://albicelestes.com/1917/argentina-brazil"
+    ],
+    "notes": "R-99: Rosario Central; Argentina XI 3 and 6 Oct 1917, scored v Brazil 3 Oct 1917. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "antonio-ferro-1896",
+    "firstName": "Antonio",
+    "lastName": "Ferro",
+    "born": "1896-03-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1917/argentina-brazil"
+    ],
+    "notes": "R-99: Independiente; Argentina XI 3, 6, 14 Oct 1917. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (no Wikipedia article found)."
+  },
+  {
+    "id": "alfredo-martin-1894",
+    "firstName": "Alfredo",
+    "lastName": "Martin",
+    "born": "1894-04-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Mart%C3%ADn",
+      "https://albicelestes.com/1917/argentina-brazil",
+      "https://albicelestes.com/1919/argentina-chile"
+    ],
+    "notes": "R-99: Tigre in the 1917 XIs (3, 6, 14 Oct), Boca Juniors in the albicelestes XI of 22 May 1919. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "ernesto-matozzi-1895",
+    "firstName": "Ernesto",
+    "lastName": "Matozzi",
+    "born": "1895-05-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1917/argentina-brazil",
+      "https://albicelestes.com/1919/uruguay-argentina"
+    ],
+    "notes": "R-99: Estudiantil Porteño; Argentina XI 3, 6, 14 Oct 1917 and 13, 18, 22 May 1919. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (no article)."
+  },
+  {
+    "id": "nicolas-vivaldo-1896",
+    "firstName": "Nicolas",
+    "lastName": "Vivaldo",
+    "born": "1896",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Nicol%C3%A1s_Vivaldo",
+      "https://albicelestes.com/1917/argentina-chile"
+    ],
+    "notes": "R-99: Racing Club; Argentina XI 6 Oct 1917 v Chile. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "edwin-clarcke-1865",
+    "firstName": "Edwin",
+    "lastName": "Clarcke",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1919/argentina-chile"
+    ],
+    "notes": "R-99: Porteño; Argentina XI 13, 18, 22 May 1919 (3 goals v Chile 22 May). Not found on Wikidata under this spelling: placeholder year."
+  },
+  {
+    "id": "antonio-cortella-1896",
+    "firstName": "Antonio",
+    "lastName": "Cortella",
+    "born": "1896-10-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1919/uruguay-argentina",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Boca Juniors; Argentina XI 13 and 18 May 1919 and 12, 20, 25 Sep 1920. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (no article)."
+  },
+  {
+    "id": "jose-laiolo-1900",
+    "firstName": "Jose",
+    "lastName": "Laiolo",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Laiolo",
+      "https://albicelestes.com/1919/uruguay-argentina"
+    ],
+    "notes": "R-99: River Plate; Argentina XI 13 May 1919 v Uruguay. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "eduardo-uslenghi-1900",
+    "firstName": "Eduardo",
+    "lastName": "Uslenghi",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1919/uruguay-argentina",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Porteño; Argentina XI 13, 18 May 1919 and 12, 20 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "enrique-brichetto-1900",
+    "firstName": "Enrique",
+    "lastName": "Brichetto",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Enrique_Brichetto",
+      "https://albicelestes.com/1919/brazil-argentina"
+    ],
+    "notes": "R-99: Boca Juniors; Argentina XI 18 May 1919 v Brazil. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "roberto-castagnola-1899",
+    "firstName": "Roberto",
+    "lastName": "Castagnola",
+    "born": "1899",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1919/brazil-argentina",
+      "https://albicelestes.com/1919/argentina-chile"
+    ],
+    "notes": "R-99: Racing Club; Argentina XI 18 and 22 May 1919. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "roberto-felices-1900",
+    "firstName": "Roberto",
+    "lastName": "Felices",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1919/argentina-chile"
+    ],
+    "notes": "R-99: Gimnasia y Esgrima La Plata; Argentina XI 22 May 1919 v Chile. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "atilio-badalini-1865",
+    "firstName": "Atilio",
+    "lastName": "Badalini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atilio_Badalini",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Newell's Old Boys; Argentina XI 12, 20, 25 Sep 1920. Wikidata lists 1895-05-12 and 1899-05-12 (two items, one es article): placeholder year until checked."
+  },
+  {
+    "id": "florindo-bearzotti-1865",
+    "firstName": "Florindo",
+    "lastName": "Bearzotti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Belgrano de Rosario; Argentina XI 12, 20, 25 Sep 1920. Not found on Wikidata: placeholder year."
+  },
+  {
+    "id": "antonio-miguel-1899",
+    "firstName": "Antonio",
+    "lastName": "Miguel",
+    "born": "1899-06-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Antonio_Miguel",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Newell's Old Boys; Argentina XI 12, 20, 25 Sep 1920. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Not the staged Spaniard antonio-de-miguel-1865."
+  },
+  {
+    "id": "manuel-dellavalle-1865",
+    "firstName": "Manuel",
+    "lastName": "Dellavalle",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1920/chile-argentina",
+      "https://es.wikipedia.org/wiki/Miguel_Delavalle"
+    ],
+    "notes": "R-99: Instituto (Córdoba); scored for Argentina v Chile 20 Sep 1920 (13 min); albicelestes prints Manuel Dellavalle. Wikidata has a Miguel Dellavalle (b. 1898-12-01, es Miguel_Delavalle) who may be the same man: placeholder year until checked."
+  },
+  {
+    "id": "raul-echeverria-1865",
+    "firstName": "Raul",
+    "lastName": "Echeverria",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1920/argentina-uruguay-3",
+      "https://albicelestes.com/1920/brazil-argentina"
+    ],
+    "notes": "R-99: Estudiantes (La Plata); Argentina XI 12 and 25 Sep 1920, scored v Uruguay (75) and Brazil (40). Not found on Wikidata under this label: placeholder year."
+  },
+  {
+    "id": "angel-frumento-1900",
+    "firstName": "Angel",
+    "lastName": "Frumento",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Banfield; Argentina XI 12, 20, 25 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "julio-libonatti-1901",
+    "firstName": "Julio",
+    "lastName": "Libonatti",
+    "born": "1901-07-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Julio_Libonatti",
+      "https://albicelestes.com/1920/brazil-argentina"
+    ],
+    "notes": "R-99: Newell's Old Boys; Argentina XI 12, 20, 25 Sep 1920, scored v Brazil 25 Sep (73). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "americo-tesoriere-1899",
+    "firstName": "Americo",
+    "lastName": "Tesoriere",
+    "born": "1899-03-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Am%C3%A9rico_Tesoriere",
+      "https://albicelestes.com/1920/brazil-argentina"
+    ],
+    "notes": "R-99: Boca Juniors; Argentina XI 12, 20, 25 Sep 1920. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "jose-fausto-lucarelli-1865",
+    "firstName": "Jose Fausto",
+    "lastName": "Lucarelli",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1920/chile-argentina",
+      "https://en.wikipedia.org/wiki/1920_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-99: Banfield; Argentina XI 20 Sep 1920 v Chile; AFA top scorer 1920 (15). Not found on Wikidata under this label: placeholder year."
+  },
+  {
+    "id": "roberto-bruzzone-1900",
+    "firstName": "Roberto",
+    "lastName": "Bruzzone",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1920/brazil-argentina"
+    ],
+    "notes": "R-99: Sportivo Palermo; Argentina XI 25 Sep 1920 v Brazil. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "juan-salvador-presta-1865",
+    "firstName": "Juan Salvador",
+    "lastName": "Presta",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1920/brazil-argentina"
+    ],
+    "notes": "R-99: Porteño; Argentina XI 25 Sep 1920 v Brazil. Not found on Wikidata: placeholder year."
+  },
+  {
+    "id": "alfredo-zibechi-1895",
+    "firstName": "Alfredo",
+    "lastName": "Zibechi",
+    "born": "1895-10-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Zibechi",
+      "https://albicelestes.com/1916/argentina-uruguay",
+      "https://albicelestes.com/1919/uruguay-argentina"
+    ],
+    "notes": "R-99: Uruguay XI 17 Jul 1916, 13 May 1919, 12 Sep 1920 (no club printed). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Not the staged pedro-zibechi-1865."
+  },
+  {
+    "id": "rodolfo-maran-1897",
+    "firstName": "Rodolfo",
+    "lastName": "Maran",
+    "born": "1897-05-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-uruguay"
+    ],
+    "notes": "R-99: Uruguay XI 17 Jul 1916 (printed Rodolfo Maran). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (no article found)."
+  },
+  {
+    "id": "jose-tognola-1900",
+    "firstName": "Jose",
+    "lastName": "Tognola",
+    "born": "1900",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1916/argentina-uruguay",
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1916"
+    ],
+    "notes": "R-99: Uruguay XI 17 Jul 1916, scored v Brazil 12 Jul 1916 (77); Reformers 1916 per R-48. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "manuel-varela-1892",
+    "firstName": "Manuel",
+    "lastName": "Varela",
+    "born": "1892-06-17",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1917/uruguay-argentina-3",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1919"
+    ],
+    "notes": "R-99: Nacional forward; Uruguay XI 17 Jul 1916, 14 Oct 1917, 13 May 1919 (own goal for Argentina 79); Uruguayan top scorer 1919 (10). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer) (a 1916-born namesake is ignored)."
+  },
+  {
+    "id": "jose-perez-1897",
+    "firstName": "Jose",
+    "lastName": "Perez",
+    "born": "1897-11-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_P%C3%A9rez_(futbolista_uruguayo)",
+      "https://albicelestes.com/1917/uruguay-argentina-3",
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1920"
+    ],
+    "notes": "R-99: Peñarol forward; Uruguay XI 14 Oct 1917, 13 May 1919 (scored v Chile 17 May), 12 Sep 1920, 3 goals at Viña del Mar 1920. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "hector-scarone-1898",
+    "firstName": "Hector",
+    "lastName": "Scarone",
+    "born": "1898-11-26",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/H%C3%A9ctor_Scarone",
+      "https://albicelestes.com/1917/uruguay-argentina-3",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+    ],
+    "notes": "R-99: Nacional; Uruguay XI 14 Oct 1917 (scored the winner, 62). Official Nacional debut 23 Apr 1916; Uruguayan top scorer 1917 (14), 1918 (20), 1920 (19, shared). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "isabelino-gradin-1897",
+    "firstName": "Isabelino",
+    "lastName": "Gradin",
+    "born": "1897-07-08",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Isabelino_Grad%C3%ADn",
+      "https://albicelestes.com/1916/argentina-uruguay",
+      "https://albicelestes.com/1919/uruguay-argentina",
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1916"
+    ],
+    "notes": "R-99: Uruguayan winger, top scorer of the 1916 South American Championship (3 goals). Wikidata lists 1897-07-08 and 1894-07-08 (two items): 1897 used, unsure. Uruguay XI 17 Jul 1916 and 13 May 1919 (scored the 85th minute winner v Argentina)."
+  },
+  {
+    "id": "gregorio-rodriguez-1890",
+    "firstName": "Gregorio",
+    "lastName": "Rodriguez",
+    "born": "1890",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1917/uruguay-argentina-3"
+    ],
+    "notes": "R-99: Uruguay XI 14 Oct 1917 v Argentina. Year only (Wikidata footballer of Uruguay, 1 Jan placeholder), unsure it is the same man. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "jose-vanzzino-1893",
+    "firstName": "Jose",
+    "lastName": "Vanzzino",
+    "born": "1893-07-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Vanzzino",
+      "https://albicelestes.com/1917/uruguay-argentina-3"
+    ],
+    "notes": "R-99: Uruguay XI 14 Oct 1917 and 13 May 1919. Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "juan-legnazzi-1893",
+    "firstName": "Juan",
+    "lastName": "Legnazzi",
+    "born": "1893",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Legnazzi",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Uruguay goalkeeper, XI 12 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "antonio-urdinaran-1898",
+    "firstName": "Antonio",
+    "lastName": "Urdinaran",
+    "born": "1898-10-30",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Antonio_Urdinar%C3%A1n",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Uruguay XI 12 Sep 1920; scored a penalty v Brazil 18 Sep (26). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "antonio-campolo-1897",
+    "firstName": "Antonio",
+    "lastName": "Campolo",
+    "born": "1897-02-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Antonio_Campolo",
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Uruguay XI 12 Sep 1920; scored v Brazil 18 Sep (48). Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer)."
+  },
+  {
+    "id": "andres-ravera-1900",
+    "firstName": "Andres",
+    "lastName": "Ravera",
+    "born": "1900",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Uruguay XI 12 Sep 1920 (printed Andras Ravera). Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
+  },
+  {
+    "id": "pascual-ruotta-1900",
+    "firstName": "Pascual",
+    "lastName": "Ruotta",
+    "born": "1900",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1920/argentina-uruguay-3"
+    ],
+    "notes": "R-99: Uruguay XI 12 Sep 1920. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
   }
 ]

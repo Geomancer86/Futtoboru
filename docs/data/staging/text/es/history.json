@@ -2960,6 +2960,61 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
       ]
+    },
+    "club-atletico-tigre": {
+      "hook": "Un club ribereño del norte de Buenos Aires que llegó a Primera en 1913 y aportó jugadores a la selección de 1916-17.",
+      "history": [
+        "Tigre se fundó el 3 de agosto de 1902 en la localidad de Tigre como Club Atlético Juventud del Tigre; un grupo de jóvenes liderado por José Dellagiovanna, su primer presidente, eligió el azul Francia y el rojo bermellón. Se afilió a la Asociación Argentina de Football en 1911, ganó la División Intermedia en 1912 y debutó en Primera el 1 de mayo de 1913, con un empate sin goles frente a Porteño.",
+        "En 1913 Dellagiovanna alquiló un terreno junto al río Reconquista que se convirtió en la cancha del Lechero Ahogado; el primer partido de local allí fue un 3-2 a Atlanta el 12 de abril de 1914. En octubre de ese año un partido ante Independiente se suspendió por una invasión de campo y la Federación expulsó al club. Adolfo Heisinger y Alfredo Martín jugaron para la selección argentina en los Sudamericanos de 1916 y 1917."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tigre"
+      ]
+    },
+    "velez-sarsfield": {
+      "hook": "Un club del barrio ferroviario de Floresta que pasó de equipo de barrio en 1910 a subcampeón de la liga disidente de 1919.",
+      "history": [
+        "Vélez Sarsfield se fundó el 1 de enero de 1910 cerca de la estación Floresta, en el oeste de Buenos Aires, como Argentinos de Vélez Sarsfield; entre sus fundadores estaban Luis Barredo y Alejandro Doldaín. La palabra Argentinos se eliminó en 1913 y sus primeras camisetas fueron a rayas verticales verdes y rojas, un homenaje a la bandera italiana de muchos socios. En 1915 la comisión directiva decidió instalarse en Villa Luro.",
+        "Llegó a Primera en 1919 a través de la disidente Asociación Amateurs de Football, donde terminó segundo detrás de un Racing Club invicto; en 1920 Santiago Carreras fue el goleador de esa liga con 19 goles."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
+        "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "gimnasia-y-esgrima-la-plata": {
+      "hook": "El club azul y blanco de La Plata, fundado en 1887, que llegó a Primera División en 1916.",
+      "history": [
+        "Gimnasia y Esgrima La Plata se fundó el 3 de junio de 1887 con Saturnino Perdriel como fundador y primer presidente; sus estatutos fijan los colores azul marino y blanco, y desde 1910 la camiseta blanca lleva una franja horizontal azul marino. El fútbol era una de las varias disciplinas del club.",
+        "Tras jugar la Primera B en 1915 ascendió y terminó cuarto en su primera temporada en Primera, en 1916. Siguió en la máxima categoría y se sumó a la asociación disidente en 1919. Roberto Felices, del club, jugó con Argentina ante Chile el 22 de mayo de 1919."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
+        "https://en.wikipedia.org/wiki/1916_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "san-lorenzo-de-almagro": {
+      "hook": "Un club de chicos de Almagro, con la ayuda de un sacerdote salesiano, que llegó a Primera en 1915 y se pasó a la liga disidente en 1919.",
+      "history": [
+        "San Lorenzo se fundó el 1 de abril de 1908 en el barrio de Almagro, en Buenos Aires, por jóvenes del lugar con la ayuda del sacerdote salesiano Lorenzo Massa, de quien toma el nombre; sus colores son el azul y el rojo. La actividad se detuvo a fines de 1911, pero nueve jugadores se reorganizaron, jugaron la segunda división de 1914 y ascendieron; la final del ascenso se ganó el 1 de enero de 1915.",
+        "Disputó su primera temporada en Primera en 1915, terminó en la mitad de la tabla en los años siguientes y en 1919 dejó la asociación oficial con los clubes que formaron la Asociación Amateurs de Football. En 1916 empezó a usar un terreno alquilado en la avenida La Plata, su casa hasta 1979."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Almagro",
+        "https://en.wikipedia.org/wiki/1915_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "defensor-montevideo": {
+      "hook": "El club violeta y blanco del Parque Rodó que jugó tres temporadas en Primera uruguaya, de 1915 a 1917.",
+      "history": [
+        "Defensor se fundó el 15 de marzo de 1913 en Punta Carretas, Montevideo, con Nicolás Podestá como primer presidente; eligió el violeta porque Belgrano ya vestía de verde y ningún otro club de la liga había registrado ese color. Jugó en el Parque Ricci y ascendió a Primera para 1915, donde terminó cuarto en su primera Copa Uruguaya.",
+        "En 1917 quedó último de diez y descendió, y en 1918 el club se disolvió; la mayoría de sus jugadores pasaron a Universal. El nombre volvió en 1989, cuando el club se fusionó con el Sporting Club Uruguay para formar Defensor Sporting."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensor",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1915",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1917"
+      ]
     }
   },
   "person": {
