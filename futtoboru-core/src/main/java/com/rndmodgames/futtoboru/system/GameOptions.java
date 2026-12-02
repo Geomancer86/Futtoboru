@@ -72,7 +72,82 @@ public final class GameOptions {
     public static final FollowMode DEFAULT_FOLLOW_MODE = FollowMode.TICKER;
     private static FollowMode followMode = DEFAULT_FOLLOW_MODE;
 
+    /** MD-01i: what the minute ticker prints: the key events only, or every voice (the default). */
+    public enum TickerMode {
+        KEY, ALL;
+
+        /** {@code ticker_mode_key}, {@code ticker_mode_all} */
+        public String labelKey() {
+            return "ticker_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static TickerMode parse(String saved) {
+            if (saved != null) {
+                for (TickerMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_TICKER_MODE;
+        }
+    }
+
+    /** MD-01i: how fast the minute ticker runs; normal is the whole match in {@code MinuteTicker.SECONDS}. */
+    public enum TickerSpeed {
+        /** placeholder (D30) factors: half, once and twice the normal pace */
+        SLOW(0.5f), NORMAL(1f), FAST(2f);
+
+        /** match time per real second, against normal */
+        public final float factor;
+
+        TickerSpeed(float factor) {
+            this.factor = factor;
+        }
+
+        /** {@code ticker_speed_slow}... */
+        public String labelKey() {
+            return "ticker_speed_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved speed; the default when null or unknown */
+        public static TickerSpeed parse(String saved) {
+            if (saved != null) {
+                for (TickerSpeed speed : values()) {
+                    if (speed.name().equalsIgnoreCase(saved.trim())) {
+                        return speed;
+                    }
+                }
+            }
+            return DEFAULT_TICKER_SPEED;
+        }
+    }
+
+    public static final TickerMode DEFAULT_TICKER_MODE = TickerMode.ALL;
+    public static final TickerSpeed DEFAULT_TICKER_SPEED = TickerSpeed.NORMAL;
+    private static TickerMode tickerMode = DEFAULT_TICKER_MODE;
+    private static TickerSpeed tickerSpeed = DEFAULT_TICKER_SPEED;
+
     private GameOptions() {
+    }
+
+    public static TickerMode tickerMode() {
+        return tickerMode;
+    }
+
+    /** MD-01i: null keeps the default */
+    public static void setTickerMode(TickerMode mode) {
+        tickerMode = mode == null ? DEFAULT_TICKER_MODE : mode;
+    }
+
+    public static TickerSpeed tickerSpeed() {
+        return tickerSpeed;
+    }
+
+    /** MD-01i: null keeps the default */
+    public static void setTickerSpeed(TickerSpeed speed) {
+        tickerSpeed = speed == null ? DEFAULT_TICKER_SPEED : speed;
     }
 
     /** MD-01e: the last way the player chose to follow a match */
@@ -207,6 +282,8 @@ public final class GameOptions {
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
+        tickerMode = preferences.getTickerMode();
+        tickerSpeed = preferences.getTickerSpeed();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -218,6 +295,8 @@ public final class GameOptions {
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;
+        tickerMode = DEFAULT_TICKER_MODE;
+        tickerSpeed = DEFAULT_TICKER_SPEED;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

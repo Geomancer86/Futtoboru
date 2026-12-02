@@ -151,8 +151,27 @@ public final class MatchStats {
         if (log != null && log.size() > 0) {
             return fromEvents(log, null);
         }
-        return instant(match == null || match.getHomeGoals() == null ? 0 : match.getHomeGoals(),
+        MatchStats s = instant(match == null || match.getHomeGoals() == null ? 0 : match.getHomeGoals(),
                 match == null || match.getAwayGoals() == null ? 0 : match.getAwayGoals());
+        if (match != null) { // MD-01i: the instant result records its men hurt too
+            s.set(Row.INJURIES, sizeOf(match.getHomeInjuries()), sizeOf(match.getAwayInjuries()));
+        }
+        return s;
+    }
+
+    private static int sizeOf(List<?> list) {
+        return list == null ? 0 : list.size();
+    }
+
+    /** MD-01i: the rows of {@code year} this match has no count of (shown with "the reporter kept no count") */
+    public List<Row> unknownRows(int year) {
+        List<Row> out = new ArrayList<>();
+        for (Row r : rows(year)) {
+            if (value(r, true) == UNKNOWN || value(r, false) == UNKNOWN) {
+                out.add(r);
+            }
+        }
+        return out;
     }
 
     /** An instant match: the goals, nothing else. */
