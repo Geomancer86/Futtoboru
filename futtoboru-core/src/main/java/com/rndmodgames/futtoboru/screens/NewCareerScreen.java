@@ -23,6 +23,8 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTextField;
 import com.rndmodgames.components.CountryAndCitySelectBox;
+import com.rndmodgames.components.DateOfBirthSelectBox;
+import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
@@ -95,7 +97,8 @@ public class NewCareerScreen implements Screen {
     // the manager form (kept across rebuilds so typed text stays)
     private final VisTextField firstNameField = new VisTextField();
     private final VisTextField lastNameField = new VisTextField();
-    private final VisTextField birthDateField = new VisTextField();
+    /** PT1-01: day, month and year boxes in the language's order (only real dates, a plausible age) */
+    private final DateOfBirthSelectBox birthDate;
     private final CountryAndCitySelectBox placeOfBirth;
     /** the country of birth the form last defaulted to (it follows the career's countries until the player picks) */
     private Country birthDefault;
@@ -108,9 +111,14 @@ public class NewCareerScreen implements Screen {
     private final List<Object> cardItems = new ArrayList<>();
 
     public NewCareerScreen(com.badlogic.gdx.Game parent) {
+        this(parent, new Stage(UiScale.newViewport()));
+    }
+
+    /** the screen on this stage (the headless layout test gives one with a batch that needs no GL) */
+    NewCareerScreen(com.badlogic.gdx.Game parent, Stage stage) {
 
         this.game = (Futtoboru) parent;
-        this.stage = new Stage(UiScale.newViewport());
+        this.stage = stage;
         this.skin = ShellSkin.acquire();
         this.builder = new NewCareerBuilder(game);
         this.placeOfBirth = new CountryAndCitySelectBox(game.getSession().database().getCountries(), builder::towns);
@@ -120,6 +128,7 @@ public class NewCareerScreen implements Screen {
         if (!seasons.isEmpty()) {
             pickSeason(seasons.get(0).season());
         }
+        this.birthDate = new DateOfBirthSelectBox(GameFormat.locale(), careerStartYear());
         // the newest profile (the one just made), as the old season screen picked it
         if (!managers.isEmpty()) {
             selectedManager = managers.get(0);
@@ -224,18 +233,21 @@ public class NewCareerScreen implements Screen {
         content.defaults().left();
         buildStep(content);
         VisScrollPane scroll = new VisScrollPane(content);
+        scroll.setName("step-scroll"); // the layout test checks the cards stay inside it
         scroll.setStyle(skin.scrollBareStyle);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
         scroll.setOverscroll(false, false);
 
         summary = new VisTable();
+        summary.setName("summary"); // the layout test finds the "Your career" panel
         summary.setBackground(skin.card);
         summary.top().left();
         fillSummary();
 
         VisTable body = new VisTable();
-        body.add(scroll).grow().top().left().padRight(UiTheme.space("lg"));
+        // PT1-02: the step takes the width the summary leaves and never asks for more (no sideways scroll)
+        body.add(scroll).grow().prefWidth(UiTheme.space("none")).top().left().padRight(UiTheme.space("lg"));
         body.add(summary).width(UiTheme.size("newcareer.summary.w")).top();
         // no height of its own: the body takes what the header and footer leave and the step scrolls inside it
         root.add(body).grow().prefHeight(UiTheme.space("none")).padTop(UiTheme.space("lg")).padLeft(marginX)
@@ -295,7 +307,7 @@ public class NewCareerScreen implements Screen {
     private void intro(Table content, String key) {
         Label intro = new Label(text(key), skin.dimStyle);
         intro.setWrap(true);
-        content.add(intro).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+        shareWidth(content.add(intro), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
     }
 
     private Label caption(String key) {
@@ -305,9 +317,10 @@ public class NewCareerScreen implements Screen {
     // step 1: a card per season
     private void buildSeason(Table content) {
         intro(content, "newcareer_intro_season");
-        VisTable grid = new VisTable();
-        grid.top().left();
-        int column = 0;
+        // PT1-02: as many columns as the step's width gives, more rows when narrow
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.season.w"), UiTheme.size("newcareer.season.h"),
+                UiTheme.space("md"));
+        grid.setName("card-grid");
         for (SeasonOption option : seasons) {
             Button card = card(option.season(), () -> {
                 if (option.season() != choices.season()) {
@@ -337,13 +350,9 @@ public class NewCareerScreen implements Screen {
             }
             card.add().expandY().row();
             card.add(new Label(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm"));
-            grid.add(card).width(UiTheme.size("newcareer.season.w")).minHeight(UiTheme.size("newcareer.season.h"))
-                    .padRight(UiTheme.space("md")).padBottom(UiTheme.space("md")).top();
-            if (++column % 2 == 0) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left();
+        content.add(grid).growX().left();
     }
 
     // step 2: saved managers on the left, the form on the right
@@ -382,10 +391,11 @@ public class NewCareerScreen implements Screen {
         create.setName("new-manager");
         create.add(new Label(text("newcareer_new_manager"), skin.accentStyle)).left().growX();
         list.add(create).row();
-        row.add(list).width(UiTheme.size("newcareer.list.w")).top().padRight(UiTheme.space("lg"));
+        float listWidth = UiTheme.size("newcareer.list.w");
+        shareWidth(row.add(list), listWidth).minWidth(listWidth / 2).top().padRight(UiTheme.space("lg"));
 
         if (creatingManager) {
-            row.add(managerForm()).top().left().growX();
+            row.add(managerForm()).top().left().growX().minWidth(UiTheme.space("none"));
         }
         content.add(row).left().growX();
     }
@@ -398,10 +408,12 @@ public class NewCareerScreen implements Screen {
 
         form.add(new Label(text("newcareer_first_name"), skin.smallDimStyle)).padRight(UiTheme.space("md"));
         form.add(new Label(text("last_name"), skin.smallDimStyle)).row();
-        form.add(firstNameField).width(fieldWidth).padRight(UiTheme.space("md")).padBottom(UiTheme.space("md"));
-        form.add(lastNameField).width(fieldWidth).padBottom(UiTheme.space("md")).row();
+        // PT1-02: the two columns share the room: at most fieldWidth each, narrower when the window is
+        shareWidth(form.add(firstNameField), fieldWidth).padRight(UiTheme.space("md")).padBottom(UiTheme.space("md"));
+        shareWidth(form.add(lastNameField), fieldWidth).padBottom(UiTheme.space("md")).row();
         form.add(new Label(text("newcareer_birth_date"), skin.smallDimStyle)).colspan(2).row();
-        form.add(birthDateField).width(fieldWidth).colspan(2).padBottom(UiTheme.space("md")).row();
+        birthDate.setCareerStartYear(careerStartYear());
+        form.add(birthDate).colspan(2).padBottom(UiTheme.space("md")).row();
         Country home = NewCareerBuilder.birthCountry(choices.countries(), choices.season(),
                 game.getSession().database().getCountries());
         if (home != null && home != birthDefault
@@ -410,27 +422,42 @@ public class NewCareerScreen implements Screen {
             birthDefault = home;
         }
         form.add(new Label(text("place_of_birth"), skin.smallDimStyle)).colspan(2).row();
-        form.add(placeOfBirth).colspan(2).padBottom(UiTheme.space("md")).row();
+        placeOfBirth.setBoxWidth(fieldWidth);
+        form.add(placeOfBirth).colspan(2).minWidth(UiTheme.space("none")).padBottom(UiTheme.space("md")).row();
 
         TextButton create = new VisTextButton(text("create_manager"));
         create.addListener(changed(this::createManager));
         VisTable actions = new VisTable();
         actions.add(create).left().padRight(UiTheme.space("md"));
-        actions.add(new Label(text("newcareer_manager_saved_note"), skin.smallDimStyle)).left();
-        form.add(actions).colspan(2).row();
+        Label note = new Label(text("newcareer_manager_saved_note"), skin.smallDimStyle);
+        note.setEllipsis(true);
+        actions.add(note).left().growX().minWidth(UiTheme.space("none"));
+        form.add(actions).colspan(2).growX().minWidth(UiTheme.space("none")).row();
 
         formErrors = new Label("", skin.dangerTextStyle);
         formErrors.setWrap(true);
-        form.add(formErrors).colspan(2).width(fieldWidth * 2).padTop(UiTheme.space("sm")).row();
+        form.add(formErrors).colspan(2).growX().minWidth(UiTheme.space("none")).maxWidth(fieldWidth * 2)
+                .padTop(UiTheme.space("sm")).row();
         return form;
+    }
+
+    /** a cell at most {@code width} wide that shrinks with its table (PT1-02: nothing widens the step) */
+    private static <T extends Actor> com.badlogic.gdx.scenes.scene2d.ui.Cell<T> shareWidth(
+            com.badlogic.gdx.scenes.scene2d.ui.Cell<T> cell, float width) {
+        return cell.prefWidth(width).maxWidth(width).minWidth(UiTheme.space("none")).fillX();
+    }
+
+    /** the year the chosen season starts (1888 before one is chosen) */
+    private int careerStartYear() {
+        Season season = choices.season();
+        return season != null && season.getStartDate() != null ? season.getStartDate().getYear() : 1888;
     }
 
     // step 3: a card per country, with what it adds
     private void buildWorld(Table content) {
         intro(content, "newcareer_intro_world");
-        VisTable grid = new VisTable();
-        grid.top().left();
-        int column = 0;
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
+        grid.setName("card-grid");
         for (CountryOption option : countries) {
             Button card = card(option.country(), () -> {
                 toggleCountry(option.country());
@@ -449,13 +476,9 @@ public class NewCareerScreen implements Screen {
             adds.setWrap(true);
             words.add(adds).growX();
             card.add(words).growX().left();
-            grid.add(card).width(UiTheme.size("newcareer.country.w")).padRight(UiTheme.space("md"))
-                    .padBottom(UiTheme.space("sm")).growY();
-            if (++column % 2 == 0) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left();
+        content.add(grid).growX().left();
     }
 
     private void toggleCountry(Country country) {
@@ -492,7 +515,7 @@ public class NewCareerScreen implements Screen {
             content.add(role).left().padBottom(UiTheme.space("xs")).row();
             Label only = new Label(LanguageModLoader.getValue("new_game_role_secretary_only"), skin.smallDimStyle);
             only.setWrap(true);
-            content.add(only).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+            shareWidth(content.add(only), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
             professions = java.util.Collections.emptyList();
         }
         for (int i = 0; i < professions.size(); i++) {
@@ -522,7 +545,7 @@ public class NewCareerScreen implements Screen {
             String hintKey = NewCareerBuilder.backgroundKey(choices.profession()) + "_hint";
             Label hint = new Label(LanguageModLoader.getValue(hintKey), skin.smallDimStyle);
             hint.setWrap(true);
-            content.add(hint).width(UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+            shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
         }
 
         List<Country> selected = choices.countries();
@@ -544,7 +567,7 @@ public class NewCareerScreen implements Screen {
         if (clubs.isEmpty()) {
             Label none = new Label(text("newcareer_no_club_background"), skin.dimStyle);
             none.setWrap(true);
-            content.add(none).width(UiTheme.size("newcareer.content.w")).row();
+            shareWidth(content.add(none), UiTheme.size("newcareer.content.w")).row();
             return;
         }
 
@@ -565,8 +588,8 @@ public class NewCareerScreen implements Screen {
         unattachedBox = alone;
         content.add(alone).left().padBottom(UiTheme.space("sm")).row();
 
-        VisTable grid = new VisTable();
-        grid.top().left();
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.club.w"), UiTheme.space("none"), UiTheme.space("xs"));
+        grid.setName("card-grid");
         float badgeSize = UiTheme.size("newcareer.badge");
         for (int i = 0; i < clubs.size(); i++) {
             final Club club = clubs.get(i);
@@ -584,13 +607,9 @@ public class NewCareerScreen implements Screen {
             Label name = new Label(club.getName(), skin.smallTextStyle);
             name.setWrap(true);
             card.add(name).growX().left().minWidth(UiTheme.space("none"));
-            grid.add(card).width(UiTheme.size("newcareer.club.w")).padRight(UiTheme.space("xs"))
-                    .padBottom(UiTheme.space("xs")).growY();
-            if (i % 4 == 3) {
-                grid.row();
-            }
+            grid.addActor(card);
         }
-        content.add(grid).left().row();
+        content.add(grid).growX().left().row();
     }
 
     /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */
@@ -717,6 +736,29 @@ public class NewCareerScreen implements Screen {
         rebuildLater();
     }
 
+    /** builds this step now with the new-manager form open (the headless layout test; no posted rebuild) */
+    void buildStepNow(int index, boolean newManager) {
+        step = index;
+        reached = Math.max(reached, index);
+        creatingManager = newManager;
+        build();
+    }
+
+    /** the place-of-birth boxes (the layout test picks the longest names) */
+    CountryAndCitySelectBox placeOfBirth() {
+        return placeOfBirth;
+    }
+
+    /** the date-of-birth boxes */
+    DateOfBirthSelectBox birthDate() {
+        return birthDate;
+    }
+
+    /** the stage (the layout test lays it out) */
+    Stage stage() {
+        return stage;
+    }
+
     /** the current step (0 = season ... 3 = your start) */
     public int step() {
         return step;
@@ -770,7 +812,7 @@ public class NewCareerScreen implements Screen {
     /** Create manager: checked, saved as a profile (as before) and selected; false with the mistakes shown */
     private boolean createManager() {
         NewManagerForm form = new NewManagerForm(firstNameField.getText(), lastNameField.getText(),
-                birthDateField.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
+                birthDate.getText(), placeOfBirth.getSelectedCountry(), placeOfBirth.getSelectedState());
         Season season = choices.season();
         List<String> errors = NewCareerBuilder.validateManager(form, season != null ? season.getStartDate() : null);
         if (!errors.isEmpty()) {
@@ -795,7 +837,7 @@ public class NewCareerScreen implements Screen {
         creatingManager = false;
         firstNameField.setText("");
         lastNameField.setText("");
-        birthDateField.setText("");
+        birthDate.reset();
         choices.manager(selectedManager.person());
         rebuildLater();
         return true;
