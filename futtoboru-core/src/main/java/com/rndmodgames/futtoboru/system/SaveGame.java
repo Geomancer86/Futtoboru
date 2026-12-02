@@ -247,6 +247,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
+    /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
+    private java.util.Map<String, String> world = new java.util.TreeMap<>();
 
     /**
      * Proposed Matches
@@ -384,6 +386,18 @@ public class SaveGame implements Serializable {
         if (person != null && person.getId() == null) {
             person.setId(getIdAllocator().nextId());
         }
+    }
+
+    /** CRAM-WORLD: the world options this career was created with (never null; empty in older saves) */
+    public java.util.Map<String, String> getWorld() {
+        if (world == null) {
+            world = new java.util.TreeMap<>();
+        }
+        return world;
+    }
+
+    public void setWorld(java.util.Map<String, String> world) {
+        this.world = world;
     }
 
     /** @return the seed of the game's root random source, or null before the game is made current */
