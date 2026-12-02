@@ -241,9 +241,10 @@ class MatchWorldTest {
      * player AI (E-15) and the laws (E-16); see BallPhysicsTest for the rule. The 90-minute goldens and the wet-ball
      * masses are in {@link EcsPlayGoldenTest} (slow tier). Pinned by E-15 (ecs-0.5); re-pinned by E-16b (ecs-0.6);
      * by E-20 (ecs-0.8): home advantage and a fifth of the injury rate; E-20c (ecs-0.9): shot range 28 to 27 m; E-18 (ecs-0.10): crowd sections; E-23 (ecs-0.11): seeded toss;
-     * CAL-01b (ecs-0.12): rating offset, shot range, away noise (CAL-01b re-pinned only EcsPlayGoldenTest; FIX-RED this).
+     * CAL-01b (ecs-0.12): rating offset, shot range, away noise (CAL-01b re-pinned only EcsPlayGoldenTest; FIX-RED this);
+     * FIX-CORNERS (ecs-0.13): body blocks, parry off the contact point, shot range 26.5 m.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x1bbfbec82dddb07dL; // CAL-01b value
+    static final long GOLDEN_SHORT_PLAY = 0xc53c8e834e816560L; // FIX-CORNERS value
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

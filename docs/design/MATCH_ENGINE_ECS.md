@@ -296,6 +296,14 @@ home crowd effect, umpire accuracy) by coordinate search; commits tuned JSON. Ac
 ±0.25, home-win ±5 pp, draw ±4 pp, histogram TV distance < 0.08). The club strength factor (D19-1) is gone (CAL-01b): the RAT-01 hand
 ratings (D39) carry club strength, and the adapter maps their scale onto the engine's (`RATED_SCALE_OFFSET` 3.3).
 
+**Corners (FIX-CORNERS, ecs-0.13; placeholder band D30: a few a match per side, no period stats exist).** The last-touch
+rule was right, but no defender ever touched a ball going behind: a ball nobody played went through every body, and a
+parry always came straight back. Now a ball of 8 m/s or more that nobody plays turns off the first opponent body (plus a
+0.35 m leg for a low ball) in its path (`ActionParams.block*`), and a parry leaves the hands where they met the ball
+(`parryTangentKeep` 0.5). Six seeded matches: 3 corners in all before, 24 after (~4 a match); goal kicks ~60 to ~57 a
+match (most goal kicks are long clearances rolling dead: a separate tuning item). Shot range 26 to 26.5 m to keep the
+bands: N=528 4.66 goals, H/D/A 61.0/16.5/22.5; N=132 contract run 4.33, 60.6/15.9/23.5.
+
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =
    e²; soak curve hits `1 − e^{-1}` at τ; rolling distance `v²/(2μg)`; swept goal-line tests at high speed.
