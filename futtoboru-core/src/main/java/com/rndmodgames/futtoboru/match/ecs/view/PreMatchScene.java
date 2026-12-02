@@ -309,6 +309,7 @@ public final class PreMatchScene {
         if (!Double.isNaN(heading[index])) {
             pose.facing = heading[index];
             pose.hasFacing = true;
+            pose.facingLocked = true;
         }
         return true;
     }
