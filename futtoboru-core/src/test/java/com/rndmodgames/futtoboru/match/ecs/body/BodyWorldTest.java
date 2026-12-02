@@ -50,7 +50,7 @@ class BodyWorldTest {
                     int own = ends.endDefendedBy(b.team).sign();
                     assertTrue(b.x * own > 0, shape + " " + i + ": in his own half, x " + b.x);
                     assertTrue(Math.abs(b.y) < PITCH.halfWidth() && Math.abs(b.x) < PITCH.halfLength());
-                    assertEquals(own < 0 ? 0 : StrictMath.PI, b.facing, 0, "faces the other goal");
+                    assertEquals(own < 0 ? 0 : StrictMath.PI, b.facing(), 0, "faces the other goal");
                     double fromBall = Math.sqrt(b.x * b.x + b.y * b.y);
                     if (b.team == kicking && b.slot == shape.kickerSlot()) {
                         kickers++;

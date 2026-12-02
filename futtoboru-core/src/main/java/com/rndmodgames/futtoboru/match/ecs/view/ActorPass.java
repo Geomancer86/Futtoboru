@@ -156,9 +156,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 boolean keeper = b != null && b.slot == 0;
                 double lateral = 0;
                 if (keeper) {
-                    lateral = -Math.sin(b.facing) * (r.beforeX - b.x) + Math.cos(b.facing) * (r.beforeY - b.y);
+                    lateral = -Math.sin(b.facing()) * (r.beforeX - b.x) + Math.cos(b.facing()) * (r.beforeY - b.y);
                 }
-                cues.onAction(r, keeper, lateral, b == null ? 0 : b.facing, now);
+                cues.onAction(r, keeper, lateral, b == null ? 0 : b.facing(), now);
             }
         }
         LawsSystem laws = getEngine().getSystem(LawsSystem.class);
@@ -269,7 +269,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (body != null) {
             p.vx = body.vx;
             p.vy = body.vy;
-            p.facing = body.facing;
+            p.facing = body.facing();
             p.hasFacing = true;
             p.down = body.isDown();
             InjuryComponent injury = injuries.get(t.entity);

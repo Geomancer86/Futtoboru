@@ -165,9 +165,7 @@ public final class LocomotionSystem extends EntitySystem implements SimSystem {
             v = Math.max(speedTarget, v - decel * dt);
         }
         if (hx != b.fx || hy != b.fy) {
-            b.fx = hx;
-            b.fy = hy;
-            b.facing = StrictMath.atan2(hy, hx);
+            b.turn(hx, hy); // the angle (atan2) only when read: E-19c
         }
         b.vx = v * hx;
         b.vy = v * hy;
