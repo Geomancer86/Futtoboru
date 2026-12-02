@@ -1,0 +1,32 @@
+[
+ {
+  "id": "edinho-1983",
+  "firstName": "Edimo",
+  "lastName": "Ferreira Campos",
+  "knownAs": "Edinho",
+  "born": "1983-01-15",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edinho_(footballer,_born_1983)",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+  ],
+  "notes": "R-269: the Edinho of Internacional's 2007 Recopa Sudamericana XIs (es page: the link behind 'Edinho' is the red link Edimo Ferreira Campos; the second-leg entry carries the captain marker). Birth 15 January 1983 in Niterói from the en Wikipedia article (defensive midfielder; Internacional 2003-2008) and Wikidata Q2569552 (SPARQL, exact label 'Edimo Ferreira Campos', full club statements p:P54/ps:P54: US Lecce, S.C. Internacional, Boavista Sport Club, Sociedade Esportiva Palmeiras, Grêmio FBPA, Fluminense F.C.). Replaces the wrong edinho-1955 (Edino Nazareth Filho, born 1955, Brazil 1978). The staged placeholder edinho-internacional-1865 (Libertadores 2006 XIs) is very probably the same man: not merged here."
+ },
+ {
+  "id": "danny-wilson-1991",
+  "firstName": "Danny",
+  "lastName": "Wilson",
+  "born": "1991-12-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danny_Wilson_(footballer,_born_1991)",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2009_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2010_Scottish_League_Cup_final"
+  ],
+  "notes": "R-269: Rangers defender; birth 1991-12-27 from Wikidata Q267207 (SPARQL, exact English label 'Danny Wilson', footballer, full club statements p:P54/ps:P54 including Rangers F.C., also Blackpool F.C., Bristol City F.C., Heart of Midlothian F.C., Colorado Rapids, Liverpool F.C., Scotland men's team and Scotland youth teams; the other Danny Wilson, Q180319, born 1960-01-01, is the staged danny-wilson-1960 and has no Rangers statement). Seen at Rangers: the 2009 Scottish Cup final bench (defender, shirt 72, unused substitute as printed) and the 2010 Scottish League Cup final starting XI (centre-back, shirt 66, sent off 71' as printed); he is not in the 2009 League Cup final line-up. Wikipedia article title assumed from the name (disambiguated). Replaces the wrong danny-wilson-1960 in Rangers 2008-09 and 2009-10."
+ }
+]

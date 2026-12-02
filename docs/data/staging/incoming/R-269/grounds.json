@@ -1,0 +1,119 @@
+[
+ {
+  "id": "estadio-dario-rodrigues-leite-guaratingueta",
+  "name": "Dario Rodrigues Leite",
+  "description": "Ground of Guaratinguetá in Guaratinguetá, São Paulo, capacity 16,095 as printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Guaratinguetá_Futebol"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 16095
+ },
+ {
+  "id": "estadio-jose-maria-de-campos-maia-mirassol",
+  "name": "José Maria de Campos Maia (Maião)",
+  "description": "Ground of Mirassol in Mirassol, São Paulo, capacity 15,023, inaugurated 3 March 1983 as printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Mirassol_Futebol_Clube"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 15023,
+  "opened": 1983
+ },
+ {
+  "id": "arena-barueri-barueri",
+  "name": "Arena Barueri",
+  "description": "Ground of Grêmio Barueri in Barueri, São Paulo, capacity 31,452 as printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Grêmio_Barueri"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 31452
+ },
+ {
+  "id": "estadio-nelson-oyarzun-chillan",
+  "name": "Nelson Oyarzún",
+  "description": "Ground of Ñublense in Chillán, infobox capacity 11,319; the page prints the opening as 1935 and as 1961, so none is staged.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 11319
+ },
+ {
+  "id": "estadio-la-granja-curico",
+  "name": "La Granja",
+  "description": "Ground of Curicó Unido in Curicó, capacity 12,000, opened 1949 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Curicó_Unido"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 12000,
+  "opened": 1949
+ },
+ {
+  "id": "estadio-agustin-tovar-barinas",
+  "name": "Agustín Tovar",
+  "description": "Ground of Zamora in Barinas, capacity 30,000, opened 1956, reinaugurated 2007 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Zamora_Fútbol_Club"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 30000,
+  "opened": 1956
+ },
+ {
+  "id": "estadio-metropolitano-de-techo-bogota",
+  "name": "Metropolitano de Techo",
+  "description": "Ground of La Equidad in Bogotá, capacity 10,000, opened 1954 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Equidad"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1954
+ },
+ {
+  "id": "estadio-antonio-eleuterio-ubilla-melo",
+  "name": "Antonio Eleuterio Ubilla",
+  "description": "Ground of Cerro Largo in Melo, capacity 9,000 (infobox), reinaugurated 1990 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Cerro_Largo_Fútbol_Club"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 9000
+ },
+ {
+  "id": "estadio-ateniense-san-carlos",
+  "name": "Ateniense",
+  "description": "Ground of Atenas in San Carlos, capacity 6,500, inaugurated 8 May 1955 as printed (the club also uses the municipal Estadio Domingo Burgueño Miguel, 22,000).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atenas_de_San_Carlos"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 6500,
+  "opened": 1955
+ },
+ {
+  "id": "estadio-huancayo-huancayo",
+  "name": "Estadio Huancayo",
+  "description": "Ground of Sport Huancayo in Huancayo, capacity 8,000, opened 1962 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sport_Huancayo"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 8000,
+  "opened": 1962
+ },
+ {
+  "id": "estadio-la-arboleda-asuncion",
+  "name": "La Arboleda",
+  "description": "Ground of Rubio Ñu in Asunción, capacity 8,000, inaugurated 1970 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Rubio_Ñu"
+  ],
+  "notes": "R-269: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 8000,
+  "opened": 1970
+ }
+]
