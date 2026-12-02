@@ -706,6 +706,11 @@ public class InboxScreenTable extends VisTable {
                                 menuManager.showMatchResult(menuManager.findPlayedMatch(
                                         ((Number) message.getActionData()).longValue()));
                             }
+                        } else if (com.rndmodgames.futtoboru.engine.preseason.Preseason
+                                .opensTeamSheet(message.getMessageType())) {
+                            if (menuManager != null) {
+                                menuManager.openTeamSheet(); // RET-02a: straight to the Team Sheet tab
+                            }
                         } else {
                             // Generic action for other message types
                             Log.info(Log.UI_INBOX, "InboxScreenTable: Generic action screen navigation");

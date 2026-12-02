@@ -165,6 +165,15 @@ public class ContractManager {
                 && !today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate());
     }
 
+    /** RET-02a: the list's state today (closed, open, settled); closed without a game */
+    public RetainedListState retainedListState() {
+        SaveGame g = game();
+        if (g == null || g.getGameDate() == null) {
+            return RetainedListState.CLOSED;
+        }
+        return RetainedListState.of(runningSeason(g), g.getGameDate().toLocalDate());
+    }
+
     // ------------------------------------------------------------------------------------------- the manager
 
     /** The engagements of the club's men that end this season, by player id. */

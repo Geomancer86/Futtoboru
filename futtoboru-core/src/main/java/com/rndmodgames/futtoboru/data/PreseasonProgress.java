@@ -26,6 +26,8 @@ public class PreseasonProgress implements Serializable {
     private List<String> cleared = new ArrayList<>();
     /** {@code GameScreenId} numbers the player opened since the game began. */
     private List<Integer> visited = new ArrayList<>();
+    /** RET-02a: the team sheet itself was opened (optional in saves: false in an older one) */
+    private boolean teamSheetOpened;
 
     public Integer getYear() {
         return year;
@@ -89,5 +91,14 @@ public class PreseasonProgress implements Serializable {
 
     public boolean hasVisited(int screenId) {
         return getVisited().contains(screenId);
+    }
+
+    /** RET-02a: the player opened the club's own team sheet (the Squad's Team Sheet tab), not just the Squad */
+    public boolean isTeamSheetOpened() {
+        return teamSheetOpened;
+    }
+
+    public void setTeamSheetOpened(boolean teamSheetOpened) {
+        this.teamSheetOpened = teamSheetOpened;
     }
 }
