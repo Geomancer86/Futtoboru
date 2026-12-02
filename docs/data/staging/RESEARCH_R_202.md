@@ -41,3 +41,38 @@ Country slugs: West Germany and East Germany `germany`, Yugoslavia `serbia`, Sov
 1. Club records (en + es) for the unstaged 1978 squad clubs: Újpesti Dózsa, Saint-Étienne, Lyon, Monaco, Bastia, Roda JC, Twente, Sporting Gijón, MSV Duisburg, SSW Innsbruck, Legia Warsaw, ŁKS Łódź, Zagłębie Sosnowiec, Club Africain, CS Sfaxien, Persepolis, Taj, Shahbaz, Pas.
 2. 1978-79 English First Division and European club season (Nottingham Forest's European Cup; Liverpool).
 3. 1982 World Cup qualifiers and finals in the same model (Scotland, England and Northern Ireland all qualified).
+
+## Fold (R-202, 2026-12-02)
+- `incoming/R-202/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 293 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 234 new, 0 identical, 26 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978/squads.json`: 94 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gerard-janvion-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `christian-lopez-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dominique-bathenay-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `claude-papi-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dominique-rocheteau-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tibor-nyilasi-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gyozo-martos-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tibor-rab-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gaetano-scirea-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marco-tardelli-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `manfred-kaltz-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rudi-kargus-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-sara-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `erich-obermayer-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-prohaska-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-pirkner-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernst-baumeister-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hubert-baumgartner-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-poortvliet-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adrie-van-kraay-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-lubse-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernie-brandts-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `don-masson-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jim-blyth-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stuart-kennedy-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `graeme-souness-1953` differs from the top-level record (top-level kept, sources/notes merged)

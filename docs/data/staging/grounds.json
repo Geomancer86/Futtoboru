@@ -4262,9 +4262,14 @@
     "opened": 1938,
     "description": "River Plate's stadium at Av. Figueroa Alcorta 7597, Belgrano, Buenos Aires (coordinates -34.5453, -58.4497 from the es page), inaugurated in May 1938 and planned for 120,000.",
     "sources": [
-      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_A",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final",
+      "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1978/Finalrunde"
     ],
-    "notes": "R-129: Inauguration 25 May 1938 (lead) or 26 May (infobox and match record: River Plate 3-1 Peñarol); about 65,000 attended on 25 May and 68,000 on 26 May. Architects José Aslan and Héctor Ezcurra (1934 competition), cost ARS 4,000,000 (citation needed on the page); it opened horseshoe-shaped because the loan did not cover all the stands. Original capacity not printed (today 85,018; 30,000 after the 1958 stand)."
+    "notes": "R-129: Inauguration 25 May 1938 (lead) or 26 May (infobox and match record: River Plate 3-1 Peñarol); about 65,000 attended on 25 May and 68,000 on 26 May. Architects José Aslan and Héctor Ezcurra (1934 competition), cost ARS 4,000,000 (citation needed on the page); it opened horseshoe-shaped because the loan did not cover all the stands. Original capacity not printed (today 85,018; 30,000 after the 1958 stand). R-202: 1978 World Cup matches: first round Group 1 Argentina 2-1 Hungary 2 June (71,615), Argentina 2-1 France 6 June (71,666), Argentina 0-1 Italy 10 June (71,712); Group 2 West Germany 0-0 Poland 1 June (67,579); second round Group A Italy 0-0 West Germany 14 June (67,547), Italy 1-0 Austria 18 June (66,695), Italy 1-2 Netherlands 21 June (67,433); third place Brazil 2-1 Italy 24 June (69,659); final Argentina 3-1 Netherlands a.e.t. 25 June (71,483). Named Estadio Monumental Antonio Vespucio Liberti on the Group 2 page."
   },
   {
     "id": "estadio-pacaembu",
@@ -5690,5 +5695,64 @@
       "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup"
     ],
     "notes": "R-199: capacity is today's figure (the page gives none for 1976-77); the stadium page was read to character 100,000 of 123,815."
+  },
+  {
+    "id": "estadio-gigante-de-arroyito-rosario",
+    "name": "Estadio Gigante de Arroyito (Rosario)",
+    "opened": 1926,
+    "description": "Rosario Central's stadium at Cordiviola 1100, Rosario, opened 14 November 1926 (coordinates 32.91389 S, 60.67444 W, page); the Argentina national team's home from 1975; host of six matches of the 1978 World Cup.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+    ],
+    "notes": "R-202: capacity 46,955 today (39,657 for internationals, page); after the World Cup works 'the stadium increased its capacity to 41,465' and the tournament page lists 45,645 for the venue. 1978 matches (first-round Group 2): Tunisia 3-1 Mexico 2 June (17,396), Poland 1-0 Tunisia 6 June (9,624), Poland 3-1 Mexico 10 June (22,651); second round Group B: Argentina 2-0 Poland 14 June (37,091), Argentina 0-0 Brazil 18 June (37,326), Argentina 6-0 Peru 21 June (37,315).",
+    "capacity": 41465
+  },
+  {
+    "id": "estadio-ciudad-de-mendoza",
+    "name": "Estadio Ciudad de Mendoza (Malvinas Argentinas)",
+    "opened": 1978,
+    "description": "Mendoza's municipal stadium, opened 14 May 1978 for the World Cup as Estadio Ciudad de Mendoza (later Malvinas Argentinas); coordinates 32 deg 53' 23\" S, 68 deg 52' 48\" W (page); owned by the Government of Mendoza.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Malvinas_Argentinas",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+    ],
+    "notes": "R-202: capacity today 42,000 (38,300 international); the tournament page lists 34,954 for the 1978 stadium. Six 1978 matches: Netherlands 3-0 Iran 3 June (33,431), Netherlands 0-0 Peru 7 June (28,125), Scotland 3-2 Netherlands 11 June (35,130); second round Group B: Brazil 3-0 Peru 14 June (31,278), Peru 0-1 Poland 18 June (35,288), Brazil 3-1 Poland 21 June (39,586). Tenants today Godoy Cruz, Independiente Rivadavia and others; the Argentina team from 1995.",
+    "capacity": 34954
+  },
+  {
+    "id": "estadio-chateau-carreras-cordoba",
+    "name": "Estadio Chateau Carreras (Córdoba)",
+    "opened": 1978,
+    "description": "Córdoba stadium in the Chateau Carreras area, opened 16 May 1978 for the World Cup (Estadio Olímpico Chateau Carreras; Estadio Córdoba 1978-2010; today Estadio Mario Alberto Kempes); coordinates 31 deg 22' 8\" S, 64 deg 14' 46\" W (page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Mario_Alberto_Kempes",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+    ],
+    "notes": "R-202: capacity in 1978 37,851, though the page says not all places had seats; 57,000 after the 2010-11 expansion; owned by Córdoba Province. Eight 1978 matches: West Germany 6-0 Mexico 6 June (35,258), West Germany 0-0 Tunisia 10 June (30,667), Peru 3-1 Scotland 3 June (37,927), Scotland 1-1 Iran 7 June (7,938), Peru 4-1 Iran 11 June (21,262); second round Group A: Austria 1-5 Netherlands 14 June (25,050), Netherlands 2-2 West Germany 18 June (40,750), Austria 3-2 West Germany 21 June (38,318).",
+    "capacity": 37851
+  },
+  {
+    "id": "estadio-jose-maria-minella-mar-del-plata",
+    "name": "Estadio José María Minella (Mar del Plata)",
+    "opened": 1978,
+    "description": "Mar del Plata stadium opened 21 May 1978 for the World Cup (the tournament page calls it the World Cup Stadium); coordinates 38 deg 01' 05\" S, 57 deg 34' 56\" W (page); used today by Alvarado and Aldosivi.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Mar%C3%ADa_Minella",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+    ],
+    "notes": "R-202: capacity 35,180 today, 43,542 on the tournament page's venue table. Six first-round matches: Italy 2-1 France 2 June (42,373), Brazil 1-1 Sweden 3 June (32,569), Italy 3-1 Hungary 6 June (26,533), Brazil 0-0 Spain 7 June (34,771 on the Group 3 page, 31,278 on the stadium page), France 3-1 Hungary 10 June (23,127), Brazil 1-0 Austria 11 June (35,221).",
+    "capacity": 43542
+  },
+  {
+    "id": "estadio-jose-amalfitani-buenos-aires",
+    "name": "Estadio José Amalfitani (Buenos Aires)",
+    "opened": 1943,
+    "description": "Vélez Sarsfield's stadium on Avenida Juan B. Justo 8900 in Liniers, Buenos Aires, opened 11 April 1943 (coordinates 34 deg 38' 7\" S, 58 deg 31' 15\" W, page); Vélez's home from 1951.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+    ],
+    "notes": "R-202: capacity 49,540 today; the page gives no 1978 figure (the tournament page lists 49,318 among three unlabelled capacities for the Buenos Aires grounds). Three 1978 Group 3 matches: Austria 2-1 Spain 3 June (40,841), Austria 1-0 Sweden 7 June (41,424), Spain 1-0 Sweden 11 June (42,132)."
   }
 ]
