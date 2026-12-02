@@ -1,0 +1,90 @@
+[
+  {
+    "kind": "person",
+    "id": "harry-hampton-1865",
+    "field": "notes",
+    "old": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (8): 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Bradford City; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Bradford City; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Bradford City; 15 Feb 1913 v England (Windsor Park, Belfast) for Bradford City; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Bradford City; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Bradford City. Name as printed: Harry Hampton; Harold Hampton. Clubs named in the cap sources: Bradford City. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England).",
+    "new": "R-90/R-85: Joseph Harry Hampton, born Wellington, Shropshire; Aston Villa 1904-1920, Birmingham 1920-22, Newport County 1922-23; England 4 caps 1913-14 (17 Mar 1913 v Wales, 5 Apr 1913 v Scotland, 16 Mar 1914 v Wales, 4 Apr 1914 v Scotland). R-190: the Ireland caps (1911-14, Bradford City) staged earlier on this id belong to the Irish half back Harry Hampton (b. 1888), now harry-hampton-1888; harry-hampton-1865-2 is the same Villa man (certain dedupe row).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)",
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1888)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-hampton-1865",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=97",
+      "http://nifootball.blogspot.com/2010/11/087-28-january-1911.html",
+      "https://www.englandstats.com/matches.php?mid=108",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final",
+      "https://www.englandstats.com/matches.php?mid=115",
+      "https://www.englandstats.com/matches.php?mid=116"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tom-robertson-1865",
+    "field": "born",
+    "old": "1873-10-17",
+    "new": "1876-10-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Robertson"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "thomas-robertson-1865-3",
+    "field": "born",
+    "old": "1873-10-17",
+    "new": "1876-10-17",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Robertson"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charles-webb-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Webb_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-murray-1865-2",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "albert-lee-1865",
+    "field": "country",
+    "old": "scotland",
+    "new": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lee_(footballer)"
+    ]
+  }
+]
