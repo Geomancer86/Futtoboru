@@ -29,3 +29,12 @@ Juan Jose / Eugenio Moore (twins, brothers of T. P. Moore), Walter and Carlos J.
 1. Spanish sources (Historia y Futbol, Informe Argentina on RSSSF/AFA) for 1903-04 Argentina XIs and the births of the Moore twins, Weiss, Frers, Rodman, Duggan.
 2. Add Alfredo Carrow Brown and the other Brown brothers (Carlos, Tomas, Diego, Juan) from es Wikipedia as people.
 3. 1895 census Tomo II (still open from R-24/R-27).
+
+## Fold (R-30, 2026-12-01)
+- `incoming/R-30/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('club', 'quilmes-rovers', 'notes')` differs from the top-level record (top-level kept, sources/notes merged)

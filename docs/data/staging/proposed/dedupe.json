@@ -1,0 +1,22 @@
+[
+  {
+    "keep": "je-gordon-1865",
+    "drop": "gordon-flores-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://rugbyconhistoria.blogspot.com/"
+    ],
+    "notes": "R-30: same man in the Flores XI of 22 Apr 1893",
+    "applied": true
+  },
+  {
+    "keep": "lj-gahan-1865",
+    "drop": "gahan-flores-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://rugbyconhistoria.blogspot.com/"
+    ],
+    "notes": "R-30: same man in the Flores XI of 22 Apr 1893",
+    "applied": true
+  }
+]

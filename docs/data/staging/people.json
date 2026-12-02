@@ -4459,18 +4459,6 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
   },
   {
-    "id": "gordon-flores-1865",
-    "firstName": "(unknown)",
-    "lastName": "Gordon",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
-    ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
-  },
-  {
     "id": "syer-flores-1865",
     "firstName": "(unknown)",
     "lastName": "Syer",
@@ -4482,18 +4470,6 @@
       "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown. R-24: Possibly the same man as barrington-bloomfield-syer-1865 (referee 1897-1900; \"B. Syers\" on the 1893 league board): no source states it, the Flores 1893 line-up prints only \"Syer\". Kept apart; no squad rewrite."
-  },
-  {
-    "id": "gahan-flores-1865",
-    "firstName": "(unknown)",
-    "lastName": "Gahan",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
-    ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Surname only, named in Flores' debut line-up of 22 April 1893 (4-2 loss to Quilmes Rovers); first name unknown."
   },
   {
     "id": "goddard-flores-1865",
@@ -6278,12 +6254,14 @@
     "id": "jorge-gibson-brown-1865",
     "firstName": "Jorge Gibson",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1880-04-03",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1897.html",
-      "https://www.rsssf.org/tablesa/arg1900.html"
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/Jorge_Brown",
+      "https://es.wikipedia.org/wiki/Jorge_Brown"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lanus 1897, English High School 1900; the Alumni page's Jorge Brown (captain 1903-06 and from 1910, Alumni; Argentina) is probably him, unsure."
   },
@@ -6341,12 +6319,13 @@
     "id": "tomas-patricio-moore-1865",
     "firstName": "Tomas Patricio",
     "lastName": "Moore",
-    "born": "1865",
+    "born": "1872-08-17",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1898.html",
-      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Thomas_Patrick_Moore_(footballer)"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lobos captain 1898; founder and first captain of the club (Spanish page 'Tomas P. Moore')."
   },
@@ -6398,9 +6377,12 @@
       "https://www.rsssf.org/tablesa/arg1898.html",
       "https://www.rsssf.org/tablesa/arg1899.html",
       "https://www.rsssf.org/tablesa/arg1900.html",
-      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Thomas_Patrick_Moore_(footballer)",
+      "https://www.national-football-teams.com/player/63905/Juan_Moore.html",
+      "https://en.wikipedia.org/wiki/Alumni_Athletic_Club"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lobos 1898-99, English High School 1900; Argentina's first-match player and several times captain (Spanish Lobos page)."
+    "notes": "Twin brother of Eugenio Francisco Moore (eugenio-francisco-moore-1865) and brother of Thomas Patrick Moore (b. 17 Aug 1872), per en Wikipedia; Lobos, later Alumni (captain 1905); 3 caps 1902-05. No birth date found (not on en/es Wikipedia or national-football-teams; 11v11 refused), so the 1865 placeholder stays."
   },
   {
     "id": "herbert-harold-jordan-1865",
@@ -6425,9 +6407,10 @@
     "sources": [
       "https://www.rsssf.org/tablesa/arg1898.html",
       "https://www.rsssf.org/tablesa/arg1899.html",
-      "https://www.rsssf.org/tablesa/arg1900.html"
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/Thomas_Patrick_Moore_(footballer)"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Lobos 1898-99, English High School 1900."
+    "notes": "Twin brother of Juan Jose Moore (juan-jose-moore-1865); both Lobos, later Alumni / English High School. No birth date found."
   },
   {
     "id": "j-negron-1865",
@@ -6530,12 +6513,13 @@
     "id": "charles-edgard-dickinson-1865",
     "firstName": "Charles Edgard",
     "lastName": "Dickinson",
-    "born": "1865",
+    "born": "1881-05-05",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://www.rsssf.org/tablesa/arg1899.html",
-      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club"
+      "https://en.wikipedia.org/wiki/Belgrano_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Charles_Dickinson_(footballer)"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Belgrano Athletic football captain who scored Argentina's first official national-team goal (v Uruguay, 20 Jul 1902); 'C. Dickinson' in the 1899 line-up (club page)."
   },
@@ -7203,13 +7187,14 @@
     "id": "jose-buruca-laforia-1865",
     "firstName": "José María",
     "lastName": "Laforia",
-    "born": "1865",
+    "born": "1884-05-16",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1902_Uruguay_v_Argentina_football_match",
       "https://www.airedesantafe.com.ar/deportes/la-historia-del-primer-argentina-uruguay-el-encuentro-que-dio-nacimiento-seleccion",
-      "https://rsssf.org/tablesl/lipton.html"
+      "https://rsssf.org/tablesl/lipton.html",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Buruca_Laforia"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Barracas A.C. goalkeeper, nicknamed Buruca; Argentina goalkeeper in the 1902 and 1905 matches v Uruguay.",
     "knownAs": "Buruca"
@@ -7269,11 +7254,13 @@
     "id": "arturo-humphreys-forrester-1865",
     "firstName": "Arturo Humphreys",
     "lastName": "Forrester",
-    "born": "1865",
+    "born": "1884-06-29",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://rsssf.org/tablesl/lipton.html"
+      "https://rsssf.org/tablesl/lipton.html",
+      "https://national-football-teams.com/app.php/player/64126/Arturo_Forrester.html",
+      "https://elgrafico.com.ar/articulo/%C2%A1habla-memoria!/33486/1959-se-fue-arturo-forrester-aqui-queda-un-taponazo"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton."
   },
@@ -14090,9 +14077,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893. Probably the staged surname-only gordon-flores-1865."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893. Probably the staged surname-only gordon-flores-1865. Merged duplicate gordon-flores-1865. Same man as je-gordon-1865 (J. E. Gordon): both are the Gordon of Flores' debut XI of 22 Apr 1893 (en Wikipedia surname list vs the Flores blog list with initials). Squad dedupe on promotion: seasons/1893 flores-athletic, drop gordon-flores-1865 in favour of je-gordon-1865."
   },
   {
     "id": "melville-knox-1865",
@@ -14138,9 +14126,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club"
     ],
-    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893; scored v Quilmes (with Syer). Probably gahan-flores-1865."
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Flores XI 22 Apr 1893; scored v Quilmes (with Syer). Probably gahan-flores-1865. Merged duplicate gahan-flores-1865. Same man as lj-gahan-1865 (L. J. Gahan): both are the Gahan who scored for Flores v Quilmes on 22 Apr 1893 (en Wikipedia surname list vs the Flores blog list). Squad dedupe on promotion: seasons/1893 flores-athletic, drop gahan-flores-1865 in favour of lj-gahan-1865."
   },
   {
     "id": "john-frederick-roberts-1865",

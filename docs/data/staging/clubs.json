@@ -537,7 +537,7 @@
       "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club",
       "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf"
     ],
-    "notes": "CIHF bulletin 41 (J. Gallego, 2006): the 1893 side was the Quilmes Club (colours dark blue and orange, secretary A. M. Hudson, Rivadavia 423), formed Sep 1892 by merging Rover's Polo Club and Quilmes Athletic Club, liquidated Jul 1894 (a tennis club split off 25 Jun 1894; the polo men formed The Rangers Polo Club, 4 Sep 1894). The 1895 side was Rover's Athletic Club (founded 1893, Quilmes), liquidated about Nov 1897. The club that played from 1900 (English High won 4-0 at Quilmes on 14 Jun 1900) is the Quilmes Cricket Club founded 5 Nov 1897 (colours dark blue and crimson; Quilmes Athletic Club from 14 Oct 1901; football added Mar 1898), not a continuation. Staged id quilmes-rovers is kept for all of them; see the new clubs quilmes-club and rovers-athletic-club-quilmes.",
+    "notes": "CIHF bulletin 41 (J. Gallego, 2006): the 1893 side was the Quilmes Club (colours dark blue and orange, secretary A. M. Hudson, Rivadavia 423), formed Sep 1892 by merging Rover's Polo Club and Quilmes Athletic Club, liquidated Jul 1894 (a tennis club split off 25 Jun 1894; the polo men formed The Rangers Polo Club, 4 Sep 1894). The 1895 side was Rover's Athletic Club (founded 1893, Quilmes), liquidated about Nov 1897. The club that played from 1900 (English High won 4-0 at Quilmes on 14 Jun 1900) is the Quilmes Cricket Club founded 5 Nov 1897 (colours dark blue and crimson; Quilmes Athletic Club from 14 Oct 1901; football added Mar 1898), not a continuation. Staged id quilmes-rovers is kept for all of them; see the new clubs quilmes-club and rovers-athletic-club-quilmes. RETIRED (R-30): this record conflated Quilmes Club (1892-94, `quilmes-club`), Rover's A.C. (1893-97, `rovers-athletic-club-quilmes`) and Quilmes Cricket Club (1897-, `quilmes-cricket-club`); its squads and officials were moved; 1893 era events mean Quilmes Club, the 1895 table Rover's A.C.",
     "nameHistory": [
       {
         "name": "Quilmes Athletic Club",
@@ -2296,5 +2296,18 @@
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season"
     ],
     "notes": "Formed by John Houlding after Everton left Anfield (the Wikipedia history page says 15 March 1892; the club article is quoted as 3 June 1892 in the staged event press-1892-liverpool-fc-formed, an open conflict). The League ruled the name Everton belonged to the departed club, so the new club took the name Liverpool. First season 1892-93 in the Lancashire League (champions, 36 points level with Blackpool, better goal average) and the FA Cup (out in the third qualifying round); managers William Barclay and John McKenna, an all-Scottish team (the team of Macs). Refused a League place in 1892, admitted to the Second Division for 1893-94 after Accrington and Bootle resigned."
+  },
+  {
+    "id": "quilmes-cricket-club",
+    "name": "Quilmes Cricket Club",
+    "fullName": "Quilmes Cricket Club",
+    "founded": 1897,
+    "country": "argentina",
+    "origin": "cricket",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf",
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "Founded at a meeting of 5 Nov 1897 (The Standard 7 and 14 Nov 1897 via CIHF bulletin 41) as a cricket club by Pembroke-Jones, W. Morgan, F. A. Williams and others; committee elected: president William Morgan, treasurer F. Cobby, secretary F. A. Williams, captain J. Pembroke Jones, vocales A. J. Simmons, A. T. Lovett, G. Earle; opened its own field against Belgrano Athletic on 6 Jan 1898; football section added Mar 1898 (captain D. W. Pollock; F. Cobby, R. N. Clark, A. J. Symons in charge); affiliated to the Argentine Association in 1900 and finished third in its first league season; colours dark blue and crimson (carmesi); renamed Quilmes Athletic Club on 14 Oct 1901. Not a continuation of Rover's A.C. (liquidation meeting called for 8 Nov 1897), though it took over a small balance left by the extinct Quilmes Rovers (La Nacion, 9 Jul 1916, quoted in the same bulletin). Takes over the 1897-onward parts of the staged quilmes-rovers (see RESEARCH_R_30.md)."
   }
 ]
