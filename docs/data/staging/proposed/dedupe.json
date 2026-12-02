@@ -7212,5 +7212,171 @@
     ],
     "notes": "PM (R-231 fold): same birth date 1967-12-22; Steaua 1989 final, Romania 1994, Chelsea 1998 — one career.",
     "applied": true
+  },
+  {
+    "keep": "mauricio-serna-1968",
+    "drop": "mauricio-serna-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauricio_Serna",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1968-01-22 and a club list holding the club he is staged at in 1995-98 (Nacional); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "victor-aristizabal-1971",
+    "drop": "victor-aristizabal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Aristiz%C3%A1bal",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1971-12-09 and a club list holding the club he is staged at in 1995-98 (Nacional); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "luis-fernando-herrera-1962",
+    "drop": "luis-herrera-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Herrera_(footballer)",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata 'Luis Herrera' (footballer, Wikipedia 'Luis Herrera (footballer)') b. 1962-06-12 with Atlético Nacional in his club list; the staged dated man Luis Fernando Herrera has the same birth date, but the staged name has a middle name and no page read places him at Nacional in 1995-98: probable."
+  },
+  {
+    "keep": "oscar-cordoba-1970",
+    "drop": "oscar-cordoba-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/%C3%93scar_C%C3%B3rdoba",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata gives two birth dates for the exact label (1970-02-03 and 1970-03-02) and América de Cali in the club list; the staged dated man (R-230 squads page, América de Cali 1994) has 1970-02-03: probable."
+  },
+  {
+    "keep": "hernan-diaz-1965",
+    "drop": "hernan-diaz-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_D%C3%ADaz",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1965-02-26 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ariel-ortega-1974",
+    "drop": "ariel-ortega-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ariel_Ortega",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1974-03-04 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "edwin-van-der-sar-1970",
+    "drop": "edwin-van-der-sar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edwin_van_der_Sar",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-10-29 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "frank-de-boer-1970",
+    "drop": "frank-de-boer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Frank_de_Boer",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-05-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ronald-de-boer-1970",
+    "drop": "ronald-de-boer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronald_de_Boer",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-05-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "finidi-george-1971",
+    "drop": "finidi-george-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Finidi_George",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1971-04-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "marc-overmars-1973",
+    "drop": "marc-overmars-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marc_Overmars",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1973-03-29 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-medina-bello-1966",
+    "drop": "ramon-medina-bello-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ram%C3%B3n_Medina_Bello",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1966-04-29 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "stephane-chapuisat-1969",
+    "drop": "stephane-chapuisat-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/St%C3%A9phane_Chapuisat",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1969-06-28 and a club list holding the club he is staged at in 1995-98 (Dortmund); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "fernando-redondo-1969",
+    "drop": "fernando-redondo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Redondo",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1969-06-06 and a club list holding the club he is staged at in 1995-98 (Real Madrid); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
   }
 ]

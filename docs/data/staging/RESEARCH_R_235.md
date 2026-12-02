@@ -30,3 +30,14 @@ Bolivia 1995 group tables (sum GF differs from GA), Brasileiro 1995 second-stage
 1. Tables 1996-98 for the ten leagues above (the same page patterns work: es `Primera_División_de_Chile_1996`, `Campeonato_colombiano_1996`, pt `Campeonato_Carioca_de_Futebol_de_1996`).
 2. Clubs of the R-232 Brasileiro tables from pt club pages.
 3. A second Wikidata pass for the left placeholders with the Spanish/Portuguese full names.
+
+## Fold (R-235, 2026-12-02)
+- `incoming/R-235/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 271 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

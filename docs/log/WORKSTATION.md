@@ -557,3 +557,4 @@
 - 2026-12-02 · MERGE · R-232 @ b06005f3 (partial), folded; sporting-cristal-lima merged into sporting-cristal · South America 1995-98; validate 0 errors. CLAIM R-235 follow-up.
 - 2026-12-02 · MERGE · R-233 @ 6f1e1b4d (partial), folded · 49 World Cup squad clubs + 174 squad links; validate 0 errors. CLAIM R-236 continental Europe 1994-98.
 - 2026-12-02 · MERGE · R-234 @ 35af7396, folded · Scotland/Wales/Ireland 1994-98; validate 0 errors. CLAIM R-237 rest of the world 1994-98.
+- 2026-12-02 · MERGE · R-235 @ 7499bfdf (partial), folded (271 corrections, 12 merges) · South America 1995-98 follow-up; validate 0 errors. CLAIM R-238 South America tables 1996-98 + Brazilian clubs.

@@ -6832,5 +6832,77 @@
       "https://en.wikipedia.org/wiki/FC_Nitra"
     ],
     "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+  },
+  {
+    "id": "estadio-jose-alberto-perez",
+    "name": "Estadio José Alberto Pérez",
+    "description": "Valera stadium opened in 1976; home of Trujillanos Fútbol Club. The club page prints 30,000 in the infobox and \"approximately 25,000\" in the text.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Trujillanos_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: capacity left unstaged because the page contradicts itself; coordinates not read.",
+    "opened": 1976
+  },
+  {
+    "id": "estadio-olimpico-atahualpa",
+    "name": "Estadio Olímpico Atahualpa",
+    "description": "Quito stadium inaugurated on 25 November 1951; capacity 35,742 (infobox); home of ESPOLI. Home games were moved to Ibarra in 2002-2004 while the stadium was suspended.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_ESPOLI"
+    ],
+    "notes": "R-235: opening and capacity as printed on the ESPOLI page; coordinates not read.",
+    "opened": 1951,
+    "capacity": 35742
+  },
+  {
+    "id": "estadio-americo-montanini",
+    "name": "Estadio Américo Montanini",
+    "description": "Bucaramanga stadium opened on 12 December 1941; capacity 25,000; home of Atlético Bucaramanga.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga"
+    ],
+    "notes": "R-235: opening and capacity as printed on the club page (the opening city is not printed for the stadium); coordinates not read.",
+    "opened": 1941,
+    "capacity": 25000
+  },
+  {
+    "id": "estadio-hector-thomas",
+    "name": "Estadio Héctor Thomas",
+    "description": "El Callao (Bolívar) stadium, capacity 5,000, reinaugurated in 2015; home of Minervén.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Minerv%C3%A9n_Bol%C3%ADvar_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: capacity as printed; the first opening date is not printed (2015 is a reinauguration); coordinates not read.",
+    "capacity": 5000
+  },
+  {
+    "id": "cte-cachamay",
+    "name": "Centro Total de Entretenimiento Cachamay",
+    "description": "Ciudad Guayana stadium (C.T.E. Cachamay), capacity 41,600 seated (infobox and text); the infobox gives 1981, remodelled in 1990 and 2007; home of Mineros de Guayana.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Mineros_de_Guayana"
+    ],
+    "notes": "R-235: capacity and dates as printed; whether 1981 is an opening date is not stated; coordinates not read.",
+    "capacity": 41600
+  },
+  {
+    "id": "estadio-gilberto-parada",
+    "name": "Estadio Gilberto Parada",
+    "description": "Montero (Santa Cruz) stadium, capacity 18,000; Guabirá play their home matches there from 1999.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Guabir%C3%A1"
+    ],
+    "notes": "R-235: capacity as printed; the opening date is not printed; coordinates not read.",
+    "capacity": 18000
+  },
+  {
+    "id": "estadio-jose-encarnacion-romero",
+    "name": "Estadio José Encarnación Romero",
+    "description": "Maracaibo stadium opened on 17 August 1968; home of Atlético Zulia.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Zulia_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-235: opening date as printed; the capacity is printed as \"40 8000\" and is not staged; coordinates not read.",
+    "opened": 1968
   }
 ]

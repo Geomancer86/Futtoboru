@@ -262729,9 +262729,10 @@
     "country": "switzerland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Borussia Dortmund as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Switzerland (club Borussia Dortmund as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate stephane-chapuisat-1865. R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "stephan-lehmann-1963",
@@ -262969,9 +262970,12 @@
     "country": "colombia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Valencia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Valencia as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate victor-aristizabal-1865. R-232: Copa Libertadores 1995, Final, second leg, Atlético Nacional (1995-08-30). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "mauricio-serna-1968",
@@ -262981,9 +262985,12 @@
     "country": "colombia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Nacional as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Colombia (club Atlético Nacional as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate mauricio-serna-1865. R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "oscar-cortes-1968",
@@ -264195,9 +264202,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate fernando-redondo-1865. R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "ramon-medina-bello-1966",
@@ -264207,9 +264215,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Yokohama Marinos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Yokohama Marinos as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate ramon-medina-bello-1865. R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "fernando-caceres-1969",
@@ -264255,9 +264264,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate hernan-diaz-1865. R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "ariel-ortega-1974",
@@ -264267,9 +264279,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club River Plate as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate ariel-ortega-1865. R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "hugo-perez-1968",
@@ -264867,9 +264882,10 @@
     "country": "nigeria",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Nigeria (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate finidi-george-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "thompson-oliha-1968",
@@ -266129,9 +266145,10 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate frank-de-boer-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "rob-witschge-1966",
@@ -266155,9 +266172,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
       "https://en.wikipedia.org/wiki/Marc_Overmars",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Arsenal F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: royal-arsenal 1997-98."
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Arsenal F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: royal-arsenal 1997-98. Merged duplicate marc-overmars-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "wim-jonk-1966",
@@ -266179,9 +266197,10 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate ronald-de-boer-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "dennis-bergkamp-1969",
@@ -266215,9 +266234,10 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Netherlands (club Ajax as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate edwin-van-der-sar-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "ulrich-van-gobbel-1971",
@@ -267984,13 +268004,15 @@
     "id": "francisco-arce-1865",
     "firstName": "Francisco",
     "lastName": "Arce",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
+    "born": "1971-04-02",
+    "country": "paraguay",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Francisco_Arce"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -267998,13 +268020,15 @@
     "id": "catalino-rivarola-1865",
     "firstName": "Catalino",
     "lastName": "Rivarola",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
+    "born": "1965-04-30",
+    "country": "paraguay",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Catalino_Rivarola"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268026,13 +268050,15 @@
     "id": "dinho-1865",
     "firstName": "",
     "lastName": "Dinho",
-    "born": "1865-01-01",
+    "born": "1966-10-15",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dinho_(Brazilian_footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268054,13 +268080,15 @@
     "id": "arilson-1865",
     "firstName": "",
     "lastName": "Arílson",
-    "born": "1865-01-01",
+    "born": "1973-06-11",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ar%C3%ADlson"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268068,13 +268096,15 @@
     "id": "carlos-miguel-1865",
     "firstName": "Carlos",
     "lastName": "Miguel",
-    "born": "1865-01-01",
+    "born": "1972-06-12",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Miguel_(footballer,_born_1972)"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268082,13 +268112,15 @@
     "id": "paulo-nunes-1865",
     "firstName": "Paulo",
     "lastName": "Nunes",
-    "born": "1865-01-01",
+    "born": "1971-10-30",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paulo_Nunes"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268124,13 +268156,15 @@
     "id": "alexandre-gaucho-1865",
     "firstName": "Alexandre",
     "lastName": "Gaúcho",
-    "born": "1865-01-01",
+    "born": "1969-06-20",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alexandre_Ga%C3%BAcho"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Grêmio (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268138,13 +268172,15 @@
     "id": "jose-santa-1865",
     "firstName": "José",
     "lastName": "Santa",
-    "born": "1865-01-01",
+    "born": "1970-09-12",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Santa"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268166,13 +268202,14 @@
     "id": "francisco-foronda-1865",
     "firstName": "Francisco",
     "lastName": "Foronda",
-    "born": "1865-01-01",
+    "born": "1972-07-17",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268180,27 +268217,15 @@
     "id": "francisco-mosquera-1865",
     "firstName": "Francisco",
     "lastName": "Mosquera",
-    "born": "1865-01-01",
+    "born": "1973-11-05",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
-    ],
-    "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "mauricio-serna-1865",
-    "firstName": "Mauricio",
-    "lastName": "Serna",
-    "born": "1865-01-01",
-    "country": "colombia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Francisco_Mosquera_(footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268236,13 +268261,15 @@
     "id": "juan-pablo-angel-1865",
     "firstName": "Juan",
     "lastName": "Pablo Ángel",
-    "born": "1865-01-01",
+    "born": "1975-10-24",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Pablo_%C3%81ngel"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268259,20 +268286,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
     ],
     "notes": "R-232: Copa Libertadores 1995, Final, first leg, Atlético Nacional (1995-08-23). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "victor-aristizabal-1865",
-    "firstName": "Víctor",
-    "lastName": "Aristizábal",
-    "born": "1865-01-01",
-    "country": "colombia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1995_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1995"
-    ],
-    "notes": "R-232: Copa Libertadores 1995, Final, second leg, Atlético Nacional (1995-08-30). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "luis-herrera-1865",
@@ -268320,13 +268333,15 @@
     "id": "james-cardona-1865",
     "firstName": "James",
     "lastName": "Cardona",
-    "born": "1865-01-01",
+    "born": "1967-03-30",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/James_Cardona"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268334,13 +268349,15 @@
     "id": "jorge-bermudez-1865",
     "firstName": "Jorge",
     "lastName": "Bermúdez",
-    "born": "1865-01-01",
+    "born": "1971-06-18",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jorge_Berm%C3%BAdez"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268348,13 +268365,15 @@
     "id": "carlos-asprilla-1865",
     "firstName": "Carlos",
     "lastName": "Asprilla",
-    "born": "1865-01-01",
+    "born": "1970-10-19",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Asprilla"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268390,13 +268409,15 @@
     "id": "frankie-oviedo-1865",
     "firstName": "Frankie",
     "lastName": "Oviedo",
-    "born": "1865-01-01",
+    "born": "1973-09-21",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Frankie_Oviedo"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268404,13 +268425,15 @@
     "id": "henry-zambrano-1865",
     "firstName": "Henry",
     "lastName": "Zambrano",
-    "born": "1865-01-01",
+    "born": "1973-08-07",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Henry_Zambrano"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268418,13 +268441,15 @@
     "id": "giovanni-hernandez-1865",
     "firstName": "Giovanni",
     "lastName": "Hernández",
-    "born": "1865-01-01",
+    "born": "1976-06-16",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Giovanni_Hern%C3%A1ndez"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268432,13 +268457,15 @@
     "id": "ricardo-perez-1865",
     "firstName": "Ricardo",
     "lastName": "Pérez",
-    "born": "1865-01-01",
+    "born": "1973-07-21",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_P%C3%A9rez_(Colombian_footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, América de Cali (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268446,27 +268473,15 @@
     "id": "german-burgos-1865",
     "firstName": "Germán",
     "lastName": "Burgos",
-    "born": "1865-01-01",
+    "born": "1969-04-16",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
-    ],
-    "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "hernan-diaz-1865",
-    "firstName": "Hernán",
-    "lastName": "Díaz",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Germ%C3%A1n_Burgos"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268474,13 +268489,15 @@
     "id": "celso-ayala-1865",
     "firstName": "Celso",
     "lastName": "Ayala",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
+    "born": "1970-08-20",
+    "country": "paraguay",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Celso_Ayala"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268488,13 +268505,15 @@
     "id": "guillermo-rivarola-1865",
     "firstName": "Guillermo",
     "lastName": "Rivarola",
-    "born": "1865-01-01",
+    "born": "1968-10-11",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Guillermo_Rivarola"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268502,13 +268521,15 @@
     "id": "ricardo-altamirano-1865",
     "firstName": "Ricardo",
     "lastName": "Altamirano",
-    "born": "1865-01-01",
+    "born": "1965-12-12",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_Altamirano"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268516,13 +268537,15 @@
     "id": "matias-almeyda-1865",
     "firstName": "Matías",
     "lastName": "Almeyda",
-    "born": "1865-01-01",
+    "born": "1973-12-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Almeyda"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268530,13 +268553,15 @@
     "id": "leonardo-astrada-1865",
     "firstName": "Leonardo",
     "lastName": "Astrada",
-    "born": "1865-01-01",
+    "born": "1970-01-06",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leonardo_Astrada"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268544,27 +268569,15 @@
     "id": "juan-pablo-sorin-1865",
     "firstName": "Juan",
     "lastName": "Pablo Sorín",
-    "born": "1865-01-01",
+    "born": "1976-05-05",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
-    ],
-    "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "ariel-ortega-1865",
-    "firstName": "Ariel",
-    "lastName": "Ortega",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Juan_Pablo_Sor%C3%ADn"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268572,13 +268585,15 @@
     "id": "hernan-crespo-1865",
     "firstName": "Hernán",
     "lastName": "Crespo",
-    "born": "1865-01-01",
+    "born": "1975-07-05",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268586,13 +268601,15 @@
     "id": "pablo-lavallen-1865",
     "firstName": "Pablo",
     "lastName": "Lavallén",
-    "born": "1865-01-01",
+    "born": "1972-09-07",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Lavall%C3%A9n"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268600,13 +268617,15 @@
     "id": "marcelo-gallardo-1865",
     "firstName": "Marcelo",
     "lastName": "Gallardo",
-    "born": "1865-01-01",
+    "born": "1976-01-18",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Gallardo"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268614,13 +268633,14 @@
     "id": "juan-andres-gomez-1865",
     "firstName": "Juan",
     "lastName": "Andrés Gómez",
-    "born": "1865-01-01",
+    "born": "1971-01-25",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268628,13 +268648,15 @@
     "id": "marcelo-escudero-1865",
     "firstName": "Marcelo",
     "lastName": "Escudero",
-    "born": "1865-01-01",
+    "born": "1972-07-25",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Escudero"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, second leg, River Plate (1996-06-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268642,13 +268664,15 @@
     "id": "gabriel-cedres-1865",
     "firstName": "Gabriel",
     "lastName": "Cedrés",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
+    "born": "1970-03-03",
+    "country": "uruguay",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Gabriel_Cedr%C3%A9s"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, second leg, River Plate (1996-06-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268656,13 +268680,15 @@
     "id": "arley-dinas-1865",
     "firstName": "Arley",
     "lastName": "Dinas",
-    "born": "1865-01-01",
+    "born": "1974-05-16",
     "country": "colombia",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Arley_Dinas"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, second leg, América de Cali (1996-06-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268670,13 +268696,15 @@
     "id": "dida-1865",
     "firstName": "",
     "lastName": "Dida",
-    "born": "1865-01-01",
+    "born": "1973-10-07",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dida_(footballer,_born_1973)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268698,13 +268726,15 @@
     "id": "gelson-baresi-1865",
     "firstName": "Gélson",
     "lastName": "Baresi",
-    "born": "1865-01-01",
+    "born": "1974-05-11",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/G%C3%A9lson_Baresi"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268712,13 +268742,15 @@
     "id": "wilson-gottardo-1865",
     "firstName": "Wilson",
     "lastName": "Gottardo",
-    "born": "1865-01-01",
+    "born": "1963-05-23",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wilson_Gottardo"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268726,13 +268758,15 @@
     "id": "nonato-1865",
     "firstName": "",
     "lastName": "Nonato",
-    "born": "1865-01-01",
+    "born": "1967-02-23",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nonato_(footballer,_born_1967)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268740,13 +268774,15 @@
     "id": "donizete-oliveira-1865",
     "firstName": "Donizete",
     "lastName": "Oliveira",
-    "born": "1865-01-01",
+    "born": "1968-02-21",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Donizete_Oliveira"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268796,13 +268832,15 @@
     "id": "marcelo-ramos-1865",
     "firstName": "Marcelo",
     "lastName": "Ramos",
-    "born": "1865-01-01",
+    "born": "1973-06-25",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Ramos_(footballer,_born_1973)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268810,13 +268848,15 @@
     "id": "da-silva-1865",
     "firstName": "Da",
     "lastName": "Silva",
-    "born": "1865-01-01",
+    "born": "1976-04-12",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Da_Silva_(footballer,_born_1976)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Cruzeiro (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268838,13 +268878,15 @@
     "id": "julio-cesar-balerio-1865",
     "firstName": "Julio",
     "lastName": "César Balerio",
-    "born": "1865-01-01",
+    "born": "1958-04-19",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Balerio"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268852,13 +268894,15 @@
     "id": "manuel-marengo-1865",
     "firstName": "Manuel",
     "lastName": "Marengo",
-    "born": "1865-01-01",
+    "born": "1973-07-16",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Manuel_Marengo"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268866,13 +268910,15 @@
     "id": "miguel-rebosio-1865",
     "firstName": "Miguel",
     "lastName": "Rebosio",
-    "born": "1865-01-01",
+    "born": "1976-10-20",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_Rebosio"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268894,13 +268940,14 @@
     "id": "martin-vasquez-1865",
     "firstName": "Martín",
     "lastName": "Vásquez",
-    "born": "1865-01-01",
+    "born": "1974-10-08",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268908,13 +268955,15 @@
     "id": "jorge-soto-1865",
     "firstName": "Jorge",
     "lastName": "Soto",
-    "born": "1865-01-01",
+    "born": "1971-10-27",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jorge_Soto_(footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268922,13 +268971,15 @@
     "id": "pedro-garay-1865",
     "firstName": "Pedro",
     "lastName": "Garay",
-    "born": "1865-01-01",
-    "country": "peru",
-    "confidence": "placeholder",
+    "born": "1961-10-19",
+    "country": "paraguay",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pedro_Garay"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268950,13 +269001,15 @@
     "id": "nolberto-solano-1865",
     "firstName": "Nolberto",
     "lastName": "Solano",
-    "born": "1865-01-01",
+    "born": "1974-12-12",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nolberto_Solano"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268964,13 +269017,15 @@
     "id": "luis-alberto-bonnet-1865",
     "firstName": "Luis",
     "lastName": "Alberto Bonnet",
-    "born": "1865-01-01",
+    "born": "1971-04-27",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Alberto_Bonnet"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -268992,13 +269047,15 @@
     "id": "erick-torres-1865",
     "firstName": "Erick",
     "lastName": "Torres",
-    "born": "1865-01-01",
+    "born": "1975-05-16",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Erick_Torres_(footballer,_born_1975)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269006,13 +269063,15 @@
     "id": "andres-mendoza-1865",
     "firstName": "Andrés",
     "lastName": "Mendoza",
-    "born": "1865-01-01",
+    "born": "1978-04-26",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Mendoza_(Peruvian_footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269020,13 +269079,15 @@
     "id": "alex-magallanes-1865",
     "firstName": "Alex",
     "lastName": "Magallanes",
-    "born": "1865-01-01",
+    "born": "1974-03-01",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alex_Magallanes"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, first leg, Sporting Cristal (1997-08-06). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269034,13 +269095,15 @@
     "id": "elivelton-1865",
     "firstName": "",
     "lastName": "Elivélton",
-    "born": "1865-01-01",
+    "born": "1971-07-31",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Eliv%C3%A9lton_(footballer,_born_1971)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, second leg, Cruzeiro (1997-08-13). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269048,13 +269111,15 @@
     "id": "julio-rivera-1865",
     "firstName": "Julio",
     "lastName": "Rivera",
-    "born": "1865-01-01",
+    "born": "1967-04-12",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_Rivera_(footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, second leg, Sporting Cristal (1997-08-13). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269062,13 +269127,15 @@
     "id": "prince-amoako-1865",
     "firstName": "Prince",
     "lastName": "Amoako",
-    "born": "1865-01-01",
-    "country": "peru",
-    "confidence": "placeholder",
+    "born": "1973-11-19",
+    "country": "ghana",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Prince_Amoako"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, second leg, Sporting Cristal (1997-08-13). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269076,13 +269143,15 @@
     "id": "roger-serrano-1865",
     "firstName": "Roger",
     "lastName": "Serrano",
-    "born": "1865-01-01",
+    "born": "1970-07-23",
     "country": "peru",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1997_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1997",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roger_Serrano"
     ],
     "notes": "R-232: Copa Libertadores 1997, Final, second leg, Sporting Cristal (1997-08-13). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269104,13 +269173,15 @@
     "id": "carlos-germano-1865",
     "firstName": "Carlos",
     "lastName": "Germano",
-    "born": "1865-01-01",
+    "born": "1970-08-14",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Germano"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Vasco da Gama (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269132,13 +269203,15 @@
     "id": "odvan-1865",
     "firstName": "",
     "lastName": "Odvan",
-    "born": "1865-01-01",
+    "born": "1974-03-26",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Odvan"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Vasco da Gama (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269188,13 +269261,15 @@
     "id": "luizao-1865",
     "firstName": "",
     "lastName": "Luizão",
-    "born": "1865-01-01",
+    "born": "1975-11-14",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz%C3%A3o_(footballer,_born_1975)"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Vasco da Gama (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269286,13 +269361,15 @@
     "id": "sorato-1865",
     "firstName": "",
     "lastName": "Sorato",
-    "born": "1865-01-01",
+    "born": "1969-04-08",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sorato_(footballer)"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Vasco da Gama (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269300,13 +269377,15 @@
     "id": "jose-francisco-cevallos-1865",
     "firstName": "José",
     "lastName": "Francisco Cevallos",
-    "born": "1865-01-01",
+    "born": "1971-04-17",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Cevallos_(footballer,_born_1971)"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269342,13 +269421,15 @@
     "id": "jimmy-montanero-1865",
     "firstName": "Jimmy",
     "lastName": "Montanero",
-    "born": "1865-01-01",
+    "born": "1960-08-24",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jimmy_Montanero"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269356,13 +269437,15 @@
     "id": "luis-capurro-1865",
     "firstName": "Luis",
     "lastName": "Capurro",
-    "born": "1865-01-01",
+    "born": "1961-05-01",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Capurro"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269398,13 +269481,14 @@
     "id": "marcelo-morales-1865",
     "firstName": "Marcelo",
     "lastName": "Morales",
-    "born": "1865-01-01",
-    "country": "ecuador",
-    "confidence": "placeholder",
+    "born": "1966-10-09",
+    "country": "argentina",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269426,13 +269510,15 @@
     "id": "nicolas-asencio-1865",
     "firstName": "Nicolás",
     "lastName": "Asencio",
-    "born": "1865-01-01",
+    "born": "1975-04-26",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Asencio"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269440,13 +269526,14 @@
     "id": "emilio-valencia-1865",
     "firstName": "Emilio",
     "lastName": "Valencia",
-    "born": "1865-01-01",
+    "born": "1965-01-31",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269454,13 +269541,15 @@
     "id": "wagner-rivera-1865",
     "firstName": "Wagner",
     "lastName": "Rivera",
-    "born": "1865-01-01",
+    "born": "1972-09-18",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wagner_Rivera"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269468,13 +269557,15 @@
     "id": "raul-noriega-1865",
     "firstName": "Raúl",
     "lastName": "Noriega",
-    "born": "1865-01-01",
+    "born": "1970-01-04",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Noriega"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269482,13 +269573,15 @@
     "id": "fricson-george-1865",
     "firstName": "Fricson",
     "lastName": "George",
-    "born": "1865-01-01",
+    "born": "1974-09-16",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fricson_George"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269496,13 +269589,15 @@
     "id": "hector-carabali-1865",
     "firstName": "Héctor",
     "lastName": "Carabalí",
-    "born": "1865-01-01",
+    "born": "1972-02-15",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Carabal%C3%AD"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269538,13 +269633,15 @@
     "id": "agustin-delgado-1865",
     "firstName": "Agustín",
     "lastName": "Delgado",
-    "born": "1865-01-01",
+    "born": "1974-12-23",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Delgado"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, second leg, Barcelona (1998-08-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269552,13 +269649,15 @@
     "id": "alberto-montano-1865",
     "firstName": "Alberto",
     "lastName": "Montaño",
-    "born": "1865-01-01",
+    "born": "1970-03-23",
     "country": "ecuador",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1998_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1998",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alberto_Monta%C3%B1o"
     ],
     "notes": "R-232: Copa Libertadores 1998, Final, second leg, Barcelona (1998-08-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269577,38 +269676,16 @@
     "notes": "R-232: Copa Libertadores 1998, Final, second leg, Vasco da Gama (1998-08-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "edwin-van-der-sar-1865",
-    "firstName": "Edwin",
-    "lastName": "van der Sar",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "michael-reiziger-1865",
     "firstName": "Michael",
     "lastName": "Reiziger",
-    "born": "1865-01-01",
+    "born": "1973-05-03",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "frank-de-boer-1865",
-    "firstName": "Frank",
-    "lastName": "de Boer",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Michael_Reiziger"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269616,35 +269693,13 @@
     "id": "winston-bogarde-1865",
     "firstName": "Winston",
     "lastName": "Bogarde",
-    "born": "1865-01-01",
+    "born": "1970-10-22",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "ronald-de-boer-1865",
-    "firstName": "Ronald",
-    "lastName": "de Boer",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "finidi-george-1865",
-    "firstName": "Finidi",
-    "lastName": "George",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Winston_Bogarde"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269652,11 +269707,13 @@
     "id": "edgar-davids-1865",
     "firstName": "Edgar",
     "lastName": "Davids",
-    "born": "1865-01-01",
+    "born": "1973-03-13",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edgar_Davids"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269664,11 +269721,13 @@
     "id": "patrick-kluivert-1865",
     "firstName": "Patrick",
     "lastName": "Kluivert",
-    "born": "1865-01-01",
+    "born": "1976-07-01",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Patrick_Kluivert"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269676,23 +269735,13 @@
     "id": "jari-litmanen-1865",
     "firstName": "Jari",
     "lastName": "Litmanen",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
+    "born": "1971-02-20",
+    "country": "finland",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "marc-overmars-1865",
-    "firstName": "Marc",
-    "lastName": "Overmars",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jari_Litmanen"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269700,11 +269749,13 @@
     "id": "fred-grim-1865",
     "firstName": "Fred",
     "lastName": "Grim",
-    "born": "1865-01-01",
+    "born": "1965-08-17",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fred_Grim"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269712,11 +269763,13 @@
     "id": "sonny-silooy-1865",
     "firstName": "Sonny",
     "lastName": "Silooy",
-    "born": "1865-01-01",
+    "born": "1963-08-31",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sonny_Silooy"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269724,11 +269777,13 @@
     "id": "martijn-reuser-1865",
     "firstName": "Martijn",
     "lastName": "Reuser",
-    "born": "1865-01-01",
+    "born": "1975-02-01",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Martijn_Reuser"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269736,11 +269791,13 @@
     "id": "nwankwo-kanu-1865",
     "firstName": "Nwankwo",
     "lastName": "Kanu",
-    "born": "1865-01-01",
-    "country": "netherlands",
-    "confidence": "placeholder",
+    "born": "1976-08-01",
+    "country": "nigeria",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269748,11 +269805,13 @@
     "id": "kiki-musampa-1865",
     "firstName": "Kiki",
     "lastName": "Musampa",
-    "born": "1865-01-01",
+    "born": "1977-07-20",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kiki_Musampa"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269760,11 +269819,13 @@
     "id": "andriy-demchenko-1865",
     "firstName": "Andriy",
     "lastName": "Demchenko",
-    "born": "1865-01-01",
+    "born": "1976-08-20",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andriy_Demchenko"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269772,11 +269833,13 @@
     "id": "nordin-wooter-1865",
     "firstName": "Nordin",
     "lastName": "Wooter",
-    "born": "1865-01-01",
+    "born": "1976-08-24",
     "country": "netherlands",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nordin_Wooter"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269820,11 +269883,13 @@
     "id": "angelo-peruzzi-1865",
     "firstName": "Angelo",
     "lastName": "Peruzzi",
-    "born": "1865-01-01",
+    "born": "1970-02-16",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Angelo_Peruzzi"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269832,11 +269897,13 @@
     "id": "moreno-torricelli-1865",
     "firstName": "Moreno",
     "lastName": "Torricelli",
-    "born": "1865-01-01",
+    "born": "1970-01-23",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Moreno_Torricelli"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269844,11 +269911,13 @@
     "id": "paolo-montero-1865",
     "firstName": "Paolo",
     "lastName": "Montero",
-    "born": "1865-01-01",
-    "country": "italy",
-    "confidence": "placeholder",
+    "born": "1971-09-03",
+    "country": "uruguay",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paolo_Montero"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269856,11 +269925,13 @@
     "id": "sergio-porrini-1865",
     "firstName": "Sergio",
     "lastName": "Porrini",
-    "born": "1865-01-01",
+    "born": "1968-11-08",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Sergio_Porrini"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269868,11 +269939,13 @@
     "id": "angelo-di-livio-1865",
     "firstName": "Angelo",
     "lastName": "Di Livio",
-    "born": "1865-01-01",
+    "born": "1966-07-26",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Angelo_Di_Livio"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269880,11 +269953,13 @@
     "id": "alessandro-del-piero-1865",
     "firstName": "Alessandro",
     "lastName": "Del Piero",
-    "born": "1865-01-01",
+    "born": "1974-11-09",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alessandro_Del_Piero"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269892,11 +269967,13 @@
     "id": "zinedine-zidane-1865",
     "firstName": "Zinedine",
     "lastName": "Zidane",
-    "born": "1865-01-01",
-    "country": "italy",
-    "confidence": "placeholder",
+    "born": "1972-06-23",
+    "country": "france",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Zinedine_Zidane"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269904,11 +269981,13 @@
     "id": "michele-padovano-1865",
     "firstName": "Michele",
     "lastName": "Padovano",
-    "born": "1865-01-01",
+    "born": "1966-08-28",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Michele_Padovano"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269916,11 +269995,13 @@
     "id": "michelangelo-rampulla-1865",
     "firstName": "Michelangelo",
     "lastName": "Rampulla",
-    "born": "1865-01-01",
+    "born": "1962-08-10",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Michelangelo_Rampulla"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269928,11 +270009,13 @@
     "id": "mark-iuliano-1865",
     "firstName": "Mark",
     "lastName": "Iuliano",
-    "born": "1865-01-01",
+    "born": "1973-08-12",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mark_Iuliano"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269940,11 +270023,13 @@
     "id": "christian-vieri-1865",
     "firstName": "Christian",
     "lastName": "Vieri",
-    "born": "1865-01-01",
+    "born": "1973-07-12",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Christian_Vieri"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269952,11 +270037,13 @@
     "id": "alessio-tacchinardi-1865",
     "firstName": "Alessio",
     "lastName": "Tacchinardi",
-    "born": "1865-01-01",
+    "born": "1975-07-23",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alessio_Tacchinardi"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269964,11 +270051,13 @@
     "id": "raffaele-ametrano-1865",
     "firstName": "Raffaele",
     "lastName": "Ametrano",
-    "born": "1865-01-01",
+    "born": "1973-02-15",
     "country": "italy",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Raffaele_Ametrano"
     ],
     "notes": "R-232: Intercontinental Cup 1996, Juventus (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269976,11 +270065,13 @@
     "id": "roberto-bonano-1865",
     "firstName": "Roberto",
     "lastName": "Bonano",
-    "born": "1865-01-01",
+    "born": "1970-01-24",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roberto_Bonano"
     ],
     "notes": "R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270000,11 +270091,13 @@
     "id": "roberto-monserrat-1865",
     "firstName": "Roberto",
     "lastName": "Monserrat",
-    "born": "1865-01-01",
+    "born": "1968-09-13",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roberto_Monserrat"
     ],
     "notes": "R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270024,11 +270117,13 @@
     "id": "marcelo-salas-1865",
     "firstName": "Marcelo",
     "lastName": "Salas",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
+    "born": "1974-12-24",
+    "country": "chile",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Salas"
     ],
     "notes": "R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270036,23 +270131,13 @@
     "id": "leonel-gancedo-1865",
     "firstName": "Leonel",
     "lastName": "Gancedo",
-    "born": "1865-01-01",
+    "born": "1971-01-23",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "ramon-medina-bello-1865",
-    "firstName": "Ramón",
-    "lastName": "Medina Bello",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1996_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Leonel_Gancedo"
     ],
     "notes": "R-232: Intercontinental Cup 1996, River Plate (1996-11-26). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270060,11 +270145,13 @@
     "id": "stefan-klos-1865",
     "firstName": "Stefan",
     "lastName": "Klos",
-    "born": "1865-01-01",
+    "born": "1971-08-16",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Stefan_Klos"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270072,11 +270159,13 @@
     "id": "wolfgang-feiersinger-1865",
     "firstName": "Wolfgang",
     "lastName": "Feiersinger",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "1965-01-30",
+    "country": "austria",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wolfgang_Feiersinger"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270084,11 +270173,13 @@
     "id": "jorg-heinrich-1865",
     "firstName": "Jörg",
     "lastName": "Heinrich",
-    "born": "1865-01-01",
+    "born": "1969-12-06",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/J%C3%B6rg_Heinrich"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270096,11 +270187,13 @@
     "id": "steffen-freund-1865",
     "firstName": "Steffen",
     "lastName": "Freund",
-    "born": "1865-01-01",
+    "born": "1970-01-19",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Steffen_Freund"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270108,11 +270201,13 @@
     "id": "paulo-sousa-1865",
     "firstName": "Paulo",
     "lastName": "Sousa",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "1970-08-30",
+    "country": "portugal",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Paulo_Sousa"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270120,23 +270215,13 @@
     "id": "michael-zorc-1865",
     "firstName": "Michael",
     "lastName": "Zorc",
-    "born": "1865-01-01",
+    "born": "1962-08-25",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "stephane-chapuisat-1865",
-    "firstName": "Stéphane",
-    "lastName": "Chapuisat",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Michael_Zorc"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270144,11 +270229,13 @@
     "id": "heiko-herrlich-1865",
     "firstName": "Heiko",
     "lastName": "Herrlich",
-    "born": "1865-01-01",
+    "born": "1971-12-03",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Heiko_Herrlich"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270156,11 +270243,13 @@
     "id": "wolfgang-de-beer-1865",
     "firstName": "Wolfgang",
     "lastName": "de Beer",
-    "born": "1865-01-01",
+    "born": "1964-01-02",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wolfgang_de_Beer"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270168,11 +270257,13 @@
     "id": "martin-kree-1865",
     "firstName": "Martin",
     "lastName": "Kree",
-    "born": "1865-01-01",
+    "born": "1965-01-27",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Martin_Kree"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270180,11 +270271,13 @@
     "id": "jorg-sauerland-1865",
     "firstName": "Jörg",
     "lastName": "Sauerland",
-    "born": "1865-01-01",
+    "born": "1976-12-24",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/J%C3%B6rg_Sauerland"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270192,11 +270285,13 @@
     "id": "knut-reinhardt-1865",
     "firstName": "Knut",
     "lastName": "Reinhardt",
-    "born": "1865-01-01",
+    "born": "1968-04-27",
     "country": "germany",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Knut_Reinhardt"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270204,11 +270299,13 @@
     "id": "harry-decheiver-1865",
     "firstName": "Harry",
     "lastName": "Decheiver",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "1970-03-08",
+    "country": "netherlands",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Harry_Decheiver"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270216,11 +270313,13 @@
     "id": "jovan-kirovski-1865",
     "firstName": "Jovan",
     "lastName": "Kirovski",
-    "born": "1865-01-01",
-    "country": "germany",
-    "confidence": "placeholder",
+    "born": "1976-03-18",
+    "country": "united-states",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jovan_Kirovski"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Borussia Dortmund (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270252,11 +270351,13 @@
     "id": "roberto-palacios-1865",
     "firstName": "Roberto",
     "lastName": "Palacios",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
+    "born": "1972-12-28",
+    "country": "peru",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roberto_Palacios"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Cruzeiro (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270300,11 +270401,13 @@
     "id": "geovanni-1865",
     "firstName": "",
     "lastName": "Geovanni",
-    "born": "1865-01-01",
+    "born": "1980-01-11",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1997_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Geovanni"
     ],
     "notes": "R-232: Intercontinental Cup 1997, Cruzeiro (1997-12-02). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270312,11 +270415,13 @@
     "id": "fernando-sanz-1865",
     "firstName": "Fernando",
     "lastName": "Sanz",
-    "born": "1865-01-01",
+    "born": "1974-01-04",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Sanz"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270324,23 +270429,13 @@
     "id": "roberto-carlos-1865",
     "firstName": "Roberto",
     "lastName": "Carlos",
-    "born": "1865-01-01",
-    "country": "spain",
-    "confidence": "placeholder",
+    "born": "1973-04-10",
+    "country": "brazil",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
-    ],
-    "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "fernando-redondo-1865",
-    "firstName": "Fernando",
-    "lastName": "Redondo",
-    "born": "1865-01-01",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Roberto_Carlos"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270348,11 +270443,13 @@
     "id": "clarence-seedorf-1865",
     "firstName": "Clarence",
     "lastName": "Seedorf",
-    "born": "1865-01-01",
-    "country": "spain",
-    "confidence": "placeholder",
+    "born": "1976-04-01",
+    "country": "netherlands",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Clarence_Seedorf"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270360,11 +270457,13 @@
     "id": "predrag-mijatovic-1865",
     "firstName": "Predrag",
     "lastName": "Mijatović",
-    "born": "1865-01-01",
-    "country": "spain",
-    "confidence": "placeholder",
+    "born": "1969-01-19",
+    "country": "montenegro",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Predrag_Mijatovi%C4%87"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270372,11 +270471,13 @@
     "id": "raul-1865",
     "firstName": "",
     "lastName": "Raúl",
-    "born": "1865-01-01",
+    "born": "1977-06-27",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Gonz%C3%A1lez"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270384,11 +270485,13 @@
     "id": "savio-1865",
     "firstName": "",
     "lastName": "Sávio",
-    "born": "1865-01-01",
+    "born": "1974-01-09",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/S%C3%A1vio_(footballer,_born_1974)"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270408,11 +270511,13 @@
     "id": "ivan-campo-1865",
     "firstName": "Iván",
     "lastName": "Campo",
-    "born": "1865-01-01",
+    "born": "1974-02-21",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iv%C3%A1n_Campo"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270420,11 +270525,13 @@
     "id": "guti-1865",
     "firstName": "",
     "lastName": "Guti",
-    "born": "1865-01-01",
+    "born": "1976-10-31",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Guti"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270432,11 +270539,13 @@
     "id": "fernando-morientes-1865",
     "firstName": "Fernando",
     "lastName": "Morientes",
-    "born": "1865-01-01",
+    "born": "1976-04-05",
     "country": "spain",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Morientes"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Real Madrid (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -270444,11 +270553,13 @@
     "id": "ramon-menezes-1865",
     "firstName": "Ramon",
     "lastName": "Menezes",
-    "born": "1865-01-01",
+    "born": "1972-06-30",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup"
+      "https://en.wikipedia.org/wiki/1998_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ramon_Menezes"
     ],
     "notes": "R-232: Intercontinental Cup 1998, Vasco da Gama (1998-12-01). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
