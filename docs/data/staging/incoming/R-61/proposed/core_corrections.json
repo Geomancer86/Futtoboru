@@ -1,0 +1,457 @@
+[
+ {
+  "kind": "person",
+  "id": "chris-charsley-1864",
+  "field": "notes",
+  "old": "Goalkeeper. At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Goalkeeper. At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Small Heath.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "albert-smith-1869",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Notts Forest.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "gh-cotterill-1868",
+  "field": "notes",
+  "old": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]).",
+  "new": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Old Brightonians; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Old Brightonians.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "rupert-sandilands-1868",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Old Westminsters; 12 Mar 1894 v Wales (Racecourse Ground) for Old Westminsters; 18 Mar 1895 v Wales (Queen's Club) for Old Westminsters; 16 Mar 1896 v Wales (Arms Park) for Old Westminsters.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "george-gaffikin-1868",
+  "field": "notes",
+  "old": "Linfield Athletic in 1888-89.",
+  "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (6): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "samuel-torrans-1869",
+  "field": "notes",
+  "old": "Linfield Athletic in 1888-89.",
+  "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (13): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground); 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 18 Feb 1899 v England (Roker Park); 4 Mar 1899 v Wales (Grosvenor Park).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "jack-peden-1863",
+  "field": "notes",
+  "old": "Linfield Athletic in 1888-89.",
+  "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (10): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 19 Feb 1898 v Wales (The Oval (Council Field)) for Distillery; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 4 Mar 1899 v Wales (Grosvenor Park).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "tommy-clare-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 13 Mar 1893 v Wales (Victoria Ground) for Stoke; 7 Apr 1894 v Scotland (Celtic Park) for Stoke.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "robert-holmes-1867",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 13 Mar 1893 v Wales (Victoria Ground) for Preston NE; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Preston NE; 3 Mar 1894 v Ireland (Solitude) for Preston NE; 9 Mar 1895 v Ireland (County Cricket Ground) for Preston NE.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "charlie-perry-1864",
+  "field": "notes",
+  "old": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11).",
+  "new": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 13 Mar 1893 v Wales (Victoria Ground) for WBA.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "jimmy-turner-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (3): 13 Mar 1893 v Wales (Victoria Ground) for Bolton; 9 Mar 1895 v Ireland (County Cricket Ground) for Derby; 5 Mar 1898 v Ireland (Solitude) for Stoke.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "billy-bassett-1869",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (8): 13 Mar 1893 v Wales (Victoria Ground) for WBA; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for WBA; 7 Apr 1894 v Scotland (Celtic Park) for WBA; 9 Mar 1895 v Ireland (County Cricket Ground) for WBA; 6 Apr 1895 v Scotland (Goodison Park) for WBA; 7 Mar 1896 v Ireland (Solitude) for WBA; 16 Mar 1896 v Wales (Arms Park) for WBA; 4 Apr 1896 v Scotland (Celtic Park) for WBA.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "john-goodall-1863",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (7): 13 Mar 1893 v Wales (Victoria Ground) for Derby; 7 Apr 1894 v Scotland (Celtic Park) for Derby; 9 Mar 1895 v Ireland (County Cricket Ground) for Derby; 6 Apr 1895 v Scotland (Goodison Park) for Derby; 16 Mar 1896 v Wales (Arms Park) for Derby; 4 Apr 1896 v Scotland (Celtic Park) for Derby; 28 Mar 1898 v Wales (Racecourse Ground) for Derby.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "james-trainer-1863",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (13): 13 Mar 1893 v England (Victoria Ground) for Preston North End; 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Preston North End; 12 Mar 1894 v England (Racecourse Ground) for Preston North End; 16 Mar 1895 v Ireland (Solitude) for Preston North End; 18 Mar 1895 v England (Queen's Club) for Preston North End; 21 Mar 1896 v Scotland (Carolina Port) for Preston North End; 6 Mar 1897 v Ireland (Solitude) for Preston North End; 20 Mar 1897 v Scotland (Racecourse Ground) for Preston North End; 29 Mar 1897 v England (Bramall Lane) for Preston North End; 19 Mar 1898 v Scotland (Fir Park) for Preston North End; 28 Mar 1898 v England (Racecourse Ground) for Preston North End; 4 Mar 1899 v Ireland (Grosvenor Park) for Preston North End; 18 Mar 1899 v Scotland (Racecourse Ground) for Preston North End.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "di-jones-1867",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (6): 13 Mar 1893 v England (Victoria Ground) for Bolton Wanderers; 12 Mar 1894 v England (Racecourse Ground) for Bolton Wanderers; 18 Mar 1895 v England (Queen's Club) for Bolton Wanderers; 19 Mar 1898 v Scotland (Fir Park) for Bolton Wanderers; 24 Feb 1900 v Ireland (The Oval (Council Field)) for Manchester City; 26 Mar 1900 v England (Arms Park) for Manchester City.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "bob-roberts-1864",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 13 Mar 1893 v England (Victoria Ground) for Crewe Alexandra.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "sam-johnston-1866",
+  "field": "notes",
+  "old": "Linfield Athletic in 1888-89. Birth not found: 1866 belongs to the Distillery player of the same name, so treat it as unknown.",
+  "new": "Linfield Athletic in 1888-89. Birth not found: 1866 belongs to the Distillery player of the same name, so treat it as unknown. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (3): 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 3 Mar 1894 v England (Solitude).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "johnny-holt-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (5): 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Everton; 3 Mar 1894 v Ireland (Solitude) for Everton; 7 Apr 1894 v Scotland (Celtic Park) for Everton; 6 Apr 1895 v Scotland (Goodison Park) for Everton; 17 Mar 1900 v Ireland (Lansdowne Road) for Reading.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "edgar-chadwick-1869",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Everton; 7 Apr 1894 v Scotland (Celtic Park) for Everton; 7 Mar 1896 v Ireland (Solitude) for Everton; 3 Apr 1897 v Scotland (Crystal Palace) for Everton.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "george-owen-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 8 Apr 1893 v Ireland (Solitude) for Chirk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "billy-lewis-1864",
+  "field": "notes",
+  "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (12): 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Chester; 12 Mar 1894 v England (Racecourse Ground) for Chester; 24 Mar 1894 v Scotland (Rugby Park) for Chester; 16 Mar 1895 v Ireland (Solitude) for Chester; 18 Mar 1895 v England (Queen's Club) for Chester; 23 Mar 1895 v Scotland (Racecourse Ground) for Chester; 29 Feb 1896 v Ireland (Racecourse Ground) for Chester; 16 Mar 1896 v England (Arms Park) for Chester; 21 Mar 1896 v Scotland (Carolina Port) for Chester; 20 Mar 1897 v Scotland (Racecourse Ground) for Manchester City; 29 Mar 1897 v England (Bramall Lane) for Manchester City; 19 Feb 1898 v Ireland (The Oval (Council Field)) for Chester.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "robert-milne-1870",
+  "field": "notes",
+  "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (12): 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground); 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 19 Feb 1898 v Wales (The Oval (Council Field)) for Linfield; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 18 Feb 1899 v England (Roker Park); 4 Mar 1899 v Wales (Grosvenor Park).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "william-dalton-1864",
+  "field": "notes",
+  "old": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (2): 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Belfast YMCA.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "bob-howarth-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Everton.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "jack-devey-1866",
+  "field": "notes",
+  "old": "Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Aston Villa.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "dennis-hodgetts-1863",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Aston Villa.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "charles-wreford-brown-1866",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (3): 12 Mar 1894 v Wales (Racecourse Ground) for Old Carthusians; 18 Mar 1895 v Wales (Queen's Club) for Old Carthusians; 2 Apr 1898 v Scotland (Celtic Park) for Old Carthusians.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "sam-gillam-1865",
+  "field": "notes",
+  "old": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article.",
+  "new": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article. | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Scotland (Rugby Park) for Clapton.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "ernest-needham-1873",
+  "field": "notes",
+  "old": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9).",
+  "new": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (12): 7 Apr 1894 v Scotland (Celtic Park) for Sheffield United; 6 Apr 1895 v Scotland (Goodison Park) for Sheffield United; 20 Feb 1897 v Ireland (Trent Bridge) for Sheffield United; 29 Mar 1897 v Wales (Bramall Lane) for Sheffield United; 3 Apr 1897 v Scotland (Crystal Palace) for Sheffield United; 28 Mar 1898 v Wales (Racecourse Ground) for Sheffield United; 2 Apr 1898 v Scotland (Celtic Park) for Sheffield United; 18 Feb 1899 v Ireland (Roker Park) for Sheffield United; 20 Mar 1899 v Wales (Ashton Gate) for Sheffield United; 8 Apr 1899 v Scotland (Villa Park) for Sheffield United; 17 Mar 1900 v Ireland (Lansdowne Road) for Sheffield United; 7 Apr 1900 v Scotland (Celtic Park) for Sheffield United.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "maurice-stanbrough-1870",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 18 Mar 1895 v Wales (Queen's Club) for Old Carthusians.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "caesar-jenkyns-1866",
+  "field": "notes",
+  "old": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (5): 18 Mar 1895 v England (Queen's Club) for Small Heath; 21 Mar 1896 v Scotland (Carolina Port) for Small Heath; 6 Mar 1897 v Ireland (Solitude) for Small Heath; 19 Mar 1898 v Scotland (Fir Park) for Walsall; 28 Mar 1898 v England (Racecourse Ground) for Walsall.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "bob-mcfarlane-1866",
+  "field": "notes",
+  "old": "Bootle 1888-90. Born c.1866.",
+  "new": "Bootle 1888-90. Born c.1866. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Greenock Morton.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "harry-wood-1868",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Apr 1896 v Scotland (Celtic Park) for Wolves.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "alf-milward-1865",
+  "field": "notes",
+  "old": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11).",
+  "new": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 29 Mar 1897 v Wales (Bramall Lane) for Everton; 3 Apr 1897 v Scotland (Crystal Palace) for Everton.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "richard-jones-1867",
+  "field": "notes",
+  "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+  "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (3): 19 Mar 1898 v Scotland (Fir Park) for Leicester Fosse; 3 Feb 1900 v Scotland (Pittodrie) for Bangor; 24 Feb 1900 v Ireland (The Oval (Council Field)) for Bangor.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "archie-goodall-1865",
+  "field": "notes",
+  "old": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888.",
+  "new": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 4 Mar 1899 v Wales (Grosvenor Park); 25 Mar 1899 v Scotland (Celtic Park) for Derby County; 24 Feb 1900 v Wales (The Oval (Council Field)); 17 Mar 1900 v England (Lansdowne Road).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "billy-jackson-1866",
+  "field": "notes",
+  "old": "Not found as a Bootle player in any online source; kept until an offline source decides.",
+  "new": "Not found as a Bootle player in any online source; kept until an offline source decides. | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Mar 1899 v Ireland (Grosvenor Park) for St Helens Recreation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "r-morris-1865",
+  "field": "notes",
+  "old": null,
+  "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (2): 24 Feb 1900 v Ireland (The Oval (Council Field)) for Chirk; 26 Mar 1900 v England (Arms Park) for Chirk.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ },
+ {
+  "kind": "person",
+  "id": "charles-sagar-1867",
+  "field": "notes",
+  "old": "Not found as a Crewe player in any online source; kept until an offline source decides.",
+  "new": "Not found as a Crewe player in any online source; kept until an offline source decides. | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 17 Mar 1900 v Ireland (Lansdowne Road) for Bury.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+  ]
+ }
+]
