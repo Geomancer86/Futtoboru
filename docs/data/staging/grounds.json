@@ -4182,5 +4182,66 @@
       "https://en.wikipedia.org/wiki/Be_Quick_1887"
     ],
     "notes": "R-123: Opening year not given on the page (after 1915-26); capacity 18,000 as built. No coordinates read."
+  },
+  {
+    "id": "campo-testaccio-rome",
+    "name": "Campo Testaccio (Rome)",
+    "opened": 1929,
+    "capacity": 20000,
+    "ownedByClub": true,
+    "description": "AS Roma's all-wooden ground in the Testaccio quarter, opened 3 November 1929 and used until Roma moved to the Stadio Nazionale PNF in 1940; capacity 20,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campo_Testaccio",
+      "https://en.wikipedia.org/wiki/AS_Roma"
+    ],
+    "notes": "R-124: Closed 30 June 1940, rebuilt for a local team in 2000 and demolished in 2011. The page prints coordinates 41 52 36 N, 12 28 41 E (no coordinate field on grounds). No builder named; no notable matches listed."
+  },
+  {
+    "id": "stadio-arenaccia-naples",
+    "name": "Stadio Militare dell'Arenaccia (Naples)",
+    "description": "Naples military ground used by Napoli from 1926 after its Terme di Agnano pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SSC_Napoli"
+    ],
+    "notes": "R-124: Only the move in 1926 is on the page; opening year, capacity and later use not read. Napoli used the Stadio Vesuvio/Giorgio Ascarelli from 1930 (see stadio-giorgio-ascarelli-naples)."
+  },
+  {
+    "id": "stadion-polonii-konwiktorska",
+    "name": "Stadion Polonii (Konwiktorska, Warsaw)",
+    "opened": 1928,
+    "ownedByClub": true,
+    "description": "Polonia Warszawa's own stadium at 6 Konwiktorska Street, built 1925-28; damaged in the Warsaw Uprising and rebuilt by the 1950s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+    ],
+    "notes": "R-124: Opening year taken as the 1928 completion on the page; capacity not read."
+  },
+  {
+    "id": "polish-army-stadium-warsaw",
+    "name": "Polish Army Stadium (Lazienkowska, Warsaw)",
+    "opened": 1930,
+    "description": "Warsaw stadium on Lazienkowska Street, opened in 1930 after three years of construction, home of Legia Warszawa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Legia_Warsaw"
+    ],
+    "notes": "R-124: Owner and capacity not read."
+  },
+  {
+    "id": "stadion-ruchu-chorzow",
+    "name": "Stadion Ruchu (Chorzow)",
+    "description": "Ruch Chorzow's stadium, built in 1934-35; 9,300 capacity today.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruch_Chorz%C3%B3w"
+    ],
+    "notes": "R-124: Opening year given only as the 1934-35 construction span, so none staged; the 9,300 capacity is today's, not 1930s. The club plays at the Silesian Stadium while it is renovated."
+  },
+  {
+    "id": "pogon-sports-park-lwow",
+    "name": "Pogon sports park (Lwow)",
+    "description": "Marshal Edward Rydz-Smigly Sports Park at 43 Jan Kilinski Street, Lwow, home of Pogon Lwow; about 10,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pogo%C5%84_Lw%C3%B3w"
+    ],
+    "notes": "R-124: Capacity 'about 10,000' as printed without a year; opening year not read."
   }
 ]

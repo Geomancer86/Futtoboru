@@ -3702,5 +3702,15 @@
       "https://albicelestes.com/1924/argentina-chile"
     ],
     "notes": "R-112: the 1865 placeholder is the Chile defender of the 1924 Argentina-Chile match; the 1930 squad has Víctor Morales (Colo-Colo, 8 caps, born 10 May 1905); same name and country, no source links them."
+  },
+  {
+    "keep": "gianpiero-combi-1902",
+    "drop": "giampiero-combi-1902",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gianpiero_Combi"
+    ],
+    "notes": "PM (R-124 flag): same goalkeeper; Wikipedia gives 20 Nov 1902.",
+    "applied": true
   }
 ]

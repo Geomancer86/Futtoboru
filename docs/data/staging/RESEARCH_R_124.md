@@ -28,3 +28,15 @@ Every row checked: W+D+L = P and 2W+D = Pts (14 tables, 1926-35); points descend
 1. 1938 World Cup (France) with the same method, plus Serie A 1935-36 to 1938-39 champions (Bologna, Inter).
 2. The clubs of the 1934 Romanian, Swiss and Hungarian men (Bocskai, Lugano, CAO Oradea, Universitatea Cluj) and the Egyptian Al-Masry/Al-Ittihad.
 3. 1936 Olympic early-round line-ups via Polish/Norwegian Wikipedia pages (R-120's list).
+
+## Fold (R-124, 2026-12-02)
+- `incoming/R-124/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
