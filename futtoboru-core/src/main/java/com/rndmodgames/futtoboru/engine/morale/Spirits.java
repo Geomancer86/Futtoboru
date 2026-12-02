@@ -29,6 +29,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <ul>
  * <li>each match of his club's: picked ({@code picked}), or fit but left out ({@code left-out}); the eleven also
  * {@code win} or {@code loss} with the result;</li>
+ * <li>the eleven also take the secretary's word before the match ({@link DressingRoomWord}, MD-01d);</li>
  * <li>his wage against what he asked ({@code wage-short} x the shortfall, else {@code wage-met});</li>
  * <li>an injury of {@code long-injury-days} or more ({@code long-injury});</li>
  * <li>then he drifts {@code drift} of the way back to {@code level}.</li>
@@ -140,6 +141,16 @@ public final class Spirits {
         LocalDateTime from = today.toLocalDate().minusDays(7).atStartOfDay();
         LocalDateTime to = today.toLocalDate().atStartOfDay();
         ContractBand band = bandOf(game, club, today.toLocalDate());
+        // MD-01d: the word before each match of the week, once per match (the eleven heard it)
+        Map<Match, Double> words = new java.util.IdentityHashMap<>();
+        if (club.getPlayedMatches() != null) {
+            for (Match m : club.getPlayedMatches()) {
+                if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isBefore(from)
+                        && m.getMatchDateTime().isBefore(to)) {
+                    words.put(m, DressingRoomWord.spiritsDelta(club, m));
+                }
+            }
+        }
         for (Player p : club.getPlayers()) {
             if (p == null || p.getId() == null) {
                 continue;
@@ -149,7 +160,7 @@ public final class Spirits {
                 for (Match m : club.getPlayedMatches()) {
                     if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isBefore(from)
                             && m.getMatchDateTime().isBefore(to)) {
-                        delta += matchDelta(rules, club, p, m);
+                        delta += matchDelta(rules, club, p, m, words.getOrDefault(m, 0.0));
                     }
                 }
             }
@@ -176,7 +187,7 @@ public final class Spirits {
         return out != null ? !out.contains(p.getId()) : Availability.isAvailable(p);
     }
 
-    private static double matchDelta(Map<String, Double> rules, Club club, Player p, Match m) {
+    private static double matchDelta(Map<String, Double> rules, Club club, Player p, Match m, double word) {
         boolean home = club.getId() != null && club.getId().equals(m.getHomeClubId());
         TeamSheet sheet = home ? m.getHomeSheet() : m.getAwaySheet();
         if (sheet == null) {
@@ -188,7 +199,7 @@ public final class Spirits {
             boolean fit = out != null ? !out.contains(p.getId()) : Availability.isAvailable(p); // old saves: today's
             return fit ? rules.get(LEFT_OUT) : 0;
         }
-        double d = rules.get(PICKED);
+        double d = rules.get(PICKED) + word;
         int mine = home ? goals(m.getHomeGoals()) : goals(m.getAwayGoals());
         int theirs = home ? goals(m.getAwayGoals()) : goals(m.getHomeGoals());
         if (mine > theirs) {

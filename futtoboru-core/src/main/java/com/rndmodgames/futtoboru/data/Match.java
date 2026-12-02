@@ -81,6 +81,10 @@ public class Match implements Serializable {
     private java.util.List<Long> homeOutIds;
     private java.util.List<Long> awayOutIds;
 
+    /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
+    private String homeWord;
+    private String awayWord;
+
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
     // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
@@ -294,6 +298,23 @@ public class Match implements Serializable {
 
     public void setAwayCommitteeChange(CommitteeChange awayCommitteeChange) {
         this.awayCommitteeChange = awayCommitteeChange;
+    }
+
+    /** MD-01d: the home secretary's word to his men before kick-off; null when none was said. */
+    public String getHomeWord() {
+        return homeWord;
+    }
+
+    public void setHomeWord(String homeWord) {
+        this.homeWord = homeWord;
+    }
+
+    public String getAwayWord() {
+        return awayWord;
+    }
+
+    public void setAwayWord(String awayWord) {
+        this.awayWord = awayWord;
     }
 
     public java.util.List<Long> getHomeOutIds() {

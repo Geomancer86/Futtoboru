@@ -30,6 +30,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -723,7 +724,42 @@ public final class Training {
         if (report.getInjuries() > 0) {
             out.append(' ').append(LanguageModLoader.format("trainer_note_hurt", report.getInjuries()));
         }
+        String word = wordLine(game, club, report);
+        if (word != null) {
+            out.append(' ').append(word);
+        }
         return out.toString();
+    }
+
+    /**
+     * MD-01d: the secretary's last word to the men in the week of this report, named with how they took it (a cause
+     * of the week's spirits); null when he said none that week.
+     */
+    static String wordLine(SaveGame game, Club club, TrainingWeekReport report) {
+        if (report.getWeekStart() == null || club.getPlayedMatches() == null) {
+            return null;
+        }
+        LocalDateTime from = report.getWeekStart();
+        LocalDateTime to = from.plusDays(7);
+        Match last = null;
+        for (Match m : club.getPlayedMatches()) {
+            if (m != null && m.getMatchDateTime() != null && !m.getMatchDateTime().isBefore(from)
+                    && m.getMatchDateTime().isBefore(to) && DressingRoomWord.wordOf(m, club) != null
+                    && (last == null || m.getMatchDateTime().isAfter(last.getMatchDateTime()))) {
+                last = m;
+            }
+        }
+        DressingRoomWord.Taken taken = last != null ? DressingRoomWord.taken(club, last) : null;
+        if (taken == null) {
+            return null;
+        }
+        Long other = club.getId().equals(last.getHomeClubId()) ? last.getAwayClubId() : last.getHomeClubId();
+        Club them = game != null && other != null ? game.getClubById(other) : null;
+        String opponent = them != null && them.getName() != null ? them.getName()
+                : LanguageModLoader.getValue("trainer_note_the_match");
+        return LanguageModLoader.format("trainer_note_word", opponent,
+                LanguageModLoader.getValue(DressingRoomWord.nameKey(taken.kind())),
+                LanguageModLoader.getValue(taken.tookKey()));
     }
 
     /** @return the note for the latest closed week of this club, or null before a week has closed */
