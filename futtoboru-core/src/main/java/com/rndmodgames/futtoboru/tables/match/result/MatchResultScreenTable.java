@@ -281,9 +281,7 @@ public class MatchResultScreenTable extends VisTable {
         Stadium ground = NeutralVenues.stadiumOf(match, game.getSession().getGame());
         VisTable details = new VisTable();
         details.defaults().padTop(UiTheme.space("xxs"));
-        String venueName = ground != null && ground.getName() != null
-            ? ground.getName()
-            : LanguageModLoader.getValue("match_unknown_ground");
+        String venueName = GroundArt.venueName(ground, homeClub); // PT1-14: never blank, no colour square
         if (NeutralVenues.isNeutral(match)) {
             venueName += " " + LanguageModLoader.getValue("ground_neutral_suffix");
         }
