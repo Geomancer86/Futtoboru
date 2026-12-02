@@ -1,0 +1,2121 @@
+[
+  {
+    "id": "press-1979-river-plate-champions-metropolitano-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-river-plate-champions-metropolitano-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: River Plate won the 1979 Metropolitano (its 18th title; the page gives no final dates). Semi-finals (1st/2nd leg): River Plate-Independiente 4-3, 2-1; Rosario Central-Vélez Sársfield 0-1, 0-0. Final: Vélez Sársfield-River Plate 0-2, 1-5. Second-place play-off in Group A: Vélez Sársfield 4-0 Argentinos Juniors. Relegated (both championships): Atlanta, Chacarita Juniors, Gimnasia y Esgrima (LP); Ferro Carril Oeste promoted (as listed). Group A: 1. River Plate 18 9-6-3 28:19 24; 2. Vélez Sársfield 18 10-3-5 27:20 23; 3. Argentinos Juniors 18 10-3-5 34:26 23; 4. Newell's Old Boys 18 8-6-4 27:14 22; 5. Racing 18 8-6-4 31:20 22; 6. Unión 18 6-7-5 23:20 19; 7. Quilmes 18 6-5-7 23:20 17; 8. Huracán 18 6-4-8 24:31 16; 9. Gimnasia y Esgrima (LP) 18 3-2-13 11:28 8; 10. Platense 18 2-2-14 15:45 6. Group B: 1. Rosario Central 18 10-6-2 37:17 26; 2. Independiente 18 11-2-5 36:25 24; 3. Estudiantes (LP) 18 8-6-4 34:27 22; 4. Boca Juniors 18 7-6-5 27:19 20; 5. Colón 18 6-7-5 24:23 19; 6. Ferro Carril Oeste 18 6-7-5 24:28 19; 7. San Lorenzo 18 4-9-5 28:25 17; 8. All Boys 18 5-5-8 17:28 15; 9. Atlanta 18 0-9-9 10:23 9; 10. Chacarita Juniors 18 2-5-11 15:37 9. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1979-river-plate-champions-nacional-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-river-plate-champions-nacional-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: River Plate won the 1979 Nacional (its 19th title; the page gives no dates). Quarter-finals (1st/2nd leg): Instituto-Atlético Tucumán 3-2, 0-3; Unión-Talleres (C) 3-0, 0-2; Vélez Sársfield-River Plate 1-0, 0-1 (penalties 3-4); Racing-Rosario Central 1-3, 0-3. Semi-finals: River Plate-Rosario Central 4-0, 3-1; Atlético Tucumán-Unión 0-2, 0-2. Final: Unión-River Plate 1-1, 0-0 (the page lists River Plate as champion and does not explain how the final was decided). Group A: 1. Vélez Sársfield 14 7-5-2 26:15 19; 2. Unión 14 6-5-3 20:13 17; 3. Ferro Carril Oeste 14 6-5-3 22:17 17; 4. San Martín (T) 14 5-7-2 20:18 17; 5. Independiente 14 7-1-6 26:22 15; 6. Alianza Juventud Pringles 14 3-5-6 15:21 11; 7. Ledesma 14 0-4-10 12:33 4. Group B: 1. Talleres (C) 14 8-4-2 31:20 20; 2. River Plate 14 7-4-3 26:14 18; 3. Huracán 14 6-5-3 29:22 17; 4. Newell's Old Boys 14 6-4-4 29:20 16; 5. Quilmes 14 4-2-8 14:18 10; 6. Kimberley 14 4-2-8 19:29 10; 7. Gimnasia y Tiro 14 1-3-10 10:37 5. Group C: 1. Racing 14 6-5-3 24:17 17; 2. Atlético Tucumán 14 6-5-3 22:15 17; 3. Argentinos Juniors 14 5-5-4 20:14 15; 4. Colón 14 5-5-4 19:17 15; 5. All Boys 14 4-4-6 12:18 12; 6. Independiente Rivadavia 14 3-5-6 13:20 11; 7. Altos Hornos Zapla 14 2-5-7 13:24 9. Group D: 1. Instituto 14 7-4-3 24:11 18; 2. Rosario Central 14 7-4-3 25:15 18; 3. Boca Juniors 14 5-7-2 15:11 17; 4. San Lorenzo 14 6-4-4 23:11 16; 5. Estudiantes (LP) 14 7-0-7 24:21 14; 6. Chaco For Ever 14 4-2-8 13:30 10; 7. Cipolletti 14 2-3-9 11:34 7. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Group A: GF 141 v GA 139 || Group B: GF 158 v GA 160 || Group C: GF 123 v GA 125 || Group D: GF 135 v GA 133. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1980-river-plate-champions-metropolitano-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-river-plate-champions-metropolitano-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: River Plate won the 1980 Metropolitano (20th title; the page gives no match dates). Top scorer Diego Maradona (25 goals). River Plate qualified for the 1981 Copa Libertadores. Relegated: All Boys, Quilmes, Tigre (the infobox also lists Tigre as promoted, which looks like a page error). Final standings: 1. River Plate 36 20-11-5 64:33 51; 2. Argentinos Juniors 36 13-16-7 57:48 42; 3. Talleres (C) 36 12-17-7 58:43 41; 4. Platense 36 12-17-7 36:30 41; 5. Unión 36 16-7-13 49:44 39; 6. Newell's Old Boys 36 12-14-10 54:35 38; 7. Boca Juniors 36 12-14-10 43:47 38; 8. Huracán 36 11-15-10 58:50 37; 9. Rosario Central 36 11-15-10 43:41 37; 10. Racing 36 9-18-9 35:34 36; 11. Colón 36 13-10-13 41:49 36; 12. Estudiantes (LP) 36 10-16-10 34:43 36; 13. Ferro Carril Oeste 36 11-13-12 55:50 35; 14. Independiente 36 11-13-12 45:49 35; 15. Vélez Sársfield 36 11-13-12 35:42 35; 16. San Lorenzo 36 9-15-12 39:43 33; 17. Quilmes 36 6-18-12 37:44 30; 18. All Boys 36 3-17-16 29:56 23; 19. Tigre 36 5-11-20 38:69 21. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1980-1221-rosario-central-champions-nacional-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-21",
+    "effective": "1980-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1221-rosario-central-champions-nacional-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Rosario Central won the 1980 Nacional (3rd title) by beating Racing (C) 5-3 on aggregate. Final first leg 17 December 1980 at Gigante de Arroyito, Rosario: Rosario Central 5-1 Racing (C) (Bauza 7', Palma 43', Marchetti 64', Agonil 72', Trama 76'; Oyola 54'). Second leg 21 December 1980 at Chateau Carreras, Córdoba: Racing (C) 2-0 Rosario Central (Oyola 7', Gasparini 82'; referee Teodoro Nitti). Quarter-finals (1st/2nd leg): River Plate-Newell's Old Boys 3-2, 2-6; Instituto-Independiente 2-1, 1-5; Argentinos Juniors-Racing (C) 1-1, 1-3; Rosario Central-Unión 2-0, 1-2. Semi-finals: Rosario Central-Newell's Old Boys 3-0, 0-1; Racing (C)-Independiente 4-0, 3-5. Top scorer Maradona (18 goals). The page gives no dates for the earlier rounds. Group A: 1. Rosario Central 14 7-3-4 24:13 17; 2. Racing (C) 14 8-1-5 20:15 17; 3. Estudiantes (LP) 14 6-4-4 27:17 16; 4. Vélez Sársfield 14 5-4-5 23:21 14; 5. Gimnasia y Esgrima (J) 14 4-6-4 20:24 14; 6. Racing 14 4-3-7 24:31 11; 7. Atlético Tucumán 14 3-3-8 15:30 9. Group B: 1. Argentinos Juniors 14 9-2-3 35:21 20; 2. Unión 14 8-1-5 19:17 17; 3. Talleres (C) 14 6-4-4 24:12 16; 4. Huracán 14 6-2-6 26:25 14; 5. Boca Juniors 14 4-4-6 17:22 12; 6. San Martín (M) 14 3-6-5 14:27 12; 7. San Lorenzo 14 4-0-10 18:26 8. Group C: 1. Newell's Old Boys 14 8-4-2 21:12 20; 2. Independiente 14 8-3-3 26:11 19; 3. Ferro Carril Oeste 14 6-5-3 18:10 17; 4. Atlético Uruguay 14 6-2-6 15:18 14; 5. Quilmes 14 5-1-8 15:17 11; 6. Central Norte 14 3-4-7 11:25 10; 7. Chaco For Ever 14 3-1-10 15:30 7. Group D: 1. Instituto 14 6-6-2 22:15 18; 2. River Plate 14 8-1-5 30:16 17; 3. Platense 14 7-3-4 25:14 17; 4. San Lorenzo 14 6-2-6 17:17 14; 5. Colón 14 6-2-6 15:20 14; 6. Cipolletti 14 4-4-6 14:21 12; 7. Independiente Rivadavia 14 0-5-9 8:31 5. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Group A: GF 153 v GA 151 || Group B: GF 153 v GA 150 || Group C: GF 121 v GA 123 || Group D: GF 131 v GA 134. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1981-0815-boca-juniors-champions-metropolitano-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-08-15",
+    "effective": "1981-08-15",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0815-boca-juniors-champions-metropolitano-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Boca Juniors won the 1981 Metropolitano (20th title; season 22 February to 15 August 1981). Top scorer Raúl Chaparro (20). Relegated: Colón, San Lorenzo; promoted: Instituto, Sarmiento (J). The page does not mention Maradona or name any Boca player. Final standings (no GD column printed): 1. Boca Juniors 34 20-10-4 60:27 50; 2. Ferro Carril Oeste 34 18-13-3 50:20 49; 3. Newell's Old Boys 34 14-11-9 58:44 39; 4. River Plate 34 14-11-9 62:50 39; 5. Racing 34 12-14-8 46:30 38; 6. Independiente 34 14-9-11 43:35 37; 7. Rosario Central 34 9-16-9 36:39 34; 8. Huracán 34 12-9-13 41:50 33; 9. Instituto 34 13-6-15 56:54 32; 10. Unión 34 11-10-13 39:37 32; 11. Vélez Sársfield 34 8-15-11 39:48 31; 12. Platense 34 10-11-13 39:49 31; 13. Sarmiento 34 9-12-13 46:52 30; 14. Estudiantes (LP) 34 11-8-15 35:43 30; 15. Talleres (C) 34 10-9-15 36:45 29; 16. Argentinos Juniors 34 9-11-14 44:57 29; 17. San Lorenzo 34 9-10-15 31:48 28; 18. Colón 34 6-9-19 26:59 21. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1981-1220-river-plate-champions-nacional-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-20",
+    "effective": "1981-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1220-river-plate-champions-nacional-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: River Plate won the 1981 Nacional (21st title; 13 September to 20 December 1981; top scorer Carlos Bianchi, 15). Knockout (aggregate, 1st leg, 2nd leg): quarter-finals Rosario Central-River Plate 1-2 (1-2, 0-0); Ferro Carril Oeste-Gimnasia y Esgrima (J) 2-0 (1-0, 1-0); Instituto-Independiente 1-2 (1-2, 0-0); Boca Juniors-Vélez Sársfield 3-4 (2-1, 1-3). Semi-finals: Independiente-River Plate 1-1 (1-1, 0-0), River Plate through on away goals as printed; Vélez Sársfield-Ferro Carril Oeste 2-3 (1-2, 1-1). Final: River Plate 2-0 Ferro Carril Oeste (1-0, 1-0). The page gives no single table; the four group tables follow as printed. Group A: 1. Rosario Central 14 7-4-3 32:20 18; 2. Gimnasia y Esgrima (J) 14 6-4-4 19:16 16; 3. Argentinos Juniors 14 4-7-3 15:15 15; 4. Huracán 14 5-4-5 20:20 14; 5. Belgrano 14 5-4-5 16:16 14; 6. Gimnasia y Esgrima (M) 14 4-6-4 15:16 14; 7. Racing 14 2-6-6 12:22 10. Group B: 1. Ferro Carril Oeste 14 10-2-2 24:11 22; 2. River Plate 14 7-5-2 26:12 19; 3. Loma Negra 14 7-5-2 15:10 19; 4. Talleres (C) 14 2-6-6 9:16 10; 5. Guaraní Antonio Franco 14 3-4-7 16:24 10; 6. San Martín (T) 14 3-3-8 17:24 9; 7. Sarmiento 14 3-3-8 10:20 9. Group C: 1. Independiente 14 9-3-2 29:10 21; 2. Vélez Sársfield 14 8-1-5 26:14 17; 3. Racing (C) 14 8-3-3 27:16 19; 4. Newell's Old Boys 14 4-4-6 23:24 12; 5. Platense 14 3-6-5 7:15 12; 6. Gimnasia y Tiro 14 1-5-8 9:26 7; 7. Huracán (SR) 14 1-5-8 14:34 7. Group D: 1. Boca Juniors 14 8-3-3 28:12 19; 2. Instituto 14 6-4-4 18:14 16; 3. Estudiantes (LP) 14 5-6-3 16:13 16; 4. San Lorenzo 14 4-6-4 14:15 14; 5. Atlético Tucumán 14 6-2-6 14:17 14; 6. Unión 14 2-6-6 13:15 10; 7. San Lorenzo (as printed, second row) 14 3-3-8 13:30 9. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Group A: GF 129 v GA 125 || Group C: GF 135 v GA 139. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-estudiantes-champions-metropolitano-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-estudiantes-champions-metropolitano-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Estudiantes (La Plata) won the 1982 Metropolitano (3rd title; top scorer Carlos Morete, 20 goals). Relegated: Quilmes and Sarmiento (Junín); the infobox lists Quilmes also as promoted, which looks like a page error. Final standings: 1. Estudiantes (LP) 36 21-12-3 50:18 54; 2. Independiente 36 19-14-3 64:30 52; 3. Boca Juniors 36 17-14-5 60:36 48; 4. Newell's Old Boys 36 15-14-7 60:34 44; 5. Vélez Sársfield 36 16-10-10 45:37 42; 6. Huracán 36 15-11-10 44:37 41; 7. Racing (C) 36 13-13-10 62:47 39; 8. Rosario Central 36 13-11-12 55:49 37; 9. Ferro Carril Oeste 36 11-15-10 36:39 37; 10. River Plate 36 12-10-14 43:46 34; 11. Talleres (C) 36 12-9-15 55:59 33; 12. Instituto 36 11-11-14 39:56 33; 13. Argentinos Juniors 36 7-14-15 49:58 28; 14. Platense 36 9-10-17 41:55 28; 15. Nueva Chicago 36 8-12-16 33:50 28; 16. Racing 36 10-8-18 36:58 28; 17. Unión 36 7-13-16 36:57 27; 18. Quilmes 36 9-9-18 30:53 27; 19. Sarmiento 36 5-14-17 32:51 24. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1982-0627-ferro-carril-oeste-champions-nacional-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-27",
+    "effective": "1982-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0627-ferro-carril-oeste-champions-nacional-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Ferro Carril Oeste won the 1982 Nacional (1st title; top scorer Miguel A. Juárez, 22 goals), beating Quilmes 2-0 on aggregate. Final first leg 20 June 1982: Quilmes 0-0 Ferro Carril Oeste (Estadio Guido y Sarmiento, Quilmes); second leg 27 June 1982: Ferro Carril Oeste 2-0 Quilmes (Estadio Ferro Carril Oeste, Buenos Aires; Juárez 24', Rocchia 53'; attendance 21,166). Quarter-finals (1st/2nd leg): Unión-Quilmes 1-1, 1-1 (Quilmes through on penalties 4-3); Estudiantes (LP)-San Martín (T) 3-1, 2-2; Talleres (C)-Racing (C) 1-1, 3-1; Independiente Rivadavia-Ferro Carril Oeste 0-1, 0-0. Semi-finals: Ferro Carril Oeste-Talleres (C) 4-0, 4-4; Quilmes-Estudiantes (LP) 2-0, 1-0. Group A: 1. Quilmes 16 8-4-4 32:27 20; 2. Independiente Rivadavia 16 8-4-4 28:30 20; 3. Newell's Old Boys 16 5-8-3 29:17 18; 4. Instituto 16 7-4-5 28:22 18; 5. Sarmiento 16 4-7-5 27:27 15; 6. River Plate 16 4-6-6 20:27 14; 7. Gimnasia y Esgrima (J) 16 3-6-7 22:26 12; 8. Nueva Chicago 16 2-7-7 18:28 11. Group B: 1. Ferro Carril Oeste 16 13-3-0 39:9 29; 2. Unión 16 8-7-1 29:9 23; 3. Independiente 16 9-5-2 27:19 23; 4. Argentinos Juniors 16 5-7-4 20:22 17; 5. Atlético Uruguay 16 4-3-9 19:26 11; 6. San Lorenzo 16 3-4-9 24:33 10; 7. Unión San Vicente 16 1-7-8 19:32 9; 8. Estudiantes (SdE) 16 1-2-13 13:41 4. Group C: 1. Estudiantes (LP) 16 8-7-1 22:10 23; 2. Talleres (C) 16 8-6-2 36:22 22; 3. Rosario Central 16 8-3-5 35:16 19; 4. Boca Juniors 16 6-7-3 26:18 19; 5. Gimnasia y Esgrima (M) 16 7-4-5 25:20 18; 6. Central Norte 16 5-3-8 17:27 13; 7. Huracán 16 3-6-7 16:22 12; 8. Mariano Moreno 16 0-2-14 11:53 2. Group D: 1. Racing (C) 16 8-5-3 30:20 21; 2. San Martín (T) 16 8-4-4 18:11 20; 3. Vélez Sársfield 16 7-4-5 25:17 18; 4. Renato Cesarini 16 5-7-4 22:22 17; 5. Platense 16 5-6-5 18:16 16; 6. Deportivo Roca 16 5-4-7 18:27 14; 7. Guaraní Antonio Franco 16 4-4-8 17:25 12; 8. Racing 16 2-8-6 16:25 12. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Group B: GF 190 v GA 191 || Group D: GF 164 v GA 163. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1979-penarol-champions-uruguay-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-penarol-champions-uruguay-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Peñarol won the 1979 Uruguayan Primera División (13 clubs; the page prints no playoffs, relegation or top scorer). Final table: 1. Peñarol 24 19-3-2 47:12 41; 2. Nacional 24 17-4-3 53:18 38; 3. Fénix 24 10-7-7 23:18 27; 4. Defensor 24 9-8-7 30:26 26; 5. River Plate 24 8-9-7 25:30 25; 6. Huracán Buceo 24 8-6-10 23:23 22; 7. Montevideo Wanderers 24 7-8-9 26:28 22; 8. Bella Vista 24 6-9-9 33:37 21; 9. Sud América 24 7-6-11 28:39 20; 10. Cerro 24 6-7-11 24:35 19; 11. Danubio 24 4-9-11 20:28 17; 12. Liverpool 24 5-7-12 19:37 17; 13. Rentistas 24 3-11-10 16:36 17. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1980-nacional-champions-uruguay-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-nacional-champions-uruguay-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Nacional won the 1980 Uruguayan Primera División (33rd title; 14 clubs; the page prints no playoffs, relegation or top scorer). Final table: 1. Nacional 26 19-3-4 53:21 41; 2. Montevideo Wanderers 26 13-9-4 36:16 35; 3. Peñarol 26 12-8-6 33:23 32; 4. Bella Vista 26 11-9-6 43:30 31; 5. Defensor 26 12-6-8 35:27 30; 6. Cerro 26 8-12-6 32:28 28; 7. Sud América 26 9-8-9 39:32 26; 8. Danubio 26 8-10-8 30:34 26; 9. Progreso 26 7-10-9 31:36 24; 10. Fénix 26 7-8-11 29:39 22; 11. Miramar 26 6-8-12 24:31 20; 12. River Plate 26 6-8-12 31:46 20; 13. Huracán Buceo 26 5-7-14 19:33 17; 14. Rentistas 26 3-6-17 14:53 12. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1981-penarol-champions-uruguay-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-penarol-champions-uruguay-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Peñarol won the 1981 Uruguayan Primera División (15 clubs; the page prints no playoffs, relegation or top scorer). Final table: 1. Peñarol 28 19-6-3 63:25 44; 2. Nacional 28 17-7-4 61:35 41; 3. Montevideo Wanderers 28 11-13-4 37:27 35; 4. Bella Vista 28 10-12-6 39:30 32; 5. River Plate 28 9-13-6 38:34 31; 6. Defensor 28 11-8-9 41:37 30; 7. Miramar Misiones 28 9-12-7 36:33 30; 8. Huracán Buceo 28 7-14-7 32:33 28; 9. Cerro 28 7-11-10 37:38 25; 10. Rampla Juniors 28 6-11-11 23:40 23; 11. Liverpool 28 7-9-12 22:43 23; 12. Danubio 28 6-9-13 38:39 21; 13. Progreso 28 5-11-12 31:51 21; 14. Sud América 28 5-10-13 28:39 20; 15. Fénix 28 4-8-16 29:51 16. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1982-penarol-champions-uruguay-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-penarol-champions-uruguay-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Peñarol won the 1982 Uruguayan Primera División (36th title; 14 clubs; the page prints no playoffs, relegation or top scorer). Final table: 1. Peñarol 26 15-9-2 47:22 39; 2. Nacional 26 14-6-6 44:24 34; 3. Defensor 26 13-8-5 49:35 34; 4. Bella Vista 26 9-11-6 35:26 29; 5. Montevideo Wanderers 26 8-12-6 31:30 28; 6. Sud América 26 9-9-8 29:29 27; 7. Danubio 26 7-12-7 31:29 26; 8. Progreso 26 9-6-11 27:29 24; 9. Rampla Juniors 26 8-8-10 35:43 24; 10. Cerro 26 6-10-10 25:31 22; 11. Liverpool 26 7-8-11 16:24 22; 12. Miramar Misiones 26 6-8-12 29:40 20; 13. River Plate 26 6-7-13 35:52 19; 14. Huracán Buceo 26 5-6-15 21:40 16. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1979-1223-internacional-champions-brasileiro-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-23",
+    "effective": "1979-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1223-internacional-champions-brasileiro-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-206: Internacional won the 1979 Campeonato Brasileiro Série A (V Copa Brasil, third title) without a single defeat (16 wins, 7 draws in 23 matches per the standings; the only unbeaten champion of the competition). Format: 80 clubs in eight groups of 10; second phase seven groups of eight; third phase four groups of four (Corinthians, Portuguesa, Santos and São Paulo withdrew after the CBD refused their request to enter at the third phase; four berths went to the best eliminated first-phase teams). Semi-finals: Coritiba 1-1 Vasco da Gama (12 December 1979, Couto Pereira, 50,582); Palmeiras 2-3 Internacional (13 December, Morumbi, 61,259); Vasco da Gama 2-1 Coritiba (16 December, Maracanã, 61,483); Internacional 1-1 Palmeiras (16 December, Beira-Rio, 69,575; referee José Roberto Wright; Jair 48', Mococa 52'). Final first leg 20 December 1979 at the Maracanã: Vasco da Gama 0-2 Internacional (Spina 28', 55' (surname only on the page); referee Oscar Scolfaro; 58,655). Second leg 23 December at Beira-Rio: Internacional 2-1 Vasco da Gama (Jair 41', Falcão 58'; Wilsinho 84'; referee José Favilli Neto; 54,659). Aggregate 4-1. Top scorer César (América-RJ), 13 goals. The page prints no line-ups. Atlético Mineiro withdrew from third-phase group S after its 0-0 draw with Cruzeiro (the asterisked 1 point and remaining points went to Goiás and Internacional as printed). Final standings row for Vasco da Gama (14 played, 20 points) looks inconsistent with the other rows on the page. Third phase group P: 1. Coritiba 3 2-1-0 5:0 5; 2. Vitória 3 2-0-1 6:5 4; 3. Guarani 3 1-1-1 2:3 3; 4. XV de Piracicaba 3 0-0-3 1:6 0. Third phase group R: 1. Palmeiras 3 3-0-0 13:2 6; 2. Flamengo 3 2-0-1 7:4 4; 3. Comercial-SP 3 0-1-2 3:9 1; 4. São Bento 3 0-1-2 2:10 1. Third phase group S (as printed): 1. Internacional 3 3-0-0 4:2 6; 2. Goiás 3 1-1-1 1:2 3; 3. Cruzeiro 3 0-2-1 3:4 2; 4. Atlético Mineiro 3 0-1-2 0:0 1. Third phase group T: 1. Vasco da Gama 3 2-1-0 10:1 5; 2. Operário-MS 3 2-0-1 4:4 4; 3. Uberlândia 3 0-2-1 3:10 2; 4. Atlético-PR 3 0-1-2 3:5 1. Final standings, top rows as printed: 1. Internacional 23 16-7-0 40:13 39; 2. Vasco da Gama 14 8-4-2 27:8 20; 3. Coritiba 21 9-6-6 24:20 24. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1980-0601-flamengo-champions-brasileiro-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-06-01",
+    "effective": "1980-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0601-flamengo-champions-brasileiro-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-206: Flamengo won the 1980 Campeonato Brasileiro Série A (VI Copa Brasil, its first title) over Atlético Mineiro, 4-2 on aggregate. 44 clubs; first phase four groups, second phase eight groups, third phase four groups. Semi-finals: 21 May 1980 Atlético Mineiro 1-1 Internacional (Mineirão, 63,633) and Coritiba 0-2 Flamengo (Couto Pereira, 58,311); 25 May Internacional 0-3 Atlético Mineiro (Beira-Rio, 59,087) and Flamengo 4-3 Coritiba (Maracanã, 87,934). Final first leg 28 May 1980 at the Mineirão: Atlético Mineiro 1-0 Flamengo (90,028); second leg 1 June at the Maracanã: Flamengo 3-2 Atlético Mineiro (Nunes 7', 82', Zico 44'; Reinaldo 8', 66'; 154,355). Top scorer Zico (21 goals). Totals 307 matches, 826 goals. The final standings table is truncated on the page: Flamengo and Atlético Mineiro 34 points each in 22 matches, Internacional third on 27. Third phase group M: 1. Atlético Mineiro 3 1-2-0 2:0 4; 2. Vasco da Gama 3 1-2-0 3:2 4; 3. São Paulo 3 1-1-1 4:4 3; 4. Fluminense 3 0-1-2 3:6 1. Third phase group N: 1. Internacional 3 3-0-0 5:2 6; 2. Guarani 3 1-1-1 3:2 3; 3. Palmeiras 3 0-2-1 1:2 2; 4. Cruzeiro 3 0-1-2 0:3 1. Third phase group O: 1. Flamengo 3 2-1-0 6:1 5; 2. Santos 3 1-1-1 3:2 3; 3. Desportiva 3 1-1-1 2:4 3; 4. Ponte Preta 3 0-1-2 2:6 1. Third phase group P: 1. Coritiba 3 2-0-1 2:1 4; 2. Grêmio 3 2-0-1 2:5 4; 3. Corinthians 3 1-1-1 6:2 3; 4. Botafogo 3 0-1-2 1:3 1. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1981-0503-gremio-champions-brasileiro-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-05-03",
+    "effective": "1981-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0503-gremio-champions-brasileiro-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-206: Grêmio won the 1981 Campeonato Brasileiro Série A (Taça de Ouro, its first title) over São Paulo, 3-1 on aggregate. 44 clubs; first phase groups A-D, second phase groups E-L (top two advanced to a round of 16), then quarter-finals, semi-finals and a two-legged final. Semi-finals: Ponte Preta-Grêmio 3-3 (2-3, 1-0), Grêmio through on the quarter-final points tiebreaker; Botafogo-São Paulo 3-3 (1-0, 2-3), São Paulo through on the same tiebreaker (no dates or venues). Final first leg 30 April 1981 at the Olímpico Monumental, Porto Alegre: Grêmio 2-1 São Paulo (Paulo Isidoro 55', 69'; Serginho Chulapa 39'; referee Arnaldo Cézar Coelho; 53,388). Second leg 3 May at the Morumbi: São Paulo 0-1 Grêmio (Baltazar 65'; referee José Roberto Wright; 95,106). Top scorer Nunes (Flamengo), 16 goals. The page's own final standings table lists São Paulo (32 points) above Grêmio (30), which conflicts with the final results; the text and results are kept. Group E: 1. Vasco da Gama 6 4-2-0 13:5 10; 2. CSA 6 3-2-1 13:5 8; 3. Nacional-AM 6 2-0-4 7:11 4; 4. Galícia 6 1-0-5 5:17 2. Group F: 1. Ponte Preta 6 3-3-0 10:6 9; 2. Bahia 6 3-1-2 10:6 7; 3. Santa Cruz 6 3-1-2 12:10 7; 4. Corinthians 6 0-1-5 4:14 1. Group G: 1. Vitória 6 3-2-1 6:4 8; 2. Fluminense 6 2-3-1 12:6 7; 3. Portuguesa 6 1-4-1 6:6 6; 4. Paysandu 6 0-3-3 3:11 3. Group H: 1. Operário-MS 6 5-0-1 16:5 10; 2. Náutico 6 4-0-2 11:5 8; 3. Cruzeiro 6 3-0-3 9:13 6; 4. Ferroviário-CE 6 0-0-6 3:16 0. Group I: 1. São Paulo 6 4-1-1 8:3 9; 2. Grêmio 6 4-0-2 9:6 8; 3. Internacional de Limeira 6 2-2-2 12:7 6; 4. Fortaleza 6 0-1-5 2:15 1. Group J: 1. Internacional 6 3-3-0 10:2 9; 2. Sport 6 2-3-1 9:4 7; 3. Palmeiras 6 3-0-3 7:11 6; 4. Goiás 6 0-2-4 1:10 2. Group K: 1. Botafogo 6 3-3-0 10:4 9; 2. Santos 6 2-3-1 7:4 7; 3. Bangu 6 2-1-3 6:10 5; 4. Mixto 6 0-3-3 4:9 3. Group L: 1. Flamengo 6 3-2-1 9:9 8; 2. Atlético Mineiro 6 2-3-1 8:5 7; 3. Colorado 6 1-3-2 8:7 5; 4. Uberaba 6 0-4-2 5:9 4. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1982-0425-flamengo-champions-brasileiro-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-04-25",
+    "effective": "1982-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0425-flamengo-champions-brasileiro-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-206: Flamengo won the 1982 Campeonato Brasileiro Série A (Taça de Ouro, its second title) over Grêmio after a replay. 44 clubs; first phase eight groups, second phase eight groups, then round of 16, quarter-finals, semi-finals and a final. Semi-finals: Flamengo-Guarani 5-3 (2-1, 3-2); Corinthians-Grêmio 2-5 (1-2, 1-3) (no dates or venues). Final first leg 18 April 1982 at the Maracanã: Flamengo 1-1 Grêmio (138,107); second leg 21 April at the Olímpico, Porto Alegre: Grêmio 2-1 Flamengo (74,238); the two legs ended 2-2 on aggregate, so a replay on 25 April at the Olímpico decided the title: Grêmio 0-1 Flamengo (Nunes 10'; 62,256). Top scorer Zico (21 goals). Totals 291 matches, 803 goals. The page's final standings list all 44 clubs; the top rows (source RSSSF) are given below with the points as the page reports them (not ordered by points). Final standings, top five rows as printed: 1. Flamengo 23 15-6-2 48:27 36; 2. Grêmio 23 11-7-5 28:16 29; 3. Guarani 20 14-3-3 53:22 31; 4. Corinthians 12 6-2-4 19:15 14; 5. Fluminense 18 9-6-3 39:17 24. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1979-colo-colo-champions-chile-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-colo-colo-champions-chile-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1979"
+    ],
+    "notes": "R-206: Colo-Colo won the 1979 Chilean Primera División (12th title). Bonus points: Colo-Colo, Cobreloa and Unión Española +1 for reaching the Copa Chile semi-finals; Universidad de Chile +2 for winning it. Relegation tie-break 27 December 1979 at Sausalito: Santiago Wanderers 1-0 Santiago Morning (Bórquez 66'), Santiago Morning relegated. Liguilla Pre-Libertadores final 4 January 1980 at the Estadio Nacional: O'Higgins 1-0 Universidad de Chile (Waldo Quiroz 78'; 47,072). Promotion liguilla results: 12 Jan 1980 Audax Italiano 0-0 Santiago Wanderers, Deportes Arica 3-1 Independiente de Cauquenes; 16 Jan Santiago Wanderers 4-3 Cauquenes, Arica 0-1 Audax Italiano; 19 Jan Audax Italiano 0-0 Cauquenes, Arica 1-1 Santiago Wanderers; Santiago Wanderers and Audax Italiano stay up. League table: 1. Colo-Colo 34 23-8-3 72:24 55; 2. Cobreloa 34 18-8-8 61:36 45; 3. Unión Española 34 18-7-9 45:31 44; 4. Universidad de Chile 34 17-8-9 37:25 44; 5. O'Higgins 34 18-7-9 47:40 43; 6. Green Cross Temuco 34 14-11-9 46:40 39; 7. Coquimbo Unido 34 14-8-12 60:57 36; 8. Palestino 34 10-14-10 52:50 34; 9. Deportes Concepción 34 12-10-12 49:49 34; 10. Universidad Católica 34 9-15-10 45:38 33; 11. Deportes Aviación 34 12-8-14 52:41 32; 12. Lota Schwager 34 9-13-12 28:44 31; 13. Naval 34 8-14-12 45:55 30; 14. Everton 34 10-9-15 54:57 29; 15. Audax Italiano 34 10-7-17 46:56 27; 16. Santiago Wanderers 34 6-9-19 37:65 21; 17. Santiago Morning 34 7-7-20 33:72 21; 18. Ñublense 34 6-7-21 28:57 19. Liguilla Pre-Libertadores: 1. O'Higgins 3 2-1-0 6:3 5; 2. Universidad de Chile 3 2-1-0 5:3 5; 3. Unión Española 3 1-0-2 5:7 2; 4. Cobreloa 3 0-0-3 0:3 0. Liguilla de Promoción: 1. Santiago Wanderers 3 1-2-0 4:3 4; 2. Audax Italiano 3 1-2-0 1:0 4; 3. Deportes Arica 3 1-1-1 3:2 3; 4. Independiente de Cauquenes 3 0-1-2 4:7 1. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: League table: Colo-Colo Pts 55 v 2W+D 54 | Cobreloa Pts 45 v 2W+D 44 | Unión Española Pts 44 v 2W+D 43 | Universidad de Chile Pts 44 v 2W+D 42. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1980-cobreloa-champions-chile-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-cobreloa-champions-chile-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1980"
+    ],
+    "notes": "R-206: Cobreloa won the 1980 Chilean Primera División, its first title (Universidad de Chile second, Colo-Colo third). Cobreloa, Universidad de Chile and Colo-Colo carry +1 bonus point for the Copa Chile semi-finals, Deportes Iquique +2 for winning the Copa Chile. Liguilla Pre-Libertadores tie-break final 3 January 1981 at the Estadio Nacional: Universidad de Chile 2-1 Colo-Colo (Sandrino Castec 60', Arturo Salah 86'; Severino Vasconcelos 42'; 74,747; referee Hernán Silva). Promotion liguilla (Iquique): 13 Dec 1980 La Serena 3-3 Aviación, Iquique 1-0 Santiago Morning; 17 Dec La Serena 0-0 Santiago Morning, Iquique 2-1 Aviación; 20 Dec Aviación 2-2 Santiago Morning, Iquique 1-1 La Serena; Iquique stays up, La Serena promoted, Aviación relegated. League table: 1. Cobreloa 34 17-13-4 51:25 48; 2. Universidad de Chile 34 16-12-6 38:21 45; 3. Colo-Colo 34 16-10-8 76:40 43; 4. Deportes Concepción 34 15-11-8 64:49 41; 5. O'Higgins 34 15-10-9 47:32 40; 6. Unión Española 34 14-11-9 57:40 39; 7. Everton 34 13-10-11 53:43 36; 8. Magallanes 34 11-14-9 31:32 36; 9. Palestino 34 12-11-11 47:42 35; 10. Universidad Católica 34 12-11-11 48:48 35; 11. Audax Italiano 34 11-12-11 40:40 34; 12. Naval 34 12-10-12 35:45 34; 13. Deportes Aviación 34 9-13-12 38:53 31; 14. Deportes Iquique 34 7-14-13 32:51 30; 15. Coquimbo Unido 34 5-15-14 30:52 25; 16. Lota Schwager 34 7-10-17 35:57 24; 17. Santiago Wanderers 34 5-13-16 35:52 23; 18. Green Cross-Temuco 34 5-8-21 26:61 18. Liguilla Pre-Libertadores: 1. Colo-Colo 6 3-2-1 14:7 8; 2. Universidad de Chile 6 3-2-1 6:6 8; 3. O'Higgins 6 3-1-2 8:7 7; 4. Deportes Concepción 6 0-1-5 4:12 1. Liguilla de Promoción: 1. Deportes Iquique 3 2-1-0 4:2 5; 2. Deportes La Serena 3 1-2-0 4:4 4; 3. Deportes Aviación 3 0-2-1 6:6 2; 4. Santiago Morning 3 0-2-1 2:3 2. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: League table: Cobreloa Pts 48 v 2W+D 47 | Universidad de Chile Pts 45 v 2W+D 44 | Colo-Colo Pts 43 v 2W+D 42 | Deportes Iquique Pts 30 v 2W+D 28 || Liguilla de Promoción: GF 16 v GA 15. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-0124-colo-colo-champions-chile-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-01-24",
+    "effective": "1982-01-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0124-colo-colo-champions-chile-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1981"
+    ],
+    "notes": "R-206: Colo-Colo won the 1981 Chilean Primera División (13th title; season 11 July 1981 to 24 January 1982). Colo-Colo +2 bonus for winning the Copa Chile; Unión Española, Audax Italiano and Everton +1 for its semi-finals. Promotion liguilla (Antofagasta) results: 30 Jan 1982 Palestino 1-1 Iquique, Antofagasta 1-1 Coquimbo Unido; 3 Feb Palestino 1-0 Coquimbo Unido, Antofagasta 2-2 Iquique; 6 Feb Iquique 4-3 Coquimbo Unido, Palestino 2-1 Antofagasta; Palestino and Iquique stay up, Antofagasta and Coquimbo Unido go down. League table: 1. Colo-Colo 30 19-8-3 63:22 48; 2. Cobreloa 30 20-6-4 53:21 46; 3. Universidad de Chile 30 16-8-6 50:34 40; 4. Unión Española 30 12-10-8 44:32 35; 5. Naval 30 11-11-8 46:34 33; 6. Magallanes 30 12-8-10 45:39 32; 7. Audax Italiano 30 10-10-10 42:40 31; 8. Universidad Católica 30 11-8-11 41:33 30; 9. Deportes La Serena 30 10-9-11 40:49 29; 10. O'Higgins 30 9-9-12 40:44 27; 11. Palestino 30 7-12-11 32:36 26; 12. Deportes Iquique 30 9-8-13 43:53 26; 13. San Luis 30 8-9-13 38:50 25; 14. Deportes Concepción 30 7-10-13 33:46 24; 15. Everton 30 5-12-13 36:60 23; 16. Ñublense 30 2-6-22 17:70 10. Liguilla Pre-Libertadores: 1. Cobreloa 3 2-1-0 7:5 5; 2. Universidad de Chile 3 2-0-1 4:3 4; 3. Naval 3 1-0-2 2:3 2; 4. Unión Española 3 0-1-2 4:6 1. Liguilla de Promoción: 1. Palestino 3 2-1-0 4:2 5; 2. Deportes Iquique 3 1-2-0 7:6 4; 3. Deportes Antofagasta 3 0-2-1 4:5 2; 4. Coquimbo Unido 3 0-1-2 4:6 1. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: League table: Colo-Colo Pts 48 v 2W+D 46 | Unión Española Pts 35 v 2W+D 34 | Audax Italiano Pts 31 v 2W+D 30 | Everton Pts 23 v 2W+D 22. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-cobreloa-champions-chile-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-cobreloa-champions-chile-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1982"
+    ],
+    "notes": "R-206: Cobreloa won the 1982 Chilean Primera División (2nd title). Bonus points: Universidad de Chile, Universidad Católica and Cobreloa +1 for the Copa Chile semi-finals; Colo-Colo +2 for winning it. Promotion liguilla (Viña del Mar, Sausalito): 2 Feb 1983 Unión Española 1-1 Cobresal, Palestino 4-2 Unión La Calera; 5 Feb Cobresal 0-1 Unión La Calera, Palestino 2-3 Unión Española; 8 Feb Unión La Calera 0-2 Unión Española, Cobresal 0-1 Palestino; Unión Española and Palestino stay up. League table: 1. Cobreloa 30 19-6-5 69:23 45; 2. Colo-Colo 30 14-11-5 41:21 41; 3. Magallanes 30 15-9-6 63:38 39; 4. Universidad de Chile 30 14-10-6 58:38 39; 5. Naval 30 14-10-6 52:33 38; 6. Universidad Católica 30 13-11-6 50:33 38; 7. O'Higgins 30 12-10-8 48:39 34; 8. Deportes Iquique 30 12-6-12 39:44 30; 9. Regional Atacama 30 10-8-12 36:43 28; 10. Deportes Arica 30 11-6-13 37:47 28; 11. Audax Italiano 30 10-7-13 41:44 27; 12. Unión Española 30 10-5-15 39:56 25; 13. Palestino 30 6-12-12 30:44 24; 14. Deportes La Serena 30 5-9-16 26:53 19; 15. Santiago Morning 30 4-7-19 34:58 15; 16. Rangers 30 5-5-20 25:74 15. Liguilla Pre-Libertadores: 1. Colo-Colo 3 2-1-0 5:2 5; 2. Universidad de Chile 3 2-0-1 9:5 4; 3. Magallanes 3 1-1-1 2:4 3; 4. Naval 3 0-0-3 1:6 0. Liguilla de Promoción: 1. Unión Española 3 2-1-0 6:3 5; 2. Palestino 3 2-0-1 7:5 4; 3. Unión La Calera 3 1-0-2 3:6 2; 4. Cobresal 3 0-1-2 1:3 1. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: League table: Cobreloa Pts 45 v 2W+D 44 | Colo-Colo Pts 41 v 2W+D 39 | Universidad de Chile Pts 39 v 2W+D 38 | Universidad Católica Pts 38 v 2W+D 37. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1979-1219-america-de-cali-champions-colombia-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-19",
+    "effective": "1979-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1219-america-de-cali-champions-colombia-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+    ],
+    "notes": "R-206: América de Cali won the 1979 Colombian championship, its first title (Santa Fe runner-up; both qualified for the 1980 Copa Libertadores; Millonarios were the defending champions; top scorer Juan José Irigoyen, Millonarios, 36 goals). 14 clubs: Apertura round-robin (26 rounds), Finalización in two groups of seven, a Reclasificación table over both stages, two semi-final quadrangulars and a final quadrangular (2-19 December 1979). Apertura tie-break 28 June and 1 July: América de Cali 0-0 Deportivo Cali and Deportivo Cali 0-0 América de Cali; Deportivo Cali was declared Apertura winner on regular-phase goals scored. The Finalización groups include matches between the groups, so their totals do not balance as a closed league. Apertura: 1. Deportivo Cali 26 13-8-5 37:27 34; 2. América de Cali 26 13-8-5 29:19 34; 3. Once Caldas 26 13-7-6 42:24 33; 4. Junior 26 13-6-7 36:27 32; 5. Unión Magdalena 26 9-9-8 27:25 27; 6. Independiente Medellín 26 9-9-8 34:30 27; 7. Santa Fe 26 5-16-5 34:33 26; 8. Millonarios 26 11-4-11 42:37 26; 9. Atlético Nacional 26 8-8-10 32:38 24; 10. Deportes Quindío 26 7-10-9 27:24 24; 11. Atlético Bucaramanga 26 8-7-11 34:38 23; 12. Deportivo Pereira 26 8-6-12 33:37 22; 13. Cúcuta Deportivo 26 6-10-10 27:40 22; 14. Deportes Tolima 26 2-6-18 23:58 10. Finalización group A: 1. América de Cali 21 13-5-3 33:14 31; 2. Deportivo Cali 21 11-5-5 30:21 27; 3. Unión Magdalena 21 10-5-6 24:20 25; 4. Junior 21 7-8-6 25:24 22; 5. Millonarios 21 7-7-7 35:26 21; 6. Once Caldas 21 7-4-10 34:29 18; 7. Independiente Medellín 21 3-5-13 15:42 11. Finalización group B: 1. Deportivo Pereira 21 11-5-5 42:32 27; 2. Atlético Nacional 21 5-13-3 26:23 23; 3. Deportes Quindío 21 7-8-6 26:21 22; 4. Santa Fe 21 7-8-6 32:28 22; 5. Atlético Bucaramanga 21 7-5-9 27:36 19; 6. Cúcuta Deportivo 21 1-11-9 19:31 13; 7. Deportes Tolima 21 3-7-11 16:37 13. Reclasificación: 1. América de Cali 47 26-13-8 62:33 65; 2. Deportivo Cali 47 24-13-10 67:48 61; 3. Junior 47 20-14-13 61:51 54; 4. Unión Magdalena 47 19-14-14 51:45 52; 5. Once Caldas 47 20-11-16 76:53 51; 6. Deportivo Pereira 47 19-11-17 75:69 49; 7. Santa Fe 47 12-24-11 66:61 48; 8. Millonarios 47 18-11-18 77:63 47; 9. Atlético Nacional 47 13-21-13 58:61 47; 10. Deportes Quindío 47 14-18-15 53:45 46; 11. Atlético Bucaramanga 47 15-12-20 61:74 42; 12. Independiente Medellín 47 12-14-21 49:72 38; 13. Cúcuta Deportivo 47 7-21-19 46:71 35; 14. Deportes Tolima 47 5-13-29 39:95 23. Semi-final quadrangular A: 1. Junior 6 3-2-1 6:3 8; 2. América de Cali 6 2-2-2 6:7 6; 3. Atlético Nacional 6 1-3-2 8:8 5; 4. Deportivo Pereira 6 1-3-2 5:7 5. Semi-final quadrangular B: 1. Unión Magdalena 6 2-3-1 5:2 7; 2. Santa Fe 6 2-3-1 9:6 7; 3. Deportivo Cali 6 1-4-1 5:4 6; 4. Once Caldas 6 1-2-3 5:12 4. Final quadrangular: 1. América de Cali 6 3-2-1 6:3 8; 2. Santa Fe 6 4-0-2 6:5 8; 3. Unión Magdalena 6 3-1-2 10:7 7; 4. Junior 6 0-1-5 4:11 1. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Finalización group A: GF 196 v GA 176 || Finalización group B: GF 188 v GA 208. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1980-1221-junior-champions-colombia-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-21",
+    "effective": "1980-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1221-junior-champions-colombia-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1980"
+    ],
+    "notes": "R-206: Junior (Barranquilla) won the 1980 Colombian championship, its second title (Deportivo Cali runner-up; both qualified for the 1981 Copa Libertadores; top scorer Sergio Antonio Cierra, Deportivo Pereira, 26 goals). Format: Apertura, Finalización in two groups, Reclasificación, two semi-final quadrangulars and a final quadrangular (30 November to 21 December 1980). Apertura play-off 16 and 20 July 1980; Finalización group B play-off 28 and 30 October 1980. Finalización groups include inter-group matches, so totals do not balance. Semi-final B as printed: Junior GF 8 GA 10 (printed goal figures do not balance with the other rows). Apertura: 1. Junior 26 12-11-3 35:15 35; 2. Deportivo Cali 26 13-9-4 45:28 35; 3. Once Caldas 26 13-8-5 33:20 34; 4. Deportivo Pereira 26 10-11-5 28:20 31; 5. Deportes Quindío 26 9-9-8 24:23 27; 6. Millonarios 26 9-8-9 42:37 26; 7. América de Cali 26 9-8-9 36:33 26; 8. Atlético Nacional 26 8-10-8 33:34 26; 9. Santa Fe 26 8-10-8 34:36 26; 10. Unión Magdalena 26 8-8-10 25:36 24; 11. Independiente Medellín 26 6-10-10 30:33 22; 12. Deportes Tolima 26 4-11-11 25:41 19; 13. Atlético Bucaramanga 26 5-8-13 30:46 18; 14. Cúcuta Deportivo 26 3-9-14 21:39 15. Finalización group A: 1. Deportivo Cali 21 8-10-3 41:28 26; 2. Millonarios 21 8-10-3 36:31 26; 3. América de Cali 21 8-9-4 30:26 25; 4. Deportivo Pereira 21 6-9-6 38:39 21; 5. Once Caldas 21 4-10-7 18:22 18; 6. Deportes Quindío 21 2-10-9 16:30 14; 7. Junior 21 2-6-13 12:28 10. Finalización group B: 1. Cúcuta Deportivo 21 10-8-3 33:22 28; 2. Atlético Nacional 21 10-6-5 34:26 26; 3. Deportes Tolima 21 9-8-4 30:21 26; 4. Santa Fe 21 6-10-5 32:30 22; 5. Independiente Medellín 21 7-6-8 22:24 20; 6. Unión Magdalena 21 6-7-8 21:24 19; 7. Atlético Bucaramanga 21 2-9-10 18:30 13. Reclasificación: 1. Deportivo Cali 47 21-19-7 86:56 61; 2. Millonarios 47 17-18-12 78:68 52; 3. Once Caldas 47 17-18-12 51:42 52; 4. Deportivo Pereira 47 16-20-11 66:59 52; 5. Atlético Nacional 47 18-16-13 67:60 52; 6. América de Cali 47 17-17-13 66:59 51; 7. Santa Fe 47 14-20-13 66:66 48; 8. Junior 47 14-17-16 47:43 45; 9. Deportes Tolima 47 13-19-15 55:62 45; 10. Cúcuta Deportivo 47 13-17-17 54:61 43; 11. Unión Magdalena 47 14-15-18 46:60 43; 12. Independiente Medellín 47 13-16-18 52:57 42; 13. Deportes Quindío 47 11-19-17 40:53 41; 14. Atlético Bucaramanga 47 7-17-23 48:76 31. Semi-final quadrangular A: 1. América de Cali 6 4-1-1 9:4 9; 2. Deportivo Cali 6 3-2-1 11:6 8; 3. Millonarios 6 2-1-3 8:13 5; 4. Cúcuta Deportivo 6 0-2-4 6:11 2. Semi-final quadrangular B: 1. Junior 6 3-2-1 8:10 8; 2. Atlético Nacional 6 3-1-2 11:9 7; 3. Once Caldas 6 2-1-3 17:13 5; 4. Deportivo Pereira 6 1-2-3 8:12 4. Final quadrangular: 1. Junior 6 3-3-0 9:6 9; 2. Deportivo Cali 6 2-3-1 11:10 7; 3. América de Cali 6 1-2-3 5:7 4; 4. Atlético Nacional 6 0-4-2 9:11 4. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Finalización group A: GF 191 v GA 204 || Finalización group B: GF 190 v GA 177. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1981-atletico-nacional-champions-colombia-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-atletico-nacional-champions-colombia-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1981"
+    ],
+    "notes": "R-206: Atlético Nacional won the 1981 Colombian championship, its fourth title (Deportes Tolima runner-up; the page gives only the year; top scorer Víctor Hugo del Río, Deportes Tolima, 29 goals). Format: Apertura; Finalización in group A (top seven of the Apertura) and group B; the Apertura top two, the two group winners and runners-up and the two best reclassified teams went into two semi-final quadrangulars, whose top two played the final quadrangular. Finalización groups include inter-group matches, so totals do not balance. Apertura: 1. América de Cali 26 15-8-3 42:21 38; 2. Millonarios 26 14-7-5 46:28 35; 3. Atlético Nacional 26 14-7-5 45:33 35; 4. Deportivo Cali 26 11-7-8 35:22 29; 5. Deportes Quindío 26 9-9-8 28:29 27; 6. Unión Magdalena 26 9-9-8 23:29 27; 7. Cúcuta Deportivo 26 9-7-10 30:36 25; 8. Deportivo Pereira 26 6-12-8 29:32 24; 9. Santa Fe 26 6-11-9 36:40 23; 10. Atlético Bucaramanga 26 7-9-10 29:37 23; 11. Independiente Medellín 26 7-8-11 26:36 22; 12. Junior 26 6-9-11 19:26 21; 13. Once Caldas 26 7-6-13 32:41 20; 14. Deportes Tolima 26 6-7-13 13:21 19. Finalización group A: 1. Deportes Quindío 21 8-9-4 33:31 25; 2. Deportivo Cali 21 9-5-7 32:26 23; 3. Unión Magdalena 21 9-5-7 24:25 23; 4. Atlético Nacional 21 8-5-8 28:27 21; 5. Cúcuta Deportivo 21 5-11-5 29:33 21; 6. Millonarios 21 5-9-7 20:25 19; 7. América de Cali 21 8-2-11 31:30 18. Finalización group B: 1. Deportes Tolima 21 10-7-4 29:20 27; 2. Junior 21 8-8-5 34:29 24; 3. Once Caldas 21 8-5-8 32:32 21; 4. Atlético Bucaramanga 21 7-6-8 23:25 20; 5. Santa Fe 21 6-6-9 31:33 18; 6. Independiente Medellín 21 6-6-9 25:29 18; 7. Deportivo Pereira 21 4-8-9 26:32 16. Reclasificación: 1. América de Cali 47 23-10-14 73:51 56; 2. Atlético Nacional 47 21-12-14 69:59 54; 3. Millonarios 47 19-16-12 66:53 54; 4. Deportivo Cali 47 20-12-15 67:48 52; 5. Deportes Quindío 47 17-18-12 61:60 52; 6. Unión Magdalena 47 18-14-15 47:54 50; 7. Deportes Tolima 47 16-14-17 42:49 46; 8. Cúcuta Deportivo 47 14-18-15 59:69 46; 9. Junior 47 14-17-16 53:55 45; 10. Atlético Bucaramanga 47 14-15-18 52:62 43; 11. Once Caldas 47 15-11-21 63:73 41; 12. Santa Fe 47 12-17-18 67:73 41; 13. Deportivo Pereira 47 10-20-17 55:64 40; 14. Independiente Medellín 47 12-14-21 50:66 38. Semi-final quadrangular A: 1. América de Cali 6 4-1-1 12:1 9; 2. Junior 6 4-1-1 11:9 9; 3. Millonarios 6 1-1-4 5:12 3; 4. Unión Magdalena 6 1-1-4 3:9 3. Semi-final quadrangular B: 1. Deportes Tolima 6 2-4-0 6:4 8; 2. Atlético Nacional 6 2-3-1 8:4 7; 3. Deportivo Cali 6 2-2-2 10:9 6; 4. Deportes Quindío 6 0-3-3 3:10 3. Final quadrangular: 1. Atlético Nacional 6 3-2-1 7:6 8; 2. Deportes Tolima 6 2-2-2 10:9 6; 3. América de Cali 6 1-3-2 6:8 5; 4. Junior 6 1-3-2 10:10 5. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Apertura: GF 433 v GA 431 || Reclasificación: GF 824 v GA 836. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-america-de-cali-champions-colombia-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-america-de-cali-champions-colombia-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1982"
+    ],
+    "notes": "R-206: América de Cali won the 1982 Colombian championship, its second title, after winning both the Apertura and the Finalización group A (Deportes Tolima runner-up; top scorer Miguel González, Atlético Bucaramanga, 27 goals). Format: Apertura from 28 February 1982 (play-off for first place 18 July in Bogotá and 20 July in Cali); Finalización in group A (top seven of the Apertura) and group B; the top three of each group, excluding the Apertura qualifiers, played an octagonal final with the Apertura top two. The page gives no dates for the Finalización or the octagonal. Finalización groups include inter-group matches, so totals do not balance. Apertura points as printed (the Apertura table lists points first). Apertura: 1. América de Cali 26 12-10-4 35:19 34; 2. Deportivo Cali 26 14-6-6 45:29 34; 3. Deportivo Pereira 26 14-4-8 39:34 32; 4. Atlético Nacional 26 9-11-6 33:26 29; 5. Independiente Medellín 26 11-6-9 43:39 28; 6. Santa Fe 26 11-4-11 40:34 26; 7. Unión Magdalena 26 9-8-9 30:29 26; 8. Cúcuta Deportivo 26 10-6-10 36:28 26; 9. Once Caldas 26 8-9-9 29:33 25; 10. Atlético Bucaramanga 26 9-6-11 44:51 24; 11. Junior 26 7-8-11 36:45 22; 12. Deportes Tolima 26 6-10-10 26:32 22; 13. Millonarios 26 7-7-12 35:42 21; 14. Deportes Quindío 26 4-8-14 25:55 16. Finalización group A: 1. América de Cali 21 11-5-5 37:17 27; 2. Deportivo Pereira 21 7-10-4 27:22 24; 3. Atlético Nacional 21 8-7-6 35:28 23; 4. Deportivo Cali 21 8-6-7 25:32 22; 5. Independiente Medellín 21 5-12-4 28:23 22; 6. Santa Fe 21 6-8-7 41:36 20; 7. Unión Magdalena 21 7-4-10 25:38 18. Finalización group B: 1. Deportes Tolima 21 14-5-2 45:19 33; 2. Millonarios 21 12-5-4 33:12 29; 3. Junior 21 13-1-7 37:21 27; 4. Once Caldas 21 6-4-11 23:38 16; 5. Atlético Bucaramanga 21 7-1-13 26:42 15; 6. Cúcuta Deportivo 21 4-7-10 29:43 15; 7. Deportes Quindío 21 1-3-17 18:55 5. Octagonal final: 1. América de Cali 14 8-4-2 22:14 20; 2. Deportes Tolima 14 6-5-3 20:16 17; 3. Millonarios 14 6-3-5 17:15 15; 4. Deportivo Pereira 14 5-4-5 22:22 14; 5. Deportivo Cali 14 2-9-3 16:18 13; 6. Atlético Nacional 14 4-3-7 17:21 11; 7. Independiente Medellín 14 4-3-7 13:18 11; 8. Junior 14 3-5-6 16:19 11. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Finalización group A: GF 218 v GA 196 || Finalización group B: GF 211 v GA 230. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1979-emelec-champions-ecuador-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-emelec-champions-ecuador-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1979"
+    ],
+    "notes": "R-206: Emelec won the 1979 Ecuadorian Serie A (5th title; Universidad Católica runner-up, whose officials lodged complaints about the result; both qualified for the 1980 Copa Libertadores). Three stages: two 10-club round-robins (bottom two of each relegated to Serie B), then a final hexagonal of the top three of each stage with bonus points. The printed hexagonal total = points of the hexagonal + bonus (PH + PB). Hexagonal final (total points include bonus: Emelec 14+3, Católica 15+1, Manta Sport 10+1, Técnico Universitario 8+2, LDU 8+2, Cuenca 5+3): 1. Emelec 10 5-4-1 16:10 17; 2. Universidad Católica 10 7-1-2 12:6 16; 3. Manta Sport 10 3-4-3 11:8 11; 4. Técnico Universitario 10 3-2-5 13:16 10; 5. LDU Quito 10 3-2-5 13:17 10; 6. Deportivo Cuenca 10 1-3-6 8:16 8. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Hexagonal final (total points include bonus: Emelec 14+3, Católica 15+1, Manta Sport 10+1, Técnico Universitario 8+2, LDU 8+2, Cuenca 5+3): Emelec Pts 17 v 2W+D 14 | Universidad Católica Pts 16 v 2W+D 15 | Manta Sport Pts 11 v 2W+D 10 | Técnico Universitario Pts 10 v 2W+D 8 | LDU Quito Pts 10 v 2W+D 8 | Deportivo Cuenca Pts 8 v 2W+D 5. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1980-barcelona-champions-ecuador-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-barcelona-champions-ecuador-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1980"
+    ],
+    "notes": "R-206: Barcelona (Guayaquil) won the 1980 Ecuadorian Serie A (6th title; Técnico Universitario runner-up). Three stages: two 10-club round-robins of 18 matches (bottom two of each relegated), then a pentagonal final of the top three of each stage with bonus points (Barcelona +3, Técnico Universitario +2, Universidad Católica +3, América de Quito +1, El Nacional +3 as printed). The top two played a title play-off, which Barcelona won 7-4 on aggregate. Printed points include the bonus points. Pentagonal final: 1. Barcelona 8 4-2-2 12:9 13; 2. Técnico Universitario 8 5-1-2 11:8 13; 3. Universidad Católica 8 2-4-2 12:9 11; 4. América de Quito 8 3-2-3 15:12 9; 5. El Nacional 8 0-3-5 4:16 6. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Pentagonal final: Barcelona Pts 13 v 2W+D 10 | Técnico Universitario Pts 13 v 2W+D 11 | Universidad Católica Pts 11 v 2W+D 8 | América de Quito Pts 9 v 2W+D 8 | El Nacional Pts 6 v 2W+D 3. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1981-barcelona-champions-ecuador-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-barcelona-champions-ecuador-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1981"
+    ],
+    "notes": "R-206: Barcelona (Guayaquil) won the 1981 Ecuadorian Serie A (7th title; qualified for the 1982 Copa Libertadores). Runner-up LDU Quito, after beating El Nacional 4-3 in a tie-break (2-2 and 2-1). Three stages (bottom two of the first and second stages relegated); the three best clubs played a final triangular with bonus points (Barcelona 4 + 6, El Nacional 5 + 2, LDU 3 + 4 as printed). The printed triangular rows (4 matches each, Barcelona 6-6 goals with 2 wins and 2 losses) are as printed. Final triangular (points include bonus): 1. Barcelona 4 2-0-2 6:6 10; 2. El Nacional 4 2-1-1 9:6 7; 3. LDU Quito 4 1-1-2 8:11 7. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Final triangular (points include bonus): Barcelona Pts 10 v 2W+D 4 | El Nacional Pts 7 v 2W+D 5 | LDU Quito Pts 7 v 2W+D 3. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-el-nacional-champions-ecuador-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-el-nacional-champions-ecuador-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1982"
+    ],
+    "notes": "R-206: El Nacional won the 1982 Ecuadorian Serie A (6th title; Barcelona runner-up per the page's opening lines). First stage: 10 clubs, 18 matches, top three to the final stage with bonus points; second stage: 12 clubs, 22 matches; no relegation that season. The final-stage (cuadrangular) table was not read (the page text was cut off before it)."
+  },
+  {
+    "id": "press-1980-0210-corinthians-champions-paulista-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-02-10",
+    "effective": "1980-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0210-corinthians-champions-paulista-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1979"
+    ],
+    "notes": "R-206: Corinthians won the 1979 Campeonato Paulista (17th title) over Ponte Preta. 20 clubs in four groups of five, three per group to a second phase of two groups of six, two per group to two-legged semi-finals, then finals decided on a best-of-four-points basis. Finals, all at the Morumbi: 3 February 1980 Corinthians 1-0 Ponte Preta (96,441), 6 February 0-0 (77,219), 10 February Corinthians 2-0 Ponte Preta (90,578). Top scorer Luis Fernando (América), 27 goals. The points of Palmeiras (62 in 45 matches) and Corinthians (62 in 48) are those of the original table; the points column is points won including bonus and the stage structure, so it is not checked against 2W+D. Final standings (PG = points won): 1. Corinthians 48 21-20-7 58:31 62; 2. Ponte Preta 48 16-20-12 42:33 52; 3. Palmeiras 45 24-14-7 74:34 62; 4. Guarani 45 20-12-13 61:34 52; 5. Santos 43 16-16-11 55:45 48; 6. América 43 16-16-11 43:33 48; 7. São Paulo 43 16-15-12 46:38 47; 8. Portuguesa 43 12-20-11 50:47 44; 9. Ferroviária 43 12-20-11 33:37 44; 10. Botafogo 43 13-16-14 33:38 42; 11. Juventus 43 14-12-17 38:48 40; 12. Noroeste 43 8-22-13 32:38 38; 13. Internacional 38 12-15-11 36:46 39; 14. Comercial 38 13-12-13 35:38 38; 15. Francana 38 9-16-13 31:42 34; 16. XV de Piracicaba 38 12-8-18 32:48 32; 17. São Bento 38 10-12-16 36:46 32; 18. XV de Jaú 38 7-17-14 33:45 31; 19. Marília 38 7-14-17 25:42 28; 20. Velo Clube 38 5-11-22 22:52 21. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1980-1119-sao-paulo-champions-paulista-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-11-19",
+    "effective": "1980-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1119-sao-paulo-champions-paulista-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1980"
+    ],
+    "notes": "R-206: São Paulo won the 1980 Campeonato Paulista (12th title) over Santos, 2-0 on aggregate. 20 clubs, two rounds; the four best of each round played semi-finals and the round winners met in a best-of-four-points final. Finals, both at the Morumbi: 16 November 1980 Santos 0-1 São Paulo (122,209), 19 November São Paulo 1-0 Santos (61,130). Top scorer Edmar (Taubaté), 17 goals. Francana played the relegation play-off against Catanduvense and stayed up; XV de Piracicaba relegated. Final standings (PG = points won): 1. São Paulo 44 22-13-9 55:32 57; 2. Santos 44 20-16-8 58:36 56; 3. Ponte Preta 44 19-18-7 63:37 56; 4. Corinthians 40 18-13-9 49:34 49; 5. Portuguesa 42 19-11-12 51:46 46; 6. Internacional 40 15-17-8 59:45 45; 7. Guarani 38 16-12-10 57:42 44; 8. Botafogo 40 16-10-14 56:40 42; 9. Juventus 38 13-11-14 38:44 37; 10. São Bento 38 12-13-13 33:36 37; 11. Comercial 38 12-13-13 41:46 37; 12. Taubaté 38 11-13-14 36:51 35; 13. Ferroviária 38 10-14-14 45:45 34; 14. XV de Jaú 38 10-13-15 41:54 33; 15. América 38 9-15-14 40:45 33; 16. Palmeiras 38 9-14-15 36:45 32; 17. Noroeste 38 9-11-18 30:46 29; 18. Marília 38 9-11-18 31:55 29; 19. Francana 38 6-17-15 29:42 29; 20. XV de Piracicaba 38 7-9-22 28:55 23. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Final standings (PG = points won): Portuguesa Pts 46 v 2W+D 49 | Internacional Pts 45 v 2W+D 47. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1981-1129-sao-paulo-champions-paulista-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-11-29",
+    "effective": "1981-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1129-sao-paulo-champions-paulista-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1981"
+    ],
+    "notes": "R-206: São Paulo won the 1981 Campeonato Paulista (13th title) over Ponte Preta. Two rounds, each with a selective tournament, a regular phase and an octagonal; the round winners met in the final. Finals at the Morumbi: 25 November 1981 Ponte Preta 1-1 São Paulo (38,163), 29 November São Paulo 2-0 Ponte Preta (63,841). Top scorer Jorge Mendonça (Guarani), 38 goals. The six best on the summed round points qualified for the 1982 Brasileiro. The printed points column is the sum of round points and is not 2W+D. Final standings (PG = points won): 1. São Paulo 48 23-11-12 68:39 57; 2. Ponte Preta 54 23-23-8 72:42 69; 3. Guarani 52 24-19-7 89:53 68; 4. Santos 50 18-15-17 58:53 51; 5. XV de Jaú 44 14-16-14 47:44 44; 6. Internacional 44 14-17-13 43:36 45; 7. São José 46 17-17-12 48:46 51; 8. Corinthians 44 15-17-12 56:47 47; 9. Portuguesa 44 15-15-14 41:41 45; 10. Palmeiras 44 12-22-10 47:48 46; 11. Botafogo 44 15-13-16 33:40 43; 12. Juventus 38 10-18-10 43:32 38; 13. Comercial 38 12-11-15 35:57 35; 14. Taubaté 38 10-13-15 47:51 33; 15. América 38 8-17-13 23:35 33; 16. Ferroviária 38 9-14-15 37:51 31; 17. Marília 38 9-13-16 40:54 31; 18. Francana 38 8-15-15 38:53 31; 19. São Bento 38 6-18-14 26:46 30; 20. Noroeste 38 7-12-19 24:42 26. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Final standings (PG = points won): São Paulo W+D+L=46 of P=48 | Guarani W+D+L=50 of P=52 | Guarani Pts 68 v 2W+D 67 | Ferroviária Pts 31 v 2W+D 32 | GF 915 v GA 910. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-1212-corinthians-champions-paulista-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-12",
+    "effective": "1982-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1212-corinthians-champions-paulista-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1982"
+    ],
+    "notes": "R-206: Corinthians won the 1982 Campeonato Paulista (18th title) over São Paulo, 4-2 on aggregate. Two rounds of 20 clubs; Corinthians won the first round and São Paulo the second, so the two met in a two-leg final without semi-finals. Finals at the Morumbi: 8 December 1982 São Paulo 0-1 Corinthians (23,039; referee Romualdo Arppi Filho), 12 December Corinthians 3-1 São Paulo (66,851; referee José de Assis Aragão). Top scorer Casagrande (Corinthians), 28 goals. Santos entered the 1983 Taça de Ouro as a CBF invitee; Francana relegated. The Francana row prints W+D+L = 28 of 38 matches: source error. Final standings (PG = points won): 1. Corinthians 40 26-8-6 75:33 60; 2. São Paulo 40 23-9-8 64:36 55; 3. Palmeiras 38 17-11-10 51:44 45; 4. Ponte Preta 38 14-16-8 44:28 44; 5. Juventus 38 14-14-10 38:35 42; 6. Ferroviária 38 15-11-12 48:44 41; 7. Guarani 38 15-11-12 46:43 41; 8. São Bento 38 13-14-11 30:35 40; 9. Santos 38 10-17-11 37:35 37; 10. Botafogo 38 12-13-13 40:40 37; 11. Portuguesa 38 11-14-13 34:36 36; 12. Internacional 38 10-15-13 36:38 35; 13. Marília 38 11-13-14 25:28 35; 14. São José 38 13-9-16 28:34 35; 15. Taubaté 38 11-12-15 30:46 34; 16. América 38 7-18-13 28:35 32; 17. Comercial 38 8-15-15 21:36 31; 18. Santo André 38 8-14-16 28:42 30; 19. XV de Jaú 38 7-14-17 30:45 28; 20. Francana 38 6-14-8 22:42 26. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Final standings (PG = points won): Francana W+D+L=28 of P=38. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1979-flamengo-champions-carioca-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-flamengo-champions-carioca-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1979"
+    ],
+    "notes": "R-206: Flamengo won the 1979 Campeonato Carioca (20th title) ahead of Vasco da Gama. 18 clubs: first round (Taça Guanabara), second round with winners' and losers' groups, and a final phase. Top scorer Zico (Flamengo), 34 goals; average paying attendance 8,914. The page prints no final matches. The final-phase table prints Fluminense GD -10 with GF 20 and GA 10 and Goytacaz W+D+L = 9 of 7: source errors, kept as printed. Final phase: 1. Flamengo 7 5-1-1 15:6 13; 2. Vasco da Gama 7 6-0-1 18:6 12; 3. Botafogo 7 5-1-1 16:6 11; 4. Fluminense 7 5-0-2 20:10 10; 5. Americano 7 2-0-5 9:15 4; 6. Goytacaz 7 1-1-7 7:18 3; 7. Portuguesa 7 1-1-5 4:17 3; 8. Bangu 7 1-0-6 5:16 2. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Final phase: Flamengo Pts 13 v 2W+D 11 | Goytacaz W+D+L=9 of P=7. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1980-1130-fluminense-champions-carioca-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-11-30",
+    "effective": "1980-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-1130-fluminense-champions-carioca-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1980"
+    ],
+    "notes": "R-206: Fluminense won the 1980 Campeonato Carioca over Vasco da Gama. 14 clubs; the top ten of the first round (Taça João Coelho Netto) went into the second (Taça Gustavo de Carvalho); the bottom four relegated. First-round decider 26 October 1980: Fluminense 1-1 Vasco da Gama (Fluminense won 4-1 on penalties). Final 30 November 1980 at the Maracanã: Fluminense 1-0 Vasco da Gama (Edinho 77'; referee Arnaldo Cézar Coelho; 108,957 paying). Top scorer Cláudio Adão (Fluminense), 20 goals. In the first-round table Vasco is printed first although level on points with Fluminense (placed second here for the lower goal difference). First round: 1. Fluminense 13 9-3-1 26:9 21; 2. Vasco da Gama 13 9-3-1 21:7 21; 3. Flamengo 13 7-5-1 23:8 19; 4. Botafogo 13 7-4-2 15:7 18; 5. Bangu 13 7-3-3 16:10 17; 6. Americano 13 4-5-4 15:14 13; 7. América 13 4-4-5 11:13 12; 8. Serrano 13 4-3-6 18:21 11; 9. Volta Redonda 13 3-5-5 8:15 11; 10. Campo Grande 13 2-6-5 9:8 10; 11. Goytacaz 13 2-5-6 9:16 9; 12. Olaria 13 2-4-7 8:18 8; 13. Bonsucesso 13 2-3-8 7:18 7; 14. AD Niterói 13 1-3-9 9:31 5. Second round: 1. Vasco da Gama 9 7-1-1 19:9 15; 2. Flamengo 9 6-2-1 21:11 14; 3. Campo Grande 9 5-1-3 8:7 11; 4. Bangu 9 5-0-4 10:7 10; 5. Serrano 9 4-1-4 7:10 9; 6. Fluminense 9 2-4-3 15:15 8; 7. Botafogo 9 3-2-4 10:11 8; 8. América 9 2-2-5 6:12 6; 9. Americano 9 1-3-5 8:16 5; 10. Volta Redonda 9 2-0-7 13:19 4. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1981-1206-flamengo-champions-carioca-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-06",
+    "effective": "1981-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1206-flamengo-champions-carioca-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1981"
+    ],
+    "notes": "R-206: Flamengo won the 1981 Campeonato Carioca over Vasco da Gama (top scorer Roberto Dinamite, Vasco, 31 goals). Three rounds: Flamengo won two (Taça Guanabara and Taça Sylvio Corrêa Pacheco) and Vasco the Taça Ney Cidade Palmeiro; best of three finals at the Maracanã, Flamengo needing one draw and Vasco three wins: 29 November Flamengo 0-2 Vasco (80,908), 2 December Vasco 1-0 Flamengo (45,704), 6 December Flamengo 2-1 Vasco (169,989). The page's last 3,780 characters were not read. First round (Taça Guanabara): 1. Flamengo 11 7-3-1 26:8 17; 2. América 11 6-4-1 12:4 16; 3. Botafogo 11 4-7-0 10:5 15; 4. Vasco da Gama 11 6-2-3 19:10 14; 5. Bangu 11 2-8-1 12:12 12; 6. Campo Grande 11 4-3-4 16:17 11; 7. Americano 11 2-6-3 9:16 10; 8. Fluminense 11 2-5-4 12:18 9; 9. Volta Redonda 11 2-4-5 13:18 8; 10. Serrano 11 2-3-6 10:14 7; 11. Olaria 11 2-3-6 7:12 7; 12. Madureira 11 2-2-7 10:22 6. Second round (Taça Ney Cidade Palmeiro): 1. Vasco da Gama 11 10-2-0 26:8 23; 2. Flamengo 11 7-3-1 21:6 17; 3. Botafogo 11 7-3-1 17:6 17; 4. Bangu 11 6-2-3 13:12 14; 5. Fluminense 11 6-1-4 18:15 13; 6. América 11 5-3-3 14:11 13; 7. Campo Grande 11 5-2-4 12:11 12; 8. Volta Redonda 11 1-5-5 12:19 7; 9. Serrano 11 1-4-6 7:13 6; 10. Olaria 11 1-3-7 6:18 5; 11. Americano 11 1-2-8 9:18 4; 12. Madureira 11 0-4-7 4:22 4. Third round (Taça Sylvio Corrêa Pacheco): 1. Flamengo 10 8-2-0 34:5 18; 2. Vasco da Gama 10 6-3-1 20:10 15; 3. Fluminense 11 6-2-3 23:15 14; 4. Botafogo 11 6-2-3 17:13 14; 5. Bangu 11 4-4-3 12:9 12; 6. Americano 11 5-1-5 11:19 11; 7. Madureira 11 4-3-4 9:16 11; 8. Volta Redonda 11 3-4-4 13:17 10; 9. Campo Grande 11 3-3-5 6:12 9; 10. Serrano 11 2-3-6 9:15 7; 11. América 11 2-3-6 8:18 7; 12. Olaria 11 1-0-10 5:18 2. Checks in code (P W D L GF-GA Pts; 2 points a win): flagged and kept as printed: Second round (Taça Ney Cidade Palmeiro): Vasco da Gama W+D+L=12 of P=11 | Vasco da Gama Pts 23 v 2W+D 22. All other rows and tables are clean."
+  },
+  {
+    "id": "press-1982-1205-vasco-da-gama-champions-carioca-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-05",
+    "effective": "1982-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1205-vasco-da-gama-champions-carioca-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1982"
+    ],
+    "notes": "R-206: Vasco da Gama won the 1982 Campeonato Carioca over Flamengo (12 clubs, 17 July to 5 December; top scorer Zico, Flamengo, 21 goals; average paying attendance 12,527). Taça Guanabara and Taça Rio were followed by a final triangular of Flamengo (Taça Guanabara winner), América (Taça Rio winner) and Vasco (most points overall). Taça Guanabara extra match 23 September at the Maracanã: Vasco da Gama 0-1 Flamengo (Adílio 90'; referee José Roberto Wright; 100,967). Triangular matches at the Maracanã: 28 November América 0-1 Vasco da Gama (53,434; Wright), 1 December Flamengo 1-0 América (54,726; Luís Carlos Félix), 5 December Flamengo 0-1 Vasco da Gama (113,271; Wright). The page prints no triangular table. Taça Guanabara: 1. Flamengo 11 8-2-1 33:9 18; 2. Vasco da Gama 11 8-2-1 20:6 18; 3. Bangu 11 4-5-2 12:8 13; 4. Volta Redonda 11 5-3-3 13:12 13; 5. Fluminense 11 5-2-4 20:13 12; 6. América 11 3-6-2 17:11 12; 7. Botafogo 11 3-6-2 14:13 12; 8. Bonsucesso 11 4-2-5 13:13 10; 9. Americano 11 3-4-4 9:16 10; 10. Campo Grande 11 2-4-5 11:19 8; 11. Portuguesa-RJ 11 1-1-9 5:26 3; 12. Madureira 11 0-3-8 2:23 3. Taça Rio: 1. América 11 8-2-1 26:9 18; 2. Botafogo 11 8-1-2 24:7 17; 3. Vasco da Gama 11 7-2-2 20:15 16; 4. Campo Grande 11 6-3-2 19:10 15; 5. Fluminense 11 6-1-4 16:13 13; 6. Bonsucesso 11 3-6-2 9:7 12; 7. Flamengo 11 5-1-5 18:13 11; 8. Bangu 11 2-4-5 15:13 8; 9. Americano 11 3-2-6 11:15 8; 10. Volta Redonda 11 1-4-6 15:20 6; 11. Portuguesa-RJ 11 2-1-8 10:31 5; 12. Madureira 11 1-1-9 4:34 3. Checks in code: every table clean (W+D+L = P, 2W+D = points, goals for = goals against)."
+  },
+  {
+    "id": "press-1979-sporting-cristal-champions-peru-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-sporting-cristal-champions-peru-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-206: Sporting Cristal won the 1979 Peruvian Primera División; runner-up Atlético Chalaco (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1979-olimpia-champions-paraguay-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-olimpia-champions-paraguay-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Olimpia won the 1979 Paraguayan Primera División; runner-up Sol de América (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1979-oriente-petrolero-champions-bolivia-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-31",
+    "effective": "1979-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-oriente-petrolero-champions-bolivia-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Oriente Petrolero won the 1979 Bolivian Primera División; runner-up The Strongest (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1980-sporting-cristal-champions-peru-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-sporting-cristal-champions-peru-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-206: Sporting Cristal won the 1980 Peruvian Primera División; runner-up Atlético Torino (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1980-olimpia-champions-paraguay-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-olimpia-champions-paraguay-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Olimpia won the 1980 Paraguayan Primera División; runner-up Cerro Porteño (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1980-jorge-wilstermann-champions-bolivia-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-12-31",
+    "effective": "1980-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-jorge-wilstermann-champions-bolivia-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Jorge Wilstermann won the 1980 Bolivian Primera División; runner-up The Strongest (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1981-melgar-champions-peru-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-melgar-champions-peru-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-206: Melgar won the 1981 Peruvian Primera División; runner-up Deportivo Municipal (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1981-olimpia-champions-paraguay-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-olimpia-champions-paraguay-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Olimpia won the 1981 Paraguayan Primera División; runner-up Sol de América (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1981-jorge-wilstermann-champions-bolivia-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-jorge-wilstermann-champions-bolivia-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Jorge Wilstermann won the 1981 Bolivian Primera División; runner-up Blooming (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1982-universitario-champions-peru-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-universitario-champions-peru-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peruvian_football_champions"
+    ],
+    "notes": "R-206: Universitario won the 1982 Peruvian Primera División; runner-up Alianza Lima (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1982-olimpia-champions-paraguay-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-olimpia-champions-paraguay-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Olimpia won the 1982 Paraguayan Primera División; runner-up Nacional (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1982-bolivar-champions-bolivia-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-31",
+    "effective": "1982-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-bolivar-champions-bolivia-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-206: Bolívar won the 1982 Bolivian Primera División; runner-up Jorge Wilstermann (champion list only: no table staged)."
+  },
+  {
+    "id": "press-1979-0727-olimpia-champions-copa-libertadores-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-07-27",
+    "effective": "1979-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0727-olimpia-champions-copa-libertadores-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores"
+    ],
+    "notes": "R-206: Olimpia (Paraguay) won the 1979 Copa Libertadores, its first title, beating Boca Juniors 2-0 on points (2-0 and 0-0). Next: Intercontinental Cup v Malmö FF. First round, group 1: table 1. Independiente 6 4-1-1 12:6 9; 2. Deportivo Cali 6 3-1-2 8:7 7; 3. Millonarios 6 2-2-2 8:11 6; 4. Quilmes 6 1-0-5 7:11 2. Matches (home first): Independiente 1-0 Deportivo Cali; Independiente 4-1 Millonarios; Independiente 2-0 Quilmes; Deportivo Cali 1-0 Independiente; Deportivo Cali 2-0 Millonarios; Deportivo Cali 3-2 Quilmes; Millonarios 3-3 Independiente; Millonarios 1-1 Deportivo Cali; Millonarios 1-0 Quilmes; Quilmes 1-2 Independiente; Quilmes 3-1 Deportivo Cali; Quilmes 1-2 Millonarios. First round, group 2: table 1. Olimpia 6 5-0-1 13:5 10; 2. Bolívar 6 4-1-1 18:7 9; 3. Sol de América 6 2-1-3 9:12 5; 4. Jorge Wilstermann 6 0-0-6 5:21 0. Matches (home first): Olimpia 3-0 Bolívar; Olimpia 2-1 Sol de América; Olimpia 4-2 Jorge Wilstermann; Bolívar 2-1 Olimpia; Bolívar 4-1 Sol de América; Bolívar 4-0 Jorge Wilstermann; Sol de América 0-1 Olimpia; Sol de América 2-2 Bolívar; Sol de América 2-1 Jorge Wilstermann; Jorge Wilstermann 0-2 Olimpia; Jorge Wilstermann 0-6 Bolívar; Jorge Wilstermann 2-3 Sol de América. First round, group 3: table 1. Guaraní 6 5-0-1 16:5 10; 2. Universitario 6 4-0-2 15:15 8; 3. Palmeiras 6 3-0-3 15:11 6; 4. Alianza Lima 6 0-0-6 5:20 0. Matches (home first): Guaraní 6-1 Universitario; Guaraní 1-0 Palmeiras; Guaraní 2-0 Alianza Lima; Universitario 3-0 Guaraní; Universitario 2-5 Palmeiras; Universitario 1-0 Alianza Lima; Palmeiras 1-4 Guaraní; Palmeiras 1-2 Universitario; Palmeiras 4-0 Alianza Lima; Alianza Lima 0-3 Guaraní; Alianza Lima 3-6 Universitario; Alianza Lima 2-4 Palmeiras. First round, group 4: table 1. Palestino 6 4-2-0 16:2 10; 2. O'Higgins 6 2-3-1 10:4 7; 3. Portuguesa 6 0-4-2 4:12 4; 4. Deportivo Galicia 6 0-3-3 3:15 3. Matches (home first): Palestino 1-0 O'Higgins; Palestino 6-0 Portuguesa; Palestino 5-0 Deportivo Galicia; O'Higgins 1-1 Palestino; O'Higgins 1-1 Portuguesa; O'Higgins 6-0 Deportivo Galicia; Portuguesa 0-2 Palestino; Portuguesa 1-1 O'Higgins; Portuguesa 1-1 Deportivo Galicia; Deportivo Galicia 1-1 Palestino; Deportivo Galicia 0-1 O'Higgins; Deportivo Galicia 1-1 Portuguesa. First round, group 5: table 1. Peñarol 6 4-2-0 10:2 10; 2. Nacional 6 2-3-1 7:3 7; 3. El Nacional 6 2-1-3 6:10 5; 4. Técnico Universitario 6 0-2-4 4:12 2. Matches (home first): Peñarol 0-0 Nacional; Peñarol 2-1 El Nacional; Peñarol 4-0 Técnico Universitario; Nacional 1-1 Peñarol; Nacional 3-0 El Nacional; Nacional 2-0 Técnico Universitario; El Nacional 0-2 Peñarol; El Nacional 1-0 Nacional; El Nacional 2-1 Técnico Universitario; Técnico Universitario 0-1 Peñarol; Técnico Universitario 1-1 Nacional; Técnico Universitario 2-2 El Nacional. Semi-final group A: table 1. Boca Juniors 4 2-1-1 3:1 5; 2. Independiente 4 2-1-1 2:2 5; 3. Peñarol 4 0-2-2 0:2 2. Matches (home first): Boca Juniors 2-0 Independiente; Boca Juniors 1-0 Peñarol; Independiente 1-0 Boca Juniors; Independiente 1-0 Peñarol; Peñarol 0-0 Boca Juniors; Peñarol 0-0 Independiente. Semi-final group B: table 1. Olimpia 4 3-1-0 8:2 7; 2. Guaraní 4 0-3-1 4:5 3; 3. Palestino 4 0-2-2 2:7 2. Matches (home first): Olimpia 2-1 Guaraní; Olimpia 3-0 Palestino; Guaraní 1-1 Olimpia; Guaraní 2-2 Palestino; Palestino 0-2 Olimpia; Palestino 0-0 Guaraní. Checks in code: all 7 stage tables recomputed from the printed match grids (2-1-0 points, row = home team) equal the printed standings."
+  },
+  {
+    "id": "press-1980-0806-nacional-champions-copa-libertadores-1980",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-08-06",
+    "effective": "1980-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0806-nacional-champions-copa-libertadores-1980",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores"
+    ],
+    "notes": "R-206: Nacional (Uruguay) won the 1980 Copa Libertadores, its second title, beating Internacional 1-0 on aggregate (0-0 and 1-0); the defending champion Olimpia went out in the semi-finals. The page gives dates only for the whole tournament (16 February to 6 August 1980), none for individual matches. Group 1 first-place play-off (as printed): Vélez Sársfield 1-1 River Plate after extra time, Vélez qualified on goal difference. First round, group 1: table 1. Vélez Sársfield 6 4-2-0 10:2 10; 2. River Plate 6 4-2-0 10:3 10; 3. Sporting Cristal 6 1-1-4 5:9 3; 4. Atlético Chalaco 6 0-1-5 3:14 1. Matches (home first): Vélez Sársfield 0-0 River Plate; Vélez Sársfield 2-0 Sporting Cristal; Vélez Sársfield 5-2 Atlético Chalaco; River Plate 0-0 Vélez Sársfield; River Plate 3-2 Sporting Cristal; River Plate 3-0 Atlético Chalaco; Sporting Cristal 0-1 Vélez Sársfield; Sporting Cristal 1-2 River Plate; Sporting Cristal 0-0 Atlético Chalaco; Atlético Chalaco 0-2 Vélez Sársfield; Atlético Chalaco 0-2 River Plate; Atlético Chalaco 1-2 Sporting Cristal. First round, group 2: table 1. Nacional 6 5-0-1 14:4 10; 2. The Strongest 6 3-1-2 9:6 7; 3. Defensor Sporting 6 1-2-3 3:8 4; 4. Oriente Petrolero 6 1-1-4 5:13 3. Matches (home first): Nacional 2-0 The Strongest; Nacional 1-0 Defensor Sporting; Nacional 5-0 Oriente Petrolero; The Strongest 3-0 Nacional; The Strongest 2-0 Defensor Sporting; The Strongest 3-2 Oriente Petrolero; Defensor Sporting 0-3 Nacional; Defensor Sporting 1-1 The Strongest; Defensor Sporting 1-1 Oriente Petrolero; Oriente Petrolero 1-3 Nacional; Oriente Petrolero 1-0 The Strongest; Oriente Petrolero 0-1 Defensor Sporting. First round, group 3: table 1. Internacional 6 4-1-1 10:3 9; 2. Vasco da Gama 6 3-2-1 7:2 8; 3. Deportivo Galicia 6 3-1-2 4:7 7; 4. Deportivo Táchira 6 0-0-6 0:9 0. Matches (home first): Internacional 2-1 Vasco da Gama; Internacional 2-0 Deportivo Galicia; Internacional 4-0 Deportivo Táchira; Vasco da Gama 0-0 Internacional; Vasco da Gama 4-0 Deportivo Galicia; Vasco da Gama 1-0 Deportivo Táchira; Deportivo Galicia 2-1 Internacional; Deportivo Galicia 0-0 Vasco da Gama; Deportivo Galicia 1-0 Deportivo Táchira; Deportivo Táchira 0-1 Internacional; Deportivo Táchira 0-1 Vasco da Gama; Deportivo Táchira 0-1 Deportivo Galicia. First round, group 4: table 1. América de Cali 6 4-1-1 11:7 9; 2. Universidad Católica 6 3-0-3 10:5 6; 3. Santa Fe 6 2-1-3 5:5 5; 4. Emelec 6 2-0-4 5:14 4. Matches (home first): América de Cali 1-0 Universidad Católica; América de Cali 1-0 Santa Fe; América de Cali 4-1 Emelec; Universidad Católica 4-2 América de Cali; Universidad Católica 1-0 Santa Fe; Universidad Católica 5-0 Emelec; Santa Fe 1-1 América de Cali; Santa Fe 1-0 Universidad Católica; Santa Fe 1-2 Emelec; Emelec 1-2 América de Cali; Emelec 1-0 Universidad Católica; Emelec 0-2 Santa Fe. First round, group 5: table 1. O'Higgins 6 2-2-2 8:6 6; 2. Cerro Porteño 6 2-2-2 8:7 6; 3. Colo-Colo 6 2-2-2 11:11 6; 4. Sol de América 6 2-2-2 6:9 6. Matches (home first): O'Higgins 0-0 Cerro Porteño; O'Higgins 1-3 Colo-Colo; O'Higgins 2-0 Sol de América; Cerro Porteño 1-0 O'Higgins; Cerro Porteño 5-3 Colo-Colo; Cerro Porteño 0-0 Sol de América; Colo-Colo 1-1 O'Higgins; Colo-Colo 2-1 Cerro Porteño; Colo-Colo 1-1 Sol de América; Sol de América 1-4 O'Higgins; Sol de América 2-1 Cerro Porteño; Sol de América 2-1 Colo-Colo. Semi-final group A: table 1. Internacional 4 2-2-0 4:1 6; 2. América de Cali 4 0-4-0 0:0 4; 3. Vélez Sársfield 4 0-2-2 1:4 2. Matches (home first): Internacional 0-0 América de Cali; Internacional 3-1 Vélez Sársfield; América de Cali 0-0 Internacional; América de Cali 0-0 Vélez Sársfield; Vélez Sársfield 0-1 Internacional; Vélez Sársfield 0-0 América de Cali. Semi-final group B: table 1. Nacional 4 3-1-0 5:1 7; 2. Olimpia 4 2-1-1 4:2 5; 3. O'Higgins 4 0-0-4 0:6 0. Matches (home first): Nacional 1-1 Olimpia; Nacional 2-0 O'Higgins; Olimpia 0-1 Nacional; Olimpia 2-0 O'Higgins; O'Higgins 0-1 Nacional; O'Higgins 0-1 Olimpia. Checks in code: all 7 stage tables recomputed from the printed match grids (2-1-0 points, row = home team) equal the printed standings."
+  },
+  {
+    "id": "press-1981-1123-flamengo-champions-copa-libertadores-1981",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-11-23",
+    "effective": "1981-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1123-flamengo-champions-copa-libertadores-1981",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores"
+    ],
+    "notes": "R-206: Flamengo (Brazil) won the 1981 Copa Libertadores, its first title, 4-2 on aggregate over Cobreloa after a play-off (2-1, 0-1, 2-0 in Montevideo). Top scorer Zico, 11 goals; 77 matches, 221 goals. Group 3 first-place play-off, 21 August 1981 in Goiânia: Flamengo 0-0 Atlético Mineiro, the page notes the match was suspended and Flamengo was awarded the win by walkover. Group 4 tie-breaker: The Strongest 1-4 Jorge Wilstermann. The last 20,237 characters of the page were not read. First round, group 1: table 1. Deportivo Cali 6 4-0-2 10:6 8; 2. River Plate 6 3-1-2 9:6 7; 3. Rosario Central 6 3-0-3 11:7 6; 4. Junior 6 1-1-4 3:14 3. Matches (home first): Deportivo Cali 2-1 River Plate; Deportivo Cali 1-0 Rosario Central; Deportivo Cali 4-1 Junior; River Plate 1-2 Deportivo Cali; River Plate 3-2 Rosario Central; River Plate 3-0 Junior; Rosario Central 2-1 Deportivo Cali; Rosario Central 0-1 River Plate; Rosario Central 5-0 Junior; Junior 1-0 Deportivo Cali; Junior 0-0 River Plate; Junior 1-2 Rosario Central. First round, group 2: table 1. Peñarol 6 5-1-0 13:3 11; 2. Bella Vista 6 4-1-1 16:5 9; 3. Estudiantes de Mérida 6 0-2-4 5:14 2; 4. Portuguesa 6 0-2-4 1:13 2. Matches (home first): Peñarol 3-1 Bella Vista; Peñarol 4-2 Estudiantes de Mérida; Peñarol 3-0 Portuguesa; Bella Vista 0-0 Peñarol; Bella Vista 3-1 Estudiantes de Mérida; Bella Vista 4-0 Portuguesa; Estudiantes de Mérida 0-2 Peñarol; Estudiantes de Mérida 1-4 Bella Vista; Estudiantes de Mérida 1-1 Portuguesa; Portuguesa 0-1 Peñarol; Portuguesa 0-4 Bella Vista; Portuguesa 0-0 Estudiantes de Mérida. First round, group 3: table 1. Flamengo 6 2-4-0 14:9 8; 2. Atlético Mineiro 6 2-4-0 8:6 8; 3. Cerro Porteño 6 1-2-3 9:12 4; 4. Olimpia 6 0-4-2 1:5 4. Matches (home first): Flamengo 2-2 Atlético Mineiro; Flamengo 5-2 Cerro Porteño; Flamengo 1-1 Olimpia; Atlético Mineiro 2-2 Flamengo; Atlético Mineiro 2-2 Cerro Porteño; Atlético Mineiro 1-0 Olimpia; Cerro Porteño 2-4 Flamengo; Cerro Porteño 0-1 Atlético Mineiro; Cerro Porteño 0-0 Olimpia; Olimpia 0-0 Flamengo; Olimpia 0-0 Atlético Mineiro; Olimpia 0-3 Cerro Porteño. First round, group 4: table 1. The Strongest 6 4-0-2 13:9 8; 2. Jorge Wilstermann 6 4-0-2 9:9 8; 3. Barcelona SC 6 3-0-3 8:8 6; 4. Técnico Universitario 6 1-0-5 11:15 2. Matches (home first): The Strongest 2-0 Jorge Wilstermann; The Strongest 1-0 Barcelona SC; The Strongest 4-2 Técnico Universitario; Jorge Wilstermann 3-2 The Strongest; Jorge Wilstermann 1-0 Barcelona SC; Jorge Wilstermann 3-1 Técnico Universitario; Barcelona SC 2-1 The Strongest; Barcelona SC 3-0 Jorge Wilstermann; Barcelona SC 2-1 Técnico Universitario; Técnico Universitario 2-3 The Strongest; Técnico Universitario 1-2 Jorge Wilstermann; Técnico Universitario 4-1 Barcelona SC. First round, group 5: table 1. Cobreloa 6 3-3-0 14:3 9; 2. Sporting Cristal 6 3-2-1 9:11 8; 3. Universidad de Chile 6 2-2-2 8:6 6; 4. Atlético Torino 6 0-1-5 5:16 1. Matches (home first): Cobreloa 6-1 Sporting Cristal; Cobreloa 1-0 Universidad de Chile; Cobreloa 6-1 Atlético Torino; Sporting Cristal 0-0 Cobreloa; Sporting Cristal 3-2 Universidad de Chile; Sporting Cristal 2-1 Atlético Torino; Universidad de Chile 0-0 Cobreloa; Universidad de Chile 1-1 Sporting Cristal; Universidad de Chile 3-0 Atlético Torino; Atlético Torino 1-1 Cobreloa; Atlético Torino 1-2 Sporting Cristal; Atlético Torino 1-2 Universidad de Chile. Semi-final group A: table 1. Flamengo 4 4-0-0 10:2 8; 2. Deportivo Cali 4 1-1-2 2:5 3; 3. Jorge Wilstermann 4 0-1-3 3:8 1. Matches (home first): Flamengo 3-0 Deportivo Cali; Flamengo 4-1 Jorge Wilstermann; Deportivo Cali 0-1 Flamengo; Deportivo Cali 1-0 Jorge Wilstermann; Jorge Wilstermann 1-2 Flamengo; Jorge Wilstermann 1-1 Deportivo Cali. Semi-final group B: table 1. Cobreloa 4 3-1-0 9:5 7; 2. Nacional 4 0-3-1 5:6 3; 3. Peñarol 4 0-2-2 4:7 2. Matches (home first): Cobreloa 2-2 Nacional; Cobreloa 4-2 Peñarol; Nacional 1-2 Cobreloa; Nacional 1-1 Peñarol; Peñarol 0-1 Cobreloa; Peñarol 1-1 Nacional. Checks in code: all 7 stage tables recomputed from the printed match grids (2-1-0 points, row = home team) equal the printed standings."
+  },
+  {
+    "id": "press-1982-1130-penarol-champions-copa-libertadores-1982",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-11-30",
+    "effective": "1982-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1130-penarol-champions-copa-libertadores-1982",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores"
+    ],
+    "notes": "R-206: Peñarol (Uruguay) won the 1982 Copa Libertadores, its fourth title, beating Cobreloa 1-0 on aggregate (0-0 and 1-0). 7 March to 30 November 1982; 21 teams from 10 associations, 74 matches, 163 goals. Flamengo entered at the semi-final stage. The page lists no tie-break or play-off matches and gives no dates or venues. First round, group 1: table 1. River Plate 6 5-1-0 9:2 11; 2. The Strongest 6 2-1-3 6:7 5; 3. Jorge Wilstermann 6 1-2-3 3:5 4; 4. Boca Juniors 6 1-2-3 5:9 4. Matches (home first): River Plate 4-1 The Strongest; River Plate 3-0 Jorge Wilstermann; River Plate 1-0 Boca Juniors; The Strongest 1-0 River Plate; The Strongest 1-1 Jorge Wilstermann; The Strongest 1-0 Boca Juniors; Jorge Wilstermann 0-1 River Plate; Jorge Wilstermann 1-2 The Strongest; Jorge Wilstermann 1-0 Boca Juniors; Boca Juniors 0-0 River Plate; Boca Juniors 1-0 The Strongest; Boca Juniors 2-2 Jorge Wilstermann. First round, group 2: table 1. Peñarol 6 4-1-1 7:3 9; 2. São Paulo 6 2-2-2 7:6 6; 3. Grêmio 6 1-3-2 6:6 5; 4. Defensor Sporting 6 1-2-3 4:9 4. Matches (home first): Peñarol 1-0 São Paulo; Peñarol 1-0 Grêmio; Peñarol 3-0 Defensor Sporting; São Paulo 0-1 Peñarol; São Paulo 2-2 Grêmio; São Paulo 2-1 Defensor Sporting; Grêmio 3-1 Peñarol; Grêmio 0-0 São Paulo; Grêmio 1-2 Defensor Sporting; Defensor Sporting 0-0 Peñarol; Defensor Sporting 1-3 São Paulo; Defensor Sporting 0-0 Grêmio. First round, group 3: table 1. Deportes Tolima 6 3-3-0 9:3 9; 2. Atlético Nacional 6 3-2-1 6:4 8; 3. Estudiantes de Mérida 6 1-2-3 3:7 4; 4. Deportivo Táchira 6 0-3-3 2:6 3. Matches (home first): Deportes Tolima 0-0 Atlético Nacional; Deportes Tolima 1-0 Estudiantes de Mérida; Deportes Tolima 2-2 Deportivo Táchira; Atlético Nacional 0-3 Deportes Tolima; Atlético Nacional 2-0 Estudiantes de Mérida; Atlético Nacional 1-0 Deportivo Táchira; Estudiantes de Mérida 1-1 Deportes Tolima; Estudiantes de Mérida 1-3 Atlético Nacional; Estudiantes de Mérida 1-0 Deportivo Táchira; Deportivo Táchira 0-2 Deportes Tolima; Deportivo Táchira 0-0 Atlético Nacional; Deportivo Táchira 0-0 Estudiantes de Mérida. First round, group 4: table 1. Cobreloa 6 3-3-0 9:2 9; 2. Colo-Colo 6 3-2-1 8:5 8; 3. LDU Quito 6 1-2-3 8:12 4; 4. Barcelona SC 6 1-1-4 8:14 3. Matches (home first): Cobreloa 2-0 Colo-Colo; Cobreloa 3-1 LDU Quito; Cobreloa 3-0 Barcelona SC; Colo-Colo 0-0 Cobreloa; Colo-Colo 1-0 LDU Quito; Colo-Colo 2-0 Barcelona SC; LDU Quito 0-0 Cobreloa; LDU Quito 2-2 Colo-Colo; LDU Quito 4-2 Barcelona SC; Barcelona SC 1-1 Cobreloa; Barcelona SC 1-3 Colo-Colo; Barcelona SC 4-1 LDU Quito. First round, group 5: table 1. Olimpia 6 4-2-0 12:3 10; 2. Melgar 6 4-0-2 9:10 8; 3. Sol de América 6 2-2-2 9:8 6; 4. Deportivo Municipal 6 0-0-6 3:12 0. Matches (home first): Olimpia 4-0 Melgar; Olimpia 1-1 Sol de América; Olimpia 1-0 Deportivo Municipal; Melgar 0-3 Olimpia; Melgar 3-2 Sol de América; Melgar 2-1 Deportivo Municipal; Sol de América 1-1 Olimpia; Sol de América 0-2 Melgar; Sol de América 2-1 Deportivo Municipal; Deportivo Municipal 1-2 Olimpia; Deportivo Municipal 0-2 Melgar; Deportivo Municipal 0-3 Sol de América. Semi-final group 1: table 1. Peñarol 4 4-0-0 8:3 8; 2. Flamengo 4 2-0-2 7:4 4; 3. River Plate 4 0-0-4 5:13 0. Matches (home first): Peñarol 1-0 Flamengo; Peñarol 2-1 River Plate; Flamengo 0-1 Peñarol; Flamengo 4-2 River Plate; River Plate 2-4 Peñarol; River Plate 0-3 Flamengo. Semi-final group 2: table 1. Cobreloa 4 2-1-1 5:2 5; 2. Olimpia 4 1-2-1 4:3 4; 3. Deportes Tolima 4 1-1-2 2:6 3. Matches (home first): Cobreloa 1-0 Olimpia; Cobreloa 3-0 Deportes Tolima; Olimpia 1-1 Cobreloa; Olimpia 2-0 Deportes Tolima; Deportes Tolima 1-0 Cobreloa; Deportes Tolima 1-1 Olimpia. Checks in code: 7 stage tables recomputed from the printed match grids (2-1-0 points, row = home team); flagged: First round, group 1: grid v table River Plate printed [6, 5, 1, 0, 9, 2, 11] v computed [6, 4, 1, 1, 9, 2, 9] | The Strongest printed [6, 2, 1, 3, 6, 7, 5] v computed [6, 3, 1, 2, 6, 7, 7] | Jorge Wilstermann printed [6, 1, 2, 3, 3, 5, 4] v computed [6, 1, 2, 3, 5, 9, 4] | Boca Juniors printed [6, 1, 2, 3, 5, 9, 4] v computed [6, 1, 2, 3, 3, 5, 4]."
+  },
+  {
+    "id": "press-1979-0801-copa-america-1979-group-a-venezuela-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-01",
+    "effective": "1979-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0801-copa-america-1979-group-a-venezuela-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Venezuela 0-0 Colombia at Estadio Pueblo Nuevo, San Cristóbal. Scorers: none. Referee Luis Barrancos (Bolivia); attendance 18,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0808-copa-america-1979-group-a-venezuela-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-08",
+    "effective": "1979-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "venezuela",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0808-copa-america-1979-group-a-venezuela-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Venezuela 1-1 Chile at Estadio Pueblo Nuevo, San Cristóbal. Scorers: Carvajal 70' (Venezuela); Peredo 81' (Chile). Referee César Pagano (Peru); attendance 14,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0815-copa-america-1979-group-a-colombia-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-15",
+    "effective": "1979-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0815-copa-america-1979-group-a-colombia-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Colombia 1-0 Chile at Estadio El Campín, Bogotá. Scorers: Díaz 21' (Colombia). Referee Romualdo Arppi Filho (Brazil); attendance 45,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0822-copa-america-1979-group-a-colombia-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-22",
+    "effective": "1979-08-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0822-copa-america-1979-group-a-colombia-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Colombia 4-0 Venezuela at Estadio El Campín, Bogotá. Scorers: Iguarán 17', Valverde 53', Chaparro 59', Morón 86' (Colombia). Referee Carlos Espósito (Argentina); attendance 30,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0829-copa-america-1979-group-a-chile-v-venezuela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-29",
+    "effective": "1979-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0829-copa-america-1979-group-a-chile-v-venezuela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Chile 7-0 Venezuela at Estadio Nacional, Santiago. Scorers: Peredo 3', 59', Véliz 31', Rivas 38', 54' (pen.), Soto 80', Yáñez 84' (Chile). Referee Enrique Labó (Peru); attendance 70,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0905-copa-america-1979-group-a-chile-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-05",
+    "effective": "1979-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0905-copa-america-1979-group-a-chile-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group A: Chile 2-0 Colombia at Estadio Nacional, Santiago. Scorers: Caszely 14', Peredo 58' (Chile). Referee Wilfredo Cáceres (Paraguay); attendance 85,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0718-copa-america-1979-group-b-bolivia-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-07-18",
+    "effective": "1979-07-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0718-copa-america-1979-group-b-bolivia-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Bolivia 2-1 Argentina at Estadio Hernando Siles, La Paz. Scorers: Reynaldo 29', 66' (Bolivia); López 5' (Argentina). Referee Octavio Sierra (Colombia); attendance 40,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0726-copa-america-1979-group-b-bolivia-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-07-26",
+    "effective": "1979-07-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0726-copa-america-1979-group-b-bolivia-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Bolivia 2-1 Brazil at Estadio Hernando Siles, La Paz. Scorers: Aragonés 36' (pen.), 73' (Bolivia); Roberto Dinamite 30' (pen.) (Brazil). Referee Orlando Sánchez (Colombia); attendance 40,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0802-copa-america-1979-group-b-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-02",
+    "effective": "1979-08-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0802-copa-america-1979-group-b-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Brazil 2-1 Argentina at Maracanã, Rio de Janeiro. Scorers: Zico 2', Tita 54' (Brazil); Coscia 29' (Argentina). Referee Edison Pérez (Peru); attendance 130,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0808-copa-america-1979-group-b-argentina-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-08",
+    "effective": "1979-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0808-copa-america-1979-group-b-argentina-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Argentina 3-0 Bolivia at Estadio José Amalfitani, Buenos Aires. Scorers: Passarella 1', Gáspari 15', Maradona 65' (Argentina). Referee Sergio Vázquez Sánchez (Chile); attendance 30,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0816-copa-america-1979-group-b-brazil-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-16",
+    "effective": "1979-08-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0816-copa-america-1979-group-b-brazil-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Brazil 2-0 Bolivia at Estádio do Morumbi, São Paulo. Scorers: Tita 46', Zico 90' (Brazil). Referee José Vergara Guerrero (Venezuela); attendance 50,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0823-copa-america-1979-group-b-argentina-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-23",
+    "effective": "1979-08-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0823-copa-america-1979-group-b-argentina-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group B: Argentina 2-2 Brazil at Estadio Monumental, Buenos Aires. Scorers: Passarella 38', Díaz 71' (Argentina); Sócrates 17', 65' (pen.) (Brazil). Referee Roque Cerullo (Uruguay); attendance 68,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0829-copa-america-1979-group-c-ecuador-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-08-29",
+    "effective": "1979-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0829-copa-america-1979-group-c-ecuador-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Ecuador 1-2 Paraguay at Estadio Olímpico Atahualpa, Quito. Scorers: Torres Garcés 64' (pen.) (Ecuador); Talavera 22', Solalinde 77' (Paraguay). Referee Carlos Espósito (Argentina); attendance 45,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0905-copa-america-1979-group-c-ecuador-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-05",
+    "effective": "1979-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0905-copa-america-1979-group-c-ecuador-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Ecuador 2-1 Uruguay at Estadio Olímpico Atahualpa, Quito. Scorers: Tenorio 6', Alarcón 9' (Ecuador); Victorino 79' (pen.) (Uruguay). Referee Romualdo Arppi Filho (Brazil); attendance 30,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0913-copa-america-1979-group-c-paraguay-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-13",
+    "effective": "1979-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0913-copa-america-1979-group-c-paraguay-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Paraguay 2-0 Ecuador at Estadio Defensores del Chaco, Asunción. Scorers: E. Morel 27', Osorio 48' (Paraguay). Referee Abel Gnecco (Argentina); attendance 25,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0916-copa-america-1979-group-c-uruguay-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-16",
+    "effective": "1979-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0916-copa-america-1979-group-c-uruguay-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Uruguay 2-1 Ecuador at Estadio Centenario, Montevideo. Scorers: Bica 4', Victorino 57' (pen.), Maneiro 78' (Uruguay); Klinger 77' (Ecuador). Referee Oscar Scolfaro (Brazil); attendance 25,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0920-copa-america-1979-group-c-paraguay-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-20",
+    "effective": "1979-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0920-copa-america-1979-group-c-paraguay-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Paraguay 0-0 Uruguay at Estadio Defensores del Chaco, Asunción. Scorers: none. Referee Sergio Vásquez Sánchez (Chile); attendance 25,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-0926-copa-america-1979-group-c-uruguay-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-09-26",
+    "effective": "1979-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0926-copa-america-1979-group-c-uruguay-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Group C: Uruguay 2-2 Paraguay at Estadio Centenario, Montevideo. Scorers: Milar 54' (pen.), Paz 83' (Uruguay); E. Morel 34', 88' (Paraguay). Referee Edison Pérez (Peru); attendance 18,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1017-copa-america-1979-semi-final-peru-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-10-17",
+    "effective": "1979-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1017-copa-america-1979-semi-final-peru-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Semi-final: Peru 1-2 Chile at Estadio Nacional, Lima. Scorers: Mosquera 71' (Peru); Caszely 36', 76' (Chile). Referee Romualdo Arppi Filho (Brazil); attendance 50,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1024-copa-america-1979-semi-final-chile-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-10-24",
+    "effective": "1979-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1024-copa-america-1979-semi-final-chile-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Semi-final: Chile 0-0 Peru at Estadio Nacional, Santiago. Scorers: none. Referee Juan Daniel Cardellino (Uruguay); attendance 75,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1024-copa-america-1979-semi-final-paraguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-10-24",
+    "effective": "1979-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1024-copa-america-1979-semi-final-paraguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Semi-final: Paraguay 2-1 Brazil at Estadio Defensores del Chaco, Asunción. Scorers: E. Morel 16', Talavera 35' (Paraguay); Palhinha 79' (Brazil). Referee Ramón Barreto (Uruguay); attendance 50,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1031-copa-america-1979-semi-final-brazil-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-10-31",
+    "effective": "1979-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1031-copa-america-1979-semi-final-brazil-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Semi-final: Brazil 2-2 Paraguay at Maracanã, Rio de Janeiro. Scorers: Falcão 29', Sócrates 61' (pen.) (Brazil); M. Morel 31', Romerito 68' (Paraguay). Referee Carlos Espósito (Argentina); attendance 80,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1128-copa-america-1979-final-first-leg-paraguay-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-11-28",
+    "effective": "1979-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1128-copa-america-1979-final-first-leg-paraguay-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Final, first leg: Paraguay 3-0 Chile at Estadio Defensores del Chaco, Asunción. Scorers: Romerito 12', 85', M. Morel 36' (Paraguay). Referee Luis Gregorio da Rosa (Uruguay); attendance 40,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1205-copa-america-1979-final-second-leg-chile-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-05",
+    "effective": "1979-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1205-copa-america-1979-final-second-leg-chile-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Final, second leg: Chile 1-0 Paraguay at Estadio Nacional, Santiago. Scorers: Rivas 10' (Chile). Referee Ramón Barreto (Uruguay); attendance 55,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1211-copa-america-1979-final-play-off-paraguay-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-11",
+    "effective": "1979-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1211-copa-america-1979-final-play-off-paraguay-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Copa América 1979, Final play-off: Paraguay 0-0 Chile at Estadio José Amalfitani, Buenos Aires. Scorers: none (after extra time). Referee Arnaldo Cézar Coelho (Brazil); attendance 32,000. The page prints no line-ups."
+  },
+  {
+    "id": "press-1979-1211-paraguay-champions-copa-america-1979",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-12-11",
+    "effective": "1979-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1211-paraguay-champions-copa-america-1979",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-206: Paraguay won the 1979 Copa América (its second title; no host country, 25 matches, 63 goals, 1,144,000 spectators, 45,760 a match; best player Carlos Caszely; top scorers Jorge Peredo and Eugenio Morel, 4 goals each). Groups A (Venezuela, Colombia, Chile), B (Brazil, Argentina, Bolivia) and C (Ecuador, Paraguay, Uruguay), home and away; the three winners and the holders Peru went to the semi-finals (home and away; Chile won 3-1 on points over Peru, Paraguay 3-1 over Brazil). Final: Paraguay 3-0 Chile (28 November, Asunción), Chile 1-0 Paraguay (5 December, Santiago), level on points so a play-off on 11 December in Buenos Aires: Paraguay 0-0 Chile after extra time (the page gives Paraguay as champion on 3-1 aggregate goals). Red cards: Páez (Venezuela, 29 Aug), Valverde (Colombia, 5 Sep), Gallego (Argentina) and Zico (Brazil) 23 Aug, Castillo (Uruguay) 5 Sep, Granda, Ron (Ecuador), Maneiro (Uruguay) 16 Sep, Ovelar (Paraguay) 20 Sep. Tables (P W D L GF:GA Pts): Group A: 1. Chile 4 2-1-1 10:2 5; 2. Colombia 4 2-1-1 5:2 5; 3. Venezuela 4 0-2-2 1:12 2 || Group B: 1. Brazil 4 2-1-1 7:5 5; 2. Bolivia 4 2-0-2 4:7 4; 3. Argentina 4 1-1-2 7:6 3 || Group C: 1. Paraguay 4 2-2-0 6:3 6; 2. Uruguay 4 1-2-1 5:5 4; 3. Ecuador 4 1-0-3 4:7 2. Checks in code: the three group tables recomputed in code from the 18 group matches equal the printed tables. The tournament dates are 18 July to 11 December on the infobox (12 December in the introduction)."
+  },
+  {
+    "id": "press-1979-0722-copa-libertadores-1979-final-first-leg-olimpia-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-07-22",
+    "effective": "1979-07-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0722-copa-libertadores-1979-final-first-leg-olimpia-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1979 final, first leg: Olimpia 2-0 Boca Juniors at Estadio Defensores del Chaco, Asunción. Referee Gastón Castro (Chile); attendance 50,000. Goals: Aquino 2', Piazza 27' (Olimpia). Olimpia XI (coach Luis Cubilla): Ever Almeida, Rubén Jiménez, Alicio Solalinde, Miguel Ángel Piazza, Enrique Villalba, Carlos Kiese, Luis Torres, Roberto Paredes, Osvaldo Aquino, Hugo Talavera, Evaristo Isasi; substitutes: none listed. Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, Armando Capurro, Roberto Mouzo, Miguel Bordón, Jorge Benítez, Rubén Suñé, Carlos Horacio Salinas, Ernesto Mastrángelo, Carlos Salguero, Juan Ramón Rocha; substitutes: José Palacios (on 45' for Benítez). Suñé captained Boca Juniors. Olimpia won the final 3-1 on points. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1979-0727-copa-libertadores-1979-final-second-leg-boca-juniors-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-07-27",
+    "effective": "1979-07-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-0727-copa-libertadores-1979-final-second-leg-boca-juniors-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1979_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1979 final, second leg: Boca Juniors 0-0 Olimpia at La Bombonera, Buenos Aires. Referee Juan Daniel Cardellino (Uruguay); attendance 65,000. Goals: none. Boca Juniors XI (coach Juan Carlos Lorenzo): Hugo Gatti, Vicente Pernía, Francisco Sá, Armando Capurro, Miguel Bordón, Jorge Benítez, Rubén Suñé, Mario Zanabria, Ernesto Mastrángelo, Carlos Horacio Salinas, Juan Ramón Rocha; substitutes: José Palacios (on 45' for Rocha), Carlos Salguero (on 78' for Zanabria). Olimpia XI (coach Luis Cubilla): Ever Almeida, Rubén Jiménez, Alicio Solalinde, Miguel Ángel Piazza, Enrique Villalba, Carlos Kiese, Luis Torres, Roberto Paredes, Osvaldo Aquino, Hugo Talavera, Evaristo Isasi; substitutes: Rogelio Delgado (on 10' for Aquino), Jorge Guasch (on 72' for Torres). Sent off: Suñé (2') and Benítez (69') of Boca Juniors; Paredes (2') and Kiese (69') of Olimpia. Suñé and Talavera captained. Olimpia won the final 3-1 on points. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1979-1118-intercontinental-cup-1979-first-leg-malmo-ff-v-olimpia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1979-11-18",
+    "effective": "1979-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1979-1118-intercontinental-cup-1979-first-leg-malmo-ff-v-olimpia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Intercontinental_Cup"
+    ],
+    "notes": "R-206: Intercontinental Cup 1979, first leg: Malmö FF 0-1 Olimpia at Malmö Stadion, Malmö. Referee Pat Partridge (England); attendance 4,811. Goals: E. Isasi 41' (Olimpia). Malmö FF XI (coach Bob Houghton): Jan Möller, Roland Andersson, Ingemar Erlandsson, Kent Jönsson, Mats Arvidsson, Claes Malmberg, Anders Ljungberg, Robert Prytz, Tommy Hansson, Thomas Sjöberg, Jan-Olov Kindvall; substitutes: none named. Olimpia XI (coach Luis Cubilla): Ever Almeida, Alicio Solalinde, Roberto Paredes, Miguel Ángel Piazza, Flaminio Sosa, Carlos Kiese, Rogelio Delgado, Luis Torres, Eduardo Ortiz, Mauro Céspedes, Evaristo Isasi; substitutes: none named. Kent Jönsson captained Malmö FF, Luis Torres Olimpia. Nottingham Forest, the European champions, declined; Malmö FF, the 1978-79 European Cup runners-up, took the place. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1980-0302-intercontinental-cup-1979-second-leg-olimpia-v-malmo-ff",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-03-02",
+    "effective": "1980-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0302-intercontinental-cup-1979-second-leg-olimpia-v-malmo-ff",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Intercontinental_Cup"
+    ],
+    "notes": "R-206: Intercontinental Cup 1979, second leg: Olimpia 2-1 Malmö FF at Estadio Defensores del Chaco, Asunción. Referee Juan Daniel Cardellino (Uruguay); attendance 47,000. Goals: Solalinde 39', Michelagnoli 71' (Olimpia); Erlandsson 46' (Malmö FF). Olimpia XI (coach Luis Cubilla): Ever Almeida, Alicio Solalinde, Roberto Paredes, Daniel Di Bartolomeo, Flaminio Sosa, Carlos Kiese, Carlos Yaluk, Luis Torres, Osvaldo Aquino, Hugo Talavera, Evaristo Isasi; substitutes: Miguel Michelagnoli (on; the page gives no minute for the substitution, he scored at 71'). Malmö FF XI (coach Bob Houghton): Jan Möller, Roland Andersson, Tim Parkin, Kent Jönsson, Mats Arvidsson, Magnus Andersson, Ingemar Erlandsson, Robert Prytz, Anders Ohlsson, Thomas Sjöberg, Tommy Andersson; substitutes: Claes Malmberg, Tommy Hansson, Tore Cervin, Sanny Åslund, John Hansen (the page gives no minutes; Ohlsson and Sjöberg were substituted off). Olimpia won 3-1 on aggregate. Torres captained Olimpia, Jönsson Malmö FF. Talavera was substituted off (no minute). Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1980-0730-copa-libertadores-1980-final-first-leg-internacional-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-07-30",
+    "effective": "1980-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0730-copa-libertadores-1980-final-first-leg-internacional-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1980 final, first leg: Internacional 0-0 Nacional at Estádio Beira-Rio, Porto Alegre. Referee Jorge Romero (Argentina); attendance 70,000. Goals: none. Internacional XI (coach Ênio Andrade): Gasperin, Toninho (Internacional), Mauro Pastor, Mauro Galvão, André Luís, Falcão, Batista, Jair (Internacional), Chico Spina, Tonho, Mário Sérgio; substitutes: Adavílson (on for Chico Spina; no minute). Nacional XI (coach Juan Mujica): Rodolfo Rodríguez, José Hermes Moreira, Juan Carlos Blanco, Hugo de León, Washington González, Víctor Espárrago, Eduardo de la Peña, Arsenio Luzardo, Alberto Bica, Waldemar Victorino, Dardo Pérez; substitutes: none listed. Mauro Pastor captained Internacional, Juan Carlos Blanco Nacional. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1980-0806-copa-libertadores-1980-final-second-leg-nacional-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-08-06",
+    "effective": "1980-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1980-0806-copa-libertadores-1980-final-second-leg-nacional-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1980_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1980 final, second leg: Nacional 1-0 Internacional at Estadio Centenario, Montevideo. Referee Edilson Pérez (Peru); attendance 65,000. Goals: Waldemar Victorino 34' (Nacional). Nacional XI (coach Juan Martín Mugica): Rodolfo Rodríguez, José Hermes Moreira, Juan Carlos Blanco, Hugo de León, Washington González, Víctor Espárrago, Eduardo de la Peña, Arsenio Luzardo, Alberto Bica, Waldemar Victorino, Julio César Morales; substitutes: none listed. Internacional XI (coach Ênio Andrade): Gasperin, Toninho (Internacional), Mauro Pastor, Mauro Galvão, Cláudio Mineiro, Falcão, Batista, Jair (Internacional), Chico Spina, Adílson, Mário Sérgio; substitutes: Berreta (on; no minute; Jair substituted off, no minute). Nacional won the final 1-0 on aggregate (second title). Blanco captained Nacional, Mauro Pastor Internacional. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1981-0211-intercontinental-cup-1980-nottingham-forest-v-nacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-02-11",
+    "effective": "1981-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0211-intercontinental-cup-1980-nottingham-forest-v-nacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980_Intercontinental_Cup"
+    ],
+    "notes": "R-206: Intercontinental Cup 1980: Nottingham Forest 0-1 Nacional at National Stadium, Tokyo. Referee Abraham Klein (Israel); attendance 62,000. Goals: Victorino 10' (Nacional). Nottingham Forest XI (coach Brian Clough): Peter Shilton, Viv Anderson, Kenny Burns, Larry Lloyd, Frank Gray, Stuart Gray, Martin O'Neill, Raimondo Ponte, Trevor Francis, Ian Wallace, John Robertson (Forest); substitutes: Peter Ward (on 67' for Ponte), John McGovern and David Needham (no minute listed). Nacional XI (coach Juan Mujica): Rodolfo Rodríguez, José Hermes Moreira, Juan Carlos Blanco, Daniel Enríquez, Washington González, Denis Milar, Víctor Espárrago, Arsenio Luzardo, Alberto Bica, Waldemar Victorino, Julio César Morales; substitutes: none listed. The first Intercontinental Cup played as a single match at the neutral National Stadium in Tokyo (the venue of all later editions to 2001); man of the match Waldemar Victorino. Burns captained Nottingham Forest, Espárrago Nacional. The page lists the Nacional XI under an 'Assistant Referees' heading (layout error)."
+  },
+  {
+    "id": "press-1981-1123-copa-libertadores-1981-final-play-off-flamengo-v-cobreloa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-11-23",
+    "effective": "1981-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1123-copa-libertadores-1981-final-play-off-flamengo-v-cobreloa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1981 final, play-off: Flamengo 2-0 Cobreloa at Estadio Centenario, Montevideo. Referee Roque Cerullo (Uruguay); attendance 30,200. Goals: Zico 18', 79' (Flamengo). Flamengo XI (coach Paulo César Carpegiani): Raul Plassmann, Nei Dias, Marinho, Mozer, Júnior, Andrade, Leandro, Zico, Tita, Nunes, Adílio; substitutes: Anselmo (on 86' for Nunes; sent off 89'). Cobreloa XI (coach Vicente Cantatore): Oscar Wirth, Hugo Tabilo, Juan Páez, Mario Soto, Enzo Escobar, Eduardo Jiménez, Armando Alarcón, Víctor Merello, Héctor Puebla, Jorge Luis Siviero, Washington Olivera; substitutes: Oscar Muñoz (on 40' for Páez). Flamengo won the final on a play-off after 2-2 on points (13 Nov 1981 Flamengo 2-1 Cobreloa at the Maracanã, 20 Nov Cobreloa 1-0 Flamengo in Santiago). Cards: Nei Dias booked 75'; Andrade sent off 35'; Alarcón booked 5' and sent off 23' (second booking); Soto and Jiménez sent off 90'; Escobar booked 31'; Puebla booked 73'; Siviero booked 24'. Zico captained Flamengo, Soto Cobreloa. Team headings are swapped on the page; XIs assigned by nationality and manager. The page prints no line-ups for the two legs."
+  },
+  {
+    "id": "press-1981-1213-intercontinental-cup-1981-liverpool-v-flamengo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-13",
+    "effective": "1981-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1213-intercontinental-cup-1981-liverpool-v-flamengo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup"
+    ],
+    "notes": "R-206: Intercontinental Cup 1981: Liverpool 0-3 Flamengo at National Stadium, Tokyo. Referee Mario Rubio Vázquez (Mexico); attendance 62,000. Goals: Nunes 12', 41'; Adílio 34' (Flamengo). Liverpool XI (coach Bob Paisley): Bruce Grobbelaar, Phil Neal, Mark Lawrenson, Phil Thompson, Ray Kennedy, Alan Hansen, Kenny Dalglish, Terry McDermott, Graeme Souness, Sammy Lee, Craig Johnston; substitutes: David Johnson (on 51' for McDermott), Ronnie Whelan, Steve Ogrizovic, Alan Kennedy, Kevin Sheedy (bench, no minutes). Flamengo XI (coach Paulo César Carpegiani): Raul Plassmann, Leandro, Mozer, Júnior, Andrade, Tita, Adílio, Nunes, Zico, Lico, Marinho; substitutes: Figueiredo, Cantarele, Peu, Baroninho, Nei Dias (bench, no minutes). Squad numbers on the page: Liverpool 1 Grobbelaar, 2 Neal, 3 Lawrenson, 4 Thompson, 5 R. Kennedy, 6 Hansen, 7 Dalglish, 10 McDermott, 11 Souness, 14 Lee, 16 Johnston; Flamengo 1 Raul, 2 Leandro, 4 Mozer, 5 Júnior, 6 Andrade, 7 Tita, 8 Adílio, 9 Nunes, 10 Zico, 11 Lico, 13 Marinho. Thompson captained Liverpool, Zico Flamengo; man of the match Zico. Liverpool were the 1980-81 European Cup winners, Flamengo the 1981 Libertadores winners; both made their first appearance. Craig Johnston played his first match for Liverpool."
+  },
+  {
+    "id": "press-1982-1126-copa-libertadores-1982-final-first-leg-penarol-v-cobreloa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-11-26",
+    "effective": "1982-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1126-copa-libertadores-1982-final-first-leg-penarol-v-cobreloa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1982 final, first leg: Peñarol 0-0 Cobreloa at Estadio Centenario, Montevideo. Referee José de Assis Aragão (Brazil); attendance 55,248. Goals: none. Peñarol XI (coach Hugo Bagnulo): Gustavo Fernández, Víctor Diogo, Walter Olivera, Nelson Gutiérrez, Juan Vicente Morales, Mario Saralegui, Miguel Bossio, Jair (Peñarol), Ernesto Vargas, Fernando Morena, Walkir Silva; substitutes: Daniel Rodríguez (on 62' for Walkir Silva). Cobreloa XI (coach Vicente Cantatore): Oscar Wirth, Hugo Tabilo, Eduardo Gómez, Mario Soto, Enzo Escobar, Eduardo Jiménez, Armando Alarcón, Víctor Merello, Rubén Gómez, Jorge Luis Siviero, Washington Olivera; substitutes: Héctor Puebla (on 71' for Merello), Hugo Rubio (on 76' for Olivera). Morena booked 28'; Alarcón booked 11'; Olivera booked 70'. Walter Olivera captained Peñarol, Soto Cobreloa. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1982-1130-copa-libertadores-1982-final-second-leg-cobreloa-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-11-30",
+    "effective": "1982-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1130-copa-libertadores-1982-final-second-leg-cobreloa-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores"
+    ],
+    "notes": "R-206: Copa Libertadores 1982 final, second leg: Cobreloa 0-1 Peñarol at Estadio Nacional, Santiago. Referee Jorge Romero (Argentina); attendance 70,400. Goals: Fernando Morena 89' (Peñarol). Cobreloa XI (coach Vicente Cantatore): Oscar Wirth, Hugo Tabilo, Juan Páez, Mario Soto, Enzo Escobar, Eduardo Jiménez, Armando Alarcón, Víctor Merello, Héctor Puebla, Jorge Luis Siviero, Washington Olivera; substitutes: Sergio Martínez (on 57' for Tabilo), Juan Carlos Letelier (on 57' for Olivera). Peñarol XI (coach Hugo Bagnulo): Gustavo Fernández, Víctor Diogo, Walter Olivera, Nelson Gutiérrez, Juan Vicente Morales, Mario Saralegui, Miguel Bossio, Jair (Peñarol), Ernesto Vargas, Fernando Morena, Venancio Ramos; substitutes: Daniel Rodríguez (on 32' for Vargas). Peñarol won the final 1-0 on aggregate (fourth title). Jair booked 77'. Walter Olivera captained Peñarol, Soto Cobreloa. Team headings are swapped on the page; XIs assigned by nationality and manager."
+  },
+  {
+    "id": "press-1982-1212-intercontinental-cup-1982-aston-villa-v-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-12-12",
+    "effective": "1982-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-1212-intercontinental-cup-1982-aston-villa-v-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_Intercontinental_Cup"
+    ],
+    "notes": "R-206: Intercontinental Cup 1982: Aston Villa 0-2 Peñarol at National Stadium, Tokyo. Referee Luis Paulino Siles (Costa Rica); attendance 63,000. Goals: Jair 27', Silva 68' (Peñarol). Aston Villa XI (coach Tony Barton): Jimmy Rimmer, Mark Jones (Villa), Ken McNaught, Allan Evans, Gary Williams, Dennis Mortimer, Des Bremner, Gordon Cowans, Peter Withe, Gary Shaw, Tony Morley; substitutes: not listed. Peñarol XI (coach Hugo Bagnulo): Gustavo Fernández, Víctor Diogo, Walter Olivera, Nelson Gutiérrez, Juan Vicente Morales, Mario Saralegui, Miguel Bossio, Jair (Peñarol), Venancio Ramos, Fernando Morena, Walkir Silva; substitutes: not listed. Man of the match Jair. Mortimer captained Aston Villa, Walter Olivera Peñarol. Aston Villa were the 1981-82 European Cup winners and made their first appearance; it was Peñarol's fourth (winners 1961 and 1966, losers 1960)."
+  }
+]
