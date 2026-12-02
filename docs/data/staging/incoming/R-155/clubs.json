@@ -1,0 +1,38 @@
+[
+ {
+  "id": "galatasaray-sk",
+  "name": "Galatasaray",
+  "fullName": "Galatasaray Spor Kulübü",
+  "founded": 1905,
+  "country": "turkey",
+  "origin": "school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)"
+  ],
+  "notes": "R-155: founded in October 1905 (infobox 1 October; 30 October is the traditional date) in Istanbul by students of Galatasaray High School, Ali Sami Yen first president and member No. 1; first match a 2-0 win over Cadi-Keuy. Istanbul League titles 1908-09 to 1910-11, 1914-15, 1915-16, 1921-22, 1924-25 to 1926-27, 1928-29, 1930-31, 1948-49 (the page counts 11 or 12), National Division 1939. Played at Papazin Cayiri 1905-21, Taksim Stadium 1921-40, then Seref and Dolmabahce; Ali Sami Yen stadium opened 20 December 1964 (page: first 100,000 of 298,358 characters)."
+ },
+ {
+  "id": "fenerbahce-sk",
+  "name": "Fenerbahçe",
+  "fullName": "Fenerbahçe Spor Kulübü",
+  "founded": 1907,
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)"
+  ],
+  "notes": "R-155: founded officially on 3 May 1907 in Kadikoy, Istanbul, as Phener-Bagtche Association Football Club; Ziya Songulen first president. Joined the Istanbul League in 1908 (fifth), first cup 3-1 over Strugglers in 1910, league 1911-12 unbeaten, 1913-14, 1914-15, Friday League 1920-21 and 1922-23, General Harrington Cup 1923, National Division 1937, 1940, 1943, 1945, 1946, 1950. The page's 'home matches there since 1908' for Sukru Saracoglu is inconsistent and not used (page: first 100,000 of 291,891 characters)."
+ },
+ {
+  "id": "besiktas-jk",
+  "name": "Beşiktaş",
+  "fullName": "Beşiktaş Jimnastik Kulübü",
+  "founded": 1903,
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K."
+  ],
+  "notes": "R-155: the infobox gives 3 March 1903 as the founding of the gymnastics society; registered with the Ottoman authorities 13 January 1910; Mehmet Samil Shaplı first elected president; football began in August 1911 under Ahmed Serafettin. Istanbul league 1923-24, 1933-34, 1939-43, 1944-45, 1945-46; Turkish Championship 1934 (3-1 v Altay, 29 October); National Division 1941 (page lists 1944 and 1947; the National Division page also lists 1941). The page names no ground opening before 2016 (page: first 100,000 of 235,749 characters)."
+ }
+]
