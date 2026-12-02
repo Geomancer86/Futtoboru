@@ -10047,5 +10047,501 @@
     ],
     "notes": "R-33: Wikipedia (MediaWiki coordinates API).",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "alf-farman-1869",
+    "field": "born",
+    "old": "1869",
+    "new": "1869-04-25",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/farman_alfred.html"
+    ],
+    "notes": "mufcinfo: Alfred Henry Farman, born Kings Norton, Birmingham.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "willie-stewart-1870",
+    "field": "born",
+    "old": "1870",
+    "new": "1872-02-11",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/stewart_william_01.html"
+    ],
+    "notes": "mufcinfo: William Stewart, born Coupar Angus, half-back/inside-right, Newton Heath 1889-95; the staged year 1870 is replaced. Same man assumed (name + club).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-donaldson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-08-27",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/donaldson_robert.html"
+    ],
+    "notes": "mufcinfo: Robert Donaldson, born Greenend, Coatbridge, Newton Heath Aug 1891-Nov 1897.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-donaldson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/donaldson_robert.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-hood-1873",
+    "field": "born",
+    "old": "1873",
+    "new": "1873-04-11",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/hood_william.html"
+    ],
+    "notes": "mufcinfo: William Hood, born Perthshire.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-swift-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-02-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Swift_(footballer)"
+    ],
+    "notes": "George Harold Swift, full back, born Oakengates; Crewe, Wolves from 1891 (ever-present 1892-93).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "george-swift-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Swift_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-malpass-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-03-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Malpass"
+    ],
+    "notes": "William Malpass, born Wednesbury; Wolves 1891-99.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-malpass-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Malpass"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-butcher-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875-02-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Butcher"
+    ],
+    "notes": "Joseph Henry Butcher, born Willenhall; Wolves 1892-95.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-butcher-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Butcher"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-griffin-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-06-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer)"
+    ],
+    "notes": "Born Walsall; Walsall Town Swifts 1888-92, Wolves 1892-96.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "arthur-griffin-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Griffin_(footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1867-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "notes": "Rabbi Howell, born Dore, Sheffield; the page gives both 12 and 25 October 1867 (month kept).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-howlett-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-09",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Howlett"
+    ],
+    "notes": "Charles Howlett, born Glanford (Brigg); Gainsborough Trinity 1889-94, Sheffield United 1894-1903. NOTE: the page puts him at Sheffield United from 1894, not 1892-93 (the staged Sheffield United 1892-93 entry looks wrong).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "charlie-howlett-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Howlett"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "leon-boullemier-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Boullemier"
+    ],
+    "notes": "Leon Antonin L. Boullemier, born Stoke (year only); Stoke 1892-93, Port Vale 1893-94.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "leon-boullemier-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leon_Boullemier"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-08-16",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(Sunderland_footballer)"
+    ],
+    "notes": "William Dunlop, born Annbank; the page has Annbank to 1893, Sunderland 1893-99: probably not in Sunderland's 1892-93 squad.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-dunlop-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(Sunderland_footballer)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-gallacher-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-05-11",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+    ],
+    "notes": "Hugh Morgan \"Paddy\" Gallacher, born Galston; Preston 1890-92, Sheffield United 1892-94.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "hugh-gallacher-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "abe-hartley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-02-08",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abe_Hartley"
+    ],
+    "notes": "Abraham Hartley, born Dumbarton; Everton 1892-97.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "abe-hartley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abe_Hartley"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-beats-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-11-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Beats"
+    ],
+    "notes": "William Edwin Beats, born Wolstanton; Port Vale 1891-95, Wolves 1895-1903, England cap.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-beats-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Beats"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-mobley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1868-11-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Mobley"
+    ],
+    "notes": "Born Birmingham; Small Heath 1892-96.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "frank-mobley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Mobley"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-frail-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-03-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Frail"
+    ],
+    "notes": "Martin Joseph Frail, born Burslem; Port Vale 1891-94.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joe-frail-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Frail"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-mccrindle-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-09-28",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McCrindle"
+    ],
+    "notes": "Robert McCrindle, born Dreghorn; Port Vale 1889-94, Luton Town from 1894.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bob-mccrindle-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McCrindle"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-wigmore-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-02-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wigmore"
+    ],
+    "notes": "Born Pucklechurch; Sheffield United 1892-93, Worksop 1893-94, Sheffield United 1894-96.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "walter-wigmore-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wigmore"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bernard-pumfrey-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-05",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
+    ],
+    "notes": "Born Stirchley, Birmingham; Small Heath 1892-94 (month only).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "bernard-pumfrey-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Pumfrey"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-croxon-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Croxon"
+    ],
+    "notes": "William James F. Croxon, born West Ham; Millwall 1891-92, Sheffield United 1892-94.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "billy-croxon-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Croxon"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "meshach-dean-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870-03",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meshach_Dean"
+    ],
+    "notes": "Born Burslem (probably March 1870); Port Vale 1890-96.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "meshach-dean-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meshach_Dean"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "danny-mclaren-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1870",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_McLaren"
+    ],
+    "notes": "Daniel McLaren, born Lochee; Stoke 1892-93 (1 league app).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "danny-mclaren-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_McLaren"
+    ],
+    "applied": true
   }
 ]

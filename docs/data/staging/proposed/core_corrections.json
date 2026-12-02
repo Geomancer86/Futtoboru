@@ -1617,5 +1617,36 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Blundell_Park"
     ]
+  },
+  {
+    "record": "core people archie-goodall-1865",
+    "field": "born",
+    "current": "1865-01-03",
+    "proposed": "1864-06-19",
+    "detail": "national-football-teams.com Derby 1892/93: Archie Goodall born 19 Jun 1864 (Wikipedia: born Belfast 19 June 1864); the id keeps 1865.",
+    "sources": [
+      "https://www.national-football-teams.com/club/683/1892_1/Derby_County.html",
+      "https://en.wikipedia.org/wiki/Archie_Goodall"
+    ]
+  },
+  {
+    "record": "core people seth-powell-1862",
+    "field": "born",
+    "current": "1862",
+    "proposed": "1861-11-30",
+    "detail": "national-football-teams.com Burton Swifts 1892/93: Seth Powell (Wales) born 30 Nov 1861.",
+    "sources": [
+      "https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html"
+    ]
+  },
+  {
+    "record": "core people bob-roberts-1859",
+    "field": "born",
+    "current": "1859-04-09",
+    "proposed": "1859-04-25",
+    "detail": "national-football-teams.com Aston Villa 1892/93: goalkeeper Bob Roberts born 25 Apr 1859 (core 9 Apr 1859); same year, day differs.",
+    "sources": [
+      "https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html"
+    ]
   }
 ]

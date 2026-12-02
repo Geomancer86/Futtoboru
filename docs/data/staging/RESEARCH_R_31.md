@@ -37,3 +37,15 @@ Wikipedia 1892-93 season pages for Preston, Bolton, Forest, Wednesday, Burnley, 
 1. Walsall Town Swifts, Crewe, Northwich, Burton Swifts, Darwen 1892-93: Walsall FC history sites; Leicestershire Football Archive (R-33) covers Burton/Fosse.
 2. Preston/Burnley/Blackburn/Bolton/Wednesday: Wikipedia list pages beyond the truncation point (fetch with an offset), then the 25-99 apps tables for the clubs not yet read.
 3. FA Cup 1892-93 semi-final line-ups (Everton v Preston three games; Wolves v Blackburn) from englandfootballonline or club history sites.
+
+## Fold (R-31, 2026-12-01)
+- `incoming/R-31/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)

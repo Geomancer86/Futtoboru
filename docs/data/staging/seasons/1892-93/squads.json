@@ -8,7 +8,6 @@
       "tom-porteous-1865",
       "robert-smellie-1867",
       "john-auld-1862",
-      "billy-dunlop-1865",
       "will-gibson-1865",
       "jimmy-hannah-1868",
       "john-harvey-1865",
@@ -146,7 +145,6 @@
       "bob-hill-1865",
       "walter-hill-1865",
       "rab-howell-1865",
-      "charlie-howlett-1865",
       "e-lilley-1868",
       "will-lilley-1865",
       "arthur-mccabe-1865",
@@ -641,5 +639,60 @@
       "billy-heath-1865"
     ],
     "notes": "R-33: Rest of the League XI, 2 Apr 1893 (parent club Wednesbury Old Athletic). https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf"
+  },
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "fred-erentz-1865",
+      "andrew-mitchell-1865",
+      "alf-farman-1869",
+      "george-perrins-1873",
+      "willie-stewart-1870",
+      "bob-donaldson-1865",
+      "john-clements-1864",
+      "james-coupar-1869",
+      "jimmy-warner-1865",
+      "billy-hood-1873",
+      "tommy-fitzsimmons-1870",
+      "adam-carson-1865",
+      "james-colville-1865",
+      "john-davies-1865",
+      "william-mathieson-1865",
+      "james-brown-1865-2",
+      "joe-cassidy-1872",
+      "arthur-henrys-1865",
+      "james-hendry-1865",
+      "joseph-kinloch-1865",
+      "william-brady-1865"
+    ],
+    "notes": "1892-93 (16th, 18 pts; stayed up by winning the test match 5-2 v Small Heath on 27 Apr 1893): the 21 men of the mufcinfo season table https://www.mufcinfo.com/manupag/season/1892-1893 (Erentz 32 apps, Mitchell 32, Farman 31 apps 14 goals, Perrins 31, Stewart 30, Donaldson 28 apps 16 goals, Clements 27, Coupar 23, Warner 23, Hood 22, Fitzsimmons 21, Carson 13, Colville 10, Davies 9, Mathieson 8, Brown 7, Cassidy 6, Henrys 5, Hendry 2, Kinloch 1, Brady 1). Joins/leaves from the player pages. Jack Owen (national-football-teams.com: 3 apps) is not on the mufcinfo table: left out. Staged `willie-stewart-1870` taken to be William Stewart (born 11 Feb 1872 on mufcinfo): birth year proposed."
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "lewis-campbell-1864",
+      "albert-brown-1862",
+      "charlie-athersmith-1865",
+      "jack-devey-1866",
+      "dennis-hodgetts-1863",
+      "jimmy-cowan-1868",
+      "charlie-hare-1865",
+      "bill-dunning-1865",
+      "bob-chatt-1865",
+      "jack-ramsay-1865",
+      "peter-dowds-1871",
+      "jock-fleming-1865",
+      "george-a-davis-1865",
+      "james-logan-1865",
+      "fred-burton-1865-2",
+      "bob-roberts-1859",
+      "david-skea-1865",
+      "will-devey-1866",
+      "albert-woolley-1865",
+      "arthur-stokes-1865"
+    ],
+    "notes": "1892-93 (4th, 35 pts; FA Cup first round). The 20 men named in the text of the Wikipedia season page https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season (no squad table or line-ups there) plus Walter Evans (16 apps), Daniel Paton (1) and the apps of Roberts, Cowan, Dowds, Devey, Hodgetts, Athersmith, Logan on the national-football-teams.com table https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html. avfchistory.co.uk (now avdb.co.uk) player pages confirm Roberts (4 apps), Stokes (13), Fleming (4), Logan (15, 7 goals), Dowds (20, 2 goals) and Burton (joined from Walsall Town 1892); its match pages show no line-ups. Fleming and Ramsay played their last game in the 0-5 defeat at Bolton (avdb.co.uk/game/150). Bob Roberts is taken to be core `bob-roberts-1859` (NFT: 25 Apr 1859; core: 9 Apr 1859), unsure. Howard Spencer is not here (joined 1894, despite the Wikipedia list span). PM: Evans and Paton (sourced only from national-football-teams.com, reached around its bot check) removed."
   }
 ]
