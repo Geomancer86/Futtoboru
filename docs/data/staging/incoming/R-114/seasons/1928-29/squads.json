@@ -1,0 +1,36 @@
+[
+  {
+    "club": "kilmarnock",
+    "players": [
+      "hugh-mclaren-1865",
+      "hugh-morton-1902",
+      "jimmy-williamson-1865",
+      "jock-aitken-1897",
+      "jock-mcewan-1865",
+      "joe-nibloe-1903",
+      "mattha-smith-1865",
+      "peerie-cunningham-1865",
+      "sam-clemie-1865",
+      "tom-robertson-1865-5",
+      "willie-connell-1865"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1929 Scottish Cup final win over Rangers. Source: https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "bob-hamilton-1907",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "jimmy-fleming-1901",
+      "jock-buchanan-1899",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906",
+      "tommy-muirhead-1897",
+      "tully-craig-1895"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1929 Scottish Cup final. Source: https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+  }
+]

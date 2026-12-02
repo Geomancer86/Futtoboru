@@ -1,0 +1,38 @@
+[
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "bob-hamilton-1907",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "james-marshall-1908",
+      "jimmy-fleming-1901",
+      "jock-buchanan-1899",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906",
+      "tully-craig-1895",
+      "whitey-mcdonald-1902",
+      "willie-nicholson-1865"
+    ],
+    "notes": "R-114: the 12 men of the 1930 Scottish Cup final and replay (Whitey McDonald and Alan Morton replaced Jock Buchanan and Willie Nicholson in the replay); not a full squad. Source: https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "alec-elliott-1865",
+      "alex-lambie-1865",
+      "bobby-grove-1865",
+      "davie-ness-1865",
+      "eddie-mcleod-1865",
+      "george-boardman-1865",
+      "jimmy-rae-1907",
+      "john-jackson-1906",
+      "john-torbet-1903",
+      "johnny-ballantyne-1899",
+      "stewart-calderwood-1865"
+    ],
+    "notes": "R-114: the XI only (not a full squad), unchanged in the 1930 final and replay. Source: https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+  }
+]
