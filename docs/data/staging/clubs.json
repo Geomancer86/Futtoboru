@@ -13537,5 +13537,343 @@
       "https://en.wikipedia.org/wiki/1990_African_Cup_Winners%27_Cup"
     ],
     "notes": "R-223: Nigerian club. 1990 African Cup Winners' Cup winners (first title): 3-0 at the Surulere National Stadium, Lagos, on 24 November 1990 (30,000; Edema Fuludu 38' pen., Agum 84', Igwilo 89') and 1-1 at Stade El Menzah, Tunis, on 8 December (50,000; Angwe 36'), 4-1 on aggregate over Club Africain; semi-final 7-3 on aggregate over Desportivo Maputo. City and founding date not printed on the page read."
+  },
+  {
+    "id": "esteghlal-fc",
+    "name": "Esteghlal",
+    "fullName": "Esteghlal Football Club",
+    "country": "iran",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Asian_Club_Championship",
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Asian_Club_Championship"
+    ],
+    "notes": "R-228: Tehran club (city not printed on the pages read); Asian Club Championship winners 1990-91, finalists 1991-92."
+  },
+  {
+    "id": "al-hilal-saudi-arabia",
+    "name": "Al-Hilal",
+    "fullName": "Al-Hilal Saudi Football Club",
+    "country": "saudi-arabia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Asian_Club_Championship"
+    ],
+    "notes": "R-228: Saudi club (city not printed on the page read); Asian Club Championship winners 1991-92."
+  },
+  {
+    "id": "pas-tehran-fc",
+    "name": "PAS Tehran",
+    "fullName": "PAS Tehran Football Club",
+    "country": "iran",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Asian_Club_Championship"
+    ],
+    "notes": "R-228: Iranian club; Asian Club Championship winners 1992-93 (first Asian title as printed)."
+  },
+  {
+    "id": "thai-farmers-bank-fc",
+    "name": "Thai Farmers Bank",
+    "fullName": "Thai Farmers Bank Football Club",
+    "country": "thailand",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Asian_Club_Championship"
+    ],
+    "notes": "R-228: Thai club; Asian Club Championship winners 1993-94, their first Asian title as printed; the tournament was played in Bangkok."
+  },
+  {
+    "id": "oman-club",
+    "name": "Oman Club",
+    "fullName": "Oman Club",
+    "country": "oman",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Asian_Club_Championship"
+    ],
+    "notes": "R-228: Omani club; finalist of the 1993-94 Asian Club Championship."
+  },
+  {
+    "id": "club-africain",
+    "name": "Club Africain",
+    "fullName": "Club Africain",
+    "country": "tunisia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-228: Tunis club (Stade El Menzah staged the home leg); African Cup of Champions Clubs winners 1991."
+  },
+  {
+    "id": "wydad-ac",
+    "name": "Wydad AC",
+    "fullName": "Wydad Athletic Club",
+    "country": "morocco",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-228: Casablanca club (Stade Mohamed V staged the home leg); African Cup of Champions Clubs winners 1992, their first CAF club title as printed."
+  },
+  {
+    "id": "esperance-de-tunis",
+    "name": "Esperance de Tunis",
+    "fullName": "Esperance Sportive de Tunis",
+    "country": "tunisia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-228: Tunis club; African Cup of Champions Clubs winners 1994, their first African title as printed."
+  },
+  {
+    "id": "power-dynamos-fc",
+    "name": "Power Dynamos",
+    "fullName": "Power Dynamos Football Club",
+    "country": "zambia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-228: Zambian club; African Cup Winners' Cup winners 1991."
+  },
+  {
+    "id": "kashima-antlers",
+    "name": "Kashima Antlers",
+    "fullName": "Kashima Antlers",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A"
+    ],
+    "notes": "R-228: Original J.League club (1993), Kashima, Ibaraki; Kashima Soccer Stadium, capacity 37,638 as printed on the 1993 page; head coach Masakatsu Miyamoto in 1993."
+  },
+  {
+    "id": "shimizu-s-pulse",
+    "name": "Shimizu S-Pulse",
+    "fullName": "Shimizu S-Pulse",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+    ],
+    "notes": "R-228: Original J.League club (1993), Shimizu-ku, Shizuoka; Nihondaira Sports Stadium, capacity 20,248 as printed; head coach Emerson Leao in 1993."
+  },
+  {
+    "id": "gamba-osaka",
+    "name": "Gamba Osaka",
+    "fullName": "Gamba Osaka",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+    ],
+    "notes": "R-228: Original J.League club (1993), Osaka; Osaka Expo '70 Stadium, capacity 21,000 as printed; head coach Kunishige Kamamoto in 1993."
+  },
+  {
+    "id": "yokohama-flugels",
+    "name": "Yokohama Flugels",
+    "fullName": "Yokohama Flugels",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+      "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A"
+    ],
+    "notes": "R-228: Original J.League club (1993), Yokohama (Mitsuzawa Stadium, shared with Yokohama Marinos, capacity 15,454 as printed); head coach Shu Kamo in 1993."
+  },
+  {
+    "id": "sanfrecce-hiroshima",
+    "name": "Sanfrecce Hiroshima",
+    "fullName": "Sanfrecce Hiroshima",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+    ],
+    "notes": "R-228: Original J.League club (1993), Hiroshima; Hiroshima stadium capacity 13,800 as printed; head coach Stuart Baxter in 1993."
+  },
+  {
+    "id": "nagoya-grampus-eight",
+    "name": "Nagoya Grampus Eight",
+    "fullName": "Nagoya Grampus Eight",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_J.League",
+      "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+    ],
+    "notes": "R-228: Original J.League club (1993), Nagoya; Paloma Mizuho Rugby Stadium, capacity 11,900 as printed; head coach Ryuzo Hiraki in 1993."
+  },
+  {
+    "id": "colorado-foxes",
+    "name": "Colorado Foxes",
+    "fullName": "Colorado Foxes",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_American_Professional_Soccer_League_season",
+      "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
+      "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-228: American Professional Soccer League club, Englewood, Colorado; APSL champions 1992 and 1993."
+  },
+  {
+    "id": "montreal-impact-apsl",
+    "name": "Montreal Impact",
+    "fullName": "Montreal Impact",
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
+      "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-228: APSL club, Montreal; 1994 champions (first title as printed). Separate from the NASL `montreal-manic`."
+  },
+  {
+    "id": "vancouver-86ers",
+    "name": "Vancouver 86ers",
+    "fullName": "Vancouver 86ers",
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
+      "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-228: APSL club, Vancouver (Swangard Stadium); 1993 premiers (first as printed)."
+  },
+  {
+    "id": "los-angeles-salsa",
+    "name": "Los Angeles Salsa",
+    "fullName": "Los Angeles Salsa",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season",
+      "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-228: APSL club, Los Angeles area (Titan Stadium, Fullerton); finalist 1993."
+  },
+  {
+    "id": "seattle-sounders-apsl",
+    "name": "Seattle Sounders",
+    "fullName": "Seattle Sounders",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+    ],
+    "notes": "R-228: APSL club, Seattle (Memorial Stadium); 1994 premiers (first as printed). Separate from the NASL `seattle-sounders-nasl`."
+  },
+  {
+    "id": "tecos-uag",
+    "name": "Tecos",
+    "fullName": "Tecos de la Universidad Autonoma de Guadalajara",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-228: Guadalajara-area Mexican club; Primera Division champions 1993-94 (first title as printed)."
+  },
+  {
+    "id": "santos-laguna",
+    "name": "Santos Laguna",
+    "fullName": "Club Santos Laguna",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-228: Torreon club; 1993-94 Primera Division finalist."
+  },
+  {
+    "id": "shooting-stars-sc",
+    "name": "Shooting Stars",
+    "fullName": "Shooting Stars Sports Club",
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_CAF_Cup"
+    ],
+    "notes": "R-228: Nigerian club; CAF Cup winners 1992 (first title as printed)."
+  },
+  {
+    "id": "stella-club-d-adjame",
+    "name": "Stella Club d'Adjamé",
+    "fullName": "Stella Club d'Adjamé",
+    "country": "ivory-coast",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_CAF_Cup"
+    ],
+    "notes": "R-228: Ivorian club; CAF Cup winners 1993 (first title as printed)."
+  },
+  {
+    "id": "bendel-insurance-fc",
+    "name": "Bendel Insurance",
+    "fullName": "Bendel Insurance Football Club",
+    "country": "nigeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_CAF_Cup"
+    ],
+    "notes": "R-228: Nigerian club; CAF Cup winners 1994 (first title as printed)."
+  },
+  {
+    "id": "dc-motema-pembe",
+    "name": "DC Motema Pembe",
+    "fullName": "Daring Club Motema Pembe",
+    "country": "democratic-republic-of-the-congo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_African_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-228: Kinshasa club; African Cup Winners' Cup winners 1994 (first title in the competition as printed)."
+  },
+  {
+    "id": "kocaelispor",
+    "name": "Kocaelispor",
+    "fullName": "Kocaelispor",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_1.Lig",
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_1.Lig"
+    ],
+    "notes": "R-228: Turkish club; 4th in the 1992-93 1.Lig."
+  },
+  {
+    "id": "sariyer-sk",
+    "name": "Sariyer",
+    "fullName": "Sariyer Spor Kulubu",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_1.Lig",
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_1.Lig"
+    ],
+    "notes": "R-228: Istanbul-area Turkish club (district not printed on the pages read); 4th in the 1990-91 1.Lig, relegated 1993-94."
+  },
+  {
+    "id": "samsunspor",
+    "name": "Samsunspor",
+    "fullName": "Samsunspor",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_1.Lig",
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_1.Lig"
+    ],
+    "notes": "R-228: Turkish club (Samsun); relegated in 1991-92, 5th in 1993-94."
   }
 ]

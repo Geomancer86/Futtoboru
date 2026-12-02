@@ -550,3 +550,4 @@
 - 2026-12-02 · MERGE · R-225 @ ed074c32, folded · Scotland/Wales/Ireland 1990-94; validate 0 errors. CLAIM R-228 rest of the world 1990-94.
 - 2026-12-02 · MERGE · R-226 @ e22ef7a0 (partial), folded · South America 1991-94; validate 0 errors. CLAIM R-229 South America 1991-94 follow-up.
 - 2026-12-02 · MERGE · R-227 @ 2c97d4ea, folded · continental Europe 1990-94; validate 0 errors. CLAIM R-230 1994 World Cup.
+- 2026-12-02 · MERGE · R-228 @ d30ea92a, folded · rest of the world 1990-94; validate 0 errors. CLAIM R-231 England 1994-98.

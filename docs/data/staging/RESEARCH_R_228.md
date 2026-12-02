@@ -41,3 +41,13 @@ en.wikipedia pages (1992 Olympics main + squads, 1992 Asian Cup, AFCON 1992/1994
 1. J.League 1993 first-season match results and XIs (Japanese page match listing beyond the fetch window); Emperor's Cup finals with dates.
 2. AFC Asian Cup 1992, AFCON 1992/1994 and Gold Cup squads pages for births (squads pages), then Wikidata for the finalists' men.
 3. Turkish Cup, Israeli State Cup, Asian Cup Winners' Cup 1990-94, Mexico Copa and liguilla legs from a Spanish or RSSSF page.
+
+## Fold (R-228, 2026-12-02)
+- `incoming/R-228/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 200 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 51 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `albert-ferrer-1970` differs from the top-level record (top-level kept, sources/notes merged)
