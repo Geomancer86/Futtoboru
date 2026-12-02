@@ -1183,7 +1183,7 @@
     "lastName": "Banks",
     "born": "1865-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Francis_Banks"
@@ -1196,7 +1196,7 @@
     "lastName": "Barton",
     "born": "1862",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Archibald_Barton"
@@ -1209,7 +1209,7 @@
     "lastName": "Clarke",
     "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Edward_Clarke_(footballer)"
@@ -1220,11 +1220,12 @@
     "id": "thomas-davenport-1865",
     "firstName": "Thomas",
     "lastName": "Davenport",
-    "born": "1865",
+    "born": "1860",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Thomas_Davenport_(footballer)"
     ],
     "notes": "Named on the season page; no birth year found, estimated."
   },
@@ -1234,7 +1235,7 @@
     "lastName": "Hallam",
     "born": "1869-06-26",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Jack_Hallam_(footballer)",
@@ -1261,11 +1262,12 @@
     "id": "billy-pratt-1865",
     "firstName": "Billy",
     "lastName": "Pratt",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Pratt_(footballer,_born_1872)"
     ],
     "notes": "Named on the season page; no birth year found, estimated."
   },
@@ -1275,7 +1277,7 @@
     "lastName": "Walton",
     "born": "1871-08-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
       "https://en.wikipedia.org/wiki/Billy_Walton"
@@ -2287,9 +2289,11 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/18890309.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season",
+      "https://en.wikipedia.org/wiki/John_McVicker"
     ],
-    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Ireland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Scotland (0-7, Glasgow). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked)."
+    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Ireland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Scotland (0-7, Glasgow). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked). Merged duplicate john-mcvicker-1865. Defender 2 apps 1891-92. Possibly john-mcvicker-1868 (Accrington): not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
   {
     "id": "neil-mccallum-1868",
@@ -3249,11 +3253,12 @@
     "id": "charlie-partridge-1865",
     "firstName": "Charlie",
     "lastName": "Partridge",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Charles_Partridge_(footballer)"
     ],
     "notes": "Goalkeeper, 3 apps. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -3338,11 +3343,12 @@
     "id": "arthur-turner-1865",
     "firstName": "Arthur",
     "lastName": "Turner",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Turner_(footballer,_born_1867)"
     ],
     "notes": "Forward, 1 app. Small Heath 1890-91 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -3428,11 +3434,12 @@
     "id": "walter-brown-1865",
     "firstName": "Walter",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Walter_Brown_(footballer,_born_1867)"
     ],
     "notes": "Forward, 3 apps. Small Heath 1891-92 appearances table. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -3580,12 +3587,13 @@
     "id": "david-weir-1865",
     "firstName": "David",
     "lastName": "Weir",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
+    "born": "1863-08-29",
+    "country": "england",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Ardwick_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Ardwick_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Davie_Weir_(footballer)"
     ],
     "notes": "Forward 18 apps 1891-92; also 1890 FA Cup tie. Possibly david-weir-1863 (Bolton 1888-89): not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
@@ -3685,18 +3693,6 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
     ],
     "notes": "Defender 4 apps 1891-92. Possibly archibald-ferguson-1863: not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
-  },
-  {
-    "id": "john-mcvicker-1865",
-    "firstName": "John",
-    "lastName": "McVicker",
-    "born": "1865",
-    "country": "ireland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
-    ],
-    "notes": "Defender 2 apps 1891-92. Possibly john-mcvicker-1868 (Accrington): not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
   {
     "id": "harry-withington-1868",
@@ -15079,11 +15075,12 @@
     "id": "albert-skinner-1865",
     "firstName": "Albert",
     "lastName": "Skinner",
-    "born": "1865",
+    "born": "1868",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Albert_Skinner"
     ],
     "notes": "Full back; Burslem Port Vale 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15179,11 +15176,12 @@
     "id": "arthur-pimlott-1865",
     "firstName": "Arthur",
     "lastName": "Pimlott",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Pimlott"
     ],
     "notes": "Forward; Burslem Port Vale 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15204,11 +15202,12 @@
     "id": "arthur-watson-1865",
     "firstName": "Arthur",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season",
+      "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931)"
     ],
     "notes": "Forward; Sheffield United 1892-93 (24 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15545,11 +15544,12 @@
     "id": "fred-jones-1865",
     "firstName": "Fred",
     "lastName": "Jones",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1867-01",
+    "country": "wales",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Fred_Jones_(footballer,_born_1867)"
     ],
     "notes": "Full back; Small Heath 1892-93 (9 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15654,11 +15654,12 @@
     "id": "george-youds-1865",
     "firstName": "George",
     "lastName": "Youds",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/George_Youds"
     ],
     "notes": "Full back; Burslem Port Vale 1892-93 (2 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15666,11 +15667,12 @@
     "id": "harry-edwards-1865",
     "firstName": "Harry",
     "lastName": "Edwards",
-    "born": "1865",
+    "born": "1872-09-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/Harry_Edwards_(English_footballer)"
     ],
     "notes": "Forward; Small Heath 1892-93 (5 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -15899,11 +15901,12 @@
     "id": "jimmy-scarratt-1865",
     "firstName": "Jimmy",
     "lastName": "Scarratt",
-    "born": "1865",
+    "born": "1868",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Jimmy_Scarratt"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (23 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16048,11 +16051,12 @@
     "id": "john-nash-1865",
     "firstName": "John",
     "lastName": "Nash",
-    "born": "1865",
+    "born": "1867-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Nash_(footballer)"
     ],
     "notes": "Forward; Burslem Port Vale 1892-93 (2 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16108,11 +16112,12 @@
     "id": "jos-randles-1865",
     "firstName": "Jos",
     "lastName": "Randles",
-    "born": "1865",
+    "born": "1865-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Jos_Randles"
     ],
     "notes": "Half back; Burslem Port Vale 1892-93 (2 apps). No birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -16159,11 +16164,12 @@
     "id": "levi-higginson-1865",
     "firstName": "Levi",
     "lastName": "Higginson",
-    "born": "1865",
+    "born": "1867",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/Levi_Higginson"
     ],
     "notes": "Goalkeeper; Burslem Port Vale 1892-93 (1 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },

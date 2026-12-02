@@ -28,3 +28,8 @@ The WebFetch summariser sometimes garbled extracts (Bob Hill given as Glentoran/
 1. Sheffield Wednesday, Preston, Derby, Wolves, Stoke, Notts County categories for the remaining placeholders (same targeted-range method).
 2. A heritage-site pass (Port Vale "Vale Park Beautiful", Small Heath Alliance) for the 40 men with pages but no birth.
 3. Dedupe check: john-mcvicker-1865 into john-mcvicker-1868 and david-weir-1865 into david-weir-1863 (if that id exists), both now sourced to Wikipedia pages naming Ardwick.
+
+## Fold (R-53, 2026-12-01)
+- `incoming/R-53/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `proposed/staging_corrections.json`: 41 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

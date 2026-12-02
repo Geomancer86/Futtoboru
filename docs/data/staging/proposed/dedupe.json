@@ -618,5 +618,15 @@
       "https://en.wikipedia.org/wiki/Harry_Thickitt"
     ],
     "notes": "R-49: Two spellings of one Sheffield United man (Henry Thickitt, b. 1872, Hexthorpe)."
+  },
+  {
+    "keep": "john-mcvicker-1868",
+    "drop": "john-mcvicker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McVicker"
+    ],
+    "notes": "R-53: same man (Ardwick)",
+    "applied": true
   }
 ]
