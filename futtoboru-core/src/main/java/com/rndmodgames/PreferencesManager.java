@@ -44,6 +44,8 @@ public class PreferencesManager {
 	public static final String GAME_SHOW_FIGURES_PREF = "game.show_figures";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
+	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
+	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -236,6 +238,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setStop(rule, stop);
 		updateUserPreference(GAME_STOP_PREF + rule.id(), stop ? ENABLED : DISABLED);
+	}
+
+	/** MD-02c: the saved match feed level; EXTENDED when none or unknown */
+	public com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel getFeedLevel() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.parseFeedLevel(prefs.getString(GAME_FEED_LEVEL_PREF, null));
+	}
+
+	/** MD-02c: saves the match feed level and applies it at once */
+	public void updateFeedLevel(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel level) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setFeedLevel(level);
+		updateUserPreference(GAME_FEED_LEVEL_PREF, com.rndmodgames.futtoboru.system.GameOptions.feedLevel().name());
 	}
 
 	/**

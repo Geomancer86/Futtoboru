@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
 
 /**
  * DESK-01d: the player's gameplay options, global (not per save, like the other settings): which kinds of letter stop
@@ -34,6 +35,9 @@ public final class GameOptions {
 
     private static final Set<StopRule> STOPS = EnumSet.allOf(StopRule.class);
     private static boolean showFigures;
+    /** MD-02c: what the match feed prints (key / extended / full); extended by default */
+    public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
+    private static MatchEventLevel feedLevel = DEFAULT_FEED_LEVEL;
 
     private GameOptions() {
     }
@@ -44,6 +48,27 @@ public final class GameOptions {
 
     public static void setShowFigures(boolean show) {
         showFigures = show;
+    }
+
+    public static MatchEventLevel feedLevel() {
+        return feedLevel;
+    }
+
+    /** MD-02c: null keeps the default */
+    public static void setFeedLevel(MatchEventLevel level) {
+        feedLevel = level == null ? DEFAULT_FEED_LEVEL : level;
+    }
+
+    /** MD-02c: a saved feed level ("KEY", "EXTENDED", "FULL"), the default when null or unknown */
+    public static MatchEventLevel parseFeedLevel(String saved) {
+        if (saved != null) {
+            for (MatchEventLevel level : MatchEventLevel.values()) {
+                if (level.name().equalsIgnoreCase(saved.trim())) {
+                    return level;
+                }
+            }
+        }
+        return DEFAULT_FEED_LEVEL;
     }
 
     public static boolean stopsFor(StopRule rule) {
@@ -105,6 +130,7 @@ public final class GameOptions {
             return;
         }
         showFigures = preferences.getShowFigures();
+        feedLevel = preferences.getFeedLevel();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -113,6 +139,7 @@ public final class GameOptions {
     /** tests */
     public static void reset() {
         showFigures = false;
+        feedLevel = DEFAULT_FEED_LEVEL;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }
