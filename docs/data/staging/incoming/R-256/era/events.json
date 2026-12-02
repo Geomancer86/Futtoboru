@@ -1217,5 +1217,741 @@
       "https://en.wikipedia.org/wiki/2005%E2%80%9306_First_League_of_Serbia_and_Montenegro"
     ],
     "notes": "R-256: First League of Serbia and Montenegro 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Red Star Belgrade 30 25-3-2 73-23 78 pts [(C)]; 2 Partizan 30 22-5-3 53-17 71 pts [[a]]; 3 Voždovac 30 15-6-9 52-38 51 pts; 4 Hajduk Kula 30 13-11-6 41-26 50 pts [[a]]; 5 Zeta 30 14-5-11 42-36 47 pts; 6 OFK Beograd 30 13-5-12 35-29 44 pts [[a]]; 7 Borac Čačak 30 12-8-10 32-27 44 pts; 8 Budućnost Banatski Dvor 30 13-5-12 34-31 44 pts; 9 Vojvodina 30 11-10-9 28-27 43 pts; 10 Zemun 30 11-8-11 34-39 41 pts; 11 Smederevo 30 11-6-13 30-37 39 pts; 12 Javor Ivanjica 30 8-8-14 22-35 32 pts [(R)]; 13 Rad 30 9-4-17 27-35 31 pts [(R)]; 14 Budućnost Podgorica 30 6-10-14 24-43 25 pts [[b]]; 15 Obilić 30 3-6-21 23-53 15 pts [(R)]; 16 Jedinstvo Bijelo Polje 30 3-2-25 18-72 11 pts. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Budućnost Podgorica 25 points vs 28 from 3W+D. Champions Red Star Belgrade (25th domestic title); top scorer Srđan Radonjić (Partizan) 20 goals; relegated: Javor Ivanjica, Rad, Obilić. Footnotes as printed: [a] OFK Beograd qualified for the 2006-07 UEFA Cup as 2005-06 Serbia and Montenegro Cup runners-up; [b] Budućnost Podgorica \"were deducted 3 points due to leaving the pitch in protest\" 11 minutes before full time in their March 2006 match v FK Zeta (the row is printed 25 points = 28 less 3). Season dates not printed. Jedinstvo Bijelo Polje is printed without a relegation flag. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030531-hungary-hungarian-nemzeti-bajnoksag-i-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-hungary-hungarian-nemzeti-bajnoksag-i-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-256: Hungarian Nemzeti Bajnokság I (championship playoff, then relegation playoff) 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 MTK Hungária 32 20-6-6 59-34 66 pts [(C)]; 2 Ferencváros 32 19-7-6 50-24 64 pts; 3 Debrecen 32 13-14-5 57-38 53 pts; 4 Újpest 32 15-7-10 54-41 52 pts; 5 Siófok 32 12-11-9 46-44 47 pts; 6 Győr 32 9-9-14 41-50 36 pts; || 7 Zalaegerszeg 32 15-8-9 62-49 53 pts; 8 Videoton 32 11-7-14 46-41 40 pts; 9 Sopron 32 9-9-14 47-54 36 pts; 10 Békéscsaba 32 9-5-18 42-71 32 pts; 11 Kispest Honvéd 32 8-5-19 43-66 29 pts [(R)]; 12 Dunaferr 32 4-8-20 37-72 20 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions MTK Hungária (MTK Budapest); top scorer Krisztián Kenesei (Zalaegerszegi TE) 23 goals; relegated: Kispest Honvéd and Dunaferr. Two playoff tables of 6 as printed (positions 1-6 championship playoff, 7-12 relegation playoff; no single combined table). Season dates printed 26 July 2002 to 31 May 2003 (the page gives no separate match dates). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040527-hungary-hungarian-nemzeti-bajnoksag-i-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-27",
+    "effective": "2004-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040527-hungary-hungarian-nemzeti-bajnoksag-i-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-256: Hungarian Nemzeti Bajnokság I (championship playoff, then relegation playoff) 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Ferencváros 32 16-9-7 44-30 57 pts [(C)]; 2 Újpest 32 15-11-6 48-29 56 pts; 3 Debrecen 32 16-8-8 51-32 56 pts; 4 Siófok 32 14-8-10 34-24 50 pts [(R)]; 5 Sopron 32 13-9-10 53-42 48 pts; 6 MTK Hungária 32 11-11-10 42-40 44 pts; || 7 Pécs 32 9-13-10 36-37 40 pts; 8 Videoton 32 10-10-12 55-51 40 pts; 9 Zalaegerszeg 32 11-6-15 45-47 39 pts; 10 Győr 32 10-6-16 36-54 36 pts; 11 Békéscsaba 32 8-8-16 36-50 32 pts [(O)]; 12 Haladás 32 4-11-17 19-63 23 pts [(O)(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Ferencváros; top scorer Mihály Tóth (FC Sopron) 17 goals; relegated: Siófok and Haladás (per the infobox; both marked (R) in the tables). Two playoff tables of 6 as printed; Békéscsaba marked (O) and Haladás (O, R). Season dates printed 25 July 2003 to 27 May 2004 (no separate match dates). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050526-hungary-hungarian-nemzeti-bajnoksag-i-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-26",
+    "effective": "2005-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050526-hungary-hungarian-nemzeti-bajnoksag-i-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-256: Hungarian Nemzeti Bajnokság I 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Debrecen 30 19-5-6 57-25 62 pts [(C)]; 2 Ferencváros 30 17-5-8 56-31 56 pts; 3 MTK Budapest 30 16-9-5 47-26 56 pts [[a]]; 4 Újpest 30 15-10-5 60-34 55 pts; 5 Győr 30 16-6-8 44-32 54 pts; 6 Zalaegerszeg 30 13-5-12 48-45 44 pts; 7 Sopron 30 11-9-10 44-44 42 pts; 8 Fehérvár 30 11-10-9 44-36 40 pts [[b]]; 9 Diósgyőr 30 11-4-15 39-45 37 pts; 10 Pécs 30 9-9-12 33-35 36 pts; 11 Budapest Honvéd 30 10-5-15 37-58 35 pts; 12 Kaposvár 30 8-10-12 34-47 34 pts; 13 Vasas 30 10-3-17 34-48 33 pts; 14 Lombard Pápa 30 8-6-16 40-47 30 pts; 15 Nyíregyháza 30 5-11-14 38-63 26 pts [(R)]; 16 Békéscsaba 30 4-7-19 26-65 4 pts [[c](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: MTK Budapest 56 points vs 57 from 3W+D; Fehérvár 40 points vs 43 from 3W+D; Békéscsaba 4 points vs 19 from 3W+D. Champions Debrecen; top scorer Tomáš Medveď (Lombard Pápa) 18 goals; relegated: Nyíregyháza and Békéscsaba. First match 7 August 2004, last 26 May 2005 as printed. Deductions as printed in the footnotes: [a] MTK Budapest \"Deducted 1 points\"; [b] Fehérvár \"Deducted 3 points\"; [c] Békéscsaba \"Deducted 15 points\" (the rows are printed with the deductions already in them). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060603-hungary-hungarian-nemzeti-bajnoksag-i-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-06-03",
+    "effective": "2006-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060603-hungary-hungarian-nemzeti-bajnoksag-i-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-256: Hungarian Nemzeti Bajnokság I 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Debrecen 30 20-8-2 69-34 68 pts [(C)]; 2 Újpest 30 20-5-5 74-37 65 pts [[a]]; 3 Fehérvár 30 19-7-4 52-24 64 pts; 4 MTK 30 18-6-6 65-33 60 pts; 5 Tatabánya 30 11-8-11 46-45 41 pts; 6 Ferencváros 30 10-11-9 43-38 41 pts [[b](R)]; 7 Kaposvár 30 10-7-13 35-41 37 pts; 8 Diósgyőr 30 10-7-13 33-44 37 pts; 9 Győr 30 9-9-12 47-50 36 pts; 10 Sopron 30 9-8-13 39-39 35 pts; 11 Zalaegerszeg 30 9-8-13 42-47 35 pts; 12 Pécs 30 8-9-13 37-41 33 pts; 13 Honvéd 30 8-9-13 33-52 33 pts; 14 Rákospalota 30 7-5-18 30-59 26 pts; 15 Vasas 30 5-10-15 32-47 25 pts; 16 Pápa 30 5-7-18 30-76 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Debrecen; top scorer Péter Rajczi (Újpest) 23 goals; relegated: Lombard Pápa and Ferencváros (Ferencváros \"failed to comply with UEFA licensing rules\", note [b] as printed). First match 30 July 2005 and last 3 June 2006 per the infobox; the article text says the season ended 2 June 2006. Note [a] on Újpest: Videoton FC Fehérvár won the 2005-06 Hungarian Cup and took the UEFA Cup place instead. Ferencváros is marked (R) in 6th place on 41 points. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030531-bulgaria-bulgarian-a-pfg-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-bulgaria-bulgarian-a-pfg-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_A_PFG"
+    ],
+    "notes": "R-256: Bulgarian A PFG 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 CSKA Sofia 26 21-3-2 67-16 66 pts [(C)]; 2 Levski Sofia 26 19-3-4 61-19 60 pts; 3 Litex Lovech 26 17-4-5 49-22 55 pts; 4 Slavia Sofia 26 16-3-7 57-30 51 pts; 5 Cherno More 26 14-6-6 42-21 48 pts; 6 Lokomotiv Plovdiv 26 16-2-8 56-33 47 pts [[a]]; 7 Spartak Varna 26 10-4-12 25-34 34 pts; 8 Naftex Burgas 26 10-3-13 31-36 33 pts; 9 Marek 26 8-6-12 35-42 30 pts; 10 Lokomotiv Sofia 26 7-4-15 23-37 25 pts; 11 Chernomorets Burgas 26 7-3-16 32-56 24 pts; 12 Botev Plovdiv 26 6-3-17 26-61 21 pts; 13 Dobrudzha Dobrich 26 4-2-20 19-73 14 pts [(R)]; 14 Rilski Sportist 26 1-6-19 20-63 9 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Lokomotiv Plovdiv 47 points vs 50 from 3W+D. Champions CSKA Sofia (29th title); top scorer Georgi Chilikov (Levski Sofia) 22 goals; relegated: Dobrudzha Dobrich and Rilski Sportist. Season span printed 9 August 2002 to 31 May 2003 (no separate match dates). Footnote [a]: Lokomotiv Plovdiv \"docked three points for failure to show in the round 17 match\" (the row is printed 47 points = 50 less 3). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040515-bulgaria-bulgarian-a-pfg-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-15",
+    "effective": "2004-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040515-bulgaria-bulgarian-a-pfg-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_A_PFG"
+    ],
+    "notes": "R-256: Bulgarian A PFG 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Lokomotiv Plovdiv 30 24-3-3 74-24 75 pts [(C)]; 2 Levski Sofia 30 22-6-2 59-16 72 pts; 3 CSKA Sofia 30 20-5-5 65-28 65 pts; 4 Litex Lovech 30 18-10-2 43-20 64 pts; 5 Slavia Sofia 30 18-3-9 57-30 57 pts; 6 Cherno More 30 10-8-12 45-53 38 pts [[a]]; 7 Marek 30 12-2-16 33-50 38 pts [[a]]; 8 Naftex Burgas 30 9-8-13 49-38 35 pts; 9 Lokomotiv Sofia 30 8-9-13 37-48 33 pts [[b]]; 10 Rodopa Smolyan 30 10-3-17 28-47 33 pts [[b]]; 11 Belasitsa Petrich 30 8-7-15 34-52 31 pts; 12 Vidima-Rakovski 30 6-12-12 32-48 30 pts [[c]]; 13 Spartak Varna 30 8-6-16 35-46 30 pts [[c]]; 14 Botev Plovdiv 30 7-6-17 33-60 27 pts [(R)]; 15 Makedonska slava 30 8-2-20 32-58 26 pts [(R)]; 16 Chernomorets Burgas 30 4-6-20 30-68 18 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Lokomotiv Plovdiv (1st title); top scorer Martin Kamburov (Lokomotiv Plovdiv) 25 goals; relegated: Botev Plovdiv, Makedonska slava, Chernomorets Burgas. First match 8 August 2003, last 15 May 2004 as printed. Footnotes as printed: [a] Cherno More ahead of Marek on head-to-head record; [b] Lokomotiv Sofia ahead of Rodopa Smolyan on head-to-head away goals; [c] Vidima-Rakovski ahead of Spartak Varna on head-to-head record. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050528-bulgaria-bulgarian-a-pfg-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-28",
+    "effective": "2005-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050528-bulgaria-bulgarian-a-pfg-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_A_PFG"
+    ],
+    "notes": "R-256: Bulgarian A PFG 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 CSKA Sofia 30 25-4-1 81-16 79 pts [(C)]; 2 Levski Sofia 30 24-4-2 76-19 76 pts; 3 Lokomotiv Plovdiv 30 18-4-8 65-34 58 pts; 4 Litex Lovech 30 16-4-10 45-27 52 pts; 5 Slavia Sofia 30 13-9-8 43-33 48 pts; 6 Lokomotiv Sofia 30 14-7-9 43-35 46 pts [[a]]; 7 Naftex Burgas 30 10-5-15 24-38 35 pts [[b]]; 8 Cherno More 30 10-5-15 30-38 35 pts [[b]]; 9 Marek 30 9-8-13 34-44 35 pts [[b]]; 10 Beroe 30 9-8-13 32-36 35 pts [[b]]; 11 Belasitsa Petrich 30 9-7-14 25-48 34 pts; 12 Rodopa Smolyan 30 9-6-15 33-43 33 pts [[c]]; 13 Pirin Blagoevgrad 30 7-12-11 31-40 33 pts [[c]]; 14 Vidima-Rakovski 30 9-5-16 32-51 32 pts [(R)]; 15 Nesebar 30 5-5-20 26-63 20 pts [(R)]; 16 Spartak Varna 30 5-3-22 18-73 18 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Lokomotiv Sofia 46 points vs 49 from 3W+D. Champions CSKA Sofia (30th title); top scorer Martin Kamburov (Lokomotiv Plovdiv) 27 goals; relegated: Vidima-Rakovski, Nesebar, Spartak Varna. Season span printed 6 August 2004 to 28 May 2005 (no separate match dates). Footnotes as printed: [a] Lokomotiv Sofia \"were docked three points for failure to pay salaries to a former player\" (the row is printed 46 points = 49 less 3); [b] Naftex Burgas, Cherno More, Marek and Beroe level on 35, Naftex ahead on head-to-head points (10 v 9, 9, 7); [c] Rodopa Smolyan ahead of Pirin Blagoevgrad on head-to-head away goals. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060531-bulgaria-bulgarian-a-pfg-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-31",
+    "effective": "2006-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060531-bulgaria-bulgarian-a-pfg-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_A_PFG"
+    ],
+    "notes": "R-256: Bulgarian A PFG 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Levski Sofia 28 21-5-2 71-23 68 pts [(C)]; 2 CSKA Sofia 28 20-5-3 73-22 65 pts; 3 Litex Lovech 28 18-6-4 51-22 60 pts; 4 Lokomotiv Sofia 28 18-0-10 49-29 54 pts; 5 Lokomotiv Plovdiv 28 11-7-10 43-42 40 pts; 6 Belasitsa Petrich 28 11-6-11 33-33 39 pts; 7 Slavia Sofia 28 12-3-13 33-34 39 pts; 8 Cherno More 28 10-7-11 29-27 37 pts; 9 Vihren 28 10-2-16 35-55 32 pts; 10 Beroe 28 8-8-12 36-53 32 pts; 11 Marek 28 8-7-13 23-37 31 pts; 12 Rodopa Smolyan 28 7-4-17 23-52 25 pts; 13 Botev Plovdiv 28 4-12-12 20-38 24 pts; 14 Pirin 1922 Blagoevgrad 28 5-8-15 23-46 23 pts [(R)]; 15 Naftex Burgas 28 4-6-18 14-43 18 pts [(R)]; 16 FC Pirin Blagoevgrad 2 0-0-2 0-3 0 pts [[a](D)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: GF 556 vs GA 559; wins 167 vs losses 169. Champions Levski Sofia (24th title); top scorer Milivoje Novaković (Litex Lovech) and José Furtado (CSKA 6 / Vihren 10) 16 goals each; relegated: Pirin 1922 Blagoevgrad and Naftex Burgas (the infobox also lists \"Pirin\" without a location; FC Pirin Blagoevgrad is marked (D) and excluded). Season span printed 6 August 2005 to 31 May 2006 (no separate match dates). Last row is FC Pirin Blagoevgrad, printed with position x, 2 matches played, 0 points, marked (D) with note [a] \"their results were annulled\" (no points deduction is mentioned); the 15 clubs above it play 28 matches each. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030531-italian-cup-final-2003-milan-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-italian-cup-final-2003-milan-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Coppa_Italia"
+    ],
+    "notes": "R-256: 2002-03 Coppa Italia final, two legs, Milan won 6-3 on aggregate. First leg 20 May 2003, 20:45, Stadio Olimpico, Rome, attendance 60,647, referee Gianluca Paparesta: Roma 1-4 Milan (Totti 28'; Serginho 62' pen and 73', Ambrosini 70', Shevchenko 89'). Second leg (deciding date) 31 May 2003, 20:45, San Siro, Milan, attendance 76,061, referee Roberto Rosetti: Milan 2-2 Roma (Rivaldo 65', Inzaghi 90+3'; Totti 56' and 64'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040512-italian-cup-final-2004-lazio-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-12",
+    "effective": "2004-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040512-italian-cup-final-2004-lazio-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Coppa_Italia"
+    ],
+    "notes": "R-256: 2003-04 Coppa Italia final, two legs, Lazio won 4-2 on aggregate (their 4th title). First leg 17 March 2004, 21:00, Stadio Olimpico, Rome, attendance 62,204, referee Pierluigi Collina: Lazio 2-0 Juventus (Stefano Fiore 59' and 80'). Second leg (deciding date) 12 May 2004, 21:00, Stadio delle Alpi, Turin, attendance 38,849, referee Gianluca Paparesta: Juventus 2-2 Lazio (David Trezeguet 20', Alessandro Del Piero 46'; Bernardo Corradi 69', Stefano Fiore 86'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050615-italian-cup-final-2005-roma-internazionale",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-15",
+    "effective": "2005-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050615-italian-cup-final-2005-roma-internazionale",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Coppa_Italia"
+    ],
+    "notes": "R-256: 2004-05 Coppa Italia final, two legs, Internazionale won 3-0 on aggregate. First leg 12 June 2005, 21:30, Stadio Olimpico, Rome, attendance 73,437, referee Pierluigi Collina: Roma 0-2 Internazionale (Adriano 30' and 36'). Second leg (deciding date) 15 June 2005, 20:45, San Siro, Milan, attendance 72,034, referee Matteo Trefoloni: Internazionale 1-0 Roma (Mihajlovic 52'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060511-italian-cup-final-2006-internazionale-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-11",
+    "effective": "2006-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060511-italian-cup-final-2006-internazionale-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Coppa_Italia"
+    ],
+    "notes": "R-256: 2005-06 Coppa Italia final, two legs, Internazionale won 4-2 on aggregate (the page's introduction says 4-1, which conflicts with the leg scores). First leg 3 May 2006, 20:45, Stadio Olimpico, Rome, attendance 64,000, referee Matteo Trefoloni: Roma 1-1 Internazionale (Mancini 55'; Cruz 8'). Second leg (deciding date) 11 May 2006, 20:45, San Siro, Milan, attendance 59,000, referee Domenico Messina: Internazionale 3-1 Roma (Cambiasso 6', Cruz 46', Martins 76'; Nonda 80'). Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030628-copa-del-rey-final-2003-mallorca-recreativo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-28",
+    "effective": "2003-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030628-copa-del-rey-final-2003-mallorca-recreativo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Copa_del_Rey"
+    ],
+    "notes": "R-256: 2002-03 Copa del Rey final, single match: Recreativo 0-3 Mallorca (28 June 2003, 21:00 CEST, Martinez Valero, Elche, attendance 39,000 as printed, referee Eduardo Iturralde Gonzalez). Scorers (Mallorca): Walter Pandiani 21' pen, Samuel Eto'o 72' and 84'. Managers and line-ups not printed. The page was read to 100,000 of 113,873 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040317-copa-del-rey-final-2004-zaragoza-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-03-17",
+    "effective": "2004-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040317-copa-del-rey-final-2004-zaragoza-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Copa_del_Rey"
+    ],
+    "notes": "R-256: 2003-04 Copa del Rey final, single match: Real Madrid 2-3 Zaragoza after extra time (17 March 2004, 21:00 CET, Estadi Olimpic Lluis Companys, Barcelona, attendance 54,000, referee Fernando Carmona Mendez). Scorers as listed (the page does not label them by club; they are listed in score-line order): Beckham 24', Roberto Carlos 47' (first club named); Dani 28', Villa 45' pen, Galletti 112' (second club named). Managers and line-ups not printed. The page was read to 100,000 of 112,730 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050611-copa-del-rey-final-2005-real-betis-osasuna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-11",
+    "effective": "2005-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050611-copa-del-rey-final-2005-real-betis-osasuna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Copa_del_Rey"
+    ],
+    "notes": "R-256: 2004-05 Copa del Rey final, single match: Osasuna 1-2 Real Betis (11 June 2005, 21:00 CEST, Vicente Calderon, Madrid, attendance 55,000, referee Perez Burrull; the introduction gives 1 June 2005, a conflict left unresolved). Scorers: Aloisi 82' (Osasuna); Oliveira 74', Dani 114' (Real Betis); the page does not label extra time or penalties although Dani's goal is at 114'. Managers and line-ups not printed. The page was read to 100,000 of 112,095 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060412-copa-del-rey-final-2006-espanyol-zaragoza",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-04-12",
+    "effective": "2006-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060412-copa-del-rey-final-2006-espanyol-zaragoza",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Copa_del_Rey"
+    ],
+    "notes": "R-256: 2005-06 Copa del Rey final, single match: Espanyol 4-1 Real Zaragoza (12 April 2006, 21:30 CEST, Santiago Bernabeu, Madrid, attendance 78,000, referee Medina Cantalejo). Scorers: Tamudo 2', L. Garcia 33' and 86', Coro 71' (Espanyol); Ewerthon 28' (Real Zaragoza). Managers and line-ups not printed. The page was read to 100,000 of 103,323 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030531-dfb-pokal-final-2003-bayern-munich-kaiserslautern",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-dfb-pokal-final-2003-bayern-munich-kaiserslautern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_DFB-Pokal"
+    ],
+    "notes": "R-256: 2002-03 DFB-Pokal final, single match: Bayern Munich 3-1 1. FC Kaiserslautern (31 May 2003, 19:30 CEST, Olympiastadion, Berlin, attendance 70,490, referee Lutz Michael Froehlich, Berlin). Scorers: Ballack 3' and 10' pen, Pizarro 50' (Bayern Munich); Klose 80' (Kaiserslautern). Extra time and penalties not printed. Managers and line-ups not printed. Read from the page text after offset 100,000 (the page is 173,468 characters). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040529-dfb-pokal-final-2004-werder-bremen-alemannia-aachen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-29",
+    "effective": "2004-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040529-dfb-pokal-final-2004-werder-bremen-alemannia-aachen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_DFB-Pokal"
+    ],
+    "notes": "R-256: 2003-04 DFB-Pokal final, single match: Werder Bremen 3-2 Alemannia Aachen (29 May 2004, 20:00 CEST, Olympiastadion, Berlin, attendance 71,682, referee Herbert Fandel, Kyllburg). Scorers: Borowski 31' and 84', Klasnic 45' (Werder Bremen); Blank 52', Meijer 90' (Alemannia Aachen). Alemannia were a second-tier side as the page says; Bremen's fifth cup win. Extra time and penalties not printed (the score line shows none). Managers and line-ups not printed. The last 527 of 200,527 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050528-dfb-pokal-final-2005-schalke-04-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-28",
+    "effective": "2005-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050528-dfb-pokal-final-2005-schalke-04-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_DFB-Pokal"
+    ],
+    "notes": "R-256: 2004-05 DFB-Pokal final, single match: Schalke 04 1-2 Bayern Munich (28 May 2005, 20:45 CEST, Olympiastadion, Berlin, attendance 74,349, referee Florian Meyer, Burgdorf). Scorers: Lincoln 45' pen (Schalke 04); Roy Makaay 42', Hasan Salihamidzic 76' (Bayern Munich). No extra time or penalties noted. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060429-dfb-pokal-final-2006-eintracht-frankfurt-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-04-29",
+    "effective": "2006-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060429-dfb-pokal-final-2006-eintracht-frankfurt-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_DFB-Pokal"
+    ],
+    "notes": "R-256: 2005-06 DFB-Pokal final, single match: Eintracht Frankfurt 0-1 Bayern Munich (29 April 2006, 20:00 CEST, Olympiastadion, Berlin, attendance 74,349, referee Herbert Fandel, Kyllburg). Scorer: Claudio Pizarro 59' (Bayern Munich); the page's introduction says Bayern won their 13th title and the double. No extra time or penalties noted. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030531-coupe-de-france-final-2003-paris-saint-germain-auxerre",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-coupe-de-france-final-2003-paris-saint-germain-auxerre",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Coupe_de_France"
+    ],
+    "notes": "R-256: 2002-03 Coupe de France final, single match: Paris Saint-Germain 1-2 Auxerre (31 May 2003, 20:45, Stade de France, Saint-Denis, attendance 78,316, referee Bertrand Layec). Scorers: Leal 21' (Paris Saint-Germain); Cisse 76', Boumsong 89' (Auxerre). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040529-coupe-de-france-final-2004-paris-saint-germain-chateauroux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-29",
+    "effective": "2004-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040529-coupe-de-france-final-2004-paris-saint-germain-chateauroux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Coupe_de_France"
+    ],
+    "notes": "R-256: 2003-04 Coupe de France final, single match: Paris Saint-Germain 1-0 Chateauroux (29 May 2004, 20:45, Stade de France, Saint-Denis, attendance 78,721, referee Stephane Bre). Scorer: Pauleta 65' (Paris Saint-Germain). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050604-coupe-de-france-final-2005-sedan-auxerre",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-04",
+    "effective": "2005-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050604-coupe-de-france-final-2005-sedan-auxerre",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Coupe_de_France"
+    ],
+    "notes": "R-256: 2004-05 Coupe de France final, single match: Sedan 1-2 Auxerre (4 June 2005, 20:45, Stade de France, Saint-Denis, attendance 78,357, referee Bruno Derrien). Scorers: Stephane Noro 63' (Sedan); Benjani Mwaruwari 37', Bonaventure Kalou 90' (Auxerre). No extra time or penalties mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060429-coupe-de-france-final-2006-marseille-paris-saint-germain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-04-29",
+    "effective": "2006-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060429-coupe-de-france-final-2006-marseille-paris-saint-germain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Coupe_de_France"
+    ],
+    "notes": "R-256: 2005-06 Coupe de France final, single match: Marseille 1-2 Paris Saint-Germain (29 April 2006, 20:45, Stade de France, Saint-Denis, attendance 79,061, referee Laurent Duhamel). Scorers: Toifilou Maoulida 67' (Marseille); Bonaventure Kalou 5', Vikash Dhorasoo 49' (Paris Saint-Germain). No extra time or penalties mentioned. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030601-knvb-cup-final-2003-utrecht-feyenoord",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-01",
+    "effective": "2003-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030601-knvb-cup-final-2003-utrecht-feyenoord",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_KNVB_Cup"
+    ],
+    "notes": "R-256: 2002-03 KNVB Cup final, single match: FC Utrecht 4-1 Feyenoord (1 June 2003, 18:00 CEST, De Kuip, Rotterdam, attendance 45,000, referee Ruud Bosse). Scorers: De Jong 39', Gluscevic 49' and 57', Kuyt 81' (Utrecht); Kalou 73' (Feyenoord). Bosvelt (listed under Feyenoord) sent off, straight red, 76'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040523-knvb-cup-final-2004-twente-utrecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-23",
+    "effective": "2004-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040523-knvb-cup-final-2004-twente-utrecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_KNVB_Cup"
+    ],
+    "notes": "R-256: 2003-04 KNVB Cup final, single match: FC Twente 0-1 FC Utrecht (23 May 2004, 18:00 CEST, De Kuip, Rotterdam, attendance 48,000, referee Roelof Luinge). Scorer: Dave van den Bergh 66' (Utrecht). Red card: Jeroen Heubach 76', straight red (the page layout puts him in the Twente row without naming his club). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-knvb-cup-final-2005-willem-ii-psv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-knvb-cup-final-2005-willem-ii-psv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_KNVB_Cup"
+    ],
+    "notes": "R-256: 2004-05 KNVB Cup final, single match: Willem II 0-4 PSV (29 May 2005, 18:00 CEST, De Kuip, Rotterdam, attendance 35,000, referee Eric Braamhaar). Scorers (PSV): Wilfred Bouma 45', Phillip Cocu 51', Park Ji-sung 74', Jan Vennegoor of Hesselink 90'. Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060507-knvb-cup-final-2006-ajax-psv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-07",
+    "effective": "2006-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060507-knvb-cup-final-2006-ajax-psv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_KNVB_Cup"
+    ],
+    "notes": "R-256: 2005-06 KNVB Cup final, single match: Ajax 2-1 PSV (7 May 2006, 18:00 CEST, De Kuip, Rotterdam, attendance 30,770, referee Pieter Vink). Scorers: Klaas-Jan Huntelaar 48' and 90' (Ajax); Michael Lamey 53' (PSV). Extra time and penalties not printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20030615-taca-de-portugal-final-2003-porto-uniao-de-leiria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-15",
+    "effective": "2003-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030615-taca-de-portugal-final-2003-porto-uniao-de-leiria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-256: 2002-03 Taca de Portugal final, single match: Porto 1-0 Uniao de Leiria (15 June 2003, 17:15 WEST, Estadio Nacional, Oeiras, attendance 38,000, the page marks the figure as needing a citation, referee Pedro Henriques, Lisbon). Scorer: Derlei 64' (Porto). Extra time and penalties not printed. Managers and line-ups not printed. The page was read to 100,000 of 118,077 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20040516-taca-de-portugal-final-2004-benfica-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-16",
+    "effective": "2004-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040516-taca-de-portugal-final-2004-benfica-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-256: 2003-04 Taca de Portugal final, single match: Benfica 2-1 Porto after extra time (16 May 2004, 17:15 WEST, Estadio Nacional, Oeiras, attendance 38,000 marked as needing a citation, referee Lucilio Batista, Setubal). Scorers: Takis Fyssas 58', Simao Sabrosa 104' (Benfica); Derlei 45' (Porto). No shoot-out listed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-taca-de-portugal-final-2005-benfica-vitoria-de-setubal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-taca-de-portugal-final-2005-benfica-vitoria-de-setubal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-256: 2004-05 Taca de Portugal final, single match: Benfica 1-2 Vitoria de Setubal (29 May 2005, 17:00, Estadio Nacional, Oeiras, attendance 38,000 marked as needing a citation, referee Paulo Costa, Porto). Scorers: Simao 4' pen (Benfica); Manuel Jose 26', Meyong 72' (Vitoria de Setubal). The page says Vitoria beat holders Benfica. No extra time or penalties printed. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20060514-taca-de-portugal-final-2006-porto-vitoria-de-setubal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-14",
+    "effective": "2006-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060514-taca-de-portugal-final-2006-porto-vitoria-de-setubal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-256: 2005-06 Taca de Portugal final, single match: Porto 1-0 Vitoria de Setubal (14 May 2006, 17:00 WEST, Estadio Nacional, Oeiras, attendance 38,000 marked as needing a citation, referee Duarte Gomes, Lisbon). Scorer: Adriano 39' (Porto). No extra time or shoot-out shown. Managers and line-ups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
   }
 ]
