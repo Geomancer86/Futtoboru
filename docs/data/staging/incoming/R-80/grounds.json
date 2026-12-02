@@ -1,0 +1,188 @@
+[
+  {
+    "id": "villa-park",
+    "name": "Villa Park",
+    "capacity": 40000,
+    "opened": 1897,
+    "ownedByClub": false,
+    "annualRent": 300,
+    "description": "Aston Villa's ground from 1897, on the Aston Lower Grounds (a Victorian pleasure ground) leased from Flower & Sons. Negotiated by the committee under Frederick Rinder from 1894; built 1895-97, months behind schedule.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ],
+    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847."
+  },
+  {
+    "id": "roker-park",
+    "name": "Roker Park",
+    "capacity": 50000,
+    "opened": 1898,
+    "ownedByClub": true,
+    "description": "Sunderland's ground from 1898, on farmland bought from a Mr Tennant on condition that the club built a house on it; replaced Newcastle Road.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park",
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
+    ],
+    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755."
+  },
+  {
+    "id": "owlerton-hillsborough",
+    "name": "Owlerton Stadium (Hillsborough)",
+    "opened": 1899,
+    "ownedByClub": true,
+    "description": "The Wednesday's ground from 1899, bought from James Willis Dixon of Hillsborough House; known as Owlerton Stadium until renamed Hillsborough in 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    ],
+    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current)."
+  },
+  {
+    "id": "the-hawthorns",
+    "name": "The Hawthorns",
+    "capacity": 35500,
+    "opened": 1900,
+    "ownedByClub": false,
+    "description": "West Bromwich Albion's ground from 1900, on land owned by Sandwell Park Colliery, replacing Stoney Lane (1885-1900).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns",
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639."
+  },
+  {
+    "id": "st-andrews-birmingham",
+    "name": "St Andrew's",
+    "capacity": 75000,
+    "opened": 1906,
+    "ownedByClub": false,
+    "description": "Small Heath (Birmingham)'s ground from 1906, built on a 21-year lease after the club left Muntz Street.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
+      "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    ],
+    "notes": "R-80: opened 26 December 1906 by Sir John Holder; first match Birmingham 0-0 Middlesbrough before 32,000 (snow delayed kick-off an hour). Site found by director Harry Morris, Harry Pumfrey surveyor and engineer; cost 10,000 pounds; 21-year lease (landlord and rent not named, ownedByClub false). Capacity 'estimated at 75,000' on the page (staged as that estimate). Record 66,844 / 67,341 (1939) is later; the 28,000 v Aston Villa in 1905 was at Muntz Street. Coordinates 52.4758, -1.8681."
+  },
+  {
+    "id": "stamford-bridge",
+    "name": "Stamford Bridge",
+    "opened": 1877,
+    "ownedByClub": false,
+    "description": "Built for the London Athletic Club in 1877 and used by it almost exclusively until 1904; Gus and Joseph Mears took the lease in 1904 and founded Chelsea in 1905 to play there.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+      "https://en.wikipedia.org/wiki/Chelsea_F.C."
+    ],
+    "notes": "R-80: opened 28 April 1877 as an athletics ground. Archibald Leitch was hired to rebuild it; original plan about 100,000, the second-largest ground in England after Crystal Palace (not staged as capacity). One 5,000-seat stand on the east side, open terracing elsewhere; after 1904-05 the East Stand had a gabled corrugated-iron roof, about 6,000 seats and a terraced enclosure. Earliest dated Chelsea match on the page September 1905 (v West Bromwich Albion). Hosted England Amateurs 9-1 Netherlands 11 December 1909 and England 1-0 Scotland 5 April 1913. Rent and price not given; Chelsea were tenants of the Mears brothers. No pre-1914 record attendance on the page. Coordinates 51.4817, -0.1911."
+  },
+  {
+    "id": "old-trafford",
+    "name": "Old Trafford",
+    "capacity": 80000,
+    "opened": 1910,
+    "ownedByClub": true,
+    "description": "Manchester United's ground from 1910, designed by Archibald Leitch and financed by chairman John Henry Davies; replaced Bank Street, Clayton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Trafford",
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+    ],
+    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914."
+  },
+  {
+    "id": "highbury",
+    "name": "Highbury (Arsenal Stadium)",
+    "opened": 1913,
+    "ownedByClub": false,
+    "description": "Arsenal's ground from 1913, on the recreation fields of St John's College of Divinity, leased by chairman Henry Norris; designed by Archibald Leitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_Stadium",
+      "https://en.wikipedia.org/wiki/Arsenal_F.C."
+    ],
+    "notes": "R-80: opened 6 September 1913, Arsenal 2-1 Leicester Fosse in the Second Division (Tommy Benfield scored the first goal, George Jobey the first for Arsenal); built hurriedly over the summer and not fully finished. Leased for 21 years for 20,000 pounds (the page's wording; no annual rent given). One stand on the east side, banked terracing on three sides; cost 125,000 pounds; intended to hold 90,000 (a design goal, not staged). Crowd not given on the page. Record 73,295 (1935) is later. Replaced the Manor Ground, Plumstead (manor-ground-plumstead). Coordinates 51.5578, -0.1028."
+  },
+  {
+    "id": "ayresome-park",
+    "name": "Ayresome Park",
+    "opened": 1903,
+    "ownedByClub": true,
+    "description": "Middlesbrough's ground from 1903, built on Paradise Field beside the old Paradise Ground of Middlesbrough Ironopolis; replaced the Linthorpe Road cricket ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469."
+  },
+  {
+    "id": "elland-road",
+    "name": "Elland Road",
+    "opened": 1897,
+    "ownedByClub": false,
+    "annualRent": 75,
+    "description": "Ground of Holbeck Rugby Club from 1897 (the Old Peacock Ground, bought from Bentley's brewery for 1,100 pounds), taken over in 1904 by the new Leeds City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road",
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    ],
+    "notes": "R-80: first football match a neutral West Yorkshire Cup final 23 April 1898 (Hunslet 1-0 Harrogate). Leeds City formed August 1904; lease signed 13 October 1904 at 75 pounds a year (landlord not named); option to buy 5,000 pounds (March 1905), cut to 4,500 pounds in November 1905. 1905: covered west stand seating 5,000 (1,050 pounds); 1906: 4,000-seat grandstand (3,000 pounds) unveiled by Lord Mayor Joseph Hepworth before Chelsea 17 November 1906. Over 22,500 for a Bradford City derby on 30 December (gate 487 pounds; the year is not explicit on the page, probably 1905). Total capacity not given. Coordinates 53.7778, -1.5722."
+  },
+  {
+    "id": "burnden-park",
+    "name": "Burnden Park",
+    "opened": 1895,
+    "ownedByClub": false,
+    "annualRent": 130,
+    "description": "Bolton Wanderers' ground from 1895, replacing Pikes Lane; the club (a limited company from 1894) raised 4,000 pounds in shares to build it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park",
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "R-80: completed August 1895 in the text; infobox date 11 September 1895 (conflict, 1895 used). Opened by a benefit match v Preston; first League match v Everton drew 15,000. Land leased at 130 pounds a year, yet the infobox calls the club the owner (conflict left: ownedByClub false from the lease). No capacity for the period given (the 70,000 on the page is the later maximum). Record 69,912 (18 February 1933) is later. Coordinates 53.5689, -2.4161."
+  },
+  {
+    "id": "city-ground-nottingham",
+    "name": "City Ground",
+    "opened": 1898,
+    "ownedByClub": false,
+    "description": "Nottingham Forest's ground from 1898, on a 21-year lease from the city council, on the south bank of the Trent; replaced the Town Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground",
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328."
+  },
+  {
+    "id": "meadow-lane-1910",
+    "name": "Meadow Lane (1910)",
+    "opened": 1910,
+    "ownedByClub": false,
+    "description": "Notts County's ground from 1910, on land near the cattle market leased from the city council after the Trent Bridge cricket trustees refused to renew the club's lease in 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "R-80: County moved there 3 September 1910; first game 1-1 v Nottingham Forest before 27,000 paying 775 pounds. A temporary stand from Trent Bridge was used at first. Landlord the city council (named only generally); rent and cost not given. No capacity or record for the period (47,310 in 1955 is later). Core meadow-lane-1886 (Notts Rangers) is a separate record; whether it is the same site is not confirmed. Coordinates 52.9425, -1.1372."
+  },
+  {
+    "id": "boleyn-ground-upton-park",
+    "name": "Boleyn Ground (Upton Park)",
+    "opened": 1904,
+    "ownedByClub": false,
+    "description": "West Ham United's ground from 1904, taken over from the local club Old Castle Swifts after the Memorial Grounds closed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boleyn_Ground",
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "notes": "R-80: tenancy taken in 1904 (first match not given). From about 1912 West Ham rented Green Street House and grounds in East Ham from the Roman Catholic Church (the page marks this citation needed). Rent, capacity and early stands not given; the 35,016 on the page is the capacity at closure (2016). Coordinates 51.5319, 0.0394."
+  },
+  {
+    "id": "the-den-1910",
+    "name": "The Den (Cold Blow Lane)",
+    "opened": 1910,
+    "description": "Millwall's ground from 1910 to 1993, replacing North Greenwich (1901-10).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Den",
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "R-80: opened 1910 (day, first match, builder, landlord and capacity not on the page); last game 8 May 1993. Earlier Millwall grounds per the page: Glengall Road 1885-86, Lord Nelson Ground 1886-90, Athletic Grounds 1890-1901, North Greenwich 1901-10. Coordinates not read."
+  }
+]
