@@ -7973,9 +7973,10 @@
     },
     "confidence": "verified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1901_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
     ],
-    "notes": "FA Cup final, 20 April 1901, Crystal Palace, attendance 110,820: Sheffield United 2-2 Tottenham Hotspur (Priest, Bennett; Brown 2); replay 27 April 1901 at Burnden Park, Bolton: Tottenham Hotspur 3-1 Sheffield United (Cameron, Smith, Brown; Priest). Referee Arthur Kingscott both times. Dated at the replay that decided the Cup."
+    "notes": "FA Cup final, 20 April 1901, Crystal Palace, attendance 110,820: Sheffield United 2-2 Tottenham Hotspur (Priest, Bennett; Brown 2); replay 27 April 1901 at Burnden Park, Bolton: Tottenham Hotspur 3-1 Sheffield United (Cameron, Smith, Brown; Priest). Referee Arthur Kingscott both times. Dated at the replay that decided the Cup. R-63: Tottenham were a Southern League club (champions 1899-1900) and the only non-League winners of the Cup since the Football League began in 1888; staged as club tottenham-hotspur (R-63)."
   },
   {
     "id": "press-1899-rangers-league-champions",
@@ -12484,5 +12485,247 @@
       "https://www.londonhearts.com/scotland/games/19000407.html"
     ],
     "notes": "Scotland 4-1 England (Scotland home), British Home Championship 1899-1900, Celtic Park, Glasgow, attendance 63,000, referee James Torrans (Ireland). Scorers: Scotland: McColl (3), Bell; England: Bloomer. Scotland: Harry Rennie (Heart of Midlothian); Nicol Smith (Rangers); Jock Drummond (Rangers); Neilly Gibson (Rangers); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Jack Bell (Celtic); Bobby Walker (Heart of Midlothian); Bob McColl (Queen's Park); John Campbell (Celtic); Alec Smith (Rangers). England: Jack Robinson (Southampton); William Oakley (Corinthians); Jimmy Crabtree (Aston Villa); Harry Johnson (Sheffield United); Arthur Chadwick (Southampton); Ernest Needham (Sheffield United); Charlie Athersmith (Aston Villa); Steve Bloomer (Derby); G. O. Smith (Corinthians); Geoffrey Wilson (Corinthians); Jack Plant (Bury). Sources differ: londonhearts gives half-time 4-1 but its goal timeline shows 3-1."
+  },
+  {
+    "id": "press-1894-southern-league-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-06-01",
+    "effective": "1894-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-southern-league-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "The Southern League was founded in 1894 on the initiative of Millwall Athletic, after an earlier southern league attempt in which Woolwich Arsenal took part had failed against opposition from the London FA (Arsenal joined the Football League in 1893). Division One of nine: Chatham, Clapton, Ilford, Luton Town, Millwall Athletic, Reading, Royal Ordnance Factories, Southampton St Mary's (replacing 2nd Scots Guards, who withdrew) and Swindon Town. Division Two of seven: Bromley, Chesham, Maidenhead, New Brompton, Old St Stephen's, Sheppey United and Uxbridge. Woolwich Arsenal's application to enter its reserve side in Division Two was refused. Day and month not found; 1 June is a placeholder, certainty year."
+  },
+  {
+    "id": "press-1895-millwall-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-millwall-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "Millwall Athletic won the first Southern League Division One without losing: 16 played, 12 won, 4 drawn, 68 goals for and 19 against, 28 points, six ahead of Luton Town (22); Southampton St Mary's third (20). New Brompton won Division Two (11 wins in 12, 57-10, 22 points) and beat Swindon Town 5-1 in the test match to go up. Millwall were invited to join the Football League but declined because of travel costs (and loyalty to the Southern League)."
+  },
+  {
+    "id": "press-1896-millwall-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-millwall-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+    ],
+    "notes": "Millwall Athletic won the Southern League Division One again: 18 played, 16 won, 1 drawn, 1 lost, 75-16, 33 points, six ahead of Luton Town (27). Ilford lost all 18 matches. Wolverton L&NWR won Division Two; Luton Town, Clapton and Ilford left the league (Luton for the United League; Luton were refused Football League election with 10 votes)."
+  },
+  {
+    "id": "press-1897-southampton-st-marys-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-01",
+    "effective": "1897-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-southampton-st-marys-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southampton_F.C."
+    ],
+    "notes": "Southampton St Mary's won their first Southern League title unbeaten: 20 played, 15 won, 5 drawn, 63-18, 35 points, four ahead of Millwall Athletic (31). Newly elected Tottenham Hotspur finished fourth (22). Dartford won Division Two. Millwall alone applied to the Football League and got one vote."
+  },
+  {
+    "id": "press-1898-southampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-southampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "Southampton won the 1897-98 Southern League Division One: 22 played, 18 won, 1 drawn, 3 lost, 53-18, 37 points, four ahead of new member Bristol City (33); Tottenham Hotspur third (28). Royal Artillery Portsmouth won Division Two and, with Warmley, was promoted after a four-club test mini-league (Northfleet and Wolverton L&NWR down). Division One had grown to twelve clubs."
+  },
+  {
+    "id": "press-1899-southampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-01",
+    "effective": "1899-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-southampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Southampton won a third straight Southern League title: 24 played, 15-5-4, 54-24, 35 points, two ahead of Bristol City (33); Millwall Athletic third (30). Thames Ironworks won the Division Two London section and Cowes the South-West section; Cowes beat Royal Artillery Portsmouth 4-1 in a test match and Thames drew 1-1 with Sheppey United. The article is inconsistent on the playoff (its lead says Thames beat Cowes 3-1). Division One had 14 clubs including Bedminster and Brighton United."
+  },
+  {
+    "id": "press-1900-tottenham-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-01",
+    "effective": "1900-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-tottenham-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "Tottenham Hotspur won the 1899-1900 Southern League Division One, the club's first trophy: 28 played, 20 won, 4 drawn, 4 lost, 67-26, 44 points, three clear of newly admitted Portsmouth (41); Southampton third (35). QPR, Bristol Rovers and Portsmouth were elected; Thames Ironworks and Cowes promoted. Watford won Division Two after beating Sheppey United 2-1 in the test match of 30 April 1900. Brighton United and Cowes resigned mid-season."
+  },
+  {
+    "id": "press-1901-southampton-southern-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-01",
+    "effective": "1901-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-southampton-southern-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southampton_F.C."
+    ],
+    "notes": "Southampton won the 1900-01 Southern League Division One: 28 played, 18-5-5, 58-26, 41 points, two ahead of Bristol City (39) and three of Portsmouth (38); Tottenham (36, then FA Cup holders as winners of the 1901 final) fifth. Brentford won Division Two. Watford (promoted), Luton Town and Kettering joined; Chatham resigned after ten matches; Gravesend United and Sheppey United dropped to the Kent League; Bristol City left for the Football League Second Division after a ballot."
+  },
+  {
+    "id": "press-1900-thames-ironworks-become-west-ham-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-07-05",
+    "effective": "1900-07-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-thames-ironworks-become-west-ham-united",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "After disputes over the running and finances of the club, Thames Ironworks F.C. was disbanded in June 1900 and relaunched as West Ham United on 5 July 1900, with Syd King as manager. Thames had stayed up in Southern League Division One by beating Fulham 5-1 in the test match of 30 April 1900."
+  },
+  {
+    "id": "press-1898-portsmouth-football-company-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-05",
+    "effective": "1898-04-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-portsmouth-football-company-formed",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+    ],
+    "notes": "The Portsmouth Football and Athletic Company was formed on 5 April 1898 at 12 High Street, Old Portsmouth (chairman John Brickwood); it bought land in Milton for Fratton Park and was admitted directly to Southern League Division One for 1899-1900."
+  },
+  {
+    "id": "press-1898-the-dell-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-09-03",
+    "effective": "1898-09-03",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-the-dell-opens",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "notes": "The Dell, Southampton's new ground on Milton Road, opened on 3 September 1898 with a 4-1 win over Brighton United in the Southern League. The club had left the Antelope Ground in 1896 and rented the County Cricket Ground for 200 pounds a year until then."
+  },
+  {
+    "id": "press-1899-white-hart-lane-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-09-04",
+    "effective": "1899-09-04",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-white-hart-lane-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "Tottenham Hotspur moved from Northumberland Park to the new ground behind the White Hart pub; the opening friendly v Notts County on 4 September 1899 was won 4-1 before about 5,000. The first competitive match followed v Queens Park Rangers (1-0, 11,000). (The club page gives the opener as 4 September; the stadium page agrees.)"
+  },
+  {
+    "id": "press-1901-bristol-city-elected-football-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-06-01",
+    "effective": "1901-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-bristol-city-elected-football-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "Bristol City left the Southern League for the Football League Second Division in 1901 after winning a ballot; their first League match was on 7 September 1901 (2-0 v Blackpool). Meeting day not found; 1 June is a placeholder, certainty year."
   }
 ]

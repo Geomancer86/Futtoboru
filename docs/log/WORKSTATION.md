@@ -299,3 +299,4 @@
 - 2026-12-01 · MERGE · R-62 @ e8d7d007, folded · season 1896-97; validate_staging 0 errors. CLAIM R-63 `ws/R-R-63` Southern League.
 - 2026-12-01 · MERGE · R-59 @ 91b219b1, folded (136 corrections) · Hearts 1901-04 + Scottish births; validate_staging 0 errors. CLAIM R-64 `ws/R-R-64` Scottish League 1890-1900.
 - 2026-12-01 · MERGE · R-61 @ 740de8c0, folded (172 corrections) · Home Championship 1893-1900; validate_staging 0 errors. CLAIM R-65 `ws/R-R-65` season 1897-98.
+- 2026-12-01 · MERGE · R-63 @ 096c41a7, folded · Southern League 1894-1901; validate_staging 0 errors. CLAIM R-66 `ws/R-R-66` Scotland 3.

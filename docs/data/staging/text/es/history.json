@@ -2007,6 +2007,132 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1906",
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1907"
       ]
+    },
+    "millwall-athletic": {
+      "hook": "El equipo de obreros de la Isla de los Perros que fundó la Southern League y ganó sus dos primeros títulos.",
+      "history": [
+        "El Millwall Rovers nació en 1885 entre los obreros de la fábrica de conservas de J.T. Morton en la Isla de los Perros; su primer partido en casa, en un solar de Glengall Road, terminó 2-1 contra el St Luke's. En 1886-87 pasó al Lord Nelson Ground y en abril de 1889 cambió 'Rovers' por 'Athletic'.",
+        "En 1894 el Millwall Athletic tomó la iniciativa de fundar la Southern League y la ganó de inmediato, invicto, con 12 victorias y 4 empates en 16 partidos; volvió a ganarla en 1895-96 con 75 goles en 18 partidos. Lo invitaron a la Football League, pero declinó por el coste de viajar al norte.",
+        "Desde 1896-97 mandó el Southampton, y lo mejor del Millwall en adelante fue un subcampeonato en 1896-97 y un tercer puesto en 1898-99. En 1901 la compañía de los muelles quiso el terreno para un depósito de madera y el club tuvo que mudarse a North Greenwich."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Millwall_F.C.",
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      ]
+    },
+    "southampton": {
+      "hook": "Un equipo parroquial de St Mary's que ganó tres veces seguidas la Southern League, del Antelope Ground a The Dell.",
+      "history": [
+        "El Southampton nació el 21 de noviembre de 1885 como St Mary's Young Men's Association, un equipo de iglesia, y jugó en el Antelope Ground desde 1887. Entró en la Southern League en 1894 como Southampton St Mary's y acabó tercero en la primera temporada.",
+        "En 1896-97 ganó el título invicto, con 15 victorias y 5 empates; después quitó 'St Mary's', se hizo sociedad anónima y dejó el Antelope Ground por el County Cricket Ground. En septiembre de 1898 inauguró The Dell, construido por el pescadero George Thomas y alquilado al club, con un 4-1 al Brighton United.",
+        "Ganó de nuevo en 1897-98 y 1898-99 y un cuarto título en 1900-01. También llegó a la final de la FA Cup de 1900 como equipo de la Southern League, derrotado 4-0 por el Bury."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southampton_F.C.",
+        "https://en.wikipedia.org/wiki/The_Dell,_Southampton",
+        "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+      ]
+    },
+    "tottenham-hotspur": {
+      "hook": "Un equipo de colegiales y críquet que ganó la Southern League en 1900 y la FA Cup en 1901 sin ser de la Football League.",
+      "history": [
+        "El Hotspur F.C. se formó el 5 de septiembre de 1882 por colegiales dirigidos por Bobby Buckle, que también jugaban en el Hotspur Cricket Club; el 'Tottenham' se añadió en abril de 1884. Jugó en Tottenham Marshes y, desde 1888, en un campo alquilado en Northumberland Park, donde cobraba 3 peniques. Se hizo profesional el 20 de diciembre de 1895.",
+        "En el verano de 1896 entró en la Primera División de la Southern League y acabó cuarto. En 1899 se mudó a poca distancia, a White Hart Lane, un antiguo vivero detrás del pub, inaugurado con un 4-1 amistoso al Notts County el 4 de septiembre.",
+        "En 1899-1900 el Spurs ganó la Southern League con 20 victorias en 28 partidos, su primer trofeo. En abril de 1901 empató 2-2 con el Sheffield United en Crystal Palace y ganó la repetición 3-1 en Bolton: el único club ajeno a la Football League que ha ganado la Copa desde que existe."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+        "https://en.wikipedia.org/wiki/White_Hart_Lane",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "reading": {
+      "hook": "Un club del valle del Támesis que se hizo profesional en 1895 y construyó Elm Park.",
+      "history": [
+        "El Reading se fundó el 25 de diciembre de 1871 en una reunión pública en las Bridge Street Rooms, organizada por Joseph Edward Sydenham. Pasó por el Recreation Ground, el Cricket Ground, Coley Park y el Caversham Cricket Ground.",
+        "Estuvo en la primera División Uno de la Southern League en 1894 y acabó quinto de nueve. Profesional desde 1895, construyó Elm Park, inaugurado el 5 de septiembre de 1896 y su casa durante 102 años.",
+        "En la Southern League se mantuvo en la máxima categoría durante todo el periodo, con un cuarto puesto en 1895-96 y 1899-1900 y un descenso hasta el noveno en 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reading_F.C.",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      ]
+    },
+    "portsmouth": {
+      "hook": "Una sociedad formada en 1898 que construyó Fratton Park y fue segunda en su primera temporada.",
+      "history": [
+        "El Portsmouth se formó el 5 de abril de 1898 en el 12 de High Street, en Old Portsmouth, como sociedad de fútbol y atletismo presidida por John Brickwood. La sociedad compró un huerto en Milton a la familia Goldsmith; Fratton Park se abrió al público el 15 de agosto de 1899.",
+        "El Pompey ganó 2-0 su primer partido, un amistoso contra el Southampton el 6 de septiembre de 1899, y 2-0 su primer partido de la Southern League, contra el Reading, tres días después. Había sido admitido directamente en la División Uno.",
+        "En 1899-1900 ganó 20 de 28 y fue segundo detrás del Tottenham; en 1900-01 acabó tercero y ganó la Western League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
+        "https://en.wikipedia.org/wiki/Fratton_Park",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "queens-park-rangers": {
+      "hook": "Un club del oeste de Londres que cambió de campo muchas veces antes de entrar en la Southern League en 1899.",
+      "history": [
+        "El Queens Park Rangers hace remontar su fundación al Christchurch Rangers de 1882 y a una fusión con el St Jude's hacia 1886; la fuente no es coherente sobre cuál fecha cuenta. El nombre viene del barrio de Queen's Park, en el noroeste de Londres.",
+        "El club se hizo profesional en 1889 y jugó en Welford Fields y luego en una serie de campos, entre ellos Barn Elms, antes de instalarse en el Kensal Rise Athletic Ground en 1899.",
+        "Ese año entró en la Southern League, acabó octavo de quince en 1899-1900 y, en la misma temporada, ganó 1-0 en casa del Wolverhampton Wanderers en la FA Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "west-ham-united": {
+      "hook": "El equipo de la fundición Thames Ironworks, que en 1900 se convirtió en West Ham United.",
+      "history": [
+        "El Thames Ironworks F.C. se fundó en 1895 como equipo de la Thames Ironworks and Shipbuilding Company, impulsado por el dueño Arnold Hills y el capataz Dave Taylor. Ganó la London League en 1897 y jugó en el Memorial Grounds, que pagó Hills y se inauguró el 22 de junio de 1897.",
+        "En 1898 se hizo profesional y entró en la División Dos de la Southern League; ganó la sección de Londres en 1898-99 y ascendió. Un 5-1 al Fulham en el partido de permanencia lo salvó en 1900.",
+        "En junio de 1900, tras disputas por la gestión y el dinero, el club se disolvió y se refundó como West Ham United el 5 de julio de 1900 con Syd King. Acabó sexto en la Southern League en 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+        "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      ]
+    },
+    "bristol-city": {
+      "hook": "Bristol South End, rebautizado Bristol City en 1897, tres veces subcampeón antes de entrar en la Football League en 1901.",
+      "history": [
+        "El Bristol City nació en 1894 como Bristol South End y tomó su nombre actual en 1897, cuando se hizo profesional y entró en la Southern League. Jugaba en St John's Lane.",
+        "Fue segundo en 1897-98 con 33 puntos, detrás del Southampton, y de nuevo en 1898-99 y 1900-01. En 1900 se fusionó con el Bedminster, cuyo campo era Ashton Gate.",
+        "En 1901 el Bristol City ganó una votación para entrar en la Segunda División de la Football League; su primer partido de liga, el 7 de septiembre de 1901, fue un 2-0 al Blackpool."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+      ]
+    },
+    "bristol-rovers": {
+      "hook": "Los Black Arabs de Eastville, que entraron en la Southern League como Bristol Rovers en 1899.",
+      "history": [
+        "El Bristol Rovers se formó en una reunión en el Eastville Restaurant en septiembre de 1883 como Black Arabs; en 1884 pasó a llamarse Eastville Rovers. Pasó por Purdown, Three Acres, Durdham Down y Ridgeway hasta llegar al Eastville Stadium en 1897.",
+        "Entró en la Southern League en 1899, ya como Bristol Rovers, y acabó décimo de quince en 1899-1900 y séptimo en 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
+        "https://en.wikipedia.org/wiki/Eastville_Stadium",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "new-brompton": {
+      "hook": "El club de Kent que ganó la segunda división en 1895 y luego se llamó Gillingham.",
+      "history": [
+        "El New Brompton se formó el 18 de mayo de 1893 y jugó su primer partido en Priestfield el 2 de septiembre de 1893, con derrota 5-1 ante el filial del Woolwich Arsenal ante unos 2.000 espectadores.",
+        "Socio fundador de la Southern League en 1894, ganó la División Dos de 1894-95 con 11 victorias en 12 partidos (57 goles a 10) y venció 5-1 al Swindon Town en el partido de ascenso. Siguió en la División Uno hasta 1901 y en 1912 pasó a llamarse Gillingham."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gillingham_F.C.",
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+      ]
     }
   },
   "person": {

@@ -62,3 +62,14 @@ Both tests 0-0 (Swindon, Watford stayed up; Grays refused extra time). Bristol C
 1. Southern League 1894-1901 squads (Southampton, Millwall, Tottenham season pages / club history sites).
 2. Southern League 1901-1910 (Tottenham and Southampton FA Cup runs, West Ham, Fulham, Brentford grounds).
 3. 1891 census populations for Southampton, Portsmouth, Reading, Bristol, Tottenham via the Vision of Britain mirror.
+
+## Fold (R-63, 2026-12-01)
+- `incoming/R-63/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

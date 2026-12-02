@@ -1651,5 +1651,169 @@
       "https://en.wikipedia.org/wiki/Kenilworth_Road"
     ],
     "notes": "R-62: the Luton page says a financial loss in 1896-97 forced the sale of the old stadium and that the club moved to Dunstable Road while entering the League for 1897-98; dates 1897-1905 from the Kenilworth Road page's ground box. Capacity and opening not given. Left in 1905 when the landlord sold the site for housing at short notice; the first match at Kenilworth Road was a 0-0 draw with Plymouth Argyle on 4 September 1905."
+  },
+  {
+    "id": "antelope-ground-southampton",
+    "name": "Antelope Ground",
+    "description": "Southampton St Mary's first home ground, 1887 to 1896, near the County Cricket Ground; the club left it in summer 1896.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "notes": "R-63: dates from the Dell page; no capacity given. Southern League ground for 1894-95 and 1895-96.",
+    "opened": 1887
+  },
+  {
+    "id": "county-ground-southampton",
+    "name": "County Cricket Ground (Southampton)",
+    "description": "Hampshire County Cricket Club's ground, rented by Southampton St Mary's 1896-1898 for 200 pounds a year, a rent that strained the club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "notes": "R-63: the club's home for the 1896-97 title season.",
+    "opened": 1896,
+    "ownedByClub": false
+  },
+  {
+    "id": "the-dell-southampton",
+    "name": "The Dell",
+    "description": "Southampton's ground on Milton Road, opened 3 September 1898 (4-1 v Brighton United); home until 2001. Fish merchant George Thomas bought the cleared site from the Didcot, Newbury and Southampton Railway and leased it to the club for three years at 250 pounds a year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+    ],
+    "notes": "R-63: Thomas spent 7,500 to 9,000 pounds on the site and stands. Original layout (Southampton Observer): standing area on the north side for about 5,500, covered east and west stands seating about 4,000, bank on the south side for about 15,000, total about 24,500 (capacity field uses that). Hosted England 3-0 Ireland in 1900-01. Coordinates 50.9147, -1.4131.",
+    "opened": 1898,
+    "capacity": 24500,
+    "ownedByClub": false
+  },
+  {
+    "id": "northumberland-park-tottenham",
+    "name": "Northumberland Park",
+    "description": "Tottenham Hotspur's rented pitch between 69 and 75 Northumberland Park from 1888 (17 pounds a year, 3d admission), left in 1899 for White Hart Lane.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "notes": "R-63: first game 13 Oct 1888; first stand (just over 100 seats) built for 1894-95; a 1898 match v Woolwich Arsenal drew a record of about 15,000 and the refreshment stand collapsed. The stands were moved to the new ground.",
+    "opened": 1888,
+    "capacity": 15000,
+    "ownedByClub": false
+  },
+  {
+    "id": "white-hart-lane",
+    "name": "White Hart Lane",
+    "description": "Tottenham Hotspur's ground from 1899, on a former Charringtons nursery behind the White Hart pub, east of Tottenham High Road. Never officially named; first called the High Road Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Hart_Lane",
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "R-63: opening friendly v Notts County 4 Sep 1899 (4-1, about 5,000, 115 pounds); first competitive match v Queens Park Rangers five days later (1-0, 11,000). Lease required a guarantee of 1,000 spectators for first-team matches and 500 for reserves; groundsman John Over cleared the greenhouses. No 1899 capacity given. Coordinates 51.6033, -0.0658 (later stadium).",
+    "opened": 1899,
+    "ownedByClub": false
+  },
+  {
+    "id": "fratton-park",
+    "name": "Fratton Park",
+    "description": "Portsmouth's ground in Milton, built on about four and a half acres of market garden bought from the Goldsmith family in 1898; opened to the public 15 August 1899.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fratton_Park",
+      "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+    ],
+    "notes": "R-63: December 1898 tenders for a 100-foot south stand (seven rows of seats) and a 240-foot north terrace; first match a friendly v Southampton 6 Sep 1899 (2-0, 4,141, gate 141 pounds 14s 9d); finished early 1900; a 1901 gale blew the roof off the south stand. Named after Fratton station, a mile west. No 1899 capacity given. Coordinates 50.7964, -1.0639.",
+    "opened": 1899,
+    "ownedByClub": true
+  },
+  {
+    "id": "elm-park-reading",
+    "name": "Elm Park",
+    "description": "Reading's purpose-built ground, opened 5 September 1896 with a game v A Roston Bourke's XI; home for 102 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "notes": "R-63: built after the club went professional in 1895; earlier grounds Reading Recreation Ground (to 1878), Reading Cricket Ground (1878-82), Coley Park (1882-89), Caversham Cricket Ground (1889-96). No capacity given; the Elm Park page was not reachable (404).",
+    "opened": 1896
+  },
+  {
+    "id": "memorial-grounds-west-ham",
+    "name": "Memorial Grounds",
+    "description": "Arnold Hills's athletic ground for Thames Ironworks (later West Ham United) in West Ham, opened on Jubilee Day, 22 June 1897; closed 1904 when the club moved to the Boleyn Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "notes": "R-63: Hills paid the 20,000 pounds from his own pocket after the team was evicted from Hermit Road in 1896 (temporary use of land at Browning Road, East Ham, in between). Said at the time to hold 100,000 (not credible; no source figure). 2,000 for West Ham United's first game there in Sep 1900. Coordinates 51.5281, 0.0103. The page puts it in West Ham, not Plaistow.",
+    "opened": 1897,
+    "ownedByClub": true
+  },
+  {
+    "id": "glengall-road-millwall",
+    "name": "Glengall Road",
+    "description": "Millwall Rovers' first home, waste ground on the Isle of Dogs; first home game 24 October 1885 (2-1 v St Luke's); used about a year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "R-63: no capacity or exact site given.",
+    "opened": 1885
+  },
+  {
+    "id": "lord-nelson-ground-millwall",
+    "name": "Lord Nelson Ground",
+    "description": "Millwall's ground from 1886-87, behind the Lord Nelson public house on the Isle of Dogs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "R-63: no exact dates or capacity given.",
+    "opened": 1886
+  },
+  {
+    "id": "athletic-grounds-millwall",
+    "name": "Athletic Grounds (Millwall)",
+    "description": "Millwall Athletic's home after the 1889 name change; the club had to leave in 1901 because the Millwall Dock Company wanted the land for a timber yard (to North Greenwich).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "R-63: the page gives no move date into it and no capacity; the Southern League seasons 1894-1901 were played here.",
+    "opened": 1889,
+    "ownedByClub": false
+  },
+  {
+    "id": "eastville-stadium-bristol",
+    "name": "Eastville Stadium",
+    "description": "Bristol Rovers' ground from 1897, near a gas holder, nicknamed The Ville.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastville_Stadium",
+      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C."
+    ],
+    "notes": "R-63: the page lists the 1897 first appearance as its only date before 1901; the later record is 39,462 (1960). Coordinates 51.4725, -2.5635. Earlier grounds: Purdown, Three Acres, Schoolmasters Cricket Ground, Durdham Down, Ridgeway.",
+    "opened": 1897
+  },
+  {
+    "id": "priestfield-new-brompton",
+    "name": "Priestfield (Athletic Ground)",
+    "description": "New Brompton's ground, built in 1893 on land the founders bought with 1,500 one-pound shares; first matches 2 September 1893 (3d admission); later Gillingham's Priestfield Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Priestfield_Stadium",
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "R-63: first called the Athletic Ground, Priestfield Road until 1947; a 500-seat stand contract and in 1899 a second stand on the Gordon Road side. Coordinates 51.3842, 0.5608.",
+    "opened": 1893,
+    "ownedByClub": true
+  },
+  {
+    "id": "kensal-rise-athletic-ground",
+    "name": "Kensal Rise Athletic Ground",
+    "description": "Queens Park Rangers' home in 1899-1901 (and again 1902-04), the club's ground when it entered the Southern League.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+    ],
+    "notes": "R-63: earlier Welford Fields 1886-88, Barn Elms 1891; Latimer Road 1901-02. No capacity given.",
+    "opened": 1899
+  },
+  {
+    "id": "st-johns-lane-bristol",
+    "name": "St John's Lane (Bristol)",
+    "description": "Bristol City's ground until Ashton Gate in 1904, home during the 1897-1901 Southern League years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_City_F.C."
+    ],
+    "notes": "R-63: after the 1900 Bedminster merger the club played some games at Ashton Gate the next season, but it was not the permanent home until 1904. Opening date and capacity not given."
   }
 ]
