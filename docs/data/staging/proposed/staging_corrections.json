@@ -38434,5 +38434,115 @@
     ],
     "notes": "R-79: split proposal (no record added).",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1904-fa-cup-final-manchester-city-bolton",
+    "field": "notes",
+    "old": "FA Cup final, 23 April 1904, Crystal Palace, attendance 61,374, referee A. J. Barker: Manchester City 1-0 Bolton Wanderers (Billy Meredith, 23rd minute).",
+    "new": "FA Cup final, 23 April 1904, Crystal Palace, attendance 61,374, referee A. J. Barker: Manchester City 1-0 Bolton Wanderers (Billy Meredith, 23rd minute). R-82: Manchester City (manager Tom Maley, captain Billy Meredith): Jack Hillman; Johnny McMahon, Herbert Burgess; Sammy Frost, Tommy Hynds, Sam Ashworth; Billy Meredith, George Livingstone, Billie Gillespie, Sandy Turnbull, Frank Booth. Bolton Wanderers: Dai Davies; William Brown, Bob Struthers; Robert Clifford, Sam Greenhalgh, Archie Freebairn; David Stokes, Sam Marsh, Billy Yenson, Wattie White, Bob Taylor (the page's table puts Freebairn at half-back, its text has him moving to a forward flank to cover Meredith; Bolton's captain is not named). Kick-off 3.20 pm. City's route: Sunderland 3-2 (home), Woolwich Arsenal 2-0 (away), Middlesbrough 0-0 and 3-1 (both away), semi-final The Wednesday 3-0 at Goodison Park. Bolton's route: Reading 1-1 (away) and 3-2 (replay, home), Southampton 4-1 (home), Sheffield United 2-0 (away), semi-final Derby County 1-0 at Molineux.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
+    ],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1904-sheffield-wednesday-league-champions",
+    "field": "notes",
+    "old": "The Wednesday (Sheffield) won the 1903-04 First Division with 47 points (20 won, 7 drawn, 7 lost), three ahead of Manchester City (44); eighteen clubs. Their second English title in a row. Month only: the title date is not on the page.",
+    "new": "The Wednesday (Sheffield) won the 1903-04 First Division with 47 points (20 won, 7 drawn, 7 lost), three ahead of Manchester City (44); eighteen clubs. Their second English title in a row. Month only: the title date is not on the page. R-82: full table as printed (W-D-L GF-GA points): 1 The Wednesday 20-7-7 48-28 47 (champions); 2 Manchester City 19-6-9 71-45 44; 3 Everton 19-5-10 59-32 43; 4 Newcastle United 18-6-10 58-45 42; 5 Aston Villa 17-7-10 70-48 41; 6 Sunderland 17-5-12 63-49 39; 7 Sheffield United 15-8-11 62-57 38; 8 Wolverhampton Wanderers 14-8-12 44-66 36; 9 Nottingham Forest 11-9-14 57-57 31; 10 Middlesbrough 9-12-13 46-47 30; 11 Small Heath 11-8-15 39-52 30; 12 Bury 7-15-12 40-53 29; 13 Notts County 12-5-17 37-61 29; 14 Derby County 9-10-15 58-60 28; 15 Blackburn Rovers 11-6-17 48-60 28; 16 Stoke 10-7-17 54-57 27; 17 Liverpool 9-8-17 49-62 26 (relegated); 18 West Bromwich Albion 7-10-17 36-60 24 (relegated). Goal averages: Wednesday 1.714, Manchester City 1.578, Everton 1.844. Top scorer Steve Bloomer (Derby County) 20. Bradford City's arrival (Second Division) and Liverpool and West Bromwich Albion's relegation are in the 1904 promotion event.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
+    ],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-clapton-orient-elected-football-league",
+    "field": "announced",
+    "old": "1905-06-01",
+    "new": "1905-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(1905%E2%80%931952)"
+    ],
+    "notes": "R-82: the 1905 Football League annual meeting was 29 May 1905 (Chelsea history page); same meeting assumed",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-clapton-orient-elected-football-league",
+    "field": "effective",
+    "old": "1905-06-01",
+    "new": "1905-05-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(1905%E2%80%931952)"
+    ],
+    "notes": "R-82: the 1905 Football League annual meeting was 29 May 1905 (Chelsea history page); same meeting assumed",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-clapton-orient-elected-football-league",
+    "field": "dateCertainty",
+    "old": "month",
+    "new": "day",
+    "sources": [],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-clapton-orient-elected-football-league",
+    "field": "notes",
+    "old": "Clapton Orient, 8th in Southern League Division Two in 1904-05 and the only Southern League club to apply, was elected to the Football League Second Division with 1 vote when the League grew from 36 to 40 clubs; other candidates Leeds City 25, Port Vale 21, Chelsea 20, Hull City 18, Stockport County 3, plus Burton United and Doncaster Rovers (no counts). All unsuccessful candidates but Doncaster were elected. Month is a placeholder.",
+    "new": "Clapton Orient, 8th in Southern League Division Two in 1904-05 and the only Southern League club to apply, was elected to the Football League Second Division with 1 vote when the League grew from 36 to 40 clubs; other candidates Leeds City 25, Port Vale 21, Chelsea 20, Hull City 18, Stockport County 3, plus Burton United and Doncaster Rovers (no counts). All unsuccessful candidates but Doncaster were elected. R-82: the meeting is dated 29 May 1905 (Chelsea history page), see league-1905-annual-meeting-expansion-twenty-clubs; the 36 to 40 growth also lifted the First Division to 20 clubs, so Bury and Notts County were not relegated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "doncaster-rovers",
+    "field": "notes",
+    "old": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05.",
+    "new": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05. R-82: elected back to the Second Division for 1904-05 after a season in the Midland League (11th); finished 18th with 8 points (3-2-29, 23-81) and failed re-election in 1905 (Burton United re-elected), returning to the Midland League.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "stockport-county",
+    "field": "notes",
+    "old": "R-70 minimal record: formed in 1883 as Heaton Norris Rovers, renamed Stockport County in 1890; admitted to the Football League Second Division in 1900 (the 1900-01 page lists them as a new club, and also marks them re-elected after finishing 17th in 1900-01). Played at the Heaton Norris Recreation Ground, then a park on Green Lane, Heaton Norris from 1889 with the Nursery Inn as base, and at Edgeley Park from 1902. Nickname the Hatters. Original colours uncertain (possibly red and white).",
+    "new": "R-70 minimal record: formed in 1883 as Heaton Norris Rovers, renamed Stockport County in 1890; admitted to the Football League Second Division in 1900 (the 1900-01 page lists them as a new club, and also marks them re-elected after finishing 17th in 1900-01). Played at the Heaton Norris Recreation Ground, then a park on Green Lane, Heaton Norris from 1889 with the Nursery Inn as base, and at Edgeley Park from 1902. Nickname the Hatters. Original colours uncertain (possibly red and white). R-82: 16th in 1903-04 (27 points) and failed re-election in 1904; a season in the Lancashire Combination; back in the Second Division for 1905-06. Ground Edgeley Park since 1902 (left Green Lane).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C.",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
+    ],
+    "notes": "R-82",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "bradford-city",
+    "field": "notes",
+    "old": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch).",
+    "new": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch). R-82: the 1903-04 squad is staged (20 men; manager Robert Campbell, captain Johnny McMillan, 10th with 31 points, first match 1 September 1903 at Grimsby, lost 0-2); 8th in 1904-05 (12-8-14, 45-49, 32 points); Peter O'Rourke became manager during 1904-05.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "R-82",
+    "applied": true
   }
 ]

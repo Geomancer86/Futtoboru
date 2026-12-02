@@ -33,3 +33,19 @@
 1. 1905-06 and 1906-07 structure: Liverpool champions 1906, Bristol City and Manchester United up, Chelsea's first season, Leeds City and Hull City first League seasons, the 1906 Cup final (Everton 1-0 Newcastle), squads for the new clubs (Chelsea, Leeds City, Hull City, Clapton Orient) and their grounds.
 2. Squads for Everton, Sunderland, Sheffield United, Wednesday, Arsenal, Derby from the remaining parts of the list pages (offset 100000) and from Football Alliance / cup final pages; births via Wikipedia categories.
 3. 1903-05 Second Division clubs with no squad (Barnsley, Chesterfield, Gainsborough, Glossop, Burton United, Doncaster, Stockport): club pages for grounds (Edgeley Park, Oakwell, Saltergate, North Road) and squads.
+
+## Fold (R-82, 2026-12-02)
+- `incoming/R-82/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 278 new, 0 identical, 4 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/squads.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/squads.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `harry-hampton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-lawrence-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-bradshaw-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-moffat-1865` differs from the top-level record (top-level kept, sources/notes merged)

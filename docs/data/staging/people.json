@@ -59557,9 +59557,10 @@
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=105",
       "http://nifootball.blogspot.com/2010/11/084-12-february-1910.html",
-      "https://www.englandstats.com/matches.php?mid=106"
+      "https://www.englandstats.com/matches.php?mid=106",
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 12 Feb 1910 v Ireland (Solitude, Belfast) for Blackburn Rovers; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Blackburn Rovers; 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Blackburn Rovers; 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Blackburn Rovers. Clubs named in the cap sources: Blackburn Rovers. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 12 Feb 1910 v Ireland (Solitude, Belfast) for Blackburn Rovers; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Blackburn Rovers; 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Blackburn Rovers; 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Blackburn Rovers. Clubs named in the cap sources: Blackburn Rovers. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1920 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1920 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England).",
     "knownAs": "Billy Bradshaw"
   },
   {
@@ -59760,9 +59761,11 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=97",
       "http://nifootball.blogspot.com/2010/11/087-28-january-1911.html",
-      "https://www.englandstats.com/matches.php?mid=108"
+      "https://www.englandstats.com/matches.php?mid=108",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (8): 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Bradford City; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Bradford City; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Bradford City; 15 Feb 1913 v England (Windsor Park, Belfast) for Bradford City; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Bradford City; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Bradford City. Name as printed: Harry Hampton; Harold Hampton. Clubs named in the cap sources: Bradford City. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (8): 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Bradford City; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Bradford City; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Bradford City; 15 Feb 1913 v England (Windsor Park, Belfast) for Bradford City; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Bradford City; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Bradford City. Name as printed: Harry Hampton; Harold Hampton. Clubs named in the cap sources: Bradford City. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
   {
     "id": "billy-halligan-1886",
@@ -60044,9 +60047,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=110",
-      "https://www.londonhearts.com/scotland/games/19110401.html"
+      "https://www.londonhearts.com/scotland/games/19110401.html",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 1 Apr 1911 v England (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Newcastle United. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 1 Apr 1911 v England (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Newcastle United. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/1905_FA_Cup_final for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England).",
     "knownAs": "Jimmy Lawrence"
   },
   {
@@ -60732,9 +60736,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=115",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=105"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=105",
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Oldham Athletic. Clubs named in the cap sources: Oldham Athletic. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Oldham Athletic. Clubs named in the cap sources: Oldham Athletic. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "joe-mccall-1886",
@@ -61173,5 +61178,3432 @@
     ],
     "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for Tottenham Hotspur. Clubs named in the cap sources: Tottenham Hotspur. Birth from his Wikipedia page; identification by name, club and era.",
     "knownAs": "Fanny Walden"
+  },
+  {
+    "id": "jack-windmill-1865",
+    "firstName": "Jack",
+    "lastName": "Windmill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "freddie-miles-1865",
+    "firstName": "Freddie",
+    "lastName": "Miles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "albert-hall-1865",
+    "firstName": "Albert",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "mart-watkins-1865-2",
+    "firstName": "Mart",
+    "lastName": "Watkins",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "billy-matthews-1865",
+    "firstName": "Billy",
+    "lastName": "Matthews",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Aston_Villa_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "josiah-gray-1865",
+    "firstName": "Josiah",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "walter-brown-1865-2",
+    "firstName": "Walter",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-cantrell-1865",
+    "firstName": "Jimmy",
+    "lastName": "Cantrell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "watty-corbett-1865",
+    "firstName": "Watty",
+    "lastName": "Corbett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "lot-jones-1865",
+    "firstName": "Lot",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "irvine-thornley-1865",
+    "firstName": "Irvine",
+    "lastName": "Thornley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-ashworth-1865",
+    "firstName": "Sam",
+    "lastName": "Ashworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-livingstone-1865-3",
+    "firstName": "George",
+    "lastName": "Livingstone",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "billy-lyon-1865",
+    "firstName": "Billy",
+    "lastName": "Lyon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joe-moffatt-1865-2",
+    "firstName": "Joe",
+    "lastName": "Moffatt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "frank-norgrove-1865",
+    "firstName": "Frank",
+    "lastName": "Norgrove",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "frank-pearson-1865",
+    "firstName": "Frank",
+    "lastName": "Pearson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-robinson-1865",
+    "firstName": "William",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "johnny-mcmahon-1865",
+    "firstName": "Johnny",
+    "lastName": "McMahon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "james-buchan-1865-2",
+    "firstName": "James",
+    "lastName": "Buchan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-dorsett-1865",
+    "firstName": "George",
+    "lastName": "Dorsett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-christie-1865-2",
+    "firstName": "John",
+    "lastName": "Christie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bill-bidmead-1865",
+    "firstName": "Bill",
+    "lastName": "Bidmead",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-glover-1865-2",
+    "firstName": "John",
+    "lastName": "Glover",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "frank-stokes-1865-2",
+    "firstName": "Frank",
+    "lastName": "Stokes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "fred-chaplin-1865",
+    "firstName": "Fred",
+    "lastName": "Chaplin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "benny-green-1865",
+    "firstName": "Benny",
+    "lastName": "Green",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-robertson-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Birmingham_City_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-bird-1865",
+    "firstName": "Jack",
+    "lastName": "Bird",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alfred-sellman-1865",
+    "firstName": "Alfred",
+    "lastName": "Sellman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "charles-harvey-1865",
+    "firstName": "Charles",
+    "lastName": "Harvey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "thomas-jones-1865",
+    "firstName": "Thomas",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "fred-buck-1865",
+    "firstName": "Fred",
+    "lastName": "Buck",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-chadburn-1865",
+    "firstName": "John",
+    "lastName": "Chadburn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "charlie-cotton-1865",
+    "firstName": "Charlie",
+    "lastName": "Cotton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "herbert-craik-1865-2",
+    "firstName": "Herbert",
+    "lastName": "Craik",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joe-hewitt-1865",
+    "firstName": "Joe",
+    "lastName": "Hewitt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joe-hoare-1865",
+    "firstName": "Joe",
+    "lastName": "Hoare",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-hughes-1865-2",
+    "firstName": "Jack",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "robbie-robinson-1865",
+    "firstName": "Robbie",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "syd-smith-1865",
+    "firstName": "Syd",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alf-west-1865",
+    "firstName": "Alf",
+    "lastName": "West",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Liverpool_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tom-chorlton-1865",
+    "firstName": "Tom",
+    "lastName": "Chorlton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-garside-1865",
+    "firstName": "Jimmy",
+    "lastName": "Garside",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "david-murray-1865",
+    "firstName": "David",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Liverpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "james-hamilton-1865-4",
+    "firstName": "James",
+    "lastName": "Hamilton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-bradbury-1865",
+    "firstName": "William",
+    "lastName": "Bradbury",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joseph-holyhead-1865",
+    "firstName": "Joseph",
+    "lastName": "Holyhead",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-whittingham-1865",
+    "firstName": "Sam",
+    "lastName": "Whittingham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dick-allman-1865",
+    "firstName": "Dick",
+    "lastName": "Allman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-howshall-1865",
+    "firstName": "Sam",
+    "lastName": "Howshall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-mountford-1865",
+    "firstName": "Harry",
+    "lastName": "Mountford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Port_Vale_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "arthur-box-1865",
+    "firstName": "Arthur",
+    "lastName": "Box",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-cope-1865",
+    "firstName": "William",
+    "lastName": "Cope",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "thomas-reaney-1865",
+    "firstName": "Thomas",
+    "lastName": "Reaney",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "vic-horrocks-1865",
+    "firstName": "Vic",
+    "lastName": "Horrocks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "ben-jones-1865",
+    "firstName": "Ben",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-bowen-1865-2",
+    "firstName": "George",
+    "lastName": "Bowen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "robert-carter-1865",
+    "firstName": "Robert",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "enoch-rowley-1865",
+    "firstName": "Enoch",
+    "lastName": "Rowley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-thomas-1865-2",
+    "firstName": "William",
+    "lastName": "Thomas",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "edward-williams-1865",
+    "firstName": "Edward",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Port_Vale_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-moger-1865-2",
+    "firstName": "Harry",
+    "lastName": "Moger",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-willie-sutcliffe-1865",
+    "firstName": "John Willie",
+    "lastName": "Sutcliffe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tommy-blackstock-1865",
+    "firstName": "Tommy",
+    "lastName": "Blackstock",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bob-bonthron-1865",
+    "firstName": "Bob",
+    "lastName": "Bonthron",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "vince-hayes-1865",
+    "firstName": "Vince",
+    "lastName": "Hayes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bert-read-1865-2",
+    "firstName": "Bert",
+    "lastName": "Read",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alex-bell-1865",
+    "firstName": "Alex",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alex-downie-1865",
+    "firstName": "Alex",
+    "lastName": "Downie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dick-duckworth-1865",
+    "firstName": "Dick",
+    "lastName": "Duckworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "billy-griffiths-1865",
+    "firstName": "Billy",
+    "lastName": "Griffiths",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "charlie-roberts-1865",
+    "firstName": "Charlie",
+    "lastName": "Roberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alex-robertson-1865-4",
+    "firstName": "Alex",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tommy-arkesden-1865",
+    "firstName": "Tommy",
+    "lastName": "Arkesden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "ralph-gaudie-1865",
+    "firstName": "Ralph",
+    "lastName": "Gaudie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "billy-grassam-1865-2",
+    "firstName": "Billy",
+    "lastName": "Grassam",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "proctor-hall-1865",
+    "firstName": "Proctor",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-hartwell-1865",
+    "firstName": "William",
+    "lastName": "Hartwell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "hugh-kerr-1865",
+    "firstName": "Hugh",
+    "lastName": "Kerr",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-lyons-1865",
+    "firstName": "George",
+    "lastName": "Lyons",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-mccartney-1865-2",
+    "firstName": "William",
+    "lastName": "McCartney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tommy-morrison-1865",
+    "firstName": "Tommy",
+    "lastName": "Morrison",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dick-pegg-1865",
+    "firstName": "Dick",
+    "lastName": "Pegg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sandy-robertson-1865",
+    "firstName": "Sandy",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tom-robertson-1865-2",
+    "firstName": "Tom",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alf-schofield-1865-2",
+    "firstName": "Alf",
+    "lastName": "Schofield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joseph-schofield-1865",
+    "firstName": "Joseph",
+    "lastName": "Schofield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-wilkinson-1865",
+    "firstName": "Harry",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bob-valentine-1865",
+    "firstName": "Bob",
+    "lastName": "Valentine",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-fitchett-1865",
+    "firstName": "John",
+    "lastName": "Fitchett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dick-holden-1865",
+    "firstName": "Dick",
+    "lastName": "Holden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-allan-1865",
+    "firstName": "Jack",
+    "lastName": "Allan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "clem-beddow-1865",
+    "firstName": "Clem",
+    "lastName": "Beddow",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "charles-mackie-1865-2",
+    "firstName": "Charles",
+    "lastName": "Mackie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-peddie-1865-2",
+    "firstName": "Jack",
+    "lastName": "Peddie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-williams-1865-2",
+    "firstName": "Harry",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dick-wombwell-1865",
+    "firstName": "Dick",
+    "lastName": "Wombwell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-beckram-1865",
+    "firstName": "John",
+    "lastName": "Beckram",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-bright-1865",
+    "firstName": "Sam",
+    "lastName": "Bright",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tony-carter-1865",
+    "firstName": "Tony",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "thomas-drain-1865",
+    "firstName": "Thomas",
+    "lastName": "Drain",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "thomas-farnall-1865-2",
+    "firstName": "Thomas",
+    "lastName": "Farnall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-forrest-1865-2",
+    "firstName": "Jack",
+    "lastName": "Forrest",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-graham-1865-3",
+    "firstName": "John",
+    "lastName": "Graham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "richard-guy-1865",
+    "firstName": "Richard",
+    "lastName": "Guy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "fred-halliday-1865",
+    "firstName": "Fred",
+    "lastName": "Halliday",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-harper-1865",
+    "firstName": "John",
+    "lastName": "Harper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-mclean-1865",
+    "firstName": "Jimmy",
+    "lastName": "McLean",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "johnny-mcmillan-1865-2",
+    "firstName": "Johnny",
+    "lastName": "McMillan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-millar-1865",
+    "firstName": "Jimmy",
+    "lastName": "Millar",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "everitt-moore-1865",
+    "firstName": "Everitt",
+    "lastName": "Moore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-murphy-1865",
+    "firstName": "John",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "peter-orourke-1865-2",
+    "firstName": "Peter",
+    "lastName": "O'Rourke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "ben-prosser-1865-2",
+    "firstName": "Ben",
+    "lastName": "Prosser",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-robinson-1865-2",
+    "firstName": "George",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "arthur-seymour-1865",
+    "firstName": "Arthur",
+    "lastName": "Seymour",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "willie-wilson-1865",
+    "firstName": "Willie",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tom-wolstenholme-1865",
+    "firstName": "Tom",
+    "lastName": "Wolstenholme",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "edgar-chadwick-1865-2",
+    "firstName": "Edgar",
+    "lastName": "Chadwick",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bob-birkett-1865",
+    "firstName": "Bob",
+    "lastName": "Birkett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "edward-threlfall-1865",
+    "firstName": "Edward",
+    "lastName": "Threlfall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "arthur-hull-1865",
+    "firstName": "Arthur",
+    "lastName": "Hull",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "robert-hogg-1865",
+    "firstName": "Robert",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "hugh-morgan-1865-3",
+    "firstName": "Hugh",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "marshall-mcewan-1865",
+    "firstName": "Marshall",
+    "lastName": "McEwan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "john-waddington-1865",
+    "firstName": "John",
+    "lastName": "Waddington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alfie-kearns-1865-2",
+    "firstName": "Alfie",
+    "lastName": "Kearns",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tom-pratt-1865",
+    "firstName": "Tom",
+    "lastName": "Pratt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "lawrence-cook-1865",
+    "firstName": "Lawrence",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alfred-jolly-1865",
+    "firstName": "Alfred",
+    "lastName": "Jolly",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joe-dorrington-1865",
+    "firstName": "Joe",
+    "lastName": "Dorrington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bob-crewdson-1865",
+    "firstName": "Bob",
+    "lastName": "Crewdson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "alfred-gittins-1865",
+    "firstName": "Alfred",
+    "lastName": "Gittins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "fred-heywood-1865-2",
+    "firstName": "Fred",
+    "lastName": "Heywood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "james-reilly-1865",
+    "firstName": "James",
+    "lastName": "Reilly",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Blackpool_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-cook-1865-2",
+    "firstName": "George",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-whitehouse-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Whitehouse",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "mark-andrews-1865",
+    "firstName": "Mark",
+    "lastName": "Andrews",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-brooks-1865",
+    "firstName": "George",
+    "lastName": "Brooks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "michael-carney-1865",
+    "firstName": "Michael",
+    "lastName": "Carney",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-davies-1865-2",
+    "firstName": "Harry",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "walter-goodin-1865",
+    "firstName": "Walter",
+    "lastName": "Goodin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "tom-jones-1865",
+    "firstName": "Tom",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "ambrose-langley-1865-2",
+    "firstName": "Ambrose",
+    "lastName": "Langley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "joe-leiper-1865",
+    "firstName": "Joe",
+    "lastName": "Leiper",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bill-martin-1865",
+    "firstName": "Bill",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "andrew-raisbeck-1865-2",
+    "firstName": "Andrew",
+    "lastName": "Raisbeck",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "billy-thornton-1865",
+    "firstName": "Billy",
+    "lastName": "Thornton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "fred-wolfe-1865",
+    "firstName": "Fred",
+    "lastName": "Wolfe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "peter-howe-1865",
+    "firstName": "Peter",
+    "lastName": "Howe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "oscar-mackrill-1865",
+    "firstName": "Oscar",
+    "lastName": "Mackrill",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jack-manning-1865",
+    "firstName": "Jack",
+    "lastName": "Manning",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-rushton-1865-2",
+    "firstName": "George",
+    "lastName": "Rushton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "george-spence-1865",
+    "firstName": "George",
+    "lastName": "Spence",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "harry-wilkinson-1865-2",
+    "firstName": "Harry",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "dai-davies-1865",
+    "firstName": "Dai",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "william-brown-1865-2",
+    "firstName": "William",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "bob-struthers-1865",
+    "firstName": "Bob",
+    "lastName": "Struthers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "robert-clifford-1865",
+    "firstName": "Robert",
+    "lastName": "Clifford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-greenhalgh-1865",
+    "firstName": "Sam",
+    "lastName": "Greenhalgh",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "archie-freebairn-1865",
+    "firstName": "Archie",
+    "lastName": "Freebairn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "david-stokes-1865",
+    "firstName": "David",
+    "lastName": "Stokes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "sam-marsh-1865",
+    "firstName": "Sam",
+    "lastName": "Marsh",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-yenson-1865",
+    "firstName": "Billy",
+    "lastName": "Yenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "walter-white-1865",
+    "firstName": "Walter",
+    "lastName": "White",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bob-taylor-1865",
+    "firstName": "Bob",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jocky-wright-1865",
+    "firstName": "Jocky",
+    "lastName": "Wright",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "jock-rutherford-1865",
+    "firstName": "Jock",
+    "lastName": "Rutherford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1905_FA_Cup_final for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "james-howie-1865-2",
+    "firstName": "James",
+    "lastName": "Howie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1905_FA_Cup_final for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
+  },
+  {
+    "id": "walter-balmer-1865",
+    "firstName": "Walter",
+    "lastName": "Balmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1897-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1897-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jack-crelley-1865",
+    "firstName": "Jack",
+    "lastName": "Crelley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1898-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1898-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "walter-abbott-1865-2",
+    "firstName": "Walter",
+    "lastName": "Abbott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jack-sharp-1865",
+    "firstName": "Jack",
+    "lastName": "Sharp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sandy-young-1865",
+    "firstName": "Sandy",
+    "lastName": "Young",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1901-1910 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1901-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bob-balmer-1865",
+    "firstName": "Bob",
+    "lastName": "Balmer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1902-1911 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1902-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-makepeace-1865",
+    "firstName": "Harry",
+    "lastName": "Makepeace",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1902-1914 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1902-1914 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "thomas-mcdermott-1865-3",
+    "firstName": "Thomas",
+    "lastName": "McDermott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1903-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1903-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-scott-1865",
+    "firstName": "Billy",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sandy-mcallister-1865",
+    "firstName": "Sandy",
+    "lastName": "McAllister",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1897-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dick-jackson-1865",
+    "firstName": "Dick",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "james-farquhar-1865",
+    "firstName": "James",
+    "lastName": "Farquhar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-hogg-1865",
+    "firstName": "Billy",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-watson-1865",
+    "firstName": "Jimmy",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1900-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1900-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-gemmell-1865",
+    "firstName": "Jimmy",
+    "lastName": "Gemmell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1900-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1900-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dusty-rhodes-1865",
+    "firstName": "Dusty",
+    "lastName": "Rhodes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "arthur-bridgett-1865-2",
+    "firstName": "Arthur",
+    "lastName": "Bridgett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1902-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1902-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "george-holley-1865",
+    "firstName": "George",
+    "lastName": "Holley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players (list of players with 100+ appearances; career span 1904-1919 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "john-lang-1865",
+    "firstName": "John",
+    "lastName": "Lang",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "joe-lievesley-1865",
+    "firstName": "Joe",
+    "lastName": "Lievesley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "george-beech-1865",
+    "firstName": "George",
+    "lastName": "Beech",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1897-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-burton-1865",
+    "firstName": "Harry",
+    "lastName": "Burton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-chapman-1865",
+    "firstName": "Harry",
+    "lastName": "Chapman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1901-1911 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1901-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "percy-crawshaw-1865",
+    "firstName": "Percy",
+    "lastName": "Crawshaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1899-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bill-bartlett-1865",
+    "firstName": "Bill",
+    "lastName": "Bartlett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "frank-bradshaw-1865",
+    "firstName": "Frank",
+    "lastName": "Bradshaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bob-crompton-1865",
+    "firstName": "Bob",
+    "lastName": "Crompton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1897-1920 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1897-1920 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "fred-blackburn-1865",
+    "firstName": "Fred",
+    "lastName": "Blackburn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sammy-mcclure-1865",
+    "firstName": "Sammy",
+    "lastName": "McClure",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1899-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1899-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "arnie-whittaker-1865",
+    "firstName": "Arnie",
+    "lastName": "Whittaker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1899-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1899-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "willie-mciver-1865",
+    "firstName": "Willie",
+    "lastName": "McIver",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1901-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1901-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "adam-bowman-1865",
+    "firstName": "Adam",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bob-evans-1865",
+    "firstName": "Bob",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sam-wolstenholme-1865",
+    "firstName": "Sam",
+    "lastName": "Wolstenholme",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players (list of players with 100+ appearances; career span 1904-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-wilcox-1865-2",
+    "firstName": "Harry",
+    "lastName": "Wilcox",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dicky-bond-1865",
+    "firstName": "Dicky",
+    "lastName": "Bond",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "herbie-danson-1865",
+    "firstName": "Herbie",
+    "lastName": "Danson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "percy-smith-1865",
+    "firstName": "Percy",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1910 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1902-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "james-wilson-1865-3",
+    "firstName": "James",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players (list of players with 100+ appearances; career span 1904-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "john-dick-1865",
+    "firstName": "John",
+    "lastName": "Dick",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1898-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-jackson-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Jackson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1899-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1899-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "archie-cross-1865",
+    "firstName": "Archie",
+    "lastName": "Cross",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1910 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-ashcroft-1865",
+    "firstName": "Jimmy",
+    "lastName": "Ashcroft",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "tommy-briercliffe-1865",
+    "firstName": "Tommy",
+    "lastName": "Briercliffe",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bill-gooing-1865",
+    "firstName": "Bill",
+    "lastName": "Gooing",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "tim-coleman-1865",
+    "firstName": "Tim",
+    "lastName": "Coleman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "roddy-mceachrane-1865",
+    "firstName": "Roddy",
+    "lastName": "McEachrane",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1915 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1915 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "percy-sands-1865",
+    "firstName": "Percy",
+    "lastName": "Sands",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1919 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1902-1919 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "archie-gray-1865",
+    "firstName": "Archie",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "david-neave-1865",
+    "firstName": "David",
+    "lastName": "Neave",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1904-1912 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "charlie-satterthwaite-1865-2",
+    "firstName": "Charlie",
+    "lastName": "Satterthwaite",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-pennington-1865",
+    "firstName": "Harry",
+    "lastName": "Pennington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players (list of players with 100+ appearances; career span 1900-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "albert-iremonger-1865",
+    "firstName": "Albert",
+    "lastName": "Iremonger",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players (list of players with 100+ appearances; career span 1904-1926 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "teddy-emberton-1865",
+    "firstName": "Teddy",
+    "lastName": "Emberton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players (list of players with 100+ appearances; career span 1904-1915 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-linacre-1865",
+    "firstName": "Harry",
+    "lastName": "Linacre",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sammy-timmins-1865",
+    "firstName": "Sammy",
+    "lastName": "Timmins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-shearman-1865",
+    "firstName": "Billy",
+    "lastName": "Shearman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-annis-1865",
+    "firstName": "Billy",
+    "lastName": "Annis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "tom-baddeley-1865-2",
+    "firstName": "Tom",
+    "lastName": "Baddeley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1896-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1896-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jackery-jones-1865",
+    "firstName": "Jackery",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1900-1913 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1900-1913 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jack-miller-1865",
+    "firstName": "Jack",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1895-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1895-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-wooldridge-1865",
+    "firstName": "Billy",
+    "lastName": "Wooldridge",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1889-1911 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1889-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "tommy-lunn-1865",
+    "firstName": "Tommy",
+    "lastName": "Lunn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1904-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "andrew-ramsay-1865-2",
+    "firstName": "Andrew",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1899-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "david-smith-1865-3",
+    "firstName": "David",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "andy-davidson-1865",
+    "firstName": "Andy",
+    "lastName": "Davidson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "joseph-cassidy-1865-2",
+    "firstName": "Joseph",
+    "lastName": "Cassidy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "abraham-jones-1865",
+    "firstName": "Abraham",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "john-hogg-1865-2",
+    "firstName": "John",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1902-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1902-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sam-aitken-1865",
+    "firstName": "Sam",
+    "lastName": "Aitken",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1903-1910 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players (list of players with 100+ appearances; career span 1903-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jesse-pennington-1865",
+    "firstName": "Jesse",
+    "lastName": "Pennington",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players (list of players with 100+ appearances; career span 1903-1922 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players (list of players with 100+ appearances; career span 1903-1922 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "alf-smith-1865-2",
+    "firstName": "Alf",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players (list of players with 100+ appearances; career span 1903-1915 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players (list of players with 100+ appearances; career span 1903-1915 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "archie-montgomery-1865-2",
+    "firstName": "Archie",
+    "lastName": "Montgomery",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1895-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1895-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "charles-sagar-1865",
+    "firstName": "Charles",
+    "lastName": "Sagar",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-wood-1865",
+    "firstName": "Billy",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1899-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bury_F.C._players (list of players with 100+ appearances; career span 1899-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "fred-barron-1865",
+    "firstName": "Fred",
+    "lastName": "Barron",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1898-1911 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1898-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "arthur-bell-1865",
+    "firstName": "Arthur",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1902-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1902-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "arthur-dixon-1865",
+    "firstName": "Arthur",
+    "lastName": "Dixon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1900-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1900-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-green-1865",
+    "firstName": "Billy",
+    "lastName": "Green",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "doug-macfarlane-1865",
+    "firstName": "Doug",
+    "lastName": "MacFarlane",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-ross-1865",
+    "firstName": "Harry",
+    "lastName": "Ross",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1899-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dick-smith-1865-2",
+    "firstName": "Dick",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-jones-1865-2",
+    "firstName": "Billy",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1897-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1897-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "peter-chambers-1865",
+    "firstName": "Peter",
+    "lastName": "Chambers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1900-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-clay-1865",
+    "firstName": "Harry",
+    "lastName": "Clay",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1901-1913 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1901-1913 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-tuft-1865",
+    "firstName": "Billy",
+    "lastName": "Tuft",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dick-wombwell-1865-2",
+    "firstName": "Dick",
+    "lastName": "Wombwell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1902-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1902-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "sam-gilligan-1865",
+    "firstName": "Sam",
+    "lastName": "Gilligan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "arthur-spear-1865",
+    "firstName": "Arthur",
+    "lastName": "Spear",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1904-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "harry-thickett-1865-2",
+    "firstName": "Harry",
+    "lastName": "Thickett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players (list of players with 100+ appearances; career span 1904-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "alf-nelmes-1865",
+    "firstName": "Alf",
+    "lastName": "Nelmes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "martin-spendiff-1865",
+    "firstName": "Martin",
+    "lastName": "Spendiff",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players (list of players with 100+ appearances; career span 1902-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bert-morley-1865",
+    "firstName": "Bert",
+    "lastName": "Morley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players (list of players with 100+ appearances; career span 1904-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "george-fraser-1865",
+    "firstName": "George",
+    "lastName": "Fraser",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1911 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1911 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "william-mcmillan-1865-2",
+    "firstName": "William",
+    "lastName": "McMillan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1898-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "corkie-blow-1865",
+    "firstName": "Corkie",
+    "lastName": "Blow",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "william-watson-1865-2",
+    "firstName": "William",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1903-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-simpson-1865",
+    "firstName": "Billy",
+    "lastName": "Simpson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1902-1907 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1902-1907 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "alf-webb-1865",
+    "firstName": "Alf",
+    "lastName": "Webb",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1899-1904 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "freddy-simpson-1865",
+    "firstName": "Freddy",
+    "lastName": "Simpson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "dennis-odonnell-1865",
+    "firstName": "Dennis",
+    "lastName": "O'Donnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1901-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "tommy-wield-1865",
+    "firstName": "Tommy",
+    "lastName": "Wield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1904-1906 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "richard-hood-1865",
+    "firstName": "Richard",
+    "lastName": "Hood",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players (list of players with 100+ appearances; career span 1904-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "walter-robinson-1865",
+    "firstName": "Walter",
+    "lastName": "Robinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1898-1905 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "bob-pollock-1865",
+    "firstName": "Bob",
+    "lastName": "Pollock",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "james-blessington-1865-2",
+    "firstName": "James",
+    "lastName": "Blessington",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1903-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "billy-bannister-1865",
+    "firstName": "Billy",
+    "lastName": "Bannister",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+  },
+  {
+    "id": "jimmy-durrant-1865",
+    "firstName": "Jimmy",
+    "lastName": "Durrant",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players"
+    ],
+    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1904-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   }
 ]

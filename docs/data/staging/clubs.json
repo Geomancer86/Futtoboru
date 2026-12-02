@@ -1514,9 +1514,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
       "https://rsssf.org/tablese/engmidlandhist.html",
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
     ],
-    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05."
+    "notes": "Founded September 1879 by Albert Jenkins, a Great Northern Railway works fitter; Town Moor/Racecourse, then the Intake Ground from 1885-86; professional 1885. Midland League 1891-92 (6th); won the Sheffield and Hallamshire Cup 1891-92 beating Sheffield United 2-1. R-75: elected to the Football League Second Division in 1901 (in place of New Brighton Tower), 7th in 1901-02 (34 points, their best League finish) and 16th in 1902-03 (25 points); failed re-election in 1903 and went back to the Midland League (11th of 18 in 1903-04), replaced by Bradford City. Voted back for 1904-05. R-82: elected back to the Second Division for 1904-05 after a season in the Midland League (11th); finished 18th with 8 points (3-2-29, 23-81) and failed re-election in 1905 (Burton United re-elected), returning to the Midland League."
   },
   {
     "id": "leicester-fosse",
@@ -4886,9 +4887,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Stockport_County_F.C.",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Football_League"
     ],
-    "notes": "R-70 minimal record: formed in 1883 as Heaton Norris Rovers, renamed Stockport County in 1890; admitted to the Football League Second Division in 1900 (the 1900-01 page lists them as a new club, and also marks them re-elected after finishing 17th in 1900-01). Played at the Heaton Norris Recreation Ground, then a park on Green Lane, Heaton Norris from 1889 with the Nursery Inn as base, and at Edgeley Park from 1902. Nickname the Hatters. Original colours uncertain (possibly red and white)."
+    "notes": "R-70 minimal record: formed in 1883 as Heaton Norris Rovers, renamed Stockport County in 1890; admitted to the Football League Second Division in 1900 (the 1900-01 page lists them as a new club, and also marks them re-elected after finishing 17th in 1900-01). Played at the Heaton Norris Recreation Ground, then a park on Green Lane, Heaton Norris from 1889 with the Nursery Inn as base, and at Edgeley Park from 1902. Nickname the Hatters. Original colours uncertain (possibly red and white). R-82: 16th in 1903-04 (27 points) and failed re-election in 1904; a season in the Lancashire Combination; back in the Second Division for 1905-06. Ground Edgeley Park since 1902 (left Green Lane)."
   },
   {
     "id": "upton-park-fc",
@@ -4925,9 +4927,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
     ],
-    "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch)."
+    "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch). R-82: the 1903-04 squad is staged (20 men; manager Robert Campbell, captain Johnny McMillan, 10th with 31 points, first match 1 September 1903 at Grimsby, lost 0-2); 8th in 1904-05 (12-8-14, 45-49, 32 points); Peter O'Rourke became manager during 1904-05."
   },
   {
     "id": "burton-united",
@@ -5672,5 +5676,18 @@
       "https://en.wikipedia.org/wiki/Leeds_City_F.C."
     ],
     "notes": "R-80 minimal record: formed in August 1904 after Holbeck Rugby Club went under; took the lease of Elland Road (elland-road) on 13 October 1904 at 75 pounds a year (the page places the club at Elland Road 1904-1919). League status and history not researched here."
+  },
+  {
+    "id": "hull-city",
+    "name": "Hull City",
+    "fullName": "Hull City Association Football Club",
+    "founded": 1904,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "R-82: founded 28 June 1904; friendlies (44) and the FA Cup in 1904-05 at the Boulevard (Hull F.C.'s ground), then the Circle (West Park cricket ground), then Anlaby Road from March 1906; elected to the Second Division for 1905-06 (5th, first League game 4-1 v Barnsley). Colours traditionally black and amber ('Tigers'); the page gives no earliest colours. First captain Tom Jones (1904-05 squad table); the page names no first manager (Ambrose Langley player-manager in the following years)."
   }
 ]
