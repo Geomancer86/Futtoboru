@@ -1,0 +1,64 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "juan-alonso-1927",
+      "manuel-torres-real-madrid-1865",
+      "rafael-lesmes-1926",
+      "miguel-munoz-1922",
+      "marquitos-1933",
+      "jose-maria-zarraga-1930",
+      "raymond-kopa-1931",
+      "enrique-mateos-1934",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-165: the XI of the 1957 European Cup final only (winners 2-0; not the whole squad); manager José Villalonga; Miguel Muñoz captain. Source: https://en.wikipedia.org/wiki/1957_European_Cup_final"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuliano-sarti-1933",
+      "ardico-magnini-1928",
+      "sergio-cervato-1929",
+      "aldo-scaramucci-1933",
+      "alberto-orzan-1931",
+      "armando-segato-1930",
+      "julinho-botelho-1929",
+      "guido-gratton-1932",
+      "giuseppe-virgili-1935",
+      "miguel-montuori-1932",
+      "claudio-bizzarri-1933"
+    ],
+    "notes": "R-165: the XI of the 1957 European Cup final only (runners-up; not the whole squad); manager Fulvio Bernardini; Sergio Cervato captain. Source: https://en.wikipedia.org/wiki/1957_European_Cup_final"
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "dino-da-costa-1931"
+    ],
+    "notes": "R-165: Dino da Costa, 22 goals, Serie A top scorer 1956-57. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "luis-vinicio-1932"
+    ],
+    "notes": "R-165: Luís Vinício, 17 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gastone-bean-1936"
+    ],
+    "notes": "R-165: Gastone Bean, 16 goals in the scudetto season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "alfredo-di-stefano-1926"
+    ],
+    "notes": "R-165: Alfredo Di Stéfano, 31 goals, top scorer 1956-57. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_La_Liga"
+  }
+]

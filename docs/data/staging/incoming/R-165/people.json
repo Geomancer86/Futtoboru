@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "juan-alonso-1927",
+    "firstName": "Juan",
+    "lastName": "Alonso",
+    "born": "1927-12-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1710330",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid goalkeeper (Real Madrid, Real Madrid Castilla, Spain, Logroñés in his club list); in the XIs of the 1956 and 1958 European Cup finals and the 1958 Copa final (captain in 1958). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "angel-atienza-1931",
+    "firstName": "Ángel",
+    "lastName": "Atienza",
+    "born": "1931-03-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4025174",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid right-back (Real Madrid, Zaragoza); 1956 and 1958 European Cup finals, 1958 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "marquitos-1933",
+    "firstName": "",
+    "lastName": "Marquitos",
+    "born": "1933-04-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725746",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid centre-half Marquitos (Marcos Alonso Imaz); 1956 final scorer (67') and 1957 final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "jose-maria-zarraga-1930",
+    "firstName": "José María",
+    "lastName": "Zárraga",
+    "born": "1930-08-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q784837",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid left-half; three European Cup finals 1956-58 and the 1958 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ramon-marsal-1934",
+    "firstName": "Ramón",
+    "lastName": "Marsal",
+    "born": "1934-12-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2003314",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid inside-right in the 1956 final; scored twice at Rapid Wien's expense in the 1956-57 first leg and in the 1957-58 ties. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "paco-gento-1933",
+    "firstName": "Paco",
+    "lastName": "Gento",
+    "born": "1933-10-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q493081",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid left-winger Francisco Gento; scored the second goal in the 1957 final (75') and the extra-time winner in the 1958 final (107'). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "enrique-mateos-1934",
+    "firstName": "Enrique",
+    "lastName": "Mateos",
+    "born": "1934-07-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1329060",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid inside-right in the 1957 European Cup final and the 1958 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "juan-santisteban-1936",
+    "firstName": "Juan",
+    "lastName": "Santisteban",
+    "born": "1936-12-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2448088",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid half-back in the 1958 European Cup final and 1958 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "joseito-real-madrid-1865",
+    "firstName": "",
+    "lastName": "Joseíto",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid right-winger Joseíto (single name as printed); in the XIs of the 1956 and 1958 European Cup finals and the 1958 Copa final, scorer in the 1956 semi-final and the 1956-57 play-off v Rapid Wien. Wikidata exact-label queries (Joseíto) returned nothing. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-torres-real-madrid-1865",
+    "firstName": "Manuel",
+    "lastName": "Torres",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Real Madrid right-back Manuel Torres in the 1957 European Cup final XI; the Wikidata item with this label is a 1978 Panamanian, not him. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "chus-pereda-real-madrid-1865",
+    "firstName": "Chus",
+    "lastName": "Pereda",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1958"
+    ],
+    "notes": "R-165: Real Madrid left-winger Chus Pereda (as printed) in the 1958 Copa final XI; scored twice in the 1957-58 quarter-final second leg at Sevilla. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rene-bliard-1932",
+    "firstName": "René",
+    "lastName": "Bliard",
+    "born": "1932-10-18",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q708578",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims inside-left in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "simon-zimny-1927",
+    "firstName": "Simon",
+    "lastName": "Zimny",
+    "born": "1927-05-18",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q640135",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims right-back in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "raoul-giraudo-1932",
+    "firstName": "Raoul",
+    "lastName": "Giraudo",
+    "born": "1932-05-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q326042",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims left-back in the 1956 European Cup final (club list from Wikidata also names Sochaux and Grenoble). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "michel-leblond-1932",
+    "firstName": "Michel",
+    "lastName": "Leblond",
+    "born": "1932-05-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1391192",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims right-half in the 1956 European Cup final; scored in the 6th minute. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "robert-siatka-1934",
+    "firstName": "Robert",
+    "lastName": "Siatka",
+    "born": "1934-06-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1389990",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims left-half in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "michel-hidalgo-1933",
+    "firstName": "Michel",
+    "lastName": "Hidalgo",
+    "born": "1933-03-22",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1930832",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims outside-right in the 1956 European Cup final; scored in the 62nd minute. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "jean-templin-1928",
+    "firstName": "Jean",
+    "lastName": "Templin",
+    "born": "1928-12-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q710332",
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims outside-left in the 1956 European Cup final; scored in the 10th minute. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "rene-jean-jacquet-1865",
+    "firstName": "René-Jean",
+    "lastName": "Jacquet",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims goalkeeper in the 1956 European Cup final (printed 'René-Jean Jacquet'); Wikidata label queries 'René Jacquet' and 'Jacquet' found no footballer. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "leon-glowacki-1865",
+    "firstName": "Léon",
+    "lastName": "Glowacki",
+    "born": "1865",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+    ],
+    "notes": "R-165: Stade de Reims inside-right in the 1956 European Cup final; Wikidata label queries found nothing. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "giuliano-sarti-1933",
+    "firstName": "Giuliano",
+    "lastName": "Sarti",
+    "born": "1933-10-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1527940",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina goalkeeper in the 1957 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "aldo-scaramucci-1933",
+    "firstName": "Aldo",
+    "lastName": "Scaramucci",
+    "born": "1933-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3609316",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina right-half in the 1957 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "alberto-orzan-1931",
+    "firstName": "Alberto",
+    "lastName": "Orzan",
+    "born": "1931-07-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3608492",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina centre-half in the 1957 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "giuseppe-virgili-1935",
+    "firstName": "Giuseppe",
+    "lastName": "Virgili",
+    "born": "1935-07-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1528713",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina centre-forward in the 1957 European Cup final; 20 goals in the 1955-56 scudetto season. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "miguel-montuori-1932",
+    "firstName": "Miguel",
+    "lastName": "Montuori",
+    "born": "1932-09-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1352078",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina inside-left in the 1957 European Cup final (born in Argentina, capped by Italy). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "claudio-bizzarri-1933",
+    "firstName": "Claudio",
+    "lastName": "Bizzarri",
+    "born": "1933-12-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1445565",
+      "https://en.wikipedia.org/wiki/1957_European_Cup_final"
+    ],
+    "notes": "R-165: Fiorentina outside-left in the 1957 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "narciso-soldan-1927",
+    "firstName": "Narciso",
+    "lastName": "Soldan",
+    "born": "1927-12-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3870404",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan goalkeeper in the 1958 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "alfio-fontana-1932",
+    "firstName": "Alfio",
+    "lastName": "Fontana",
+    "born": "1932-11-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1432713",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan right-back in the 1958 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "eros-beraldo-1929",
+    "firstName": "Eros",
+    "lastName": "Beraldo",
+    "born": "1929-07-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1404804",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan left-back in the 1958 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "mario-bergamaschi-1929",
+    "firstName": "Mario",
+    "lastName": "Bergamaschi",
+    "born": "1929-01-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1405080",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan half-back in the 1958 European Cup final (the Wikidata namesake born 1913, Brescia/Legnano, is not him). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "cesare-maldini-1932",
+    "firstName": "Cesare",
+    "lastName": "Maldini",
+    "born": "1932-02-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q296350",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan centre-half in the 1958 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "luigi-radice-1935",
+    "firstName": "Luigi",
+    "lastName": "Radice",
+    "born": "1935-01-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1280931",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan half-back in the 1958 European Cup final (not the placeholder felice-radice-1865). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "giancarlo-danova-1938",
+    "firstName": "Giancarlo",
+    "lastName": "Danova",
+    "born": "1938-11-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3762839",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan forward in the 1958 European Cup final, aged 19. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ernesto-grillo-1929",
+    "firstName": "Ernesto",
+    "lastName": "Grillo",
+    "born": "1929-10-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q971913",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan forward Ernesto Grillo in the 1958 European Cup final; scored in the 77th minute. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ernesto-cucchiaroni-1927",
+    "firstName": "Ernesto",
+    "lastName": "Cucchiaroni",
+    "born": "1927-11-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1090742",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final"
+    ],
+    "notes": "R-165: Milan outside-left in the 1958 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "jose-maria-maguregui-1934",
+    "firstName": "José María",
+    "lastName": "Maguregui",
+    "born": "1934-03-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2398734",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club half-back in the Copa finals of 1955, 1956 (scored the winner, 70') and in 1956 league. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "eneko-arieta-1933",
+    "firstName": "Eneko",
+    "lastName": "Arieta",
+    "born": "1933-08-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1646505",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club centre-forward (Arieta I) in the Copa finals of 1955, 1956 and 1958 (scored 20' in 1958). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ignacio-uribe-1933",
+    "firstName": "Ignacio",
+    "lastName": "Uribe",
+    "born": "1933-12-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3792271",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club inside-left in the Copa finals of 1955 (scorer, 70'), 1956 and 1958. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "koldo-aguirre-1939",
+    "firstName": "Koldo",
+    "lastName": "Aguirre",
+    "born": "1939-04-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1747795",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1958"
+    ],
+    "notes": "R-165: Athletic Club inside-right in the 1958 Copa final (aged 19). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "jose-luis-artetxe-athletic-1865",
+    "firstName": "José Luis",
+    "lastName": "Artetxe",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club forward/half-back in the Copa finals of 1955, 1956 (scored 37') and 1958; Wikidata exact-label 'José Luis Artetxe' found nothing. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "mauri-ugartemendia-1865",
+    "firstName": "Mauri",
+    "lastName": "Ugartemendia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club half-back Mauri in the Copa finals of 1955, 1956 and 1958 (scored 23' in 1958). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "ignacio-azcarate-1865",
+    "firstName": "Ignacio",
+    "lastName": "Azcárate",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club outside-right in the 1955 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jesus-lorenzo-athletic-1865",
+    "firstName": "Jesús",
+    "lastName": "Lorenzo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Athletic Club inside-forward in the 1955 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "felix-marcaida-1865",
+    "firstName": "Félix",
+    "lastName": "Marcaida",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Athletic Club inside-forward in the 1956 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-etura-1865",
+    "firstName": "Manuel",
+    "lastName": "Etura",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1958"
+    ],
+    "notes": "R-165: Athletic Club half-back in the 1958 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "guillamon-iii-sevilla-1865",
+    "firstName": "",
+    "lastName": "Guillamón III",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla defender (printed 'Guillamón III') in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "campanal-ii-sevilla-1865",
+    "firstName": "",
+    "lastName": "Campanal II",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla defender Campanal II (not campanal-i-1912) in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-valero-sevilla-1865",
+    "firstName": "Antonio",
+    "lastName": "Valero",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla defender in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "pepin-munoz-sevilla-1865",
+    "firstName": "Pepín",
+    "lastName": "Muñoz",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla half-back (printed 'Pepín Muñoz') in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-romero-sevilla-1865",
+    "firstName": "Enrique",
+    "lastName": "Romero",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla half-back (the Wikidata Enrique Romero born 1971 is not him) in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "liz-ii-sevilla-1865",
+    "firstName": "",
+    "lastName": "Liz II",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla outside-right Liz II in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "quirro-sevilla-1865",
+    "firstName": "",
+    "lastName": "Quirro",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla centre-forward Quirro in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "loren-sevilla-1865",
+    "firstName": "",
+    "lastName": "Loren",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1955"
+    ],
+    "notes": "R-165: Sevilla outside-left Loren in the 1955 Copa del Generalísimo final XI (Helenio Herrera's side lost 1-0 to Athletic). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "manuel-pazos-1930",
+    "firstName": "Manuel",
+    "lastName": "Pazos",
+    "born": "1930-03-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16547050",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid goalkeeper in the 1956 Copa final (Real Madrid, Atlético, Celta, Elche in his club list). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "joaquin-peiro-1936",
+    "firstName": "Joaquín",
+    "lastName": "Peiró",
+    "born": "1936-01-29",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q982732",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid centre-forward in the 1956 Copa final; 17 goals in 1957-58. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "enrique-collar-1934",
+    "firstName": "Enrique",
+    "lastName": "Collar",
+    "born": "1934-11-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1344010",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid outside-left (Collar II) in the 1956 Copa final, sent off in the 89th minute according to the page. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ramon-cobo-1928",
+    "firstName": "Ramón",
+    "lastName": "Cobo",
+    "born": "1928-07-05",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16624285",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid half-back and captain in the 1956 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "cheche-martin-atletico-1865",
+    "firstName": "Cheché",
+    "lastName": "Martín",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid defender in the 1956 Copa final XI; not assumed to be the Barcelona man cheche-martin-barcelona-1865 of the 1951 final. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "verde-atletico-1865",
+    "firstName": "",
+    "lastName": "Verde",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid defender Verde in the 1956 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-hernandez-atletico-1865",
+    "firstName": "José",
+    "lastName": "Hernández",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid half-back in the 1956 Copa final XI (Wikidata items with this label are 1990s men). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "miguel-gonzalez-atletico-1865",
+    "firstName": "Miguel",
+    "lastName": "González",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid forward in the 1956 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "agustin-sanchez-atletico-1865",
+    "firstName": "Agustín",
+    "lastName": "Sánchez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1956"
+    ],
+    "notes": "R-165: Atlético Madrid forward in the 1956 Copa final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "marti-verges-1934",
+    "firstName": "Martí",
+    "lastName": "Vergés",
+    "born": "1934-03-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1905931",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: FC Barcelona half-back in the 1957 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "eulogio-martinez-1935",
+    "firstName": "Eulogio",
+    "lastName": "Martínez",
+    "born": "1935",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q974364",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: FC Barcelona centre-forward in the 1957 Copa final (Wikidata prints two births, 11 March and 11 June 1935: the year is staged; he later played for Paraguay). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "jose-vicente-train-1931",
+    "firstName": "José Vicente",
+    "lastName": "Train",
+    "born": "1931-12-19",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q956740",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: RCD Espanyol goalkeeper in the 1957 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "antonio-argiles-1931",
+    "firstName": "Antonio",
+    "lastName": "Argilés",
+    "born": "1931-12-31",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4776414",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: RCD Espanyol right-back in the 1957 Copa final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "fernando-olivella-1865",
+    "firstName": "Fernando",
+    "lastName": "Olivella",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Barcelona right-back (not juan-olivella-1865) in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "joaquim-brugue-1865",
+    "firstName": "Joaquim",
+    "lastName": "Brugué",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Barcelona left-back in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-gensana-1865",
+    "firstName": "Enrique",
+    "lastName": "Gensana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Barcelona half-back in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "francisco-sampedro-1865",
+    "firstName": "Francisco",
+    "lastName": "Sampedro",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Barcelona forward who scored the 79th-minute winner (the page also says he replaced Justo Tejada) in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "vicente-balaguer-cata-1865",
+    "firstName": "Vicente",
+    "lastName": "Balaguer",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español left-back, printed 'Vicente Balaguer, Cata' in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "agustin-faura-1865",
+    "firstName": "Agustín",
+    "lastName": "Faura",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español defender in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "emilio-gamiz-1865",
+    "firstName": "Emilio",
+    "lastName": "Gámiz",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español half-back in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "david-casamitjana-1865",
+    "firstName": "David",
+    "lastName": "Casamitjana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español half-back in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-maria-ruiz-espanyol-1865",
+    "firstName": "José María",
+    "lastName": "Ruiz",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español outside-right in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jose-sastre-espanyol-1865",
+    "firstName": "José",
+    "lastName": "Sastre",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español inside-right (not josep-sastre-1908) in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-cruellas-1865",
+    "firstName": "Antonio",
+    "lastName": "Cruellas",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español centre-forward in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "oswaldo-garcia-espanyol-1865",
+    "firstName": "Oswaldo",
+    "lastName": "García",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
+    ],
+    "notes": "R-165: Español inside-left in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "sivori-1935",
+    "firstName": "Omar",
+    "lastName": "Sívori",
+    "born": "1935-10-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q220700",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: Juventus forward Omar Sívori (River Plate to Juventus 1957; Argentina and Italy caps in his club list); 22 goals in Juventus's 1957-58 scudetto. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "lorenzo-bettini-1931",
+    "firstName": "Lorenzo",
+    "lastName": "Bettini",
+    "born": "1931-01-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1409166",
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Serie_A"
+    ],
+    "notes": "R-165: Udinese forward, 20 goals in 1954-55 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "eddie-firmani-1933",
+    "firstName": "Eddie",
+    "lastName": "Firmani",
+    "born": "1933-08-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1282776",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: Sampdoria forward (born South Africa, Italy caps in his club list), 23 goals in 1957-58 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "luis-vinicio-1932",
+    "firstName": "Luís",
+    "lastName": "Vinício",
+    "born": "1932-02-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q48955",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: Napoli forward, 21 goals in 1957-58 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "dino-da-costa-1931",
+    "firstName": "Dino",
+    "lastName": "da Costa",
+    "born": "1931-08-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q585082",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+    ],
+    "notes": "R-165: Roma forward (Brazilian-born, Italy caps in his club list), 22 goals in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "giuseppe-secchi-1931",
+    "firstName": "Giuseppe",
+    "lastName": "Secchi",
+    "born": "1931-04-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3771434",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+    ],
+    "notes": "R-165: Udinese forward, 18 goals in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "gastone-bean-1936",
+    "firstName": "Gastone",
+    "lastName": "Bean",
+    "born": "1936-08-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1319119",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+    ],
+    "notes": "R-165: Milan forward, 16 goals in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "kurt-hamrin-1934",
+    "firstName": "Kurt",
+    "lastName": "Hamrin",
+    "born": "1934-11-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q363766",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: Padova forward, 20 goals in 1957-58 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "valentin-angelillo-1937",
+    "firstName": "Antonio Valentín",
+    "lastName": "Angelillo",
+    "born": "1937-09-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q599628",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-165: Inter forward (Argentina and Italy in his club list), 16 goals in 1957-58 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "bengt-lindskog-1933",
+    "firstName": "Bengt",
+    "lastName": "Lindskog",
+    "born": "1933-02-25",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q719499",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+    ],
+    "notes": "R-165: Udinese forward, 15 goals in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "adrian-escudero-1927",
+    "firstName": "Adrián",
+    "lastName": "Escudero",
+    "born": "1927-11-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q377873",
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+    ],
+    "notes": "R-165: Atlético Madrid forward, 21 goals in 1955-56 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "joaquin-murillo-1932",
+    "firstName": "Joaquín",
+    "lastName": "Murillo",
+    "born": "1932-02-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3808594",
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_La_Liga"
+    ],
+    "notes": "R-165: Valladolid forward, 18 goals in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "ricardo-alos-1931",
+    "firstName": "Ricardo",
+    "lastName": "Alós",
+    "born": "1931-10-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q465114",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_La_Liga"
+    ],
+    "notes": "R-165: Valencia forward, 19 goals in 1957-58 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "mauro-rodriguez-1932",
+    "firstName": "Mauro",
+    "lastName": "Rodríguez",
+    "born": "1932-01-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q12393102",
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+    ],
+    "notes": "R-165: Celta Vigo forward Mauro, 23 goals in 1955-56 and 16 in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  }
+]

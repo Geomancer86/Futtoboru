@@ -1,0 +1,87 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "juan-alonso-1927",
+      "angel-atienza-1931",
+      "rafael-lesmes-1926",
+      "juan-santisteban-1936",
+      "jose-santamaria-1929",
+      "jose-maria-zarraga-1930",
+      "joseito-real-madrid-1865",
+      "raymond-kopa-1931",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-165: the XI of the 1958 European Cup final only (winners 3-2 a.e.t.; not the whole squad); manager Luis Carniglia; Juan Alonso captain. Page order, no shirt numbers. Source: https://en.wikipedia.org/wiki/1958_European_Cup_final"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "narciso-soldan-1927",
+      "alfio-fontana-1932",
+      "eros-beraldo-1929",
+      "mario-bergamaschi-1929",
+      "cesare-maldini-1932",
+      "luigi-radice-1935",
+      "giancarlo-danova-1938",
+      "nils-liedholm-1922",
+      "juan-alberto-schiaffino-1925",
+      "ernesto-grillo-1929",
+      "ernesto-cucchiaroni-1927"
+    ],
+    "notes": "R-165: the XI of the 1958 European Cup final only (runners-up; not the whole squad); manager Giuseppe Viani; Nils Liedholm captain. Source: https://en.wikipedia.org/wiki/1958_European_Cup_final"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "john-charles-1931",
+      "sivori-1935"
+    ],
+    "notes": "R-165: John Charles, 28 goals (Serie A top scorer 1957-58), and Omar Sívori, 22 goals, in Juventus's scudetto season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "luis-vinicio-1932"
+    ],
+    "notes": "R-165: Luís Vinício, 21 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "dino-da-costa-1931"
+    ],
+    "notes": "R-165: Dino da Costa, 18 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "miguel-montuori-1932"
+    ],
+    "notes": "R-165: Miguel Montuori, 18 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928"
+    ],
+    "notes": "R-165: Alfredo Di Stéfano 19 goals (level top) and Héctor Rial 17. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_La_Liga"
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "ricardo-alos-1931"
+    ],
+    "notes": "R-165: Ricardo Alós, 19 goals (level top). League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "joaquin-peiro-1936"
+    ],
+    "notes": "R-165: Joaquín Peiró, 17 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1957%E2%80%9358_La_Liga"
+  }
+]

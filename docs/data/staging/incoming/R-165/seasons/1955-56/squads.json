@@ -1,0 +1,71 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "juan-alonso-1927",
+      "angel-atienza-1931",
+      "rafael-lesmes-1926",
+      "miguel-munoz-1922",
+      "marquitos-1933",
+      "jose-maria-zarraga-1930",
+      "joseito-real-madrid-1865",
+      "ramon-marsal-1934",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-165: the XI of the 1956 European Cup final only (winners 4-3; not the whole squad); manager José Villalonga; Miguel Muñoz captain. Source: https://en.wikipedia.org/wiki/1956_European_Cup_final"
+  },
+  {
+    "club": "stade-de-reims",
+    "players": [
+      "rene-jean-jacquet-1865",
+      "simon-zimny-1927",
+      "raoul-giraudo-1932",
+      "michel-leblond-1932",
+      "robert-jonquet-1925",
+      "robert-siatka-1934",
+      "michel-hidalgo-1933",
+      "leon-glowacki-1865",
+      "raymond-kopa-1931",
+      "rene-bliard-1932",
+      "jean-templin-1928"
+    ],
+    "notes": "R-165: the XI of the 1956 European Cup final only (runners-up; not the whole squad); manager Albert Batteux; Robert Jonquet captain. Source: https://en.wikipedia.org/wiki/1956_European_Cup_final"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gino-pivatelli-1933"
+    ],
+    "notes": "R-165: Gino Pivatelli, 29 goals, Serie A top scorer 1955-56. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-165: Gunnar Nordahl, 23 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuseppe-virgili-1935"
+    ],
+    "notes": "R-165: Giuseppe Virgili, 20 goals in the scudetto season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "alfredo-di-stefano-1926"
+    ],
+    "notes": "R-165: Alfredo Di Stéfano, 24 goals, top scorer 1955-56. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "adrian-escudero-1927"
+    ],
+    "notes": "R-165: Adrián Escudero, 21 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+  }
+]
