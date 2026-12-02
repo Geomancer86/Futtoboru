@@ -42,3 +42,14 @@ Only the champions, runners-up, third and the bottom three were read for most se
 1. Scotland 1904-14 squads: londonhearts.com season indexes for 1904-05 to 1913-14 (the R-59 method) with the cup-final XIs here reused for ids; then dedupe.
 2. Scottish Cup 1905-14 semi-finals and earlier rounds, Glasgow Cup and Charity Cup finals, the Qualifying Cup finals (Albion Rovers 1914 v Dundee Hibernian, Tynecastle).
 3. Scottish internationals 1906-1914 (Home Championship, same method as R-67) and the missing grounds listed above.
+
+## Fold (R-77, 2026-12-01)
+- `incoming/R-77/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 48 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

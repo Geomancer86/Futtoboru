@@ -115,7 +115,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
-    "notes": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox."
+    "notes": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox. | R-77: last match 9 December 1899; the second Ibrox (ibrox-park-1899) opened on 30 December 1899."
   },
   {
     "id": "celtic-park-1888",
@@ -914,7 +914,7 @@
       "https://en.wikipedia.org/wiki/Cathkin_Park",
       "https://en.wikipedia.org/wiki/Hampden_Park"
     ],
-    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north)."
+    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903."
   },
   {
     "id": "celtic-park-1892",
@@ -1095,9 +1095,10 @@
     "opened": 1884,
     "description": "Falkirk's home from the mid-1880s until 2003, on the site of the club's first pitch at Hope Street. Capacity in 1888-92 not stated.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Falkirk_F.C."
+      "https://en.wikipedia.org/wiki/Falkirk_F.C.",
+      "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
     ],
-    "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity."
+    "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers)."
   },
   {
     "id": "somerset-park",
@@ -1105,9 +1106,10 @@
     "opened": 1888,
     "description": "Ayr FC's ground from 1888 (after a clash with the Annual Cattle Show at Beresford Park) until the 1910 merger into Ayr United and beyond. First match a 3-0 win over Aston Villa.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ayr_F.C."
+      "https://en.wikipedia.org/wiki/Ayr_F.C.",
+      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
     ],
-    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent."
+    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185."
   },
   {
     "id": "st-jamess-park-dumbarton",
@@ -1864,9 +1866,11 @@
     "name": "Pittodrie",
     "description": "Aberdeen, first used by the old Aberdeen FC in 1899 and taken over by the 1903 merged club (first match 15 Aug 1903, about 8,000).",
     "sources": [
-      "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+      "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+      "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
     ],
-    "notes": "R-66: opening date and capacity not given on the page."
+    "notes": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899.",
+    "opened": 1899
   },
   {
     "id": "broomfield-park",
@@ -2069,5 +2073,143 @@
     ],
     "notes": "R-76: capacity not given.",
     "opened": 1906
+  },
+  {
+    "id": "ibrox-park-1899",
+    "name": "Ibrox Park (second)",
+    "opened": 1899,
+    "capacity": 40000,
+    "description": "Rangers' second Ibrox, beside the first, opened 30 December 1899 with a 3-1 win over Hearts; about 40,000 at opening, wooden terracing took it to 75,000 before the stand collapse of 5 April 1902. Leitch's earth-banked rebuild reached 63,000 by 1910.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899."
+  },
+  {
+    "id": "hampden-park-1903",
+    "name": "Hampden Park (third)",
+    "opened": 1903,
+    "ownedByClub": true,
+    "description": "Queen's Park's third Hampden, bought in November 1899 (12 acres off Somerville Drive, from Henry Erskine Gordon) and opened 31 October 1903 with a League game, Queen's Park 1-0 Celtic. James Miller designed the twin stands, Archibald Leitch the terracing shaped from the natural slopes. Over 100,000 at opening.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park."
+  },
+  {
+    "id": "firhill",
+    "name": "Firhill",
+    "opened": 1909,
+    "ownedByClub": true,
+    "description": "Partick Thistle's ground in Maryhill, on spare Caledonian Railway land bought for 5,500 pounds; due to open 21 August 1909, the first match was postponed until the ground was safe and had planning consent, and it opened about a month later.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Firhill_Stadium"
+    ],
+    "notes": "R-77: opening match and capacity before 1977 not given (40,000+ then). Thistle left Meadowside (1891-1908) when a shipyard took the site. The main stand (1927) resembles a Leitch design but was by David Mills Duncan."
+  },
+  {
+    "id": "meadowside-partick",
+    "name": "Meadowside",
+    "opened": 1891,
+    "description": "Partick Thistle's ground beside the Clyde from 1891, lost in 1908 when a shipyard took the site.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Firhill_Stadium"
+    ],
+    "notes": "R-77: before it the club used Kelvingrove, Jordanvale Park and Muir Park (1876-91). No capacity or opening match read."
+  },
+  {
+    "id": "easter-road",
+    "name": "Easter Road",
+    "opened": 1893,
+    "description": "Hibernian's ground in Leith/Easter Road, first used for a friendly against Clyde on 4 February 1893 and the League's venue when Hibs joined that year; before it the club had Hibernian Park (from 1880) and Drum Park (1892).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Easter_Road"
+    ],
+    "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground."
+  },
+  {
+    "id": "dens-park",
+    "name": "Dens Park",
+    "opened": 1899,
+    "description": "Dundee's ground since 1899, when the club moved from Carolina Port; hosted Scotland v Wales in March 1904 and March 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dens_Park",
+      "https://en.wikipedia.org/wiki/Dundee_F.C."
+    ],
+    "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged)."
+  },
+  {
+    "id": "fir-park",
+    "name": "Fir Park",
+    "opened": 1895,
+    "description": "Motherwell's ground on Lord Hamilton of Dalzell's estate, laid out in a wood; earlier grounds Roman Road and Dalziel Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fir_Park",
+      "https://en.wikipedia.org/wiki/Motherwell_F.C."
+    ],
+    "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue)."
+  },
+  {
+    "id": "starks-park",
+    "name": "Stark's Park",
+    "opened": 1891,
+    "description": "Raith Rovers' ground in Kirkcaldy since 1891, named after Councillor Robert Stark who ran it; earlier Sands Brae and Robbie's Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stark%27s_Park",
+      "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+    ],
+    "notes": "R-77: opening day not given. Early capacity not read."
+  },
+  {
+    "id": "tannadice-park",
+    "name": "Tannadice Park",
+    "opened": 1909,
+    "capacity": 10000,
+    "description": "Formerly Clepington Park (used from the 1870s; Dundee East End 1882-83 and later Johnstone Wanderers, who enclosed it in 1891 and held the first League match there on 25 Aug 1894 as Dundee Wanderers), renamed Tannadice Park by Dundee Hibernian in 1909; first match 18 August 1909 v Hibernian, about 7,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tannadice_Park"
+    ],
+    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913."
+  },
+  {
+    "id": "douglas-park-hamilton",
+    "name": "Douglas Park",
+    "opened": 1888,
+    "description": "Hamilton Academical's ground from 1888 to 1994, opened on 30 May 1888 with a match against Glasgow University; sold to Sainsbury's in 1994.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C.",
+      "https://en.wikipedia.org/wiki/New_Douglas_Park"
+    ],
+    "notes": "R-77: capacity and rent not read; the 1911 Scottish Cup final run is in press-1911-scottish-cup-final-celtic-hamilton."
+  },
+  {
+    "id": "meadow-park-coatbridge",
+    "name": "Meadow Park",
+    "opened": 1882,
+    "description": "Albion Rovers' first ground in Coatbridge, used from the club's formation in 1882 until the move to Cliftonhill in 1919.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+    ],
+    "notes": "R-77: nothing more on the page; the first Cliftonhill match was on 25 December 1919 (St Mirren)."
+  },
+  {
+    "id": "beresford-park-ayr",
+    "name": "Beresford Park",
+    "opened": 1888,
+    "description": "Ayr Parkhouse's ground from 1888 until the 1910 merger; Ayr FC had played there 1884-88 before moving to Somerset Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_Parkhouse_F.C.",
+      "https://en.wikipedia.org/wiki/Ayr_F.C."
+    ],
+    "notes": "R-77: opening year is Parkhouse's arrival (1888), the field itself is older (Ayr FC's staged ground note gives Beresford Park 1884-88). Ayr Parkhouse's first grounds were Ballantyne Drive and the Ayr Racecourse (1886-88)."
+  },
+  {
+    "id": "dunterlie-park",
+    "name": "Dunterlie Park",
+    "description": "Arthurlie's ground in Barrhead, capacity 3,000 per the club page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthurlie_F.C."
+    ],
+    "notes": "R-77: opening year and early capacity not given."
   }
 ]
