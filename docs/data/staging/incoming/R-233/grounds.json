@@ -383,5 +383,115 @@
    "https://en.wikipedia.org/wiki/Dynamo_Dresden"
   ],
   "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-san-nicola",
+  "name": "Stadio San Nicola",
+  "capacity": 58270,
+  "ownedByClub": false,
+  "description": "Home ground of Bari as its club page prints it, capacity 58,270 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S.C._Bari"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-dino-manuzzi",
+  "name": "Stadio Dino Manuzzi",
+  "capacity": 23900,
+  "ownedByClub": false,
+  "description": "Home ground of Cesena as its club page prints it, capacity 23,900 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Cesena"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-pino-zaccheria",
+  "name": "Stadio Pino Zaccheria",
+  "capacity": 25085,
+  "ownedByClub": false,
+  "description": "Home ground of Foggia as its club page prints it, capacity 25,085 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calcio_Foggia_1920"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "estadi-mallorca-son-moix",
+  "name": "Estadi Mallorca Son Moix",
+  "capacity": 25736,
+  "ownedByClub": false,
+  "description": "Home ground of Mallorca as its club page prints it, capacity 25,736 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RCD_Mallorca"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "campo-de-futbol-de-vallecas",
+  "name": "Campo de Fútbol de Vallecas",
+  "capacity": 14708,
+  "ownedByClub": false,
+  "description": "Home ground of Rayo Vallecano as its club page prints it, capacity 14,708 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadion-allmend-luzern",
+  "name": "Stadion Allmend (Thermoplan Arena)",
+  "capacity": 17000,
+  "ownedByClub": false,
+  "description": "Home ground of Luzern as its club page prints it, capacity 17,000 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Luzern"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadion-bruegglifeld",
+  "name": "Stadion Brügglifeld",
+  "capacity": 9249,
+  "ownedByClub": false,
+  "description": "Home ground of Aarau as its club page prints it, capacity 9,249 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Aarau"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stade-de-la-maladiere",
+  "name": "Stade de la Maladière",
+  "capacity": 12000,
+  "ownedByClub": false,
+  "description": "Home ground of Neuchâtel Xamax as its club page prints it, capacity 12,000 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "bursa-ataturk-stadium",
+  "name": "Centennial Atatürk Stadium",
+  "capacity": 43361,
+  "ownedByClub": false,
+  "description": "Home ground of Bursaspor as its club page prints it, capacity 43,361 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursaspor"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadion-pod-zoborom",
+  "name": "Štadión pod Zoborom",
+  "capacity": 7246,
+  "ownedByClub": false,
+  "description": "Home ground of Nitra as its club page prints it, capacity 7,246 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nitra"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
  }
 ]

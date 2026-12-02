@@ -389,6 +389,106 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Dynamo_Dresden"
    ]
+  },
+  "ssc-bari": {
+   "hook": "Founded in Bari in 1908, Mitropa Cup winners in 1990.",
+   "history": [
+    "Bari was founded on 15 January 1908 as Bari Foot-Ball Club, reorganised in 1924 as Foot-Ball Club Bari and became Unione Sportiva Bari in 1928. Excluded from Serie B in 2018 for financial reasons, it was re-established that July as Societa Sportiva Calcio Bari.",
+    "Honours include Serie B in 1941-42 and 2008-09 and the Mitropa Cup in 1990. Home ground: Stadio San Nicola (capacity 58,270)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.S.C._Bari"
+   ]
+  },
+  "ac-cesena": {
+   "hook": "Cesena's Seahorses, formed in 1940, in Serie A from 1973.",
+   "history": [
+    "A.C. Cesena was formed in 1940 and won its first promotion to Serie A in 1973. Its best result came in 1976, when it finished sixth and qualified for the UEFA Cup.",
+    "The page says the club went bankrupt and folded in 2018; in July 2018 A.S.D. Romagna Centro renamed itself Cesena Football Club as a phoenix club. Home ground: Stadio Dino Manuzzi (capacity 23,900)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/A.C._Cesena"
+   ]
+  },
+  "calcio-foggia-1920": {
+   "hook": "Zeman's Foggia, in Serie A from 1991, founded in 1920.",
+   "history": [
+    "Foggia was founded in 1920 and merged with Foggia Incedit in 1957-58 to form Unione Sportiva Foggia. It first reached Serie A in 1963-64 and won Serie B in 1990-91 under Zdenek Zeman, then played in the top flight during the 1990s.",
+    "After relegation in 1995 and later drops to Serie C2 the club was refounded in 2012 and became Calcio Foggia 1920 in 2019. Home ground: Stadio Pino Zaccheria (capacity 25,085)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Calcio_Foggia_1920"
+   ]
+  },
+  "rcd-mallorca": {
+   "hook": "Founded in 1916 as Alfonso XIII, Copa del Rey winners in 2003.",
+   "history": [
+    "Mallorca was founded on 5 March 1916 as Alfonso XIII Foot-Ball Club in Palma. It won the Copa del Rey in 2003 after losing the finals of 1991 and 1998, won the Supercopa de Espana in 1998 and reached the 1999 Cup Winners' Cup final.",
+    "Home ground: Estadi Mallorca Son Moix (capacity 25,736)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/RCD_Mallorca"
+   ]
+  },
+  "rayo-vallecano": {
+   "hook": "The red-sashed club of Vallecas, founded in 1924.",
+   "history": [
+    "Rayo Vallecano was founded on 29 May 1924 as Agrupacion Deportiva El Rayo and plays in the Puente de Vallecas district of Madrid. The page calls it a yo-yo club between La Liga and the second tier, often in the shadow of Real Madrid and Atletico Madrid.",
+    "Its best European run was the quarter-finals of the 2000-01 UEFA Cup. Home ground: Campo de Futbol de Vallecas, in use since 1976 (capacity 14,708)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+   ]
+  },
+  "fc-luzern": {
+   "hook": "Lucerne's club of 1901, Swiss champions in 1989 and cup winners in 1992.",
+   "history": [
+    "FC Luzern was founded on 12 August 1901; the first training was on 12 July at the Allmend and the first organising meeting on 8 July at the Floragarten restaurant near the station.",
+    "Its greatest success was the Swiss championship of 1988-89; it won the Swiss Cup in 1960, 1992 and 2021. Home ground: Thermoplan Arena on the Allmend (capacity 17,000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Luzern"
+   ]
+  },
+  "fc-aarau": {
+   "hook": "Founded by brewery workers in 1902, Swiss champions in 1912, 1914 and 1993.",
+   "history": [
+    "FC Aarau was formed on 26 May 1902 by workers from a local brewery. It won the Swiss championship in 1911-12 and 1913-14 and again in 1992-93, and the Swiss Cup in 1984-85.",
+    "Home ground: Stadion Bruegglifeld (infobox capacity 9,249; the article body says 8,000 seats)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Aarau"
+   ]
+  },
+  "neuchatel-xamax": {
+   "hook": "Formed in 1970 from FC Cantonal and FC Xamax, Swiss champions in 1987 and 1988.",
+   "history": [
+    "The club was formed in 1970 by merging FC Cantonal (1906) and FC Xamax (1912). It won Swiss league titles in 1915-16 (as Cantonal), 1986-87 and 1987-88 and the Swiss Super Cup in 1987, 1988 and 1990.",
+    "After repeated financial crises it declared bankruptcy on 26 January 2012 and restarted in the amateur leagues; it took its present name after merging with FC Serrieres in May 2013. Home ground: Stade de la Maladiere (infobox capacity 12,000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+   ]
+  },
+  "bursaspor": {
+   "hook": "Formed in 1963 from five local clubs, Turkish champions in 2009-10.",
+   "history": [
+    "Bursaspor was founded on 1 June 1963 after the merger of five local clubs. It won the Turkish Cup in 1985-86 and its first Super Lig title in 2009-10, one point ahead of Fenerbahce.",
+    "Home ground: Centennial Ataturk Stadium (capacity 43,361)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bursaspor"
+   ]
+  },
+  "fc-nitra": {
+   "hook": "The Nitra club of 1909, known as Plastika Nitra from 1976 to 1990.",
+   "history": [
+    "FC Nitra was founded in 1909 in Nitra and was called TJ Plastika Nitra from 1976 to 1990. From 1955 it alternated between the top and second tiers of Czechoslovak football, with a best finish of runner-up in 1961-62.",
+    "After Czechoslovakia dissolved it was a founding member of the Slovak First League. Home ground: Stadion pod Zoborom (capacity 7,246)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Nitra"
+   ]
   }
  }
 }

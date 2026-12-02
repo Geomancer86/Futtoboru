@@ -389,6 +389,106 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Dynamo_Dresden"
    ]
+  },
+  "ssc-bari": {
+   "hook": "Fundado en Bari en 1908, campeón de la Copa Mitropa en 1990.",
+   "history": [
+    "El Bari se fundó el 15 de enero de 1908 como Bari Foot-Ball Club, se reorganizó en 1924 como Foot-Ball Club Bari y pasó a ser Unione Sportiva Bari en 1928. Excluido de la Serie B en 2018 por motivos económicos, se restableció ese mes de julio como Società Sportiva Calcio Bari.",
+    "Entre sus títulos figuran la Serie B de 1941-42 y 2008-09 y la Copa Mitropa de 1990. Su campo es el Stadio San Nicola (capacidad de 58.270)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.S.C._Bari"
+   ]
+  },
+  "ac-cesena": {
+   "hook": "Los Caballitos de Mar de Cesena, formados en 1940, en la Serie A desde 1973.",
+   "history": [
+    "El A.C. Cesena se formó en 1940 y logró su primer ascenso a la Serie A en 1973. Su mejor resultado llegó en 1976, cuando acabó sexto y se clasificó para la Copa de la UEFA.",
+    "La página dice que el club quebró y desapareció en 2018; en julio de 2018 el A.S.D. Romagna Centro se rebautizó Cesena Football Club como club fénix. Su campo es el Stadio Dino Manuzzi (capacidad de 23.900)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/A.C._Cesena"
+   ]
+  },
+  "calcio-foggia-1920": {
+   "hook": "El Foggia de Zeman, en la Serie A desde 1991, fundado en 1920.",
+   "history": [
+    "El Foggia se fundó en 1920 y se fusionó con el Foggia Incedit en 1957-58 para formar la Unione Sportiva Foggia. Llegó por primera vez a la Serie A en 1963-64 y ganó la Serie B de 1990-91 con Zdeněk Zeman, y jugó después en Primera durante los años noventa.",
+    "Tras el descenso de 1995 y nuevas caídas a la Serie C2, el club se refundó en 2012 y pasó a ser Calcio Foggia 1920 en 2019. Su campo es el Stadio Pino Zaccheria (capacidad de 25.085)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Calcio_Foggia_1920"
+   ]
+  },
+  "rcd-mallorca": {
+   "hook": "Fundado en 1916 como Alfonso XIII, campeón de la Copa del Rey en 2003.",
+   "history": [
+    "El Mallorca se fundó el 5 de marzo de 1916 como Alfonso XIII Foot-Ball Club en Palma. Ganó la Copa del Rey en 2003 tras perder las finales de 1991 y 1998, la Supercopa de España en 1998, y llegó a la final de la Recopa de 1999.",
+    "Su campo es el Estadi Mallorca Son Moix (capacidad de 25.736)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/RCD_Mallorca"
+   ]
+  },
+  "rayo-vallecano": {
+   "hook": "El club de la franja roja de Vallecas, fundado en 1924.",
+   "history": [
+    "El Rayo Vallecano se fundó el 29 de mayo de 1924 como Agrupación Deportiva El Rayo y juega en el distrito de Puente de Vallecas, en Madrid. La página lo describe como un equipo yoyó entre Primera y Segunda, muchas veces a la sombra del Real Madrid y del Atlético de Madrid.",
+    "Su mejor recorrido europeo fueron los cuartos de final de la Copa de la UEFA 2000-01. Su campo es el Campo de Fútbol de Vallecas, en uso desde 1976 (capacidad de 14.708)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+   ]
+  },
+  "fc-luzern": {
+   "hook": "El club de Lucerna de 1901, campeón suizo en 1989 y de copa en 1992.",
+   "history": [
+    "El FC Luzern se fundó el 12 de agosto de 1901; el primer entrenamiento fue el 12 de julio en el Allmend y la primera reunión organizativa el 8 de julio en el restaurante Floragarten, cerca de la estación.",
+    "Su mayor éxito fue el campeonato suizo de 1988-89; ganó la Copa de Suiza en 1960, 1992 y 2021. Su campo es el Thermoplan Arena, en el Allmend (capacidad de 17.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Luzern"
+   ]
+  },
+  "fc-aarau": {
+   "hook": "Fundado por obreros de una cervecería en 1902, campeón suizo en 1912, 1914 y 1993.",
+   "history": [
+    "El FC Aarau se formó el 26 de mayo de 1902 por obreros de una cervecería local. Ganó el campeonato suizo en 1911-12 y 1913-14 y de nuevo en 1992-93, y la Copa de Suiza en 1984-85.",
+    "Su campo es el Stadion Brügglifeld (capacidad de 9.249 en la ficha; el texto del artículo dice 8.000 asientos)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Aarau"
+   ]
+  },
+  "neuchatel-xamax": {
+   "hook": "Formado en 1970 con el FC Cantonal y el FC Xamax, campeón suizo en 1987 y 1988.",
+   "history": [
+    "El club se formó en 1970 con la fusión del FC Cantonal (1906) y el FC Xamax (1912). Ganó la liga suiza en 1915-16 (como Cantonal), 1986-87 y 1987-88 y la Supercopa de Suiza en 1987, 1988 y 1990.",
+    "Tras varias crisis económicas se declaró en quiebra el 26 de enero de 2012 y volvió a empezar en las ligas aficionadas; adoptó su nombre actual al fusionarse con el FC Serrières en mayo de 2013. Su campo es el Stade de la Maladière (capacidad de 12.000 en la ficha)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+   ]
+  },
+  "bursaspor": {
+   "hook": "Formado en 1963 con cinco clubes locales, campeón de Turquía en 2009-10.",
+   "history": [
+    "El Bursaspor se fundó el 1 de junio de 1963 tras la fusión de cinco clubes locales. Ganó la Copa de Turquía en 1985-86 y su primer título de la Superliga en 2009-10, un punto por delante del Fenerbahçe.",
+    "Su campo es el Estadio del Centenario Atatürk (capacidad de 43.361)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bursaspor"
+   ]
+  },
+  "fc-nitra": {
+   "hook": "El club de Nitra de 1909, llamado Plastika Nitra de 1976 a 1990.",
+   "history": [
+    "El FC Nitra se fundó en 1909 en Nitra y se llamó TJ Plastika Nitra de 1976 a 1990. Desde 1955 alternó entre la primera y la segunda categoría del fútbol checoslovaco, con un subcampeonato en 1961-62 como mejor resultado.",
+    "Tras la disolución de Checoslovaquia fue miembro fundador de la Primera Liga eslovaca. Su campo es el Štadión pod Zoborom (capacidad de 7.246)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Nitra"
+   ]
   }
  }
 }

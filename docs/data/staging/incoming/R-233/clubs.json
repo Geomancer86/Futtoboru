@@ -464,5 +464,125 @@
    "https://en.wikipedia.org/wiki/Dynamo_Dresden"
   ],
   "notes": "R-233: Founded 12 April 1953 as an affiliate of the East German police (no founding place printed beyond Dresden). Played four Bundesliga seasons 1991-95. Nicknames SGD, Dynamo."
+ },
+ {
+  "id": "ssc-bari",
+  "name": "Bari",
+  "fullName": "Societa Sportiva Calcio Bari",
+  "founded": 1908,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.S.C._Bari"
+  ],
+  "notes": "R-233: Founded 15 January 1908 as Bari Foot-Ball Club in Bari; FBC Bari 1924, U.S. Bari 1928; excluded from Serie B in 2018 and re-established that July as S.S.C. Bari (the squads page's 1990 Bari is staged here by name). Nicknames I Galletti, I Biancorossi."
+ },
+ {
+  "id": "ac-cesena",
+  "name": "Cesena",
+  "fullName": "Associazione Calcio Cesena",
+  "founded": 1940,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Cesena"
+  ],
+  "notes": "R-233: Founded 1940 (no founding place printed); the page says the club went bankrupt and folded in 2018 and that in July 2018 A.S.D. Romagna Centro renamed itself Cesena Football Club as a phoenix club. Nicknames I Cavallucci Marini, I Bianconeri."
+ },
+ {
+  "id": "calcio-foggia-1920",
+  "name": "Foggia",
+  "fullName": "Calcio Foggia 1920",
+  "founded": 1920,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calcio_Foggia_1920"
+  ],
+  "notes": "R-233: Founded 1920 as Foggia Calcio (U.S. Foggia in the page's infobox wording); merged with Foggia Incedit in 1957-58 to form U.S. Foggia; refounded as A.C.D. Foggia Calcio in 2012 and Calcio Foggia 1920 in 2019. Foggia, Apulia. Nicknames Rossoneri, Satanelli, Dauni."
+ },
+ {
+  "id": "rcd-mallorca",
+  "name": "Mallorca",
+  "fullName": "Real Club Deportivo Mallorca",
+  "founded": 1916,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RCD_Mallorca"
+  ],
+  "notes": "R-233: Founded 5 March 1916 as Alfonso XIII Foot-Ball Club (no founding place printed); Palma. Nicknames Los Piratas, Los Bermellones, Els Barralets."
+ },
+ {
+  "id": "rayo-vallecano",
+  "name": "Rayo Vallecano",
+  "fullName": "Rayo Vallecano de Madrid",
+  "founded": 1924,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rayo_Vallecano"
+  ],
+  "notes": "R-233: Founded 29 May 1924 as Agrupacion Deportiva El Rayo (the page says in the hometown of the first president's wife but does not name it); Puente de Vallecas, Madrid. Nicknames Los Franjirrojos, Rayito, El Matagigantes."
+ },
+ {
+  "id": "fc-luzern",
+  "name": "Luzern",
+  "fullName": "Fussball-Club Luzern",
+  "founded": 1901,
+  "country": "switzerland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Luzern"
+  ],
+  "notes": "R-233: Founded 12 August 1901 (first training 12 July 1901 at the Allmend, first organising meeting 8 July 1901 at the Floragarten restaurant near the station). Lucerne. Nickname Die Leuchten."
+ },
+ {
+  "id": "fc-aarau",
+  "name": "Aarau",
+  "fullName": "Fussball-Club Aarau",
+  "founded": 1902,
+  "country": "switzerland",
+  "origin": "works",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Aarau"
+  ],
+  "notes": "R-233: Founded 26 May 1902 by workers from a local brewery. Aarau. Nickname Die Adler."
+ },
+ {
+  "id": "neuchatel-xamax",
+  "name": "Neuchâtel Xamax",
+  "fullName": "Neuchâtel Xamax Football Club",
+  "founded": 1906,
+  "country": "switzerland",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Xamax_FCS"
+  ],
+  "notes": "R-233: Founded 1906 as FC Cantonal; formed in 1970 by the merger of FC Cantonal and FC Xamax (founded 1912); present name after the May 2013 merger with FC Serrieres; declared bankruptcy on 26 January 2012 and restarted in the amateur leagues in 2012-13. Neuchatel. Nickname Xamax."
+ },
+ {
+  "id": "bursaspor",
+  "name": "Bursaspor",
+  "fullName": "Bursaspor Kulubu Dernegi",
+  "founded": 1963,
+  "country": "turkey",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bursaspor"
+  ],
+  "notes": "R-233: Founded 1 June 1963 after the merger of five local clubs of the Izmit-Bursa region. Bursa. Nickname Yesil Timsahlar (The Green Crocodiles)."
+ },
+ {
+  "id": "fc-nitra",
+  "name": "Nitra",
+  "fullName": "Football Club Nitra",
+  "founded": 1909,
+  "country": "slovakia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nitra"
+  ],
+  "notes": "R-233: Founded 1909 in Nitra; named TJ Plastika Nitra 1976-1990 (the page also lists Nyitrai TVE, SK Nitra, AC Nitra, Slavoj Nitra). Best Czechoslovak finish runner-up in 1961-62."
  }
 ]

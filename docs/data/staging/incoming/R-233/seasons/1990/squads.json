@@ -71,6 +71,14 @@
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
  {
+  "club": "fc-nitra",
+  "players": [
+   "lubomir-moravcik-1965",
+   "peter-paluch-1958"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
   "club": "slovan-bratislava",
   "players": [
    "vladimir-kinier-1958"
@@ -113,6 +121,13 @@
   "players": [
    "gustavo-dezotti-1964",
    "anders-limpar-1965"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "ssc-bari",
+  "players": [
+   "nestor-lorenzo-1966"
   ],
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
@@ -231,6 +246,20 @@
   "club": "sporting-clube-de-portugal",
   "players": [
    "tomislav-ivkovic-1960"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "rcd-mallorca",
+  "players": [
+   "zoran-vulic-1961"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "ac-cesena",
+  "players": [
+   "davor-jozic-1960"
   ],
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
