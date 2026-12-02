@@ -16,6 +16,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 import java.util.stream.Stream;
@@ -34,6 +35,8 @@ import com.rndmodgames.futtoboru.data.CompetitionRules;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -50,6 +53,12 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
  * Invariants per season: every league fixture played once, the table adds up under the league rules, a champion and
  * runner-up, a cup winner and runner-up, finite club money, the save round trip equals the live game (fingerprint) at
  * the rollover, the next season's league edition exists with a fresh table.
+ *
+ * GATE-01 (D36 review) bounds, numbers {@code placeholder} (D30): solvency (at most {@link #MAX_INSOLVENT_SHARE} of the
+ * clubs end a season with a negative balance) and the champion's share of the points it could have won (between
+ * {@link #MIN_CHAMPION_SHARE} and {@link #MAX_CHAMPION_SHARE}; Preston's unbeaten 1888-89 was 40 of 44, 0.91).
+ * {@code -Dsoak.engine=ecs} plays every match on the ECS engine (the daily verdict's ECS soak; report
+ * {@code target/soak-report-ecs.txt}).
  */
 @Tag("soak")
 class SoakTests extends BaseTest {
@@ -57,6 +66,17 @@ class SoakTests extends BaseTest {
     static final int DAY_BUDGET = 800; // as FullSeasonTests: about 385 days to a rollover
     static final BigDecimal MONEY_LIMIT = new BigDecimal("1e12");
     static final List<String> report = new ArrayList<>();
+    /** GATE-01 placeholder (D30): the share of clubs that may end a season in debt. */
+    static final double MAX_INSOLVENT_SHARE = Double.parseDouble(System.getProperty("soak.maxInsolventShare", "0.5"));
+    /** GATE-01 placeholder (D30): the champion's points over the most it could have won. */
+    static final double MIN_CHAMPION_SHARE = 0.5;
+    static final double MAX_CHAMPION_SHARE = 0.97;
+
+    /** {@code -Dsoak.engine}: {@code instant} (default) or {@code ecs}. */
+    static String engine() {
+        return MatchEngine.ECS.equalsIgnoreCase(System.getProperty("soak.engine", "").trim()) ? MatchEngine.ECS
+                : MatchEngine.INSTANT;
+    }
 
     @TestFactory
     Stream<DynamicTest> seeds() {
@@ -65,14 +85,17 @@ class SoakTests extends BaseTest {
         List<DynamicTest> tests = new ArrayList<>();
         for (int i = 0; i < count; i++) {
             long seed = first + i;
-            tests.add(DynamicTest.dynamicTest("seed " + seed, () -> {
+            tests.add(DynamicTest.dynamicTest("seed " + seed + " (" + engine() + ")", () -> {
                 long t0 = System.currentTimeMillis();
+                MatchEngines.select(engine());
                 try {
                     playSeed(seed, Integer.getInteger("soak.seasons", 3));
                     note("seed " + seed + " OK " + (System.currentTimeMillis() - t0) / 1000 + " s");
                 } catch (Throwable e) {
                     note("seed " + seed + " FAILED: " + e);
                     throw e;
+                } finally {
+                    MatchEngines.reset();
                 }
             }));
         }
@@ -94,9 +117,11 @@ class SoakTests extends BaseTest {
                 firstFail = l;
             }
         }
-        lines.add(firstFail == null ? "soak: all seeds green" : "soak: FIRST FAILING " + firstFail);
+        boolean ecs = MatchEngine.ECS.equals(engine());
+        String name = ecs ? "soak (ecs)" : "soak";
+        lines.add(firstFail == null ? name + ": all seeds green" : name + ": FIRST FAILING " + firstFail);
         lines.addAll(report);
-        Path out = Paths.get("target", "soak-report.txt");
+        Path out = Paths.get("target", ecs ? "soak-report-ecs.txt" : "soak-report.txt");
         Files.createDirectories(out.getParent());
         Files.write(out, lines, StandardCharsets.UTF_8, StandardOpenOption.CREATE, StandardOpenOption.TRUNCATE_EXISTING);
     }
@@ -119,6 +144,7 @@ class SoakTests extends BaseTest {
             String where = "seed " + seed + " season " + season + " (" + game.getGameDate() + ")";
             checkSeason(where, game, season - 1);
             checkMoney(where, game);
+            checkSolvency(where, game);
             checkSaveRoundTrip(where, game);
         }
     }
@@ -188,6 +214,7 @@ class SoakTests extends BaseTest {
             assertTrue(clubs.add(r.getClubId()), where + ": a club twice in the table");
         }
         assertEquals(goalsFor, goalsAgainst, where + ": goals for = goals against");
+        checkChampionShare(where, table.get(0).getPoints(), 2 * (n - 1) * rules.getPointsForWin());
 
         // every fixture of the edition played exactly once, none left scheduled
         Map<Long, Match> played = new HashMap<>();
@@ -228,6 +255,48 @@ class SoakTests extends BaseTest {
             assertNotNull(b, where + ": balance of " + c.getName());
             assertTrue(b.abs().compareTo(MONEY_LIMIT) < 0, where + ": balance of " + c.getName() + " is " + b);
         }
+    }
+
+    /** GATE-01: the champion's points over the most it could have won stay inside the placeholder band. */
+    static void checkChampionShare(String where, int championPoints, int maxPoints) {
+        double share = championShare(championPoints, maxPoints);
+        note(String.format(Locale.ROOT, "%s: champion %d of %d points (%.2f)", where, championPoints, maxPoints,
+                share));
+        assertTrue(championShareOk(share), where + ": champion's share of points " + share + " outside "
+                + MIN_CHAMPION_SHARE + ".." + MAX_CHAMPION_SHARE);
+    }
+
+    static double championShare(int championPoints, int maxPoints) {
+        return maxPoints <= 0 ? 0 : (double) championPoints / maxPoints;
+    }
+
+    static boolean championShareOk(double share) {
+        return share >= MIN_CHAMPION_SHARE && share <= MAX_CHAMPION_SHARE;
+    }
+
+    /** GATE-01: at most {@link #MAX_INSOLVENT_SHARE} of the clubs in debt at the rollover. */
+    static void checkSolvency(String where, SaveGame game) {
+        int clubs = 0;
+        int inDebt = 0;
+        BigDecimal lowest = null;
+        for (Club c : game.getAllClubs()) {
+            BigDecimal b = c.getClubBalance();
+            if (b == null) {
+                continue;
+            }
+            clubs++;
+            if (b.signum() < 0) {
+                inDebt++;
+            }
+            lowest = lowest == null || b.compareTo(lowest) < 0 ? b : lowest;
+        }
+        note(where + ": " + inDebt + " of " + clubs + " clubs in debt, lowest balance " + lowest);
+        assertTrue(insolventShareOk(inDebt, clubs), where + ": " + inDebt + " of " + clubs + " clubs in debt (at most "
+                + MAX_INSOLVENT_SHARE + ")");
+    }
+
+    static boolean insolventShareOk(int inDebt, int clubs) {
+        return clubs == 0 || (double) inDebt / clubs <= MAX_INSOLVENT_SHARE;
     }
 
     static void checkSaveRoundTrip(String where, SaveGame game) {

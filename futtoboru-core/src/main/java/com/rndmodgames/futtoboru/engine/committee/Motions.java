@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
  * COM-01: a motion put to the committee, one a month. The secretary asks for a wider wage band, money for an advert
@@ -108,7 +109,7 @@ public final class Motions {
         }
         if (CommitteeMotion.WEEK_AWAY.equals(kind)) {
             TrainingRules.Week week = cheapestWeek();
-            Match tie = Training.bookableTie(club, now.toLocalDate());
+            Match tie = Training.bookableTie(club, now.toLocalDate(), rules());
             if (week == null || tie == null) {
                 return "motion_no_tie";
             }
@@ -134,9 +135,14 @@ public final class Motions {
         return best;
     }
 
+    /** RF-02: the training rules (the committee package still looks the database up statically). */
+    private static TrainingRules rules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
+    }
+
     private static TrainingRules.Week cheapestWeek() {
         TrainingRules.Week best = null;
-        for (TrainingRules.Week w : TrainingRules.current().weeks()) {
+        for (TrainingRules.Week w : rules().weeks()) {
             if (best == null || w.costPence() < best.costPence()) {
                 best = w;
             }
@@ -251,7 +257,7 @@ public final class Motions {
                     && CandidateSources.placeAdvert(game, club, paper.dataId(), Advert.ANY, now, root) != null;
         }
         TrainingRules.Week week = cheapestWeek();
-        return week != null && Training.bookSpecialWeek(game, club, week.id(), now) == Training.Booking.BOOKED;
+        return week != null && Training.bookSpecialWeek(game, club, week.id(), now, rules()) == Training.Booking.BOOKED;
     }
 
     /**

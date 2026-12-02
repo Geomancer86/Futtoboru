@@ -2,6 +2,8 @@ package com.rndmodgames.futtoboru.engine.team;
 
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * PT-C02c: a man's condition (0..100, G-09) in one word: fresh, fit, tired or jaded. Words by default; the figure only
@@ -62,7 +64,12 @@ public final class ConditionWords {
 
     /** @return the word for a man (the training start value before his condition was first counted) */
     public static Word of(Player p) {
-        return of(Training.conditionOf(p));
+        return of(conditionOf(p));
+    }
+
+    /** @return the man's condition 0..100 by the loaded game data's training rules (RF-02: one lookup, here) */
+    public static double conditionOf(Player p) {
+        return Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance()));
     }
 
     /** @return the figure shown beside the word when "Show figures" is on: the condition rounded, 0..100 */

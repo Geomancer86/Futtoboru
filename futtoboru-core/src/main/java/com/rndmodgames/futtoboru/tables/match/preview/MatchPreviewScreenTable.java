@@ -930,7 +930,8 @@ public class MatchPreviewScreenTable extends VisTable {
         column.row();
         addForm(column, club);
         List<MatchPreviewData.Line> eleven = MatchPreviewData.eleven(sheet, club);
-        if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven)) {
+        if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven,
+                com.rndmodgames.futtoboru.engine.training.TrainingRules.of(game.getSession().database()))) {
             VisLabel jaded = new VisLabel(LanguageModLoader.getValue("preview_jaded"));
             jaded.setColor(UiTheme.color("state.warning"));
             column.add(jaded).left().colspan(4);

@@ -16,6 +16,8 @@ import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.data.TrainingWeekReport;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /** MOR-01b part 1: spirits in words, and the trainer's note names the lowest and the best. */
 class SpiritsWordsTests extends BaseTest {
@@ -44,8 +46,13 @@ class SpiritsWordsTests extends BaseTest {
         assertSame(men.get(5), SpiritsWords.highest(men));
         TrainingWeekReport r = new TrainingWeekReport(java.time.LocalDateTime.of(1888, 9, 3, 0, 0), "normal");
         r.addSession();
-        String note = Training.trainerNote(game, club, r, null);
+        String note = Training.trainerNote(game, club, r, null, trainingRules());
         assertTrue(note.contains(LanguageModLoader.format("trainer_note_spirits_low", Training.nameOf(men.get(3)))), note);
         assertTrue(note.contains(LanguageModLoader.format("trainer_note_spirits_high", Training.nameOf(men.get(5)))), note);
+    }
+
+    /** RF-02: the loaded data's training rules (tests may look the database up; engine/training may not). */
+    private static TrainingRules trainingRules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
     }
 }

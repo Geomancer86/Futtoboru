@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
  * CON-01: the condition model of the data (rules.json, activities.json), run as a pure day-by-day simulation of one
@@ -52,7 +53,7 @@ class ConditionModelTest extends BaseTest {
 
     @Test
     void eraPlanSettlesBetween70And90ForEveryTrainer() {
-        TrainingRules r = TrainingRules.current();
+        TrainingRules r = trainingRules();
         for (double trainer : new double[] { 0.75, 1.0, 1.25 }) {
             double c = r.value("condition-start");
             for (int w = 0; w < 40; w++) {
@@ -66,7 +67,7 @@ class ConditionModelTest extends BaseTest {
 
     @Test
     void aMatchCostsAFewPointsAndOneOrTwoRestDaysWinThemBack() {
-        TrainingRules r = TrainingRules.current();
+        TrainingRules r = trainingRules();
         double match = r.value("condition-match");
         assertTrue(match >= 2 && match <= 6, "a few points: " + match);
         double c = 75 - match - r.value("condition-decay");
@@ -79,7 +80,7 @@ class ConditionModelTest extends BaseTest {
 
     @Test
     void hardWeeksDipIntoTheFiftiesAndSixtiesAndRecoverWithinAWeek() {
-        TrainingRules r = TrainingRules.current();
+        TrainingRules r = trainingRules();
         for (double trainer : new double[] { 0.75, 1.0, 1.25 }) {
             double c = r.value("condition-start");
             for (int w = 0; w < 6; w++) {
@@ -105,7 +106,7 @@ class ConditionModelTest extends BaseTest {
 
     @Test
     void resultEffectIsSmallAndOnlyBelowThePivot() {
-        TrainingRules r = TrainingRules.current();
+        TrainingRules r = trainingRules();
         double pivot = r.value("condition-pivot");
         assertTrue(pivot >= 60 && pivot <= 75, "pivot " + pivot);
         List<Player> men = new ArrayList<>();
@@ -114,33 +115,33 @@ class ConditionModelTest extends BaseTest {
             p.setCondition(100.0);
             men.add(p);
         }
-        assertEquals(1.0, Training.sideFactor(men), 1e-9, "fitter than the pivot changes nothing");
-        assertFalse(Training.isJaded(men));
+        assertEquals(1.0, Training.sideFactor(men, trainingRules()), 1e-9, "fitter than the pivot changes nothing");
+        assertFalse(Training.isJaded(men, trainingRules()));
         for (Player p : men) {
             p.setCondition(pivot - 20);
         }
-        double f = Training.sideFactor(men);
+        double f = Training.sideFactor(men, trainingRules());
         assertTrue(f < 1.0 && f >= 0.97, "small below the pivot: " + f);
-        assertTrue(Training.isJaded(men));
+        assertTrue(Training.isJaded(men, trainingRules()));
     }
 
     @Test
     void previewWarnsOnlyWhenTheElevenAverageIsBelowThePivot() {
-        double pivot = TrainingRules.current().value("condition-pivot");
+        double pivot = trainingRules().value("condition-pivot");
         List<MatchPreviewData.Line> eleven = new ArrayList<>();
         for (int i = 0; i < 11; i++) {
             Player p = new Player();
             p.setCondition(pivot + 10);
             eleven.add(new MatchPreviewData.Line(null, p, 10));
         }
-        assertFalse(MatchPreviewData.jaded(eleven));
+        assertFalse(MatchPreviewData.jaded(eleven, trainingRules()));
         eleven.get(0).player().setCondition(0.0);
-        assertFalse(MatchPreviewData.jaded(eleven), "one tired man is not a jaded eleven");
+        assertFalse(MatchPreviewData.jaded(eleven, trainingRules()), "one tired man is not a jaded eleven");
         for (MatchPreviewData.Line l : eleven) {
             l.player().setCondition(pivot - 1);
         }
-        assertTrue(MatchPreviewData.jaded(eleven));
-        assertFalse(MatchPreviewData.jaded(new ArrayList<>()));
+        assertTrue(MatchPreviewData.jaded(eleven, trainingRules()));
+        assertFalse(MatchPreviewData.jaded(new ArrayList<>(), trainingRules()));
     }
 
     @Test
@@ -157,5 +158,10 @@ class ConditionModelTest extends BaseTest {
         assertNotNull(GameInvariants.leagueCondition("t", game, 40));
         p.setCondition(80.0);
         assertNull(GameInvariants.leagueCondition("t", game, 40));
+    }
+
+    /** RF-02: the loaded data's training rules (tests may look the database up; engine/training may not). */
+    private static TrainingRules trainingRules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
     }
 }

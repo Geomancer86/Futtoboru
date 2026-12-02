@@ -38,6 +38,7 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 import com.rndmodgames.futtoboru.ui.LanguageBundleKeysTest;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
  * G-09: the week's plan shifts the attribute drift toward what was trained, intensity raises the injury risk, the
@@ -69,10 +70,10 @@ class TrainingTests extends BaseTest {
         for (int i = 0; i < days; i++) {
             LocalDateTime today = game.getGameDate().plusDays(1);
             game.setGameDate(today);
-            Training.daily(game, today, root, null);
+            Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), root, null), today);
             for (Club club : ContractManager.uniqueClubs(game)) {
                 for (Player p : club.getPlayers()) {
-                    TrainingDrift drift = Training.driftFor(game, club, p, today.toLocalDate());
+                    TrainingDrift drift = Training.driftFor(game, club, p, today.toLocalDate(), trainingRules());
                     Training.noteDrift(club, generator.applyDailyAttributeChanges(p, today,
                             root.fork("training:" + p.getId() + ":" + today.toLocalDate()), drift));
                 }
@@ -122,12 +123,12 @@ class TrainingTests extends BaseTest {
         toNext(DayOfWeek.WEDNESDAY);
         LocalDate wed = game.getGameDate().toLocalDate();
         Player man = preston.getPlayers().get(0);
-        TrainingDrift sprints = Training.driftFor(game, preston, man, wed);
+        TrainingDrift sprints = Training.driftFor(game, preston, man, wed, trainingRules());
         assertTrue(sprints.physical().containsAll(List.of("speed", "acceleration")), sprints.toString());
         assertTrue(sprints.technical().isEmpty());
-        TrainingDrift ball = Training.driftFor(game, preston, man, wed.plusDays(1));
+        TrainingDrift ball = Training.driftFor(game, preston, man, wed.plusDays(1), trainingRules());
         assertTrue(ball.physical().isEmpty() && ball.technical().contains("passing"), ball.toString());
-        assertNull(Training.driftFor(game, preston, man, wed.plusDays(4)), "Sunday: rest, the drift stays random");
+        assertNull(Training.driftFor(game, preston, man, wed.plusDays(4), trainingRules()), "Sunday: rest, the drift stays random");
 
         // without a drift the old draws, exactly
         Player a = preston.getPlayers().get(1);
@@ -206,7 +207,7 @@ class TrainingTests extends BaseTest {
 
     @Test
     void theTrainersSkillScalesTheEffect() {
-        TrainingRules rules = TrainingRules.current();
+        TrainingRules rules = trainingRules();
         assertEquals(rules.value("trainer-scale-min"), Training.scaleFor(StaffJudgement.MIN, rules), 1e-9);
         assertEquals(rules.value("trainer-scale-max"), Training.scaleFor(StaffJudgement.MAX, rules), 1e-9);
         assertEquals(rules.value("no-trainer-scale"), Training.scaleFor(-1, rules), 1e-9);
@@ -223,10 +224,10 @@ class TrainingTests extends BaseTest {
 
         // G-02: days out, a little shorter with the best trainer, unchanged with the poorest
         setTrainer(game, preston, StaffJudgement.MAX);
-        assertEquals(17, Training.recoveryDays(game, preston, 20));
-        assertEquals(1, Training.recoveryDays(game, preston, 1));
+        assertEquals(17, Training.recoveryDays(game, preston, 20, trainingRules()));
+        assertEquals(1, Training.recoveryDays(game, preston, 1, trainingRules()));
         setTrainer(game, preston, StaffJudgement.MIN);
-        assertEquals(20, Training.recoveryDays(game, preston, 20));
+        assertEquals(20, Training.recoveryDays(game, preston, 20, trainingRules()));
     }
 
     /**
@@ -257,34 +258,34 @@ class TrainingTests extends BaseTest {
             p.setCondition(50.0);
             p.setInjury(null);
         }
-        Training.daily(game, day.plusDays(1), root, null);
-        return Training.meanCondition(preston);
+        Training.daily(new TrainingContext(game, DatabaseLoader.getInstance(), root, null), day.plusDays(1));
+        return Training.meanCondition(preston, trainingRules());
     }
 
     private TrainingDrift driftWith(int skill) {
         setTrainer(game, preston, skill);
-        return Training.driftFor(game, preston, preston.getPlayers().get(0), game.getGameDate().toLocalDate().plusDays(1));
+        return Training.driftFor(game, preston, preston.getPlayers().get(0), game.getGameDate().toLocalDate().plusDays(1), trainingRules());
     }
 
     @Test
     void aSpecialWeekCostsOnceAndBoostsCondition() {
         Club everton = club("everton");
         LocalDate today = game.getGameDate().toLocalDate();
-        assertEquals(Training.Booking.NO_TIE, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate()));
+        assertEquals(Training.Booking.NO_TIE, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         Match tie = cupTie(game, preston, everton, today.plusDays(8), 9_000_001L);
         preston.setClubBalance(BigDecimal.valueOf(100));
         for (Player p : preston.getPlayers()) {
             p.setCondition(50.0);
         }
-        TrainingRules.Week seaside = TrainingRules.current().week("seaside");
+        TrainingRules.Week seaside = trainingRules().week("seaside");
         BigDecimal cost = Shortlists.pounds(seaside.costPence());
 
-        assertEquals(Training.Booking.BOOKED, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate()));
+        assertEquals(Training.Booking.BOOKED, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         assertEquals(0, BigDecimal.valueOf(100).subtract(cost).compareTo(preston.getClubBalance()));
-        assertEquals(Training.Booking.ALREADY, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate()));
+        assertEquals(Training.Booking.ALREADY, Training.bookSpecialWeek(game, preston, "seaside", game.getGameDate(), trainingRules()));
         assertNotNull(Training.bookedFor(preston, tie));
         passDays(7); // the week away, the eve of the tie
-        assertTrue(Training.meanCondition(preston) >= 62, "condition " + Training.meanCondition(preston));
+        assertTrue(Training.meanCondition(preston, trainingRules()) >= 62, "condition " + Training.meanCondition(preston, trainingRules()));
         assertEquals(0, BigDecimal.valueOf(100).subtract(cost).compareTo(preston.getClubBalance()), "paid once");
         long payments = preston.getExpensesHistory().stream().filter(e -> Shortlists.ONE_OFF.equals(e.getPeriodType())
                 && e.getOtherExpenses() != null && e.getOtherExpenses().signum() > 0).count();
@@ -297,7 +298,7 @@ class TrainingTests extends BaseTest {
         Club burnley = club("burnley");
         cupTie(game, burnley, everton, game.getGameDate().toLocalDate().plusDays(5), 9_000_002L);
         burnley.setClubBalance(BigDecimal.ONE);
-        assertEquals(Training.Booking.NO_MONEY, Training.bookSpecialWeek(game, burnley, "seaside", game.getGameDate()));
+        assertEquals(Training.Booking.NO_MONEY, Training.bookSpecialWeek(game, burnley, "seaside", game.getGameDate(), trainingRules()));
     }
 
     private static Club club(String dataId) {
@@ -339,7 +340,7 @@ class TrainingTests extends BaseTest {
         cupTie(game, preston, club("everton"), game.getGameDate().toLocalDate().plusDays(9), 9_200_000L);
         preston.setClubBalance(BigDecimal.valueOf(100));
         assertEquals(Training.Booking.BOOKED,
-                Training.bookSpecialWeek(game, preston, "country-retreat", game.getGameDate()));
+                Training.bookSpecialWeek(game, preston, "country-retreat", game.getGameDate(), trainingRules()));
         String start = SaveCodec.encode(game, "Training", LocalDateTime.of(2000, 1, 1, 0, 0));
         passDays(21);
         String first = fingerprint(game);
@@ -392,24 +393,24 @@ class TrainingTests extends BaseTest {
         for (Player p : eleven) {
             p.setCondition(100.0);
         }
-        double fit = Training.sideFactor(eleven);
+        double fit = Training.sideFactor(eleven, trainingRules());
         for (Player p : eleven) {
             p.setCondition(40.0);
         }
-        double stale = Training.sideFactor(eleven);
+        double stale = Training.sideFactor(eleven, trainingRules());
         assertTrue(fit == 1.0 && stale < 1.0 && stale >= 0.95, fit + " " + stale); // CON-01: only below the pivot
         for (Player p : eleven) {
             p.setCondition(null);
         }
-        assertEquals(1.0, Training.sideFactor(eleven), 1e-9, "the start condition is above the pivot");
+        assertEquals(1.0, Training.sideFactor(eleven, trainingRules()), 1e-9, "the start condition is above the pivot");
 
-        for (TrainingRules.Activity a : TrainingRules.current().activities()) {
+        for (TrainingRules.Activity a : trainingRules().activities()) {
             LanguageBundleKeysTest.assertKeyInAllBundles("training_activity_" + a.id().replace('-', '_'));
         }
-        for (TrainingRules.Intensity i : TrainingRules.current().intensities()) {
+        for (TrainingRules.Intensity i : trainingRules().intensities()) {
             LanguageBundleKeysTest.assertKeyInAllBundles("training_intensity_" + i.id());
         }
-        for (TrainingRules.Week w : TrainingRules.current().weeks()) {
+        for (TrainingRules.Week w : trainingRules().weeks()) {
             LanguageBundleKeysTest.assertKeyInAllBundles("training_week_name_" + w.id().replace('-', '_'));
             LanguageBundleKeysTest.assertKeyInAllBundles("training_week_example_" + w.id().replace('-', '_'));
         }
@@ -422,8 +423,13 @@ class TrainingTests extends BaseTest {
         for (int s = -1; s <= StaffJudgement.MAX; s++) {
             LanguageBundleKeysTest.assertKeyInAllBundles(Training.trainerKey(s));
         }
-        assertEquals(TrainingRules.DEFAULTS.value("condition-match"), TrainingRules.current().value("condition-match"));
-        assertEquals(TrainingRules.DEFAULTS.activities().size(), TrainingRules.current().activities().size(),
+        assertEquals(TrainingRules.DEFAULTS.value("condition-match"), trainingRules().value("condition-match"));
+        assertEquals(TrainingRules.DEFAULTS.activities().size(), trainingRules().activities().size(),
                 "the code defaults are the shipped data");
+    }
+
+    /** RF-02: the loaded data's training rules (tests may look the database up; engine/training may not). */
+    private static TrainingRules trainingRules() {
+        return TrainingRules.of(DatabaseLoader.getInstance());
     }
 }

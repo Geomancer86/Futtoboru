@@ -185,14 +185,14 @@ public final class MatchPreviewData {
     }
 
     /** CON-01: true when the men of the expected eleven are on average below the condition pivot ("jaded"). */
-    public static boolean jaded(List<Line> eleven) {
+    public static boolean jaded(List<Line> eleven, com.rndmodgames.futtoboru.engine.training.TrainingRules rules) {
         List<Player> men = new ArrayList<>();
         for (Line l : eleven) {
             if (l.player() != null) {
                 men.add(l.player());
             }
         }
-        return com.rndmodgames.futtoboru.engine.training.Training.isJaded(men);
+        return com.rndmodgames.futtoboru.engine.training.Training.isJaded(men, rules);
     }
 
     /** The forecast keys for a kick-off weather. */

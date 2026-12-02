@@ -537,11 +537,11 @@ public final class PlayerBot {
             actions.trainingPlans++;
             decide("training");
         }
-        Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today());
+        Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today(), engine().trainingContext().rules());
         if (tie != null && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
                 && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0
                 && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, "country-retreat",
-                        game().getGameDate()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
+                        game().getGameDate(), engine().trainingContext().rules()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
             actions.weeksAway++;
             decide("training");
         }
