@@ -1,0 +1,239 @@
+[
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "william-muir-1865-2",
+      "rod-walker-1865",
+      "tom-collins-1865",
+      "frank-mclaren-1865",
+      "tom-hynds-1865",
+      "jimmy-dickson-1865",
+      "george-sinclair-1865-2",
+      "bobby-walker-1865",
+      "john-courts-1865",
+      "william-scott-1865-2",
+      "philip-cole-1865-2",
+      "george-gilmour-1865",
+      "peter-nellies-1865",
+      "archie-devine-1865",
+      "david-philip-1865",
+      "james-francis-baker-1865",
+      "daniel-cavin-1865",
+      "john-de-merza-1865",
+      "george-haddow-1865"
+    ],
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1908-09 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1908-09.html); not every match page was read, so not a full-season squad."
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "robert-crumley-1865",
+      "james-lawson-1865",
+      "george-duncan-chaplin-1865",
+      "albert-lee-1865",
+      "herbert-dainty-1865",
+      "albert-neal-1865",
+      "james-bellamy-1865",
+      "alex-macfarlane-1865",
+      "john-hunter-1865-4",
+      "george-langlands-1865",
+      "john-fraser-1865-4"
+    ],
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190808151.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "clyde",
+    "ground": "barrowfield-park",
+    "players": [
+      "george-mcturk-1865",
+      "alex-watson-1865",
+      "james-blair-1865-2",
+      "william-walker-1865-4",
+      "thomas-mcateer-1865",
+      "george-robertson-1865-2",
+      "john-dickie-1865",
+      "james-hamilton-speirs-1865",
+      "albert-cunningham-1865-2",
+      "james-loney-1865",
+      "john-kirwan-1865"
+    ],
+    "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/190808221.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "george-ramsay-1865-2",
+      "andrew-smith-1865",
+      "james-herron-1865",
+      "john-william-watson-1865",
+      "william-smith-1865-9",
+      "thomas-ross-1865",
+      "william-macleod-black-1865",
+      "henry-simpson-1865",
+      "james-simpson-1865-2",
+      "peter-logan-1865",
+      "william-laidlaw-1865"
+    ],
+    "notes": "R-83: men printed in the St Bernards line-up on https://www.londonhearts.com/scores/games/190808261.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "james-simpson-grant-1865",
+      "james-wilson-1865-2",
+      "adam-gourlay-1865",
+      "william-key-1865-2",
+      "robert-robertson-1865",
+      "michael-mcavoy-1865",
+      "john-paton-1865",
+      "thomas-paton-1865-2",
+      "thomas-brown-1865-2",
+      "thomas-milne-1865",
+      "james-cunningham-1865"
+    ],
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190808291.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "john-wilkinson-1865",
+      "john-anderson-1865-5",
+      "john-riley-1865",
+      "willie-mcandrew-1865",
+      "arthur-murray-1865",
+      "robert-anderson-1865-2",
+      "alex-finlayson-1865",
+      "john-russell-1865-5",
+      "john-leckie-1865",
+      "james-bowie-1865-2",
+      "thomas-jackson-1865"
+    ],
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190809051.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "christopher-wakeman-1865",
+      "john-breslin-1865",
+      "james-rattray-1865",
+      "george-nicol-1865",
+      "hugh-mcneil-1865-3",
+      "archibald-buttery-1865",
+      "james-johnstone-1865",
+      "james-stewart-1865",
+      "robert-tait-1865-3",
+      "andrew-sharp-1865-3",
+      "george-robertson-1865-3"
+    ],
+    "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190809121.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "airdrieonians",
+    "ground": "broomfield-park",
+    "players": [
+      "william-duncan-1865",
+      "raeburn-mclay-1865",
+      "david-rombach-1865",
+      "john-mcconnell-1865-3",
+      "william-mcgran-1865",
+      "john-finlay-1865",
+      "james-nicholl-1865",
+      "alex-thomson-1865-3",
+      "william-hunter-1865-2",
+      "andrew-donaldson-1865-2",
+      "samuel-young-1865"
+    ],
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190809261.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "robert-alexander-graham-aitken-1865",
+      "daniel-armour-1865",
+      "james-mitchell-1865",
+      "george-halley-1865",
+      "alex-barrie-1865-2",
+      "james-glass-1865",
+      "andrew-armour-1865-2",
+      "aaron-ramsay-1865",
+      "alexander-douglas-1865",
+      "david-howie-1865",
+      "robert-templeton-1865-3"
+    ],
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190810101.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "lee-massey-1865",
+      "william-gray-1865-2",
+      "edward-riddell-1865",
+      "neil-gibson-1865",
+      "robert-lyle-1865",
+      "harry-wilson-1865",
+      "thomas-ballantyne-1865",
+      "alex-mcgregor-1865",
+      "sam-kennedy-1865",
+      "fred-robertson-1865",
+      "thomas-robertson-1865-4"
+    ],
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/190810241.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "robert-mason-1865-2",
+      "william-brownlie-1865",
+      "john-davie-1865",
+      "philip-ross-watson-1865",
+      "alex-wilson-1865-2",
+      "george-roxburgh-1865",
+      "finlay-maclean-1865",
+      "john-robertson-1865-5",
+      "alexander-horne-1865",
+      "john-glasgow-1865",
+      "william-main-1865"
+    ],
+    "notes": "R-83: men printed in the Hamilton Academical line-up on https://www.londonhearts.com/scores/games/190811141.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "harry-rennie-1865",
+      "james-sharp-1865-4",
+      "alec-craig-1865",
+      "james-stark-1865",
+      "david-taylor-1865-2",
+      "john-may-1865",
+      "alex-bennett-1865",
+      "william-mcpherson-1865",
+      "robert-campbell-1865-3",
+      "george-livingstone-1865-3",
+      "john-mcdonald-1865"
+    ],
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190811281.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "james-oliver-1865",
+      "alec-mcnair-1865",
+      "james-weir-1865-2",
+      "james-young-1865-3",
+      "william-loney-1865",
+      "james-hay-1865",
+      "daniel-munro-1865",
+      "jimmy-mcmenemy-1865",
+      "david-mclean-1865",
+      "jimmy-quinn-1865",
+      "david-hamilton-1865-2"
+    ],
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190901091.html (one sampled match; not a full-season squad)."
+  }
+]

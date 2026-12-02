@@ -89,7 +89,7 @@
     "club": "dundee",
     "players": [
       "william-muir-1865",
-      "john-darroch-1865-2",
+      "john-darroch-1865",
       "james-sharp-1865-3",
       "george-hunter-henderson-1865-2",
       "richard-hill-boyle-1865",
@@ -297,14 +297,13 @@
   {
     "club": "sheffield-united",
     "players": [
-      "harry-thickitt-1865",
+      "harry-thickett-1865",
       "peter-boyle-1865-2",
-      "william-johnson-1865",
+      "harry-johnson-1876",
       "william-wilkinson-1865",
       "arthur-brown-1865",
       "alf-priest-1865",
-      "bert-lipsham-1865",
-      "harry-johnson-1876"
+      "bert-lipsham-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1902-03 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190304271.html R-67: men whose Home Championship cap in 1902-03 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
     "ground": "bramall-lane"
@@ -543,7 +542,7 @@
       "charlie-tickle-1865",
       "sid-wharton-1865",
       "freddie-wilcox-1865",
-      "jimmy-windridge-1865"
+      "jimmy-windridge-1882"
     ],
     "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season for small-heath in 1902-03 (secretary-manager Alf Jones; the page is the Birmingham F.C. season page (the club was Small Heath until 1905). Nationality not shown on the page.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season",
     "ground": "muntz-street"
