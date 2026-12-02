@@ -3301,9 +3301,10 @@
     "ownedByClub": false,
     "description": "Swansea Town's ground from the club's formation in 1912, home of the club until 2005.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Vetch_Field"
     ],
-    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated."
+    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated. R-105: capacity at opening not on the page (about 12,000 at closure, upwards of 30,000 at its peak; record 32,796, v Arsenal 17 Feb 1968). Coordinates 51.6164 N 3.9500 W from the page: not staged as a field."
   },
   {
     "id": "somerton-park",
@@ -3311,9 +3312,10 @@
     "opened": 1912,
     "description": "Newport County's ground from the club's start in 1912.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
+      "https://en.wikipedia.org/wiki/Somerton_Park"
     ],
-    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated."
+    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated. R-105: the page's opening date is only '1912' and the first match is not stated. Coordinates 51.5836 N 2.9651 W from the page."
   },
   {
     "id": "the-valley-charlton",
@@ -3482,6 +3484,41 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
     ],
-    "notes": "R-104: the page names it the Athletic Ground and does not call it Ynys Field; opening date and capacity not given. Aberdare Athletic (staged as `aberdare`) were Southern League Welsh section runners-up in 1920-21 and joined the Third Division South in 1921."
+    "notes": "R-104: the page names it the Athletic Ground and does not call it Ynys Field; opening date and capacity not given. Aberdare Athletic (staged as `aberdare`) were Southern League Welsh section runners-up in 1920-21 and joined the Third Division South in 1921. R-105: only the page's statement that the club played at the Athletic Ground; no capacity or date for the ground itself. The 1911-12 Welsh Cup replay was at Ynys Field, Aberdare (a different ground).",
+    "opened": 1893
+  },
+  {
+    "id": "ninian-park",
+    "name": "Ninian Park",
+    "opened": 1910,
+    "ownedByClub": false,
+    "description": "Cardiff City's ground from 1 September 1910 (friendly v Aston Villa, lost 2-1, about 7,000; initial stand seated 200), leased from Cardiff Corporation, which cleared the site with volunteers under the club founder Bartley Wilson. Named for Lord Ninian Crichton-Stuart, a financial guarantor (the planned name was Sloper Park). Hosted Welsh Cup finals and replays 1912-21. Last match 25 April 2009; demolished.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ninian_Park",
+      "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+    ],
+    "notes": "R-105: opening capacity not on the page (closing capacity 21,508 in 2009; record 62,634, Wales v England 17 Oct 1959). Coordinates 51.4747 N 3.2000 W from the page: not staged as a field."
+  },
+  {
+    "id": "penydarren-park",
+    "name": "Penydarren Park",
+    "opened": 1890,
+    "description": "Merthyr Town's ground throughout the club's life (1908-34): the former Penydarren House estate and Roman fort site, redeveloped in the 1890s with a cinder running track and a cycling track. A capacity of 20,000 is given for a 1947 betting licence (greyhound racing).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penydarren_Park",
+      "https://en.wikipedia.org/wiki/Merthyr_Town_F.C."
+    ],
+    "notes": "R-105: 'opened' is the 1890s redevelopment (no exact year on the page; 1890 is a lower-bound placeholder: the track was built 'in the 1890s'). Current Merthyr Town (re-formed) play here since 2011. Coordinates 51.7511 N 3.3778 W from the page."
+  },
+  {
+    "id": "sophia-gardens",
+    "name": "Sophia Gardens",
+    "opened": 1899,
+    "description": "Cardiff City's first ground (as Riverside AFC, 1899-1910); its facilities were judged inadequate for the Southern League, which led to Ninian Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+      "https://en.wikipedia.org/wiki/Ninian_Park"
+    ],
+    "notes": "R-105: opened is the club's first season, not the park's date. No capacity."
   }
 ]

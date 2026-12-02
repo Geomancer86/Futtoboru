@@ -36,3 +36,25 @@
 1. Wales 1900-1921 squads and men: Cardiff City, Swansea Town, Wrexham, Merthyr, Newport 1912-21 from season pages (Cardiff City 1920-21 season page) and Welsh internationals 1900-20, with Wikidata births.
 2. Scotland 1920-25 squads: club season pages for Rangers, Celtic, Airdrie and the Cup-final XIs as people with sourced births (Gallacher, McGrory, Meiklejohn, Morton), then dedupe.
 3. Football League 1920-21 Third Division tables (Cardiff, Swansea, Merthyr, Newport) and the Southern League 1894-1909 Welsh clubs (Cardiff, Barry, Ton Pentre, Aberdare, Llanelly).
+
+## Fold (R-105, 2026-12-02)
+- `incoming/R-105/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 39 new, 0 identical, 3 differing, 0 squads unioned
+- `era/events.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 3 differing, 0 squads unioned
+- `people.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 3 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 3 new, 0 identical, 2 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `ton-pentre` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `swansea-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `newport-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `vetch-field` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `somerton-park` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `athletic-ground-aberdare` differs from the top-level record (top-level kept, sources/notes merged)
+  - places.json: `swansea` differs from the top-level record (top-level kept, sources/notes merged)
+  - places.json: `aberdare` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `swansea-town` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `newport-county` differs (the longer text kept, sources unioned)
