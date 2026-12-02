@@ -43,9 +43,12 @@
       "roberto-carlos-1865",
       "ronaldo-real-madrid-1865",
       "santiago-solari-1865",
-      "zinedine-zidane-1865"
+      "zinedine-zidane-1865",
+      "claude-makelele-1973",
+      "geremi-1978",
+      "raul-1865"
     ],
-    "notes": "R-241: men of the Real Madrid line-ups printed in the staged 2002 events (Libertadores finals / Intercontinental Cup; XIs and benches as printed); calendar-year season 2002; not a full club squad."
+    "notes": "R-241: men of the Real Madrid line-ups printed in the staged 2002 events (Libertadores finals / Intercontinental Cup; XIs and benches as printed); calendar-year season 2002; not a full club squad. R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
   },
   {
     "club": "olimpia-asuncion",
@@ -79,6 +82,1918 @@
       "victor-quintana-1865",
       "virginio-caceres-1962"
     ],
-    "notes": "R-241: men of the Olimpia line-ups printed in the staged 2002 events (Libertadores finals / Intercontinental Cup; XIs and benches as printed); calendar-year season 2002; not a full club squad."
+    "notes": "R-241: men of the Olimpia line-ups printed in the staged 2002 events (Libertadores finals / Intercontinental Cup; XIs and benches as printed); calendar-year season 2002; not a full club squad. R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "claudio-reyna-1973",
+      "jason-mcateer-1971",
+      "kevin-kilbane-1977",
+      "niall-quinn-1966",
+      "patrick-m-boma-1970",
+      "thomas-sorensen-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "stig-tfting-1969",
+      "youri-djorkaeff-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "panathinaikos",
+    "players": [
+      "daniel-saric-1972",
+      "emmanuel-olisadebe-1978",
+      "goran-vlaovic-1972",
+      "jan-michaelsen-1970",
+      "rene-henriksen-1969",
+      "robert-jarni-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "christian-abbiati-1977",
+      "filippo-inzaghi-1973",
+      "gennaro-gattuso-1978",
+      "jose-chamot-1969",
+      "martin-laursen-1977",
+      "paolo-maldini-1968",
+      "roque-junior-1865",
+      "rui-costa-1972",
+      "thomas-helveg-1971",
+      "umit-davala-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "psv-eindhoven",
+    "players": [
+      "dennis-rommedahl-1978",
+      "jan-heintze-1963",
+      "kasper-bogelund-1980",
+      "yuriy-nikiforov-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "joe-max-moore-1971",
+      "lee-carsley-1974",
+      "niclas-alexandersson-1971",
+      "thomas-gravesen-1976",
+      "tobias-linderoth-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "celestine-babayaro-1978",
+      "emmanuel-petit-1970",
+      "jesper-gronkjaer-1977",
+      "marcel-desailly-1968",
+      "mario-stanic-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "feyenoord",
+    "players": [
+      "jon-dahl-tomasson-1976",
+      "shinji-ono-1979",
+      "tomasz-rzasa-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "udinese-calcio",
+    "players": [
+      "martin-jrgensen-1975",
+      "siyabonga-nomvethe-1977",
+      "winston-parks-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "ebbe-sand-1972",
+      "gerald-asamoah-1978",
+      "jorg-bohme-1974",
+      "marc-wilmots-1969",
+      "nico-van-kerckhoven-1970",
+      "sven-vermant-1973",
+      "tomasz-hajto-1972",
+      "tomasz-waldoch-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "lucien-mettomo-1977",
+      "niclas-jensen-1974",
+      "paulo-wanchope-1976",
+      "richard-dunne-1979",
+      "sun-jihai-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "lyn-fotball",
+    "players": [
+      "steven-lustu-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "claus-jensen-1977",
+      "dean-kiely-1970",
+      "mark-kinsella-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "peter-kjr-1965"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-kobenhavn",
+    "players": [
+      "christian-poulsen-1980",
+      "magnus-kihlstedt-1972",
+      "sibusiso-zuma-1975",
+      "tomas-antonelius-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "claudio-caniggia-1967",
+      "peter-lovenkrands-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "brondby-if",
+    "players": [
+      "magnus-svensson-1969",
+      "mattias-jonson-1974",
+      "peter-madsen-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "malmo-ff",
+    "players": [
+      "brian-steen-nielsen-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "alexey-smertin-1975",
+      "christophe-dugarry-1972",
+      "pauleta-1973",
+      "ulrich-rame-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "cafu-1970",
+      "christian-panucci-1973",
+      "damiano-tommasi-1974",
+      "francesco-totti-1976",
+      "gabriel-batistuta-1969",
+      "gianni-guigou-1975",
+      "marco-delvecchio-1973",
+      "vincent-candela-1973",
+      "vincenzo-montella-1974",
+      "walter-samuel-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "bixente-lizarazu-1969",
+      "carsten-jancker-1974",
+      "jens-jeremies-1974",
+      "niko-kovac-1865",
+      "oliver-kahn-1969",
+      "owen-hargreaves-1981",
+      "robert-kovac-1865",
+      "roque-santa-cruz-1981",
+      "thomas-linke-1865",
+      "willy-sagnol-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "ashley-cole-1980",
+      "david-seaman-1963",
+      "freddie-ljungberg-1977",
+      "junichi-inamoto-1979",
+      "lauren-1977",
+      "martin-keown-1966",
+      "nwankwo-kanu-1976",
+      "patrick-vieira-1976",
+      "sol-campbell-1974",
+      "sylvain-wiltord-1974",
+      "thierry-henry-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "carles-puyol-1978",
+      "francesco-coco-1977",
+      "luis-enrique-1970",
+      "patrik-andersson-1971",
+      "philippe-christanval-1978",
+      "rivaldo-1972",
+      "roberto-bonano-1865",
+      "xavi-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aj-auxerre",
+    "players": [
+      "amdy-faye-1977",
+      "djibril-cisse-1981",
+      "khalilou-fadiga-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "david-beckham-1975",
+      "diego-forlan-1979",
+      "fabien-barthez-1971",
+      "juan-sebastian-veron-1975",
+      "mikael-silvestre-1977",
+      "nicky-butt-1975",
+      "paul-scholes-1974",
+      "quinton-fortune-1977",
+      "roy-keane-1971",
+      "wes-brown-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "parma-calcio-1913",
+    "players": [
+      "alain-boghossian-1970",
+      "fabio-cannavaro-1973",
+      "hakan-sukur-1971",
+      "hidetoshi-nakata-1977",
+      "johan-micoud-1973",
+      "junior-1973",
+      "matias-almeyda-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "alessandro-del-piero-1865",
+      "david-trezeguet-1977",
+      "fabian-carini-1979",
+      "gianluca-zambrotta-1977",
+      "gianluigi-buffon-1978",
+      "lilian-thuram-1972",
+      "mark-iuliano-1865",
+      "paolo-montero-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "daniel-van-buyten-1978",
+      "frank-leboeuf-1968",
+      "joseph-yobo-1980",
+      "piotr-swierczewski-1972",
+      "salomon-olembe-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "olympique-lyonnais",
+    "players": [
+      "edmilson-1976",
+      "eric-deflandre-1973",
+      "gregory-coupet-1972",
+      "marc-vivien-foe-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sochaux",
+    "players": [
+      "omar-daf-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rc-lens",
+    "players": [
+      "el-hadji-diouf-1981",
+      "ferdinand-coly-1973",
+      "jacek-bak-1973",
+      "papa-bouba-diop-1978",
+      "pape-sarr-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "saint-etienne",
+    "players": [
+      "alassane-n-dour-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "montpellier-hsc",
+    "players": [
+      "aliou-cisse-1976",
+      "bill-tchato-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cs-sedan-ardennes",
+    "players": [
+      "henri-camara-1977",
+      "moussa-n-diaye-1979",
+      "pius-n-diefi-1975",
+      "salif-diao-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "stade-rennais-fc",
+    "players": [
+      "lamine-diatta-1975",
+      "makhtar-n-diaye-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "olympique-club-de-khouribga",
+    "players": [
+      "omar-diallo-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "habib-beye-1977",
+      "jose-luis-chilavert-1865",
+      "pape-thiaw-1981",
+      "pierre-njanka-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "sylvain-n-diaye-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "nacional-uruguay",
+    "players": [
+      "alejandro-lembo-1978",
+      "gustavo-mendez-1971",
+      "gustavo-munua-1978",
+      "gustavo-varela-1978",
+      "richard-morales-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "venezia-fbc",
+    "players": [
+      "daniel-andersson-1977",
+      "federico-magallanes-1976",
+      "pablo-garcia-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "curcc",
+    "players": [
+      "dario-rodriguez-1974",
+      "federico-elduayen-1977",
+      "joe-bizera-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cruz-azul",
+    "players": [
+      "melvin-brown-1865",
+      "oscar-perez-1973",
+      "sebastian-abreu-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "alvaro-recoba-1976",
+      "christian-vieri-1865",
+      "cristiano-zanetti-1977",
+      "dario-simic-1975",
+      "emre-belozoglu-1980",
+      "francesco-toldo-1971",
+      "gonzalo-sorondo-1979",
+      "javier-zanetti-1973",
+      "luigi-di-biagio-1971",
+      "marco-materazzi-1973",
+      "okan-buruk-1973",
+      "ronaldo-1976",
+      "sergio-conceicao-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "gerardo-torrado-1979",
+      "nicolas-olivera-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "racing-santander",
+    "players": [
+      "mario-regueiro-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "curro-torres-1976",
+      "david-albelda-1977",
+      "gonzalo-de-los-santos-1976",
+      "kily-gonzalez-1974",
+      "pablo-aimar-1979",
+      "roberto-ayala-1973",
+      "ruben-baraja-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "palestra-italia-sao-paulo",
+    "players": [
+      "francisco-arce-1865",
+      "marcos-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "ariel-ortega-1974",
+      "celso-ayala-1865",
+      "claudio-husain-1974",
+      "nelson-cuevas-1980",
+      "pedro-sarabia-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aek-athens",
+    "players": [
+      "carlos-gamarra-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "libertad-asuncion",
+    "players": [
+      "carlos-bonet-1977",
+      "daniel-sanabria-1977",
+      "estanislao-struway-1968",
+      "gustavo-morinigo-1977",
+      "justo-villar-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "club-leon",
+    "players": [
+      "guido-alvarenga-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "roberto-acuna-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "universidad-catolica",
+    "players": [
+      "jorge-luis-campos-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "benni-mccarthy-1977",
+      "capucho-1972",
+      "carlos-paredes-1976",
+      "dmitri-alenichev-1972",
+      "jorge-andrade-1978",
+      "jorge-costa-1971",
+      "miran-pavlin-1971",
+      "vitor-baia-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "tecos-uag",
+    "players": [
+      "diego-gavilan-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "deportivo-toluca",
+    "players": [
+      "jose-cardozo-1865",
+      "rafael-garcia-1974",
+      "salvador-carmona-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "santos-laguna",
+    "players": [
+      "denis-caniza-1974",
+      "jared-borgetti-1973",
+      "johan-rodriguez-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "slavia-prague",
+    "players": [
+      "goran-sankovic-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "jef-united-chiba",
+    "players": [
+      "choi-yong-soo-1973",
+      "zeljko-milinovic-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "aleksander-knavs-1975",
+      "miroslav-klose-1978",
+      "taribo-west-1974",
+      "tomasz-klos-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hapoel-tel-aviv",
+    "players": [
+      "milan-osterc-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "marco-caneira-1979",
+      "zlatko-zahovic-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "portsmouth",
+    "players": [
+      "mladen-rudonja-1971",
+      "robert-prosinecki-1969",
+      "yoshikatsu-kawaguchi-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "jacek-krzynowek-1976",
+      "rajko-tavcar-1974",
+      "tony-sanneh-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fk-austria-wien",
+    "players": [
+      "zoran-pavlovic-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "red-star-belgrade",
+    "players": [
+      "milenko-acimovic-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "club-brugge",
+    "players": [
+      "dejan-nemec-1977",
+      "gaetan-englebert-1976",
+      "gert-verheyen-1970",
+      "nastja-ceh-1978",
+      "peter-van-der-heyden-1976",
+      "timmy-simons-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "us-lecce",
+    "players": [
+      "davor-vugrinec-1975",
+      "sebastjan-cimirotic-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "1-fc-koeln",
+    "players": [
+      "rigobert-song-1976",
+      "spasoje-bulajic-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sc-heerenveen",
+    "players": [
+      "erik-edman-1978",
+      "hans-vonk-1970",
+      "marcus-allback-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "kaizer-chiefs",
+    "players": [
+      "cyril-nzama-1974",
+      "jabu-pule-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "bradley-carnell-1977",
+      "zvonimir-soldo-1967"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "lokomotiv-moscow",
+    "players": [
+      "bennett-mnguni-1974",
+      "dmitri-sennikov-1976",
+      "jacob-lekgetho-1974",
+      "james-obiorah-1978",
+      "marat-izmailov-1982",
+      "ruslan-pimenov-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "orlando-pirates",
+    "players": [
+      "thabo-mngomeni-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "lokomotiv-sofia",
+    "players": [
+      "macdonald-mukansi-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-st-gallen",
+    "players": [
+      "teboho-mokoena-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "watford",
+    "players": [
+      "pierre-issa-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "vfl-bochum",
+    "players": [
+      "delron-buckley-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "danny-mills-1977",
+      "gary-kelly-1974",
+      "ian-harte-1977",
+      "lucas-radebe-1969",
+      "nigel-martyn-1966",
+      "rio-ferdinand-1978",
+      "robbie-fowler-1975",
+      "robbie-keane-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "hatem-trabelsi-1977",
+      "john-o-brien-1977",
+      "pius-ikedia-1980",
+      "steven-pienaar-1982",
+      "zlatan-ibrahimovic-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-basel",
+    "players": [
+      "george-koumantarakis-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rc-celta-de-vigo",
+    "players": [
+      "aleksandr-mostovoi-1968",
+      "gustavo-lopez-1973",
+      "juanfran-1976",
+      "pablo-cavallero-1974",
+      "valery-karpin-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "deportivo-la-coruna",
+    "players": [
+      "diego-tristan-1976",
+      "enrique-romero-1971",
+      "juan-carlos-valeron-1975",
+      "sergio-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "real-sociedad",
+    "players": [
+      "dmitri-khokhlov-1975",
+      "javier-de-pedro-1973",
+      "nihat-kahveci-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rcd-mallorca",
+    "players": [
+      "albert-luque-1978",
+      "miguel-angel-nadal-1966",
+      "samuel-eto-o-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "real-valladolid",
+    "players": [
+      "cuauhtemoc-blanco-1973",
+      "ricardo-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "alessandro-nesta-1976",
+      "claudio-lopez-1974",
+      "diego-simeone-1970",
+      "fernando-couto-1969",
+      "gaizka-mendieta-1974",
+      "hernan-crespo-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "real-betis",
+    "players": [
+      "denilson-1977",
+      "joaquin-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "bayer-04-leverkusen",
+    "players": [
+      "bernd-schneider-1973",
+      "boris-zivkovic-1975",
+      "carsten-ramelow-1974",
+      "diego-placente-1977",
+      "frankie-hejduk-1974",
+      "hans-jorg-butt-1974",
+      "jurica-vranjes-1980",
+      "lucio-1978",
+      "michael-ballack-1976",
+      "oliver-neuville-1973",
+      "yildiray-basturk-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sport-club-corinthians-paulista",
+    "players": [
+      "dida-1865",
+      "ricardinho-1976",
+      "vampeta-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "atletico-mineiro",
+    "players": [
+      "gilberto-silva-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "paris-saint-germain-fc",
+    "players": [
+      "bartholomew-ogbeche-1984",
+      "jay-jay-okocha-1973",
+      "mauricio-pochettino-1865",
+      "ronaldinho-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sao-paulo-futebol-clube",
+    "players": [
+      "juliano-belletti-1976",
+      "kaka-1982",
+      "rogerio-ceni-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "gremio-porto-alegre",
+    "players": [
+      "anderson-polga-1979",
+      "luizao-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "club-athletico-paranaense",
+    "players": [
+      "kleberson-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "clube-de-regatas-do-flamengo",
+    "players": [
+      "juninho-paulista-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cruzeiro-esporte-clube",
+    "players": [
+      "edilson-1971",
+      "juan-pablo-sorin-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "dalian-shide",
+    "players": [
+      "an-qi-1981",
+      "hao-haidong-1970",
+      "zhang-enhua-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "beijing-guoan",
+    "players": [
+      "shao-jiayi-1980",
+      "xu-yunlong-1979",
+      "yang-pu-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "fan-zhiyi-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "liaoning-fc",
+    "players": [
+      "li-tie-1977",
+      "zhao-junzhe-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "pawel-kryszalowicz-1974",
+      "yang-chen-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "deportivo-saprissa",
+    "players": [
+      "erick-lonnis-1965",
+      "gilberto-martinez-1979",
+      "hernan-medford-1968",
+      "jervis-drummond-1976",
+      "walter-centeno-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "la-alajuelense",
+    "players": [
+      "alvaro-mesen-1972",
+      "carlos-castro-1978",
+      "harold-wallace-1975",
+      "luis-marin-1974",
+      "mauricio-solis-1972",
+      "pablo-chinchilla-1978",
+      "rolando-fonseca-1974",
+      "steven-bryce-1977",
+      "wilmer-lopez-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cs-herediano",
+    "players": [
+      "daniel-vallejos-1981",
+      "lester-morgan-1976",
+      "mauricio-wright-1970",
+      "rodrigo-cordero-1973",
+      "william-sunsing-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ofi-crete",
+    "players": [
+      "ronald-gomez-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fenerbahce-sk",
+    "players": [
+      "abdullah-ercan-1971",
+      "fatih-akyel-1977",
+      "milan-rapaic-1973",
+      "rustu-recber-1973",
+      "umit-ozat-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "galatasaray-sk",
+    "players": [
+      "arif-erdem-1972",
+      "bulent-korkmaz-1968",
+      "emre-asik-1973",
+      "ergun-penbe-1972",
+      "hasan-sas-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "alpay-ozalan-1973",
+      "bosko-balaban-1978",
+      "darius-vassell-1980",
+      "olof-mellberg-1977",
+      "steve-staunton-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "alan-kelly-1968",
+      "brad-friedel-1971",
+      "damien-duff-1979",
+      "hakan-unsal-1973",
+      "tugay-kerimoglu-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "muzzy-izzet-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "besiktas-jk",
+    "players": [
+      "ilhan-mansiz-1975",
+      "tayfur-havutcu-1970",
+      "zoubeir-baya-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "abel-xavier-1972",
+      "dietmar-hamann-1973",
+      "emile-heskey-1978",
+      "jerzy-dudek-1973",
+      "michael-owen-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "legia-warszawa",
+    "players": [
+      "cezary-kucharski-1972",
+      "jacek-zielinski-1967",
+      "maciej-murawski-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "royal-excel-mouscron",
+    "players": [
+      "franky-vandendriessche-1971",
+      "marcin-zewlakow-1976",
+      "mbo-mpenza-1976",
+      "michal-zewlakow-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "wisla-krakow",
+    "players": [
+      "arkadiusz-glowacki-1979",
+      "maciej-zurawski-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "francisco-palencia-1973",
+      "paulo-sousa-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "beto-1976",
+      "hugo-viana-1983",
+      "joao-pinto-1971",
+      "nelson-pereira-1975",
+      "paulo-bento-1969",
+      "pedro-barbosa-1970",
+      "rui-jorge-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "boavista-futebol-clube",
+    "players": [
+      "nuno-frechaut-1977",
+      "petit-1976",
+      "ricardo-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "angelo-di-livio-1865",
+      "nuno-gomes-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "suwon-samsung-bluewings",
+    "players": [
+      "choi-sung-yong-1975",
+      "lee-woon-jae-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ulsan-hyundai-horang-i",
+    "players": [
+      "hyun-young-min-1979",
+      "lee-chun-soo-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "jeonnam-dragons",
+    "players": [
+      "kim-nam-il-1977",
+      "kim-tae-young-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "kashiwa-reysol",
+    "players": [
+      "sun-hong-hwang-1968",
+      "tomokazu-myojin-1978",
+      "yoo-sang-chul-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-seoul",
+    "players": [
+      "choi-tae-uk-1981",
+      "lee-young-pyo-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "glen-de-boeck-1971",
+      "seol-ki-hyeon-1979",
+      "yves-vanderhaeghe-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "pohang-steelers",
+    "players": [
+      "kim-byung-ji-1970",
+      "myung-bo-hong-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "busan-ipark",
+    "players": [
+      "lee-min-sung-1973",
+      "song-chong-gug-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cerezo-osaka",
+    "players": [
+      "akinori-nishizawa-1976",
+      "hiroaki-morishima-1972",
+      "yoon-jong-hwan-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "kyoto-sanga",
+    "players": [
+      "park-ji-sung-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "crystal-palace",
+    "players": [
+      "clinton-morrison-1979",
+      "gregg-berhalter-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-metz",
+    "players": [
+      "david-regis-1968",
+      "jacques-songo-o-1964",
+      "joseph-desire-job-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "eddie-lewis-1974",
+      "steve-finnan-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "nac-breda",
+    "players": [
+      "earnie-stewart-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "new-york-red-bulls",
+    "players": [
+      "clint-mathis-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hannover-96",
+    "players": [
+      "steve-cherundolo-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "chicago-fire-mls",
+    "players": [
+      "damarcus-beasley-1982",
+      "josh-wolff-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "christian-ziege-1972",
+      "kasey-keller-1969",
+      "teddy-sheringham-1966"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sporting-kansas-city",
+    "players": [
+      "tony-meola-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "columbus-crew",
+    "players": [
+      "brian-mcbride-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "dc-united",
+    "players": [
+      "eddie-pope-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "bart-goor-1973",
+      "josip-simunic-1978",
+      "marko-rehmer-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "werder-bremen",
+    "players": [
+      "frank-baumann-1975",
+      "marco-bode-1969",
+      "torsten-frings-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "christoph-metzelder-1980",
+      "jens-lehmann-1969",
+      "lars-ricken-1976",
+      "sebastian-kehl-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "andrew-o-brien-1979",
+      "kieron-dyer-1978",
+      "shay-given-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ipswich-town",
+    "players": [
+      "matt-holland-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "coventry-city",
+    "players": [
+      "gary-breen-1973",
+      "magnus-hedman-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "millwall-athletic",
+    "players": [
+      "steven-reid-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "samsunspor",
+    "players": [
+      "alioum-boukar-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "pierre-wome-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "patrick-suffo-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-nantes",
+    "players": [
+      "eric-djemba-djemba-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "le-havre-ac",
+    "players": [
+      "carlos-kameni-1984"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "al-hilal-saudi-arabia",
+    "players": [
+      "abdullah-al-jumaan-1977",
+      "ahmed-al-dokhi-1976",
+      "mohamed-al-deayea-1972",
+      "mohammad-al-shalhoub-1980",
+      "nawaf-al-temyat-1976",
+      "omar-al-ghamdi-1979",
+      "sami-al-jaber-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "al-nassr-fc",
+    "players": [
+      "mansour-al-thagafi-1979",
+      "mohammed-al-khojali-1973",
+      "mohsin-al-harthi-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "al-ittihad-jeddah",
+    "players": [
+      "al-hasan-al-yami-1972",
+      "khamis-al-owairan-1973",
+      "mabrouk-zaid-1979",
+      "mohammed-noor-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "german-burgos-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "david-james-1970",
+      "joe-cole-1981",
+      "trevor-sinclair-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "agustin-delgado-1865",
+      "anders-svensson-1976",
+      "wayne-bridge-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "alen-boksic-1970",
+      "gareth-southgate-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ud-salamanca",
+    "players": [
+      "mutiu-adepoju-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "roda-jc-kerkrade",
+    "players": [
+      "garba-lawal-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "standard-liege",
+    "players": [
+      "eric-van-meir-1968",
+      "johan-walem-1972",
+      "rabiu-afolabi-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "paok-thessaloniki",
+    "players": [
+      "ifeanyi-udeze-1980"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "antwerp-fc",
+    "players": [
+      "justice-christopher-1981"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "crewe-alexandra",
+    "players": [
+      "efe-sodje-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "maccabi-haifa",
+    "players": [
+      "eric-ejiofor-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "al-sadd-sc",
+    "players": [
+      "john-utaka-1982"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "henrik-larsson-1971",
+      "johan-mjallby-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "as-troyes-savinienne",
+    "players": [
+      "michael-svensson-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aik",
+    "players": [
+      "andreas-andersson-1974",
+      "teddy-lucic-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hajduk-split",
+    "players": [
+      "stipe-pletikosa-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hellas-verona-fbc",
+    "players": [
+      "anthony-seric-1979",
+      "ruslan-nigmatullin-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "vicenza-calcio",
+    "players": [
+      "stjepan-tomas-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "davor-suker-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "dinamo-zagreb",
+    "players": [
+      "tomislav-butina-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "barcelona-sc",
+    "players": [
+      "edwin-tenorio-1976",
+      "ivan-hurtado-1974",
+      "ivan-kaviedes-1977",
+      "jose-francisco-cevallos-1865",
+      "luis-gomez-1972",
+      "nicolas-asencio-1865"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "emelec",
+    "players": [
+      "augusto-poroso-1974",
+      "daniel-viteri-1981",
+      "walter-ayovi-1979",
+      "wellington-sanchez-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "ulises-de-la-cruz-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "ldu-quito",
+    "players": [
+      "alfonso-obregon-1972",
+      "carlos-tenorio-1979"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "deportivo-quito",
+    "players": [
+      "edison-mendez-1979",
+      "marlon-ayovi-1971",
+      "raul-guerron-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "necaxa-mexico-city",
+    "players": [
+      "alex-aguinaga-1968",
+      "braulio-luna-1974"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "el-nacional-quito",
+    "players": [
+      "angel-fernandez-1971",
+      "cleber-chala-1971",
+      "juan-carlos-burbano-1969",
+      "oswaldo-ibarra-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "aucas",
+    "players": [
+      "giovanny-espinoza-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "atalanta-bc",
+    "players": [
+      "cristiano-doni-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cf-pachuca",
+    "players": [
+      "alberto-rodriguez-1974",
+      "francisco-gabriel-de-anda-1971",
+      "gabriel-caballero-1971",
+      "manuel-vidrio-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cd-guadalajara",
+    "players": [
+      "oswaldo-sanchez-1973",
+      "ramon-morales-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "puebla-fc",
+    "players": [
+      "alberto-garcia-aspe-1967"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "atlas-guadalajara",
+    "players": [
+      "sigifredo-mercado-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "club-america-mexico-city",
+    "players": [
+      "german-villa-1973",
+      "luis-hernandez-1968"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cf-monterrey",
+    "players": [
+      "jesus-arellano-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "pumas-unam",
+    "players": [
+      "jorge-campos-1966"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "willem-ii",
+    "players": [
+      "geert-de-vlieger-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "krc-genk",
+    "players": [
+      "bernd-thijs-1978",
+      "wesley-sonck-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "derby-county",
+    "players": [
+      "branko-strupar-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sint-truidense-vv",
+    "players": [
+      "danny-boffin-1965"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "kashima-antlers",
+    "players": [
+      "atsushi-yanagisawa-1977",
+      "hitoshi-sogahata-1979",
+      "koji-nakata-1979",
+      "mitsuo-ogasawara-1979",
+      "takayuki-suzuki-1976",
+      "yutaka-akita-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "yokohama-f-marinos",
+    "players": [
+      "naoki-matsuda-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "shimizu-s-pulse",
+    "players": [
+      "alessandro-santos-1977",
+      "daisuke-ichikawa-1980",
+      "kazuyuki-toda-1977",
+      "ryuzo-morioka-1975"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "jubilo-iwata",
+    "players": [
+      "masashi-nakayama-1967",
+      "takashi-fukunishi-1976",
+      "toshihiro-hattori-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "nagoya-grampus-eight",
+    "players": [
+      "seigo-narazaki-1976"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "gamba-osaka",
+    "players": [
+      "tsuneyasu-miyamoto-1977"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "spartak-moscow",
+    "players": [
+      "dmitri-sychev-1983",
+      "vladimir-beschastnykh-1974",
+      "yegor-titov-1976",
+      "yuri-kovtun-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "cska-moscow",
+    "players": [
+      "andrei-solomatin-1975",
+      "sergei-semak-1976",
+      "vyacheslav-dayev-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "torpedo-moscow",
+    "players": [
+      "igor-semshov-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "viktor-onopko-1969"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "fc-swarovski-tirol",
+    "players": [
+      "stanislav-cherchesov-1963"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "bastia",
+    "players": [
+      "ali-boumnijel-1966"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "esperance-de-tunis",
+    "players": [
+      "ali-zitouni-1981",
+      "jose-clayton-1974",
+      "khaled-badra-1973",
+      "mourad-melki-1975",
+      "radhi-jaidi-1975",
+      "tarek-thabet-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "etoile-sportive-du-sahel",
+    "players": [
+      "emir-mkademi-1978",
+      "kaies-ghodhbane-1976",
+      "mohamed-mkacher-1975",
+      "ziad-jaziri-1978"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "genoa-cfc",
+    "players": [
+      "hassen-gabsi-1974",
+      "imed-mhedhebi-1976",
+      "raouf-bouzaiene-1970"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "club-africain",
+    "players": [
+      "hamdi-marzouki-1977",
+      "riadh-jelassi-1971"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "sc-freiburg",
+    "players": [
+      "adel-sellimi-1972"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "bursaspor",
+    "players": [
+      "riadh-bouazizi-1973"
+    ],
+    "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
   }
 ]
