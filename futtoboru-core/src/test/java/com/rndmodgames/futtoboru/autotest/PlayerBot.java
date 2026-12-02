@@ -289,6 +289,13 @@ public final class PlayerBot {
             } else if (type.startsWith("REELECTION_")) {
                 actions.reElectionLetters++;
                 decide("reelection");
+                if (type.equals(com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS)
+                        && g.getCurrentClub() != null) { // RE-01: travel when the club can pay, else write
+                    com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.choose(g, g.getCurrentClub(),
+                            com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.TRAVEL, g.getGameDate());
+                    com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.choose(g, g.getCurrentClub(),
+                            com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.WRITE, g.getGameDate());
+                }
             } else if (type.equals(com.rndmodgames.futtoboru.engine.season.AnnualMeeting.MSG_MEETING)) {
                 decide("annual-meeting");
                 answerMeeting(g);
