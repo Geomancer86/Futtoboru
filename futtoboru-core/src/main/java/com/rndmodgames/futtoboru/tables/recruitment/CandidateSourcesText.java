@@ -25,6 +25,11 @@ final class CandidateSourcesText {
     private CandidateSourcesText() {
     }
 
+    /** the trainer's level 0-5 as the words "a fair player, no more" (keys are listed here for the key guard) */
+    static String levelWord(int level) {
+        return LanguageModLoader.getValue(LEVEL_KEYS[Math.max(0, Math.min(LEVEL_KEYS.length - 1, level))]);
+    }
+
     static String name(Person person) {
         return ((person.getName() == null ? "" : person.getName()) + " "
                 + (person.getLastname() == null ? "" : person.getLastname())).trim();

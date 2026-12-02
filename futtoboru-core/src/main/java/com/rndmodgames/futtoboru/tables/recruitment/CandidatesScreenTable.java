@@ -37,6 +37,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -258,18 +259,24 @@ public class CandidatesScreenTable extends VisTable {
             rows.add(rec).left().top();
             // name, with where he comes from and plays on a dim line under it
             VisTable who = new VisTable();
-            VisLabel name = new VisLabel(person.getName() + " " + person.getLastname());
+            // QOL-PLAYERLINK: the name opens his detail page; a small "Report" button opens the inline report
+            VisLabel name = PlayerLink.to(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
+                    p, person.getName() + " " + person.getLastname());
             if (p.getId() != null && p.getId().equals(selected)) {
                 name.setColor(UiTheme.color("accent"));
             }
-            name.addListener(new ClickListener() {
+            VisTextButton report = new VisTextButton(text("candidates_report"));
+            report.addListener(new ChangeListener() {
                 @Override
-                public void clicked(InputEvent event, float x, float y) {
+                public void changed(ChangeEvent event, Actor actor) {
                     selected = p.getId() != null && p.getId().equals(selected) ? null : p.getId();
                     updateDynamicComponents();
                 }
             });
-            who.add(name).left().row();
+            VisTable nameLine = new VisTable();
+            nameLine.add(name).left().padRight(UiTheme.space("sm"));
+            nameLine.add(report).left();
+            who.add(nameLine).left().row();
             String plays = c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
             VisLabel where = new VisLabel(origin(c, person) + " - " + plays);
             where.setWrap(true);

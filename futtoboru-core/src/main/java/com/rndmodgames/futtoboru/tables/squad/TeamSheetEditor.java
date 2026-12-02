@@ -62,6 +62,12 @@ public class TeamSheetEditor extends VisTable {
     private TeamSheet sheet;
     private boolean editable;
     private Runnable onChange;
+    /** QOL-PLAYERLINK: when set, the names on a read-only sheet and in the reserves open the player's detail page */
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menu;
+
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
+        this.menu = menu;
+    }
 
     public TeamSheetEditor() {
         super(true);
@@ -206,7 +212,8 @@ public class TeamSheetEditor extends VisTable {
             if (editable) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
-                VisLabel man = new VisLabel(p != null ? name(p) : "-");
+                VisLabel man = p != null ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))
+                        : new VisLabel("-");
                 if (p == null) {
                     man.setColor(UiTheme.color("text.muted"));
                 }
@@ -241,7 +248,7 @@ public class TeamSheetEditor extends VisTable {
                 : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         VisTable restRows = new VisTable(true);
         for (Player p : rest) {
-            restRows.add(new VisLabel(name(p))).left().width(UiTheme.size("col.wide"));
+            restRows.add(com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, p, name(p))).left().width(UiTheme.size("col.wide"));
             restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
             restRows.add(condition(p)).left().minWidth(UiTheme.size("col.number"));
             restRows.add(spirits(p)).left().minWidth(UiTheme.size("col.value"));

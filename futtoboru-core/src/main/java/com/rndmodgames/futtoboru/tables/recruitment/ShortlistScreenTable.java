@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
@@ -204,18 +205,23 @@ public class ShortlistScreenTable extends VisTable {
                 continue;
             }
             Candidate c = Perception.candidateOf(save, p);
-            VisLabel name = new VisLabel(CandidateSourcesText.name(person));
+            // QOL-PLAYERLINK: the name opens his detail page; a small "Report" button opens the inline report
+            VisLabel name = PlayerLink.to(menuManager, p, CandidateSourcesText.name(person));
             if (e.getPlayer().equals(selected)) {
                 name.setColor(UiTheme.color("accent"));
             }
-            name.addListener(new ClickListener() {
+            VisTextButton report = new VisTextButton(text("candidates_report"));
+            report.addListener(new ChangeListener() {
                 @Override
-                public void clicked(InputEvent event, float x, float y) {
+                public void changed(ChangeEvent event, Actor actor) {
                     selected = e.getPlayer().equals(selected) ? null : e.getPlayer();
                     updateDynamicComponents();
                 }
             });
-            rows.add(name).left().minWidth(UiTheme.size("col.label"));
+            VisTable nameLine = new VisTable();
+            nameLine.add(name).left().padRight(UiTheme.space("sm"));
+            nameLine.add(report).left();
+            rows.add(nameLine).left().minWidth(UiTheme.size("col.label"));
             rows.add(new VisLabel(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today))
                     : "-")).left();
             rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
