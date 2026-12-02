@@ -61,11 +61,12 @@ PM check), moves the 40 body rows from `club` to `body`, turns `c.1880` into `18
 
 ## 4. Lat/lon on grounds
 **Problem.** Travel, derbies and maps want ground positions; grounds have none. **Evidence.** 0 of 187 staged and
-43 core grounds have coordinates as fields; 42 staged grounds carry them in `notes` ("Coordinates 53.7019, -2.2..."
-on `barley-bank`, `molineux`, `north-road`). No ground has a town (squads carry the ground, clubs a country).
+43 core grounds have coordinates as fields; 28 staged grounds carry their own in `notes` ("Coordinates 53.7019,
+-2.2..." on `barley-bank`, `molineux`, `north-road`) and 14 more quote their town's (`boca-wilde-ground`: "Place:
+Wilde, Avellaneda (-34.7000, -58.3167)"). No ground has a town (squads carry the ground, clubs a country).
 **Proposal.** Optional `lat`, `lon` (decimal degrees, same rule as places) and `place` (section 2) on grounds; a
-period caveat goes in `notes` (several grounds moved within a town). **Migration.** A one-off script lifts the 42
-note coordinates into fields (staging correction rows, so the change is reviewable); the rest stay empty.
+period caveat goes in `notes` (several grounds moved within a town). **Migration.** A one-off script lifts the 28
+note coordinates into fields (the 14 town ones become `place` links) (staging correction rows, so the change is reviewable); the rest stay empty.
 **Validator.** Range checks as places; warning when a ground's coordinates are more than 30 km from its `place`.
 
 ## 5. Non-English authorities for era events
