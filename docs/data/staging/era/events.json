@@ -149221,5 +149221,3929 @@
       "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup_Winners%27_Cup"
     ],
     "notes": "R-175: 1965 European Cup Winners' Cup final: West Ham United beat TSV 1860 Munich 2-0 at Wembley Stadium, London, 19 May 1965 (19:30), attendance 97,974, referee Istvan Zsolt (Hungary). Scorer: Alan Sealey 70' and 72'. Bobby Moore, West Ham's captain, became the only captain to lift three different trophies at Wembley in three successive seasons (FA Cup 1964, this Cup). West Ham United (manager Ron Greenwood, captain Bobby Moore, positions as printed): Jim Standen (GK); Joe Kirkup; Jack Burkett; Martin Peters; Ken Brown; Bobby Moore (c); Alan Sealey; Ronnie Boyce; Geoff Hurst; Brian Dear; John Sissons. TSV 1860 Munich (manager Max Merkel, captain Rudolf Brunnenmeier; no shirt numbers printed): Petar Radenkovic (GK); Manfred Wagner, Hans Reich, Wilfried Kohlars; Stevan Bena, Otto Luttrop, Alfred Heiss, Hans Kuppers; Rudolf Brunnenmeier (c), Peter Grosser, Hans Rebele. Headings: the 1860 Munich XI is printed under the heading West Ham United and the West Ham XI has no heading; assigned by the player names, the managers and the flags. Route (1964-65 page, as read): round 1 v Gent, Gent 0-1 West Ham (23 September 1964, Ronnie Boyce 52') and West Ham 1-1 Gent (7 October 1964, Johnny Byrne 43'), 2-1 on aggregate; round 2 v Lausanne Sports 6-4 on aggregate (bracket, legs not read); 30 clubs entered; later rounds not read."
+  },
+  {
+    "id": "press-1962-0905-european-cup-prelim-real-madrid-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-05",
+    "effective": "1962-09-05",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0905-european-cup-prelim-real-madrid-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Anderlecht beat Real Madrid 4-3 on aggregate. First leg: Real Madrid 3-3 Anderlecht, 5 September 1962, Santiago Bernabeu, attendance 90,000 (Zoco 14', Gento 30', Di Stefano 48'; Van Himst 37', Janssens 42', Stockman 80'). Second leg: Anderlecht 1-0 Real Madrid (date, venue, attendance and scorer not printed on the chunk read)."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-linfield-esbjerg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-linfield-esbjerg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Esbjerg beat Linfield 2-1 on aggregate. First leg: Linfield 1-2 Esbjerg, 5 September 1962, Windsor Park, attendance 15,674 (Dickson 7'; Christiansen 25', Bertelsen 42'). Second leg: Esbjerg 0-0 Linfield, 19 September 1962, Esbjerg Stadion, attendance 13,248."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-dundee-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-dundee-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Dundee beat 1. FC Koln 8-5 on aggregate. First leg: Dundee 8-1 Koln, 5 September 1962, Dens Park, attendance 23,821 (Hemmersbach o.g. 10', Wishart 11', Robertson 12', Gilzean 26', 63', 66', Smith 45', Penman 49'; Benthaus 72'). Second leg: Koln 4-0 Dundee (date, venue and scorers not printed on the chunk read)."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-fredrikstad-vasas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-fredrikstad-vasas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Vasas beat Fredrikstad 11-1 on aggregate. First leg: Fredrikstad 1-4 Vasas, 5 September 1962, Fredrikstad Stadion, attendance 6,024 (Aas 78'; L. Pal 56', 72', 79', Kekesi 86'). Second leg: Vasas 7-0 Fredrikstad, 19 September 1962, Nepstadion, attendance 6,648 (L. Pal 11', 13', Farkas 20', 22', 57', T. Pal 44', 56')."
+  },
+  {
+    "id": "press-1962-0905-european-cup-prelim-austria-wien-helsingfors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-05",
+    "effective": "1962-09-05",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "austria",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0905-european-cup-prelim-austria-wien-helsingfors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Austria Wien beat IFK Helsingfors 7-3 on aggregate. First leg: Austria Wien 5-3 Helsingfors, 5 September 1962, Praterstadion, attendance 31,395 (Hirnschrodt 16', Nemec 40', 86', 88', Schleger 55'; Ekman 6', Wiik 30', Kankkonen 83' pen.). Second leg: Helsingfors 0-2 Austria Wien (date and details not printed)."
+  },
+  {
+    "id": "press-1962-0916-european-cup-prelim-dinamo-bucuresti-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-16",
+    "effective": "1962-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0916-european-cup-prelim-dinamo-bucuresti-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Galatasaray beat Dinamo Bucuresti 4-1 on aggregate. First leg: Dinamo 1-1 Galatasaray, 9 September 1962, Stadionul August 23, attendance 30,550 (Parcalab 71' pen.; Oktay 53'). Second leg: Galatasaray 3-0 Dinamo, 16 September 1962, Mithatpasa, attendance 17,466 (Oktay 13' pen., Koken 51', Kutver 78')."
+  },
+  {
+    "id": "press-1962-1212-european-cup-prelim-servette-feyenoord",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-12",
+    "effective": "1962-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1212-european-cup-prelim-servette-feyenoord",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Feyenoord and Servette finished 4-4 on aggregate and Feyenoord won the play-off 3-1 after extra time (the play-off date is the prelim date printed for the first read; venue not printed). First leg: Servette 1-3 Feyenoord, 12 September 1962, Charmilles, attendance 18,133 (Mekhloufi 33'; Kruiver 44', 50', Bennaars 70'). Second leg: Feyenoord 1-3 Servette, 19 September 1962, De Kuip, attendance 30,064 (Bennaars 76' pen.; Mekhloufi 16', Heuri 26', Desbiolles 52'). Play-off: Feyenoord 3-1 Servette after extra time. The play-off date and venue are not printed on the chunk read; the event is staged on 19 September 1962 with month certainty."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-polonia-bytom-panathinaikos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-polonia-bytom-panathinaikos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Polonia Bytom beat Panathinaikos 6-2 on aggregate. First leg: Polonia 2-1 Panathinaikos, 12 September 1962, Stadion Slaski, attendance 20,000 (Pogrzeba 28', Jozwiak 70'; Theofanis 29'). Second leg: Panathinaikos 1-4 Polonia, 19 September 1962, Leoforos Alexandras, attendance 23,245 (Panakis 38'; Liberda 25', Kempny 44', 47', Pogrzeba 70')."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-cska-sofia-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-cska-sofia-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: CSKA Sofia beat Partizan 6-2 on aggregate. First leg: CSKA 2-1 Partizan, 19 September 1962, Vasil Levski, attendance 21,421 (Rankov 14', Kolev 20'; Kovacevic 34' pen.). Second leg: Partizan 1-4 CSKA (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-shelbourne-sporting",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-shelbourne-sporting",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Sporting CP beat Shelbourne 7-1 on aggregate. First leg: Shelbourne 0-2 Sporting, 19 September 1962, Dalymount Park, attendance 20,381 (Morais 35', Geo 80'). Second leg: Sporting 5-1 Shelbourne (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1962-0919-european-cup-prelim-milan-union-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-19",
+    "effective": "1962-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0919-european-cup-prelim-milan-union-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Milan beat Union Luxembourg 14-0 on aggregate. First leg: Milan 8-0 Union, 12 September 1962, San Siro, attendance 25,824 (Altafini 8', 11', 28', 44', 67'; Rivera 34'; Germano 43', 73'). Second leg: Union 0-6 Milan, 19 September 1962, Stade Municipal, attendance 4,299 (Rossano 7', 39'; Altafini 34', 42', 90'; Pivatelli 58')."
+  },
+  {
+    "id": "press-1962-0926-european-cup-prelim-vorwarts-berlin-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-26",
+    "effective": "1962-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0926-european-cup-prelim-vorwarts-berlin-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, preliminary round: Dukla Prague beat Vorwarts Berlin 4-0 on aggregate. First leg: Vorwarts 0-3 Dukla, 26 September 1962, Friedrich-Ludwig-Jahn-Sportpark, attendance 19,801 (Adamec 45', 59', 70'). Second leg: Dukla 1-0 Vorwarts (date and details not printed)."
+  },
+  {
+    "id": "press-1962-1128-european-cup-r1-galatasaray-polonia-bytom",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-28",
+    "effective": "1962-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1128-european-cup-r1-galatasaray-polonia-bytom",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Galatasaray beat Polonia Bytom 4-2 on aggregate. First leg: Galatasaray 4-1 Polonia, 7 November 1962, Mithatpasa, attendance 23,274 (Oktay 19' pen., 29', 57', Mamat 50'; Pogrzeba 43'). Second leg: Polonia 1-0 Galatasaray, 18 November 1962, Stadion Slaski, attendance 8,462 (Jozwiak 20')."
+  },
+  {
+    "id": "press-1962-1114-european-cup-r1-cska-sofia-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-14",
+    "effective": "1962-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1114-european-cup-r1-cska-sofia-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Anderlecht beat CSKA Sofia 4-2 on aggregate. First leg: CSKA 2-2 Anderlecht, 24 October 1962, Vasil Levski, attendance 22,230 (Kolev 57', Yakimov 85'; Jurion 62', 74'). Second leg: Anderlecht 2-0 CSKA, 14 November 1962, Heysel, attendance 56,702 (Lippens 40' pen., 50' pen.)."
+  },
+  {
+    "id": "press-1962-1031-european-cup-r1-sporting-dundee",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-31",
+    "effective": "1962-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1031-european-cup-r1-sporting-dundee",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Dundee beat Sporting CP 4-2 on aggregate. First leg: Sporting 1-0 Dundee, 24 October 1962, Estadio Jose Alvalade, attendance 45,000 (Geo 90'). Second leg: Dundee 4-1 Sporting, 31 October 1962, Dens Park, attendance 30,596 (Gilzean 13', 53'; Cousin 44', 60'; Figueiredo 66' for Sporting)."
+  },
+  {
+    "id": "press-1962-1212-european-cup-r1-feyenoord-vasas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-12",
+    "effective": "1962-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1212-european-cup-r1-feyenoord-vasas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Feyenoord and Vasas finished 3-3 on aggregate; Feyenoord won the play-off 1-0. First leg: Feyenoord 1-1 Vasas, 14 November 1962, De Kuip, attendance 53,700 (Van der Gijp 23'; L. Pal 38'). Second leg: Vasas 2-2 Feyenoord (the page prints 2-2), 28 November 1962, Nepstadion, attendance 5,041 (Machos 36' pen., 87' pen.; Kruiver 44', Kerkum 60' pen., as printed). Play-off: Feyenoord 1-0 Vasas, 12 December 1962, Bosuilstadion, Antwerp, attendance 44,617 (Bennaars 55'). The second-leg scorer lists printed on the page do not match a 2-2 score; staged as read."
+  },
+  {
+    "id": "press-1962-1114-european-cup-r1-austria-wien-reims",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-14",
+    "effective": "1962-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1114-european-cup-r1-austria-wien-reims",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Reims beat Austria Wien 7-3 on aggregate. First leg: Austria 3-2 Reims, 18 October 1962, Praterstadion, attendance 41,783 (Jacare 13', Hirnschrodt 26', Fiala 59'; Sauvage 14' pen., 78'). Second leg: Reims 5-0 Austria, 14 November 1962, Parc des Princes, attendance 36,794 (Kopa 11', 69'; Siatka 18'; Dubaele 36'; Akesbi 79')."
+  },
+  {
+    "id": "press-1962-1114-european-cup-r1-esbjerg-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-14",
+    "effective": "1962-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1114-european-cup-r1-esbjerg-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Dukla Prague beat Esbjerg 5-0 on aggregate. First leg: Esbjerg 0-0 Dukla, 7 November 1962, Vejle Stadion, attendance 14,620. Second leg: Dukla 5-0 Esbjerg, 14 November 1962, Stadion Juliska, attendance 8,622 (Brumovsky 17', 82'; Frandsen o.g. 54'; Masopust 57'; Vacenovsky 68')."
+  },
+  {
+    "id": "press-1962-1122-european-cup-r1-norrkoping-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-22",
+    "effective": "1962-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1122-european-cup-r1-norrkoping-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, first round: Benfica beat IFK Norrkoping 6-2 on aggregate. First leg: Norrkoping 1-1 Benfica, 31 October 1962, Idrottsparken, attendance 24,205 (Bjorklund 8'; Eusebio 31'). Second leg: Benfica 5-1 Norrkoping, 22 November 1962, Estadio da Luz, attendance 50,000 (Aguas 1', Eusebio 18', 35', 85', Coluna 21'; Bjorklund 62')."
+  },
+  {
+    "id": "press-1963-0313-european-cup-qf-galatasaray-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-13",
+    "effective": "1963-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0313-european-cup-qf-galatasaray-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, quarter-final: Milan beat Galatasaray 8-1 on aggregate. First leg: Galatasaray 1-3 Milan, 23 January 1963, Mithatpasa, attendance 20,952 (Koken 4'; Mora 34' pen., Barison 38', Altafini 76'). Second leg: Milan 5-0 Galatasaray, 13 March 1963, San Siro, attendance 22,882 (Pivatelli 11', 42'; Altafini 50', 66', 70')."
+  },
+  {
+    "id": "press-1963-0313-european-cup-qf-anderlecht-dundee",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-13",
+    "effective": "1963-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0313-european-cup-qf-anderlecht-dundee",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, quarter-final: Dundee beat Anderlecht 6-2 on aggregate. First leg: Anderlecht 1-4 Dundee, 6 March 1963, Heysel, attendance 64,703 (Lippens 36' pen.; Gilzean 1', 18', Cousin 47', Penman 71'). Second leg: Dundee 2-1 Anderlecht, 13 March 1963, Dens Park, attendance 38,232 (Cousin 79', Smith 83'; Stockman 28')."
+  },
+  {
+    "id": "press-1963-0313-european-cup-qf-reims-feyenoord",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-13",
+    "effective": "1963-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0313-european-cup-qf-reims-feyenoord",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, quarter-final: Feyenoord beat Reims 2-1 on aggregate. First leg: Reims 0-1 Feyenoord, 6 February 1963, Parc des Princes, attendance 30,733 (Kreijermaat 27'). Second leg: Feyenoord 1-1 Reims, 13 March 1963, De Kuip, attendance 52,565 (Kruiver 40'; Akesbi 85')."
+  },
+  {
+    "id": "press-1963-0313-european-cup-qf-benfica-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-13",
+    "effective": "1963-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0313-european-cup-qf-benfica-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, quarter-final: Benfica beat Dukla Prague 2-1 on aggregate. First leg: Benfica 2-1 Dukla, 6 March 1963, Estadio da Luz, attendance 60,603 (Coluna 54', 85'; Vacenovsky 63'). Second leg: Dukla 0-0 Benfica, 13 March 1963, Strahov Stadium, attendance 43,989."
+  },
+  {
+    "id": "press-1963-0501-european-cup-sf-milan-dundee",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-01",
+    "effective": "1963-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0501-european-cup-sf-milan-dundee",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, semi-final: Milan beat Dundee 5-2 on aggregate. First leg: Milan 5-1 Dundee, 24 April 1963, San Siro, attendance 73,933 (Sani 3', Barison 47', 76', Mora 52', 82'; Cousin 22'). Second leg: Dundee 1-0 Milan, 1 May 1963, Dens Park, attendance 35,169 (Gilzean 43')."
+  },
+  {
+    "id": "press-1963-0508-european-cup-sf-feyenoord-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-08",
+    "effective": "1963-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0508-european-cup-sf-feyenoord-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: 1962-63 European Cup, semi-final: Benfica beat Feyenoord 3-1 on aggregate. First leg: Feyenoord 0-0 Benfica, 10 April 1963, De Kuip, attendance 51,826. Second leg: Benfica 3-1 Feyenoord, 8 May 1963, Estadio da Luz, attendance 74,908 (Eusebio 20', Augusto 43', Santana 62'; Bouwmeester 80')."
+  },
+  {
+    "id": "press-1963-1002-european-cup-prelim-monaco-aek-athens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-02",
+    "effective": "1963-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1002-european-cup-prelim-monaco-aek-athens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Monaco beat AEK Athens 8-3 on aggregate. First leg: Monaco 7-2 AEK, 18 September 1963, Stade du Ray, Nice, attendance 13,406 (Cossou 9', 31', 42', 57'; Douis 17', 87'; Dijbrill 22'; Nestoridis 80', Tasinos 82'). Second leg: AEK 1-1 Monaco, 2 October 1963, Athens, attendance 12,660 (Theofanidis 66'; Szkudlapski 89' pen.)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-haka-jeunesse-esch",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-haka-jeunesse-esch",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Jeunesse Esch beat Valkeakosken Haka 5-4 on aggregate. First leg: Haka 4-1 Esch, 25 September 1963, Valkeakoski, attendance 2,288 (Kumpulampi 5', 68'; Peltonen 42', 76'; Theis 10'). Second leg: Esch 4-0 Haka (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-1001-european-cup-prelim-gornik-zabrze-austria-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-01",
+    "effective": "1963-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1001-european-cup-prelim-gornik-zabrze-austria-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Gornik Zabrze and Austria Wien finished 1-1 on aggregate and Gornik won the play-off 2-1 (date and details not printed). First leg: Gornik 1-0 Austria, 18 September 1963, Chorzow, attendance 89,089 (Lentner 71'). Second leg: Austria 1-0 Gornik, 2 October 1963, Vienna, attendance 34,262 (Buzek 46')."
+  },
+  {
+    "id": "press-1963-0929-european-cup-prelim-dukla-prague-valletta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-29",
+    "effective": "1963-09-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0929-european-cup-prelim-dukla-prague-valletta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Dukla Prague beat Valletta 8-0 on aggregate. First leg: Dukla 6-0 Valletta, 15 September 1963, Prague, attendance 9,712 (Kucera 1', 61', 85'; Safranek 8'; Brumovsky 55'; Jelinek 60'). Second leg: Valletta 0-2 Dukla, 29 September 1963, Gzira, attendance 7,995 (Geleta 67' and Jelinek 73' for Dukla as printed)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-distillery-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-distillery-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Benfica beat Distillery 8-3 on aggregate. First leg: Distillery 3-3 Benfica, 25 September 1963, Belfast, attendance 19,326 (Kennedy 1', Hamilton 35', Ellison 79'; Serafim 15', 60'; Eusebio 58'). Second leg: Benfica 5-0 Distillery (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-1002-european-cup-prelim-lyn-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-02",
+    "effective": "1963-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1002-european-cup-prelim-lyn-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Borussia Dortmund beat Lyn 7-3 on aggregate. First leg: Lyn 2-4 Dortmund, 10 September 1963, Bislett, Oslo, attendance 18,159 (Berg 32', Stavrum 33'; Emmerich 18', Schmidt 60', Wosab 65', 76'). Second leg: Dortmund 3-1 Lyn, 2 October 1963 (other details not printed)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-dundalk-zurich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-dundalk-zurich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Zurich beat Dundalk 4-2 on aggregate. First leg: Dundalk 0-3 Zurich, 11 September 1963, Dalymount Park, attendance 17,052 (Feller 15', von Burg 58', 68'). Second leg: Zurich 1-2 Dundalk, 25 September 1963, Letzigrund, attendance 14,500 (Cross 20', Hasty 60'; Feller 79')."
+  },
+  {
+    "id": "press-1963-0911-european-cup-prelim-galatasaray-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-11",
+    "effective": "1963-09-11",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "turkey",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0911-european-cup-prelim-galatasaray-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Galatasaray beat Ferencvaros 4-2 on aggregate. First leg: Galatasaray 4-0 Ferencvaros, 11 September 1963, Istanbul, attendance 19,397 (Altintabak 28', Oktay 50', 84' pen., Kutver 61'). Second leg: Ferencvaros 2-0 Galatasaray (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-esbjerg-psv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-esbjerg-psv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: PSV Eindhoven beat Esbjerg 11-4 on aggregate. First leg: Esbjerg 3-4 PSV, 25 September 1963, Esbjerg, attendance 13,103 (Christiansen 4', Frandsen 8', Bertelsen 54'; Theunissen 31', Kerkhoffs 46', 57', Brusselers 67'). Second leg: Esbjerg 1-7 PSV (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-standard-liege-norrkoping",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-standard-liege-norrkoping",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: IFK Norrkoping beat Standard Liege 2-1 on aggregate. First leg: Standard 1-0 Norrkoping, 25 September 1963, Liege, attendance 23,352 (Pilot 6'). Second leg: Standard 0-2 Norrkoping as printed (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-dinamo-bucuresti-motor-jena",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-dinamo-bucuresti-motor-jena",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Dinamo Bucuresti beat Motor Jena 3-0 on aggregate. First leg: Dinamo 2-0 Jena, 18 September 1963, Bucharest, attendance 19,210 (Nunweiller 13', Petru 74'). Second leg: Jena 0-1 Dinamo, 25 September 1963, Jena, attendance 11,195 (Tircovnicu 55')."
+  },
+  {
+    "id": "press-1963-0925-european-cup-prelim-rangers-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-european-cup-prelim-rangers-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, preliminary round: Real Madrid beat Rangers 7-0 on aggregate. First leg: Rangers 0-1 Real Madrid, 25 September 1963, Ibrox, attendance 81,215 (Puskas 86'). Second leg: Rangers 0-6 Real Madrid as printed (date and venue not printed)."
+  },
+  {
+    "id": "press-1963-1204-european-cup-r1-gornik-zabrze-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-04",
+    "effective": "1963-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1204-european-cup-r1-gornik-zabrze-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Dukla Prague beat Gornik Zabrze 4-3 on aggregate. First leg: Gornik 2-0 Dukla, 13 November 1963, Chorzow, attendance 76,404 (Musialek 5', Lubanski 49'). Second leg: Dukla 4-1 Gornik, 20 November 1963, Prague, attendance 13,123 (Kucera 18', 46', Masopust 19', Jelinek 48'; Szoltysik 56')."
+  },
+  {
+    "id": "press-1963-1204-european-cup-r1-benfica-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-04",
+    "effective": "1963-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1204-european-cup-r1-benfica-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Borussia Dortmund beat Benfica 6-2 on aggregate. First leg: Benfica 2-1 Dortmund, 6 November 1963, Lisbon, attendance 41,252 (Simoes 46', Eusebio 67'; Wosab 54'). Second leg: Dortmund 5-0 Benfica, 4 December 1963, Dortmund, attendance 40,675 (Konietzka 33', Brungs 35', 37', 47', Wosab 58')."
+  },
+  {
+    "id": "press-1963-1127-european-cup-r1-jeunesse-esch-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-27",
+    "effective": "1963-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1127-european-cup-r1-jeunesse-esch-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Partizan beat Jeunesse Esch 7-4 on aggregate (the page prints 4-7). First leg: Jeunesse 2-1 Partizan, 20 November 1963, Esch-sur-Alzette, attendance 2,921 (May 19', Theis 82'; Galic 33'). Second leg: Partizan 6-2 Jeunesse, 27 November 1963, Belgrade, attendance 8,226 (Kovacevic 18', 39', 66', 77'; Cebinac 45', Galic 57'; Langer 20', Bach 58')."
+  },
+  {
+    "id": "press-1963-1204-european-cup-r1-inter-monaco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-04",
+    "effective": "1963-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1204-european-cup-r1-inter-monaco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Inter Milan beat Monaco 4-1 on aggregate. First leg: Inter 1-0 Monaco, 27 November 1963, Milan, attendance 15,366 (Ciccolo 68'). Second leg: Monaco 1-3 Inter, 4 December 1963, Marseille, attendance 25,080 (Szkudlapski 57' pen.; Mazzola 13', 17', Suarez 90')."
+  },
+  {
+    "id": "press-1963-1127-european-cup-r1-spartak-plovdiv-psv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-27",
+    "effective": "1963-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1127-european-cup-r1-spartak-plovdiv-psv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: PSV Eindhoven beat Spartak Plovdiv 1-0 on aggregate. First leg: Plovdiv 0-1 PSV, 13 November 1963, Plovdiv, attendance 14,925 (Kerkhoffs 88'). Second leg: PSV 0-0 Plovdiv, 27 November 1963, Eindhoven, attendance 9,827."
+  },
+  {
+    "id": "press-1963-1211-european-cup-r1-zurich-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-11",
+    "effective": "1963-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1211-european-cup-r1-zurich-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Zurich and Galatasaray finished 2-2 on aggregate; the play-off at Rome ended 2-2 after extra time and Zurich went through on a coin toss. First leg: Zurich 2-0 Galatasaray, 14 November 1963, Zurich, attendance 24,000 (Martinelli 20', Sturmer 83'). Second leg: Galatasaray 2-0 Zurich, 27 November 1963, Istanbul, attendance 22,987 (Oktay 9', 50', both pens.). Play-off: 11 December 1963, Rome, attendance 602, 2-2 after extra time (Von Burg 77', Leimgruber 118'; Oktay 85', 92')."
+  },
+  {
+    "id": "press-1963-1218-european-cup-r1-dinamo-bucuresti-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-18",
+    "effective": "1963-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1218-european-cup-r1-dinamo-bucuresti-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Real Madrid beat Dinamo Bucuresti 8-4 on aggregate. First leg: Dinamo 1-3 Real Madrid, 13 November 1963, Bucharest, attendance 62,048 (Tircovnicu 86'; Ruiz 2', Di Stefano 43', Gento 87'). Second leg: Real Madrid 5-3 Dinamo, 18 December 1963, Madrid, attendance 90,000 (Ruiz 4', Di Stefano 19', Amancio 51', Zoco 60', Puskas 63' pen.; Nunweiller 25', Fratila 49', Parcalab 71' pen.)."
+  },
+  {
+    "id": "press-1963-1204-european-cup-r1-norrkoping-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-04",
+    "effective": "1963-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1204-european-cup-r1-norrkoping-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, first round: Milan beat IFK Norrkoping 6-3 on aggregate (the page prints 3-6). First leg: Norrkoping 1-1 Milan, 27 November 1963, Norrkoping, attendance 15,486 (Nordqvist 58'; Fortunato 83'). Second leg: Milan 5-2 Norrkoping, 4 December 1963, Milan, attendance 14,282 (Altafini 34', 38', 77', Rivera 50', Nordqvist o.g. 43'; Martinsson 30', Trebbi o.g. 88')."
+  },
+  {
+    "id": "press-1964-0318-european-cup-qf-dukla-prague-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-03-18",
+    "effective": "1964-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0318-european-cup-qf-dukla-prague-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, quarter-final: Borussia Dortmund beat Dukla Prague 5-3 on aggregate. First leg: Dukla 0-4 Dortmund, 4 March 1964, Prague, attendance 21,920 (Brungs 30', Konietzka 56', Wosab 70' pen., 89'). Second leg: Dortmund 1-3 Dukla, 18 March 1964, Dortmund, attendance 42,415 (Rylewicz 20'; Rodr 40' as printed, Jelinek 68', 87')."
+  },
+  {
+    "id": "press-1964-0304-european-cup-qf-partizan-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-03-04",
+    "effective": "1964-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0304-european-cup-qf-partizan-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, quarter-final: Inter Milan beat Partizan 4-1 on aggregate. First leg: Partizan 0-2 Inter, 26 February 1964, Belgrade, attendance 19,509 (Jair 48', Mazzola 89'). Second leg: Inter 2-1 Partizan, 4 March 1964, Milan, attendance 32,100 (Corso 25', Jair 42'; Bajic 68')."
+  },
+  {
+    "id": "press-1964-0311-european-cup-qf-psv-zurich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-03-11",
+    "effective": "1964-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0311-european-cup-qf-psv-zurich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, quarter-final: Zurich beat PSV Eindhoven 3-2 on aggregate. First leg: PSV 1-0 Zurich, 4 March 1964, Eindhoven, attendance 8,589 (Theunissen 85'). Second leg: Zurich 3-1 PSV, 11 March 1964, Zurich, attendance 15,452 (Sturmer 2', Brizzi 18', Rufli 56'; Verdonk 35'). The page prints 2-3 as the aggregate from PSV's side."
+  },
+  {
+    "id": "press-1964-0213-european-cup-qf-real-madrid-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-02-13",
+    "effective": "1964-02-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0213-european-cup-qf-real-madrid-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, quarter-final: Real Madrid beat Milan 4-3 on aggregate. First leg: Real Madrid 4-1 Milan, 29 January 1964, Madrid, attendance 120,000 (Amancio 17', Puskas 44', Di Stefano 59', Gento 64'; Lodetti 83'). Second leg: Milan 2-0 Real Madrid, 13 February 1964, Milan, attendance 70,491 (Lodetti 6', Altafini 46')."
+  },
+  {
+    "id": "press-1964-0429-european-cup-sf-borussia-dortmund-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-29",
+    "effective": "1964-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0429-european-cup-sf-borussia-dortmund-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, semi-final: Inter Milan beat Borussia Dortmund 4-2 on aggregate. First leg: Dortmund 2-2 Inter, 15 April 1964, Dortmund, attendance 42,356 (Brungs 23', 28'; Mazzola 4', Corso 41'). Second leg: Inter 2-0 Dortmund, 29 April 1964, San Siro, attendance 76,788 (Mazzola 48', Jair 75')."
+  },
+  {
+    "id": "press-1964-0507-european-cup-sf-zurich-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-07",
+    "effective": "1964-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0507-european-cup-sf-zurich-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: 1963-64 European Cup, semi-final: Real Madrid beat Zurich 8-1 on aggregate. First leg: Zurich 1-2 Real Madrid, 22 April 1964, Letzigrund, attendance 28,394 (Brizzi 71'; Di Stefano 16', Felo 25'). Second leg: Real Madrid 6-0 Zurich, 7 May 1964, Santiago Bernabeu, attendance 110,000 (Zoco 9', Felo 14', Muller 16', Puskas 70', Di Stefano 79', Amancio 87')."
+  },
+  {
+    "id": "press-1964-0909-european-cup-prelim-rangers-red-star",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-09",
+    "effective": "1964-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0909-european-cup-prelim-rangers-red-star",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Rangers and Red Star Belgrade finished 5-5 on aggregate; Rangers won the play-off 3-1 (date, venue and scorers not printed). First leg: Rangers 3-1 Red Star, 2 September 1964, Ibrox, attendance 77,669 (Brand 10', 89', Forrest 47'; Kostic 54'). Second leg: Red Star 4-2 Rangers, 9 September 1964, Belgrade, attendance 42,939 (Prljincevic 33', 68', Kostic 65', Melic 78'; Greig 40', McKinnon 83')."
+  },
+  {
+    "id": "press-1964-0909-european-cup-prelim-chemie-leipzig-gyor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-09",
+    "effective": "1964-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0909-european-cup-prelim-chemie-leipzig-gyor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Gyori Vasas ETO beat Chemie Leipzig 6-2 on aggregate. First leg: Chemie 0-2 Gyor, 2 September 1964, Zentralstadion, Leipzig, attendance 36,467 (Keglovich 64', Korsos 66'). Second leg: Gyor 4-2 Chemie, 9 September 1964, Gyor, attendance 8,175 (Palotai 10', Keglovich 30', 50', Orosz 60'; Scherbarth 85', Behla 88')."
+  },
+  {
+    "id": "press-1964-0920-european-cup-prelim-dukla-prague-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-20",
+    "effective": "1964-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0920-european-cup-prelim-dukla-prague-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Dukla Prague and Gornik Zabrze finished 4-4 on aggregate; the 0-0 play-off was decided by a coin toss, which Dukla won (they are the club that met Real Madrid in the first round). First leg: Dukla 4-1 Gornik, 6 September 1964, Stadion Juliska, attendance 8,056 (Vacenovsky 22', Nedorost 55', 87', Masopust 85'; Lubanski 6'). Second leg: Gornik 3-0 Dukla, 20 September 1964 (venue, attendance and scorers not printed). Play-off 0-0 (details not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-saint-etienne-la-chaux-de-fonds",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-saint-etienne-la-chaux-de-fonds",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: La Chaux-de-Fonds beat Saint-Etienne 4-3 on aggregate. First leg: Saint-Etienne 2-2 La Chaux-de-Fonds, 9 September 1964, Geoffroy-Guichard, attendance 17,412 (Mekhloufi 18', Guy 60'; Bertschi 32', 43'). Second leg: La Chaux-de-Fonds 2-1 Saint-Etienne, 16 September 1964, Stade de la Charriere, attendance 9,242 (Skiba 46', Trivellin 70'; Guy 10')."
+  },
+  {
+    "id": "press-1964-0909-european-cup-prelim-anderlecht-bologna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-09",
+    "effective": "1964-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0909-european-cup-prelim-anderlecht-bologna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Anderlecht and Bologna finished 2-2 on aggregate; the 0-0 play-off was decided by a coin toss, which Anderlecht won (they are the club that met Liverpool in the first round). First leg: Anderlecht 1-0 Bologna, 9 September 1964, Heysel, attendance 64,091 (Van Himst 49'). Second leg: Bologna 2-1 Anderlecht (date, venue and scorers not printed). Play-off 0-0 (details not printed)."
+  },
+  {
+    "id": "press-1964-0919-european-cup-prelim-sliema-dinamo-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-19",
+    "effective": "1964-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malta",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0919-european-cup-prelim-sliema-dinamo-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Dinamo Bucuresti beat Sliema Wanderers 7-0 on aggregate. First leg: Sliema 0-2 Dinamo, 13 September 1964, Gzira, attendance 7,784 (Fratila 4', Nunweiller 41'). Second leg: Dinamo 5-0 Sliema, 19 September 1964, Stadionul August 23, attendance 10,501 (Parcalab 30', 42', Petru 65', Fratila 84', 86')."
+  },
+  {
+    "id": "press-1964-0923-european-cup-prelim-b1909-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-23",
+    "effective": "1964-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0923-european-cup-prelim-b1909-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Real Madrid beat Boldklubben 1909 9-2 on aggregate. First leg: B1909 2-5 Real Madrid, 23 September 1964, Odense Stadion, attendance 18,139 (Richter 15', Danielsen 83'; Gento 4', 42', 51', Grosso 29', Puskas 60'). Second leg: Real Madrid 4-0 B1909 (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-rapid-wien-shamrock-rovers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-rapid-wien-shamrock-rovers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Rapid Wien beat Shamrock Rovers 5-0 on aggregate. First leg: Rapid 3-0 Shamrock, 16 September 1964, Praterstadion, attendance 42,323 (Glechner 28', 62', Nuske 56'). Second leg: Shamrock 0-2 Rapid (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-dws-fenerbahce",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-dws-fenerbahce",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: DWS beat Fenerbahce 4-1 on aggregate. First leg: DWS 3-1 Fenerbahce, 16 September 1964, Olympisch Stadion, Amsterdam, attendance 36,837 (Geurtsen 45', 63', Hollander 51'; Pekel 58'). Second leg: Fenerbahce 0-1 DWS (date, venue and scorer not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-reipas-lahti-lyn",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-reipas-lahti-lyn",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Lyn beat Reipas Lahti 4-2 on aggregate. First leg: Reipas 2-1 Lyn, 9 September 1964, Lahti, attendance 2,336 (Nuoranen 25', Talsi 66'; Stavrum 26'). Second leg: Lyn 3-0 Reipas (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-0910-european-cup-prelim-lokomotiv-sofia-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-10",
+    "effective": "1964-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0910-european-cup-prelim-lokomotiv-sofia-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Lokomotiv Sofia beat Malmo FF 8-5 on aggregate. First leg: Lokomotiv 8-3 Malmo, 10 September 1964, Vasil Levski National Stadium, attendance 15,238 (Kotkov 6', 8', 28', 47', 59', Debarski 20', 42', Milev 61'; Ekstrom 15', Larsson 51', 62'). Second leg: Malmo 2-0 Lokomotiv (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-aris-bonnevoie-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-aris-bonnevoie-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Benfica beat Aris Bonnevoie 10-2 on aggregate. First leg: Aris 1-5 Benfica, 16 September 1964, Stade Municipal, Luxembourg, attendance 4,962 (Hoffmann 87'; Torres 15', 18', 35', 60', Eusebio 42'). Second leg: Benfica 5-1 Aris (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-0916-european-cup-prelim-glentoran-panathinaikos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-16",
+    "effective": "1964-09-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0916-european-cup-prelim-glentoran-panathinaikos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, preliminary round: Panathinaikos beat Glentoran 5-4 on aggregate. First leg: Glentoran 2-2 Panathinaikos, 16 September 1964, The Oval, Belfast, attendance 16,560 (Turner 44' pen., Thompson 58'; Giannakopoulos 13', Papoutsakis 21'). Second leg: Panathinaikos 3-2 Glentoran (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1964-1125-european-cup-r1-panathinaikos-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-11-25",
+    "effective": "1964-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1125-european-cup-r1-panathinaikos-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: 1. FC Koln beat Panathinaikos 3-2 on aggregate. First leg: Panathinaikos 1-1 Koln, 11 November 1964, Athens, attendance 24,243 (Papoutsakis 74'; Muller 25'). Second leg: Koln 2-1 Panathinaikos, 25 November 1964, Cologne, attendance 61,245 (Thielen 19', Muller 74'; Komianidis 5')."
+  },
+  {
+    "id": "press-1964-1203-european-cup-r1-inter-dinamo-bucuresti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-03",
+    "effective": "1964-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1203-european-cup-r1-inter-dinamo-bucuresti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: Inter Milan beat Dinamo Bucuresti 7-0 on aggregate. First leg: Inter 6-0 Dinamo, 11 November 1964, San Siro, attendance 20,376 (Jair 12', 35', Mazzola 16', 78', Suarez 38', Milani 82'). Second leg: Dinamo 0-1 Inter, 3 December 1964, Bucharest, attendance 33,741 (Domenghini 57')."
+  },
+  {
+    "id": "press-1964-1208-european-cup-r1-rangers-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-08",
+    "effective": "1964-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1208-european-cup-r1-rangers-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: Rangers beat Rapid Wien 3-0 on aggregate. First leg: Rangers 1-0 Rapid, 18 November 1964, Ibrox, attendance 50,788 (Wilson 55'). Second leg: Rapid 0-2 Rangers, 8 December 1964, Vienna, attendance 69,272 (Forrest 19', Wilson 55')."
+  },
+  {
+    "id": "press-1964-1118-european-cup-r1-dws-lyn",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-11-18",
+    "effective": "1964-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1118-european-cup-r1-dws-lyn",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: DWS beat Lyn 8-1 on aggregate. First leg: DWS 5-0 Lyn, 4 November 1964, Amsterdam, attendance 40,028 (Temming 8', 77', Lenz 35', Israel 72', Burgers 83'). Second leg: Lyn 1-3 DWS, 18 November 1964, Oslo, attendance 7,386 (Seemann 67'; Geurtsen 59', Temming 62', Hollander 76')."
+  },
+  {
+    "id": "press-1964-1206-european-cup-r1-gyor-lokomotiv-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-06",
+    "effective": "1964-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1206-european-cup-r1-gyor-lokomotiv-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: Gyori Vasas ETO beat Lokomotiv Sofia 8-7 on aggregate. First leg: Gyor 5-3 Lokomotiv, 18 November 1964, Gyor, attendance 6,874 (Gyorfi 39', 70', Korsos 50', Povazsai 80', 85'; Kotkov 42', 63', Debarski 65'). Second leg: Lokomotiv 4-3 Gyor, 6 December 1964, Sofia, attendance 16,303 (Debarski 9', 39', Vasilev 29', Milev 81'; Gyorfi 19', Povazsai 46', Keglovich 87')."
+  },
+  {
+    "id": "press-1964-1209-european-cup-r1-la-chaux-de-fonds-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-09",
+    "effective": "1964-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1209-european-cup-r1-la-chaux-de-fonds-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: Benfica beat La Chaux-de-Fonds 6-1 on aggregate. First leg: La Chaux-de-Fonds 1-1 Benfica, 4 November 1964, attendance 6,482 (Antenen 37'; Torres 6'). Second leg: Benfica 5-0 La Chaux-de-Fonds, 9 December 1964, Lisbon, attendance 54,471 (Coluna 35', Torres 40', 66', 85', Eusebio 53')."
+  },
+  {
+    "id": "press-1964-1202-european-cup-r1-real-madrid-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-02",
+    "effective": "1964-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1202-european-cup-r1-real-madrid-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, first round: Real Madrid beat Dukla Prague 6-2 on aggregate. First leg: Real Madrid 4-0 Dukla, 18 November 1964, Bernabeu, attendance 67,067 (Amancio 23', 73', 83', Grosso 33'). Second leg: Dukla 2-2 Real Madrid, 2 December 1964, Prague, attendance 39,290 (Geleta 60', 78'; Felo 14', Amancio 86')."
+  },
+  {
+    "id": "press-1965-0303-european-cup-qf-inter-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-03",
+    "effective": "1965-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0303-european-cup-qf-inter-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, quarter-final: Inter Milan beat Rangers 3-2 on aggregate. First leg: Inter 3-1 Rangers, 17 February 1965, San Siro, attendance 49,520 (Suarez 48', Peiro 50', 51'; Forrest 64'). Second leg: Rangers 1-0 Inter, 3 March 1965, Ibrox, attendance 78,872 (Forrest 6')."
+  },
+  {
+    "id": "press-1965-0310-european-cup-qf-dws-gyor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-10",
+    "effective": "1965-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0310-european-cup-qf-dws-gyor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, quarter-final: Gyori Vasas ETO beat DWS 2-1 on aggregate. First leg: DWS 1-1 Gyor, 24 February 1965, Amsterdam, attendance 46,915 (Schrijvers 78' pen.; Korsos 21'). Second leg: Gyor 1-0 DWS, 10 March 1965, Gyor, attendance 16,165 (Povazsai 87')."
+  },
+  {
+    "id": "press-1965-0317-european-cup-qf-benfica-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-17",
+    "effective": "1965-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0317-european-cup-qf-benfica-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, quarter-final: Benfica beat Real Madrid 6-3 on aggregate. First leg: Benfica 5-1 Real Madrid, 24 February 1965, Lisbon, attendance 64,256 (Augusto 9', Eusebio 12', 25', Simoes 75', Coluna 87'; Amancio 58'). Second leg: Real Madrid 2-1 Benfica, 17 March 1965, Bernabeu, attendance 73,012 (Grosso 10', Gento 70'; Eusebio 40')."
+  },
+  {
+    "id": "press-1965-0506-european-cup-sf-gyor-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-06",
+    "effective": "1965-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0506-european-cup-sf-gyor-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: 1964-65 European Cup, semi-final: Benfica beat Gyori Vasas ETO 5-0 on aggregate. First leg: Gyor 0-1 Benfica, 30 April 1965, Nepstadion, Budapest, attendance 62,327 (Augusto 70'). Second leg: Benfica 4-0 Gyor, 6 May 1965, Estadio da Luz, attendance 43,875 (Eusebio 22', 41', Torres 34', 40')."
+  },
+  {
+    "id": "press-1965-0922-european-cup-prelim-feyenoord-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-22",
+    "effective": "1965-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0922-european-cup-prelim-feyenoord-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Real Madrid beat Feyenoord 6-2 on aggregate. First leg: Feyenoord 2-1 Real Madrid, 8 September 1965, De Kuip, attendance 62,610 (Venneker 77', Kraay 85'; Puskas 38'). Second leg: Real Madrid 5-0 Feyenoord, 22 September 1965, Bernabeu, attendance 53,239 (Puskas 12', 22', 35', 86', Grosso 44')."
+  },
+  {
+    "id": "press-1965-0915-european-cup-prelim-fenerbahce-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-15",
+    "effective": "1965-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0915-european-cup-prelim-fenerbahce-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Anderlecht beat Fenerbahce 5-1 on aggregate. First leg: Fenerbahce 0-0 Anderlecht, 8 September 1965, Mithatpasa, Istanbul, attendance 30,140. Second leg: Anderlecht 5-1 Fenerbahce, 15 September 1965, Emile Verse, Brussels, attendance 34,287 (Van Himst 5', Stockman 32', 50', 70', Hanon 89'; Altiparmak 83')."
+  },
+  {
+    "id": "press-1965-0909-european-cup-prelim-lyn-derry-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-09",
+    "effective": "1965-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0909-european-cup-prelim-lyn-derry-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Derry City beat Lyn 8-6 on aggregate. First leg: Lyn 5-3 Derry, 31 August 1965, Bislett, Oslo, attendance 15,237 (J. Berg 4', 32', Dybwad-Olsen 19', 50', Stavrum 62'; R. Wood 10', Gilbert 24', 34'). Second leg: Derry 5-1 Lyn, 9 September 1965, Brandywell, attendance 6,968 (Wilson 3', 17', Crossan 49', R. Wood 67', McGeough 71'; Stavrum 44')."
+  },
+  {
+    "id": "press-1965-0926-european-cup-prelim-panathinaikos-sliema",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-26",
+    "effective": "1965-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0926-european-cup-prelim-panathinaikos-sliema",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Panathinaikos beat Sliema Wanderers 4-2 on aggregate (the legs printed as 4-1 and 1-0 for Sliema). First leg: Panathinaikos 4-1 Sliema, 26 September 1965, Leoforos Alexandras, attendance 23,726 (Sakellaridis 5', Loukanidis 18', Domazos 32', Kamaras 61'; Cini 36'). Second leg: Sliema 1-0 Panathinaikos (details not printed)."
+  },
+  {
+    "id": "press-1965-0908-european-cup-prelim-keflavik-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-08",
+    "effective": "1965-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iceland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0908-european-cup-prelim-keflavik-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Ferencvaros beat Keflavik 13-2 on aggregate. First leg: Keflavik 1-4 Ferencvaros, 29 August 1965, Reykjavik, attendance 5,422 (Juliusson 67'; Nemeth 26', Karaba 37', Varga 38', Albert 58'). Second leg: Ferencvaros 9-1 Keflavik, 8 September 1965, Nepstadion, attendance 18,088 (Albert 6', 8', 44', 81', 89', Novak 12', 22', Varga 23', 34'; Johansson 37')."
+  },
+  {
+    "id": "press-1965-0928-european-cup-prelim-dinamo-bucuresti-b1909",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-28",
+    "effective": "1965-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0928-european-cup-prelim-dinamo-bucuresti-b1909",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Dinamo Bucuresti beat Boldklubben 1909 7-2 on aggregate. First leg: Dinamo 4-0 B1909, 28 September 1965, Stadionul Republicii, attendance 9,812 (Ene 50', Gergely 75', Fratila 85', 88'). Second leg: B1909 2-3 Dinamo (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1965-0922-european-cup-prelim-drumcondra-vorwarts-berlin",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-22",
+    "effective": "1965-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0922-european-cup-prelim-drumcondra-vorwarts-berlin",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Vorwarts Berlin beat Drumcondra 3-1 on aggregate. First leg: Drumcondra 1-0 Vorwarts, 15 September 1965, Tolka Park, attendance 8,600 (Morrissey 64'). Second leg: Vorwarts 3-0 Drumcondra, 22 September 1965, Friedrich-Ludwig-Jahn-Sportpark, attendance 12,971 (Vogt 21', Begerad 51', Piepenburg 68')."
+  },
+  {
+    "id": "press-1965-0930-european-cup-prelim-dudelange-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-30",
+    "effective": "1965-09-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0930-european-cup-prelim-dudelange-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Benfica beat Stade Dudelange 18-0 on aggregate. First leg: Dudelange 0-8 Benfica, 30 September 1965, Stade de la Frontiere, Esch-sur-Alzette, attendance 4,570 (Pedras 15', 21', 78', Pereira 29', Brenner o.g. 46', Yauca 59', 81', Santana 85'). Second leg: Benfica 10-0 Dudelange (date and details not printed)."
+  },
+  {
+    "id": "press-1965-0912-european-cup-prelim-djurgarden-levski-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-12",
+    "effective": "1965-09-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0912-european-cup-prelim-djurgarden-levski-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Levski Sofia beat Djurgardens IF 7-2 on aggregate. First leg: Djurgarden 2-1 Levski, 12 September 1965, Olympiastadion, Stockholm, attendance 3,311 (Nilsson 40', 63'; Sokolov 8'). Second leg: Levski 6-0 Djurgarden (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1965-0922-european-cup-prelim-lausanne-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-22",
+    "effective": "1965-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0922-european-cup-prelim-lausanne-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Sparta Prague beat Lausanne-Sports 4-0 on aggregate. First leg: Lausanne 0-0 Sparta, 22 September 1965, Pontaise, attendance 25,614. Second leg: Sparta 4-0 Lausanne (date, venue and scorers not printed)."
+  },
+  {
+    "id": "press-1965-0922-european-cup-prelim-lask-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-22",
+    "effective": "1965-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0922-european-cup-prelim-lask-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Gornik Zabrze beat LASK 5-2 on aggregate. First leg: LASK 1-3 Gornik, 15 September 1965, Linz, attendance 18,887 (Koglberger 60'; Musialek 19', Wilczek 22', 55'). Second leg: Gornik 2-1 LASK, 22 September 1965, Stadion Slaski, attendance 38,887 (Pohl 9', Szoltysik 22'; Liposinovic 34' pen.)."
+  },
+  {
+    "id": "press-1965-0922-european-cup-prelim-partizan-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-22",
+    "effective": "1965-09-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0922-european-cup-prelim-partizan-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, preliminary round: Partizan beat Nantes 4-2 on aggregate. First leg: Partizan 2-0 Nantes, 22 September 1965, Stadion JNA, Belgrade, attendance 20,464 (Galic 37', Hasanagic 48'). Second leg: Nantes 2-2 Partizan (details not printed)."
+  },
+  {
+    "id": "press-1965-1215-european-cup-r1-anderlecht-derry-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-15",
+    "effective": "1965-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1215-european-cup-r1-anderlecht-derry-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Anderlecht beat Derry City 9-0 on aggregate, Derry forfeiting the second leg. First leg: Anderlecht 9-0 Derry, 23 November 1965, Emile Verse, Brussels, attendance 23,589 (Jurion 5', Van Himst 13', 74', Puis 43', 83', Mulder 46', 48', 65', Stockman 89'). Second leg: 15 December 1965, Brandywell, cancelled, Derry forfeited."
+  },
+  {
+    "id": "press-1965-1201-european-cup-r1-kilmarnock-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-01",
+    "effective": "1965-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1201-european-cup-r1-kilmarnock-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Real Madrid beat Kilmarnock 7-3 on aggregate. First leg: Kilmarnock 2-2 Real Madrid, 17 November 1965, Rugby Park, attendance 25,385 (McLean 20' pen., McInally 70'; Pirri 25', Amancio 65'). Second leg: Real Madrid 5-1 Kilmarnock, 1 December 1965, Bernabeu, attendance 26,879 (Pirri 25', 90', Ruiz 26', Grosso 36', Gento 58'; McIlroy 21')."
+  },
+  {
+    "id": "press-1965-1216-european-cup-r1-dinamo-bucuresti-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-16",
+    "effective": "1965-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1216-european-cup-r1-dinamo-bucuresti-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Inter Milan beat Dinamo Bucuresti 3-2 on aggregate. First leg: Dinamo 2-1 Inter, 1 December 1965, Stadionul August 23, attendance 18,912 (Fratila 26', Haidu 51'; Peiro 12'). Second leg: Inter 2-0 Dinamo, 16 December 1965, San Siro, attendance 15,324 (Mazzola 67' pen., Facchetti 89')."
+  },
+  {
+    "id": "press-1965-1117-european-cup-r1-panathinaikos-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-11-17",
+    "effective": "1965-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1117-european-cup-r1-panathinaikos-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Ferencvaros beat Panathinaikos 3-1 on aggregate. First leg: Ferencvaros 0-0 Panathinaikos, 10 November 1965, Nepstadion, attendance 12,278. Second leg: Panathinaikos 1-3 Ferencvaros, 17 November 1965, Leoforos Alexandras, attendance 24,919 (Domazos 48'; Karaba 8', Fenyvesi 27', Albert 63')."
+  },
+  {
+    "id": "press-1965-1128-european-cup-r1-sparta-prague-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-11-28",
+    "effective": "1965-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1128-european-cup-r1-sparta-prague-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Sparta Prague beat Gornik Zabrze 5-1 on aggregate. First leg: Sparta 3-0 Gornik, 24 November 1965, Letna, attendance 19,491 (Kvasnak 35' pen., Jilek 64', Vrana 80'). Second leg: Gornik 1-2 Sparta, 28 November 1965, Stadion Slaski, attendance 46,609 (Szoltysik 84'; Mraz 17', 78')."
+  },
+  {
+    "id": "press-1965-1117-european-cup-r1-partizan-werder-bremen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-11-17",
+    "effective": "1965-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1117-european-cup-r1-partizan-werder-bremen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Partizan beat Werder Bremen 3-1 on aggregate. First leg: Partizan 3-0 Bremen, 9 November 1965, Stadion JNA, attendance 24,203 (Jusufi 69', Hasanagic 75', Pirmajer 88'). Second leg: Bremen 1-0 Partizan, 17 November 1965, Weserstadion, attendance 28,478 (Schutz 33')."
+  },
+  {
+    "id": "press-1965-1208-european-cup-r1-benfica-levski-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-08",
+    "effective": "1965-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1208-european-cup-r1-benfica-levski-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, first round: Benfica beat Levski Sofia 5-4 on aggregate. First leg: Levski 2-2 Benfica, 10 November 1965, Stadion Levski, attendance 25,315 (Asparuhov 5', Nikolov 59'; Eusebio 22', 63'). Second leg: Benfica 3-2 Levski, 8 December 1965, Estadio da Luz, attendance 39,992 (Eusebio 6', Coluna 27', Torres 47'; Asparuhov 3', 73')."
+  },
+  {
+    "id": "press-1966-0309-european-cup-qf-real-madrid-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-03-09",
+    "effective": "1966-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0309-european-cup-qf-real-madrid-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, quarter-final: Real Madrid beat Anderlecht 4-3 on aggregate. First leg: Anderlecht 1-0 Real Madrid, 23 February 1966, Emile Verse, attendance 34,862 (Van Himst 2'). Second leg: Real Madrid 4-2 Anderlecht, 9 March 1966, Bernabeu, attendance 54,415 (Amancio 14', 35', Gento 59' pen., 83'; Jurion 87', Puis 89')."
+  },
+  {
+    "id": "press-1966-0302-european-cup-qf-inter-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-03-02",
+    "effective": "1966-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0302-european-cup-qf-inter-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, quarter-final: Inter Milan beat Ferencvaros 5-1 on aggregate. First leg: Inter 4-0 Ferencvaros, 23 February 1966, San Siro, attendance 36,896 (Jair 8', Corso 36', Peiro 65', 73'). Second leg: Ferencvaros 1-1 Inter, 2 March 1966, Nepstadion, attendance 70,425 (Novak 32' pen.; Domenghini 63')."
+  },
+  {
+    "id": "press-1966-0309-european-cup-qf-partizan-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-03-09",
+    "effective": "1966-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0309-european-cup-qf-partizan-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, quarter-final: Partizan beat Sparta Prague 6-4 on aggregate. First leg: Sparta 4-1 Partizan, 2 March 1966, Letna, attendance 30,214 (Kvasnak 20', 56' pen., 86', Masek 74'; Hasanagic 16'). Second leg: Partizan 5-0 Sparta, 9 March 1966, Stadion JNA, attendance 36,912 (Kovacevic 4', 29', Vasovic 23', Hasanagic 35', 71')."
+  },
+  {
+    "id": "press-1966-0420-european-cup-sf-real-madrid-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-20",
+    "effective": "1966-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0420-european-cup-sf-real-madrid-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: 1965-66 European Cup, semi-final: Real Madrid beat Inter Milan 2-1 on aggregate. First leg: Real Madrid 1-0 Inter, 13 April 1966, Bernabeu, attendance 54,232 as printed (Pirri 13'). Second leg: Inter 1-1 Real Madrid, 20 April 1966, San Siro, attendance 75,991, referee Gyorgy Vadas (Hungary) (Facchetti 78'; Amancio 20' for Real Madrid as printed by the final-chunk page; the first chunk leaves the Real scorer blank). The 13 April attendance repeats the quarter-final figure on the page and is probably misprinted."
+  },
+  {
+    "id": "press-1963-0522-european-cup-final-benfica-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-22",
+    "effective": "1963-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0522-european-cup-final-benfica-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+    ],
+    "notes": "R-176: European Cup final, 22 May 1963, 15:00, Wembley Stadium, London, 45,715, referee Arthur Holland (England): Milan 2-1 Benfica (Eusebio 19'; Altafini 58', 69' on the season page, 66' on the final page). Benfica (manager Fernando Riera; Mario Coluna captain): Costa Pereira; Domiciano Cavem; Raul Machado; Fernando Cruz; Humberto Fernandes; Mario Coluna; Jose Augusto; Santana; Jose Torres; Eusebio; Antonio Simoes. Milan (manager Nereo Rocco; Cesare Maldini captain): Giorgio Ghezzi; Mario David; Mario Trebbi; Victor Benitez; Cesare Maldini; Giovanni Trapattoni; Gino Pivatelli; Dino Sani; Jose Altafini; Gianni Rivera; Bruno Mora. Milan's first European Cup. Conflict: Altafini's second goal is 66' on the final page and 69' on the season page."
+  },
+  {
+    "id": "press-1964-0527-european-cup-final-inter-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-27",
+    "effective": "1964-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0527-european-cup-final-inter-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "R-176: European Cup final, 27 May 1964, Prater Stadium, Vienna, 71,333, referee Josef Stoll (Austria): Inter Milan 3-1 Real Madrid (Mazzola 43', 76', Milani 61'; Felo 70'). Inter (manager Helenio Herrera; Armando Picchi captain): Giuliano Sarti; Tarcisio Burgnich; Giacinto Facchetti; Carlo Tagnin; Aristide Guarneri; Armando Picchi; Jair da Costa; Sandro Mazzola; Aurelio Milani; Luis Suarez; Mario Corso. Real Madrid (manager Miguel Munoz; Paco Gento captain): Jose Vicente; Isidro; Pachin; Lucien Muller; Jose Santamaria; Ignacio Zoco; Amancio; Felo; Alfredo Di Stefano; Ferenc Puskas; Paco Gento. Inter's first European Cup."
+  },
+  {
+    "id": "press-1965-0527-european-cup-final-inter-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-27",
+    "effective": "1965-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0527-european-cup-final-inter-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "R-176: European Cup final, 27 May 1965, 21:30, San Siro, Milan, 89,000, referee Gottfried Dienst (Switzerland): Inter Milan 1-0 Benfica (Jair 43'). Inter (manager Helenio Herrera; Armando Picchi captain): Giuliano Sarti; Tarcisio Burgnich; Giacinto Facchetti; Gianfranco Bedin; Aristide Guarneri; Armando Picchi; Jair; Sandro Mazzola; Joaquin Peiro; Luis Suarez; Mario Corso. Benfica (manager Elek Schwartz; Mario Coluna captain): Costa Pereira; Domiciano Cavem; Germano; Raul Machado; Fernando Cruz; Jose Neto; Mario Coluna; Jose Augusto; Jose Torres; Eusebio; Antonio Simoes. Inter's second successive European Cup, won on their own ground."
+  },
+  {
+    "id": "press-1966-0511-european-cup-final-real-madrid-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-11",
+    "effective": "1966-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0511-european-cup-final-real-madrid-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"
+    ],
+    "notes": "R-176: European Cup final, 11 May 1966, Heysel Stadium, Brussels, 46,745, referee Rudolf Kreitlein (West Germany): Real Madrid 2-1 Partizan (Vasovic 55' for Partizan; Amancio 70', Serena 76'). Real Madrid (manager Miguel Munoz; Paco Gento captain): Jose Araquistain; Pachin; Manuel Sanchis; Pirri; Pedro de Felipe; Ignacio Zoco; Fernando Serena; Amancio; Ramon Grosso; Manuel Velazquez; Paco Gento. Partizan (manager Abdulah Gegic; Milutin Soskic captain): Milutin Soskic; Fahrudin Jusufi; Ljubomir Mihajlovic; Radoslav Becejac; Velibor Vasovic; Branko Rasovic; Mane Bajic; Vladica Kovacevic; Mustafa Hasanagic; Milan Galic; Josip Pirmajer. Real Madrid's sixth European Cup. Yugoslavia is staged under the period country serbia."
+  },
+  {
+    "id": "press-1963-1016-intercontinental-cup-1963-milan-santos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-16",
+    "effective": "1963-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1016-intercontinental-cup-1963-milan-santos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1963, first leg: Milan 4-2 Santos, 16 October 1963, San Siro, attendance 51,917, referee Alfred Haberfellner (Austria) (Trapattoni 3', Amarildo 15', 67', Mora 82'; Pele 55', 84' pen.). Milan (manager Luis Carniglia, technical director Giuseppe Viani; Cesare Maldini captain): Ghezzi; David; Maldini; Trebbi; Trapattoni; Pelagalli; Lodetti; Rivera; Mora; Altafini; Amarildo. Santos (manager Lula; Pele captain): Gilmar; Lima; Haroldo; Calvet; Geraldino; Mengalvio; Zito; Dorval; Pele; Coutinho; Pepe. The page's team labels over the XIs are misplaced; assigned by scorers, managers and the page text."
+  },
+  {
+    "id": "press-1963-1114-intercontinental-cup-1963-santos-milan-second-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-14",
+    "effective": "1963-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1114-intercontinental-cup-1963-santos-milan-second-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1963, second leg: Santos 4-2 Milan, 14 November 1963, Maracana, Rio de Janeiro, attendance 132,728, referee Juan Regis Brozzi (Argentina) (Pepe 50', 68', Almir 54', Lima 65'; Altafini 12', Mora 17'). Santos (Lula; Gilmar captain): Gilmar; Ismael; Mauro; Haroldo; Dalmo; Lima; Mengalvio; Dorval; Coutinho; Almir; Pepe. Milan (Luis Carniglia; Maldini captain): Ghezzi; David; Trebbi; Pelagalli; Maldini; Trapattoni; Lodetti; Rivera; Mora; Altafini; Amarildo. Each side had one win and the tie went to a play-off."
+  },
+  {
+    "id": "press-1963-1116-intercontinental-cup-1963-santos-milan-play-off",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-16",
+    "effective": "1963-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1116-intercontinental-cup-1963-santos-milan-play-off",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1963, play-off: Santos 1-0 Milan, 16 November 1963, Maracana, Rio de Janeiro, attendance 120,421, referee Juan Regis Brozzi (Argentina) (Dalmo 31' pen.). Cards and changes as printed: Ismael red card 44' (Santos), Maldini red card 34' (Milan); Balzarini off 40' and Barluzzi on 40' (Milan goalkeepers). Santos (Lula; Gilmar captain): Gilmar; Ismael; Mauro; Haroldo; Dalmo; Lima; Mengalvio; Dorval; Coutinho; Almir; Pepe. Milan (Luis Carniglia; Maldini captain): Balzarini; Benitez; Trebbi; Pelagalli; Maldini; Trapattoni; Lodetti; Fortunato; Mora; Altafini; Amarildo; substitute Barluzzi. Santos won the Cup. The page prints the Ismael card as shown."
+  },
+  {
+    "id": "press-1964-0909-intercontinental-cup-1964-independiente-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-09",
+    "effective": "1964-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0909-intercontinental-cup-1964-independiente-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1964, first leg: Independiente 1-0 Inter Milan, 9 September 1964, La Doble Visera, Avellaneda, attendance 65,000, referee Armando Marques (Brazil) (Mario Rodriguez 59'). The page prints no XIs for the legs."
+  },
+  {
+    "id": "press-1964-0923-intercontinental-cup-1964-inter-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-23",
+    "effective": "1964-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0923-intercontinental-cup-1964-inter-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1964, second leg: Inter Milan 2-0 Independiente, 23 September 1964, San Siro, attendance 50,164, referee Gyula Gere (Hungary) (Mazzola 8', Corso 34'). The page prints no XIs for the legs."
+  },
+  {
+    "id": "press-1964-0926-intercontinental-cup-1964-play-off-inter-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-26",
+    "effective": "1964-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0926-intercontinental-cup-1964-play-off-inter-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1964, play-off: Inter Milan 1-0 Independiente after extra time, 26 September 1964, Santiago Bernabeu, Madrid, attendance 25,000, referee Jose Maria Ortiz de Mendibil (Spain) (Corso 110'). Inter (Helenio Herrera; Facchetti captain): Giuliano Sarti; Armando Picchi; Giacinto Facchetti; Saul Malatrasi; Aristide Guarneri; Carlo Tagnin; Angelo Domenghini; Joaquin Peiro; Aurelio Milani; Luis Suarez; Mario Corso. Independiente (Manuel Giudice; Jorge Maldonado captain): Miguel Angel Santoro; Juan Carlos Guzman; Raul Decaria; Jose Paflik; David Acevedo; Jorge Maldonado; Raul Bernao; Pedro Prospitti; Luis Suarez; Mario Rodriguez; Raul Savoy. The legs stood 2-2 on points. Inter won the Cup."
+  },
+  {
+    "id": "press-1965-0908-intercontinental-cup-1965-inter-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-08",
+    "effective": "1965-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0908-intercontinental-cup-1965-inter-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1965, first leg: Inter Milan 3-0 Independiente, 8 September 1965, San Siro, attendance 60,000, referee Rudolf Kreitlein (West Germany) (Peiro 3', Mazzola 22', 59'). Inter (Helenio Herrera; Facchetti captain): Giuliano Sarti; Tarcisio Burgnich; Giacinto Facchetti; Gianfranco Bedin; Aristide Guarneri; Armando Picchi; Jair da Costa; Sandro Mazzola; Joaquin Peiro; Luis Suarez; Mario Corso. Independiente (Manuel Giudice; Ricardo Pavoni captain): Miguel Angel Santoro; Ruben Navarro; Ricardo Pavoni; David Acevedo; Juan Carlos Guzman; Roberto Ferreiro; Raul Bernao; Osvaldo Mura; Raul Savoy; Mario Rodriguez; Tomas Rolan."
+  },
+  {
+    "id": "press-1965-0915-intercontinental-cup-1965-independiente-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-09-15",
+    "effective": "1965-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0915-intercontinental-cup-1965-independiente-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1965, second leg: Independiente 0-0 Inter Milan, 15 September 1965, La Doble Visera, Avellaneda, attendance 55,000 in the infobox and 55,185 in the match details, referee Arturo Yamasaki (Peru). Inter won 3-1 on points. Independiente (Giudice; Pavoni captain): Santoro; Navarro; Pavoni; Ferreiro; Tomas Barrios; Guzman; Bernao; Mura; Roque Avallay; Miguel Mori; Savoy. Inter (Herrera; Facchetti captain): Sarti; Burgnich; Facchetti; Bedin; Guarneri; Picchi; Jair; Mazzola; Peiro; Suarez; Corso. Inter's second Intercontinental Cup."
+  },
+  {
+    "id": "press-1966-1012-intercontinental-cup-1966-penarol-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-12",
+    "effective": "1966-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1012-intercontinental-cup-1966-penarol-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1966, first leg: Penarol 2-0 Real Madrid, 12 October 1966, Estadio Centenario, Montevideo, attendance 58,324 (the infobox prints 71,063), referee Claudio Vicuna (Chile) (Spencer 39', 74'). Penarol (manager Roque Maspoli; Nestor Goncalves captain): Ladislao Mazurkiewicz; Juan Lezcano; Luis Varela; Tabare Gonzalez; Nestor Goncalves; Omar Caetano; Julio Abbadie; Julio Cesar Cortes; Alberto Spencer; Pedro Rocha; Juan Joya. Real Madrid (Miguel Munoz; Felix Ruiz captain): Antonio Betancort; Pachin; Manuel Sanchis; Felix Ruiz; Pirri; Pedro de Felipe; Fernando Serena; Ignacio Zoco; Manuel Velazquez; Amancio; Manuel Bueno. The page labels the XI blocks inconsistently; attributed by nationality and managers."
+  },
+  {
+    "id": "press-1966-1026-intercontinental-cup-1966-real-madrid-penarol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-26",
+    "effective": "1966-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1026-intercontinental-cup-1966-real-madrid-penarol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Intercontinental_Cup"
+    ],
+    "notes": "R-176: Intercontinental Cup 1966, second leg: Real Madrid 0-2 Penarol, 26 October 1966, Santiago Bernabeu, attendance 71,063 (the infobox prints 58,324), referee Concetto Lo Bello (Italy) (Rocha 30' pen., Spencer 41'). Penarol won 4-0 on points, with no play-off. Real Madrid (Munoz; Gento captain): Betancort; Antonio Calpe; Pedro de Felipe; Sanchis; Pirri; Zoco; Velazquez; Serena; Amancio; Ramon Grosso; Paco Gento. Penarol (Maspoli; Goncalves captain): Mazurkiewicz; Tabare Gonzalez; Lezcano; Varela; Caetano; Goncalves; Abbadie; Rocha; Cortes; Spencer; Joya. The attendances of the two legs are swapped between the page's infobox and match sections."
+  },
+  {
+    "id": "press-1964-0513-cup-winners-cup-final-sporting-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-13",
+    "effective": "1964-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0513-cup-winners-cup-final-sporting-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-176: European Cup Winners' Cup final, 13 May 1964, 19:30, Heysel Stadium, Brussels, 3,208, referee Lucien Van Nuffel (Belgium): Sporting CP 3-3 MTK Budapest after extra time (Mascarenhas 40', Figueiredo 45', 80'; Sandor 19', 75', Kuti 73'). Sporting CP (manager Anselmo Fernandez; Fernando Mendes captain): Joaquim Carvalho; Pedro Gomes; Joao Morais; Jose Carlos; Alexandre Baptista; Fernando Mendes; Geo Carvalho; Mascarenhas; Be Bocareli; Ernesto Figueiredo; Osvaldo da Silva. MTK (manager Bela Volentik): Ferenc Kovalik; Gyorgy Keszei; Istvan Nagy; Jozsef Danszky; Istvan Jenei; Ferenc Kovacs; Karoly Sandor; Mihaly Vasas; Istvan Kuti; Istvan Halapi; Laszlo Bodor. The page's headings over the XIs are scrambled; attributed by nationality, scorers and managers."
+  },
+  {
+    "id": "press-1964-0515-cup-winners-cup-final-replay-sporting-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-15",
+    "effective": "1964-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0515-cup-winners-cup-final-replay-sporting-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-176: European Cup Winners' Cup final replay, 15 May 1964, 19:30, Bosuil Stadium, Antwerp, 13,924, referee Gerard Versyp (Belgium): Sporting CP 1-0 MTK Budapest (Morais 20'). Sporting CP (Anselmo Fernandez; Fernando Mendes captain): Joaquim Carvalho; Pedro Gomes; Joao Morais; Jose Carlos; Alexandre Baptista; Fernando Mendes; Geo Carvalho; Mascarenhas; Jose Perides; Ernesto Figueiredo; Osvaldo da Silva (Perides replaces Be Bocareli). MTK: the same XI as in the first final (manager Bela Volentik). Sporting's only Cup Winners' Cup."
+  },
+  {
+    "id": "press-1963-0612-fairs-cup-final-first-leg-dinamo-zagreb-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-12",
+    "effective": "1963-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0612-fairs-cup-final-first-leg-dinamo-zagreb-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1962-63 final, first leg: Dinamo Zagreb 1-2 Valencia, 12 June 1963, Stadion Maksimir, Zagreb, attendance 40,000, referee Giuseppe Adami (Italy) (Zambata 13'; Waldo 64', Urtiaga 67'). The page prints no XIs for the final. Yugoslavia is staged under the period country serbia."
+  },
+  {
+    "id": "press-1963-0626-fairs-cup-final-second-leg-valencia-dinamo-zagreb",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-26",
+    "effective": "1963-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0626-fairs-cup-final-second-leg-valencia-dinamo-zagreb",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1962-63 final, second leg: Valencia 2-0 Dinamo Zagreb, 26 June 1963, Estadio Luis Casanova, Valencia, attendance 55,000, referee Kevin Howley (England) (Mano 68', Nunez 78'). Valencia won 4-1 on aggregate and kept the Cup. Earlier rounds: quarter-finals Ferencvaros 2-1 Petrolul Ploiesti on aggregate, Bayern Munich 1-4 Dinamo Zagreb on aggregate, Valencia 6-2 Hibernian, Roma 3-2 Red Star Belgrade; semi-finals Dinamo Zagreb 3-1 Ferencvaros and Valencia 3-1 Roma (the Hibernian tie is a Scottish club and is named only in this list)."
+  },
+  {
+    "id": "press-1964-0625-fairs-cup-final-real-zaragoza-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-25",
+    "effective": "1964-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0625-fairs-cup-final-real-zaragoza-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1963-64 final, 25 June 1964 (the page prints 25 June), Camp Nou, Barcelona, attendance 50,000, referee Joaquim Fernandes de Campos (Portugal): Real Zaragoza 2-1 Valencia (Villa 40', Marcelino 83'; Urtiaga 42'). A single-match all-Spanish final. Semi-finals: Real Zaragoza beat Liege (Liege 1-0 on 22 April, Zaragoza 2-1 on 7 May, play-off 2-0 in Zaragoza on 28 May 1964); Valencia beat 1. FC Koln 4-3 on aggregate (4-1 on 6 May, Koln 2-0 on 14 May). The page prints no XIs."
+  },
+  {
+    "id": "press-1965-0623-fairs-cup-final-juventus-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-23",
+    "effective": "1965-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0623-fairs-cup-final-juventus-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1964-65 final, 23 June 1965, Stadio Comunale, Turin, attendance 30,000, referee Gottfried Dienst (Switzerland): Juventus 0-1 Ferencvaros (Fenyvesi 74'). Ferencvaros's first title. Semi-finals: Juventus beat Atletico Madrid after 3-1 and 1-3 (play-off 3-1 on 3 June 1965, Turin; first leg 19 May 1965 with Aragones 47' pen., 52', 61' and Combin for Juventus); the Manchester United-Ferencvaros semi-final (Ferencvaros won the play-off 2-1 on 16 June 1965) is a match v England and is not staged. The page prints no XIs."
+  },
+  {
+    "id": "press-1966-0914-fairs-cup-final-first-leg-barcelona-real-zaragoza",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-09-14",
+    "effective": "1966-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0914-fairs-cup-final-first-leg-barcelona-real-zaragoza",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1965-66 final, first leg: Barcelona 0-1 Real Zaragoza, 14 September 1966, 20:45, Camp Nou, Barcelona, attendance 50,000, referee Istvan Zsolt (Hungary) (Canario 40'). The page's XI headings are swapped. By scorers and managers: Zaragoza (manager Daucik): Yarza (captain); Irusquieta; Paco Santamaria; Severino Reija; Antonio Pais; Jose Luis Violeta; Canario; Eleuterio Santos; Marcelino Martinez; Juan Manuel Villa; Carlos Lapetra. Barcelona (manager Roque Olsen): Salvador Sadurni; Julio Cesar Benitez; Gallego; Eladio Silvestre; Ramon Montesinos; Antoni Torres; Pedro Zaballa; Lucien Muller; Jose Antonio Zaldua (captain); Josep Maria Fuste; Luis Vidal. Barcelona won the final 4-3 on aggregate."
+  },
+  {
+    "id": "press-1966-0921-fairs-cup-final-second-leg-real-zaragoza-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-09-21",
+    "effective": "1966-09-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0921-fairs-cup-final-second-leg-real-zaragoza-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-176: Inter-Cities Fairs Cup 1965-66 final, second leg: Real Zaragoza 2-4 Barcelona after extra time, 21 September 1966, 20:30, La Romareda, Zaragoza, attendance 33,000, referee Concetto Lo Bello (Italy) (Marcelino 24', 87'; Pujol 3', 85', 120', Zaballa 70'). Red cards: Canario and Antoni Torres, both 88'. By scorers: Barcelona (Roque Olsen): Salvador Sadurni; Alfonso (Foncho) Rodriguez; Gallego; Eladio Silvestre; Ramon Montesinos; Antoni Torres; Pedro Zaballa; Pedro Mas; Jose Antonio Zaldua (captain); Josep Maria Fuste; Lluis Pujol. Zaragoza (Ferdinand Daucik): Yarza (captain); Irusquieta; Paco Santamaria; Severino Reija; Antonio Pais; Violeta; Canario; Eleuterio Santos; Marcelino Martinez; Villa; Lapetra. The page's headings contradict its own scorers (it prints Pujol and Zaballa under the Zaragoza heading); assigned by scorers. Barcelona's third Fairs Cup; the 1965-66 semi-finals (Zaragoza 1-0, 1-2 and a 3-1 play-off v Leeds on 11 May 1966; Barcelona v Chelsea 2-0, 0-2, play-off 5-0 on 25 May 1966) are matches v England and are not staged."
+  },
+  {
+    "id": "press-1964-0617-european-nations-cup-semi-final-spain-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-17",
+    "effective": "1964-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0617-european-nations-cup-semi-final-spain-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964"
+    ],
+    "notes": "R-176: European Nations' Cup 1964, semi-final, 17 June 1964, 20:00, Santiago Bernabeu, Madrid, attendance 34,713, referee Arthur Blavier (Belgium): Spain 2-1 Hungary after extra time (Pereda 35', Amancio 112'; Bene 84')."
+  },
+  {
+    "id": "press-1964-0617-european-nations-cup-semi-final-denmark-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-17",
+    "effective": "1964-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0617-european-nations-cup-semi-final-denmark-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964"
+    ],
+    "notes": "R-176: European Nations' Cup 1964, semi-final, 17 June 1964, 22:30, Camp Nou, Barcelona, attendance 38,556, referee Concetto Lo Bello (Italy): Denmark 0-3 Soviet Union (Voronin 19', Ponedelnik 40', Ivanov 87'). The Soviet Union is staged under the period country russia."
+  },
+  {
+    "id": "press-1964-0620-european-nations-cup-third-place-hungary-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-20",
+    "effective": "1964-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0620-european-nations-cup-third-place-hungary-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964"
+    ],
+    "notes": "R-176: European Nations' Cup 1964, third-place match, 20 June 1964, 20:30, Camp Nou, Barcelona, attendance 3,869, referee Daniel Mellet (Switzerland): Hungary 3-1 Denmark after extra time (Bene 11', Novak 107' pen., 110'; Bertelsen 82')."
+  },
+  {
+    "id": "press-1964-0621-european-nations-cup-final-spain-soviet-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-21",
+    "effective": "1964-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0621-european-nations-cup-final-spain-soviet-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eurocopa_1964",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964"
+    ],
+    "notes": "R-176: European Nations' Cup final, 21 June 1964, 18:30, Santiago Bernabeu, Madrid, attendance 79,115, referee Arthur Holland (England): Spain 2-1 Soviet Union (Pereda 6', Marcelino 84'; Khusainov 8'). Spain (manager Jose Villalonga; Ferran Olivella captain): Jose Angel Iribar; Feliciano Rivilla; Isacio Calleja; Ignacio Zoco; Ferran Olivella; Josep Maria Fuste; Amancio Amaro; Jesus Maria Pereda; Marcelino Martinez; Luis Suarez; Carlos Lapetra. Soviet Union (manager Konstantin Beskov; Valentin Ivanov captain): Lev Yashin; Viktor Shustikov; Albert Shesterniov; Eduard Mudrik; Viktor Anichkin; Valeri Voronin; Aleksei Korneyev; Igor Chislenko; Valentin Ivanov; Viktor Ponedelnik; Galimzyan Khusainov. The es.wikipedia page notes that UEFA's line-up gives Olivella the shirt 3 but match pictures show the UEFA list is wrong. Spain's first European title; the en page's line-up link is dead, so the XIs are from es.wikipedia."
+  },
+  {
+    "id": "press-1963-1101-european-nations-cup-1964-qualifying-preliminary-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-01",
+    "effective": "1963-11-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain",
+        "romania",
+        "denmark",
+        "malta",
+        "netherlands",
+        "switzerland",
+        "italy",
+        "turkey",
+        "serbia",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1101-european-nations-cup-1964-qualifying-preliminary-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964_qualifying"
+    ],
+    "notes": "R-176: European Nations' Cup 1964 qualifying, preliminary round (scores only; the page prints no leg dates, scorers or venues, so the event sits on a season date): Norway 0-2 Sweden and Sweden 1-1 Norway (Sweden 3-1); Denmark 6-1 Malta and Malta 1-3 Denmark (9-2); Spain 6-0 Romania and Romania 1-3 Spain (Spain 7-3); Yugoslavia 3-2 Belgium and Belgium 0-1 Yugoslavia (4-2); Bulgaria 3-1 Portugal, Portugal 1-3 Bulgaria and a replay Bulgaria 1-0 Portugal (Bulgaria won; the page prints the aggregate 5-4); Netherlands 3-1 Switzerland and Switzerland 1-1 Netherlands (4-2); East Germany 2-1 Czechoslovakia and Czechoslovakia 1-1 East Germany (3-2); Italy 6-0 Turkey and Turkey 0-1 Italy (7-0). Greece v Albania was a walkover for Albania after Greece withdrew; Austria, Luxembourg and the Soviet Union had byes. Ties v England, Scotland, Wales, Northern Ireland and Ireland are not staged."
+  },
+  {
+    "id": "press-1964-0101-european-nations-cup-1964-qualifying-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-01-01",
+    "effective": "1964-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia",
+        "sweden",
+        "denmark",
+        "luxembourg",
+        "netherlands",
+        "bulgaria",
+        "france",
+        "russia",
+        "italy",
+        "germany",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0101-european-nations-cup-1964-qualifying-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964_qualifying"
+    ],
+    "notes": "R-176: European Nations' Cup 1964 qualifying, round of 16 (scores only, no dates): Yugoslavia 0-0 Sweden and Sweden 3-2 Yugoslavia (Sweden 3-2); Denmark 4-0 Albania and Albania 0-1 Denmark (4-1); Netherlands 1-1 Luxembourg and Luxembourg 2-1 Netherlands (Luxembourg 3-2); Bulgaria 1-0 France and France 3-1 Bulgaria (France 3-2); Soviet Union 2-0 Italy and Italy 1-1 Soviet Union (3-1); East Germany 1-2 Hungary and Hungary 3-3 East Germany (Hungary 5-4)."
+  },
+  {
+    "id": "press-1964-0301-european-nations-cup-1964-qualifying-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-03-01",
+    "effective": "1964-03-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "denmark",
+        "france",
+        "hungary",
+        "sweden",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0301-european-nations-cup-1964-qualifying-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1964_qualifying"
+    ],
+    "notes": "R-176: European Nations' Cup 1964 qualifying, quarter-finals (scores only; the quarter-final dates are not on the page read): Luxembourg 3-3 Denmark, Denmark 2-2 Luxembourg and a replay Denmark 1-0 Luxembourg (Denmark won, aggregate 6-5 on the page); France 1-3 Hungary and Hungary 2-1 France (Hungary 5-2); Sweden 1-1 Soviet Union and Soviet Union 3-1 Sweden (Soviet Union 4-2). Spain v Republic of Ireland (the fourth quarter-final) is not staged."
+  },
+  {
+    "id": "press-1963-0624-copa-del-generalisimo-final-barcelona-real-zaragoza",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-24",
+    "effective": "1963-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0624-copa-del-generalisimo-final-barcelona-real-zaragoza",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-176: Copa del Generalisimo 1963 final, 24 June 1963, 19:00, Camp Nou, Barcelona, attendance 90,000, referee Jose Luis Lopez Zaballa: FC Barcelona 3-1 Real Zaragoza (Pereda 9', Kocsis 18', Zaldua 59'; Villa 61'). Barcelona (manager Jose Gonzalvo; Joan Segarra captain): Jose Manuel Pesudo; Rodri; Ferran Olivella; Sigfrid Gracia; Joan Segarra; Jesus Garay; Pedro Zaballa; Marti Verges; Jose Antonio Zaldua; Sandor Kocsis; Pereda. Zaragoza (manager Cesar Rodriguez; Enrique Yarza captain): Enrique Yarza; Juan Zubiaurre; Paco Santamaria; Joaquin Cortizo; Santiago Isasi; Pepin; Joaquin Murillo; Sigifredo Martinez; Marcelino; Juan Manuel Villa; Carlos Lapetra."
+  },
+  {
+    "id": "press-1964-0705-copa-del-generalisimo-final-real-zaragoza-atletico-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-07-05",
+    "effective": "1964-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0705-copa-del-generalisimo-final-real-zaragoza-atletico-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-176: Copa del Generalisimo 1964 final, 5 July 1964, Santiago Bernabeu, Madrid, attendance 75,000, referee Felix Birigay: Real Zaragoza 2-1 Atletico Madrid (Lapetra 18', Villa 33'; Cardona 71'). Zaragoza (manager Luis Bello; Enrique Yarza captain): Yarza; Joaquin Cortizo; Paco Santamaria; Severino Reija; Santiago Isasi; Pepin; Canario; Eleuterio Santos; Marcelino; Juan Manuel Villa; Carlos Lapetra. Atletico (manager Sabino Barinaga; Enrique Collar captain): Edgardo Madinabeytia; Feliciano Rivilla; Jorge Griffa; Isacio Calleja; Ramiro; Jesus Glaria; Jesus Martinez Jayo; Jose Cardona; Miguel Jones; Adelardo; Enrique Collar."
+  },
+  {
+    "id": "press-1965-0704-copa-del-generalisimo-final-atletico-madrid-real-zaragoza",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-07-04",
+    "effective": "1965-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0704-copa-del-generalisimo-final-atletico-madrid-real-zaragoza",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-176: Copa del Generalisimo 1965 final, 4 July 1965, Santiago Bernabeu, Madrid, attendance 90,000, referee Gaspar Pintado: Atletico Madrid 1-0 Real Zaragoza (Cardona 65'). Atletico (manager Otto Bumbel; Enrique Collar captain): Edgardo Madinabeytia; Feliciano Rivilla; Jorge Griffa; Isacio Calleja; Manuel Ruiz Sosa; Jesus Glaria; Jose Armando Ufarte; Jose Cardona; Jorge Alberto Mendonca; Adelardo; Enrique Collar. Zaragoza (manager Roque Olsen; Yarza captain): Enrique Yarza; Juan Zubiaurre; Paco Santamaria; Severino Reija; Eduardo Enderiz; Jose Luis Violeta; Canario; Eleuterio Santos; Marcelino; Juan Manuel Villa; Carlos Lapetra. The page's headings are out of order; matched by the scorer (Cardona) and the managers."
+  },
+  {
+    "id": "press-1966-0529-copa-del-generalisimo-final-real-zaragoza-athletic-bilbao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-29",
+    "effective": "1966-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0529-copa-del-generalisimo-final-real-zaragoza-athletic-bilbao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_del_General%C3%ADsimo_final"
+    ],
+    "notes": "R-176: Copa del Generalisimo 1966 final, 29 May 1966, Santiago Bernabeu, Madrid, attendance 95,000, referee Felix Birigay: Real Zaragoza 2-0 Athletic Bilbao (Villa 26', Lapetra 41'). Zaragoza (manager Ferdinand Daucik; Lapetra captain): Enrique Yarza; Jose Ramon Irusquieta; Paco Santamaria; Severino Reija; Antonio Pais; Jose Luis Violeta; Canario; Eleuterio Santos; Marcelino; Juan Manuel Villa; Carlos Lapetra. Athletic (manager Agustin Gainza; Luis Maria Zugazaga captain): Jose Angel Iribar; Luis Maria Zugazaga; Juan Maria Zorriketa; Ramon Senarriaga; Fidel Uriarte; Jose Larrauri; Koldo Aguirre; Jose Argoitia; Anton Arieta; Pedro Lavin; Txetxu Rojo. The page's headings are swapped (it lists Villa and Lapetra under the Athletic heading); assigned by scorers and managers."
+  },
+  {
+    "id": "press-1963-0629-german-championship-final-borussia-dortmund-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-29",
+    "effective": "1963-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0629-german-championship-final-borussia-dortmund-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_German_football_championship"
+    ],
+    "notes": "R-176: German championship final 1963, 29 June 1963, Neckarstadion, Stuttgart, attendance 75,000, referee Kurt Tschenscher (Mannheim): Borussia Dortmund 3-1 1. FC Koln (Kurrat 9', Wosab 57', Schmidt 65'; Schnellinger 73'). Dortmund (manager Hermann Eppenhoff; Wilhelm Burgsmuller captain): Wessel; Burgsmuller; Paul; Geisler; Bracht; Kurrat; Wosab; Schmidt; Schutz; Konietzka; Cyliax. Koln (manager Zlatko Cajkovski; Schafer captain): Ewert; Pott; Wilden; Schnellinger; Benthaus; Sturm; Thielen; Schafer; Regh; Ripkens; Hornig. The last German championship before the Bundesliga. Final-round groups: Group 1 Koln 6 games, 4W 2D 0L, 29:12, 10 points; Nurnberg 3W 2D 1L, 19:12, 8; Hertha BSC 1W 1D 4L, 8:19, 3; Kaiserslautern 0W 3D 3L, 7:20, 3. Group 2 Dortmund 4W 1D 1L, 15:7, 9; 1860 Munich 3W 0D 3L, 10:12, 6; Borussia Neunkirchen 2W 2D 2L, 8:11, 6; Hamburg 1W 1D 4L, 7:10, 3."
+  },
+  {
+    "id": "press-1964-0613-dfb-pokal-final-eintracht-frankfurt-1860-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-13",
+    "effective": "1964-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0613-dfb-pokal-final-eintracht-frankfurt-1860-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_DFB-Pokal"
+    ],
+    "notes": "R-176: DFB-Pokal final 1964, 13 June 1964, 16:00, Neckarstadion, Stuttgart, attendance 45,000, referee Johannes Malka (Herten): Eintracht Frankfurt 0-2 1860 Munich (Kohlars 43', Brunnenmeier 63'). The page prints no XIs."
+  },
+  {
+    "id": "press-1965-0522-dfb-pokal-final-borussia-dortmund-alemannia-aachen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-22",
+    "effective": "1965-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0522-dfb-pokal-final-borussia-dortmund-alemannia-aachen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_DFB-Pokal"
+    ],
+    "notes": "R-176: DFB-Pokal final 1965, 22 May 1965, 16:00, Niedersachsenstadion, Hanover, attendance 55,000, referee Rudibert Jacobi (Heidelberg): Borussia Dortmund 2-0 Alemannia Aachen (Alfred Schmidt 10', Emmerich 18'). The page prints no XIs."
+  },
+  {
+    "id": "press-1966-0604-dfb-pokal-final-meidericher-sv-bayern-munich",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-04",
+    "effective": "1966-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0604-dfb-pokal-final-meidericher-sv-bayern-munich",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_DFB-Pokal"
+    ],
+    "notes": "R-176: DFB-Pokal final 1966, 4 June 1966, 16:00, Waldstadion, Frankfurt, attendance 60,000, referee Gerhard Schulenburg (Hamburg): Meidericher SV 2-4 Bayern Munich (Mielke 28', Heidemann 72' pen.; Ohlhauser 31', Brenninger 56', 77' pen., Beckenbauer 82'). The page prints no XIs."
+  },
+  {
+    "id": "press-1964-1101-coppa-italia-final-replay-roma-torino",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-11-01",
+    "effective": "1964-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1101-coppa-italia-final-replay-roma-torino",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Coppa_Italia"
+    ],
+    "notes": "R-176: Coppa Italia 1963-64 final: Roma 0-0 Torino after extra time on 6 September 1964, Stadio Olimpico, Rome, referee Giulio Campanati; replay 1 November 1964, Stadio Olimpico Grande Torino, Turin: Torino 0-1 Roma (Bruno Nicole 85'), referee Campanati. The page prints no attendance or XIs."
+  },
+  {
+    "id": "press-1965-0829-coppa-italia-final-juventus-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-08-29",
+    "effective": "1965-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0829-coppa-italia-final-juventus-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Coppa_Italia"
+    ],
+    "notes": "R-176: Coppa Italia 1964-65 final, 29 August 1965, 21:00, Stadio Olimpico, Rome, referee Alessandro D'Agostini: Juventus 1-0 Inter (Menichelli 15'). The page prints no attendance or XIs."
+  },
+  {
+    "id": "press-1966-0519-coppa-italia-final-fiorentina-catanzaro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-19",
+    "effective": "1966-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0519-coppa-italia-final-fiorentina-catanzaro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia"
+    ],
+    "notes": "R-176: Coppa Italia 1965-66 final, 19 May 1966, Stadio Olimpico, Rome, referee Antonio Sbardella: Fiorentina 2-1 Catanzaro after extra time (Hamrin 30', Bertini 119' pen.; Marchioro 47'). The page prints no attendance or XIs."
+  },
+  {
+    "id": "press-1963-0630-serie-a-1962-63-inter-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-serie-a-1962-63-inter-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Serie_A"
+    ],
+    "notes": "R-176: 1962-63 Serie A final table (P W D L GF GA Pts): Internazionale 34 19 11 4 56 20 49; Juventus 34 18 9 7 50 25 45; Milan 34 15 13 6 53 27 43; Bologna 34 17 8 9 58 39 42; Roma 34 13 14 7 57 32 40; Fiorentina 34 15 8 11 52 32 38; Vicenza 34 13 10 11 35 35 36; Atalanta 34 12 10 12 43 44 34; SPAL 34 12 10 12 36 38 34; Torino 34 12 10 12 34 38 34; Sampdoria 34 11 8 15 41 50 30; Modena 34 10 10 14 36 47 30; Mantova 34 8 14 12 34 46 30; Catania 34 10 10 14 35 56 30; Genoa 34 9 10 15 32 48 28; Napoli 34 9 9 16 35 59 27; Venezia 34 6 10 18 36 51 22; Palermo 34 5 10 19 18 54 20. Champions Internazionale; Napoli, Venezia and Palermo relegated. Top scorers Harald Nielsen (Bologna) and Pedro Manfredini (Roma), 19 goals each. The page does not name the champions' coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-serie-a-1963-64-bologna-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-serie-a-1963-64-bologna-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Serie_A"
+    ],
+    "notes": "R-176: 1963-64 Serie A final table (P W D L GF GA Pts): Bologna 34 22 10 2 54 18 54; Internazionale 34 23 8 3 54 21 54; Milan 34 21 9 4 58 28 51; Fiorentina 34 14 10 10 43 27 38; Juventus 34 14 10 10 49 37 38; Vicenza 34 13 10 11 34 36 36; Torino 34 9 17 8 32 32 35; Genoa 34 10 10 14 33 34 30; Lazio 34 9 12 13 21 24 30; Catania 34 9 12 13 32 44 30; Atalanta 34 7 16 11 26 43 30; Roma 34 9 11 14 43 44 29; Mantova 34 6 17 11 28 39 29; Messina 34 9 10 15 25 46 28; Sampdoria 34 10 7 17 38 50 27; Modena 34 6 15 13 29 42 27; SPAL 34 6 12 16 28 39 24; Bari 34 6 10 18 20 43 22. Bologna and Internazionale finished level on 54 points and Bologna won the championship play-off 2-0 on 7 June 1964 at the Stadio Olimpico, Rome (Facchetti o.g. 75', Harald Nielsen 82'; referee Concetto Lo Bello). Modena, SPAL and Bari relegated (Modena also lost the relegation tie-breaker 0-2 to Sampdoria). Top scorer Harald Nielsen (Bologna), 21. The page does not name Bologna's coach. As printed, Inter's 23 wins, 8 draws, 3 losses and Bologna's 22-10-2 both give 54 points. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-serie-a-1964-65-inter-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-serie-a-1964-65-inter-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Serie_A"
+    ],
+    "notes": "R-176: 1964-65 Serie A final table (P W D L GF GA Pts): Internazionale 34 22 10 2 68 29 54; Milan 34 21 9 4 52 23 51; Torino 34 16 12 6 48 27 44; Fiorentina 34 16 9 9 52 37 41; Juventus 34 15 11 8 43 24 41; Bologna 34 11 12 11 43 42 34; Cagliari 34 13 8 13 33 35 34; Catania 34 12 8 14 46 51 32; Foggia 34 10 11 13 26 30 31; Roma 34 8 15 11 29 35 31; Varese 34 8 14 12 28 37 30; Vicenza 34 10 10 14 33 44 30; Atalanta 34 7 16 11 19 28 30; Lazio 34 8 13 13 25 38 29; Sampdoria 34 9 11 14 19 30 29; Genoa 34 8 12 14 30 46 28; Messina 34 7 8 19 26 44 22; Mantova 34 7 7 20 20 40 21. Champions Internazionale; Genoa, Messina and Mantova relegated. Top scorers Sandro Mazzola (Inter) and Alberto Orlando (Fiorentina), 17 each. The page does not name the champions' coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-serie-a-1965-66-inter-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-serie-a-1965-66-inter-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A"
+    ],
+    "notes": "R-176: 1965-66 Serie A final table (P W D L GF GA Pts): Internazionale 34 20 10 4 70 28 50; Bologna 34 19 8 7 60 37 46; Napoli 34 17 11 6 44 27 45; Fiorentina 34 16 11 7 45 22 43; Juventus 34 13 16 5 38 23 42; Vicenza 34 13 14 7 44 34 40; Milan 34 13 12 9 43 33 38; Roma 34 13 10 11 28 31 36; Brescia 34 12 8 14 43 44 32; Torino 34 9 13 12 31 34 31; Cagliari 34 10 10 14 36 37 30; Foggia 34 8 13 13 22 30 29; Lazio 34 8 13 13 28 41 29; Atalanta 34 9 11 14 24 37 29; SPAL 34 9 10 15 38 45 28; Sampdoria 34 9 9 16 27 47 27; Catania 34 5 12 17 24 56 22; Varese 34 2 11 21 23 62 15. Champions Internazionale; Sampdoria, Catania and Varese relegated. Top scorer Luis Vinicio (Vicenza), 25. The page does not name the champions' coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1963-0630-la-liga-1962-63-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-la-liga-1962-63-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_La_Liga"
+    ],
+    "notes": "R-176: 1962-63 La Liga final table (P W D L GF GA Pts): Real Madrid 30 23 3 4 83 33 49; Atletico Madrid 30 14 9 7 61 36 37; Oviedo 30 15 3 12 52 46 33; Valladolid 30 15 3 12 51 53 33; Zaragoza 30 14 4 12 54 39 32; Barcelona 30 11 9 10 45 36 31; Valencia 30 14 3 13 49 36 31; Elche 30 11 7 12 48 59 29; Real Betis 30 12 4 14 41 47 28; Atletico Bilbao 30 10 8 12 41 40 28; Sevilla 30 11 5 14 40 55 27; Cordoba 30 12 3 15 35 39 27; Mallorca 30 11 4 15 47 57 26; Deportivo La Coruna 30 11 3 16 33 48 25; Osasuna 30 9 6 15 39 50 24; Malaga 30 8 4 18 25 70 20. Champions Real Madrid. Osasuna and Malaga relegated directly; Mallorca and Deportivo La Coruna lost the relegation play-offs (Espanyol beat Mallorca, Levante beat Deportivo). Pichichi Ferenc Puskas (Real Madrid), 26. The page does not name Real Madrid's coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-la-liga-1963-64-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-la-liga-1963-64-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_La_Liga"
+    ],
+    "notes": "R-176: 1963-64 La Liga final table (P W D L GF GA Pts): Real Madrid 30 22 2 6 61 23 46; Barcelona 30 19 4 7 74 38 42; Real Betis 30 15 7 8 47 36 37; Zaragoza 30 14 6 10 52 42 34; Elche 30 13 7 10 35 31 33; Valencia 30 16 0 14 53 47 32; Atletico Madrid 30 10 9 11 37 34 29; Atletico Bilbao 30 12 5 13 43 40 29; Sevilla 30 9 11 10 33 38 29; Levante 30 10 7 13 43 56 27; Cordoba 30 10 6 14 32 38 26; Murcia 30 11 4 15 41 54 26; Espanyol 30 10 5 15 34 47 25; Oviedo 30 10 5 15 27 42 25; Pontevedra 30 8 5 17 30 45 21; Valladolid 30 7 5 18 27 58 19. Champions Real Madrid. Pontevedra and Valladolid relegated (Espanyol and Oviedo in the relegation play-off places). Pichichi Ferenc Puskas (Real Madrid), 21. The page does not name the coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-la-liga-1964-65-real-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-la-liga-1964-65-real-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_La_Liga"
+    ],
+    "notes": "R-176: 1964-65 La Liga final table (P W D L GF GA Pts): Real Madrid 30 21 5 4 64 18 47; Atletico Madrid 30 20 3 7 58 27 43; Zaragoza 30 19 2 9 60 37 40; Valencia 30 17 4 9 59 37 38; Cordoba 30 16 3 11 36 34 35; Barcelona 30 14 4 12 59 41 32; Atletico Bilbao 30 13 6 11 36 41 32; Elche 30 14 3 13 38 43 31; Las Palmas 30 11 7 12 36 43 29; Sevilla 30 11 4 15 38 50 26; Espanyol 30 12 1 17 37 39 25; Real Betis 30 8 7 15 33 45 23; Murcia 30 5 13 12 28 49 23; Levante 30 8 5 17 37 51 21; Oviedo 30 7 6 17 22 54 20; Deportivo La Coruna 30 6 3 21 18 50 15. Champions Real Madrid; Murcia, Levante, Oviedo and Deportivo La Coruna relegated. Pichichi Cayetano Re (Barcelona): the page gives 26 goals in the infobox and 25 in the Pichichi table. The page does not name the coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-la-liga-1965-66-atletico-madrid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-la-liga-1965-66-atletico-madrid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_La_Liga"
+    ],
+    "notes": "R-176: 1965-66 La Liga final table (P W D L GF GA Pts): Atletico Madrid 30 18 8 4 54 20 44; Real Madrid 30 19 5 6 53 30 43; Barcelona 30 16 6 8 51 27 38; Zaragoza 30 14 8 8 47 29 36; Atletico Bilbao 30 14 6 10 43 32 34; Elche 30 12 8 10 36 37 32; Pontevedra 30 13 5 12 31 34 31; Sevilla 30 9 9 12 27 38 27; Valencia 30 11 5 14 40 35 27; Las Palmas 30 9 8 13 32 39 26; Cordoba 30 10 5 15 34 42 25; Espanyol 30 7 10 13 31 48 24; Malaga 30 8 8 14 24 37 24; Sabadell 30 10 3 17 30 46 23; Mallorca 30 9 5 16 40 55 23; Real Betis 30 7 9 14 36 60 23. Champions Atletico Madrid; Malaga, Mallorca and Real Betis relegated (Sabadell won its relegation play-off). Pichichi Vava II (Elche), 19. The page does not name the coach. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-bundesliga-1963-64-koln-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-bundesliga-1963-64-koln-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Bundesliga"
+    ],
+    "notes": "R-176: 1963-64 Bundesliga, the first season final table (P W D L GF GA Pts): 1. FC Koln 30 17 11 2 78 40 45; Meidericher SV 30 13 13 4 60 36 39; Eintracht Frankfurt 30 16 7 7 65 41 39; Borussia Dortmund 30 14 5 11 73 57 33; VfB Stuttgart 30 13 7 10 48 40 33; Hamburger SV 30 11 10 9 69 60 32; 1860 Munich 30 11 9 10 66 50 31; Schalke 04 30 12 5 13 51 53 29; 1. FC Nurnberg 30 11 7 12 45 56 29; Werder Bremen 30 10 8 12 53 62 28; Eintracht Braunschweig 30 11 6 13 36 49 28; 1. FC Kaiserslautern 30 10 6 14 48 69 26; Karlsruher SC 30 8 8 14 42 55 24; Hertha BSC 30 9 6 15 45 65 24; Preussen Munster 30 7 9 14 34 52 23; 1. FC Saarbrucken 30 6 5 19 44 72 17. Champions 1. FC Koln (coach Georg Knopfle). Preussen Munster and Saarbrucken relegated. Top scorer Uwe Seeler (Hamburger SV), 30 goals. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-bundesliga-1964-65-werder-bremen-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-bundesliga-1964-65-werder-bremen-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Bundesliga"
+    ],
+    "notes": "R-176: 1964-65 Bundesliga final table (P W D L GF GA Pts): Werder Bremen 30 15 11 4 54 29 41; 1. FC Koln 30 14 10 6 66 45 38; Borussia Dortmund 30 15 6 9 67 48 36; 1860 Munich 30 14 7 9 70 50 35; Hannover 96 30 13 7 10 48 42 33; 1. FC Nurnberg 30 11 10 9 44 38 32; Meidericher SV 30 12 8 10 46 48 32; Eintracht Frankfurt 30 11 7 12 50 58 29; Eintracht Braunschweig 30 10 8 12 42 47 28; Borussia Neunkirchen 30 9 9 12 44 48 27; Hamburger SV 30 11 5 14 46 56 27; VfB Stuttgart 30 9 8 13 46 50 26; 1. FC Kaiserslautern 30 11 3 16 41 53 25; Hertha BSC 30 7 11 12 40 62 25; Karlsruher SC 30 9 6 15 47 62 24; Schalke 04 30 7 8 15 45 60 22. Champions Werder Bremen (coach Willi Multhaup). Hertha BSC relegated (the page marks only Hertha; Hannover 96 and Borussia Neunkirchen were promoted from the 1963-64 groups). Top scorer Rudolf Brunnenmeier (1860 Munich), 24 goals. Tasmania Berlin joined for 1965-66 so that Berlin had a club. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-bundesliga-1965-66-1860-munich-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-bundesliga-1965-66-1860-munich-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "R-176: 1965-66 Bundesliga final table (P W D L GF GA Pts): 1860 Munich 34 20 10 4 80 40 50; Borussia Dortmund 34 19 9 6 70 36 47; Bayern Munich 34 20 7 7 71 38 47; Werder Bremen 34 21 3 10 76 40 45; 1. FC Koln 34 19 6 9 74 41 44; 1. FC Nurnberg 34 14 11 9 54 43 39; Eintracht Frankfurt 34 16 6 12 64 46 38; Meidericher SV 34 14 8 12 70 48 36; Hamburger SV 34 13 8 13 64 52 34; Eintracht Braunschweig 34 11 12 11 49 49 34; VfB Stuttgart 34 13 6 15 42 48 32; Hannover 96 34 11 8 15 59 57 30; Borussia Monchengladbach 34 9 11 14 57 68 29; Schalke 04 34 10 7 17 33 55 27; 1. FC Kaiserslautern 34 8 10 16 42 65 26; Karlsruher SC 34 9 6 19 35 71 24; Borussia Neunkirchen 34 9 4 21 32 82 22; Tasmania Berlin 34 2 4 28 15 108 8. Champions 1860 Munich (coach Max Merkel). Borussia Neunkirchen and Tasmania Berlin relegated. Top scorer Lothar Emmerich (Borussia Dortmund), 31 goals. Tasmania Berlin's 8 points is the lowest total in the Bundesliga. Table checked in code: W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1963-0630-primeira-divisao-1962-63-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-primeira-divisao-1962-63-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-176: 1962-63 Primeira Divisao final table (P W D L GF GA Pts, top four only): Benfica 26 23 2 1 81 25 48; Porto 26 19 4 3 61 24 42; Sporting CP 26 18 2 6 71 31 38; Belenenses 26 16 4 6 47 30 36. Champions Benfica; Atletico CP and Feirense relegated. The top scorer is not named on the page. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-primeira-divisao-1963-64-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-primeira-divisao-1963-64-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-176: 1963-64 Primeira Divisao final table (P W D L GF GA Pts, top four only): Benfica 26 21 4 1 103 26 46; Porto 26 16 8 2 51 20 40; Sporting CP 26 13 8 5 49 26 34; Vitoria de Guimaraes 26 16 2 8 62 42 34. Champions Benfica; Olhanense and Barreirense relegated. Top scorer Eusebio, 28 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-primeira-divisao-1964-65-benfica-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-primeira-divisao-1964-65-benfica-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-176: 1964-65 Primeira Divisao final table (P W D L GF GA Pts, top four only): Benfica 26 19 5 2 88 21 43; Porto 26 17 3 6 47 27 37; CUF Barreiro 26 15 5 6 49 29 35; Academica 26 16 2 8 58 40 34. Champions Benfica; Seixal and Torreense relegated. Top scorer Eusebio, 28 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-primeira-divisao-1965-66-sporting-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-primeira-divisao-1965-66-sporting-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "R-176: 1965-66 Primeira Divisao final table (P W D L GF GA Pts, top four only): Sporting CP 26 18 6 2 70 21 42; Benfica 26 18 5 3 73 30 41; Porto 26 14 6 6 41 25 34; Vitoria de Guimaraes 26 14 5 7 58 47 33. Champions Sporting CP; Lusitano de Evora and Barreirense relegated. The top scorer is not named on the page. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1963-0630-division-1-1962-63-monaco-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-division-1-1962-63-monaco-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_French_Division_1"
+    ],
+    "notes": "R-176: 1962-63 French Division 1 final table (P W D L GF GA Pts, top four only): Monaco 38 20 10 8 77 44 50; Reims 38 19 9 10 79 52 47; Sedan 38 19 8 11 68 46 46; Bordeaux 38 15 15 8 63 38 45. Champions Monaco; Grenoble, Nancy, Montpellier and Marseille relegated. Top scorer Serge Masnaghetti (Valenciennes), 35 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-division-1-1964-65-nantes-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-division-1-1964-65-nantes-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_French_Division_1"
+    ],
+    "notes": "R-176: 1964-65 French Division 1 final table (P W D L GF GA Pts, top four only): Nantes 34 16 11 7 66 45 43; Bordeaux 34 16 9 9 43 32 41; Valenciennes 34 14 12 8 52 30 40; Rennes 34 15 8 11 67 48 38. Champions Nantes; Toulon relegated. Top scorer Jacques Simon (Nantes), 24 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-division-1-1965-66-nantes-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-division-1-1965-66-nantes-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+    ],
+    "notes": "R-176: 1965-66 French Division 1 final table (P W D L GF GA Pts, top four only): Nantes 38 26 8 4 84 36 60; Bordeaux 38 22 9 7 84 36 53; Valenciennes 38 19 14 5 58 44 52; Toulouse 38 19 8 11 61 46 46. Champions Nantes; Cannes and Red Star relegated. Top scorer Philippe Gondet (Nantes), 36 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1963-0630-eredivisie-1962-63-psv-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-eredivisie-1962-63-psv-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Eredivisie"
+    ],
+    "notes": "R-176: 1962-63 Eredivisie final table (P W D L GF GA Pts, top four only): PSV Eindhoven 30 17 8 5 67 38 42; Ajax 30 17 5 8 73 41 39; Sparta Rotterdam 30 17 5 8 60 38 39; Feyenoord 30 14 9 7 58 40 37. Champions PSV Eindhoven; Willem II and De Volewijckers relegated. Top scorer Pierre Kerkhofs (PSV), 22 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-eredivisie-1963-64-dws-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-eredivisie-1963-64-dws-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Eredivisie"
+    ],
+    "notes": "R-176: 1963-64 Eredivisie final table (P W D L GF GA Pts, top four only): DWS 30 19 5 6 58 28 43; PSV Eindhoven 30 18 5 7 66 42 41; SC Enschede 30 14 11 5 63 45 39; Feyenoord 30 16 5 9 77 33 37. Champions DWS; Blauw-Wit Amsterdam and Volendam relegated. Top scorer Frans Geurtsen (DWS), 28 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-eredivisie-1964-65-feyenoord-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-eredivisie-1964-65-feyenoord-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Eredivisie"
+    ],
+    "notes": "R-176: 1964-65 Eredivisie final table (P W D L GF GA Pts, top four only): Feyenoord 30 21 3 6 77 30 45; DWS 30 15 10 5 55 28 40; ADO Den Haag 30 13 7 10 37 32 33; PSV Eindhoven 30 13 7 10 48 45 33. Champions Feyenoord (the page spells it Feijenoord); Sittardia and NAC relegated. Top scorer Frans Geurtsen (DWS), 23 goals. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-eredivisie-1965-66-ajax-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-eredivisie-1965-66-ajax-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "R-176: 1965-66 Eredivisie final table (P W D L GF GA Pts, top four only): Ajax 30 24 4 2 79 25 52; Feyenoord 30 21 3 6 65 30 45; ADO Den Haag 30 15 9 6 72 37 39; DWS 30 15 6 9 48 30 36. Champions Ajax; Heracles relegated. Top scorer Piet Kruiver (Feyenoord), 23 goals (the page also prints Willy van der Kuijlen with the same count). Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1963-0630-belgian-first-division-1962-63-standard-liege-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-belgian-first-division-1962-63-standard-liege-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Belgian_First_Division"
+    ],
+    "notes": "R-176: 1962-63 Belgian First Division final table (P W D L GF GA Pts, top four only): Standard Liege 30 20 4 6 51 21 44; Royal Antwerp 30 19 2 9 57 44 40; Anderlecht 30 15 7 8 54 34 37; Gent 30 15 4 11 55 52 34. Champions Standard Liege; Union Saint-Gilloise and Charleroi-Marchienne relegated (the second is inferred from the table layout on the page). Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1964-0630-belgian-first-division-1963-64-anderlecht-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-belgian-first-division-1963-64-anderlecht-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Belgian_First_Division"
+    ],
+    "notes": "R-176: 1963-64 Belgian First Division final table (P W D L GF GA Pts, top four only): Anderlecht 30 18 9 3 77 28 45; Beringen 30 16 9 5 49 30 41; Standard Liege 30 16 8 6 58 28 40; Beerschot 30 12 13 5 47 26 37. Champions Anderlecht; Turnhout (expelled for corruption), Berchem Sport and Mechelen relegated. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1965-0630-belgian-first-division-1964-65-anderlecht-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-belgian-first-division-1964-65-anderlecht-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Belgian_First_Division"
+    ],
+    "notes": "R-176: 1964-65 Belgian First Division final table (P W D L GF GA Pts, top four only): Anderlecht 30 24 3 3 87 22 51; Standard Liege 30 15 9 6 50 34 39; Beerschot 30 14 7 9 51 27 35; Tilleur 30 12 10 8 63 47 34. Champions Anderlecht; Union Saint-Gilloise relegated. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
+  },
+  {
+    "id": "press-1966-0630-belgian-first-division-1965-66-anderlecht-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-belgian-first-division-1965-66-anderlecht-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "R-176: 1965-66 Belgian First Division final table (P W D L GF GA Pts, top four only): Anderlecht 30 21 5 4 88 18 47; Sint-Truiden 30 18 4 8 43 29 40; Standard Liege 30 16 8 6 47 24 40; Beerschot 30 15 9 6 45 29 39. Champions Anderlecht; Berchem Sport and Cercle Brugge relegated. Only the top four rows were read. Table checked in code: W+D+L=games, 2W+D=points, points in order; no defects. Dated by season: the page read prints no final-day date."
   }
 ]

@@ -35,3 +35,22 @@ Every tie v England (Everton, Ipswich, Liverpool, Manchester United, Leeds, Chel
 1. League seasons 1962-66 for Austria, Switzerland, Hungary, Yugoslavia, USSR, Czechoslovakia plus the Taca de Portugal and Coupe de France finals.
 2. Cup Winners' Cup 1962-63 and 1964-65 ties (non-English) and Fairs Cup rounds 1962-66 (non-English, non-Scottish).
 3. Club records for 1. FC Koln, Penarol, Dukla Prague, Gornik Zabrze, Dinamo Zagreb, Ferencvaros squads (Fairs 1965 XIs from the final page).
+
+## Fold (R-176, 2026-12-02)
+- `incoming/R-176/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 164 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 110 new, 0 identical, 9 differing, 0 squads unioned
+- `seasons/1962-63/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1963-64/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1964-65/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `bruno-mora-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gianni-rivera-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `istvan-nagy-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jair-da-costa-1940` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `laszlo-bodor-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mario-david-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `milutin-soskic-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `severino-reija-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vladica-kovacevic-1940` differs from the top-level record (top-level kept, sources/notes merged)
