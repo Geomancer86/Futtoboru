@@ -8949,5 +8949,45 @@
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_League_of_Ireland"
     ],
     "notes": "R-117: Dublin-area club in the League of Ireland 1923-24 to 1924-25. Founding year, ground and history not sourced: no club page read (League season pages only)."
+  },
+  {
+    "id": "sk-admira-wien",
+    "name": "Admira Wien",
+    "fullName": "Sportklub Admira Wien",
+    "founded": 1905,
+    "country": "austria",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Admira_Wacker_M%C3%B6dling",
+      "https://en.wikipedia.org/wiki/Mitropa_Cup"
+    ],
+    "notes": "R-122: founded 17 June 1905 in Jedlesee (Vienna) as a merger of Burschenschaft Einigkeit and Sportklub Vindobona (page). Austrian champions 1926-27, 1927-28, 1931-32 and 1933-34 (the page also lists 1935-36 and 1936-37) and Austrian Cup winners 1927-28, 1931-32 and 1933-34; Mitropa Cup runners-up in 1934 (3-2 home, 1-5 away to Bologna). Admira and Wacker merged only in 1971. Ground names and capacities of the 1920s-30s are not on the page."
+  },
+  {
+    "id": "viktoria-zizkov",
+    "name": "Viktoria Zizkov",
+    "fullName": "SK Viktoria Zizkov",
+    "founded": 1903,
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Viktoria_%C5%BDi%C5%BEkov",
+      "https://en.wikipedia.org/wiki/1928_Mitropa_Cup"
+    ],
+    "notes": "R-122: founded in 1903 by students in Zizkov as Sportovni krouzek Viktoria Zizkov, SK Viktoria Zizkov from 1904 (Zizkov joined Prague in 1922; no exact day). Czechoslovak champions 1927-28, and a Mitropa Cup 1928 semi-finalist (beat Gradjanski Zagreb in the quarter-final, lost a play-off to Rapid Wien). The original ground in Ohrada closed in 1928; the Czech Republic is the staged country for Czechoslovak clubs (staging proposal 8)."
+  },
+  {
+    "id": "bocskai-fc",
+    "name": "Bocskai",
+    "fullName": "Bocskai FC",
+    "founded": 1926,
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bocskai_FC",
+      "https://en.wikipedia.org/wiki/1931_Mitropa_Cup",
+      "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
+    ],
+    "notes": "R-122: a Debrecen club (Nemzeti Sport reported the founding on 1 August 1926; first written Bocskay FC, Bocskai LSz in the 1926-27 table, Bocskai from the mid-1930s); the new Nagyerdo ground was ready by summer 1934; dissolved 31 July 1940. Mitropa Cup quarter-finalist in 1931 (lost 0-3 and 0-4 to First Vienna) and a first-round side in 1934 (lost 3-2 on aggregate to Bologna)."
   }
 ]

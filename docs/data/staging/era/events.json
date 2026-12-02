@@ -55296,30 +55296,6 @@
     "notes": "R-121: England v Northern Ireland, 1932-10-17, Bloomfield Road, Blackpool: England 1-0 (England first), attendance 23,000. England scorers and opponent: Barclay 30'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
   },
   {
-    "id": "press-1932-1207-england-v-austria",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1932-12-07",
-    "effective": "1932-12-07",
-    "dateCertainty": "day",
-    "scope": {
-      "countries": [
-        "england",
-        "austria"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.press-1932-1207-england-v-austria",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "sources": [
-      "https://www.rsssf.org/tablese/eng-intres30.html"
-    ],
-    "notes": "R-121: England v Austria, 1932-12-07, Stamford Bridge, London: England 4-3 (England first), attendance 42,000. England scorers and opponent: Crooks 5', Hampson 27' and 82', Houghton 77' (Austria: Zischek 51' and 87', Sindelar 80'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
-  },
-  {
     "id": "press-1933-1115-england-v-wales",
     "kind": "authority",
     "authority": "press",
@@ -55677,5 +55653,2182 @@
       "https://www.rsssf.org/tablese/eng-intres30.html"
     ],
     "notes": "R-121: England v Northern Ireland, 1938-11-16, Old Trafford, Manchester: England 7-0 (England first), attendance 40,386. England scorers and opponent: Lawton 8', Hall 36', 38', 40', 55' and 65', Matthews 75'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1927-0814-mitropa-cup-first-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-08-14",
+    "effective": "1927-08-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0814-mitropa-cup-first-matches",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mitropa_Cup",
+      "https://en.wikipedia.org/wiki/Hugo_Meisl",
+      "https://en.wikipedia.org/wiki/1927_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup (Central European Cup), the first continental club competition: decided at a meeting in Venice on 17 July (the page gives no year) on the initiative of Hugo Meisl, head of the Austrian FA, to strengthen Central European football and pay for the professional clubs. Knockout, two-legged ties; 1927-28 two clubs each from Austria, Hungary, Czechoslovakia and Yugoslavia (league winners and runners-up, or winners and cup winners), Italian clubs replaced the Yugoslav ones in 1929, four clubs per country from 1934. First matches 14 August 1927; first winner Sparta Prague. 1927 field: BSK Beograd, MTK, Rapid Wien, Hajduk Split, Sparta Prague, Admira Wien, Slavia Prague, Ujpest."
+  },
+  {
+    "id": "press-1927-1113-mitropa-cup-final-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-13",
+    "effective": "1927-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1113-mitropa-cup-final-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1927 final, two legs. First leg 30 October 1927, Letna Stadium, Prague: Sparta Prague 6-2 Rapid Wien (Pesek 1', Sima 14', Silny 33' and 76', Patek 62' and 78'; Rapid: Weselik 15', Wesely 34' pen.), 25,000, referee Raphael Van Praag (Belgium). Second leg 13 November 1927, Hohe Warte, Vienna: Rapid Wien 2-1 Sparta Prague (Weselik 5', Luef 55'; Silny 82'), 40,000, referee Willem Eymers (Netherlands); Perner (Sparta) sent off 62'. Aggregate Sparta 7-4, the first Mitropa Cup winners (Czechoslovakia staged as czech-republic). Sparta (manager John Dick) first leg and second leg XI: Hochmann; Burgr, Perner; Kolenaty, Pesek (c), F. Hajny; Patek, Sima, Miclik, Silny, Horejs. Rapid (manager Edi Bauer) first leg: Feigl; Jellinek, Czejka; Madlmayer, Smistik, Nitsch (c); Wondrak, Weselik, Kuthan, Horvath, Wesely; second leg: Feigl; Schramseis, Nitsch (c); Richter, Smistik, Madlmayer; Bauer, Horvath, Weselik, Luef, Wesely. Quarter-finals: BSK 2-8 MTK, Rapid 9-1 Hajduk Split, Sparta 8-6 Admira, Slavia 6-2 Ujpest; semi-finals: MTK 2-2 Sparta (Sparta awarded the tie after MTK fielded an ineligible player), Slavia 3-4 Rapid."
+  },
+  {
+    "id": "press-1928-1111-mitropa-cup-final-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-11-11",
+    "effective": "1928-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-1111-mitropa-cup-final-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1928 final, two legs. First leg 28 October 1928, Ulloi ut, Budapest: Ferencvaros 7-1 Rapid Wien (Szedlacsik 15', 20'; J. Takacs 18', 64', 76'; Kohut 56', 58'; Horvath 85'), 25,000, referee Albino Carraro (Italy). Second leg 11 November 1928, Hohe Warte, Vienna: Rapid 5-3 Ferencvaros (Kirbes 5', 22'; Wesely 37', 53'; Weselik 50'; Kohut 33', Turay 36', Szedlacsik 79'), 20,000. Aggregate Ferencvaros 10-6, their first title. Ferencvaros (manager Istvan Toth) both legs: Amsel; G. Takacs, Hungler (c); Furmann, Bukovi, Berkessy; Koszta, J. Takacs, Turay, Szedlacsik, Kohut. Rapid (manager Edi Bauer) first leg: Hribar; Schramseis, Kral; Fruehwirth, Smistik, Madlmayer; Kirbes, Weselik, Hoffmann, Horvath, Wesely (c); second leg: Hribar; Schramseis, Witschel; Hoffmann, Madlmayer, Fruehwirth; Kirbes, Weselik, Kuthan, Horvath, Wesely (c). Field: Admira, Slavia, BSK, Ferencvaros, Gradjanski Zagreb, Viktoria Zizkov, Rapid, MTK; Rapid beat MTK and Viktoria Zizkov in play-offs."
+  },
+  {
+    "id": "press-1929-1117-mitropa-cup-final-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-17",
+    "effective": "1929-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1117-mitropa-cup-final-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1929 final, two legs. First leg 3 November 1929, Hungaria korgyuru, Budapest: Ujpest 5-1 Slavia Prague (Spitz 42', 69'; Auer 60'; Strock 67'; Szabo 80'; Puc 44'), 18,000, referee Eugen Braun (Austria). Second leg 17 November 1929, Letna, Prague: Slavia 2-2 Ujpest (Junek 28', Kratochvil 57' pen.; Szabo 84', Auer 86'), 22,000. Aggregate Ujpest 7-3, the first Hungarian club title after Ferencvaros... no: Ujpest's first. No XIs on the page. Field: Ujpest, MTK, Slavia, Sparta, First Vienna, Rapid, Juventus, Genoa (Italian clubs first admitted); Ujpest beat Rapid in a semi-final play-off 3-1, Slavia beat First Vienna 6-5 on aggregate."
+  },
+  {
+    "id": "press-1930-1111-mitropa-cup-final-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-11-11",
+    "effective": "1930-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-1111-mitropa-cup-final-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1930 final, two legs. First leg 2 November 1930, Letna, Prague: Sparta 0-2 Rapid Wien (Luef 9', Wesely 57'), 25,000, referee Sophus Hansen (Denmark). Second leg 11 November 1930 (the page also says 12 November), Hohe Warte, Vienna: Rapid 2-3 Sparta (Kaburek 7', Smistik 67'; Kostalek 25', 27', 87'), 40,000. Aggregate Rapid 4-3. Rapid (manager Edi Bauer) both legs: Bugala; Schramseis, Czejka; Rappan, Smistik, Vana; Kirbes, Weselik, Kaburek, Luef, Wesely (c). Sparta (manager John Dick) first leg: Belik; Burgr, Hojer; Knobloch, Pesek (c), Srbek; Patek, Kostalek, Braine, Silny, Hejma; second leg: Belik; Burgr, Ctyroky; Knobloch, Pesek (c), Srbek; Podrazil, Kostalek, Braine, Silny, Hejma. Semi-finals Ambrosiana-Inter 3-8 Sparta, Rapid 5-2 Ferencvaros; Ambrosiana beat Ujpest in a quarter-final play-off."
+  },
+  {
+    "id": "press-1931-1112-mitropa-cup-final-first-vienna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-11-12",
+    "effective": "1931-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-1112-mitropa-cup-final-first-vienna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1931, an all-Vienna final. First leg 8 November 1931, Hardturm, Zurich: Wiener AC 2-3 First Vienna (Hanke 2', Mueller 22'; Togel 30', Adelbrecht 63', Becher own goal 87'), 20,000, referee Francesco Mattea (Italy). Second leg 12 November 1931, Hohe Warte, Vienna: First Vienna 2-1 Wiener AC (Erdl 6', 41'; Hanke 65'), 25,000, referee Rinaldo Barlassina (Italy). Aggregate 5-3 First Vienna, unbeaten in the cup. First Vienna (manager Ferdinand Frithum) both legs: Horeschovsky; Rainer, Blum (c); Schmaus, Hofmann, Machu; Brosenbauer, Adelbrecht, Gschweidl, Togel, Erdl. Wiener AC (manager Karl Geyer) first leg: Hiden; Becher, Sesta; Braun, Loewinger, Kubesch; Cisar, Mueller, Hiltl, Hanke, Huber (c); second leg the same with Cutti for Cisar. Quarter-finals: First Vienna 7-0 Bocskai, Slavia 2-3 Roma, WAC 6-4 Hungaria MTK, Juventus 2-2 Sparta (Sparta won the play-off 3-2); semi-finals First Vienna 6-3 Roma, WAC beat Sparta 6-6 on a play-off 2-0. Hiltl was top scorer with 7."
+  },
+  {
+    "id": "press-1932-0717-mitropa-cup-bologna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-07-17",
+    "effective": "1932-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic",
+        "hungary",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0717-mitropa-cup-bologna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1932: Bologna won after the final was scratched. Semi-final Bologna v First Vienna: 2-0 at the Littoriale on 10 July 1932 (Maini 60', Sansone 89', 18,000, referee Frantisek Cejnar) and 1-0 to First Vienna at the Hohe Warte on 17 July (Schoenwetter 13' pen., 15,000, referee Rene Mercet), Bologna through 2-1. The other semi-final, Slavia Prague v Juventus in Prague, ended in violence: Slavia led 4-0 after the first leg, then trailed 0-2 in the second when a stone from the crowd seriously injured goalkeeper Frantisek Plánicka, Slavia walked off, fans invaded the pitch and the match was abandoned; Slavia and Juventus were both ejected and Bologna was awarded the cup (\"the worst violence ever in the competition's history\"). Quarter-finals: Slavia 3-1 Admira, Bologna 5-3 Sparta, Juventus 7-3 Ferencvaros, First Vienna 6-4 Ujpest. Top scorers Cesarini (Juventus) 5 and Schoenwetter 4."
+  },
+  {
+    "id": "press-1933-0909-mitropa-cup-final-austria-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-09-09",
+    "effective": "1933-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0909-mitropa-cup-final-austria-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1933 final, two legs. First leg 3 September 1933, Arena Civica, Milan: Ambrosiana-Inter 2-1 Austria Wien (Meazza 40', Levratto 41'; Viertl 77'), 35,000, referee Ferenc Klug (Hungary). Second leg 9 September 1933 (the page intro says 8th), Praterstadion, Vienna: Austria Wien 3-1 Ambrosiana (Sindelar 45' pen., 80', 88'; Meazza 85'), 58,000, referee Frantisek Cejnar. Aggregate Austria Wien 4-3; Sindelar shared the top-scorer award. No XIs on the page. Semi-finals: Ambrosiana 6-3 Sparta, Austria Wien 4-1 Juventus; quarter-finals: Ujpest 4-10 Juventus, Slavia 3-4 Austria Wien, Hungaria MTK 3-5 Sparta, First Vienna 1-4 Ambrosiana."
+  },
+  {
+    "id": "press-1934-0909-mitropa-cup-final-bologna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-09-09",
+    "effective": "1934-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0909-mitropa-cup-final-bologna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1934 final, two legs (16 clubs, four per country). First leg 5 September 1934, Praterstadion, Vienna: Admira Wien 3-2 Bologna (Stoiber 56', Vogl 58', Schall 60'; Spivach 7', Reguzzoni 25'), 35,000, referee William Walden (England). Second leg 9 September 1934, Littoriale, Bologna: Bologna 5-1 Admira (Maini 21', Reguzzoni 33', 40', Fedullo 44', 88'; Vogl 32'), 58,000, referee Jimmy Jewell (England). Aggregate Bologna 7-4, their second title. Semi-finals Ferencvaros 2-6 Bologna, Admira 4-3 Juventus. Top scorer Carlo Reguzzoni (Bologna) 10; Hungaria MTK went out to Sparta on a coin toss after a 1-1 replay. No XIs on the page."
+  },
+  {
+    "id": "press-1935-0915-mitropa-cup-final-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-09-15",
+    "effective": "1935-09-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary",
+        "czech-republic",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0915-mitropa-cup-final-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Mitropa_Cup"
+    ],
+    "notes": "R-122: Mitropa Cup 1935 final, two legs. First leg 8 September 1935, Ulloi ut, Budapest: Ferencvaros 2-1 Sparta Prague (Toldi 16', Kiss 27'; Braine 71'), 34,000, referee William Walden (England). Second leg 15 September 1935, Masaryk-Stadion, Prague: Sparta 3-0 Ferencvaros (Facsinek 26', Braine 34', 69'), 56,000, referee Albert Fogg (England). Aggregate Sparta 4-2. Semi-finals Ferencvaros 6-5 Austria Wien, Sparta beat Juventus after a play-off 5-1. (The Ferencvarosi TC page lists Mitropa wins only for 1928 and 1937.) No XIs on the page."
+  },
+  {
+    "id": "press-1924-austria-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-01-01",
+    "effective": "1924-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-austria-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga",
+      "https://en.wikipedia.org/wiki/Hugo_Meisl",
+      "https://en.wikipedia.org/wiki/Hakoah_Vienna"
+    ],
+    "notes": "R-122: Austria's league became professional from 1924-25 and was renamed the First League (I. Liga): the Vienna association \"organized the first professional league in continental Europe in 1924-25\". Until 1923 the title was run by the Lower Austria association (Vienna clubs only), then by the Vienna association. Hugo Meisl, secretary-general of the Austrian FA, is the figure behind professionalism (Hugo Meisl page: professional league football introduced in 1924). Hakoah Vienna won the first professional title (1924-25); SV Amateure (now Austria Wien) won the seasons either side."
+  },
+  {
+    "id": "press-1925-czech-republic-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-01-01",
+    "effective": "1925-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-czech-republic-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovakia: the professional First Association League (First League) was founded in 1925 with Prague clubs only (the page gives no exact date); Slavia Prague won the first championship, Sparta second (Czechoslovakia staged as czech-republic, proposal 8). The page has no entry for 1926 and nothing on the years 1918-24."
+  },
+  {
+    "id": "press-1926-hungary-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-01-01",
+    "effective": "1926-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-hungary-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungary introduced professionalism in 1926, ending the amateur era of 1901-26: the first professional Nemzeti Bajnoksag I had 10 clubs in 1926-27 including clubs from outside Budapest such as Szombathely and Szeged, 12 teams from 1927 to 1935, 14 in 1935 when the first truly national league was held. Ferencvaros won 1925-26 to 1927-28. The Hungarian war championships 1914-16 are unofficial; 1914-15 was cancelled for the war (the page does not resolve this)."
+  },
+  {
+    "id": "press-1915-austria-champions-wiener-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1915-01-01",
+    "effective": "1915-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-austria-champions-wiener-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1914-15: Wiener AC, runners-up Wiener AF. Wartime season (1914-18): the page lists the champion but does not describe a wartime format."
+  },
+  {
+    "id": "press-1916-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-01-01",
+    "effective": "1916-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1915-16: Rapid Wien, runners-up Floridsdorfer AC. Wartime season (1914-18): the page lists the champion but does not describe a wartime format."
+  },
+  {
+    "id": "press-1917-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-01-01",
+    "effective": "1917-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1916-17: Rapid Wien, runners-up Floridsdorfer AC. Wartime season (1914-18): the page lists the champion but does not describe a wartime format."
+  },
+  {
+    "id": "press-1918-austria-champions-floridsdorfer-ac",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-01-01",
+    "effective": "1918-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-austria-champions-floridsdorfer-ac",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1917-18: Floridsdorfer AC, runners-up Rapid Wien. Wartime season (1914-18): the page lists the champion but does not describe a wartime format."
+  },
+  {
+    "id": "press-1919-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-01-01",
+    "effective": "1919-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1918-19: Rapid Wien, runners-up SC Rudolfshuegel."
+  },
+  {
+    "id": "press-1920-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-01-01",
+    "effective": "1920-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1919-20: Rapid Wien, runners-up SV Amateure."
+  },
+  {
+    "id": "press-1921-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-01-01",
+    "effective": "1921-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1920-21: Rapid Wien, runners-up SV Amateure."
+  },
+  {
+    "id": "press-1922-austria-champions-wiener-sport-club",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-01-01",
+    "effective": "1922-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-austria-champions-wiener-sport-club",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1921-22: Wiener Sport-Club, runners-up Hakoah Vienna."
+  },
+  {
+    "id": "press-1923-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-01-01",
+    "effective": "1923-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1922-23: Rapid Wien, runners-up SV Amateure."
+  },
+  {
+    "id": "press-1924-austria-champions-sv-amateure",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-01-01",
+    "effective": "1924-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-austria-champions-sv-amateure",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1923-24: SV Amateure (Austria Wien), runners-up First Vienna FC."
+  },
+  {
+    "id": "press-1925-austria-champions-hakoah-vienna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-01-01",
+    "effective": "1925-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-austria-champions-hakoah-vienna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1924-25: Hakoah Vienna (first professional title), runners-up SV Amateure."
+  },
+  {
+    "id": "press-1926-austria-champions-sv-amateure",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-01-01",
+    "effective": "1926-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-austria-champions-sv-amateure",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1925-26: SV Amateure (Austria Wien), runners-up First Vienna FC."
+  },
+  {
+    "id": "press-1927-austria-champions-admira-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-01-01",
+    "effective": "1927-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-austria-champions-admira-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1926-27: Admira Wien, runners-up Brigittenauer AC."
+  },
+  {
+    "id": "press-1928-austria-champions-admira-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-01-01",
+    "effective": "1928-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-austria-champions-admira-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1927-28: Admira Wien, runners-up Rapid Wien."
+  },
+  {
+    "id": "press-1929-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-01-01",
+    "effective": "1929-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1928-29: Rapid Wien, runners-up Admira Wien."
+  },
+  {
+    "id": "press-1930-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-01-01",
+    "effective": "1930-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1929-30: Rapid Wien, runners-up Admira Wien."
+  },
+  {
+    "id": "press-1931-austria-champions-first-vienna-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-01-01",
+    "effective": "1931-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-austria-champions-first-vienna-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1930-31: First Vienna FC, runners-up Admira Wien."
+  },
+  {
+    "id": "press-1932-austria-champions-admira-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-01-01",
+    "effective": "1932-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-austria-champions-admira-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1931-32: Admira Wien, runners-up First Vienna FC."
+  },
+  {
+    "id": "press-1933-austria-champions-first-vienna-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-01-01",
+    "effective": "1933-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-austria-champions-first-vienna-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1932-33: First Vienna FC, runners-up Rapid Wien."
+  },
+  {
+    "id": "press-1934-austria-champions-admira-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-01-01",
+    "effective": "1934-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-austria-champions-admira-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1933-34: Admira Wien, runners-up Rapid Wien."
+  },
+  {
+    "id": "press-1935-austria-champions-rapid-wien",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-01",
+    "effective": "1935-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-austria-champions-rapid-wien",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+      "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-122: Austrian (Vienna) championship 1934-35: Rapid Wien, runners-up Admira Wien."
+  },
+  {
+    "id": "press-1917-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-01-01",
+    "effective": "1917-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1916-17: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page."
+  },
+  {
+    "id": "press-1918-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-01-01",
+    "effective": "1918-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1917-18: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page."
+  },
+  {
+    "id": "press-1919-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-01-01",
+    "effective": "1919-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1918-19: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page."
+  },
+  {
+    "id": "press-1920-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-01-01",
+    "effective": "1920-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1919-20: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1921-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-01-01",
+    "effective": "1921-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1920-21: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1922-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-01-01",
+    "effective": "1922-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1921-22: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1923-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-01-01",
+    "effective": "1923-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1922-23: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1924-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-01-01",
+    "effective": "1924-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1923-24: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1925-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-01-01",
+    "effective": "1925-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1924-25: MTK. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1926-hungary-champions-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-01-01",
+    "effective": "1926-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-hungary-champions-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1925-26: Ferencvaros. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1927-hungary-champions-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-01-01",
+    "effective": "1927-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-hungary-champions-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1926-27: Ferencvaros (first professional season). Runners-up are not on the page."
+  },
+  {
+    "id": "press-1928-hungary-champions-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-01-01",
+    "effective": "1928-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-hungary-champions-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1927-28: Ferencvaros. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1929-hungary-champions-mtk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-01-01",
+    "effective": "1929-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-hungary-champions-mtk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1928-29: MTK (as Hungaria). Runners-up are not on the page."
+  },
+  {
+    "id": "press-1930-hungary-champions-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-01-01",
+    "effective": "1930-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-hungary-champions-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1929-30: Ujpest. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1931-hungary-champions-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-01-01",
+    "effective": "1931-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-hungary-champions-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1930-31: Ujpest. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1932-hungary-champions-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-01-01",
+    "effective": "1932-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-hungary-champions-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1931-32: Ferencvaros. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1933-hungary-champions-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-01-01",
+    "effective": "1933-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-hungary-champions-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1932-33: Ujpest. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1934-hungary-champions-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-01-01",
+    "effective": "1934-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-hungary-champions-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1933-34: Ferencvaros. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1935-hungary-champions-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-01",
+    "effective": "1935-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-hungary-champions-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-122: Hungarian championship 1934-35: Ujpest. Runners-up are not on the page."
+  },
+  {
+    "id": "press-1925-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-01-01",
+    "effective": "1925-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1925: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1926-czech-republic-champions-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-01-01",
+    "effective": "1926-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-czech-republic-champions-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1925-26: Sparta Prague, runners-up Slavia Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1927-czech-republic-champions-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-01-01",
+    "effective": "1927-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-czech-republic-champions-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1927: Sparta Prague, runners-up Slavia Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1928-czech-republic-champions-viktoria-zizkov",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-01-01",
+    "effective": "1928-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-czech-republic-champions-viktoria-zizkov",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1927-28: Viktoria Zizkov, runners-up Slavia Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1929-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-01-01",
+    "effective": "1929-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1928-29: Slavia Prague, runners-up Viktoria Zizkov (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1930-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-01-01",
+    "effective": "1930-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1929-30: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1931-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-01-01",
+    "effective": "1931-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1930-31: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1932-czech-republic-champions-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-01-01",
+    "effective": "1932-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-czech-republic-champions-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1931-32: Sparta Prague, runners-up Slavia Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1933-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-01-01",
+    "effective": "1933-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1932-33: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1934-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-01-01",
+    "effective": "1934-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1933-34: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1935-czech-republic-champions-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-01",
+    "effective": "1935-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-czech-republic-champions-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+    ],
+    "notes": "R-122: Czechoslovak First League 1934-35: Slavia Prague, runners-up Sparta Prague (Czechoslovakia staged as czech-republic, proposal 8)."
+  },
+  {
+    "id": "press-1932-1207-wunderteam-unbeaten-run-ends",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-07",
+    "effective": "1932-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1207-wunderteam-unbeaten-run-ends",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wunderteam",
+      "https://en.wikipedia.org/wiki/Hugo_Meisl",
+      "https://www.englandstats.com/matches.php?mid=184",
+      "http://www.englandfootballonline.com/Seas1900-39/1932-33/M0184Aut1932.html"
+    ],
+    "notes": "R-122: The Wunderteam (Hugo Meisl, manager; Jimmy Hogan's quick passing; captain and star Matthias Sindelar, \"Der Papierene\"; also Bican, Schall, Smistik, Nausch) went 14 matches unbeaten from 12 April 1931 (2-1 v Czechoslovakia) to 23 October 1932 (3-1 v Switzerland), including 5-0 v Scotland, 6-0 and 5-0 v Germany, 8-2 v Hungary (see the match events). The run ended with 3-4 v England at Stamford Bridge on 7 December 1932. Austria XI: Hiden; Rainer (c), Sesta; Gall, Smistik, Nausch; Zischek, Gschweidl, Sindelar, Schall, Vogl. England XI: Hibbs; Goodall, Blenkinsop; Strange, Hart, Keen; Crooks, Jack, Hampson, Walker (c), Houghton. Referee John Langenus (Belgium), 40,000-42,000. The Wunderteam page gives the run as 14 games between April 1931 and December 1932; the Meisl page puts the end at 7 December 1932. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it."
+  },
+  {
+    "id": "press-1931-0222-italy-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-02-22",
+    "effective": "1931-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0222-italy-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Italy v Austria, San Siro, Milan, Italy 2-1 (1931-02-22). Scorers: Meazza 34', Orsi 52' (Italy); Horvath 4' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-0412-austria-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-04-12",
+    "effective": "1931-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0412-austria-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup (first match of the 14-game unbeaten run): Austria v Czechoslovakia, Hohe Warte, Vienna, Austria 2-1 (1931-04-12). Scorers: Nausch 37', Horvath 42' (Austria); Silny 8' (Czechoslovakia). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-0503-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-03",
+    "effective": "1931-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0503-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Austria v Hungary, Hohe Warte, Vienna, 0-0 (1931-05-03). Scorers: no goals. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-0516-austria-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-16",
+    "effective": "1931-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0516-austria-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam",
+      "https://www.austriasoccer.at/data/spiele/1931/19310516ostescho1.htm",
+      "http://gottfriedfuchs.blogspot.com/2014/01/austria-5-scotland-0-16-may-1931.html"
+    ],
+    "notes": "R-122: Friendly: Austria v Scotland, Hohe Warte, Vienna, Austria 5-0 (1931-05-16). Scorers: Schall 27', Zischek 29' and 69', Vogl 49', Sindelar 79' (the sources differ on the minutes: one gives Schall 8', Zischek 13', Sindelar 77'); 37,000-45,000. Austria XI (Meisl's side, German match report): Hiden; Schramseis, Blum; Braun, Smistik, Gall; Zischek, Gschweidl, Sindelar, Schall, Vogl; Scotland captain Daniel Blair, goalkeeper John Jackson, seven debutants. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it."
+  },
+  {
+    "id": "press-1931-0524-germany-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-24",
+    "effective": "1931-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0524-germany-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Germany v Austria, Deutsches Stadion, Berlin, Austria 6-0 (1931-05-24). Scorers: Schall 6', 32', 70'; Vogl 27'; Zischek 65'; Gschweidl 88'. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-0616-austria-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-06-16",
+    "effective": "1931-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0616-austria-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Switzerland, Pfarrwiese, Vienna, Austria 2-0 (1931-06-16). Scorers: Gschweidl 59'; Schall 87'. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-0913-austria-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-09-13",
+    "effective": "1931-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0913-austria-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Germany, Praterstadion, Vienna, Austria 5-0 (1931-09-13). Scorers: Sindelar 2', 69', 76'; Schall 41'; Gschweidl 64'. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-1004-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-10-04",
+    "effective": "1931-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-1004-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Hungary v Austria, Hungaria korut, Budapest, 2-2 (1931-10-04). Scorers: Szabo 42' pen., Spitz 65' (Hungary); Zischek 56', 86' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1931-1129-switzerland-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-11-29",
+    "effective": "1931-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-1129-switzerland-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Switzerland v Austria, Rankhof, Basel, Austria 8-1 (1931-11-29). Scorers: Abegglen 32' (Switzerland); Gschweidl 10', 63'; Zischek 33'; Schall 49', 80', 86'; Vogl 58'; Sindelar 61' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-0320-austria-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-03-20",
+    "effective": "1932-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0320-austria-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Austria v Italy, Praterstadion, Vienna, Austria 2-1 (1932-03-20). Scorers: Sindelar 56', 58'; Meazza 66' (Italy). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-0424-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-04-24",
+    "effective": "1932-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0424-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Hungary, Hohe Warte, Vienna, Austria 8-2 (1932-04-24). Scorers: Sindelar 3', 13', 31'; Schall 33', 50', 70', 73'; Gschweidl 52'; Cseh 14', 44' (Hungary). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-0522-czechoslovakia-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-05-22",
+    "effective": "1932-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0522-czechoslovakia-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup: Czechoslovakia v Austria, Letna, Prague, 1-1 (1932-05-22). Scorers: Svoboda 36' (Czechoslovakia); Sindelar 2' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-0717-sweden-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-07-17",
+    "effective": "1932-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0717-sweden-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Sweden v Austria, Olympic Stadium, Stockholm, Austria 4-3 (1932-07-17). Scorers: Svensson 31', Nilsson 76', 88' (Sweden); Vogl 10', Sindelar 37', Waitz 75', Molzer 83' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-1002-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-10-02",
+    "effective": "1932-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1002-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Hungary v Austria, Ulloi ut, Budapest, Austria 3-2 (1932-10-02). Scorers: Kalmar 30', Deri 47' (Hungary); Borsanyi own goal 39', Mueller 54', Braun 61' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-1023-austria-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-10-23",
+    "effective": "1932-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1023-austria-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: 1931-32 Central European International Cup (the 14th unbeaten match): Austria v Switzerland, Praterstadion, Vienna, Austria 3-1 (1932-10-23). Scorers: Mueller 14', Schall 54', 67'; Abegglen 68' (Switzerland). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1932-1207-england-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-07",
+    "effective": "1932-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1207-england-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam",
+      "https://www.englandstats.com/matches.php?mid=184",
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-122: Friendly: England v Austria, Stamford Bridge, London, England 4-3 (1932-12-07). Scorers: Hampson 5', 27', Houghton 77', Crooks 82' (England); Zischek 51', 87', Sindelar 80' (Austria); XIs in the unbeaten-run event. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it. R-121 (RSSSF) record merged: R-121: England v Austria, 1932-12-07, Stamford Bridge, London: England 4-3 (England first), attendance 42,000. England scorers and opponent: Crooks 5', Hampson 27' and 82', Houghton 77' (Austria: Zischek 51' and 87', Sindelar 80'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it."
+  },
+  {
+    "id": "press-1932-1211-belgium-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-11",
+    "effective": "1932-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1211-belgium-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Belgium v Austria, Stade du Centenaire, Brussels, Austria 6-1 (1932-12-11). Scorers: Van Landeghem 84' (Belgium); Schall 19', 28', 42', 67'; Zischek 68'; Weselik 86' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-0212-france-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-02-12",
+    "effective": "1933-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0212-france-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: France v Austria, Parc des Princes, Paris, Austria 4-0 (1933-02-12). Scorers: Sindelar 65', Zischek 69', Weselik 70', Vogl 83'. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-0409-austria-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-04-09",
+    "effective": "1933-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0409-austria-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Czechoslovakia, Hohe Warte, Vienna, Czechoslovakia 2-1 (1933-04-09). Scorers: Smistik 86' (Austria); Puc 46', 50' (Czechoslovakia). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-0430-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-04-30",
+    "effective": "1933-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0430-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Hungary v Austria, Ulloi ut, Budapest, 1-1 (1933-04-30). Scorers: Markos 85' (Hungary); Ostermann 35' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-0611-austria-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-11",
+    "effective": "1933-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0611-austria-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Belgium, Praterstadion, Vienna, Austria 4-1 (1933-06-11). Scorers: Ertl 28', Binder 39', 52', Sindelar 41'; Voorhoof 26' (Belgium). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-0917-czechoslovakia-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-09-17",
+    "effective": "1933-09-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0917-czechoslovakia-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Czechoslovakia v Austria, Letna, Prague, 3-3 (1933-09-17). Scorers: Puc 1', 69', Silny 55' (Czechoslovakia); Sindelar 17', 58', Mueller own goal 39' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-1001-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-10-01",
+    "effective": "1933-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1001-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Austria v Hungary, Praterstadion, Vienna, 2-2 (1933-10-01). Scorers: Mueller 15', Schall 34' (Austria); Avar 82', Polgar 85' (Hungary). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-1129-scotland-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-11-29",
+    "effective": "1933-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1129-scotland-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Scotland v Austria, Hampden Park, Glasgow, 2-2 (1933-11-29). Scorers: Meiklejohn 5', MacFadyen 49' (Scotland); Zischek 39', Schall 52' (Austria). Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
+  },
+  {
+    "id": "press-1933-1210-netherlands-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-10",
+    "effective": "1933-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1210-netherlands-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1930%E2%80%931959)",
+      "https://en.wikipedia.org/wiki/Wunderteam"
+    ],
+    "notes": "R-122: Friendly: Netherlands v Austria, Olympic Stadium, Amsterdam, Austria 1-0 (1933-12-10). Scorers: Bican 48'. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated."
   }
 ]

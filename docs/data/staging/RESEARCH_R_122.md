@@ -25,3 +25,21 @@ Dead: en Wikipedia "Austria national football team results (1930-1939)" and "(19
 1. Hungary 1914-35 season pages (runners-up, scorers, Sarosi, Schlosser), the Austrian Cup from 1919, the Czechoslovak Cup.
 2. Austria, Hungary and Czechoslovakia matches 1914-30 from the 1902-1929 results page beyond character 100000, with XIs from de/hu/cs Wikipedia.
 3. Mitropa Cup rounds before the final (dates, scorers) and the 1920s Sparta/Slavia squads.
+
+## Fold (R-122, 2026-12-02)
+- `incoming/R-122/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 72 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 2 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - text/en/history.json: club `first-vienna-fc` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `hakoah-vienna` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `first-vienna-fc` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `hakoah-vienna` differs (the longer text kept, sources unioned)

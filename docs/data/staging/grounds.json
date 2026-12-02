@@ -4072,5 +4072,67 @@
       "https://en.wikipedia.org/wiki/Willowfield_F.C."
     ],
     "notes": "R-117: coordinates and capacity not on the page read."
+  },
+  {
+    "id": "hohe-warte-stadium-vienna",
+    "name": "Hohe Warte Stadium (Vienna)",
+    "description": "Vienna stadium in Dobling opened 19 June 1921 and owned by the City of Vienna, home of First Vienna FC; the Austrian record crowd of 85,000 saw Austria v Italy in 1923 and it staged Mitropa Cup finals (Rapid v Sparta 1927 and 1930, Rapid v Ferencvaros 1928, First Vienna v Wiener AC 1931) and Austria v Scotland on 16 May 1931.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hohe_Warte_Stadium",
+      "https://www.austriasoccer.at/data/spiele/1931/19310516ostescho1.htm",
+      "https://en.wikipedia.org/wiki/1927_Mitropa_Cup"
+    ],
+    "notes": "Capacity 85,000 is the page's former capacity (infobox: 4,238 now, 5,500 in the text, only the modern stand in use); coordinates 48 14 58 N 16 21 28 E (48.24944, 16.35778). It lost its place as Austria's main stadium when the Praterstadion opened in 1931. The page does not mention the 1931 Scotland match (that is from the match reports).",
+    "opened": 1921,
+    "capacity": 85000
+  },
+  {
+    "id": "prater-stadium-vienna",
+    "name": "Praterstadion (Vienna)",
+    "description": "Vienna stadium opened on 11 July 1931 as the Prater Stadium for the second Workers' Olympiad, designed by Otto Ernst Schweizer (who also built the adjacent Stadionbad) for about 60,000; venue of the 1933 Mitropa final second leg (Austria Wien 3-1 Ambrosiana, Sindelar hat-trick, 58,000), the 1934 final first leg and Austria v Switzerland, Germany and Belgium in 1931-33.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernst-Happel-Stadion",
+      "https://en.wikipedia.org/wiki/1933_Mitropa_Cup",
+      "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
+    ],
+    "notes": "Original capacity \"approximately 60,000\" (page). Coordinates 48.2072 N 16.4208 E (page; the stadium was renamed for Ernst Happel in 1992). Page record crowd 90,726 (1960) or 92,706 inside the same page, not resolved.",
+    "opened": 1931,
+    "capacity": 60000
+  },
+  {
+    "id": "letna-stadium-prague",
+    "name": "Letna Stadium (Prague)",
+    "description": "Sparta Prague's ground in Letna (Prague 7): the first wooden stadium opened on the site in 1921 (infobox: 1917), speedway began on 9 June 1928, the ground burned in 1934 and the main reinforced-concrete stand followed in 1937; venue of the Mitropa Cup finals Sparta 6-2 Rapid (30 Oct 1927), Sparta v Rapid (2 Nov 1930) and Slavia v Ujpest (17 Nov 1929).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Letn%C3%A1_Stadium",
+      "https://en.wikipedia.org/wiki/1927_Mitropa_Cup",
+      "https://en.wikipedia.org/wiki/1929_Mitropa_Cup"
+    ],
+    "notes": "Coordinates 50.09972 N 14.41583 E (page). No capacity for the 1920s-30s on the page (35,880 in 1969). The 1935 final second leg is printed as Masaryk-Stadion, Prague (Sparta 3-0 Ferencvaros before 56,000), not linked to this ground.",
+    "opened": 1921
+  },
+  {
+    "id": "ulloi-ut-stadium-budapest",
+    "name": "Ulloi ut Stadium (Budapest)",
+    "description": "Ferencvaros' ground in the 9th district, begun in autumn 1910 and first used on 12 February 1911 (win over MTK); hosted the 1928 Mitropa Cup final first leg (Ferencvaros 7-1 Rapid, 25,000) and the 1935 final first leg (Ferencvaros 2-1 Sparta, 34,000); stands demolished 1971, new stadium opened 19 May 1974.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadion_Albert_Fl%C3%B3ri%C3%A1n",
+      "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC",
+      "https://en.wikipedia.org/wiki/1928_Mitropa_Cup"
+    ],
+    "notes": "Capacity 40,000 for the first stadium (Ferencvarosi TC page, undated). Coordinates 47.47528 N 19.09611 E (page). Printed as Ulloi uti.",
+    "opened": 1911,
+    "capacity": 40000
+  },
+  {
+    "id": "hungaria-korut-stadium-budapest",
+    "name": "Hungaria korut Stadium (Budapest)",
+    "description": "MTK's ground in Budapest, opened in 1912 (first match MTK 1-0 Ferencvaros on 31 March 1912) and used until 1945; host of the 1929 Mitropa Cup final first leg (Ujpest 5-1 Slavia Prague, 18,000) and of Hungary v Austria 2-2 on 4 October 1931.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MTK_Budapest_FC",
+      "https://en.wikipedia.org/wiki/1929_Mitropa_Cup"
+    ],
+    "notes": "No capacity or coordinates read. The 1929 final first leg is printed as Hungaria korgyuru, Budapest (taken as the same ground, not proven).",
+    "opened": 1912
   }
 ]
