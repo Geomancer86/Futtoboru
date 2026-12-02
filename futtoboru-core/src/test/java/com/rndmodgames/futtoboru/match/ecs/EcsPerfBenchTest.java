@@ -33,6 +33,12 @@ class EcsPerfBenchTest {
     private static final int DAY_THREADS = 4;
 
     /** The profiles to bench: the data's watched and default unwatched clocks. */
+    /** E-19e: the engine a match at {@code profile} runs, with that clock's tuning and AI bands from the data. */
+    private static EcsMatchEngine engineFor(TickProfile profile) {
+        return new EcsMatchEngine(com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault()
+                .apply(new PhysicsParams(), profile));
+    }
+
     private static List<TickProfile> profiles() {
         com.rndmodgames.futtoboru.engine.simulation.TickProfiles t =
                 com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault();
@@ -72,7 +78,7 @@ class EcsPerfBenchTest {
     private static void microsecondsPerTick(TickProfile profile) {
         int matches = Integer.getInteger("bench.matches", 3);
         int warm = 1;
-        EcsMatchEngine engine = new EcsMatchEngine(new PhysicsParams().withTicks(profile));
+        EcsMatchEngine engine = engineFor(profile);
         System.out.println("BENCH profile " + profile);
         RandomSource game = RandomSource.seeded(1888L);
         double[] total = null;
@@ -162,7 +168,7 @@ class EcsPerfBenchTest {
     }
 
     private static void matchDay(TickProfile profile) throws Exception {
-        EcsMatchEngine engine = new EcsMatchEngine(new PhysicsParams().withTicks(profile));
+        EcsMatchEngine engine = engineFor(profile);
         System.out.println("BENCH profile " + profile);
         RandomSource game = RandomSource.seeded(1889L);
         ExecutorService pool = Executors.newFixedThreadPool(DAY_THREADS, r -> {

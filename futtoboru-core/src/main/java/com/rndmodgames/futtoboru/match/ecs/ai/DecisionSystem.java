@@ -225,10 +225,12 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
         int phase = (int) (tick % think);
         int stagger = 0;
+        boolean banded = p.banded();
         for (int i = 0; i < cached; i++) {
             int sum = phase + stagger;
-            if (PhysicsParams.thinksAt(sum >= think ? sum - think : sum, think, thinks)) {
-                think(i, tick);
+            if (PhysicsParams.thinksAt(sum >= think ? sum - think : sum, think, thinks) && (!banded
+                    || AiParams.bandThinks(tick, i, think, p.bandEvery(PerceptionSystem.d2(body[i], ball))))) {
+                think(i, tick); // E-19e: a man far from the ball decides on fewer thinks (same rule as perception)
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
         }

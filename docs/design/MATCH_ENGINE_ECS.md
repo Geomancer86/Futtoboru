@@ -304,6 +304,21 @@ the event list by minute; the report writer turns events into period prose.
   three or four men near the ball at 10 Hz): Perception + Decision are 65 % of the 15 Hz tick, and most men are far
   from the ball most of the time, so it should land the 15 Hz profile under 1 s a match; it moves bits (version bump,
   recalibration of both clocks).
+- **AI rates by distance to the ball (E-19e, ecs-0.16, 2026-12-02), unwatched clock only.** The profile's `aiBands`
+  (placeholders): a man within 15 m of the ball perceives and decides on every think (7.5 Hz), within 30 m on one in
+  3, further on one in 6. Both systems apply the same pure rule (`AiParams.bandThinks`: the man's think cycle number,
+  counted from his stagger, modulo his band's rate), so perception and decision stay in step without shared state and
+  the far men's thinks stay spread evenly over the ticks. The watched clock has no bands: 30 Hz is bit-identical (its
+  goldens did not move). Bench (same run):
+
+  | profile | Perception | Decision | **µs/tick** | CPU/match | 6-game day, 4 threads |
+  |---|---|---|---|---|---|
+  | unwatched before (E-19d) | 4.5 | 6.6 | **17.0** | 1.27 s | 2.59 s |
+  | unwatched with bands | 2.3 | 3.6 | **11.4** | **0.90 s** | **1.83 s** |
+  | budget | | | ≈ 12 | ≤ 1 s | ≤ 2 s |
+
+  **Inside the budget.** What is left is the floor every tick pays (Locomotion, Contact, Action, ball, laws: ~5.5
+  µs/tick); later seasons (two divisions and the cup, ≤ 4 s a day) fit at this rate.
 - **Where we are:** the spike's 4.1 µs/tick (ball + 22 seekers) is 0.65 s per match at 30 Hz before AI. Perception
   and decisions at 10 Hz staggered should add 2-4x → **~1.5-2.5 s per match single core**: over budget, so E-19
   plans: hot loops over plain double arrays snapshotted once per tick (no mapper lookups per pair), spatial grid
@@ -359,6 +374,11 @@ step), so its profile carries `tuning: {"ai.wShot": 1.2}`. Numbers (contract = s
 |---|---|---|---|---|
 | watched 30 Hz | 4.39, 58.3/19.7/22.0 | 4.55, 59.3/18.6/22.2 | 2.95 (0-11) | 21.9 |
 | unwatched 15 Hz | 4.47, 60.6/18.9/20.5 | 4.68, 57.2/16.3/26.5 | 2.41 (0-10) | 20.5 |
+
+**AI bands (E-19e, ecs-0.16).** The far men thinking less cost ~0.15 goals a game on the unwatched clock (contract
+seed 1888: 4.19, away wins 18.9 %, outside the bands); its tuning `ai.wShot` went 1.2 to 1.22. Unwatched now: contract
+4.61, H/D/A 57.6/18.9/23.5; harness N=528 4.68, 58.0/18.0/24.1; corners 2.54 a match (0-11), goal kicks 20.5. The
+watched clock did not change.
 
 The single-seed contract is noisy (draw σ ≈ 3.3 pp; any bit change reshuffles it): judge a knob on several seeds.
 
