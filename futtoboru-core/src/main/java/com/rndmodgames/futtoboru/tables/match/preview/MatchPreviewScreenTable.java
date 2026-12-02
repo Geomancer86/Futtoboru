@@ -219,8 +219,8 @@ public class MatchPreviewScreenTable extends VisTable {
                     + LanguageModLoader.format("preview_kickoff", GameFormat.time(match.getMatchDateTime())))).left();
             info.row();
         }
-        if (venue != null) {
-            String line = LanguageModLoader.getValue("ground_venue") + ": " + venue.getName();
+        { // PT1-14: the ground's name, else the home club's ground; never "null"
+            String line = LanguageModLoader.getValue("ground_venue") + ": " + GroundArt.venueName(venue, homeClub);
             if (NeutralVenues.isNeutral(match)) {
                 line += " " + LanguageModLoader.getValue("ground_neutral_suffix");
             }

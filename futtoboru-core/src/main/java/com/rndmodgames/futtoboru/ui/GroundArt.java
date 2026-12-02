@@ -27,7 +27,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  *
  * <p>One cache per game ({@code Futtoboru.getGroundArt()}); textures are loaded on first use with the Nearest filter,
  * drawn at a whole-number scale only (pixel art stays crisp) and disposed with the game. A ground without a picture
- * (or a club without a ground) gets a plain bordered panel of the same size, so layouts do not jump.
+ * (or a club without a ground) gets a plain neutral panel of the same size, so layouts do not jump; a thumbnail
+ * without a picture is an empty space (PT1-14: the skin's {@code border} is the orange highlight, which drew a
+ * coloured square beside the venue of every ground not yet drawn, e.g. Chatham's Lines).
  *
  * <p>The ground of a club is its season ground: {@code squads.json} links each club of the season to a ground and
  * {@code DatabaseLoader} copies it to {@link Club#getStadium()} with the ground's data id.
@@ -40,8 +42,8 @@ public final class GroundArt implements Disposable {
     public static final int THUMB_WIDTH = 64;
     public static final int THUMB_HEIGHT = 36;
 
-    /** Skin drawable behind the placeholder panel. */
-    static final String FALLBACK_DRAWABLE = "border";
+    /** Skin drawable behind the placeholder panel: the plain grey pane, never a highlight or warning colour. */
+    static final String FALLBACK_DRAWABLE = "default-pane-noborder";
 
     private final Predicate<String> exists;
     private final Function<String, Texture> loader;
@@ -93,6 +95,28 @@ public final class GroundArt implements Disposable {
         }
         int scale = (int) Math.min(Math.floor(maxWidth / width), Math.floor(maxHeight / height));
         return Math.max(1, scale);
+    }
+
+    /**
+     * PT1-14: the name to show for the ground a match is played at: the ground's name, else the home club's ground
+     * ("Chatham Town's ground"), else "Unknown ground". Never blank.
+     */
+    public static String venueName(Stadium ground, Club home) {
+        if (ground != null && ground.getName() != null && !ground.getName().isBlank()) {
+            return ground.getName();
+        }
+        if (home != null && home.getName() != null && !home.getName().isBlank()) {
+            return LanguageModLoader.format("ground_of_club", home.getName());
+        }
+        return LanguageModLoader.getValue("match_unknown_ground");
+    }
+
+    /**
+     * PT1-14: the skin drawable behind a missing picture, or null for none (a thumbnail without a picture is an empty
+     * space beside the venue's name, not a framed box).
+     */
+    static String placeholderDrawable(boolean thumb) {
+        return thumb ? null : FALLBACK_DRAWABLE;
     }
 
     // ------------------------------------------------------------------ textures
@@ -162,7 +186,10 @@ public final class GroundArt implements Disposable {
             box.add(new Image(texture)).size(w * scale, h * scale);
         } else {
             VisTable panel = new VisTable();
-            panel.setBackground(VisUI.getSkin().getDrawable(FALLBACK_DRAWABLE));
+            String drawable = placeholderDrawable(thumb);
+            if (drawable != null) {
+                panel.setBackground(VisUI.getSkin().getDrawable(drawable));
+            }
             if (!thumb) {
                 VisLabel none = new VisLabel(LanguageModLoader.getValue("ground_no_picture"));
                 none.setColor(UiTheme.color("text.muted"));
@@ -181,7 +208,7 @@ public final class GroundArt implements Disposable {
         panel.add(picture(groundId(stadium), false, maxWidth, maxHeight)).center();
         if (stadium != null) {
             panel.row();
-            VisLabel name = new VisLabel(stadium.getName());
+            VisLabel name = new VisLabel(venueName(stadium, null));
             name.setFontScale(UiTheme.fontScale("subheading"));
             panel.add(name).center();
             if (stadium.getCapacity() != null) {
