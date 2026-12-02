@@ -14,6 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane: MD-01b hub step 1 the other side (expected eleven in words + stars, shape, form, men to fear, men out) | WORKSTATION | `ws/MD-01b` | 2026-12-02 |
 | WS lane: MD-01c hub step 3 orders to the captain (shape, style, captain; his answer line) | WORKSTATION | `ws/MD-01c` | 2026-12-02 |
 | WS lane: MD-01d hub step 4 a word to the men (four choices moving Spirits; AI clubs same function) | WORKSTATION | `ws/MD-01d` | 2026-12-02 |
+| WS fix: FIX-RED develop red on Jenkins #202/#203: PlayerBotSigningTests (since #202) + MatchWorldTest golden (since #203) | WORKSTATION | `ws/FIX-RED` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
