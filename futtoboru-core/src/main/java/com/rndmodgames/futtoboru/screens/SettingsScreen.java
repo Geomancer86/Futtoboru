@@ -28,7 +28,11 @@ import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.PreferencesManager;
+import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
@@ -78,6 +82,8 @@ public class SettingsScreen implements Screen {
     static final String TAB_MATCH = "match";
     static final String TAB_ACCESS = "accessibility";
     static final String TAB_LANGUAGE = "language";
+    /** CRAM-WORLD: the read-only World tab (the options the career began with; no model rows, no controls) */
+    static final String TAB_WORLD = "world";
     static final String TAB_DEVELOPER = "developer";
 
     static final String WINDOW = "window_mode";
@@ -166,6 +172,7 @@ public class SettingsScreen implements Screen {
         tabs.add(TAB_MATCH);
         tabs.add(TAB_ACCESS);
         tabs.add(TAB_LANGUAGE);
+        tabs.add(TAB_WORLD);
         if (Futtoboru.isDevMode()) {
             tabs.add(TAB_DEVELOPER);
         }
@@ -349,6 +356,9 @@ public class SettingsScreen implements Screen {
         case TAB_LANGUAGE:
             buildLanguage(pane);
             break;
+        case TAB_WORLD:
+            buildWorld(pane);
+            break;
         default:
             buildDeveloper(pane);
             break;
@@ -441,6 +451,47 @@ public class SettingsScreen implements Screen {
             row(pane, key, i == 0 ? text("settings_stop_title") : "", box,
                     i == rules.length - 1 ? text("settings_stop_help") : null);
         }
+    }
+
+    /**
+     * CRAM-WORLD: the options this career was created with, read-only (no model rows, so Apply and Restore ignore the
+     * tab). Front-end: "start a career to see this". More world options (divergence, economy, institution backing)
+     * are one {@link #worldRow} each.
+     */
+    private void buildWorld(Table pane) {
+
+        SaveGame current = game.getCurrentGame();
+        if (current == null) {
+            Label none = new Label(text("settings_world_none"), skin.smallDimStyle);
+            none.setWrap(true);
+            pane.add(none).width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
+            pane.row();
+            return;
+        }
+        Label intro = new Label(text("settings_world_intro"), skin.smallDimStyle);
+        intro.setWrap(true);
+        pane.add(intro).width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+        pane.row();
+
+        String began = current.getGameStartDate() != null ? GameFormat.longDate(current.getGameStartDate()) : "-";
+        String help = LanguageModLoader.format("settings_world_set", began);
+        Map<String, String> world = current.getWorld();
+
+        String year = world.get(WorldOptions.START_SEASON);
+        worldRow(pane, text("newcareer_sum_season"),
+                year != null ? Season.label(Integer.parseInt(year)) : text("settings_world_unknown"), help);
+        String engine = world.get(WorldOptions.MATCH_ENGINE);
+        worldRow(pane, text("match_engine"), engine == null ? text("settings_world_unknown")
+                : text(MatchEngine.ECS.equals(engine) ? "match_engine_new" : "match_engine_classic"), help);
+        if (current.getSeed() != null) {
+            worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
+        }
+        // TODO(post-1.0): divergence, world source, economy / inflation, institution backing (one worldRow each)
+    }
+
+    /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
+    private void worldRow(Table pane, String label, String value, String help) {
+        row(pane, null, label, new Label(value, skin.textStyle), help);
     }
 
     /** CRAM-MATCH-UI: the match engine and how the watched match looks (nothing here changes a result) */
