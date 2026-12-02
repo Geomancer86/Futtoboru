@@ -1,0 +1,65 @@
+[
+  {
+    "keep": "harry-rennie-1865",
+    "drop": "henry-rennie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Rennie"
+    ],
+    "notes": "R-83: Wikipedia shows one goalkeeper at Morton, Hearts, Hibernian, Rangers and Kilmarnock; \"Henry Rennie\" is the Rangers XI of 14 Nov 1908 (1908-09 page 190811281)."
+  },
+  {
+    "keep": "harry-rennie-1865",
+    "drop": "harry-rennie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Rennie"
+    ],
+    "notes": "R-83: the Kilmarnock goalkeeper of the 1910-11 page 191009171 is the same Harry Rennie (page lists Kilmarnock after Rangers)."
+  },
+  {
+    "keep": "alex-bennett-1865",
+    "drop": "alex-bennett-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bennett_(footballer)"
+    ],
+    "notes": "R-83: Wikipedia page of Alex Bennett (b. 20 Sep 1881) lists Celtic then Rangers; staged ids are the Celtic XI and the Rangers XIs of 1908-09 to 1913-14."
+  },
+  {
+    "keep": "willie-kivlichan-1865",
+    "drop": "william-kivlichan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Kivlichan"
+    ],
+    "notes": "R-83: Wikipedia page of Willie Kivlichan (b. 11 Mar 1886) lists Rangers and Celtic; \"William Kivlichan\" is the Rangers XI of 1906-07, \"Willie Kivlichan\" the Celtic XIs of 1907-08 and 1909-10."
+  },
+  {
+    "keep": "dick-harker-1865",
+    "drop": "richard-harker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Harker"
+    ],
+    "notes": "R-83: Wikipedia page of Dick Harker (b. 20 May 1883) lists Hearts, Newcastle United, Crystal Palace and Hibernian; \"Richard Harker\" is the Hibernian XI of 1907-08, \"Dick Harker\" the Hearts XIs from 1909-10."
+  },
+  {
+    "keep": "john-waugh-1865",
+    "drop": "john-waugh-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Waugh_(footballer,_born_1889)"
+    ],
+    "notes": "R-83: Wikipedia page of John Waugh (b. 1889) lists Ayr Parkhouse, Hamilton Academical, Raith Rovers, Motherwell and Hearts; the Raith Rovers XI of 1913-14 (page 191310041) and the Hearts line-ups name the same man."
+  },
+  {
+    "keep": "finlay-speedie-1865",
+    "drop": "finlay-speedie-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finlay_Speedie"
+    ],
+    "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain."
+  }
+]
