@@ -1,0 +1,35 @@
+[
+  {
+    "id": "millfields-road-clapton",
+    "name": "Millfields Road (Whittle's Athletic Ground)",
+    "opened": 1896,
+    "ownedByClub": false,
+    "description": "Whittle's Athletic Ground in Lower Clapton, a whippet-racing track, home of Clapton Orient from 1896 to 1930.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road",
+      "https://en.wikipedia.org/wiki/Clapton_Orient_F.C."
+    ],
+    "notes": "R-86: Clapton Orient moved here in 1896 from Pond Land Bridge (the Millfields Road page; the club page says Whittle's Athletic Ground, Millfields, 1896-1930) and were tenants; the Orient page says they later left citing high rents. First League match 9 September 1905, Clapton Orient 1-0 Hull City (3,000). A 2,000-seat grandstand was built in 1906 (3,000-seat stand in 1923). Record attendance 37,615 on 16 March 1929 (Orient 2-3 Tottenham Hotspur), after the period. No capacity or rent for 1905-07. Capacity not staged."
+  },
+  {
+    "id": "edgeley-park",
+    "name": "Edgeley Park",
+    "opened": 1891,
+    "ownedByClub": false,
+    "description": "Built in 1891 for the rugby club Stockport RFC; Stockport County moved in from Green Lane in 1902.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "notes": "R-86: opened 1891 for Stockport RFC; Stockport County's first game there was a 1-1 draw with Gainsborough Trinity (1902). No capacity or rent for 1902-10 on the page (the current capacity is about 10,900); record attendance 27,833 (FA Cup, Liverpool, 1950). Ownership in 1905-07 not stated; recorded as not club-owned."
+  },
+  {
+    "id": "boundary-park",
+    "name": "Boundary Park",
+    "ownedByClub": false,
+    "description": "Ground in Oldham opened for Oldham County; Pine Villa moved in when County folded in 1899 and became Oldham Athletic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
+    ],
+    "notes": "R-86 minimal record: the page says Boundary Park was originally opened for Oldham County F.C. and Pine Villa moved in after County folded in 1899; the opening year 1896 is not on the page read (placeholder from the page's date for the park, unverified; first-read text cut off). Capacity, rent and ownership not researched."
+  }
+]
