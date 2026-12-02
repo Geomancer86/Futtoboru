@@ -1,0 +1,589 @@
+[
+ {
+  "id": "press-19990602-copa-libertadores-1999-final-first-leg-deportivo-cali-v-palmeiras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-02",
+  "effective": "1999-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990602-copa-libertadores-1999-final-first-leg-deportivo-cali-v-palmeiras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+  ],
+  "notes": "R-241: Copa Libertadores 1999, Final, first leg: Deportivo Cali 1-0 Palmeiras at Estadio Olímpico Pascual Guerrero, Cali, 2 June 1999 (20:10 local). Goal: Bonilla 42' (Deportivo Cali). en page: referee Mario Sánchez (Chile), assistants Juan Riquelme and Héctor Poblete, fourth official Guido Aros (Chile); attendance 46,000; es page: referee Mario Sánchez Yantén (Chile), attendance 37,000 (the two pages disagree; both kept). Cards: Mario Yepes 58', Miguel Marrero 80' (Deportivo Cali); Rogério 19', Zinho 51', Francisco Arce 78' (Palmeiras). The page labels the line-up blocks out of place; each block is assigned by coach. Deportivo Cali XI (coach José Hernández): Rafael Dudamel, John Pérez, Mario Yepes, Andrés Mosquera, Gerardo Bedoya, Alexander Viveros, Martín Zapata (captain), Mayer Candelo, Geovanny Córdoba, Víctor Bonilla (off 73'), Carlos Castillo (off 80'); substitutes: Fabián Domínguez, Miguel Marrero (on 73'), Herman Gaviria, Manuel Valencia, Wilson Cano, Freddy Hurtado, Emiliano Rey (on 80'). Palmeiras XI (coach Luiz Felipe Scolari): Marcos, Francisco Arce, Junior Baiano, Roque Junior, Júnior, César Sampaio (captain), Rogério, Alex (off 71'), Zinho (off 83'), Paulo Nunes, Oséas (off 47'); substitutes: Sérgio, Galeano (on 83'), Agnaldo, Rubens Júnior, Jackson, Euller (on 71'), Evair (on 47')."
+ },
+ {
+  "id": "press-19990616-copa-libertadores-1999-final-second-leg-palmeiras-v-deportivo-cali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-16",
+  "effective": "1999-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990616-copa-libertadores-1999-final-second-leg-palmeiras-v-deportivo-cali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+  ],
+  "notes": "R-241: Copa Libertadores 1999, Final, second leg: Palmeiras 2-1 Deportivo Cali at Estádio Palestra Itália, São Paulo, 16 June 1999 (21:40 local). Goals: Evair (pen.) 65' (en; 64' on the es page), Oséas 76' (en; 75' on es) (Palmeiras); Zapata (pen.) 70' (en; 69' on es) (Deportivo Cali). Referee Ubaldo Aquino (Paraguay), assistants Miguel Giacomuzzi and Néstor González, fourth official Robert Troxler (Paraguay); attendance 32,000. Aggregate 2-2; Palmeiras won 4-3 on penalties: Palmeiras Zinho (missed), Junior Baiano, Roque Junior, Rogério, Euller (scored); Deportivo Cali Dudamel, Gaviria, Yepes (scored), Bedoya (missed, hit the post), Zapata (missed). Cards: Junior Baiano 55', Alex 39', Zinho 68', Evair sent off 90+5' (Palmeiras); Betancourt 35', Córdoba 22', Bedoya 61', Hurtado 73', Dudamel 89', Andrés Mosquera sent off 79' (Deportivo Cali). Palmeiras won their first Copa Libertadores. Palmeiras XI (coach Luiz Felipe Scolari): Marcos, Francisco Arce (off 57'), Junior Baiano, Roque Junior, Júnior, César Sampaio (captain), Rogério, Alex (off 75'), Zinho, Paulo Nunes, Oséas; substitutes: Sérgio, Evair (on 57'), Cléber, Euller (on 75'), Jackson, Rubens Júnior, Galeano. Deportivo Cali XI (coach José Hernández): Rafael Dudamel, John Pérez (off 84'), Mario Yepes, Andrés Mosquera, Gerardo Bedoya, Alexander Viveros, Martín Zapata (captain), Mayer Candelo (off 61'), Arley Betancourt, Víctor Bonilla, Geovanny Córdoba (off 80'); substitutes: Fabián Domínguez, Freddy Hurtado (on 61'), Manuel Valencia (on 80'), Herman Gaviria (on 84'), Carlos Castillo, Miguel Marrero, Wilson Cano."
+ },
+ {
+  "id": "press-19990616-palmeiras-champions-copa-libertadores-1999",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-06-16",
+  "effective": "1999-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19990616-palmeiras-champions-copa-libertadores-1999",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
+  ],
+  "notes": "R-241: Palmeiras (brazil) won the 1999 Copa Libertadores, over Deportivo Cali. 21 February to 16 June 1999. 21 teams from 11 associations; top scorers (six players tied on 6 goals, en page): Víctor Bonilla, Fernando Baiano, Gauchinho, Ruberth Morán, Rubén Sosa, Martín Zapata. Vasco da Gama, the defending champion, had a bye to the round of 16. The en page prints the group-stage matches as standings only; the match lists come from the es page, whose first 100,000 characters carry the groups. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified, plus the best third-placed sides): 1. Nacional 6 4-0-2 9:8 12; 2. Estudiantes de Mérida 6 3-0-3 9:14 9; 3. Bella Vista 6 2-1-3 9:6 7; 4. Monterrey 6 2-1-3 10:9 7; Matches (home first; venue town after the date): 23 Feb (Mérida) Estudiantes de Mérida 2-1 Monterrey; 24 Feb (Montevideo) Bella Vista 0-1 Nacional; 2 Mar (Monterrey) Monterrey 1-1 Bella Vista; 6 Mar (Mérida) Estudiantes de Mérida 2-1 Bella Vista; 9 Mar (Monterrey) Monterrey 1-2 Nacional; 13 Mar (Mérida) Estudiantes de Mérida 3-1 Nacional; 17 Mar (Monterrey) Monterrey 4-0 Estudiantes de Mérida; 18 Mar (Montevideo) Nacional 1-0 Bella Vista; 23 Mar (Maldonado) Bella Vista 2-0 Monterrey; 25 Mar (Montevideo) Nacional 2-3 Monterrey; 30 Mar (Maldonado) Bella Vista 5-1 Estudiantes de Mérida; 2 Apr (Montevideo) Nacional 2-1 Estudiantes de Mérida. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified, plus the best third-placed sides): 1. Vélez Sarsfield 6 2-3-1 6:3 9; 2. Deportivo Cali 6 3-0-3 4:8 9; 3. River Plate 6 2-2-2 8:8 8; 4. Once Caldas 6 2-1-3 7:6 7; Matches (home first; venue town after the date): 24 Feb (Cali) Deportivo Cali 1-0 Once Caldas; 24 Feb (Buenos Aires) Vélez Sarsfield 1-1 River Plate; 2 Mar (Manizales) Once Caldas 4-1 River Plate; 4 Mar (Cali) Deportivo Cali 1-0 River Plate; 9 Mar (Manizales) Once Caldas 0-0 Vélez Sarsfield; 11 Mar (Cali) Deportivo Cali 1-0 Vélez Sarsfield; 17 Mar (Manizales) Once Caldas 3-0 Deportivo Cali; 17 Mar (Buenos Aires) River Plate 1-1 Vélez Sarsfield; 23 Mar (Buenos Aires) Vélez Sarsfield 1-0 Once Caldas; 25 Mar (Buenos Aires) River Plate 3-0 Once Caldas; 6 Apr (Buenos Aires) River Plate 2-1 Deportivo Cali; 8 Apr (Buenos Aires) Vélez Sarsfield 3-0 Deportivo Cali. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified, plus the best third-placed sides): 1. Corinthians 6 4-0-2 16:8 12; 2. Palmeiras 6 3-1-2 12:10 10; 3. Cerro Porteño 6 2-1-3 14:20 7; 4. Olimpia 6 1-2-3 11:15 5; Matches (home first; venue town after the date): 24 Feb (Asunción) Cerro Porteño 4-3 Olimpia; 27 Feb (São Paulo) Palmeiras 1-0 Corinthians; 3 Mar (Asunción) Cerro Porteño 2-5 Palmeiras; 5 Mar (Asunción) Olimpia 4-2 Palmeiras; 10 Mar (São Paulo) Corinthians 8-2 Cerro Porteño; 12 Mar (São Paulo) Palmeiras 1-1 Olimpia; 17 Mar (Asunción) Olimpia 2-2 Cerro Porteño; 17 Mar (São Paulo) Corinthians 2-1 Palmeiras; 24 Mar (Asunción) Cerro Porteño 3-0 Corinthians; 26 Mar (Asunción) Olimpia 1-2 Corinthians; 7 Apr (São Paulo) Palmeiras 2-1 Cerro Porteño; 9 Apr (São Paulo) Corinthians 4-0 Olimpia. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified, plus the best third-placed sides): 1. Universidad Católica 6 3-2-1 9:5 11; 2. Colo-Colo 6 2-2-2 5:7 8; 3. Universitario 6 2-1-3 7:8 7; 4. Sporting Cristal 6 0-5-1 7:8 5; Matches (home first; venue town after the date): 24 Feb (Lima) Universitario 2-1 Sporting Cristal; 25 Feb (Santiago) Colo-Colo 1-0 Universidad Católica; 3 Mar (Santiago) Universidad Católica 1-1 Sporting Cristal; 4 Mar (Lima) Universitario 2-0 Colo-Colo; 10 Mar (Santiago) Universidad Católica 1-0 Universitario; 11 Mar (Lima) Sporting Cristal 1-1 Colo-Colo; 17 Mar (Lima) Sporting Cristal 2-2 Universitario; 17 Mar (Santiago) Universidad Católica 3-1 Colo-Colo; 24 Mar (Santiago) Colo-Colo 1-0 Universitario; 25 Mar (Lima) Sporting Cristal 1-1 Universidad Católica; 7 Apr (Santiago) Colo-Colo 1-1 Sporting Cristal; 8 Apr (Lima) Universitario 1-3 Universidad Católica. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified, plus the best third-placed sides): 1. Liga de Quito 6 3-1-2 10:8 10; 2. Emelec 6 3-0-3 9:12 9; 3. Jorge Wilstermann 6 2-2-2 9:9 8; 4. Blooming 6 2-1-3 5:4 7; Matches (home first; venue town after the date): 21 Feb (Quito) Liga de Quito 4-1 Emelec; 24 Feb (Santa Cruz) Blooming 0-0 Jorge Wilstermann; 2 Mar (Guayaquil) Emelec 3-2 Jorge Wilstermann; 5 Mar (Quito) Liga de Quito 3-1 Jorge Wilstermann; 9 Mar (Guayaquil) Emelec 1-0 Blooming; 12 Mar (Quito) Liga de Quito 1-0 Blooming; 17 Mar (Guayaquil) Emelec 2-0 Liga de Quito; 17 Mar (Cochabamba) Jorge Wilstermann 1-0 Blooming; 23 Mar (Cochabamba) Jorge Wilstermann 4-2 Emelec; 26 Mar (Santa Cruz) Blooming 2-0 Emelec; 6 Apr (Cochabamba) Jorge Wilstermann 1-1 Liga de Quito; 9 Apr (Santa Cruz) Blooming 3-1 Liga de Quito. Round of 16: Cerro Porteño v Nacional: aggregate 6-2 [leg 1 14 Apr: Cerro Porteño 5-0 Nacional; leg 2 20-21 Apr: Nacional 2-1 Cerro Porteño]; Universitario v Vélez Sarsfield: aggregate 0-4 [leg 1 14 Apr (Estadio Nacional, Lima): Universitario 0-0 Vélez Sarsfield; leg 2 21 Apr (Estadio José Amalfitani, Buenos Aires): Vélez Sarsfield 4-0 Universitario]; Jorge Wilstermann v Corinthians: aggregate 3-6 [leg 1 14 Apr (Estadio Félix Capriles, Cochabamba): Jorge Wilstermann 1-1 Corinthians; leg 2 21 Apr (Estadio Pacaembú, São Paulo): Corinthians 5-2 Jorge Wilstermann]; Bella Vista v Universidad Católica: aggregate 5-3 [leg 1 14 Apr: Bella Vista 2-2 Universidad Católica; leg 2 20-21 Apr: Universidad Católica 1-3 Bella Vista]; River Plate v LDU Quito: aggregate 1-1, River Plate won 5-4 on penalties [leg 1 14 Apr (Estadio Monumental, Buenos Aires): River Plate 1-0 LDU Quito; leg 2 21 Apr (Estadio Casa Blanca, Quito): LDU Quito 1-0 River Plate (penalties 4-5)]; Emelec v Estudiantes de Mérida: aggregate 2-3 [leg 1 14 Apr (Estadio Guillermo Soto Rosa, Mérida): Emelec 1-3 Estudiantes de Mérida; leg 2 21 Apr (Estadio Guillermo Soto Rosa, Mérida): Estudiantes de Mérida 0-1 Emelec]; Deportivo Cali v Colo-Colo: aggregate 2-1 [leg 1 14 Apr: Deportivo Cali 2-0 Colo-Colo; leg 2 20-21 Apr: Colo-Colo 1-0 Deportivo Cali]; Palmeiras v Vasco da Gama: aggregate 5-3 [leg 1 14 Apr (Estadio Palestra Itália, São Paulo): Palmeiras 1-1 Vasco da Gama; leg 2 21 Apr (Estadio São Januário, Río de Janeiro): Vasco da Gama 2-4 Palmeiras]. Quarter-finals: Palmeiras v Corinthians: aggregate 2-2, Palmeiras won 4-2 on penalties [leg 1 5 May (Estadio Morumbi, São Paulo): Palmeiras 2-0 Corinthians; leg 2 12 May (Estadio Morumbi, São Paulo): Corinthians 2-0 Palmeiras (penalties 2-4)]; River Plate v Vélez Sarsfield: aggregate 2-1 [leg 1 5 May (Estadio Monumental, Buenos Aires): River Plate 2-0 Vélez Sarsfield; leg 2 12 May (Estadio José Amalfitani, Buenos Aires): Vélez Sarsfield 1-0 River Plate]; Estudiantes de Mérida v Cerro Porteño: aggregate 3-4 [leg 1 5 May (Estadio Guillermo Soto Rosa, Mérida): Estudiantes de Mérida 3-0 Cerro Porteño; leg 2 12 May (Estadio General Pablo Rojas, Asunción): Cerro Porteño 4-0 Estudiantes de Mérida]; Deportivo Cali v Bella Vista: aggregate 3-2 [leg 1 5 May (Estadio Pascual Guerrero, Cali): Deportivo Cali 2-1 Bella Vista; leg 2 12 May (Estadio Domingo Burgueño Miguel, Maldonado): Bella Vista 1-1 Deportivo Cali]. Semi-finals: River Plate v Palmeiras: aggregate 1-3 [leg 1 19 May (Estadio Monumental, Buenos Aires): River Plate 1-0 Palmeiras; leg 2 26 May (Estadio Palestra Itália, São Paulo): Palmeiras 3-0 River Plate]; Deportivo Cali v Cerro Porteño: aggregate 6-3 [leg 1 19 May (Estadio Pascual Guerrero, Cali): Deportivo Cali 4-0 Cerro Porteño; leg 2 26 May (Estadio General Pablo Rojas, Asunción): Cerro Porteño 3-2 Deportivo Cali]. Final: Deportivo Cali v Palmeiras: aggregate 2-2, Palmeiras won 4-3 on penalties [leg 1 2 Jun (Estadio Pascual Guerrero, Cali): Deportivo Cali 1-0 Palmeiras; leg 2 16 Jun (Estadio Palestra Itália, São Paulo): Palmeiras 2-1 Deportivo Cali (penalties 4-3)]. Group dates carry no year on the es page (the year is the season year); knock-out dates as printed. Tie aggregates are computed from the printed legs; the team that went through is the one named in the next round."
+ },
+ {
+  "id": "press-19991130-intercontinental-cup-1999-manchester-united-v-palmeiras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-11-30",
+  "effective": "1999-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "brazil",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991130-intercontinental-cup-1999-manchester-united-v-palmeiras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+  ],
+  "notes": "R-241: Intercontinental Cup 1999: Manchester United 1-0 Palmeiras at the National Stadium, Tokyo, 30 November 1999 (19:10 local). Goal: Keane 35' (Manchester United). Referee Hellmut Krug (Germany), assistants Jeon Young-hyun (South Korea) and Yoshikazu Hiroshima (Japan), fourth official Masayoshi Okada (Japan); attendance 53,372; man of the match Ryan Giggs. Cards (yellow): Mikaël Silvestre 79' (Manchester United); Alex 28' (Palmeiras). The page prints the Palmeiras heading above the first block; each block is assigned by coach. Manchester United XI (coach Alex Ferguson): Mark Bosnich, Gary Neville, Jaap Stam, Mikaël Silvestre, Denis Irwin, Roy Keane (captain), David Beckham, Nicky Butt, Paul Scholes (off 75'), Ryan Giggs, Ole Gunnar Solskjær (off 46'); substitutes: Massimo Taibi, Phil Neville, Danny Higginbotham, Quinton Fortune, Ronnie Wallwork, Teddy Sheringham (on 75'), Dwight Yorke (on 46'). Palmeiras XI (coach Luiz Felipe Scolari): Marcos, Chiqui Arce, Roque Júnior, Júnior Baiano, Júnior, Galeano (off 54'), César Sampaio, Alex, Zinho (captain), Paulo Nunes (off 77'), Faustino Asprilla (off 56'); substitutes: Sérgio, Tiago Silva, Cléber, Rogério, Oséas (on 56'), Evair (on 54'), Euller (on 77')."
+ },
+ {
+  "id": "press-19991220-flamengo-champions-copa-mercosur-1999",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-20",
+  "effective": "1999-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19991220-flamengo-champions-copa-mercosur-1999",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_Copa_Mercosur"
+  ],
+  "notes": "R-241: Flamengo won the 1999 Copa Mercosur (their first title) over Palmeiras, 7-6 on aggregate (27 July to 20 December 1999; 20 teams from 5 associations). Final, first leg, 16 December 1999, Maracanã, Rio de Janeiro: Flamengo 4-3 Palmeiras; goals Juan 6', Caio 70', 75', Reinaldo 85' (Flamengo); Junior Baiano 43', Asprilla 68', Paulo Nunes 73' (Palmeiras); attendance 13,414; referee Wilson de Souza Mendonça. Second leg, 20 December 1999, Parque Antárctica, São Paulo: Palmeiras 3-3 Flamengo; goals Arce 21' (pen.), 58', Paulo Nunes 66' (Palmeiras); Caio 46', Rodrigo Mendes 56', Lê 83' (Flamengo); attendance 32,000; referee Luciano Almeida. No kick-off times printed; the page lists no playoff or third-place match and prints the aggregate only in the second-leg table."
+ },
+ {
+  "id": "press-20000614-copa-libertadores-2000-final-first-leg-boca-juniors-v-palmeiras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-14",
+  "effective": "2000-06-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000614-copa-libertadores-2000-final-first-leg-boca-juniors-v-palmeiras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+  ],
+  "notes": "R-241: Copa Libertadores 2000, Final, first leg: Boca Juniors 2-2 Palmeiras at La Bombonera, Buenos Aires, 14 June 2000 (21:40 local). Goals: Arruabarrena 22', 61' (Boca Juniors); Pena 43', Euller 63' (Palmeiras) (es page: Arruabarrena 21', 61'; Pena 43', Euller 72'). Referee Gustavo Méndez (Uruguay), assistants William Martínez and Rubén Meneses, fourth official Daniel Bello (Uruguay); attendance 50,580. Cards: Gustavo Barros Schelotto 88', Christian Giménez 8', Riquelme 59' (Boca Juniors); Neném 64', Argel 60', Roque Júnior 5' (Palmeiras). The page labels the line-up blocks out of place; each block is assigned by coach. Gustavo Barros Schelotto is printed booked 88' and off 65' (the two minutes disagree, kept as printed). Boca Juniors XI (coach Carlos Bianchi): Óscar Córdoba, Cristian Traverso, Jorge Bermúdez (captain), Sebastián Battaglia, Walter Samuel, Hugo Ibarra, Gustavo Barros Schelotto (off 65'), Rodolfo Arruabarrena, Christian Giménez (off 46'), Juan Román Riquelme, Antonio Barijho (off 46'); substitutes: Roberto Abbondanzieri, Nicolás Burdisso, Aníbal Matellán, José Basualdo, César La Paglia (on 65'), Guillermo Barros Schelotto (on 46'), Martín Palermo (on 46'). Palmeiras XI (coach Luiz Felipe Scolari): Marcos, Neném, Argel, Roque Júnior, Júnior, Galeano, César Sampaio (captain), Rogério, Alex (off 87'), Pena (off 62'), Euller (off 85'); substitutes: Sérgio, Agnaldo Liz, Tiago Silva (on 87'), Fernando, Luiz Cláudio, Faustino Asprilla (on 85'), Marcelo Ramos (on 62')."
+ },
+ {
+  "id": "press-20000621-copa-libertadores-2000-final-second-leg-palmeiras-v-boca-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-21",
+  "effective": "2000-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000621-copa-libertadores-2000-final-second-leg-palmeiras-v-boca-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+  ],
+  "notes": "R-241: Copa Libertadores 2000, Final, second leg: Palmeiras 0-0 Boca Juniors at Estádio do Morumbi, São Paulo, 21 June 2000 (21:40 local). Referee Epifanio González (Paraguay), assistants Celestino Galván and Miguel Ángel Giacomuzzi, fourth official Ricardo Grance (Paraguay); attendance 75,000 (es page: 69,195). Aggregate 2-2; Boca Juniors won 4-2 on penalties: Palmeiras Alex, Rogério (scored), Asprilla, Roque Júnior (missed); Boca Juniors Guillermo Barros Schelotto, Riquelme, Palermo, Bermúdez (scored); the page lists the kicks by team, not in kick order. Cards: Argel 77', César Sampaio 54' (Palmeiras); Bermúdez 76', Guillermo Barros Schelotto 65' (Boca Juniors). Boca Juniors won their third Copa Libertadores. The page labels the line-up blocks out of place; each block is assigned by coach. No substitution minutes for Boca Juniors. Palmeiras XI (coach Luiz Felipe Scolari): Marcos, Rogério, Argel, Roque Júnior, Júnior, Galeano, César Sampaio (captain), Marcelo Ramos (off 35'), Alex, Pena (off 61'), Euller; substitutes: Sérgio, Agnaldo Liz, Neném, Tiago Silva, Fernando, Faustino Asprilla (on 35'), Basílio (on 61'). Boca Juniors XI (coach Carlos Bianchi): Óscar Córdoba, Cristian Traverso, Jorge Bermúdez (captain), Sebastián Battaglia, Walter Samuel, Hugo Ibarra, José Basualdo, Rodolfo Arruabarrena, Juan Román Riquelme, Martín Palermo, Guillermo Barros Schelotto; substitutes: Roberto Abbondanzieri, Nicolás Burdisso, Aníbal Matellán, Gustavo Barros Schelotto, César La Paglia, Antonio Barijho, Christian Giménez."
+ },
+ {
+  "id": "press-20000621-boca-juniors-champions-copa-libertadores-2000",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-06-21",
+  "effective": "2000-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20000621-boca-juniors-champions-copa-libertadores-2000",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2000_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
+  ],
+  "notes": "R-241: Boca Juniors (argentina) won the 2000 Copa Libertadores, over Palmeiras. Boca Juniors won their third title (es page). Tournament header (dates, top scorer) not read. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Atlético Paranaense 6 5-1-0 11:2 16; 2. Nacional 6 3-1-2 8:7 10; 3. Alianza Lima 6 1-2-3 7:12 5; 4. Emelec 6 0-2-4 3:8 2; Matches (home first; venue town after the date): 16 Feb (Lima) Alianza Lima 0-3 Atlético Paranaense; 23 Feb (Guayaquil) Emelec 0-2 Nacional; 29 Feb (Lima) Alianza Lima 2-1 Emelec; 8 Mar (Montevideo) Nacional 2-0 Alianza Lima; 9 Mar (Curitiba) Atlético Paranaense 1-0 Emelec; 15 Mar (Montevideo) Nacional 1-3 Atlético Paranaense; 22 Mar (Montevideo) Nacional 1-0 Emelec; 22 Mar (Curitiba) Atlético Paranaense 2-1 Alianza Lima; 4 Apr (Guayaquil) Emelec 0-0 Atlético Paranaense; 5 Apr (Lima) Alianza Lima 2-2 Nacional; 12 Apr (Guayaquil) Emelec 2-2 Alianza Lima; 12 Apr (Curitiba) Atlético Paranaense 2-0 Nacional. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Boca Juniors 6 4-1-1 14:5 13; 2. Peñarol 6 2-3-1 12:9 9; 3. Blooming 6 2-1-3 9:17 7; 4. Universidad Católica 6 1-1-4 10:14 4; Matches (home first; venue town after the date): 22 Feb (Santiago) Universidad Católica 1-1 Peñarol; 23 Feb (Santa Cruz) Blooming 1-0 Boca Juniors; 2 Mar (Buenos Aires) Boca Juniors 2-1 Universidad Católica; 2 Mar (Montevideo) Peñarol 2-1 Blooming; 9 Mar (Santa Cruz) Blooming 3-1 Universidad Católica; 16 Mar (Montevideo) Peñarol 0-0 Boca Juniors; 22 Mar (Buenos Aires) Boca Juniors 6-1 Blooming; 5 Apr (Montevideo) Peñarol 5-1 Universidad Católica; 12 Apr (Santiago) Universidad Católica 1-3 Boca Juniors; 13 Apr (Santa Cruz) Blooming 3-3 Peñarol; 19 Apr (Santiago) Universidad Católica 5-0 Blooming; 19 Apr (Buenos Aires) Boca Juniors 3-1 Peñarol. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Corinthians 6 4-1-1 17:9 13; 2. América 6 3-1-2 15:9 10; 3. Olimpia 6 2-2-2 13:17 8; 4. Liga de Quito 6 0-2-4 3:13 2; Matches (home first; venue town after the date): 16 Feb (Ciudad de México) América 2-0 Corinthians; 22 Feb (Quito) Liga de Quito 0-1 Olimpia; 1 Mar (Asunción) Olimpia 3-1 América; 3 Mar (São Paulo) Corinthians 6-0 Liga de Quito; 14 Mar (Ciudad de México) América 1-0 Liga de Quito; 14 Mar (Asunción) Olimpia 2-2 Corinthians; 5 Apr (São Paulo) Corinthians 2-1 América; 5 Apr (Asunción) Olimpia 1-1 Liga de Quito; 11 Apr (Quito) Liga de Quito 0-2 Corinthians; 12 Apr (Ciudad de México) América 8-2 Olimpia; 19 Apr (Quito) Liga de Quito 2-2 América; 19 Apr (São Paulo) Corinthians 5-4 Olimpia. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. River Plate 6 2-3-1 11:9 9; 2. Atlas 6 2-2-2 13:10 8; 3. Universidad de Chile 6 2-2-2 10:10 8; 4. Atlético Nacional 6 2-1-3 11:16 7; Matches (home first; venue town after the date): 23 Feb (Guadalajara) Atlas 1-1 River Plate; 23 Feb (Santiago) Universidad de Chile 4-0 Atlético Nacional; 29 Feb (Medellín) Atlético Nacional 2-3 Atlas; 1 Mar (Buenos Aires) River Plate 3-1 Universidad de Chile; 8 Mar (Guadalajara) Atlas 0-0 Universidad de Chile; 8 Mar (Medellín) Atlético Nacional 1-1 River Plate; 15 Mar (Buenos Aires) River Plate 3-2 Atlas; 16 Mar (Medellín) Atlético Nacional 4-1 Universidad de Chile; 22 Mar (Guadalajara) Atlas 5-1 Atlético Nacional; 6 Apr (Santiago) Universidad de Chile 1-1 River Plate; 20 Apr (Santiago) Universidad de Chile 3-2 Atlas; 20 Apr (Buenos Aires) River Plate 2-3 Atlético Nacional. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Junior 6 4-0-2 7:4 12; 2. Cerro Porteño 6 3-1-2 9:6 10; 3. San Lorenzo 6 2-2-2 10:9 8; 4. Universitario 6 1-1-4 2:9 4; Matches (home first; venue town after the date): 17 Feb (Asunción) Cerro Porteño 1-0 Junior; 22 Feb (Buenos Aires) San Lorenzo 3-0 Universitario; 2 Mar (Lima) Universitario 1-0 Cerro Porteño; 2 Mar (Barranquilla) Junior 3-1 San Lorenzo; 7 Mar (Buenos Aires) San Lorenzo 2-2 Cerro Porteño; 9 Mar (Barranquilla) Junior 1-0 Universitario; 15 Mar (Barranquilla) Junior 2-0 Cerro Porteño; 16 Mar (Lima) Universitario 1-1 San Lorenzo; 21 Mar (Buenos Aires) San Lorenzo 2-0 Junior; 21 Mar (Asunción) Cerro Porteño 3-0 Universitario; 6 Apr (Lima) Universitario 0-1 Junior; 6 Apr (Asunción) Cerro Porteño 3-1 San Lorenzo. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. América de Cali 6 5-1-0 20:10 16; 2. Rosario Central 6 2-3-1 19:17 9; 3. Sporting Cristal 6 1-1-4 9:13 4; 4. Atlético Colegiales 6 1-1-4 10:18 4; Matches (home first; venue town after the date): 22 Feb (Ciudad del Este) Atlético Colegiales 2-5 América de Cali; 22 Feb (Rosario) Rosario Central 3-1 Sporting Cristal; 7 Mar (Lima) Sporting Cristal 3-0 Atlético Colegiales; 7 Mar (Bogotá) América de Cali 5-3 Rosario Central; 14 Mar (Bogotá) América de Cali 3-1 Sporting Cristal; 14 Mar (Rosario) Rosario Central 4-2 Atlético Colegiales; 22 Mar (Bogotá) América de Cali 2-1 Atlético Colegiales; 23 Mar (Lima) Sporting Cristal 3-3 Rosario Central; 4 Apr (Ciudad del Este) Atlético Colegiales 2-1 Sporting Cristal; 4 Apr (Rosario) Rosario Central 3-3 América de Cali; 19 Apr (Luque) Atlético Colegiales 3-3 Rosario Central; 19 Apr (Lima) Sporting Cristal 0-2 América de Cali. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Palmeiras 6 3-1-2 16:10 10; 2. El Nacional 6 3-1-2 10:7 10; 3. Juventude 6 2-1-3 8:12 7; 4. The Strongest 6 2-1-3 10:15 7; Matches (home first; venue town after the date): 15 Feb (São Paulo) Palmeiras 4-0 The Strongest; 16 Feb (Caxias do Sul) Juventude 1-0 El Nacional; 8 Mar (La Paz) The Strongest 5-1 Juventude; 16 Mar (Quito) El Nacional 3-1 Palmeiras; 21 Mar (Quito) El Nacional 0-0 The Strongest; 21 Mar (São Paulo) Palmeiras 3-0 Juventude; 6 Apr (Quito) El Nacional 2-0 Juventude; 6 Apr (La Paz) The Strongest 4-2 Palmeiras; 12 Apr (Caxias do Sul) Juventude 4-0 The Strongest; 13 Apr (São Paulo) Palmeiras 4-1 El Nacional; 20 Apr (La Paz) The Strongest 1-4 El Nacional; 20 Apr (Caxias do Sul) Juventude 2-2 Palmeiras. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Bolívar 6 3-1-2 12:9 10; 2. Atlético Mineiro 6 3-0-3 9:7 9; 3. Bella Vista 6 2-2-2 8:5 8; 4. Cobreloa 6 1-3-2 7:15 6; Matches (home first; venue town after the date): 17 Feb (Belo Horizonte) Atlético Mineiro 1-0 Bolívar; 24 Feb (Maldonado) Bella Vista 1-1 Cobreloa; 1 Mar (La Paz) Bolívar 1-0 Bella Vista; 9 Mar (Calama) Cobreloa 1-0 Atlético Mineiro; 14 Mar (Calama) Cobreloa 3-3 Bolívar; 14 Mar (Belo Horizonte) Atlético Mineiro 2-1 Bella Vista; 22 Mar (Calama) Cobreloa 1-1 Bella Vista; 22 Mar (La Paz) Bolívar 4-0 Atlético Mineiro; 4 Apr (Maldonado) Bella Vista 4-0 Bolívar; 5 Apr (Belo Horizonte) Atlético Mineiro 6-0 Cobreloa; 18 Apr (Maldonado) Bella Vista 1-0 Atlético Mineiro; 18 Apr (La Paz) Bolívar 4-1 Cobreloa. Round of 16: Peñarol v Palmeiras: aggregate 3-3, Palmeiras won 3-2 on penalties [leg 1 4 May (Estadio Centenario, Montevideo): Peñarol 2-0 Palmeiras; leg 2 11 May (Estadio Palestra Itália, São Paulo): Palmeiras 3-1 Peñarol (penalties 3-2)]; Atlas v Junior: aggregate 5-1 [leg 1 3 May (Estadio Jalisco, Guadalajara): Atlas 2-0 Junior; leg 2 10 May (Estadio Metropolitano, Barranquilla): Junior 1-3 Atlas]; Rosario Central v Corinthians: aggregate 5-5, Corinthians won 4-3 on penalties [leg 1 3 May (Estadio Gigante de Arroyito, Rosario): Rosario Central 3-2 Corinthians; leg 2 9 May (Estadio Pacaembú, São Paulo): Corinthians 3-2 Rosario Central (penalties 4-3)]; Atlético Mineiro v Atlético Paranaense: aggregate 2-2, Atlético Mineiro won 5-3 on penalties [leg 1 2 May (Estadio Mineirão, Belo Horizonte): Atlético Mineiro 1-0 Atlético Paranaense; leg 2 11 May (Arena da Baixada, Curitiba): Atlético Paranaense 2-1 Atlético Mineiro (penalties 3-5)]; Nacional v Bolívar: aggregate 3-3, Bolívar won 5-3 on penalties [leg 1 3 May (Estadio Centenario, Montevideo): Nacional 3-0 Bolívar; leg 2 10 May (Estadio Hernando Siles, La Paz): Bolívar 3-0 Nacional (penalties 5-3)]; América v América de Cali: aggregate 5-3 [leg 1 2 May (Estadio Azteca, Ciudad de México): América 2-1 América de Cali; leg 2 9 May (Estadio El Campín, Bogotá): América de Cali 2-3 América]; El Nacional v Boca Juniors: aggregate 3-5 [leg 1 3 May (Estadio Olímpico Atahualpa, Quito): El Nacional 0-0 Boca Juniors; leg 2 9 May (La Bombonera, Buenos Aires): Boca Juniors 5-3 El Nacional]; Cerro Porteño v River Plate: aggregate 0-5 [leg 1 4 May (Estadio General Pablo Rojas, Asunción): Cerro Porteño 0-4 River Plate; leg 2 10 May (Estadio Monumental, Buenos Aires): River Plate 1-0 Cerro Porteño]. Quarter-finals: Atlas v Palmeiras: aggregate 2-5 [leg 1 18 May (Estadio Jalisco, Guadalajara): Atlas 0-2 Palmeiras; leg 2 25 May (Estadio Palestra Itália, São Paulo): Palmeiras 3-2 Atlas]; Atlético Mineiro v Corinthians: aggregate 2-3 [leg 1 18 May (Estadio Mineirão, Belo Horizonte): Atlético Mineiro 1-1 Corinthians; leg 2 23 May (Estadio Morumbi, São Paulo): Corinthians 2-1 Atlético Mineiro]; América v Bolívar: aggregate 4-1 [leg 1 17 May (Estadio Azteca, Ciudad de México): América 2-0 Bolívar; leg 2 25 May (Estadio Hernando Siles, La Paz): Bolívar 1-2 América]; River Plate v Boca Juniors: aggregate 2-4 [leg 1 17 May (Estadio Monumental, Buenos Aires): River Plate 2-1 Boca Juniors; leg 2 24 May (La Bombonera, Buenos Aires): Boca Juniors 3-0 River Plate]. Semi-finals: Corinthians v Palmeiras: aggregate 6-6, Palmeiras won 5-4 on penalties [leg 1 30 May (Estadio Morumbi, São Paulo): Corinthians 4-3 Palmeiras; leg 2 6 Jun (Estadio Morumbi, São Paulo): Palmeiras 3-2 Corinthians (penalties 5-4)]; Boca Juniors v América: aggregate 5-4 [leg 1 31 May (La Bombonera, Buenos Aires): Boca Juniors 4-1 América; leg 2 7 Jun (Estadio Azteca, Ciudad de México): América 3-1 Boca Juniors]. Final: Boca Juniors v Palmeiras: aggregate 2-2, Boca Juniors won 4-2 on penalties [leg 1 14 Jun (La Bombonera, Buenos Aires): Boca Juniors 2-2 Palmeiras; leg 2 21 Jun (Estadio Morumbi, São Paulo): Palmeiras 0-0 Boca Juniors (penalties 2-4)]. Group dates carry no year on the es page (the year is the season year); knock-out dates as printed. Tie aggregates are computed from the printed legs; the team that went through is the one named in the next round."
+ },
+ {
+  "id": "press-20001109-atletico-nacional-champions-copa-merconorte-2000",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-09",
+  "effective": "2000-11-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001109-atletico-nacional-champions-copa-merconorte-2000",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Copa_Merconorte"
+  ],
+  "notes": "R-241: Atlético Nacional (Colombia) won the 2000 Copa Merconorte (their second title) over Millonarios, 2-1 on aggregate (4 July to 9 November 2000; 16 teams from 7 associations). First leg, 2 November 2000, Estadio Nemesio Camacho, Bogotá: Millonarios 0-0 Atlético Nacional, referee Jorge Hernán Hoyos (Colombia). Second leg, 9 November 2000, Estadio Atanasio Girardot, Medellín: Atlético Nacional 2-1 Millonarios; goals Moreno 8', Aristizábal 49' (Atlético Nacional); Jiménez 56' (Millonarios); referee Henry Cervantes (Colombia). No attendances printed."
+ },
+ {
+  "id": "press-20001128-intercontinental-cup-2000-real-madrid-v-boca-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-11-28",
+  "effective": "2000-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "argentina",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001128-intercontinental-cup-2000-real-madrid-v-boca-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+  ],
+  "notes": "R-241: Intercontinental Cup 2000: Real Madrid 1-2 Boca Juniors at the National Stadium, Tokyo, 28 November 2000 (19:10 local). Goals: Roberto Carlos 12' (Real Madrid); Martín Palermo 3', 6' (Boca Juniors). Referee Óscar Ruiz (Colombia), assistants Liu Tiejun (China PR) and Noboru Ishiyama (Japan), fourth official Naotsugu Fuse (Japan); attendance 52,511; man of the match Martín Palermo. Cards (yellow): Geremi 89', Iván Helguera 89' (Real Madrid); Hugo Ibarra 69' (Boca Juniors). The page prints no minutes for several substitutes (César Sánchez, Míchel Salgado, Iván Campo, Flávio Conceição, Santiago Solari; Antonio Barijho); none is inferred. Real Madrid XI (coach Vicente del Bosque): Iker Casillas, Geremi, Fernando Hierro, Iván Helguera, Aitor Karanka, Roberto Carlos, Claude Makélélé (off 77'), Luís Figo, Guti, Steve McManaman (off 67'), Raúl (captain); substitutes: César Sánchez, Míchel Salgado, Iván Campo, Sávio (on 67'), Flávio Conceição, Santiago Solari, Fernando Morientes (on 77'). Boca Juniors XI (coach Carlos Bianchi): Óscar Córdoba, Hugo Ibarra, Jorge Bermúdez (captain), Cristian Traverso, Aníbal Matellán, Sebastián Battaglia (off 90+3'), Mauricio Serna, José Basualdo, Juan Román Riquelme, Marcelo Delgado (off 88'), Martín Palermo; substitutes: Roberto Abbondanzieri, Nicolás Burdisso (on 90+3'), Julio Marchant, Gustavo Barros Schelotto, José Pereda, Guillermo Barros Schelotto (on 88'), Antonio Barijho."
+ },
+ {
+  "id": "press-20001220-vasco-da-gama-champions-copa-mercosur-2000",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-20",
+  "effective": "2000-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20001220-vasco-da-gama-champions-copa-mercosur-2000",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Copa_Mercosur"
+  ],
+  "notes": "R-241: Vasco da Gama won the 2000 Copa Mercosur (their first title) over Palmeiras (1 August to 20 December 2000; 20 teams from 5 associations; 75 matches, 239 goals; top scorer Romário, 11 goals). The final went to three matches. First leg, 6 December 2000, São Januário, Rio de Janeiro: Vasco da Gama 2-0 Palmeiras (Juninho Pernambucano 45', Romário 77'); attendance 25,000; referee Márcio Rezende de Freitas. Second leg, 12 December 2000, Parque Antárctica, São Paulo: Palmeiras 1-0 Vasco da Gama (Neném 21'); attendance 20,000; referee Oscar Roberto Godói; the page notes that a third match had to be played. Third match, 20 December 2000 (21:45), Parque Antárctica, São Paulo: Palmeiras 3-4 Vasco da Gama; goals Arce 36' (pen.), Magrão 37', Tuta 45+1' (Palmeiras); Vasco da Gama goals at 59' (pen.) and 69' (pen.) with the scorers not named on the page, Juninho Paulista 86', Romário 93'; attendance 30,000; referee Márcio Rezende de Freitas. The page prints no aggregate for the final (the legs give Vasco da Gama 6-5 over the three matches); the page carries citation-needed tags and relies on one source."
+ },
+ {
+  "id": "press-20010620-copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-20",
+  "effective": "2001-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010620-copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+  ],
+  "notes": "R-241: Copa Libertadores 2001, Final, first leg: Cruz Azul 0-1 Boca Juniors at Estadio Azteca, Ciudad de México, 20 June 2001 (en page 19:40 UTC-5; es page 19:30 UTC-6). Goal: Marcelo Delgado 85' (en; 79' on the es page) (Boca Juniors). Referee Márcio Rezende (Brazil), assistants Jorge Paulo Oliveira and Aristeu Tavares, fourth official Wagner Tardelli (Brazil); attendance 115,000 (es page: 110,000). Man of the match Juan Román Riquelme. Cards: Melvin Brown 34', Pablo Galdames 76', Víctor Gutiérrez 68', José Cardozo 51' (Cruz Azul); Clemente Rodríguez 40', Cristian Traverso 67', Walter Gaitán 15', José Pereda 82' (Boca Juniors). The page labels the line-up blocks out of place; each block is assigned by coach. Cruz Azul XI (coach José Trejo): Oscar Pérez, Norberto Ángeles (off 41'), Sergio Almaguer, Melvin Brown, José Hernández, Pablo Galdames, Víctor Gutiérrez (off 53'), Julio Pinheiro, Ángel Morales, José Cardozo, Juan Palencia (captain); substitutes: Carlos Pérez, Tomás Campos (on 41'), Emilio Mora, Juan Reynoso, Héctor Adomaitis (on 53'), Gonzalo Belloso, Omar Rodríguez. Boca Juniors XI (coach Carlos Bianchi): Oscar Córdoba, Hugo Ibarra, Jorge Bermúdez (captain), Nicolás Burdisso, Clemente Rodríguez (off 55'), Javier Villarreal (off 78'), Sebastián Battaglia, Cristian Traverso, Juan Riquelme, Walter Gaitán, Christian Giménez (off 60'); substitutes: Roberto Abbondanzieri, Julio Marchant, Antonio Barijho, José Pereda (on 78'), Omar Pérez, Marcelo Delgado (on 60'), Gustavo Pinto (on 55')."
+ },
+ {
+  "id": "press-20010628-copa-libertadores-2001-final-second-leg-boca-juniors-v-cruz-azul",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-28",
+  "effective": "2001-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010628-copa-libertadores-2001-final-second-leg-boca-juniors-v-cruz-azul",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+  ],
+  "notes": "R-241: Copa Libertadores 2001, Final, second leg: Boca Juniors 0-1 Cruz Azul at La Bombonera, Buenos Aires, 28 June 2001 (21:30 local). Goal: Francisco Palencia 42' (en; 45' on the es page) (Cruz Azul). Referee Gilberto Hidalgo (Peru), assistants Yuri Pineda and Luis Ávila, fourth official Eduardo Lecca (Peru); attendance 50,600 on the es page, not listed on the en page. Man of the match Francisco Palencia. Aggregate 1-1; Boca Juniors won 3-1 on penalties: Boca Juniors Riquelme, Serna, Delgado (scored), Bermúdez (missed); Cruz Azul Palencia (scored), Galdames, Hernández, Pinheiro (missed); the page lists the shooters by team, not in kick order. Cards: Sergio Almaguer 40', José Cardozo 82' (Cruz Azul); Marcelo Delgado 20' (Boca Juniors). Boca Juniors won their fourth Copa Libertadores. The page labels the line-up blocks out of place; each block is assigned by coach. Boca Juniors XI (coach Carlos Bianchi): Oscar Córdoba, Hugo Ibarra, Jorge Bermúdez (captain), Aníbal Matellán, Clemente Rodríguez, Javier Villarreal (off 46'), Mauricio Serna, Cristian Traverso, Juan Riquelme, Walter Gaitán, Marcelo Delgado; substitutes: Roberto Abbondanzieri, José Pereda, Antonio Barijho, Omar Pérez, Christian Giménez (on 46'), Gustavo Pinto, Sebastián Battaglia. Cruz Azul XI (coach José Trejo): Oscar Pérez, Norberto Ángeles, Sergio Almaguer, Melvin Brown, José Hernández, Pablo Galdames, Víctor Gutiérrez, Tomás Campos (off 66'), Julio Pinheiro, Juan Palencia (captain), José Cardozo; substitutes: Carlos Pérez, Emilio Mora (on 66'), Juan Mendoza, Juan Reynoso, Gonzalo Belloso, Héctor Adomaitis, Omar Rodríguez."
+ },
+ {
+  "id": "press-20010628-boca-juniors-champions-copa-libertadores-2001",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-06-28",
+  "effective": "2001-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20010628-boca-juniors-champions-copa-libertadores-2001",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2001_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2001"
+  ],
+  "notes": "R-241: Boca Juniors (argentina) won the 2001 Copa Libertadores, over Cruz Azul. Boca Juniors won their fourth title (es page). Tournament header (dates, top scorer) not read. The es knock-out table returned by the fetch tool left some goal sides to be inferred from the final score, so scorers are not staged for the ties. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Rosario Central 6 4-1-1 13:4 13; 2. Junior 6 3-1-2 10:6 10; 3. Vélez Sarsfield 6 3-0-3 5:8 9; 4. Universitario 6 0-2-4 3:13 2; Matches (home first; venue town after the date): 6 Feb (Lima) Universitario 0-2 Vélez Sarsfield; 7 Feb (Barranquilla) Junior 3-1 Rosario Central; 21 Feb (Rosario) Rosario Central 6-0 Universitario; 22 Feb (Buenos Aires) Vélez Sarsfield 2-0 Junior; 8 Mar (Rosario) Rosario Central 2-0 Vélez Sarsfield; 15 Mar (Lima) Universitario 1-2 Junior; 20 Mar (Lima) Universitario 1-1 Rosario Central; 22 Mar (Barranquilla) Junior 4-0 Vélez Sarsfield; 4 Apr (Rosario) Rosario Central 1-0 Junior; 5 Apr (Buenos Aires) Vélez Sarsfield 1-0 Universitario; 19 Apr (Barranquilla) Junior 1-1 Universitario; 19 Apr (Buenos Aires) Vélez Sarsfield 0-2 Rosario Central. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Palmeiras 6 5-1-0 16:5 16; 2. Cerro Porteño 6 4-1-1 17:6 13; 3. Universidad de Chile 6 1-1-4 5:13 4; 4. Sport Boys 6 0-1-5 3:17 1; Matches (home first; venue town after the date): 8 Feb (Santiago) Universidad de Chile 0-2 Cerro Porteño; 15 Feb (Asunción) Cerro Porteño 3-1 Sport Boys; 27 Feb (Callao) Sport Boys 0-2 Universidad de Chile; 8 Mar (São Paulo) Palmeiras 2-1 Universidad de Chile; 14 Mar (Lima) Sport Boys 1-4 Palmeiras; 22 Mar (Callao) Sport Boys 0-4 Cerro Porteño; 4 Apr (Asunción) Cerro Porteño 0-0 Palmeiras; 10 Apr (Asunción) Cerro Porteño 6-0 Universidad de Chile; 11 Apr (São Paulo) Palmeiras 3-0 Sport Boys; 18 Apr (Santiago) Universidad de Chile 1-2 Palmeiras; 2 May (Santiago) Universidad de Chile 1-1 Sport Boys; 2 May (São Paulo) Palmeiras 5-2 Cerro Porteño. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Nacional 6 4-2-0 9:2 14; 2. Deportes Concepción 6 2-1-3 8:8 7; 3. San Lorenzo 6 2-1-3 9:10 7; 4. Jorge Wilstermann 6 2-0-4 7:13 6; Matches (home first; venue town after the date): 7 Feb (Cochabamba) Jorge Wilstermann 4-2 San Lorenzo; 15 Feb (Montevideo) Nacional 3-0 Jorge Wilstermann; 20 Feb (Concepción) Deportes Concepción 0-0 Nacional; 1 Mar (Buenos Aires) San Lorenzo 2-1 Deportes Concepción; 8 Mar (Cochabamba) Jorge Wilstermann 2-1 Deportes Concepción; 13 Mar (Montevideo) Nacional 1-0 San Lorenzo; 3 Apr (Buenos Aires) San Lorenzo 2-0 Jorge Wilstermann; 11 Apr (Montevideo) Nacional 2-0 Deportes Concepción; 17 Apr (Cochabamba) Jorge Wilstermann 1-2 Nacional; 17 Apr (Concepción) Deportes Concepción 3-2 San Lorenzo; 3 May (Concepción) Deportes Concepción 3-0 Jorge Wilstermann; 3 May (Buenos Aires) San Lorenzo 1-1 Nacional. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Cruzeiro 6 5-1-0 15:4 16; 2. Emelec 6 2-3-1 7:6 9; 3. Olimpia 6 1-2-3 10:13 5; 4. Sporting Cristal 6 1-0-5 4:13 3; Matches (home first; venue town after the date): 13 Feb (Guayaquil) Emelec 1-1 Olimpia; 22 Feb (Asunción) Olimpia 1-0 Sporting Cristal; 1 Mar (Lima) Sporting Cristal 0-1 Emelec; 13 Mar (Lima) Sporting Cristal 0-1 Cruzeiro; 3 Apr (Belo Horizonte) Cruzeiro 2-0 Emelec; 6 Apr (Asunción) Olimpia 3-4 Cruzeiro; 10 Apr (Belo Horizonte) Cruzeiro 5-0 Sporting Cristal; 12 Apr (Asunción) Olimpia 2-2 Emelec; 17 Apr (Guayaquil) Emelec 0-0 Cruzeiro; 18 Apr (Lima) Sporting Cristal 3-2 Olimpia; 1 May (Guayaquil) Emelec 3-1 Sporting Cristal; 1 May (Ipatinga) Cruzeiro 3-1 Olimpia. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. River Plate 6 4-0-2 13:6 12; 2. El Nacional 6 3-0-3 8:9 9; 3. Guaraní 6 2-1-3 9:11 7; 4. The Strongest 6 2-1-3 10:14 7; Matches (home first; venue town after the date): 13 Feb (Asunción) Guaraní 3-1 El Nacional; 22 Feb (Buenos Aires) River Plate 5-1 The Strongest; 28 Feb (Quito) El Nacional 1-0 River Plate; 1 Mar (La Paz) The Strongest 1-1 Guaraní; 6 Mar (Buenos Aires) River Plate 4-0 Guaraní; 13 Mar (Quito) El Nacional 3-1 Guaraní; 5 Apr (La Paz) The Strongest 4-1 River Plate; 10 Apr (Quito) El Nacional 2-1 The Strongest; 17 Apr (Asunción) Guaraní 4-1 The Strongest; 18 Apr (Buenos Aires) River Plate 2-0 El Nacional; 3 May (Asunción) Guaraní 0-1 River Plate; 3 May (La Paz) The Strongest 2-1 El Nacional. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Vasco da Gama 6 6-0-0 16:5 18; 2. América de Cali 6 4-0-2 10:9 12; 3. Peñarol 6 1-1-4 7:10 4; 4. Deportivo Táchira 6 0-1-5 3:12 1; Matches (home first; venue town after the date): 13 Feb (Montevideo) Peñarol 1-2 América de Cali; 22 Feb (San Cristóbal) Deportivo Táchira 0-0 Peñarol; 27 Feb (Cali) América de Cali 3-0 Deportivo Táchira; 6 Mar (Cali) América de Cali 2-1 Peñarol; 14 Mar (Cali) América de Cali 0-3 Vasco da Gama; 21 Mar (San Cristóbal) Deportivo Táchira 0-1 Vasco da Gama; 5 Apr (Río de Janeiro) Vasco da Gama 2-1 Peñarol; 12 Apr (Río de Janeiro) Vasco da Gama 4-1 América de Cali; 18 Apr (Montevideo) Peñarol 3-1 Deportivo Táchira; 21 Apr (Río de Janeiro) Vasco da Gama 3-2 Deportivo Táchira; 2 May (San Cristóbal) Deportivo Táchira 0-2 América de Cali; 2 May (Montevideo) Peñarol 1-3 Vasco da Gama. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Cruz Azul 6 4-1-1 12:7 13; 2. São Caetano 6 2-2-2 6:4 8; 3. Defensor Sporting 6 2-1-3 8:11 7; 4. Olmedo 6 2-0-4 11:15 6; Matches (home first; venue town after the date): 14 Feb (Montevideo) Defensor Sporting 3-2 Olmedo; 20 Feb (Ciudad de México) Cruz Azul 2-0 Defensor Sporting; 27 Feb (Riobamba) Olmedo 2-3 Cruz Azul; 6 Mar (São Caetano do Sul) São Caetano 1-1 Cruz Azul; 7 Mar (Riobamba) Olmedo 4-2 Defensor Sporting; 15 Mar (Riobamba) Olmedo 2-1 São Caetano; 21 Mar (Ciudad de México) Cruz Azul 1-0 São Caetano; 6 Apr (São Caetano do Sul) São Caetano 0-0 Defensor Sporting; 12 Apr (Montevideo) Defensor Sporting 3-2 Cruz Azul; 19 Apr (São Caetano do Sul) São Caetano 3-0 Olmedo; 4 May (Ciudad de México) Cruz Azul 3-1 Olmedo; 4 May (Montevideo) Defensor Sporting 0-1 São Caetano. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Boca Juniors 6 5-0-1 7:5 15; 2. Cobreloa 6 3-1-2 8:7 10; 3. Deportivo Cali 6 3-0-3 13:8 9; 4. Oriente Petrolero 6 0-1-5 6:14 1; Matches (home first; venue town after the date): 14 Feb (Cali) Deportivo Cali 1-2 Cobreloa; 21 Feb (Buenos Aires) Boca Juniors 2-1 Oriente Petrolero; 28 Feb (Calama) Cobreloa 0-1 Boca Juniors; 2 Mar (Santa Cruz) Oriente Petrolero 1-3 Deportivo Cali; 7 Mar (Calama) Cobreloa 2-1 Oriente Petrolero; 7 Mar (Buenos Aires) Boca Juniors 2-1 Deportivo Cali; 20 Mar (Buenos Aires) Boca Juniors 1-0 Cobreloa; 4 Apr (Calama) Cobreloa 2-1 Deportivo Cali; 4 Apr (Santa Cruz) Oriente Petrolero 0-1 Boca Juniors; 20 Apr (Cali) Deportivo Cali 4-1 Oriente Petrolero; 2 May (Cali) Deportivo Cali 3-0 Boca Juniors; 2 May (Santa Cruz) Oriente Petrolero 2-2 Cobreloa. Round of 16: El Nacional v Cruzeiro: aggregate 2-6 [leg 1 8 May (Estadio Olímpico Atahualpa, Quito): El Nacional 1-2 Cruzeiro; leg 2 15 May (Mineirão, Belo Horizonte): Cruzeiro 4-1 El Nacional]; São Caetano v Palmeiras: aggregate 1-1, Palmeiras won 5-3 on penalties [leg 1 9 May (Anacleto Campanella, São Caetano do Sul): São Caetano 1-0 Palmeiras; leg 2 16 May (Palestra Itália, São Paulo): Palmeiras 1-0 São Caetano (penalties 5-3)]; Junior v Boca Juniors: aggregate 3-4 [leg 1 10 May (Metropolitano, Barranquilla): Junior 2-3 Boca Juniors; leg 2 16 May (La Bombonera, Buenos Aires): Boca Juniors 1-1 Junior]; Deportes Concepción v Vasco da Gama: aggregate 1-4 [leg 1 9 May (Municipal, Concepción): Deportes Concepción 1-3 Vasco da Gama; leg 2 16 May (São Januário, Río de Janeiro): Vasco da Gama 1-0 Deportes Concepción]; América de Cali v Nacional: aggregate 5-1 [leg 1 9 May (Pascual Guerrero, Cali): América de Cali 2-0 Nacional; leg 2 17 May (Centenario, Montevideo): Nacional 1-3 América de Cali]; Cobreloa v Rosario Central: aggregate 3-4 [leg 1 8 May (Municipal, Calama): Cobreloa 2-3 Rosario Central; leg 2 15 May (Gigante de Arroyito, Rosario): Rosario Central 1-1 Cobreloa]; Cerro Porteño v Cruz Azul: aggregate 3-4 [leg 1 10 May (General Pablo Rojas, Asunción): Cerro Porteño 2-1 Cruz Azul; leg 2 16 May (Estadio Azul, Ciudad de México): Cruz Azul 3-1 Cerro Porteño]; Emelec v River Plate: aggregate 2-5 [leg 1 9 May (George Capwell, Guayaquil): Emelec 2-0 River Plate; leg 2 17 May (Monumental, Buenos Aires): River Plate 5-0 Emelec]. Quarter-finals: Palmeiras v Cruzeiro: aggregate 5-5, Palmeiras won 4-3 on penalties [leg 1 23 May (Palestra Itália, São Paulo): Palmeiras 3-3 Cruzeiro; leg 2 30 May (Mineirão, Belo Horizonte): Cruzeiro 2-2 Palmeiras (penalties 3-4)]; Vasco da Gama v Boca Juniors: aggregate 0-4 [leg 1 23 May (São Januário, Río de Janeiro): Vasco da Gama 0-1 Boca Juniors; leg 2 30 May (La Bombonera, Buenos Aires): Boca Juniors 3-0 Vasco da Gama]; Rosario Central v América de Cali: aggregate 3-3, Rosario Central won 4-3 on penalties [leg 1 22 May (Gigante de Arroyito, Rosario): Rosario Central 1-0 América de Cali; leg 2 29 May (Pascual Guerrero, Cali): América de Cali 3-2 Rosario Central (penalties 3-4)]; River Plate v Cruz Azul: aggregate 0-3 [leg 1 23 May (Monumental, Buenos Aires): River Plate 0-0 Cruz Azul; leg 2 29 May (Azteca, Ciudad de México): Cruz Azul 3-0 River Plate]. Semi-finals: Boca Juniors v Palmeiras: aggregate 4-4, Boca Juniors won 3-2 on penalties [leg 1 7 Jun (La Bombonera, Buenos Aires): Boca Juniors 2-2 Palmeiras; leg 2 13 Jun (Palestra Itália, São Paulo): Palmeiras 2-2 Boca Juniors (penalties 2-3)]; Cruz Azul v Rosario Central: aggregate 5-3 [leg 1 7 Jun (Azteca, Ciudad de México): Cruz Azul 2-0 Rosario Central; leg 2 14 Jun (Gigante de Arroyito, Rosario): Rosario Central 3-3 Cruz Azul]. Final: Cruz Azul v Boca Juniors: aggregate 1-1, Boca Juniors won 3-1 on penalties [leg 1 20 Jun (Estadio Azteca, Ciudad de México): Cruz Azul 0-1 Boca Juniors; leg 2 28 Jun (La Bombonera, Buenos Aires): Boca Juniors 0-1 Cruz Azul (penalties 3-1)]. Group dates carry no year on the es page (the year is the season year); knock-out dates as printed. Tie aggregates are computed from the printed legs; the team that went through is the one named in the next round."
+ },
+ {
+  "id": "press-20011127-intercontinental-cup-2001-bayern-munich-v-boca-juniors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-11-27",
+  "effective": "2001-11-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "argentina",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011127-intercontinental-cup-2001-bayern-munich-v-boca-juniors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup"
+  ],
+  "notes": "R-241: Intercontinental Cup 2001: Bayern Munich 1-0 Boca Juniors after extra time at the National Stadium, Tokyo, 27 November 2001 (19:20 local). Goal: Samuel Kuffour 109' (Bayern Munich). Referee Kim Milton Nielsen (Denmark), assistants Jørgen Jepsen (Denmark) and Mikael Nilsson (Sweden), fourth official Masayoshi Okada (Japan); attendance 51,360; man of the match Samuel Kuffour. Cards: Kuffour 29', Hargreaves 72', Élber 106' (Bayern Munich); Córdoba 102', Schiavi 111', Clemente Rodríguez 70', Serna 5', Guillermo Barros Schelotto 83', Delgado 19' and sent off (straight red) 46' (Boca Juniors). No entry minute printed for Alou Diarra (Bayern Munich substitutes). Bayern Munich XI (coach Ottmar Hitzfeld): Oliver Kahn (captain), Willy Sagnol, Robert Kovač, Samuel Kuffour, Bixente Lizarazu, Owen Hargreaves (off 76'), Niko Kovač (off 76'), Thorsten Fink, Paulo Sérgio, Giovane Élber, Claudio Pizarro (off 118'); substitutes: Bernd Dreher, Stefan Wessels, Thomas Linke, Pablo Thiam (on 118'), Ciriaco Sforza (on 76'), Alou Diarra, Carsten Jancker (on 76'). Boca Juniors XI (coach Carlos Bianchi): Óscar Córdoba, Nicolás Burdisso, Rolando Schiavi, Cristian Traverso, Jorge Martínez (off 18'), Clemente Rodríguez, Mauricio Serna (captain), Javier Villarreal (off 100'), Guillermo Barros Schelotto, Juan Román Riquelme, Marcelo Delgado (sent off 46'); substitutes: Roberto Abbondanzieri, Joel Barbosa, José María Calvo (on 18'), Christian Giménez, Gustavo Pinto (on 100'), Antonio Barijho, Ariel Carreño (on 111')."
+ },
+ {
+  "id": "press-20011220-millonarios-champions-copa-merconorte-2001",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-20",
+  "effective": "2001-12-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20011220-millonarios-champions-copa-merconorte-2001",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Copa_Merconorte"
+  ],
+  "notes": "R-241: Millonarios (Colombia) won the 2001 Copa Merconorte (their first title) over Emelec, on penalties after two 1-1 draws (31 July to 20 December 2001; 16 teams from 7 associations; 50 matches, 146 goals, 2.92 per match; top scorer Otilino Tenorio, Ecuador, 7 goals). First leg, 13 December 2001 (20:10 UTC-5), Estadio Nemesio Camacho, Bogotá: Millonarios 1-1 Emelec; goals Carlos Castro 76' (Millonarios), Otilino Tenorio 75' (Emelec); referee Luis Solórzano (Venezuela). Second leg, 20 December 2001 (19:10 UTC-5), Estadio George Capwell, Guayaquil: Emelec 1-1 Millonarios; goals Otilino Tenorio 50' (Emelec), Luis Eduardo Zapata 19' (Millonarios); referee Gilberto Hidalgo (Peru). Penalties: the page prints 1-3; shooters listed Carlos Hidalgo (missed), Otilino Tenorio (missed), Augusto Porozo (scored), Jhon Cagua (missed) for Emelec and Harold Rivera (missed), Alexander Orrego (scored), Carlos Castro (scored), Carlos Gutiérrez (scored) for Millonarios; the lists are not labelled by team on the page, and four-a-side lists do not give the printed 1-3 (as printed, not reconciled). No attendances printed; the page prints no aggregate line for the final."
+ },
+ {
+  "id": "press-20020124-san-lorenzo-champions-copa-mercosur-2001",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-24",
+  "effective": "2002-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020124-san-lorenzo-champions-copa-mercosur-2001",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_Copa_Mercosur"
+  ],
+  "notes": "R-241: San Lorenzo won the 2001 Copa Mercosur (their first title) over Flamengo, 4-3 on penalties after two draws (21 July 2001 to 24 January 2002; 20 teams from 5 associations; 73 matches, 197 goals, 2.7 per match; top scorer Bernardo Romeo, Argentina, 10 goals). Semi-finals: Corinthians 2-1 San Lorenzo (21 November 2001, Pacaembu, São Paulo; Scheidt 65', Luizão 78'; Romeo 15'; referee Carlos Chandía) and San Lorenzo 4-1 Corinthians (28 November 2001, Estadio Pedro Bidegain, Buenos Aires; Romeo 37', 90', Pusineri 54', Ângelo 67' own goal; Luizão 77'; referee Carlos Torres); aggregate San Lorenzo 5-3. Flamengo 2-2 Grêmio (22 November 2001, Maracanã; Juan 5', Beto 20'; Polga 32', Baiano 81', scorer sides as grouped in the source list; referee Horacio Elizondo) and Grêmio 0-0 Flamengo (29 November 2001, Olímpico, Porto Alegre; referee Óscar Ruiz); Flamengo won 4-2 on penalties (Petković, Reinaldo, Juan, Beto scored; Zinho, Polga scored, Roger and Luís Mário missed). Final, first leg, 12 December 2001, Maracanã: Flamengo 0-0 San Lorenzo (referee Epifanio González). Second leg, 24 January 2002, Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 1-1 Flamengo (Estévez 67'; Machado 10'), referee Óscar Ruiz; originally set for 19 December 2001 and postponed because of social unrest in Argentina. San Lorenzo won 4-3 on penalties (the page lists Acosta and Serrizuela as missed with Romagnoli, Pusineri, Saja and Capria; Flamengo Juan, Cássio and Roma missed with Petković, Andrezinho and Edson; the printed lists have six names a side and the sequence is not reconciled here). No attendances printed."
+ },
+ {
+  "id": "press-20020724-copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-07-24",
+  "effective": "2002-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020724-copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+  ],
+  "notes": "R-241: Copa Libertadores 2002, Final, first leg: Olimpia 0-1 São Caetano at Estadio Defensores del Chaco, Asunción, 24 July 2002 (es page 20:45 UTC-4; en page 21:45 UTC-3). Goal: Ailton 61' (São Caetano). Referee Horacio Elizondo (Argentina), assistants Jorge Rattalino and Darío García, fourth official Héctor Baldassi (Argentina); attendance 40,000 on the es page, not listed on the en page. Cards: Sergio Órteman 41' (Olimpia); Marcos Senna 70', Dininho 92' (São Caetano). The page labels the club headings out of place; each line-up is assigned by coach (Nery Pumpido, Jair Picerni). Olimpia XI (coach Nery Pumpido): Ricardo Tavarelli, Néstor Isasi (off 66'), Nelson Zelaya, Henrique da Silva, Julio Cáceres, Julio Enciso, Gastón Córdoba (off 68'), Juan Carlos Franco, Sergio Órteman (captain), Richard Báez (off 60'), Miguel Benítez; substitutes: Danilo Aceval, Mauro Caballero (on 60'), Virginio Cáceres (on 66'), Francisco Esteche, Carlos Estigarribia, Hernán López (on 68'), Pedro Benítez. São Caetano XI (coach Jair Picerni): Silvio Luiz, Russo (captain), Daniel, Dininho, Rubens Cardoso, Marcos Senna, Ailton (off 65'), Anaílson (off 80'), Adãozinho, Robert (off 62'), Somália; substitutes: Luciano, Serginho (on 62'), Marlon (on 65'), Bruno Quadros, Jean Carlos, Wágner (on 80'), Chininha."
+ },
+ {
+  "id": "press-20020731-copa-libertadores-2002-final-second-leg-sao-caetano-v-olimpia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-07-31",
+  "effective": "2002-07-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020731-copa-libertadores-2002-final-second-leg-sao-caetano-v-olimpia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+  ],
+  "notes": "R-241: Copa Libertadores 2002, Final, second leg: São Caetano 1-2 Olimpia at Estádio do Pacaembu, São Paulo, 31 July 2002 (21:45 local). Goals: Ailton 31' (São Caetano); Gastón Córdoba 49', Richard Báez 59' (Olimpia). Referee Óscar Ruiz (Colombia), assistants Oswaldo Díaz and Eduardo Botero, fourth official Felipe Russi (Colombia); attendance 32,000. Aggregate 2-2; Olimpia won 4-2 on penalties: São Caetano Adãozinho, Marcos Senna (scored), Marlon, Serginho (missed); Olimpia Julio Enciso, Sergio Órteman, Hernán López, Mauro Caballero (scored). Cards: Russo 40', Robert 60', Marcos Senna 62', Anaílson 93' (São Caetano); Julio Cáceres 3', Miguel Benítez 61', Sergio Órteman 61', Julio Enciso 92', Victor Quintana 86' (second booking, sent off) (Olimpia). Olimpia won their third Copa Libertadores. The page labels the club headings out of place; each line-up is assigned by coach. São Caetano XI (coach Jair Picerni): Silvio Luiz, Russo (captain), Daniel, Dininho, Rubens Cardoso, Marcos Senna, Ailton (off 79'), Anaílson (off 93'), Adãozinho, Robert (off 60'), Somália; substitutes: Luciano, Serginho (on 60'), Marlon (on 93'), Bruno Quadros, Jean Carlos, Wágner (on 79'), Chininha. Olimpia XI (coach Nery Pumpido): Ricardo Tavarelli, Néstor Isasi, Nelson Zelaya, Henrique da Silva, Julio Cáceres, Victor Quintana (sent off), Julio Enciso, Gastón Córdoba (off 73'), Sergio Órteman (captain), Richard Báez (off 81'), Miguel Benítez (off 61'); substitutes: Danilo Aceval, Mauro Caballero (on 73'), Juan Carlos Franco (on 81'), Francisco Esteche, Carlos Estigarribia, Hernán López (on 61'), Pedro Benítez."
+ },
+ {
+  "id": "press-20020731-olimpia-champions-copa-libertadores-2002",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-07-31",
+  "effective": "2002-07-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "brazil",
+    "chile",
+    "colombia",
+    "ecuador",
+    "mexico",
+    "paraguay",
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20020731-olimpia-champions-copa-libertadores-2002",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
+  ],
+  "notes": "R-241: Olimpia (paraguay) won the 2002 Copa Libertadores, over São Caetano. Olimpia won their third title (es page). Tournament header (dates, top scorer) not read. Cobreloa v Olimpia (23 April, Calama) was suspended at half-time at 1-1 after aggression towards the referee and awarded 2-0 to Olimpia by CONMEBOL (es page); the page does not say who scored the goals. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. São Caetano 6 4-0-2 14:4 12; 2. Cobreloa 6 4-0-2 12:8 12; 3. Cerro Porteño 6 3-1-2 7:6 10; 4. Alianza Lima 6 0-1-5 1:16 1; Matches (home first; venue town after the date): 5 Feb (Lima) Alianza Lima 0-0 Cerro Porteño; 6 Feb (Calama) Cobreloa 2-1 São Caetano; 13 Feb (São Caetano do Sul) São Caetano 4-0 Alianza Lima; 19 Feb (Asunción) Cerro Porteño 3-0 Cobreloa; 26 Feb (Calama) Cobreloa 5-0 Alianza Lima; 5 Mar (Ciudad del Este) Cerro Porteño 1-3 São Caetano; 13 Mar (Asunción) Cerro Porteño 2-0 Alianza Lima; 14 Mar (São Caetano do Sul) São Caetano 3-0 Cobreloa; 28 Mar (Lima) Alianza Lima 0-3 São Caetano; 4 Apr (Calama) Cobreloa 3-0 Cerro Porteño; 10 Apr (Lima) Alianza Lima 1-2 Cobreloa; 10 Apr (São Caetano do Sul) São Caetano 0-1 Cerro Porteño. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Grêmio 6 4-0-2 11:7 12; 2. Cienciano 6 3-0-3 8:7 9; 3. 12 de Octubre 6 3-0-3 5:7 9; 4. Oriente Petrolero 6 2-0-4 10:13 6; Matches (home first; venue town after the date): 7 Feb (Santa Cruz) Oriente Petrolero 2-4 Grêmio; 8 Feb (Cuzco) Cienciano 3-0 12 de Octubre; 13 Feb (Santa Cruz) Oriente Petrolero 3-1 Cienciano; 20 Feb (Asunción) 12 de Octubre 3-2 Oriente Petrolero; 20 Feb (Porto Alegre) Grêmio 2-0 Cienciano; 28 Feb (Porto Alegre) Grêmio 3-2 Oriente Petrolero; 12 Mar (Asunción) 12 de Octubre 1-0 Grêmio; 19 Mar (Asunción) 12 de Octubre 1-0 Cienciano; 2 Apr (Santa Cruz) Oriente Petrolero 1-0 12 de Octubre; 3 Apr (Cuzco) Cienciano 2-1 Grêmio; 9 Apr (Cuzco) Cienciano 2-0 Oriente Petrolero; 9 Apr (Porto Alegre) Grêmio 1-0 12 de Octubre. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Peñarol 6 4-0-2 11:7 12; 2. El Nacional 6 4-0-2 10:6 12; 3. San Lorenzo 6 2-0-4 6:8 6; 4. Real Potosí 6 2-0-4 10:16 6; Matches (home first; venue town after the date): 5 Feb (Quito) El Nacional 1-0 Peñarol; 5 Feb (Potosí) Real Potosí 1-0 San Lorenzo; 19 Feb (Montevideo) Peñarol 4-0 Real Potosí; 26 Feb (Buenos Aires) San Lorenzo 1-0 El Nacional; 5 Mar (Potosí) Real Potosí 2-4 El Nacional; 6 Mar (Montevideo) Peñarol 1-0 San Lorenzo; 12 Mar (Montevideo) Peñarol 3-0 El Nacional; 12 Mar (Buenos Aires) San Lorenzo 5-1 Real Potosí; 19 Mar (Potosí) Real Potosí 6-1 Peñarol; 19 Mar (Quito) El Nacional 3-0 San Lorenzo; 9 Apr (Quito) El Nacional 2-0 Real Potosí; 9 Apr (Buenos Aires) San Lorenzo 0-2 Peñarol. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. América de Cali 6 3-2-1 10:3 11; 2. Olmedo 6 3-0-3 7:7 9; 3. Bolívar 6 2-2-2 11:13 8; 4. Atlético Paranaense 6 1-2-3 10:15 5; Matches (home first; venue town after the date): 5 Feb (Curitiba) Atlético Paranaense 1-2 Bolívar; 7 Feb (Cali) América de Cali 1-0 Olmedo; 19 Feb (Riobamba) Olmedo 2-1 Atlético Paranaense; 20 Feb (La Paz) Bolívar 1-1 América de Cali; 27 Feb (Curitiba) Atlético Paranaense 1-1 América de Cali; 28 Feb (Riobamba) Olmedo 4-1 Bolívar; 5 Mar (Riobamba) Olmedo 1-0 América de Cali; 12 Mar (La Paz) Bolívar 5-5 Atlético Paranaense; 19 Mar (Curitiba) Atlético Paranaense 2-0 Olmedo; 21 Mar (Cali) América de Cali 2-0 Bolívar; 26 Mar (La Paz) Bolívar 2-0 Olmedo; 26 Mar (Cali) América de Cali 5-0 Atlético Paranaense. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Monarcas Morelia 6 4-2-0 15:7 14; 2. Nacional 6 3-2-1 13:12 11; 3. Vélez Sarsfield 6 2-2-2 8:8 8; 4. Sporting Cristal 6 0-0-6 5:14 0; Matches (home first; venue town after the date): 5 Feb (Morelia) Monarcas Morelia 0-0 Vélez Sarsfield; 6 Feb (Lima) Sporting Cristal 3-4 Nacional; 21 Feb (Montevideo) Nacional 3-3 Monarcas Morelia; 26 Feb (Buenos Aires) Vélez Sarsfield 1-0 Sporting Cristal; 5 Mar (Montevideo) Nacional 2-2 Vélez Sarsfield; 5 Mar (Morelia) Monarcas Morelia 4-0 Sporting Cristal; 13 Mar (Buenos Aires) Vélez Sarsfield 2-3 Monarcas Morelia; 14 Mar (Montevideo) Nacional 1-0 Sporting Cristal; 20 Mar (Lima) Sporting Cristal 2-3 Vélez Sarsfield; 4 Apr (Morelia) Monarcas Morelia 4-2 Nacional; 11 Apr (Lima) Sporting Cristal 0-1 Monarcas Morelia; 11 Apr (Buenos Aires) Vélez Sarsfield 0-1 Nacional. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Boca Juniors 6 4-1-1 7:2 13; 2. Montevideo Wanderers 6 3-1-2 8:7 10; 3. Santiago Wanderers 6 2-3-1 6:6 9; 4. Emelec 6 0-1-5 4:10 1; Matches (home first; venue town after the date): 6 Feb (Montevideo) Montevideo Wanderers 3-1 Emelec; 13 Feb (Buenos Aires) Boca Juniors 0-0 Santiago Wanderers; 19 Feb (Viña del Mar) Santiago Wanderers 1-1 Montevideo Wanderers; 27 Feb (Guayaquil) Emelec 1-2 Boca Juniors; 6 Mar (Guayaquil) Emelec 1-1 Santiago Wanderers; 6 Mar (Buenos Aires) Boca Juniors 2-0 Montevideo Wanderers; 13 Mar (Guayaquil) Emelec 0-1 Montevideo Wanderers; 14 Mar (Viña del Mar) Santiago Wanderers 1-0 Boca Juniors; 20 Mar (Montevideo) Montevideo Wanderers 3-1 Santiago Wanderers; 20 Mar (Buenos Aires) Boca Juniors 1-0 Emelec; 10 Apr (Valparaíso) Santiago Wanderers 2-1 Emelec; 10 Apr (Montevideo) Montevideo Wanderers 0-2 Boca Juniors. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. América 6 5-1-0 9:2 16; 2. River Plate 6 2-3-1 8:4 9; 3. Talleres (C) 6 1-2-3 5:9 5; 4. Cortuluá 6 1-0-5 9:16 3; Matches (home first; venue town after the date): 6 Feb (Ciudad de México) América 2-0 Talleres (C); 14 Feb (Buenos Aires) River Plate 0-0 Talleres (C); 20 Feb (Pereira) Cortuluá 0-2 América; 27 Feb (Córdoba) Talleres (C) 2-1 Cortuluá; 28 Feb (Buenos Aires) River Plate 0-1 América; 7 Mar (Buenos Aires) River Plate 2-0 Cortuluá; 12 Mar (Pereira) Cortuluá 4-2 Talleres (C); 13 Mar (Ciudad de México) América 0-0 River Plate; 21 Mar (Córdoba) Talleres (C) 0-1 América; 21 Mar (Pereira) Cortuluá 2-5 River Plate; 11 Apr (Córdoba) Talleres (C) 1-1 River Plate; 11 Apr (Ciudad de México) América 3-2 Cortuluá. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Olimpia 6 3-2-1 8:5 11; 2. Universidad Católica 6 3-1-2 9:8 10; 3. Once Caldas 6 3-0-3 10:11 9; 4. Flamengo 6 1-1-4 6:9 4; Matches (home first; venue town after the date): 6 Feb (Manizales) Once Caldas 1-0 Flamengo; 14 Feb (Río de Janeiro) Flamengo 1-3 Universidad Católica; 21 Feb (Asunción) Olimpia 3-2 Once Caldas; 27 Feb (Santiago) Universidad Católica 0-1 Olimpia; 27 Feb (Río de Janeiro) Flamengo 4-1 Once Caldas; 6 Mar (Río de Janeiro) Flamengo 0-0 Olimpia; 7 Mar (Manizales) Once Caldas 3-0 Universidad Católica; 13 Mar (Santiago) Universidad Católica 2-1 Flamengo; 19 Mar (Manizales) Once Caldas 2-1 Olimpia; 2 Apr (Asunción) Olimpia 1-1 Universidad Católica; 10 Apr (Asunción) Olimpia 2-0 Flamengo; 10 Apr (Santiago) Universidad Católica 3-1 Once Caldas. Round of 16: Cienciano v América: aggregate 1-5 [leg 1 23 Apr (Estadio Inca Garcilaso de la Vega, Cuzco): Cienciano 0-1 América; leg 2 1 May (Estadio Azteca, Ciudad de México): América 4-1 Cienciano]; Olmedo v Monarcas Morelia: aggregate 2-8 [leg 1 24 Apr (Estadio Olímpico, Riobamba): Olmedo 0-5 Monarcas Morelia; leg 2 30 Apr (Estadio Morelos, Morelia): Monarcas Morelia 3-2 Olmedo]; Universidad Católica v São Caetano: aggregate 2-2, São Caetano won 4-2 on penalties [leg 1 25 Apr (Estadio San Carlos de Apoquindo, Santiago): Universidad Católica 1-1 São Caetano; leg 2 1 May (Estadio Anacleto Campanella, São Caetano do Sul): São Caetano 1-1 Universidad Católica (penalties 4-2)]; Montevideo Wanderers v Peñarol: aggregate 4-4, Peñarol won 3-0 on penalties [leg 1 24 Apr (Estadio Centenario, Montevideo): Montevideo Wanderers 2-2 Peñarol; leg 2 30 Apr (Estadio Centenario, Montevideo): Peñarol 2-2 Montevideo Wanderers (penalties 3-0)]; Nacional v América de Cali: aggregate 1-0 [leg 1 23 Apr (Estadio Centenario, Montevideo): Nacional 1-0 América de Cali; leg 2 2 May (Estadio Pascual Guerrero, Cali): América de Cali 0-0 Nacional]; River Plate v Grêmio: aggregate 1-6 [leg 1 24 Apr (Estadio Monumental, Buenos Aires): River Plate 1-2 Grêmio; leg 2 2 May (Estadio Olímpico Monumental, Porto Alegre): Grêmio 4-0 River Plate]; Cobreloa v Olimpia: aggregate 1-4 [leg 1 23 Apr (Estadio Municipal, Calama): Cobreloa 0-2 Olimpia; leg 2 2 May (Estadio Defensores del Chaco, Asunción): Olimpia 2-1 Cobreloa]; El Nacional v Boca Juniors: aggregate 0-2 [leg 1 25 Apr (Estadio Olímpico Atahualpa, Quito): El Nacional 0-0 Boca Juniors; leg 2 1 May (La Bombonera, Buenos Aires): Boca Juniors 2-0 El Nacional]. Quarter-finals: Monarcas Morelia v América: aggregate 2-4 [leg 1 7 May (Estadio Morelos, Morelia): Monarcas Morelia 1-2 América; leg 2 16 May (Estadio Azteca, Ciudad de México): América 2-1 Monarcas Morelia]; Peñarol v São Caetano: aggregate 2-2, São Caetano won 3-1 on penalties [leg 1 9 May (Estadio Centenario, Montevideo): Peñarol 1-0 São Caetano; leg 2 14 May (Estadio Anacleto Campanella, São Caetano do Sul): São Caetano 2-1 Peñarol (penalties 3-1)]; Grêmio v Nacional: aggregate 2-1 [leg 1 8 May (Estadio Olímpico Monumental, Porto Alegre): Grêmio 1-0 Nacional; leg 2 15 May (Estadio Centenario, Montevideo): Nacional 1-1 Grêmio]; Boca Juniors v Olimpia: aggregate 1-2 [leg 1 8 May (La Bombonera, Buenos Aires): Boca Juniors 1-1 Olimpia; leg 2 16 May (Estadio Defensores del Chaco, Asunción): Olimpia 1-0 Boca Juniors]. Semi-finals: São Caetano v América: aggregate 3-1 [leg 1 9 Jul (Estadio Anacleto Campanella, São Caetano do Sul): São Caetano 2-0 América; leg 2 16 Jul (Estadio Azteca, Ciudad de México): América 1-1 São Caetano]; Olimpia v Grêmio: aggregate 3-3, Olimpia won 5-4 on penalties [leg 1 10 Jul (Estadio Defensores del Chaco, Asunción): Olimpia 3-2 Grêmio; leg 2 17 Jul (Estadio Olímpico Monumental, Porto Alegre): Grêmio 1-0 Olimpia (penalties 4-5)]. Final: Olimpia v São Caetano: aggregate 2-2, Olimpia won 4-2 on penalties [leg 1 24 Jul (Estadio Defensores del Chaco, Asunción): Olimpia 0-1 São Caetano; leg 2 31 Jul (Estadio Pacaembu, São Paulo): São Caetano 1-2 Olimpia (penalties 2-4)]. Group dates carry no year on the es page (the year is the season year); knock-out dates as printed. Tie aggregates are computed from the printed legs; the team that went through is the one named in the next round."
+ },
+ {
+  "id": "press-20021203-intercontinental-cup-2002-real-madrid-v-olimpia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-03",
+  "effective": "2002-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "paraguay",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021203-intercontinental-cup-2002-real-madrid-v-olimpia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: Intercontinental Cup 2002: Real Madrid 2-0 Olimpia at the International Stadium Yokohama, 3 December 2002 (19:15 local). Goals: Ronaldo 14', Guti 84' (Real Madrid). Referee Carlos Eugênio Simon (Brazil), assistants Jorge Arango (Colombia) and Jorge Jaimes (Peru), fourth official Toru Kamikawa (Japan); attendance 66,070; man of the match Ronaldo. Cards (yellow): Roberto Carlos 89' (Real Madrid); Julio César Cáceres 34' (Olimpia). The page prints the Real Madrid block under an Olimpia heading; each block is assigned by coach. Real Madrid XI (coach Vicente del Bosque): Iker Casillas, Míchel Salgado, Fernando Hierro (captain), Iván Helguera, Roberto Carlos, Claude Makélélé, Esteban Cambiasso (off 90'), Luís Figo, Zinedine Zidane (off 86'), Raúl, Ronaldo (off 82'); substitutes: César Sánchez, Óscar Miñambres, Francisco Pavón (on 90'), Guti (on 82'), Flávio Conceição, Santiago Solari (on 86'), Fernando Morientes. Olimpia XI (coach Nery Pumpido): Ricardo Tavarelli, Néstor Isasi, Nelson Zelaya, Pedro Benítez, Juan Ramón Jara, Sergio Órteman, Julio César Enciso (captain), Julio César Cáceres, Fernando Gastón Córdoba (off 65'), Miguel Ángel Benítez (off 81'), Rodrigo López; substitutes: Danilo Aceval, José Amarilla, Francisco Esteche, Carlos Estigarribia, Richart Báez (on 65'), Mauro Caballero (on 81'), Gilberto Palacios."
+ },
+ {
+  "id": "press-20021211-san-lorenzo-champions-copa-sudamericana-2002",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-11",
+  "effective": "2002-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20021211-san-lorenzo-champions-copa-sudamericana-2002",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Sudamericana"
+  ],
+  "notes": "R-241: San Lorenzo won the 2002 Copa Sudamericana, the first edition (their first title), over Atlético Nacional, 4-0 on aggregate (28 August to 11 December 2002; 21 teams from 9 associations). First leg, 27 November 2002 (19:10 UTC-3), Estadio Atanasio Girardot, Medellín: Atlético Nacional 0-4 San Lorenzo; goals Saja 2' (pen.), Michelini 25', Romagnoli 52', Astudillo 67'; attendance 45,000; referee Márcio Rezende (Brazil). Second leg, 11 December 2002 (21:10 UTC-3), Estadio Pedro Bidegain, Buenos Aires: San Lorenzo 0-0 Atlético Nacional; attendance 40,779; referee Epifanio González (Paraguay). No line-ups, assistants or fourth officials printed; the match-report links on the page are dead."
+ }
+]
