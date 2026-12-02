@@ -92,6 +92,12 @@ public final class AiParams {
     public double decideExtraM = 1.4;
     /** Shots from inside this distance to the goal centre, m (CAL-01b: 27 to 26 m once CALM keeps its range; FIX-CORNERS: 26.5 m, shots now meet blocking bodies). */
     public double shotRangeM = 26.5;
+    /**
+     * FIX-DEADBALL (D, placeholder D30): a clearance is aimed to land at least this far inside the goal line it is
+     * kicked toward (it bounces and rolls on ~20-30 m), m; a throw-in never goes to a man within this distance of his
+     * own goal line, nor further back than this from where it is taken in his own half, m.
+     */
+    public double clearLandMarginM = 25, throwOwnLineMarginM = 20, throwBackM = 3;
     /** Utility weights (before style). */
     public double wShot = 1.4, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
     /** Style multipliers on dribbling and on passing (dribbling side / combination side). */

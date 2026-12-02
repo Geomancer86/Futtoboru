@@ -304,6 +304,14 @@ parry always came straight back. Now a ball of 8 m/s or more that nobody plays t
 match (most goal kicks are long clearances rolling dead: a separate tuning item). Shot range 26 to 26.5 m to keep the
 bands: N=528 4.66 goals, H/D/A 61.0/16.5/22.5; N=132 contract run 4.33, 60.6/15.9/23.5.
 
+**Goal kicks (FIX-DEADBALL, ecs-0.14; placeholder band D30: 10 to 40 a match).** 232 of the ~390 non-goal goal-line
+exits in six seeded matches were clearances kicked from the other half: a man under pressure "cleared" 40 m on and the
+aim was clamped onto the goal line (`clampX`), so the ball landed there and rolled dead. A clearance now aims to land
+`AiParams.clearLandMarginM` (25 m) short of the goal line it is kicked toward; a throw-in never goes to a man within 20 m
+of his own goal line or back toward it from his own half (`throwOwnLineMarginM`, `throwBackM`), which had given ~1.5
+corners a match away. Goal kicks ~57 to ~25 a match; no other knob moved: N=528 4.45 goals, H/D/A 62.9/15.0/22.2;
+N=132 contract 4.30, 56.1/18.9/25.0.
+
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =
    e²; soak curve hits `1 − e^{-1}` at τ; rolling distance `v²/(2μg)`; swept goal-line tests at high speed.
