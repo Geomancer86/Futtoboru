@@ -25,7 +25,7 @@ public final class MatchStatsTable extends VisTable {
         for (MatchStats.Row row : MatchStats.rows(year)) {
             int h = stats.value(row, true);
             int a = stats.value(row, false);
-            boolean percent = row == MatchStats.Row.POSSESSION;
+            boolean percent = row.percent();
             add(value(h, percent, h > a, ink, soft)).right();
             VisLabel label = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
             label.setColor(UiTheme.color(soft));
