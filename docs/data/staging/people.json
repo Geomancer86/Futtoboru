@@ -117066,9 +117066,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q470529",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page. R-121: full-back; Italy 1934; born San Damiano Macra. Birth date, place and nationality from Wikidata Q470529 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "pietro-arcari-1909",
@@ -117090,9 +117092,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q67985",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page. R-121: half-back; Italy 1934 (Wikidata also 13 September 1904); born Busalla. Birth date, place and nationality from Wikidata Q67985 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "felice-borel-1914",
@@ -117150,9 +117154,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q382987",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Juventus'); birth from the en.wikipedia squads page. R-121: inside-forward; Italy 1934; born Alessandria. Birth date, place and nationality from Wikidata Q382987 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "attilio-ferraris-1904",
@@ -117162,9 +117168,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q463500",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page. R-121: half-back, Italy captain 1934 (not pio-ferraris-1899); born Rome. Birth date, place and nationality from Wikidata Q463500 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "enrique-guaita-1910",
@@ -117175,9 +117183,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
-      "https://en.wikipedia.org/wiki/Enrique_Guaita"
+      "https://en.wikipedia.org/wiki/Enrique_Guaita",
+      "https://www.wikidata.org/wiki/Q722007",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page. Born Lucas González, Argentina; Argentine-born Italy international (oriundo): Estudiantes de La Plata 1931-33, Roma 1933-35, scored the only goal of the 1934 semi-final v Austria (Wikipedia: Enrique Guaita)."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Roma'); birth from the en.wikipedia squads page. Born Lucas González, Argentina; Argentine-born Italy international (oriundo): Estudiantes de La Plata 1931-33, Roma 1933-35, scored the only goal of the 1934 semi-final v Austria (Wikipedia: Enrique Guaita). R-121: forward; Argentine-born, played for Italy 1934; born Lucas Gonzalez. Birth date, place and nationality from Wikidata Q722007 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "anfilogino-guarisi-1905",
@@ -117211,9 +117221,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q192131",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Ambrosiana-Inter'); birth from the en.wikipedia squads page. R-121: forward; Italy 1934, scored twice at Highbury; born Milan. Birth date, place and nationality from Wikidata Q192131 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "eraldo-monzeglio-1906",
@@ -117223,9 +117235,11 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q535475",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Bologna'); birth from the en.wikipedia squads page."
+    "notes": "R-120: 1934 World Cup squad of italy (club printed 'Bologna'); birth from the en.wikipedia squads page. R-121: full-back; Italy 1934; born Vignale Monferrato. Birth date, place and nationality from Wikidata Q535475 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "mario-pizziolo-1909",
@@ -119968,9 +119982,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
-      "https://www.wikidata.org/wiki/Q16012473"
+      "https://www.wikidata.org/wiki/Q16012473",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-117: birth 1913-01-15 from Wikidata (https://www.wikidata.org/wiki/Q16012473, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final."
+    "notes": "R-117: birth 1913-01-15 from Wikidata (https://www.wikidata.org/wiki/Q16012473, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final. R-121: centre-forward; Preston North End; born Kilmarnock. Birth date, place and nationality from Wikidata Q16012473 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "byrne-1865-shr",
@@ -120320,9 +120335,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
-      "https://www.wikidata.org/wiki/Q5932136"
+      "https://www.wikidata.org/wiki/Q5932136",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-117: birth 1913-02-15 from Wikidata (https://www.wikidata.org/wiki/Q5932136, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+    "notes": "R-117: birth 1913-02-15 from Wikidata (https://www.wikidata.org/wiki/Q5932136, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final. R-121: outside-left; Preston North End; born Buckhaven. Birth date, place and nationality from Wikidata Q5932136 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
   },
   {
     "id": "hugh-wales-1910",
@@ -120985,9 +121001,10 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
-    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock centre half 1932 final; staged `tom-smith-1865` (b. 1876) is an England man."
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock centre half 1932 final; staged `tom-smith-1865` (b. 1876) is an England man. R-121: centre-half and captain; Preston North End 1938. Wikidata namesakes (b. 1876 Preston, b. 1900 Whitburn) do not fit: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
   },
   {
     "id": "tommy-mckenzie-1906",
@@ -121102,5 +121119,889 @@
       "https://www.wikidata.org/wiki/Q17018875"
     ],
     "notes": "R-117: birth 1909-03-23 from Wikidata (https://www.wikidata.org/wiki/Q17018875, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final."
+  },
+  {
+    "id": "ted-drake-1912",
+    "firstName": "Ted",
+    "lastName": "Drake",
+    "born": "1912-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q319355",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-forward; Arsenal 1934-45; born Southampton. Birth date, place and nationality from Wikidata Q319355 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jack-crayston-1910",
+    "firstName": "Jack",
+    "lastName": "Crayston",
+    "born": "1910-10-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q972147",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Arsenal; born Grange-over-Sands. Birth date, place and nationality from Wikidata Q972147 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "wilf-copping-1909",
+    "firstName": "Wilf",
+    "lastName": "Copping",
+    "born": "1909-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1970883",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Arsenal; born Barnsley. Birth date, place and nationality from Wikidata Q1970883 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "ray-bowden-1909",
+    "firstName": "Ray",
+    "lastName": "Bowden",
+    "born": "1909-09-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725913",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Arsenal; born Looe. Birth date, place and nationality from Wikidata Q725913 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "alex-wilson-1908",
+    "firstName": "Alex",
+    "lastName": "Wilson",
+    "born": "1908-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4717997",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Arsenal and St Mirren; born Wishaw. Birth date, place and nationality from Wikidata Q4717997 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "harry-hooper-1910",
+    "firstName": "Harry",
+    "lastName": "Hooper",
+    "born": "1910-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5669797",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Sheffield United; born Burnley. Birth date, place and nationality from Wikidata Q5669797 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "charlie-wilkinson-1907",
+    "firstName": "Charlie",
+    "lastName": "Wilkinson",
+    "born": "1907-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085704",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Sheffield United; born Medomsley. Birth date, place and nationality from Wikidata Q5085704 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "ernest-jackson-1914",
+    "firstName": "Ernest",
+    "lastName": "Jackson",
+    "born": "1914-06-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10397889",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Sheffield United; born Sheffield. Birth date, place and nationality from Wikidata Q10397889 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "archie-mcpherson-1909",
+    "firstName": "Archie",
+    "lastName": "McPherson",
+    "born": "1909-02-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4786751",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Sheffield United; born Buchanan. Birth date, place and nationality from Wikidata Q4786751 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "harold-barton-1911",
+    "firstName": "Harold",
+    "lastName": "Barton",
+    "born": "1911-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4078701",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Sheffield United; born Leigh. Birth date, place and nationality from Wikidata Q4078701 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bobby-barclay-1906",
+    "firstName": "Bobby",
+    "lastName": "Barclay",
+    "born": "1906-10-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2907926",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Sheffield United, later Huddersfield Town; born Newcastle upon Tyne. Birth date, place and nationality from Wikidata Q2907926 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jock-dodds-1915",
+    "firstName": "Jock",
+    "lastName": "Dodds",
+    "born": "1915-09-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3179894",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-forward; Sheffield United; born Grangemouth. Birth date, place and nationality from Wikidata Q3179894 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jack-pickering-1908",
+    "firstName": "Jack",
+    "lastName": "Pickering",
+    "born": "1908-12-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6114610",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-left; Sheffield United; born Sheffield. Birth date, place and nationality from Wikidata Q6114610 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bertie-williams-1907",
+    "firstName": "Bertie",
+    "lastName": "Williams",
+    "born": "1907-03-04",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895661",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Sheffield United; born Merthyr Tydfil. Birth date, place and nationality from Wikidata Q4895661 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "tom-johnson-1911",
+    "firstName": "Tom",
+    "lastName": "Johnson",
+    "born": "1911-05-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7816344",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-half; Sheffield United (not the Manchester City man tommy-johnson-1901); born Ecclesfield. Birth date, place and nationality from Wikidata Q7816344 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "johnny-mapson-1917",
+    "firstName": "Johnny",
+    "lastName": "Mapson",
+    "born": "1917-05-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6267196",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Sunderland; born Birkenhead. Birth date, place and nationality from Wikidata Q6267196 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jimmy-gorman-1910",
+    "firstName": "Jimmy",
+    "lastName": "Gorman",
+    "born": "1910-03-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16012608",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Sunderland; Wikidata gives no birthplace or country, England assumed; not the 1882 jimmy-gorman-1865. Birth date, place and nationality from Wikidata Q16012608 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bert-johnston-1909",
+    "firstName": "Bert",
+    "lastName": "Johnston",
+    "born": "1909-06-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895158",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-half; Sunderland; born Falkirk. Birth date, place and nationality from Wikidata Q4895158 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "len-duns-1916",
+    "firstName": "Len",
+    "lastName": "Duns",
+    "born": "1916-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1817207",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Sunderland; born Newcastle upon Tyne. Birth date, place and nationality from Wikidata Q1817207 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "raich-carter-1913",
+    "firstName": "Raich",
+    "lastName": "Carter",
+    "born": "1913-12-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2622596",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Sunderland captain; born Sunderland. Birth date, place and nationality from Wikidata Q2622596 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bobby-gurney-1907",
+    "firstName": "Bobby",
+    "lastName": "Gurney",
+    "born": "1907-10-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2464549",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-forward; Sunderland; born Sunderland. Birth date, place and nationality from Wikidata Q2464549 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "eddie-burbanks-1913",
+    "firstName": "Eddie",
+    "lastName": "Burbanks",
+    "born": "1913-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5335893",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Sunderland; born Norton. Birth date, place and nationality from Wikidata Q5335893 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "mick-burns-1908",
+    "firstName": "Mick",
+    "lastName": "Burns",
+    "born": "1908-06-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6838080",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Preston North End; born Leeholme. Birth date, place and nationality from Wikidata Q6838080 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "andy-beattie-1913",
+    "firstName": "Andy",
+    "lastName": "Beattie",
+    "born": "1913-08-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2055966",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Preston North End; born Kintore. Birth date, place and nationality from Wikidata Q2055966 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bill-shankly-1913",
+    "firstName": "Bill",
+    "lastName": "Shankly",
+    "born": "1913-09-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q207457",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Preston North End; born Glenbuck. Birth date, place and nationality from Wikidata Q207457 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "billy-tremelling-1905",
+    "firstName": "Billy",
+    "lastName": "Tremelling",
+    "born": "1905-05-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4913396",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-half; Preston North End; born Newhall. Birth date, place and nationality from Wikidata Q4913396 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jimmy-milne-1911",
+    "firstName": "Jimmy",
+    "lastName": "Milne",
+    "born": "1911-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6200849",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Preston North End; born Dundee. Birth date, place and nationality from Wikidata Q6200849 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "frank-odonnell-1911",
+    "firstName": "Frank",
+    "lastName": "O'Donnell",
+    "born": "1911-08-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488742",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-forward; Preston North End; born Buckhaven. Birth date, place and nationality from Wikidata Q5488742 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "willie-fagan-1917",
+    "firstName": "Willie",
+    "lastName": "Fagan",
+    "born": "1917-02-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569070",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Preston North End; born Musselburgh. Birth date, place and nationality from Wikidata Q3569070 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "george-holdcroft-1909",
+    "firstName": "George",
+    "lastName": "Holdcroft",
+    "born": "1909-01-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5540671",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Preston North End; born Norton le Moors. Birth date, place and nationality from Wikidata Q5540671 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bob-batey-1912",
+    "firstName": "Bob",
+    "lastName": "Batey",
+    "born": "1912-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16012042",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Preston North End; born Greenhead. Birth date, place and nationality from Wikidata Q16012042 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "dickie-watmough-1912",
+    "firstName": "Dickie",
+    "lastName": "Watmough",
+    "born": "1912-01-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5273708",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Preston North End (1 January may be a year-only date); born Sheffield. Birth date, place and nationality from Wikidata Q5273708 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "george-mutch-1912",
+    "firstName": "George",
+    "lastName": "Mutch",
+    "born": "1912-09-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4285113",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Preston North End, scored the 1938 Cup final penalty; born Aberdeen. Birth date, place and nationality from Wikidata Q4285113 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bobby-beattie-1916",
+    "firstName": "Bobby",
+    "lastName": "Beattie",
+    "born": "1916-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4934758",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-left; Preston North End; born Stevenston. Birth date, place and nationality from Wikidata Q4934758 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bob-hesford-1916",
+    "firstName": "Bob",
+    "lastName": "Hesford",
+    "born": "1916-04-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4932777",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Huddersfield Town; born Bolton. Birth date, place and nationality from Wikidata Q4932777 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "benny-craig-1915",
+    "firstName": "Benny",
+    "lastName": "Craig",
+    "born": "1915-12-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421816",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Huddersfield Town; born Leadgate. Birth date, place and nationality from Wikidata Q10421816 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "ken-willingham-1912",
+    "firstName": "Ken",
+    "lastName": "Willingham",
+    "born": "1912-12-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6388700",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Huddersfield Town; born Ecclesfield. Birth date, place and nationality from Wikidata Q6388700 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "eddie-boot-1915",
+    "firstName": "Eddie",
+    "lastName": "Boot",
+    "born": "1915-10-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5335862",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Huddersfield Town; born Laughton en le Morthen. Birth date, place and nationality from Wikidata Q5335862 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jimmy-isaac-1916",
+    "firstName": "Jimmy",
+    "lastName": "Isaac",
+    "born": "1916-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10421995",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Huddersfield Town; born Cramlington. Birth date, place and nationality from Wikidata Q10421995 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "pat-beasley-1913",
+    "firstName": "Pat",
+    "lastName": "Beasley",
+    "born": "1913-07-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1747840",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Huddersfield Town; born Stourbridge. Birth date, place and nationality from Wikidata Q1747840 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "george-collin-1905",
+    "firstName": "George",
+    "lastName": "Collin",
+    "born": "1905-09-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5538061",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Sunderland; born Oxhill. Birth date, place and nationality from Wikidata Q5538061 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "george-swindin-1914",
+    "firstName": "George",
+    "lastName": "Swindin",
+    "born": "1914-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1389033",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Arsenal; born Campsall. Birth date, place and nationality from Wikidata Q1389033 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "leslie-compton-1912",
+    "firstName": "Leslie",
+    "lastName": "Compton",
+    "born": "1912-09-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2601072",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: defender; Arsenal; born Woodford. Birth date, place and nationality from Wikidata Q2601072 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bernard-joy-1911",
+    "firstName": "Bernard",
+    "lastName": "Joy",
+    "born": "1911-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q305021",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-half; Arsenal (amateur); born London. Birth date, place and nationality from Wikidata Q305021 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "alf-kirchen-1913",
+    "firstName": "Alf",
+    "lastName": "Kirchen",
+    "born": "1913-08-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2903405",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Arsenal; born Shouldham. Birth date, place and nationality from Wikidata Q2903405 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bobby-davidson-1913",
+    "firstName": "Bobby",
+    "lastName": "Davidson",
+    "born": "1913-04-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q96475590",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: forward; Arsenal; born Lochgelly. Birth date, place and nationality from Wikidata Q96475590 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "denis-compton-1918",
+    "firstName": "Denis",
+    "lastName": "Compton",
+    "born": "1918-05-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2725351",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Arsenal (and Middlesex and England cricketer); Wikidata birthplace \"Middlesex\". Birth date, place and nationality from Wikidata Q2725351 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "bryn-jones-1912",
+    "firstName": "Bryn",
+    "lastName": "Jones",
+    "born": "1912-02-14",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4980880",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Arsenal from 1938; born Merthyr Tydfil. Birth date, place and nationality from Wikidata Q4980880 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "horace-cumner-1918",
+    "firstName": "Horace",
+    "lastName": "Cumner",
+    "born": "1918-03-31",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5901653",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Arsenal; born Cwmaman. Birth date, place and nationality from Wikidata Q5901653 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "sam-barkas-1909",
+    "firstName": "Sam",
+    "lastName": "Barkas",
+    "born": "1909-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2412575",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Manchester City captain; born South Shields. Birth date, place and nationality from Wikidata Q2412575 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jack-percival-1913",
+    "firstName": "Jack",
+    "lastName": "Percival",
+    "born": "1913-05-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6114570",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Manchester City; born Pittington. Birth date, place and nationality from Wikidata Q6114570 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "peter-doherty-1913",
+    "firstName": "Peter",
+    "lastName": "Doherty",
+    "born": "1913-06-05",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2711051",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Manchester City from 1936 (Irish, born Magherafelt); born Magherafelt. Birth date, place and nationality from Wikidata Q2711051 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "stanley-matthews-1915",
+    "firstName": "Stanley",
+    "lastName": "Matthews",
+    "born": "1915-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q216140",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Stoke City; born Hanley. Birth date, place and nationality from Wikidata Q216140 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "jack-barker-1906",
+    "firstName": "Jack",
+    "lastName": "Barker",
+    "born": "1906-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4591627",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-half; Derby County; born Denaby Main. Birth date, place and nationality from Wikidata Q4591627 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "carlo-ceresoli-1910",
+    "firstName": "Carlo",
+    "lastName": "Ceresoli",
+    "born": "1910-06-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1042039",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Italy 1934 (Wikidata gives two birth dates, 14 May and 14 June 1910); born Bergamo. Birth date, place and nationality from Wikidata Q1042039 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "pietro-serantoni-1906",
+    "firstName": "Pietro",
+    "lastName": "Serantoni",
+    "born": "1906-12-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q739297",
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: forward; Italy 1934 (Wikidata also 11 December 1906); born Venice. Birth date, place and nationality from Wikidata Q739297 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
+  },
+  {
+    "id": "alex-hall-1865-2",
+    "firstName": "Alex",
+    "lastName": "Hall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Sunderland 1936-37. Wikidata has an Alex Hall b. 1908 (Hibernian) with no Sunderland in his clubs: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "charlie-thomson-1865-2",
+    "firstName": "Charlie",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Sunderland 1936-37 (not the 1878 charlie-thomson-1865). Wikidata namesakes have no Sunderland: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "patsy-gallacher-1865",
+    "firstName": "Patsy",
+    "lastName": "Gallacher",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-forward; Sunderland 1936-38 (not the Celtic man patrick-gallacher-1865-3) Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "sandy-mcnab-1865",
+    "firstName": "Sandy",
+    "lastName": "McNab",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Sunderland 1936-37. Wikidata has a Sandy McNab b. 1911 Glasgow with no Sunderland in his clubs: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "jimmy-dougal-1865",
+    "firstName": "Jimmy",
+    "lastName": "Dougal",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Preston North End 1937. Wikidata has a Jimmy Dougal b. 1913 Denny (Falkirk, Halifax) with no Preston: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "frank-gallimore-1865",
+    "firstName": "Frank",
+    "lastName": "Gallimore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: full-back; Preston North End 1937-38. No Wikidata match found. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "joseph-beresford-1865",
+    "firstName": "Joseph",
+    "lastName": "Beresford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: inside-right; Preston North End 1937. No Wikidata match found. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "jack-smith-1865-4",
+    "firstName": "Jack",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: goalkeeper; Sheffield United 1936. Wikidata Jack Smiths have no Sheffield United: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "johnny-spuhler-1865",
+    "firstName": "Johnny",
+    "lastName": "Spuhler",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Sunderland 1937-38. Wikidata has b. 1917 (Middlesbrough, Darlington) with no Sunderland: not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "fred-rowell-1865",
+    "firstName": "Fred",
+    "lastName": "Rowell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-left; Sunderland 1937-38. Wikidata b. 1918 Seaham (Bournemouth only): not linked. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "alexander-hastings-1865",
+    "firstName": "Alexander",
+    "lastName": "Hastings",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: half-back; Sunderland 1937-38. No Wikidata match found. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "willie-macfadyen-1865",
+    "firstName": "Willie",
+    "lastName": "MacFadyen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: centre-forward; Huddersfield Town 1938. No Wikidata match found in the query. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
+  },
+  {
+    "id": "jackie-milne-1865",
+    "firstName": "Jackie",
+    "lastName": "Milne",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
+    ],
+    "notes": "R-121: outside-right; Arsenal 1936. No Wikidata match found. Named in a line-up on the cited Wikipedia pages (1936-38 FA Cup finals / Charity Shields); no birth found, so 1865 is a placeholder (id never changes); country assumed."
   }
 ]

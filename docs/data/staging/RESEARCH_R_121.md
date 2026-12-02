@@ -26,3 +26,22 @@
 1. England 1938-39 (Everton champions, Portsmouth Cup win over Wolves, the 1938 Shield squads) and the last pre-war internationals (May 1939 tours).
 2. The 1934-38 England away matches and the Italy/Germany/Hungary visits with line-ups from a reachable per-match source.
 3. A placeholder sweep for the 14 men above and the managers (Allison, Cochrane, Wild, Muirhead, Stephenson).
+
+## Fold (R-121, 2026-12-02)
+- `incoming/R-121/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 38 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 69 new, 0 identical, 10 differing, 0 squads unioned
+- `seasons/1935-36/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `hugh-odonnell-1913` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bud-maxwell-1913` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eraldo-monzeglio-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luigi-allemandi-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `attilio-ferraris-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luigi-bertolini-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `enrique-guaita-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `giuseppe-meazza-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `giovanni-ferrari-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-smith-1865-2` differs from the top-level record (top-level kept, sources/notes merged)

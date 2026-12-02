@@ -54732,5 +54732,950 @@
       "https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results"
     ],
     "notes": "R-117: Friendly, Edmond Machtens Stadium (Stade Charles Malis), Brussels: Belgium 1-3 Ireland (Irish Free State); Jimmy Dunne (2) and Flood scored. Attendance not given. Ireland here is the Irish Free State (26 counties) for the League of Ireland and Northern Ireland for the Irish League; both are staged with country `ireland`."
+  },
+  {
+    "id": "press-1936-sunderland-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1936-05-01",
+    "effective": "1936-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-sunderland-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Sunderland won the 1935-36 First Division with 56 points and 109 goals, the club's 6th English title per the page; Derby County second (48 points on goal average over Huddersfield Town, both 48), Huddersfield third. W. G. Richardson (West Bromwich Albion) topped the First Division scorers with 39. Aston Villa (35, 110 goals against) and Blackburn Rovers were relegated. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Sunderland 25-6-11 109-74 56; 2 Derby County 18-12-12 61-52 48; 3 Huddersfield Town 18-12-12 59-56 48; 4 Stoke City 20-7-15 57-57 47; 5 Brentford 17-12-13 81-60 46; 6 Arsenal 15-15-12 78-48 45; 7 Preston North End 18-8-16 67-64 44; 8 Chelsea 15-13-14 65-72 43; 9 Manchester City 17-8-17 68-60 42; 10 Portsmouth 17-8-17 54-67 42; 11 Leeds United 15-11-16 66-64 41; 12 Birmingham 15-11-16 61-63 41; 13 Bolton Wanderers 14-13-15 67-76 41; 14 Middlesbrough 15-10-17 84-70 40; 15 Wolverhampton Wanderers 15-10-17 77-76 40; 16 Everton 13-13-16 89-89 39; 17 Grimsby Town 17-5-20 65-73 39; 18 West Bromwich Albion 16-6-20 89-88 38; 19 Liverpool 13-12-17 60-64 38; 20 Sheffield Wednesday 13-12-17 63-77 38; 21 Aston Villa 13-9-20 81-110 35; 22 Blackburn Rovers 12-9-21 55-96 33."
+  },
+  {
+    "id": "press-1936-manchester-united-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1936-05-01",
+    "effective": "1936-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-manchester-united-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Manchester United won the 1935-36 Second Division with 56 points and went up with Charlton Athletic (55); Sheffield United and West Ham United both 52. Bobby Finan (Blackpool) and Jock Dodds (Sheffield United) topped the scorers with 34 each. Port Vale and Hull City (20 points, 5 wins) were relegated. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Manchester United 22-12-8 85-43 56; 2 Charlton Athletic 22-11-9 85-58 55; 3 Sheffield United 20-12-10 79-50 52; 4 West Ham United 22-8-12 90-68 52; 5 Tottenham Hotspur 18-13-11 91-55 49; 6 Leicester City 19-10-13 79-57 48; 7 Plymouth Argyle 20-8-14 71-57 48; 8 Newcastle United 20-6-16 88-79 46; 9 Fulham 15-14-13 76-52 44; 10 Blackpool 18-7-17 93-72 43; 11 Norwich City 17-9-16 72-65 43; 12 Bradford City 15-13-14 55-65 43; 13 Swansea Town 15-9-18 67-76 39; 14 Bury 13-12-17 66-84 38; 15 Burnley 12-13-17 50-59 37; 16 Bradford (Park Avenue) 14-9-19 62-84 37; 17 Southampton 14-9-19 47-65 37; 18 Doncaster Rovers 14-9-19 51-71 37; 19 Nottingham Forest 12-11-19 69-76 35; 20 Barnsley 12-9-21 54-80 33; 21 Port Vale 12-8-22 56-106 32; 22 Hull City 5-10-27 47-111 20."
+  },
+  {
+    "id": "press-1936-chesterfield-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1936-05-01",
+    "effective": "1936-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-chesterfield-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Chesterfield won the 1935-36 Third Division North with 60 points (their 2nd title in the division per the page) and were promoted; Chester and Tranmere Rovers both 55. Robert Bell (Tranmere Rovers) topped the scorers with 33. New Brighton, bottom on 24 points, were re-elected; no club failed re-election. The page marks Walsall as transferred to the Third Division South for 1936-37. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Chesterfield 24-12-6 92-39 60; 2 Chester 22-11-9 100-45 55; 3 Tranmere Rovers 22-11-9 93-58 55; 4 Lincoln City 22-9-11 91-51 53; 5 Stockport County 20-8-14 65-49 48; 6 Crewe Alexandra 19-9-14 80-76 47; 7 Oldham Athletic 18-9-15 86-73 45; 8 Hartlepools United 15-12-15 57-61 42; 9 Accrington Stanley 17-8-17 63-72 42; 10 Walsall 16-9-17 79-59 41; 11 Rotherham United 16-9-17 69-66 41; 12 Darlington 17-6-19 74-79 40; 13 Carlisle United 14-12-16 56-62 40; 14 Gateshead 13-14-15 56-76 40; 15 Barrow 13-12-17 58-65 38; 16 York City 13-12-17 62-95 38; 17 Halifax Town 15-7-20 57-61 37; 18 Wrexham 15-7-20 66-75 37; 19 Mansfield Town 14-9-19 80-91 37; 20 Rochdale 10-13-19 58-88 33; 21 Southport 11-9-22 48-90 31; 22 New Brighton 9-6-27 43-102 24."
+  },
+  {
+    "id": "press-1936-coventry-city-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1936-05-01",
+    "effective": "1936-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-coventry-city-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Coventry City won the 1935-36 Third Division South with 57 points and 102 goals (their 1st title in the division per the page) and were promoted; Luton Town second (56), Reading third (54). Albert Dawes (Crystal Palace) topped the scorers with 38. Exeter City, bottom on 27 points, were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Coventry City 24-9-9 102-45 57; 2 Luton Town 22-12-8 81-45 56; 3 Reading 26-2-14 87-62 54; 4 Queens Park Rangers 22-9-11 84-53 53; 5 Watford 20-9-13 80-54 49; 6 Crystal Palace 22-5-15 96-74 49; 7 Brighton & Hove Albion 18-8-16 70-63 44; 8 Bournemouth & Boscombe Athletic 16-11-15 60-56 43; 9 Notts County 15-12-15 60-57 42; 10 Torquay United 16-9-17 62-62 41; 11 Aldershot 14-12-16 53-61 40; 12 Millwall 14-12-16 58-71 40; 13 Bristol City 15-10-17 48-59 40; 14 Clapton Orient 16-6-20 55-61 38; 15 Northampton Town 15-8-19 62-90 38; 16 Gillingham 14-9-19 66-77 37; 17 Bristol Rovers 14-9-19 69-95 37; 18 Southend United 13-10-19 61-62 36; 19 Swindon Town 14-8-20 64-73 36; 20 Cardiff City 13-10-19 60-73 36; 21 Newport County 11-9-22 60-111 31; 22 Exeter City 8-11-23 59-93 27."
+  },
+  {
+    "id": "press-1937-manchester-city-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1937-05-01",
+    "effective": "1937-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-manchester-city-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+    ],
+    "notes": "R-121: Manchester City won the 1936-37 First Division with 57 points and 107 goals, ahead of Charlton Athletic (54) and Arsenal (52). Freddie Steele (Stoke City) topped the scorers with 33. Manchester United and Sheffield Wednesday were relegated. The 1937-38 table below shows City finishing 21st on 36 points and relegated the next season. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Manchester City 22-13-7 107-61 57; 2 Charlton Athletic 21-12-9 58-49 54; 3 Arsenal 18-16-8 80-49 52; 4 Derby County 21-7-14 96-90 49; 5 Wolverhampton Wanderers 21-5-16 84-67 47; 6 Brentford 18-10-14 82-78 46; 7 Middlesbrough 19-8-15 74-71 46; 8 Sunderland 19-6-17 89-87 44; 9 Portsmouth 17-10-15 62-66 44; 10 Stoke City 15-12-15 72-57 42; 11 Birmingham 13-15-14 64-60 41; 12 Grimsby Town 17-7-18 86-81 41; 13 Chelsea 14-13-15 52-55 41; 14 Preston North End 14-13-15 56-67 41; 15 Huddersfield Town 12-15-15 62-64 39; 16 West Bromwich Albion 16-6-20 77-98 38; 17 Everton 14-9-19 81-78 37; 18 Liverpool 12-11-19 62-84 35; 19 Leeds United 15-4-23 60-80 34; 20 Bolton Wanderers 10-14-18 43-66 34; 21 Manchester United 10-12-20 55-78 32; 22 Sheffield Wednesday 9-12-21 53-69 30."
+  },
+  {
+    "id": "press-1937-leicester-city-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1937-05-01",
+    "effective": "1937-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-leicester-city-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+    ],
+    "notes": "R-121: Leicester City won the 1936-37 Second Division with 56 points and went up with Blackpool (55); Bury third (52). Jack Bowers (Leicester City) topped the scorers with 33 per the page. Bradford City and Doncaster Rovers (24 points, 30 goals) were relegated. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Leicester City 24-8-10 89-57 56; 2 Blackpool 24-7-11 88-53 55; 3 Bury 22-8-12 74-55 52; 4 Newcastle United 22-5-15 80-56 49; 5 Plymouth Argyle 18-13-11 71-53 49; 6 West Ham United 19-11-12 73-55 49; 7 Sheffield United 18-10-14 66-54 46; 8 Coventry City 17-11-14 66-54 45; 9 Aston Villa 16-12-14 82-70 44; 10 Tottenham Hotspur 17-9-16 88-66 43; 11 Fulham 15-13-14 71-61 43; 12 Blackburn Rovers 16-10-16 70-62 42; 13 Burnley 16-10-16 57-61 42; 14 Barnsley 16-9-17 50-64 41; 15 Chesterfield 16-8-18 84-89 40; 16 Swansea Town 15-7-20 50-65 37; 17 Norwich City 14-8-20 63-71 36; 18 Nottingham Forest 12-10-20 68-90 34; 19 Southampton 11-12-19 53-77 34; 20 Bradford (Park Avenue) 12-9-21 52-88 33; 21 Bradford City 9-12-21 54-94 30; 22 Doncaster Rovers 7-10-25 30-84 24."
+  },
+  {
+    "id": "press-1937-stockport-county-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1937-05-01",
+    "effective": "1937-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-stockport-county-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+    ],
+    "notes": "R-121: Stockport County won the 1936-37 Third Division North with 60 points and were promoted; Lincoln City second (57, 103 goals), Chester third (53). Ted Harston (Mansfield Town) topped the scorers with 55. Darlington, bottom on 30 points, were re-elected; no club failed re-election. The page places a \"transferred to the Third Division South\" marker under Mansfield Town without naming clubs. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Stockport County 23-14-5 84-39 60; 2 Lincoln City 25-7-10 103-57 57; 3 Chester 22-9-11 87-57 53; 4 Oldham Athletic 20-11-11 77-59 51; 5 Hull City 17-12-13 68-69 46; 6 Hartlepools United 19-7-16 75-69 45; 7 Halifax Town 18-9-15 68-63 45; 8 Wrexham 16-12-14 71-57 44; 9 Mansfield Town 18-8-16 91-76 44; 10 Carlisle United 18-8-16 65-68 44; 11 Port Vale 17-10-15 58-64 44; 12 York City 16-11-15 79-70 43; 13 Accrington Stanley 16-9-17 76-69 41; 14 Southport 12-13-17 73-87 37; 15 New Brighton 13-11-18 55-70 37; 16 Barrow 13-10-19 70-86 36; 17 Rotherham United 14-7-21 78-91 35; 18 Rochdale 13-9-20 69-86 35; 19 Tranmere Rovers 12-9-21 71-88 33; 20 Crewe Alexandra 10-12-20 55-83 32; 21 Gateshead 11-10-21 63-98 32; 22 Darlington 8-14-20 66-96 30."
+  },
+  {
+    "id": "press-1937-luton-town-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1937-05-01",
+    "effective": "1937-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-luton-town-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+    ],
+    "notes": "R-121: Luton Town won the 1936-37 Third Division South with 58 points and 103 goals and were promoted; Notts County second (56), Brighton & Hove Albion third (53). Joe Payne (Luton Town) topped the scorers with 55. Aldershot, bottom on 23 points, were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Luton Town 27-4-11 103-53 58; 2 Notts County 23-10-9 74-52 56; 3 Brighton & Hove Albion 24-5-13 74-43 53; 4 Watford 19-11-12 85-60 49; 5 Reading 19-11-12 76-60 49; 6 Bournemouth & Boscombe Athletic 20-9-13 65-59 49; 7 Northampton Town 20-6-16 85-68 46; 8 Millwall 18-10-14 64-54 46; 9 Queens Park Rangers 18-9-15 73-52 45; 10 Southend United 17-11-14 78-67 45; 11 Gillingham 18-8-16 52-66 44; 12 Clapton Orient 14-15-13 52-52 43; 13 Swindon Town 14-11-17 75-73 39; 14 Crystal Palace 13-12-17 62-61 38; 15 Bristol Rovers 16-4-22 71-80 36; 16 Bristol City 15-6-21 58-70 36; 17 Walsall 13-10-19 63-85 36; 18 Cardiff City 14-7-21 54-87 35; 19 Newport County 12-10-20 67-98 34; 20 Torquay United 11-10-21 57-80 32; 21 Exeter City 10-12-20 59-88 32; 22 Aldershot 7-9-26 50-89 23."
+  },
+  {
+    "id": "press-1938-arsenal-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-01",
+    "effective": "1938-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-arsenal-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "R-121: Arsenal won the 1937-38 First Division with 52 points; Wolverhampton Wanderers second (51), Preston North End third (49). Tommy Lawton (Everton) topped the scorers with 28. Manchester City (the 1937 champions, 36 points, 80 goals for) and West Bromwich Albion (also 36) were relegated. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Arsenal 21-10-11 77-44 52; 2 Wolverhampton Wanderers 20-11-11 72-49 51; 3 Preston North End 16-17-9 64-44 49; 4 Charlton Athletic 16-14-12 65-51 46; 5 Middlesbrough 19-8-15 72-65 46; 6 Brentford 18-9-15 69-59 45; 7 Bolton Wanderers 15-15-12 64-60 45; 8 Sunderland 14-16-12 55-57 44; 9 Leeds United 14-15-13 64-69 43; 10 Chelsea 14-13-15 65-65 41; 11 Liverpool 15-11-16 65-71 41; 12 Blackpool 16-8-18 61-66 40; 13 Derby County 15-10-17 66-87 40; 14 Everton 16-7-19 79-75 39; 15 Huddersfield Town 17-5-20 55-68 39; 16 Leicester City 14-11-17 54-75 39; 17 Stoke City 13-12-17 58-59 38; 18 Birmingham 10-18-14 58-62 38; 19 Portsmouth 13-12-17 62-68 38; 20 Grimsby Town 13-12-17 51-68 38; 21 Manchester City 14-8-20 80-77 36; 22 West Bromwich Albion 14-8-20 74-91 36."
+  },
+  {
+    "id": "press-1938-aston-villa-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-01",
+    "effective": "1938-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-aston-villa-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "R-121: Aston Villa won the 1937-38 Second Division with 57 points and 35 goals against and went up with Manchester United (53, ahead of Sheffield United on goal average); Coventry City fourth (52). George Henson topped the scorers with 27. Barnsley and Stockport County were relegated. The page marks this table citation-needed. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Aston Villa 25-7-10 73-35 57; 2 Manchester United 22-9-11 82-50 53; 3 Sheffield United 22-9-11 73-56 53; 4 Coventry City 20-12-10 66-45 52; 5 Tottenham Hotspur 19-6-17 76-54 44; 6 Burnley 17-10-15 54-54 44; 7 Bradford (Park Avenue) 17-9-16 69-56 43; 8 Fulham 16-11-15 61-57 43; 9 West Ham United 14-14-14 53-52 42; 10 Bury 18-5-19 63-60 41; 11 Chesterfield 16-9-17 63-63 41; 12 Luton Town 15-10-17 89-86 40; 13 Plymouth Argyle 14-12-16 57-65 40; 14 Norwich City 14-11-17 56-75 39; 15 Southampton 15-9-18 55-77 39; 16 Blackburn Rovers 14-10-18 71-80 38; 17 Sheffield Wednesday 14-10-18 49-56 38; 18 Swansea Town 13-12-17 45-73 38; 19 Newcastle United 14-8-20 51-58 36; 20 Nottingham Forest 14-8-20 47-60 36; 21 Barnsley 11-14-17 50-64 36; 22 Stockport County 11-9-22 43-70 31."
+  },
+  {
+    "id": "press-1938-tranmere-rovers-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-01",
+    "effective": "1938-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-tranmere-rovers-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "R-121: Tranmere Rovers won the 1937-38 Third Division North with 56 points (first title in the division per the page) and were promoted; Doncaster Rovers second (54), Hull City third (53). Jack Roberts (Port Vale) topped the scorers with 28. Accrington Stanley, bottom on 29 points, were re-elected; no club failed re-election. The page marks Southport (and lists Port Vale) under a transferred-to-the-Third-Division-South note. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Tranmere Rovers 23-10-9 81-41 56; 2 Doncaster Rovers 21-12-9 74-49 54; 3 Hull City 20-13-9 80-43 53; 4 Oldham Athletic 19-13-10 67-46 51; 5 Gateshead 20-11-11 84-59 51; 6 Rotherham United 20-10-12 68-56 50; 7 Lincoln City 19-8-15 66-50 46; 8 Crewe Alexandra 18-9-15 71-53 45; 9 Chester 16-12-14 77-72 44; 10 Wrexham 16-11-15 58-63 43; 11 York City 16-10-16 70-68 42; 12 Carlisle United 15-9-18 57-67 39; 13 New Brighton 15-8-19 60-61 38; 14 Bradford City 14-10-18 66-69 38; 15 Port Vale 12-14-16 65-73 38; 16 Southport 12-14-16 53-82 38; 17 Rochdale 13-11-18 67-78 37; 18 Halifax Town 12-12-18 44-66 36; 19 Darlington 11-10-21 54-79 32; 20 Hartlepools United 10-12-20 53-80 32; 21 Barrow 11-10-21 41-71 32; 22 Accrington Stanley 11-7-24 45-75 29."
+  },
+  {
+    "id": "press-1938-millwall-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1938-05-01",
+    "effective": "1938-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-millwall-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "R-121: Millwall won the 1937-38 Third Division South with 56 points (second title in the division per the page) and were promoted; Bristol City second (55), Queens Park Rangers third (53). Harold Crawshaw (Mansfield Town) topped the scorers with 25. Gillingham, bottom on 26 points, failed re-election and went to the Southern League; no club was elected in the page text read. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Millwall 23-10-9 83-37 56; 2 Bristol City 21-13-8 68-40 55; 3 Queens Park Rangers 22-9-11 80-47 53; 4 Watford 21-11-10 73-43 53; 5 Brighton & Hove Albion 21-9-12 64-44 51; 6 Reading 20-11-11 71-63 51; 7 Crystal Palace 18-12-12 67-47 48; 8 Swindon Town 17-10-15 49-49 44; 9 Northampton Town 17-9-16 51-57 43; 10 Cardiff City 15-12-15 67-54 42; 11 Notts County 16-9-17 50-50 41; 12 Southend United 15-10-17 70-68 40; 13 Bournemouth & Boscombe Athletic 14-12-16 56-57 40; 14 Mansfield Town 15-9-18 62-67 39; 15 Bristol Rovers 13-13-16 46-61 39; 16 Newport County 11-16-15 43-52 38; 17 Exeter City 13-12-17 57-70 38; 18 Aldershot 15-5-22 39-59 35; 19 Clapton Orient 13-7-22 42-61 33; 20 Torquay United 9-12-21 38-73 30; 21 Walsall 11-7-24 52-88 29; 22 Gillingham 10-6-26 36-77 26."
+  },
+  {
+    "id": "fa-1936-cup-final-arsenal-sheffield-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1936-04-25",
+    "effective": "1936-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1936-cup-final-arsenal-sheffield-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Arsenal 1-0 Sheffield United at Wembley, 25 April 1936, 15:00, attendance 93,384, referee Harry Nattrass. Goal: Ted Drake 74'. Arsenal (manager George Allison, captain Alex James): Alex Wilson; George Male, Eddie Hapgood; Jack Crayston, Herbie Roberts, Wilf Copping; Joe Hulme, Ray Bowden, Ted Drake, Alex James, Cliff Bastin. Sheffield United (manager Teddy Davison, captain Harry Hooper): Jack Smith; Harry Hooper, Charlie Wilkinson; Ernest Jackson, Tom Johnson, Archie McPherson; Harold Barton, Bobby Barclay, Jock Dodds, Jack Pickering, Bertie Williams. The page's first line-up block is headed Sheffield United but holds Arsenal's men and manager: assigned by the players. No shirt numbers on the page. Route, Arsenal: Bristol Rovers 5-1 (a), Liverpool 2-0 (a), Newcastle United 3-3 (a) and 3-0 (replay, home), Barnsley 4-1 (quarter-final, home), Grimsby Town 1-0 (semi-final, Leeds Road). Sheffield United: Burnley 0-0 (a) and 2-1 (replay), Preston North End 0-0 (a) and 2-0 (replay), Leeds United 3-1, Tottenham Hotspur 3-1, Fulham 2-1 (semi-final, Molineux). Notes from the page: the press were banned from the stadium and reporters watched from autogyros; the BBC used commentators for an FA Cup final for the first time; Arsenal wore red and white shirts in a Cup final for the first time; Dodds (d. 2007) was the last survivor; Sheffield United have not been back to a final."
+  },
+  {
+    "id": "fa-1937-cup-final-sunderland-preston-north-end",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1937-05-01",
+    "effective": "1937-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1937-cup-final-sunderland-preston-north-end",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+    ],
+    "notes": "R-121: Sunderland 3-1 Preston North End at Wembley, 1 May 1937, 15:00, attendance 93,495, referee R. G. Rudd (London). Goals: Frank O'Donnell 38' (Preston), Bobby Gurney 52', Raich Carter 72', Eddie Burbanks 78' (the page says the times, especially O'Donnell's and Burbanks's, are not consistently recorded). Sunderland (manager Johnny Cochrane, captain Raich Carter): Johnny Mapson; Jimmy Gorman, Alex Hall; Charlie Thomson, Bert Johnston, Sandy McNab; Len Duns, Raich Carter, Bobby Gurney, Patsy Gallacher, Eddie Burbanks. Preston North End (manager Tommy Muirhead, captain Billy Tremelling): Mick Burns; Frank Gallimore, Andy Beattie; Bill Shankly, Billy Tremelling, Jimmy Milne; Jimmy Dougal, Joseph Beresford, Frank O'Donnell, Willie Fagan, Hugh O'Donnell. The page's headings are swapped: assigned by the players. Positions only: the clubs declined shirt numbers. Route, Sunderland: Southampton 3-2 (a), Luton Town 2-2 (a) and 3-1 (replay), Swansea Town 3-0, Wolves 1-1 (a), 2-2 aet and 4-0 (second replay, Hillsborough), Millwall 2-1 (semi-final, Leeds Road). Preston: Newcastle United 2-0, Stoke City 5-1, Exeter City 5-3, Tottenham Hotspur 3-1 (a), West Bromwich Albion 4-1 (semi-final, Highbury)."
+  },
+  {
+    "id": "fa-1938-cup-final-preston-north-end-huddersfield-town",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1938-04-30",
+    "effective": "1938-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1938-cup-final-preston-north-end-huddersfield-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+    ],
+    "notes": "R-121: Preston North End 1-0 Huddersfield Town after extra time at Wembley, 30 April 1938, 15:00, attendance 93,497, referee A. Jewell (London). Goal: George Mutch 119' (penalty); a rematch of the 1922 final with the score reversed, again decided by a penalty. The first FA Cup final broadcast on television by the BBC (the page says broadcast; the batch brief says televised in full); commentator Thomas Woodrooffe promised to 'eat my hat' if a goal came and later ate a hat made of cake and marzipan. Preston (acting manager James Taylor, captain Tom Smith): George Holdcroft; Frank Gallimore, Andy Beattie; Bill Shankly, Tom Smith, Bob Batey; Dickie Watmough, George Mutch, Bud Maxwell, Bobby Beattie, Hugh O'Donnell. Huddersfield Town (manager Clem Stephenson, captain Alf Young): Bob Hesford; Benny Craig, Reg Mountford; Ken Willingham, Alf Young, Eddie Boot; Joe Hulme, Jimmy Isaac, Willie MacFadyen, Bobby Barclay, Pat Beasley. The page's headings are misplaced: assigned by the players. No shirt numbers. Route, Preston: West Ham United 3-0, Leicester City 2-0, Arsenal 1-0 (a), Brentford 3-0 (a), Aston Villa 2-1 (semi-final, Bramall Lane). Huddersfield: Hull City 3-1, Notts County 1-0, Liverpool 1-0 (a), York City 0-0 (a) and 2-1 (replay), Sunderland 3-1 (semi-final, Ewood Park). Andy Beattie, Shankly and Boot all later managed Huddersfield; Bobby Beattie (d. September 2002) was the last survivor of the winners."
+  },
+  {
+    "id": "fa-1936-charity-shield-sunderland-arsenal",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1936-10-28",
+    "effective": "1936-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1936-charity-shield-sunderland-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_FA_Charity_Shield"
+    ],
+    "notes": "R-121: The 23rd Shield: Sunderland 2-1 Arsenal at Roker Park, 28 October 1936, attendance 15,000 (Sunderland League champions, Arsenal Cup winners); referee not on the page. Goals: Burbanks 53', Carter 89' (Sunderland), Kirchen 77' (Arsenal). Sunderland (manager Johnny Cochrane, captain Raich Carter): Johnny Mapson; Alex Hall, George Collin; Charlie Thomson, Bert Johnston, Sandy McNab; Len Duns, Raich Carter, Bobby Gurney, Patsy Gallacher, Eddie Burbanks. Arsenal (manager George Allison, captain Eddie Hapgood): George Swindin; Leslie Compton, Eddie Hapgood, Jack Crayston, Bernard Joy, Wilf Copping, Jackie Milne, Ray Bowden, Alf Kirchen, Bobby Davidson, Denis Compton. The page's headings are swapped: assigned by the players. The Arsenal line-up is as the page lists it (no positions given)."
+  },
+  {
+    "id": "fa-1937-charity-shield-manchester-city-sunderland",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1937-11-03",
+    "effective": "1937-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1937-charity-shield-manchester-city-sunderland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_FA_Charity_Shield"
+    ],
+    "notes": "R-121: The 24th Shield: Manchester City 2-0 Sunderland at Maine Road, 3 November 1937, attendance 14,000 (City League champions, Sunderland Cup winners); referee not on the page. Goals: Alec Herd and Peter Doherty (no minutes). Manchester City (manager Wilf Wild, captain Sam Barkas): Frank Swift; Bill Dale, Sam Barkas; Jack Percival, Bobby Marshall, Jackie Bray; Ernie Toseland, Alec Herd, Fred Tilson, Peter Doherty, Eric Brook (shirts 1-11 as the page numbers them). Sunderland (manager Johnny Cochrane, captain Raich Carter): Johnny Mapson; Jimmy Gorman, Alex Hall; Charlie Thomson, Bert Johnston, Alexander Hastings; Johnny Spuhler, Raich Carter, Bobby Gurney, Patsy Gallacher, Fred Rowell. The page's headings are swapped: assigned by the players (the scorers sit in City's list)."
+  },
+  {
+    "id": "fa-1938-charity-shield-arsenal-preston-north-end",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1938-09-26",
+    "effective": "1938-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1938-charity-shield-arsenal-preston-north-end",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FA_Charity_Shield"
+    ],
+    "notes": "R-121: Arsenal 2-1 Preston North End at Highbury, 26 September 1938, 17:30, attendance 7,233 (the page asks for a citation), referee G. W. Jones (Notts). Goals: Ted Drake 2, Bobby Beattie (no minutes). Arsenal (League champions 1937-38, manager George Allison): George Swindin; George Male, Leslie Compton; Jack Crayston, Bernard Joy, Wilf Copping; Alf Kirchen, Leslie Jones, Ted Drake, Bryn Jones, Horace Cumner. Preston North End (Cup winners, managed by a selection committee): George Holdcroft; Frank Gallimore, Andy Beattie; Bill Shankly, Bob Batey, Jimmy Milne; Terry McGibbons, George Mutch, Jimmy Dougal, Bobby Beattie, Bud Maxwell. Headings swapped on the page: assigned by the players. Played in the 1938-39 season; its men are not squads here."
+  },
+  {
+    "id": "league-1935-drake-seven-goals-aston-villa",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1935-12-14",
+    "effective": "1935-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1935-drake-seven-goals-aston-villa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Drake",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "R-121: Aston Villa 1-7 Arsenal at Villa Park, 14 December 1935: Ted Drake scored all seven Arsenal goals, a club record and a top-flight record; the Ted Drake page adds that he claimed an eighth that hit the crossbar and was ruled out. Villa finished 21st (35 points, 110 goals against, the most in the division) and were relegated, Arsenal 6th. Drake (b. 1912, Southampton) joined Arsenal from Southampton in 1934 and scored 124 League goals in 167 matches for them. Attendance and scorers' minutes not on the pages read."
+  },
+  {
+    "id": "fa-1934-england-italy-battle-of-highbury",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1934-11-14",
+    "effective": "1934-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1934-england-italy-battle-of-highbury",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Battle_of_Highbury",
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: The Battle of Highbury: England 3-2 Italy at Highbury, 14 November 1934, attendance 56,044, referee Otto Olsson (Sweden; the page also spells Ohlsson). Goals: Eric Brook 3' and 10', Ted Drake 12'; Giuseppe Meazza 58' and 62'. England (captain Eddie Hapgood; every man under ten caps; seven Arsenal players started, a record per the page): Frank Moss (Arsenal); George Male (Arsenal), Eddie Hapgood (Arsenal); Cliff Britton (Everton), Jack Barker (Derby County), Wilf Copping (Arsenal); Stanley Matthews (Stoke City), Ray Bowden (Arsenal), Ted Drake (Arsenal), Cliff Bastin (Arsenal), Eric Brook (Manchester City). Italy (manager Vittorio Pozzo, captain Attilio Ferraris): Carlo Ceresoli; Eraldo Monzeglio, Luigi Allemandi; Attilio Ferraris, Luis Monti, Luigi Bertolini; Enrique Guaita, Pietro Serantoni, Giuseppe Meazza, Giovanni Ferrari, Raimundo Orsi (no Italian clubs on the page). Incidents per the page: Monti broke a foot in a challenge with Drake after two minutes and stayed on about 15 minutes (no substitutes); Brook missed a first-minute penalty (Ceresoli saved); England led 3-0 at half-time; Hapgood's nose was broken (off 15 minutes), Bowden hurt an ankle, Brook fractured an arm; Copping was named man of the match. Italy are remembered as the Lions of Highbury; the FA considered withdrawing from internationals and Matthews later called it the most violent match of his career. England's manager is not named on the page."
+  },
+  {
+    "id": "press-1932-0409-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-04-09",
+    "effective": "1932-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0409-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Scotland, 1932-04-09, Wembley Stadium, London: England 3-0 (England first), attendance 92,180. England scorers and opponent: Waring 36', Barclay 80', Crooks 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1932-1017-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-10-17",
+    "effective": "1932-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1017-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Northern Ireland, 1932-10-17, Bloomfield Road, Blackpool: England 1-0 (England first), attendance 23,000. England scorers and opponent: Barclay 30'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1932-1207-england-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-07",
+    "effective": "1932-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1207-england-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Austria, 1932-12-07, Stamford Bridge, London: England 4-3 (England first), attendance 42,000. England scorers and opponent: Crooks 5', Hampson 27' and 82', Houghton 77' (Austria: Zischek 51' and 87', Sindelar 80'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1933-1115-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-11-15",
+    "effective": "1933-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1115-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Wales, 1933-11-15, St James Park, Newcastle: England 1-2 (England first), attendance 15,000. England scorers and opponent: Brook 59' (Wales: Mills, Astley). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1933-1206-england-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-06",
+    "effective": "1933-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1206-england-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v France, 1933-12-06, White Hart Lane, London: England 4-1 (England first), attendance 17,097. England scorers and opponent: Camsell 14' and 41', Brook 21', Grosvenor 53' (France: Veinante 78'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1934-0414-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-04-14",
+    "effective": "1934-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0414-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Scotland, 1934-04-14, Wembley Stadium, London: England 3-0 (England first), attendance 92,363. England scorers and opponent: Bastin 43', Brook 80', Bowers 88'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1935-0206-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-02-06",
+    "effective": "1935-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0206-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Northern Ireland, 1935-02-06, Goodison Park, Liverpool: England 2-1 (England first), attendance 32,000. England scorers and opponent: Bastin 18' and 70' (Northern Ireland: Stevenson). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1935-1204-england-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-04",
+    "effective": "1935-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-1204-england-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Germany, 1935-12-04, White Hart Lane, London: England 3-0 (England first), attendance 54,164. England scorers and opponent: Camsell 35' and 50', Bastin 68'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1936-0205-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-02-05",
+    "effective": "1936-02-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0205-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Wales, 1936-02-05, Molineux Stadium, Wolverhampton: England 1-2 (England first), attendance 22,613. England scorers and opponent: Bowden 38' (Wales: Astley, Jones). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1936-0404-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-04-04",
+    "effective": "1936-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0404-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Scotland, 1936-04-04, Wembley Stadium, London: England 1-1 (England first), attendance 93,267. England scorers and opponent: Camsell 30' (Scotland: Walker 77' pen). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1936-1118-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-11-18",
+    "effective": "1936-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-1118-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Northern Ireland, 1936-11-18, Victoria Ground, Stoke: England 3-1 (England first), attendance 47,882. England scorers and opponent: Carter 30', Bastin 67', Worrall 75' (Northern Ireland: Davis). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1936-1202-england-v-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-02",
+    "effective": "1936-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-1202-england-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Hungary, 1936-12-02, Highbury, London: England 6-2 (England first), attendance 36,000. England scorers and opponent: Brook 25', Drake 32', 43' and 80', Britton 52', Carter 87' (Hungary: Vincze 29', Cseh 48'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1937-1117-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-11-17",
+    "effective": "1937-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1117-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Wales, 1937-11-17, Ayresome Park, Middlesbrough: England 2-1 (England first), attendance 30,608. England scorers and opponent: Matthews 28', Hall 59' (Wales: Perry). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1937-1201-england-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-01",
+    "effective": "1937-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1201-england-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Czechoslovakia, 1937-12-01, White Hart Lane, London: England 5-4 (England first), attendance 45,879. England scorers and opponent: Matthews 10', 28' and 55', Morton 19', Crayston 83' (Czechoslovakia: Puc 12', Zeman 45', Nejedly 60' and 75'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1938-0409-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-04-09",
+    "effective": "1938-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0409-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Scotland, 1938-04-09, Wembley Stadium, London: England 0-1 (England first), attendance 93,267. England scorers and opponent: none (Scotland: Walker 6'). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1938-1026-england-v-rest-of-europe",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-10-26",
+    "effective": "1938-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1026-england-v-rest-of-europe",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Rest of Europe, 1938-10-26, Highbury, London: England 3-0 (England first), attendance 40,185. England scorers and opponent: Hall 20', Lawton 39', Goulden 73'; unofficial by FIFA (the FA awarded caps at the time), per the RSSSF note. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1938-1109-england-v-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-11-09",
+    "effective": "1938-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1109-england-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Norway, 1938-11-09, St James Park, Newcastle: England 4-0 (England first), attendance 39,887. England scorers and opponent: Smith 13' and 40', Dix 20', Lawton 35'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+  },
+  {
+    "id": "press-1938-1116-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-11-16",
+    "effective": "1938-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1116-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-121: England v Northern Ireland, 1938-11-16, Old Trafford, Manchester: England 7-0 (England first), attendance 40,386. England scorers and opponent: Lawton 8', Hall 36', 38', 40', 55' and 65', Matthews 75'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
   }
 ]
