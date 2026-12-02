@@ -10,20 +10,28 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.data.AnnualMeetingRecord;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.recruitment.Registration;
+import com.rndmodgames.futtoboru.engine.committee.Committee;
+import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.report.MatchFacts;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -85,7 +93,10 @@ public final class WeeklyPaper {
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
-                "paper_tp_big_win", "paper_tp_derby", "paper_authority", "paper_authority_row", "msg_date"));
+                "paper_tp_big_win", "paper_tp_derby", "paper_gates", "paper_gate_row", "paper_gate_total",
+                "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_elsewhere",
+                "paper_else_signing", "paper_else_dismissed", "paper_else_elected", "paper_else_out",
+                "paper_else_result", "paper_authority", "paper_authority_row", "msg_date"));
         for (int d = 1; d <= 7; d++) {
             keys.add("report_weekday_" + d);
         }
@@ -122,6 +133,9 @@ public final class WeeklyPaper {
         table(out, league, own);
         leading(out, league);
         talkingPoints(out, week, facts);
+        gates(out, week);
+        committee(out, own);
+        elsewhere(out, own, week, facts, from);
         authority(out, from);
 
         Message m = new Message();
@@ -357,6 +371,173 @@ public final class WeeklyPaper {
         for (int i = 0; i < points.size() && i < MAX_POINTS; i++) {
             out.append(points.get(i)).append('\n');
         }
+    }
+
+    // ------------------------------------------------------------------------- gates, committee, another club (NP-01s)
+
+    /** The three biggest League gates of the week and the week's total, from the stored matches. */
+    private void gates(StringBuilder out, List<Match> week) {
+        List<Match> paid = new ArrayList<>();
+        int total = 0;
+        java.math.BigDecimal takings = java.math.BigDecimal.ZERO;
+        for (Match m : week) {
+            if (m.getMatchType() == Match.LEAGUE_MATCH && m.getAttendance() != null && m.getAttendance() > 0) {
+                paid.add(m);
+                total += m.getAttendance();
+                takings = takings.add(m.getMatchRevenue());
+            }
+        }
+        if (paid.isEmpty()) {
+            return;
+        }
+        paid.sort(Comparator.comparing((Match m) -> m.getAttendance()).reversed().thenComparing(Match::getId));
+        out.append('\n');
+        section(out, "paper_gates");
+        for (int i = 0; i < paid.size() && i < 3; i++) {
+            Match m = paid.get(i);
+            out.append(t("paper_gate_row", clubName(m.getHomeClubId()), clubName(m.getAwayClubId()),
+                    GameFormat.integer(m.getAttendance()), Money.format(m.getMatchRevenue()))).append('\n');
+        }
+        out.append(t("paper_gate_total", paid.size(), GameFormat.integer(total), Money.format(takings))).append('\n');
+    }
+
+    /** The player's committee in a period word and its newest mover (WHY-01a); nothing without a committee. */
+    private void committee(StringBuilder out, Club own) {
+        ClubCommittee c = own.getCommittee();
+        if (c == null) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_committee");
+        String mood = t(Committee.confidenceKey(c.getConfidence())).toLowerCase(java.util.Locale.ROOT);
+        out.append(t("paper_committee_mood", own.getName(), mood)).append('\n');
+        if (!c.getMovers().isEmpty()) {
+            CommitteeMover mover = c.getMovers().get(0);
+            out.append(t("paper_committee_why", t("committee_mover_" + mover.getCause(), moverMatch(own, mover))))
+                    .append('\n');
+        }
+    }
+
+    private String moverMatch(Club own, CommitteeMover mover) {
+        if (mover.getMatchId() == null) {
+            return "";
+        }
+        for (Match m : own.getPlayedMatches()) {
+            if (m != null && mover.getMatchId().equals(m.getId()) && m.getHomeGoals() != null
+                    && m.getAwayGoals() != null) {
+                boolean home = own.getId().equals(m.getHomeClubId());
+                return t(home ? "committee_why_against" : "committee_why_at",
+                        GameFormat.integer(home ? m.getHomeGoals() : m.getAwayGoals()),
+                        GameFormat.integer(home ? m.getAwayGoals() : m.getHomeGoals()),
+                        clubName(home ? m.getAwayClubId() : m.getHomeClubId()));
+            }
+        }
+        return t("committee_why_a_match");
+    }
+
+    /**
+     * One line about a club that is not the player's, the first of these that happened in the week: a signing, a
+     * meeting's outcome (a secretary not kept, a vote), else the widest League result between two other clubs.
+     */
+    private void elsewhere(StringBuilder out, Club own, List<Match> week, List<MatchFacts> facts, LocalDate from) {
+        String line = signingLine(own, from);
+        if (line == null) {
+            line = meetingLine(own, from);
+        }
+        if (line == null) {
+            line = otherResult(own, week, facts);
+        }
+        if (line == null) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_elsewhere");
+        out.append(line).append('\n');
+    }
+
+    private boolean inWeek(LocalDateTime when, LocalDate from) {
+        return when != null && !when.toLocalDate().isBefore(from) && when.toLocalDate().isBefore(monday);
+    }
+
+    /** The earliest signing of the week at another club (lowest player id on a tie). */
+    private String signingLine(Club own, LocalDate from) {
+        if (game.getRegistrations() == null) {
+            return null;
+        }
+        Registration best = null;
+        for (Registration r : game.getRegistrations()) {
+            if (r == null || r.getClub() == null || r.getPlayer() == null || r.getClub().equals(own.getId())
+                    || !inWeek(r.getSigned(), from) || game.getClubById(r.getClub()) == null
+                    || playerName(r.getPlayer()) == null) {
+                continue;
+            }
+            if (best == null || r.getSigned().isBefore(best.getSigned())
+                    || r.getSigned().equals(best.getSigned()) && r.getPlayer() < best.getPlayer()) {
+                best = r;
+            }
+        }
+        return best == null ? null : t("paper_else_signing", clubName(best.getClub()), playerName(best.getPlayer()));
+    }
+
+    private String playerName(Long playerId) {
+        for (Club c : game.getAllClubs()) {
+            for (Player p : c.getPlayers()) {
+                if (p != null && p.getPerson() != null && p.getId() != null && p.getId().equals(playerId)) {
+                    Person person = p.getPerson();
+                    return person.getLastname() != null ? person.getLastname() : person.getName();
+                }
+            }
+        }
+        return null;
+    }
+
+    /** The meeting outcome of the week at another club (lowest club id on a tie). */
+    private String meetingLine(Club own, LocalDate from) {
+        if (game.getAnnualMeetings() == null) {
+            return null;
+        }
+        AnnualMeetingRecord pick = null;
+        String key = null;
+        for (AnnualMeetingRecord r : game.getAnnualMeetings()) {
+            if (r == null || r.getClubId() == null || r.getClubId().equals(own.getId()) || !inWeek(r.getHeld(), from)
+                    || game.getClubById(r.getClubId()) == null) {
+                continue;
+            }
+            String k = AnnualMeetingRecord.VOTE_OUT.equals(r.getVote()) ? "paper_else_out"
+                    : AnnualMeetingRecord.VOTE_ELECTED.equals(r.getVote()) ? "paper_else_elected"
+                            : r.getSecretaryId() != null && !r.isReengaged() ? "paper_else_dismissed" : null;
+            if (k != null && (pick == null || r.getClubId() < pick.getClubId())) {
+                pick = r;
+                key = k;
+            }
+        }
+        return pick == null ? null : t(key, clubName(pick.getClubId()));
+    }
+
+    /** The widest League result of the week between two other clubs, the first on a tie. */
+    private String otherResult(Club own, List<Match> week, List<MatchFacts> facts) {
+        MatchFacts pick = null;
+        int margin = -1;
+        for (int i = 0; i < week.size(); i++) {
+            Match m = week.get(i);
+            if (m.getMatchType() != Match.LEAGUE_MATCH || own.getId().equals(m.getHomeClubId())
+                    || own.getId().equals(m.getAwayClubId())) {
+                continue;
+            }
+            MatchFacts f = facts.get(i);
+            int d = Math.abs(f.homeGoals() - f.awayGoals());
+            if (d > margin) {
+                margin = d;
+                pick = f;
+            }
+        }
+        return pick == null ? null
+                : t("paper_else_result", pick.home(), pick.away(), pick.homeGoals(), pick.awayGoals());
+    }
+
+    private String clubName(Long id) {
+        Club c = id != null ? game.getClubById(id) : null;
+        return c != null ? c.getName() : "";
     }
 
     // --------------------------------------------------------------------------------------------- authority news
