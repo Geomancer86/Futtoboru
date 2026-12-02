@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bo-ness",
+    "name": "Bo'ness",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bo%27ness"
+    ],
+    "notes": "R-40: Firth of Forth port in Linlithgowshire; home of Bo'ness FC (Newtown Park). No census figure or coordinates read."
+  },
+  {
+    "id": "bathgate",
+    "name": "Bathgate",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bathgate"
+    ],
+    "notes": "R-40: West Lothian (Linlithgowshire) shale and mining town; home of Erin Rovers (formed by Irish workers). 1891 census 5,786 from the page's demography table.",
+    "population": {
+      "count": 5786,
+      "year": 1891
+    }
+  },
+  {
+    "id": "broxburn",
+    "name": "Broxburn",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn,_West_Lothian"
+    ],
+    "notes": "R-40: West Lothian shale-mining town; home of Broxburn Shamrock (Shamrock Park, Pyothall Road). No census figure or coordinates read."
+  },
+  {
+    "id": "port-glasgow",
+    "name": "Port Glasgow",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Glasgow"
+    ],
+    "notes": "R-40: Renfrewshire shipbuilding port on the Clyde; home of Port Glasgow Athletic (Clune Park). No census figure or coordinates read."
+  },
+  {
+    "id": "stirling",
+    "name": "Stirling",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stirling"
+    ],
+    "notes": "R-40: home of King's Park FC (King's Park area). No census figure or coordinates read."
+  }
+]

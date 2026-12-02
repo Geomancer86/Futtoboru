@@ -1,0 +1,323 @@
+[
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "bob-mccartney-1865",
+      "james-mirk-1865-2",
+      "isaac-begbie-1868",
+      "davie-russell-1871",
+      "alex-hall-1865",
+      "willie-michael-1865",
+      "tom-chambers-1865",
+      "bob-mclaren-1865",
+      "alex-king-1865",
+      "johnny-walker-1865",
+      "thomas-keir-1865-2",
+      "william-crawford-1865",
+      "davie-baird-1869",
+      "george-scott-1865",
+      "george-hogg-1865",
+      "william-mcmillan-1865",
+      "tom-gardner-1865",
+      "willie-taylor-1869",
+      "james-mckee-1865",
+      "robert-craigie-gray-1865",
+      "george-walls-1865",
+      "george-macdonald-1865",
+      "henry-paterson-1865",
+      "bobby-atherton-1865",
+      "bobby-walker-1865",
+      "james-sharp-1865-2",
+      "adam-fraser-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508031.html, https://londonhearts.com/scores/games/189508101.html, https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189508241.html, https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189509071.html, https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189509211.html, https://londonhearts.com/scores/games/189509281.html, https://londonhearts.com/scores/games/189510051.html, https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189510261.html, https://londonhearts.com/scores/games/189511021.html, https://londonhearts.com/scores/games/189511091.html, https://londonhearts.com/scores/games/189511161.html, https://londonhearts.com/scores/games/189511231.html, https://londonhearts.com/scores/games/189511301.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189512141.html, https://londonhearts.com/scores/games/189512211.html, https://londonhearts.com/scores/games/189601011.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189601041.html, https://londonhearts.com/scores/games/189601111.html, https://londonhearts.com/scores/games/189601181.html, https://londonhearts.com/scores/games/189601251.html, https://londonhearts.com/scores/games/189602011.html, https://londonhearts.com/scores/games/189602081.html, https://londonhearts.com/scores/games/189602151.html, https://londonhearts.com/scores/games/189602221.html, https://londonhearts.com/scores/games/189602291.html, https://londonhearts.com/scores/games/189603071.html, https://londonhearts.com/scores/games/189603141.html, https://londonhearts.com/scores/games/189603211.html, https://londonhearts.com/scores/games/189604041.html, https://londonhearts.com/scores/games/189604111.html, https://londonhearts.com/scores/games/189604181.html, https://londonhearts.com/scores/games/189604201.html, https://londonhearts.com/scores/games/189604251.html, https://londonhearts.com/scores/games/189604291.html, https://londonhearts.com/scores/games/189605021.html, https://londonhearts.com/scores/games/189605061.html, https://londonhearts.com/scores/games/189605091.html, https://londonhearts.com/scores/games/189605161.html, https://londonhearts.com/scores/games/189605251.html, https://londonhearts.com/scores/games/189605301.html"
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "james-mcginn-1865-2",
+      "john-robertson-1865-2",
+      "thomas-mcfarlane-1865",
+      "bernard-breslin-1865",
+      "joseph-murphy-1865",
+      "john-leighton-1865",
+      "pat-murray-1865",
+      "john-kennedy-1865",
+      "william-smith-1865-3",
+      "michael-murray-1865-2",
+      "patrick-mccall-1865",
+      "robert-neill-1865",
+      "henry-white-1865",
+      "alexander-howie-1865",
+      "willie-groves-1865-2",
+      "james-murdoch-1865",
+      "john-oneill-1865",
+      "william-paterson-1865-2",
+      "george-dougal-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508031.html, https://londonhearts.com/scores/games/189509281.html, https://londonhearts.com/scores/games/189512211.html, https://londonhearts.com/scores/games/189601251.html, https://londonhearts.com/scores/games/189603141.html, https://londonhearts.com/scores/games/189603211.html, https://londonhearts.com/scores/games/189604201.html, https://londonhearts.com/scores/games/189605061.html"
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "james-sneddon-1865-2",
+      "george-wilson-1865",
+      "john-kinross-1865",
+      "hugh-mckinnon-1865",
+      "william-urquhart-baird-1865",
+      "george-murdoch-1865-2",
+      "francis-mcnamee-1865",
+      "daniel-john-ferguson-paton-1865-2",
+      "john-mcknight-1865",
+      "alex-brown-1865",
+      "combe-hall-1865",
+      "thomas-tennant-1865",
+      "jack-wilson-1865",
+      "james-cleland-1865-2",
+      "john-russell-1865-4",
+      "duncan-mclean-1865",
+      "robert-j-pillar-1865",
+      "james-russell-1865",
+      "thomas-robertson-1865",
+      "robert-laing-1865-2",
+      "robert-j-smellie-1865-2",
+      "isaac-wark-1865",
+      "william-muirhead-1865",
+      "robert-peden-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508101.html, https://londonhearts.com/scores/games/189509211.html, https://londonhearts.com/scores/games/189512141.html, https://londonhearts.com/scores/games/189602221.html, https://londonhearts.com/scores/games/189603071.html, https://londonhearts.com/scores/games/189604041.html"
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "john-patrick-1865",
+      "robert-haig-1865",
+      "george-mcgathan-1865",
+      "james-mckim-1865",
+      "james-mcblane-1865",
+      "edward-mcbain-1865",
+      "john-connell-1865",
+      "alex-wylie-1865",
+      "matthew-mullen-1865",
+      "john-russell-1865-3",
+      "george-farquhar-hurry-1865",
+      "andrew-campbell-brown-1865",
+      "michael-murray-1865-3",
+      "james-milliken-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508171.html, https://londonhearts.com/scores/games/189510261.html"
+  },
+  {
+    "club": "clyde",
+    "players": [
+      "william-donnelly-1865-2",
+      "jonathan-white-1865-2",
+      "duncan-ross-1865",
+      "james-jeffrey-1865",
+      "francis-r-morrison-1865",
+      "thomas-hamilton-1865-2",
+      "alexander-crawford-1865",
+      "james-young-1865",
+      "john-gray-1865-3",
+      "ralph-mcelhaney-1865",
+      "samuel-daly-1865",
+      "james-leslie-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508241.html, https://londonhearts.com/scores/games/189510051.html"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "william-wilson-1865",
+      "nicol-smith-1865",
+      "jock-drummond-1870",
+      "john-barker-1865",
+      "neilly-gibson-1865",
+      "george-russell-1865",
+      "william-stewart-1865-2",
+      "thomas-miller-1865",
+      "james-oswald-1865",
+      "john-mcpherson-1865",
+      "alec-smith-1865",
+      "john-bell-1865-5",
+      "robert-marshall-1865",
+      "david-mitchell-1866",
+      "hugh-mccreadie-1874",
+      "matthew-dickie-1865",
+      "davie-crawford-1865",
+      "john-pray-1865",
+      "andrew-mccreadie-1863",
+      "peter-mcintyre-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189508311.html, https://londonhearts.com/scores/games/189512071.html, https://londonhearts.com/scores/games/189605021.html"
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "alex-thomson-1865",
+      "george-alexander-bowman-1865",
+      "colin-draper-1865",
+      "james-simpson-1865",
+      "robert-barbour-1865",
+      "william-blair-1865",
+      "james-steele-1865",
+      "william-garside-1865",
+      "john-j-dunlop-1865",
+      "david-bell-1865-2",
+      "john-h-peddie-1865",
+      "john-herbert-fyfe-1865-2",
+      "robert-beveridge-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509071.html, https://londonhearts.com/scores/games/189511301.html"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "daniel-mcarthur-1865",
+      "peter-meehan-1865-3",
+      "bernard-battles-1865",
+      "peter-orourke-1865",
+      "james-kelly-1865",
+      "tom-dunbar-1865",
+      "john-madden-1865",
+      "james-blessington-1865",
+      "allan-martin-1865-2",
+      "bernard-crossan-1865",
+      "william-ferguson-1865",
+      "dan-doyle-1864",
+      "willie-maley-1868",
+      "alexander-mcmahon-1865-2"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509141.html, https://londonhearts.com/scores/games/189511231.html"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "ned-doig-1866",
+      "robert-mcneill-1865",
+      "will-gibson-1865",
+      "billy-dunlop-1865",
+      "andy-mccreadie-1865",
+      "hughie-wilson-1869",
+      "james-gillespie-1865",
+      "jimmy-hannah-1868",
+      "john-campbell-1869",
+      "archie-mckenzie-1865",
+      "john-scott-1865",
+      "jimmy-millar-1871",
+      "john-harvey-1865",
+      "walter-cowan-1865",
+      "donald-gow-1868",
+      "harry-johnston-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189509161.html, https://londonhearts.com/scores/games/189601021.html, https://londonhearts.com/scores/games/189604181.html"
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "francis-barrett-1865",
+      "john-darroch-1865-2",
+      "charles-burgess-1865",
+      "james-dundas-1865",
+      "william-longair-1865",
+      "william-hendry-1865",
+      "william-thomson-1865-3",
+      "william-sawers-1865-2",
+      "thomas-vail-1865",
+      "david-thomas-mcdonald-1865",
+      "alexander-lowson-keillor-1865",
+      "george-reid-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510121.html, https://londonhearts.com/scores/games/189511021.html"
+  },
+  {
+    "club": "dumbarton",
+    "players": [
+      "john-docherty-1865",
+      "alex-miller-1865",
+      "daniel-thomson-1865",
+      "lawrence-bell-1865",
+      "james-stevenson-1865-2",
+      "albert-sanderson-1865",
+      "william-boyle-1865",
+      "john-seaton-1865",
+      "john-gillan-1865",
+      "william-nash-1865",
+      "hugh-mcilhany-1865",
+      "samuel-woods-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189510191.html, https://londonhearts.com/scores/games/189602151.html"
+  },
+  {
+    "club": "leith-athletic",
+    "players": [
+      "william-cox-1865-3",
+      "john-fraser-1865",
+      "john-white-1865-2",
+      "william-smith-1865-4",
+      "james-baldie-1865",
+      "charles-brown-1865-2",
+      "robert-marshall-1865-2",
+      "william-walker-1865",
+      "david-reid-1865-2",
+      "robert-boyd-1865",
+      "robert-dobie-1865-2",
+      "william-armstrong-1865",
+      "john-walker-1865-3",
+      "james-walker-1865",
+      "william-balsillie-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189511091.html, https://londonhearts.com/scores/games/189602291.html, https://londonhearts.com/scores/games/189604251.html, https://londonhearts.com/scores/games/189605161.html, https://londonhearts.com/scores/games/189605251.html"
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "james-gordon-1865",
+      "thomas-busby-1865-2",
+      "james-watson-cochrane-1865",
+      "james-brown-1865-3",
+      "john-johnstone-1865",
+      "david-watson-1865",
+      "david-harrow-1865",
+      "alex-mclean-1865",
+      "richard-mcavoy-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601011.html"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "john-hillman-1865",
+      "james-adams-1865",
+      "smart-arridge-1865",
+      "hugh-goldie-1865-2",
+      "richard-boyle-1865",
+      "jack-elliott-1865",
+      "jack-bell-1868",
+      "william-williams-1865",
+      "albert-flewitt-1865",
+      "edgar-chadwick-1869",
+      "alf-milward-1865"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189601041.html"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jimmy-massey-1865",
+      "jack-earp-1865-2",
+      "ambrose-langley-1865",
+      "harry-brandon-1865",
+      "tommy-crawshaw-1865",
+      "bob-petrie-1865",
+      "archie-brash-1865",
+      "alec-brady-1865-2",
+      "lawrence-bell-1865-3",
+      "harry-davis-1873",
+      "fred-spiksley-1870"
+    ],
+    "notes": "R-40: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1895-96; not a full squad. Sources: https://londonhearts.com/scores/games/189604291.html"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "boness",
+    "name": "Bo'ness",
+    "fullName": "Bo'ness Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bo%27ness_F.C.",
+      "https://londonhearts.com/scores/games/188809011.html"
+    ],
+    "notes": "R-40: Wikipedia's infobox gives 1878 (the club itself claimed 1881; a Bo'ness club is referred to from 1878). Played on a field by the parish church (1881-85), Soo Cra Park (1885-86), then Newtown Park from 1886 (opened with a 4-0 defeat to Dumbarton). Nicknames the Half Nabs and the Blues. Joined the Eastern Football Alliance in 1891 (it did not finish its first season) and won the East of Scotland Shield in 1894-95. Lost 1-0 at home to Hearts in the Scottish Cup first round, 1 September 1888. Scottish League Second Division 1921-32 (expelled October 1932), dissolved 1945. The club's 'origin' is not stated in the source."
+  },
+  {
+    "id": "erin-rovers",
+    "name": "Erin Rovers",
+    "fullName": "Erin Rovers Football Club (Bathgate)",
+    "founded": 1883,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bathgate_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/Leith_Harp_F.C.",
+      "https://londonhearts.com/scores/games/188809221.html"
+    ],
+    "notes": "R-40: the Bathgate Erin Rovers of 1888-89 (not the Perth club of the same name formed 1884). The Wikipedia page on the Bathgate club (titled Bathgate Rovers) says it was formed in 1883 as Durhamtown Rangers by Irish workers in Bathgate and took the name Erin Rovers in summer 1887 in a takeover of Bathgate Volunteers; founding year 1883 is therefore the Durhamtown Rangers date and the page's naming of this one club is slightly ambiguous. 1888-89: beat Leith Harp 6-0 in the Scottish Cup (8 Sep 1888), lost 4-0 at Hearts in round 2 (22 Sep 1888), and lost the Edinburgh Shield semi-final to Leith Athletic after a second replay. Ground not named for the Erin Rovers years (Boghead Park is the later club's ground, no dates), so none is staged."
+  },
+  {
+    "id": "broxburn-shamrock",
+    "name": "Broxburn Shamrock",
+    "fullName": "Broxburn Shamrock Football Club",
+    "founded": 1891,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: founded 1891, dissolved 1898; green and white, nicknamed the Shamrock, the Greens and the Miners. Leased Shamrock Park on Pyothall Road, Broxburn, for 1891-92. Joined the Eastern Football Alliance in 1891 (unfinished). Lost 5-4 to Hearts in the Scottish Cup on 19 Dec 1891; Scottish Cup semi-finalists 1892-93 (4-2 to Queen's Park); won the Linlithgowshire Cup 1893-94; absorbed the local Broxburn club in 1894. First captain Peter Meechan; George Allan played for them before Liverpool and Celtic. Hearts played Broxburn Star (a different club) in the 1888 Scottish Cup, not staged."
+  },
+  {
+    "id": "kings-park",
+    "name": "King's Park",
+    "fullName": "King's Park Football Club",
+    "founded": 1875,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/King%27s_Park_F.C.",
+      "https://londonhearts.com/scores/games/189501121.html"
+    ],
+    "notes": "R-40: Stirling club founded 1875 in the King's Park area (londonhearts prints 'Kings Park'). First entered the Scottish Cup in 1879-80; best run 1894-95, quarter-final lost 4-2 at Hearts on 12 Jan 1895. Founder member of the Scottish Football Alliance in 1891 and left after one season; Scottish League Second Division 1921-22 to 1938-39; folded in the Second World War (Stirling Albion formed 1945; wound up 1953). Forthbank Park is the later ground; no 1890s ground is sourced, so none is staged."
+  },
+  {
+    "id": "port-glasgow-athletic",
+    "name": "Port Glasgow Athletic",
+    "fullName": "Port Glasgow Athletic Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
+    ],
+    "notes": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged."
+  }
+]
