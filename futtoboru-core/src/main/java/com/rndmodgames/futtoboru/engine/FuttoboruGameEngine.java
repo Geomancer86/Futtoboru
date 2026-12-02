@@ -670,6 +670,9 @@ public class FuttoboruGameEngine {
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
                 gameInstance.random(), messageManager);
+        // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
+        com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(gameInstance.getCurrentGame(), newDate,
+                gameInstance.random());
         // MOR-01a: Mondays, every man's spirits take the week gone (picked, results, wage, long injury)
         com.rndmodgames.futtoboru.engine.morale.Spirits.weekly(gameInstance.getCurrentGame(), newDate);
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
