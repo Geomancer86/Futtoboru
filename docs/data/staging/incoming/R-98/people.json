@@ -1,0 +1,122 @@
+[
+  {
+    "id": "walter-tull-1888",
+    "firstName": "Walter",
+    "lastName": "Tull",
+    "born": "1888-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Tull"
+    ],
+    "notes": "Born Folkestone; Clapton, Tottenham 1909-11, Northampton 1911-14, Rangers (signed Feb 1917, no league games); killed 25 Mar 1918. R-98."
+  },
+  {
+    "id": "donald-bell-1890",
+    "firstName": "Donald",
+    "lastName": "Bell",
+    "born": "1890-12-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Simpson_Bell"
+    ],
+    "notes": "Donald Simpson Bell VC, born Harrogate; Bradford Park Avenue; died 10 Jul 1916. R-98."
+  },
+  {
+    "id": "tommy-smart-1865",
+    "firstName": "Tommy",
+    "lastName": "Smart",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; right-back, Aston Villa; possibly the same man as herby-smart-1865 (Villa 1913-14), unchecked."
+  },
+  {
+    "id": "frank-barson-1865",
+    "firstName": "Frank",
+    "lastName": "Barson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-half, signed from Barnsley for 2,850 pounds."
+  },
+  {
+    "id": "billy-kirton-1865",
+    "firstName": "Billy",
+    "lastName": "Kirton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; inside-right, scored the winner (100th minute)."
+  },
+  {
+    "id": "billy-walker-1865-2",
+    "firstName": "Billy",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-forward, Aston Villa 1920-34 (244 goals in 531 apps per the Villa season page); distinct from the Birmingham billy-walker-1865."
+  },
+  {
+    "id": "arthur-dorrell-1865",
+    "firstName": "Arthur",
+    "lastName": "Dorrell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; outside-left, Aston Villa; not the winger billy-dorrell-1865."
+  },
+  {
+    "id": "tom-wilson-1865-2",
+    "firstName": "Tom",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-half, Huddersfield Town; not the West Auckland tom-wilson-1865."
+  },
+  {
+    "id": "sam-taylor-1865",
+    "firstName": "Sam",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; centre-forward, Huddersfield Town (Sammy Taylor, 35 goals, Second Division top scorer 1919-20)."
+  },
+  {
+    "id": "jack-swann-1865",
+    "firstName": "Jack",
+    "lastName": "Swann",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; inside-left, Huddersfield Town."
+  }
+]
