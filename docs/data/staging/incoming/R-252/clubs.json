@@ -952,5 +952,567 @@
     ]
    }
   ]
+ },
+ {
+  "id": "budapesti-vsc",
+  "name": "BVSC",
+  "fullName": "Budapesti Vasutas Sport Club",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Budapesti_VSC"
+  ],
+  "notes": "R-252: page prints founded 1911 as MAVOSZ Budapesti VSC, Zuglo, Budapest; many names (Budapesti Lokomotiv SK 1948-54, BVSC-Dreher 1992-96, BVSC-Zuglo from 1997-98). First Division runners-up 1995-96; Hungarian Cup runners-up 1995-96 and 1996-97; Second Division 1942-43, 1957-58, 1990-91. Szonyi uti Stadion capacity 12,000, opening not printed. First 100,000 of 152,577 characters read.",
+  "founded": 1911,
+  "nameHistory": [
+   {
+    "name": "MÁVOSZ Budapesti VSC",
+    "from": 1911,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   },
+   {
+    "name": "Budapesti Lokomotív SK",
+    "from": 1948,
+    "to": 1954,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   },
+   {
+    "name": "Budapesti Törekvés SE",
+    "from": 1954,
+    "to": 1956,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   },
+   {
+    "name": "Budapesti VSC",
+    "from": 1956,
+    "to": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   },
+   {
+    "name": "BVSC-Dreher",
+    "from": 1992,
+    "to": 1996,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   },
+   {
+    "name": "BVSC-Zugló",
+    "from": 1997,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Budapesti_VSC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vac-fc",
+  "name": "Vác",
+  "fullName": "Vác Futball Club",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A1c_FC"
+  ],
+  "notes": "R-252: page prints founded 1899 (infobox June 1899 as Vaci Varosi SE, history 28 Nov 1899 as Vaci Sportegyesulet), Vac; about 25 names, among them Vac FC-Samsung; Vac FC since 2013. League title 1993-94 (as Vac-Samsung); Hungarian Cup runners-up 1990-91, 1991-92, 1994-95; no cup win. Ligeti Stadion capacity 9,000, opening not printed. First 100,000 of 119,444 characters read.",
+  "founded": 1899
+ },
+ {
+  "id": "tatabanyai-sc",
+  "name": "Tatabánya",
+  "fullName": "Tatabányai Sport Club",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+  ],
+  "notes": "R-252: page prints founded 6 February 1910 by mining engineer Ferenc Frei, Tatabanya; many names (Tatabanyai Banyasz, Lombard FC Tatabanya, Tatabanya FC, OPUS TIGAZ Tatabanya from 2023). Second Division 1947-48, 1949-50, 1955, 2004-05, Third Division 1993-94; no cup wins or finals printed. Stadion Gyula Grosics capacity 5,021, opening not printed. First 100,000 of 138,392 characters read.",
+  "founded": 1910
+ },
+ {
+  "id": "sk-sigma-olomouc",
+  "name": "Sigma Olomouc",
+  "fullName": "Sportovní Klub Sigma Olomouc",
+  "country": "czech-republic",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+  ],
+  "notes": "R-252: page prints founded 1919 as FK Hejcin Olomouc; Sokol MZ 1949, Baník MZ 1953, TJ Sigma MZ 1966, Sigma ZTS 1979, SK Sigma MZ 1990, SK Sigma Olomouc 1996. Czech Cup 2011-12 and 2024-25 (runners-up 2010-11), Supercup 2012; best Czech First League finish second 1995-96. Andruv stadion capacity 12,566, opening not printed. First 100,000 of 102,951 characters read.",
+  "founded": 1919,
+  "nameHistory": [
+   {
+    "name": "FK Hejčín Olomouc",
+    "from": 1919,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "Sokol MŽ Olomouc",
+    "from": 1949,
+    "to": 1953,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "Baník MŽ Olomouc",
+    "from": 1953,
+    "to": 1960,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "TJ Sigma MŽ Olomouc",
+    "from": 1966,
+    "to": 1979,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "TJ Sigma ZTS Olomouc",
+    "from": 1979,
+    "to": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "SK Sigma MŽ Olomouc",
+    "from": 1990,
+    "to": 1996,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   },
+   {
+    "name": "SK Sigma Olomouc",
+    "from": 1996,
+    "sources": [
+     "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bryne-fk",
+  "name": "Bryne",
+  "fullName": "Bryne Fotballklubb",
+  "country": "norway",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryne_FK"
+  ],
+  "notes": "R-252: page prints founded 10 April 1926 as Bryne Fotball-lag, Bryne. Top flight runners-up 1980 and 1982; Norwegian Cup winners 1987, runners-up 2001. Bryne Stadion completed 1945, inaugurated September 1946, capacity 5,000 infobox (2,507 seated), 4,000 in the stadium section. First 100,000 of 111,440 characters read.",
+  "founded": 1926,
+  "nameHistory": [
+   {
+    "name": "Bryne Fotball-lag",
+    "from": 1926,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bryne_FK"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gks-belchatow",
+  "name": "GKS Bełchatów",
+  "fullName": "Fundacja Akademia GKS Bełchatów",
+  "country": "poland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+  ],
+  "notes": "R-252: page prints founded 26 November 1977 as Wegiel Brunatny Belchatow, Belchatow. Ekstraklasa runners-up 2006-07; Polish Cup runners-up 1995-96 and 1998-99; no cup win. GIEKSA Arena capacity 5,264, opening not printed.",
+  "founded": 1977,
+  "nameHistory": [
+   {
+    "name": "Węgiel Brunatny Bełchatów",
+    "from": 1977,
+    "sources": [
+     "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viborg-ff",
+  "name": "Viborg",
+  "fullName": "Viborg Fodsports Forening",
+  "country": "denmark",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viborg_FF"
+  ],
+  "notes": "R-252: page prints founded 1 April 1896, Viborg; former names not printed. Danish Cup 1999-2000 (1-0 over AaB), Super Cup 2000; second-tier titles autumn 1991, 1997-98, 2012-13, 2014-15, 2020-21. Viborg Stadium (Energi Viborg Arena from 2011) capacity 10,000, built 1931, rebuilt 2001.",
+  "founded": 1896
+ },
+ {
+  "id": "ikast-fs",
+  "name": "Ikast",
+  "fullName": "Ikast Forenede Sportsklubber",
+  "country": "denmark",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ikast_FS"
+  ],
+  "notes": "R-252: page prints founded 6 December 1935 as Ikast FS, Ikast; Ikast FC for the joint superstructure with Ikast KFUM from 2018. No title; runner-up in the Danish championship 1987, bronze 1990; Danish Cup finals all lost: 1985-86, 1988-89, 1996-97. EDC Arena Ikast capacity 1,000, opening not printed; the 1994-2002 ground is not printed.",
+  "founded": 1935
+ },
+ {
+  "id": "aarhus-gymnastikforening",
+  "name": "AGF",
+  "fullName": "Aarhus Gymnastikforening",
+  "country": "denmark",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+  ],
+  "notes": "R-252: page prints founded 26 September 1880, Aarhus; former names not printed. Danish champions 1954-55, 1955-56, 1956-57, 1960, 1986, 2025-26; runners-up include 1995-96; Danish Cup 1954-55, 1956-57, 1959-60, 1960-61, 1964-65, 1986-87, 1987-88, 1991-92, 1995-96. Aarhus Stadium (Ceres Park from 2015) inaugurated 5 June 1920, capacity 19,433. First 100,000 of 133,097 characters read.",
+  "founded": 1880
+ },
+ {
+  "id": "iraklis-thessaloniki",
+  "name": "Iraklis",
+  "fullName": "Gymnastikos Syllogos Thessalonikis Iraklis",
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+  ],
+  "notes": "R-252: page prints founded 29 November 1908 as Makedonikos Gymnastikos Syllogos, Thessaloniki; Iraklis from 1910-12. Greek Cup 1976, cup finals lost 1947, 1957, 1980 (to Kastoria, 5-2) and 1987 (to OFI on penalties); Balkans Cup 1985; Beta Ethniki North 1980-81. Kaftanzoglio Stadium capacity 27,560, opening not printed. First 100,000 of 280,201 characters read.",
+  "founded": 1908,
+  "nameHistory": [
+   {
+    "name": "Makedonikos Gymnastikos Syllogos",
+    "from": 1908,
+    "to": 1910,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+    ]
+   },
+   {
+    "name": "Othomanikos Ellinikos Gymnastikos Syllogos Thessalonikis Iraklis",
+    "from": 1910,
+    "to": 1912,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+    ]
+   },
+   {
+    "name": "Gymnastikos Syllogos Thessalonikis Iraklis",
+    "from": 1912,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "xanthi-fc",
+  "name": "Xanthi",
+  "fullName": "Athlitikos Omilos Xanthi",
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xanthi_F.C."
+  ],
+  "notes": "R-252: page prints founded 4 June 1967, Xanthi (Western Thrace); Skoda Xanthi 1991-2016 (infobox). Beta Ethniki 1988-89, Gamma Ethniki 1985-86; Greek Cup runners-up 2014-15. Xanthi Ground capacity 9,500, opening not printed; Xanthi FC Arena first game 18 September 2004, inaugurated by Pele on 12 May 2005, capacity 7,244; the page is inconsistent on which is current. First 100,000 of 110,961 characters read.",
+  "founded": 1967,
+  "nameHistory": [
+   {
+    "name": "Xanthi",
+    "from": 1967,
+    "to": 1991,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Xanthi_F.C."
+    ]
+   },
+   {
+    "name": "Skoda Xanthi",
+    "from": 1991,
+    "to": 2016,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Xanthi_F.C."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orebro-sk",
+  "name": "Örebro",
+  "fullName": "Örebro Sportklubb",
+  "country": "sweden",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%96rebro_SK"
+  ],
+  "notes": "R-252: page prints founded 28 October 1908, Orebro; no former names. No title; Allsvenskan runners-up 1991 and 1994; Svenska Cupen runners-up 1987-88 and 2014-15; Division 1 Norra 1988. Behrn Arena (Eyravallen until 2005) capacity 14,400, opening not printed. First 100,000 of 101,418 characters read.",
+  "founded": 1908
+ },
+ {
+  "id": "trelleborgs-ff",
+  "name": "Trelleborg",
+  "fullName": "Trelleborgs Fotbollförening",
+  "country": "sweden",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trelleborgs_FF"
+  ],
+  "notes": "R-252: page prints founded 6 December 1926, Trelleborg; former names not printed. Superettan 2006 (runners-up 2003); Division 1 Sodra 1991, 2015. Vangavallen capacity 7,000, opening not printed; cup wins and finals not printed.",
+  "founded": 1926
+ },
+ {
+  "id": "pfc-krylia-sovetov-samara",
+  "name": "Krylia Sovetov Samara",
+  "fullName": "Professional Football Club Krylia Sovetov Samara",
+  "country": "russia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+  ],
+  "notes": "R-252: page prints founded 3 May 1942 in Kuybyshev (now Samara); former club names and honours not read (honours section cut off). Solidarnost Samara Arena capacity 44,918, opening not printed. First 100,000 of 234,240 characters read.",
+  "founded": 1942
+ },
+ {
+  "id": "sc-tavriya-simferopol",
+  "name": "Tavriya Simferopol",
+  "fullName": "Sports Club Tavriya Simferopol",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+  ],
+  "notes": "R-252: page prints founded 1958 as Avanhard Simferopol (1958-62), Tavriya 1963-2014; dissolved 2014 and again 28 March 2022 (a revived club of 2016 was based in Beryslav). Ukrainian Premier League 1992 (the first season), Ukrainian Cup 2009-10, runners-up 1993-94; Soviet First League 1980. RSC Lokomotyv Simferopol capacity 19,978 (infobox), a new stadium built 1967 per the text; openings not printed. First 100,000 of 137,333 characters read. Simferopol is in Crimea; country staged as ukraine.",
+  "founded": 1958,
+  "nameHistory": [
+   {
+    "name": "Avanhard Simferopol",
+    "from": 1958,
+    "to": 1963,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+    ]
+   },
+   {
+    "name": "Tavriya Simferopol",
+    "from": 1963,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-metalurh-zaporizhzhia",
+  "name": "Metalurh Zaporizhzhia",
+  "fullName": "Football Club Metalurh Zaporizhzhia",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+  ],
+  "notes": "R-252: page prints founded 1935 as Stal, Zaporizhzhia; Metalurg from October 1949; the original club was removed in 2016 and the Rosso Nero-based club dissolved in June 2018; a city club was founded in 2017. Soviet First League 1960, Ukrainian Cup runners-up 2006, First League runners-up 2011-12. Slavutych Arena capacity 12,000, opened 29 July 2006. First 100,000 of 152,185 characters read.",
+  "founded": 1935,
+  "nameHistory": [
+   {
+    "name": "Stal Zaporizhzhia",
+    "from": 1935,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+    ]
+   },
+   {
+    "name": "Metalurh Zaporizhzhia",
+    "from": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "csm-ceahlaul-piatra-neamt",
+  "name": "Ceahlăul Piatra Neamț",
+  "fullName": "Club Sportiv Municipal Ceahlăul Piatra Neamț",
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+  ],
+  "notes": "R-252: page is the club refounded 17 August 2016, which it treats as continuing the original of 20 October 1919 (dissolved spring 2016); Progresul 1949-51, Avantul 1951-57, Relon Ceahlaul 1978-79. Second division 1992-93, 2005-06, 2008-09, 2010-11; best top-flight finish fourth in 1999-2000; no Romanian Cup win. Ceahlaul Stadium (Borzoghean) capacity 18,000 after renovations in the early 2010s, opening not printed (arena decided 1935). First 100,000 of 193,291 characters read.",
+  "founded": 1919,
+  "nameHistory": [
+   {
+    "name": "Progresul Piatra Neamț",
+    "from": 1949,
+    "to": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+    ]
+   },
+   {
+    "name": "Avântul Piatra Neamț",
+    "from": 1951,
+    "to": 1957,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+    ]
+   },
+   {
+    "name": "CS Piatra Neamț",
+    "from": 1958,
+    "to": 1961,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+    ]
+   },
+   {
+    "name": "Ceahlăul Piatra Neamț",
+    "from": 1961,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-arges-pitesti",
+  "name": "Argeș Pitești",
+  "fullName": "Fotbal Club Argeș",
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+  ],
+  "notes": "R-252: page prints founded 6 August 1953 as Dinamo Pitesti (the history table gives 1956); Arges Pitesti 1967-92, Arges Dacia 1992-94, Arges 1994-2013, SCM Pitesti 2013-17. League titles 1971-72 and 1978-79, runners-up 1967-68 and 1977-78; Romanian Cup runners-up 1964-65; Balkans Cup runners-up 1983-84, 1984-85, 1987-88. Nicolae Dobrin Stadium capacity 15,000, closed for renovation, club plays at Mioveni (5,948); openings not printed. First 100,000 of 185,839 characters read.",
+  "founded": 1953,
+  "nameHistory": [
+   {
+    "name": "Dinamo Pitești",
+    "from": 1956,
+    "to": 1967,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   },
+   {
+    "name": "Argeș Pitești",
+    "from": 1967,
+    "to": 1992,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   },
+   {
+    "name": "Argeș Dacia Pitești",
+    "from": 1992,
+    "to": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   },
+   {
+    "name": "Argeș Pitești",
+    "from": 1994,
+    "to": 2013,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   },
+   {
+    "name": "SCM Pitești",
+    "from": 2013,
+    "to": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   },
+   {
+    "name": "Argeș Pitești",
+    "from": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-rad",
+  "name": "Rad",
+  "fullName": "Fudbalski Klub Rad",
+  "country": "serbia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Rad"
+  ],
+  "notes": "R-252: page prints founded 10 March 1958, Banjica (Belgrade); former names not printed. Yugoslav Second League East 1986-87; no cup wins or finals printed. King Peter I Stadium used since 1977, capacity 6,000 with 3,919 seats, opening not printed. First 100,000 of 158,285 characters read.",
+  "founded": 1958
+ },
+ {
+  "id": "lyngby-boldklub",
+  "name": "Lyngby",
+  "fullName": "Lyngby Boldklub af 1921",
+  "country": "denmark",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+  ],
+  "notes": "R-252: page prints founded 1921, Lyngby (Copenhagen suburb); Lyngby FC 1994-2001. Danish champions 1983 and 1991-92, Danish Cup 1983-84, 1984-85, 1989-90; first division 2006-07, 2015-16, 2025-26. Lyngby Stadion capacity 10,000 (3,111 seated), opening not printed.",
+  "founded": 1921,
+  "nameHistory": [
+   {
+    "name": "Lyngby FC",
+    "from": 1994,
+    "to": 2001,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-chornomorets-odesa",
+  "name": "Chornomorets Odesa",
+  "fullName": "Football Club Chornomorets Odesa",
+  "country": "ukraine",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+  ],
+  "notes": "R-252: page prints founded 26 March 1936 as Dynamo Odesa per the club website (the Dynamo society of Odesa dates to 1926); Chornomorets from 1958. Ukrainian Cup 1992 and 1993-94, Ukrainian Premier League runners-up 1994-95 and 1995-96, Soviet First League 1961, 1973, 1987, Soviet Top League third 1974. Chornomorets Stadium capacity 34,164, opened 2011 (called the Central Stadium of the Black Sea Shipping Company until 2012). First 100,000 of 223,122 characters read.",
+  "founded": 1936,
+  "nameHistory": [
+   {
+    "name": "Dynamo Odesa",
+    "from": 1936,
+    "to": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+    ]
+   },
+   {
+    "name": "Chornomorets Odesa",
+    "from": 1958,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+    ]
+   }
+  ]
  }
 ]

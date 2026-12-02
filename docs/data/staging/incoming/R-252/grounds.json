@@ -250,5 +250,221 @@
   ],
   "notes": "R-252: capacity 15,048 as printed; opening not printed; the page says the home ground until 2025 was the GKS Katowice Stadium; coordinates not read.",
   "capacity": 15048
+ },
+ {
+  "id": "szonyi-uti-stadion-budapest",
+  "name": "Szőnyi úti Stadion",
+  "description": "Ground of BVSC, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Budapesti_VSC"
+  ],
+  "notes": "R-252: capacity 12,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "ligeti-stadion-vac",
+  "name": "Ligeti Stadion",
+  "description": "Ground of Vác, capacity 9,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A1c_FC"
+  ],
+  "notes": "R-252: capacity 9,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 9000
+ },
+ {
+  "id": "stadion-gyula-grosics-tatabanya",
+  "name": "Stadion Gyula Grosics",
+  "description": "Ground of Tatabánya, capacity 5,021 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+  ],
+  "notes": "R-252: capacity 5,021 as printed; opening not printed; coordinates not read.",
+  "capacity": 5021
+ },
+ {
+  "id": "andruv-stadion-olomouc",
+  "name": "Andrův stadion",
+  "description": "Ground of Sigma Olomouc, capacity 12,566 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+  ],
+  "notes": "R-252: capacity 12,566 as printed; opening not printed; coordinates not read.",
+  "capacity": 12566
+ },
+ {
+  "id": "bryne-stadion",
+  "name": "Bryne Stadion",
+  "description": "Ground of Bryne, capacity 5,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryne_FK"
+  ],
+  "notes": "R-252: completed 1945, inaugurated September 1946; capacity 5,000 infobox, 4,000 in the stadium section, 2,507 seated; coordinates not read.",
+  "capacity": 5000,
+  "opened": 1946
+ },
+ {
+  "id": "gieksa-arena-belchatow",
+  "name": "GIEKSA Arena",
+  "description": "Ground of GKS Bełchatów, capacity 5,264 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+  ],
+  "notes": "R-252: capacity 5,264 as printed; opening not printed; coordinates not read.",
+  "capacity": 5264
+ },
+ {
+  "id": "viborg-stadion",
+  "name": "Viborg Stadion",
+  "description": "Ground of Viborg, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viborg_FF"
+  ],
+  "notes": "R-252: built 1931 and rebuilt in 2001 as printed, capacity 10,000; named Energi Viborg Arena from 2011; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1931
+ },
+ {
+  "id": "aarhus-stadion",
+  "name": "Aarhus Stadion",
+  "description": "Ground of AGF, capacity 19,433 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+  ],
+  "notes": "R-252: inaugurated 5 June 1920, current capacity 19,433 as printed; Ceres Park from 2015; coordinates not read.",
+  "capacity": 19433,
+  "opened": 1920
+ },
+ {
+  "id": "kaftanzoglio-stadium-thessaloniki",
+  "name": "Kaftanzoglio Stadium",
+  "description": "Ground of Iraklis, capacity 27,560 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+  ],
+  "notes": "R-252: capacity 27,560 as printed; opening not printed; coordinates not read.",
+  "capacity": 27560
+ },
+ {
+  "id": "xanthi-ground",
+  "name": "Xanthi Ground",
+  "description": "Ground of Xanthi, capacity 9,500 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xanthi_F.C."
+  ],
+  "notes": "R-252: capacity 9,500 as printed; opening not printed; coordinates not read.",
+  "capacity": 9500
+ },
+ {
+  "id": "xanthi-fc-arena",
+  "name": "Xanthi FC Arena",
+  "description": "Ground of Xanthi, capacity 7,244 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xanthi_F.C."
+  ],
+  "notes": "R-252: first game 18 September 2004, inaugurated 12 May 2005, capacity 7,244 as printed; coordinates not read.",
+  "capacity": 7244,
+  "opened": 2004
+ },
+ {
+  "id": "behrn-arena-orebro",
+  "name": "Behrn Arena",
+  "description": "Ground of Örebro, capacity 14,400 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%96rebro_SK"
+  ],
+  "notes": "R-252: capacity 14,400 as printed; formerly Eyravallen, Behrn Arena from 2005; opening not printed; coordinates not read.",
+  "capacity": 14400
+ },
+ {
+  "id": "vangavallen-trelleborg",
+  "name": "Vångavallen",
+  "description": "Ground of Trelleborg, capacity 7,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trelleborgs_FF"
+  ],
+  "notes": "R-252: capacity 7,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 7000
+ },
+ {
+  "id": "solidarnost-samara-arena",
+  "name": "Solidarnost Samara Arena",
+  "description": "Ground of Krylia Sovetov Samara, capacity 44,918 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+  ],
+  "notes": "R-252: capacity 44,918 as printed; opening not printed; coordinates not read.",
+  "capacity": 44918
+ },
+ {
+  "id": "rsc-lokomotyv-simferopol",
+  "name": "RSC Lokomotyv",
+  "description": "Ground of Tavriya Simferopol, capacity 19,978 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+  ],
+  "notes": "R-252: capacity 19,978 in the infobox; the text says a new stadium was built for the club in 1967, opening year not printed; coordinates not read.",
+  "capacity": 19978
+ },
+ {
+  "id": "slavutych-arena-zaporizhzhia",
+  "name": "Slavutych Arena",
+  "description": "Ground of Metalurh Zaporizhzhia, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+  ],
+  "notes": "R-252: opened 29 July 2006, capacity 12,000 as printed; coordinates not read.",
+  "capacity": 12000,
+  "opened": 2006
+ },
+ {
+  "id": "ceahlaul-stadium-piatra-neamt",
+  "name": "Stadionul Ceahlăul",
+  "description": "Ground of Ceahlăul Piatra Neamț, capacity 18,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+  ],
+  "notes": "R-252: known as Borzoghean; capacity 18,000 as printed after renovations in the early 2010s; the authorities decided in 1935 to build it, opening not printed; coordinates not read.",
+  "capacity": 18000
+ },
+ {
+  "id": "nicolae-dobrin-stadium-pitesti",
+  "name": "Stadionul Nicolae Dobrin",
+  "description": "Ground of Argeș Pitești, capacity 15,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+  ],
+  "notes": "R-252: capacity 15,000 as printed, closed for renovation; opening not printed; coordinates not read.",
+  "capacity": 15000
+ },
+ {
+  "id": "king-peter-i-stadium-belgrade",
+  "name": "King Peter I Stadium",
+  "description": "Ground of Rad, capacity 6,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Rad"
+  ],
+  "notes": "R-252: used by Rad since 1977, capacity 6,000 (3,919 seats) as printed; opening not printed; coordinates not read.",
+  "capacity": 6000
+ },
+ {
+  "id": "lyngby-stadion",
+  "name": "Lyngby Stadion",
+  "description": "Ground of Lyngby, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+  ],
+  "notes": "R-252: capacity 10,000 (3,111 seated) as printed; opening not printed; coordinates not read.",
+  "capacity": 10000
+ },
+ {
+  "id": "chornomorets-stadium-odesa",
+  "name": "Chornomorets Stadium",
+  "description": "Ground of Chornomorets Odesa, capacity 34,164 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+  ],
+  "notes": "R-252: capacity 34,164, opened 2011 as printed; Central Stadium of the Black Sea Shipping Company until 2012; coordinates not read.",
+  "capacity": 34164,
+  "opened": 2011
  }
 ]

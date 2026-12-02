@@ -269,6 +269,216 @@
    "sources": [
     "https://en.wikipedia.org/wiki/GKS_Katowice"
    ]
+  },
+  "budapesti-vsc": {
+   "hook": "El club de los ferroviarios de Budapest, subcampeón de liga en 1995-96 y finalista de copa dos veces.",
+   "history": [
+    "El BVSC se fundó en 1911 en Zugló, Budapest, como club deportivo de los ferroviarios y jugó como BVSC-Dreher de 1992 a 1996. Su Szőnyi úti Stadion tiene capacidad para 12.000 espectadores.",
+    "Fue subcampeón de liga en 1995-96 y perdió las finales de la Copa de Hungría de 1995-96 y 1996-97."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Budapesti_VSC"
+   ]
+  },
+  "vac-fc": {
+   "hook": "El club de Vác que ganó la liga húngara de 1994 como Vác-Samsung.",
+   "history": [
+    "El Vác FC sitúa su fundación en 1899 en Vác, al norte de Budapest, y se llamaba Vác-Samsung cuando ganó la liga húngara de 1993-94. Su Ligeti Stadion tiene capacidad para 9.000 espectadores.",
+    "Perdió las finales de la Copa de Hungría de 1990-91, 1991-92 y 1994-95."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/V%C3%A1c_FC"
+   ]
+  },
+  "tatabanyai-sc": {
+   "hook": "El club de la ciudad minera de Tatabánya, fundado en 1910 por un ingeniero de minas.",
+   "history": [
+    "El Tatabányai SC se fundó el 6 de febrero de 1910 en Tatabánya por el ingeniero de minas Ferenc Frei y ha llevado muchos nombres, entre ellos Tatabányai Bányász y Lombard FC Tatabánya. Su Stadion Gyula Grosics tiene capacidad para 5.021 espectadores.",
+    "Ganó la segunda división húngara en 1947-48, 1949-50, 1955 y 2004-05."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+   ]
+  },
+  "sk-sigma-olomouc": {
+   "hook": "El club de Olomouc que fue segundo de la liga checa en 1996.",
+   "history": [
+    "El Sigma Olomouc se fundó en 1919 como FK Hejčín Olomouc y se llama SK Sigma Olomouc desde 1996. Juega en el Andrův stadion, con capacidad para 12.566 espectadores.",
+    "Su mejor puesto en la Primera Liga checa es el segundo de 1995-96; ganó la Copa Checa en 2011-12 y 2024-25."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Sigma_Olomouc"
+   ]
+  },
+  "bryne-fk": {
+   "hook": "El pequeño club de Jæren que ganó la copa de 1987 y perdió la final de 2001.",
+   "history": [
+    "El Bryne se fundó el 10 de abril de 1926 en Bryne como Bryne Fotball-lag. Su Bryne Stadion se terminó en 1945 y se inauguró en septiembre de 1946.",
+    "Fue subcampeón de liga en 1980 y 1982, ganó la Copa de Noruega en 1987 y perdió la final de 2001."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bryne_FK"
+   ]
+  },
+  "gks-belchatow": {
+   "hook": "El club de Bełchatów que perdió las finales de la copa polaca de 1996 y 1999.",
+   "history": [
+    "El GKS Bełchatów se fundó el 26 de noviembre de 1977 en Bełchatów como Węgiel Brunatny Bełchatów. Su GIEKSA Arena tiene capacidad para 5.264 espectadores.",
+    "Perdió las finales de la Copa de Polonia de 1995-96 y 1998-99 y fue subcampeón de la Ekstraklasa en 2006-07."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GKS_Be%C5%82chat%C3%B3w"
+   ]
+  },
+  "viborg-ff": {
+   "hook": "El club de Jutlandia que ganó 1-0 al AaB la final de la copa danesa de 2000.",
+   "history": [
+    "El Viborg FF se fundó el 1 de abril de 1896 en Viborg, en Jutlandia Central. Su estadio se construyó en 1931, se reformó en 2001 y tiene capacidad para 10.000 espectadores.",
+    "Ganó la Copa de Dinamarca de 1999-2000 por 1-0 al AaB y la Supercopa de Dinamarca en 2000."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Viborg_FF"
+   ]
+  },
+  "ikast-fs": {
+   "hook": "El pequeño club de Jutlandia que perdió la final de la copa danesa de 1997.",
+   "history": [
+    "El Ikast FS se fundó el 6 de diciembre de 1935 en Ikast, en Jutlandia Central.",
+    "Fue subcampeón del campeonato danés en 1987 y perdió las finales de la Copa de Dinamarca de 1985-86, 1988-89 y 1996-97."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ikast_FS"
+   ]
+  },
+  "aarhus-gymnastikforening": {
+   "hook": "El club de Aarhus que ganó la copa danesa en 1996.",
+   "history": [
+    "El AGF se fundó el 26 de septiembre de 1880 en Aarhus y juega en el Aarhus Stadion, inaugurado el 5 de junio de 1920.",
+    "Ganó la Copa de Dinamarca nueve veces, la última en 1995-96, y el campeonato danés en 1954-55, 1955-56, 1956-57, 1960, 1986 y 2025-26."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening"
+   ]
+  },
+  "iraklis-thessaloniki": {
+   "hook": "El club de Salónica que ganó la copa griega en 1976.",
+   "history": [
+    "El Iraklis se fundó el 29 de noviembre de 1908 en Salónica como Makedonikos Gymnastikos Syllogos y lleva el nombre de Iraklis desde 1910-12. Juega en el estadio Kaftanzoglio, con capacidad para 27.560 espectadores.",
+    "Ganó la Copa de Grecia en 1976 y la Copa de los Balcanes en 1985, y perdió finales de la Copa de Grecia en 1947, 1957, 1980 y 1987."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Iraklis_Thessaloniki_F.C."
+   ]
+  },
+  "xanthi-fc": {
+   "hook": "El Skoda Xanthi, el club de Tracia ascendido en 1989.",
+   "history": [
+    "El Xanthi se fundó el 4 de junio de 1967 en Xanthi, en Tracia Occidental, y se llamó Skoda Xanthi de 1991 a 2016. Su estadio, el Xanthi FC Arena, jugó su primer partido el 18 de septiembre de 2004.",
+    "Ganó la Beta Ethniki en 1988-89 y perdió la final de la Copa de Grecia de 2014-15."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xanthi_F.C."
+   ]
+  },
+  "orebro-sk": {
+   "hook": "El club de Örebro que fue segundo de la Allsvenskan en 1991 y 1994.",
+   "history": [
+    "El Örebro SK se fundó el 28 de octubre de 1908 en Örebro y juega en el Behrn Arena, antes Eyravallen, con capacidad para 14.400 espectadores.",
+    "Fue segundo de la Allsvenskan en 1991 y 1994 y perdió las finales de la Svenska Cupen de 1987-88 y 2014-15."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%96rebro_SK"
+   ]
+  },
+  "trelleborgs-ff": {
+   "hook": "El club escanio de Trelleborg, con su campo de Vångavallen.",
+   "history": [
+    "El Trelleborgs FF se fundó el 6 de diciembre de 1926 en Trelleborg y juega en el Vångavallen, con capacidad para 7.000 espectadores.",
+    "Ganó la Superettan en 2006 y la Division 1 Södra en 1991 y 2015."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trelleborgs_FF"
+   ]
+  },
+  "pfc-krylia-sovetov-samara": {
+   "hook": "El club de Samara fundado en Kúibyshev en 1942.",
+   "history": [
+    "El Krylia Sovetov se fundó el 3 de mayo de 1942 en Kúibyshev, hoy Samara.",
+    "Juega en el Solidarnost Samara Arena, con capacidad para 44.918 espectadores."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PFC_Krylia_Sovetov_Samara"
+   ]
+  },
+  "sc-tavriya-simferopol": {
+   "hook": "El club de Simferópol que ganó la primera liga ucraniana en 1992 y perdió la final de copa de 1994.",
+   "history": [
+    "El Tavriya se fundó en 1958 en Simferópol como Avanhard y jugó como Tavriya desde 1963; el club original se disolvió en 2014 y la página registra el final de su sucesor el 28 de marzo de 2022.",
+    "Ganó la primera Liga Premier de Ucrania en 1992, perdió la final de la Copa de Ucrania de 1993-94 y ganó la copa en 2009-10."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Tavriya_Simferopol"
+   ]
+  },
+  "fc-metalurh-zaporizhzhia": {
+   "hook": "El club de los siderúrgicos de Zaporiyia, finalista de la copa ucraniana de 2006.",
+   "history": [
+    "El Metalurh se fundó en 1935 en Zaporiyia como Stal y adoptó el nombre de Metalurg en octubre de 1949. Su Slavutych Arena se abrió el 29 de julio de 2006 y tiene capacidad para 12.000 espectadores.",
+    "Ganó la Primera Liga soviética en 1960 y perdió la final de la Copa de Ucrania de 2006; el club original fue excluido de la competición en 2016."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Metalurh_Zaporizhya"
+   ]
+  },
+  "csm-ceahlaul-piatra-neamt": {
+   "hook": "El club de Piatra Neamț que fue cuarto en la liga rumana en 2000.",
+   "history": [
+    "El Ceahlăul se fundó el 20 de octubre de 1919 en Piatra Neamț y juega en el estadio Ceahlăul, llamado Borzoghean, con capacidad para 18.000 espectadores. El club original se disolvió en 2016 y el actual se registró el 17 de agosto de 2016.",
+    "Su mejor puesto en la máxima categoría fue el cuarto de 1999-2000; ganó la segunda división en 1992-93, 2005-06, 2008-09 y 2010-11."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/CSM_Ceahl%C4%83ul_Piatra_Neam%C8%9B"
+   ]
+  },
+  "fc-arges-pitesti": {
+   "hook": "El club de Pitești que ganó la liga rumana en 1972 y 1979.",
+   "history": [
+    "El Argeș se fundó el 6 de agosto de 1953 en Pitești como Dinamo Pitești y lleva el nombre de Argeș Pitești desde 1967 (con Dacia añadido en 1992-94). Su estadio Nicolae Dobrin tiene capacidad para 15.000 espectadores.",
+    "Ganó la liga rumana en 1971-72 y 1978-79 y perdió la final de la Copa de Rumanía de 1964-65."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Arge%C8%99"
+   ]
+  },
+  "fk-rad": {
+   "hook": "El club de Banjica, en Belgrado.",
+   "history": [
+    "El FK Rad se fundó el 10 de marzo de 1958 en Banjica, Belgrado, y usa desde 1977 el estadio Rey Pedro I, con capacidad para 6.000 espectadores.",
+    "Ganó el grupo este de la Segunda Liga yugoslava en 1986-87."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Rad"
+   ]
+  },
+  "lyngby-boldklub": {
+   "hook": "El club de un suburbio de Copenhague que ganó la liga danesa en 1983 y 1992.",
+   "history": [
+    "El Lyngby Boldklub se fundó en 1921 en Lyngby, un suburbio de Copenhague, y jugó como Lyngby FC de 1994 a 2001. Su Lyngby Stadion tiene capacidad para 10.000 espectadores.",
+    "Ganó el campeonato danés en 1983 y 1991-92 y la Copa de Dinamarca en 1983-84, 1984-85 y 1989-90."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lyngby_Boldklub"
+   ]
+  },
+  "fc-chornomorets-odesa": {
+   "hook": "El club de Odesa que ganó la copa ucraniana en 1992 y 1994 y fue subcampeón de liga en 1995 y 1996.",
+   "history": [
+    "El Chornomorets se fundó el 26 de marzo de 1936 en Odesa como Dynamo y lleva el nombre de Chornomorets desde 1958. Su estadio se abrió en 2011 y tiene capacidad para 34.164 espectadores.",
+    "Ganó la Copa de Ucrania en 1992 y 1993-94 y fue subcampeón de la Liga Premier de Ucrania en 1994-95 y 1995-96."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa"
+   ]
   }
  }
 }
