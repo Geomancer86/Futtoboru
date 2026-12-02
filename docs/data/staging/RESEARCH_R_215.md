@@ -37,3 +37,40 @@ Grep of era/events.json by date (1983-86) found the England, Scotland, Wales and
 1. Club records (en + es) for the unstaged 1986 squad clubs (Belgian, Hungarian, Polish, Danish, Algerian, Moroccan and Iraqi clubs first) and the Portugal squad from another page.
 2. 1986-87 English First Division and the 1986-87 European club season.
 3. 1990 World Cup qualifiers and finals in the same model.
+
+## Fold (R-215, 2026-12-02)
+- `incoming/R-215/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 198 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 324 new, 0 identical, 26 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1986/squads.json`: 127 new, 0 identical, 2 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `aldo-serena-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andoni-zubizarreta-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonio-alzamendi-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `chendo-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `claudio-borghi-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `emilio-butragueno-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gyozo-burcsa-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hector-enrique-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ivan-yaremchuk-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jorge-burruchaga-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-zalazar-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `julio-alberto-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `julio-salinas-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `laszlo-disztl-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `michael-laudrup-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `michel-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nestor-clausen-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `oscar-ruggeri-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-disztl-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `quique-setien-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ramon-caldere-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ricardo-giusti-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-cabanas-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sergio-batista-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `viktor-chanov-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wolfgang-rolff-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1986/squads.json: `america-de-cali` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1986/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)

@@ -537,3 +537,4 @@
 - 2026-12-02 · MERGE · R-212 @ 66d5a63d, folded · Scotland/Wales/Ireland 1982-86; validate 0 errors. CLAIM R-215 1986 World Cup.
 - 2026-12-02 · MERGE · R-213 @ 8b8afb2d, folded · South America 1983-86; validate 0 errors. CLAIM R-216 England 1986-90.
 - 2026-12-02 · MERGE · R-214 @ 27771bdf, folded · continental Europe 1982-86; Steaua one record; validate 0 errors. CLAIM R-217 Scotland/Wales/Ireland 1986-90.
+- 2026-12-02 · MERGE · R-215 @ cf8ee807, folded (5 corrections) · 1986 World Cup; validate 0 errors. CLAIM R-218 South America 1987-90.
