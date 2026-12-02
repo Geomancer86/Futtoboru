@@ -46,6 +46,16 @@ public final class MatchEngines {
         return create(selected);
     }
 
+    /**
+     * MATCH-02: a new engine of the selected kind for the game: the instant result's interval words follow the
+     * secretary's orders for his club ({@code playerClubId}, null: none) and the AI rule for every other side
+     * ({@link IntervalWords#hook}).
+     */
+    public static MatchEngine forGame(Long playerClubId) {
+        return MatchEngine.ECS.equals(selected) ? new EcsMatchEngineAdapter()
+                : new InstantMatchEngine(IntervalWords.hook(playerClubId, null));
+    }
+
     /** A new engine for {@code id} ({@link #parse} rules). */
     public static MatchEngine create(String id) {
         return MatchEngine.ECS.equals(parse(id)) ? new EcsMatchEngineAdapter() : new InstantMatchEngine();

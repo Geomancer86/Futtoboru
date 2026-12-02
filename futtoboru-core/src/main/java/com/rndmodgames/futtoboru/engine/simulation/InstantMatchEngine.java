@@ -3,14 +3,20 @@ package com.rndmodgames.futtoboru.engine.simulation;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
 import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
+import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -22,11 +28,15 @@ import com.rndmodgames.futtoboru.engine.training.Training;
  *   out of position and playing short cost, small shape / style / captain modifiers)
  * - home side x 1.18 (not at a neutral ground, P2-14)
  * - each side x a random 0.8..1.2, x its hurt factor (G-02: men hurt in the half), x its condition factor (G-09:
- *   {@link Training#sideFactor}, a few per cent either way)
+ *   {@link Training#sideFactor}, a few per cent either way), x its spirits factor (MOR-03: {@link Spirits#sideFactor},
+ *   neutral at level, a few per cent either way)
  * - goals Poisson-distributed (CAL-00), the mean from each side's attack against the other's defence, cap 9
  * - each goal's scorer is one of the eleven, weighted by place and finishing ({@link TeamStrength#pickScorer})
  * - MATCH-01 (R-FUT-D24): played in two halves ({@link #playHalves}); the second half is computed from the state at
  *   the change of ends ({@link HalfTime}) after the {@link IntervalHook} gives its {@link IntervalDecisions}
+ * - MATCH-02: each side's word at the interval multiplies its second-half goal expectation (placeholder sizes, D30)
+ * - MATCH-03: each man hurt in the first half who can stand is kept on, sent to the wing or taken off at the interval
+ *   ({@link HurtMen}); the second half counts him by that choice, and a worsening is drawn on {@code "hurt:<side>"}
  *
  * @author Geomancer86
  */
@@ -92,7 +102,7 @@ public final class InstantMatchEngine implements MatchEngine {
         away.form = awayRandom;
 
         double firstShare = GoalMinutes.FIRST_HALF_SHARE;
-        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, random.fork("half:1"));
+        Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, 1.0, 1.0, random.fork("half:1"));
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
                 away.condition);
@@ -100,9 +110,18 @@ public final class InstantMatchEngine implements MatchEngine {
         if (decisions == null) {
             decisions = IntervalDecisions.NONE;
         }
-        // MATCH-02 / MATCH-03 make the decisions act on the second half; MATCH-01 has none to apply
-        Half second = half(fixture, home, away, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
-                random.fork("half:2"));
+        // MATCH-03: each side's hurt men as the interval left them (kept on, on the wing, off; an injury that gets
+        // worse is drawn on the side's own stream); with nobody decided the sides are the same objects
+        List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), decisions.homeCalls(),
+                rules(fixture), random.fork("hurt:home"));
+        List<MatchInjury> awayAfter = HurtMen.secondHalf(fixture.awayInjuries(), decisions.awayCalls(),
+                rules(fixture), random.fork("hurt:away"));
+        Side home2 = home.afterInterval(homeAfter, decisions.homeCalls());
+        Side away2 = away.afterInterval(awayAfter, decisions.awayCalls());
+        // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
+        // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
+        Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
+                decisions.homeGoalFactor(), decisions.awayGoalFactor(), random.fork("half:2"));
 
         List<Long> homeScorers = new ArrayList<>(first.homeScorers);
         homeScorers.addAll(second.homeScorers);
@@ -110,8 +129,14 @@ public final class InstantMatchEngine implements MatchEngine {
         awayScorers.addAll(second.awayScorers);
         MatchOutcome outcome = new MatchOutcome(first.homeGoals + second.homeGoals, first.awayGoals + second.awayGoals,
                 homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
-                new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals));
+                new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
+                homeAfter != fixture.homeInjuries() ? homeAfter : null,
+                awayAfter != fixture.awayInjuries() ? awayAfter : null);
         return new Halves(state, outcome);
+    }
+
+    private static InjuryRules rules(MatchFixture fixture) {
+        return fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
     }
 
     /** One side's inputs, the same for both halves. */
@@ -122,6 +147,7 @@ public final class InstantMatchEngine implements MatchEngine {
         final TeamStrength strength;
         final int men;
         final double condition;
+        final double spirits;
         double form = 1.0;
 
         Side(TeamSheet sheet, Club club, List<MatchInjury> injuries) {
@@ -133,7 +159,71 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = onField.size();
             // G-09: the eleven's condition (training, matches) moves the side a little; no draw
             this.condition = Training.sideFactor(onField);
+            // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
+            this.spirits = Spirits.sideFactor(onField);
         }
+
+        private Side(Side first, TeamSheet sheet, List<MatchInjury> injuries) {
+            this.sheet = sheet;
+            this.club = first.club;
+            this.injuries = injuries;
+            this.strength = sheet == first.sheet ? first.strength : TeamStrength.of(sheet, TeamSheets.squadById(club));
+            this.men = first.men;
+            this.condition = first.condition;
+            this.spirits = first.spirits;
+            this.form = first.form;
+        }
+
+        /**
+         * MATCH-03: the side for the second half: its injuries as the interval left them and, for a man sent to the
+         * wing, the sheet with him at outside-forward and the fit winger in his place. This side itself when nothing
+         * was decided.
+         */
+        Side afterInterval(List<MatchInjury> after, Map<Long, HurtCall> calls) {
+            if (after == injuries) {
+                return this;
+            }
+            TeamSheet second = sheet;
+            for (Map.Entry<Long, HurtCall> e : new TreeMap<>(calls).entrySet()) {
+                if (e.getValue() == HurtCall.WING) {
+                    second = toWing(second, club, e.getKey(), calls.keySet());
+                }
+            }
+            return new Side(this, second, after);
+        }
+    }
+
+    /**
+     * MATCH-03: the sheet with the man ({@code personId}) at outside-forward: he swaps places with the fit man on the
+     * right wing, else the left; the same sheet when he is already on a wing, is not on it, or no fit winger is there.
+     */
+    static TeamSheet toWing(TeamSheet sheet, Club club, Long personId, Set<Long> hurt) {
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        int from = -1;
+        int wing = -1;
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
+            Long person = p != null && p.getPerson() != null ? p.getPerson().getId() : null;
+            Position at = sheet.getShape().slot(s);
+            if (person != null && person.equals(personId)) {
+                from = s;
+            }
+            boolean fitWinger = (at == Position.RIGHT_WING || at == Position.LEFT_WING) && p != null
+                    && (person == null || !hurt.contains(person));
+            if (fitWinger && (wing < 0 || at == Position.RIGHT_WING)) {
+                wing = wing >= 0 && sheet.getShape().slot(wing) == Position.RIGHT_WING ? wing : s;
+            }
+        }
+        if (from < 0 || wing < 0) {
+            return sheet;
+        }
+        Position own = sheet.getShape().slot(from);
+        if (own == Position.RIGHT_WING || own == Position.LEFT_WING) {
+            return sheet;
+        }
+        TeamSheet out = sheet.copy();
+        out.setPlayerId(wing, sheet.getPlayerId(from)); // the sheet swaps the two men (the captaincy stays)
+        return out;
     }
 
     /** One half's goals and scorers. */
@@ -143,21 +233,22 @@ public final class InstantMatchEngine implements MatchEngine {
     /**
      * One half, minutes {@code (from, to]}. G-02 (D19-3): a passenger is worth less from his minute on, a man carried
      * off nothing while off, counted inside the half only. A side's goals over the match stay capped at
-     * {@link #MAX_GOALS}.
+     * {@link #MAX_GOALS}. MATCH-02: {@code homeWord} / {@code awayWord} multiply each side's goal expectation (the
+     * words at the interval; 1 in the first half).
      */
     private static Half half(MatchFixture fixture, Side home, Side away, int from, int to, double share,
-            int homeBefore, int awayBefore, RandomSource random) {
+            int homeBefore, int awayBefore, double homeWord, double awayWord, RandomSource random) {
         double homeFactor = home.form * hurtFactor(home.men, home.injuries, fixture.injuryRules(), from, to)
-                * home.condition;
+                * home.condition * home.spirits;
         double awayFactor = away.form * hurtFactor(away.men, away.injuries, fixture.injuryRules(), from, to)
-                * away.condition;
+                * away.condition * away.spirits;
         double homeAttack = home.strength.attack() * homeFactor;
         double homeDefence = home.strength.defence() * homeFactor;
         double awayAttack = away.strength.attack() * awayFactor;
         double awayDefence = away.strength.defence() * awayFactor;
 
-        int homeGoals = generateScore(homeAttack, awayDefence, share, MAX_GOALS - homeBefore, random);
-        int awayGoals = generateScore(awayAttack, homeDefence, share, MAX_GOALS - awayBefore, random);
+        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);
         List<Long> homeScorers = scorers(home.sheet, home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheet, away.club, away.injuries, to, awayGoals, random);
         return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
@@ -187,8 +278,9 @@ public final class InstantMatchEngine implements MatchEngine {
             for (int i = 0; i < goals; i++) {
                 Map<Long, Player> squad = TeamSheets.squadById(club);
                 if (injuries != null && !injuries.isEmpty()) {
+                    // MATCH-03: nor a man taken off at the interval or whose injury got worse in the half
                     squad.values().removeIf(p -> p.getPerson() != null && injuries.stream().anyMatch(
-                            in -> MatchInjuries.leftForGood(in) && in.getMinute() <= halfEnd
+                            in -> HurtMen.offBy(in, halfEnd)
                                     && p.getPerson().getId().equals(in.getPersonId())));
                 }
                 Player scorer = TeamStrength.pickScorer(sheet, squad, random);

@@ -1,0 +1,38 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-swindin-1914",
+      "laurie-scott-1917",
+      "walley-barnes-1920",
+      "alex-forbes-1925",
+      "leslie-compton-1912",
+      "joe-mercer-1914",
+      "freddie-cox-1920",
+      "jimmy-logie-1919",
+      "peter-goring-1927",
+      "reg-lewis-1920",
+      "denis-compton-1918"
+    ],
+    "ground": "highbury",
+    "notes": "R-136: Arsenal (staged under the club id royal-arsenal, as earlier seasons do). The XI of the 1950 FA Cup final only (marked); winners 2-0; manager Tom Whittaker; Joe Mercer captain; 6th in the First Division (49 points). The page's headings are swapped (this XI sat under the Liverpool heading)."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "cyril-sidlow-1915",
+      "ray-lambert-1922",
+      "eddie-spicer-1922",
+      "phil-taylor-1917",
+      "laurie-hughes-1924",
+      "bill-jones-1921",
+      "jimmy-payne-1926",
+      "kevin-baron-1926",
+      "albert-stubbins-1919",
+      "willie-fagan-1917",
+      "billy-liddell-1922"
+    ],
+    "ground": "anfield",
+    "notes": "R-136: The XI of the 1950 FA Cup final only (marked); runners-up; manager George Kay; Phil Taylor captain; 8th in the First Division (48 points). Bob Paisley was left out."
+  }
+]

@@ -3712,5 +3712,118 @@
     ],
     "notes": "PM (R-124 flag): same goalkeeper; Wikipedia gives 20 Nov 1902.",
     "applied": true
+  },
+  {
+    "keep": "iuliu-baratky-1910",
+    "drop": "gyula-baratky-1910",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM (R-130 flag): same man, born 14 May 1910; the 1938 XIs use the Romanian id.",
+    "applied": true
+  },
+  {
+    "keep": "manuel-arancibia-1908",
+    "drop": "manuel-arancibia-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `manuel-arancibia-1865`; the new record carries a printed birth (1908-05-25)."
+  },
+  {
+    "keep": "jose-avendano-1912",
+    "drop": "jose-avendano-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jose-avendano-1865`; the new record carries a printed birth (1912-08-02)."
+  },
+  {
+    "keep": "marino-alcivar-1916",
+    "drop": "marino-alcivar-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `marino-alcivar-1865`; the new record carries a printed birth (1916-05-21)."
+  },
+  {
+    "keep": "cesar-augusto-freire-1911",
+    "drop": "cesar-augusto-freire-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `cesar-augusto-freire-1865`; the new record carries a printed birth (1911-11-18)."
+  },
+  {
+    "keep": "luis-hungria-1915",
+    "drop": "luis-hungria-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `luis-hungria-1865`; the new record carries a printed birth (1915-08-25)."
+  },
+  {
+    "keep": "jose-merino-1915",
+    "drop": "jose-merino-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jose-merino-1865`; the new record carries a printed birth (1915-04-15)."
+  },
+  {
+    "keep": "alfonso-suarez-rizzo-1913",
+    "drop": "alfonso-suarez-rizzo-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `alfonso-suarez-rizzo-1865`; the new record carries a printed birth (1913-06-24)."
+  },
+  {
+    "keep": "marcial-barrios-1919",
+    "drop": "marcial-barrios-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `marcial-barrios-1865`; the new record carries a printed birth (1919-06-26)."
+  },
+  {
+    "keep": "fernando-bello-1910",
+    "drop": "fernando-bello-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `fernando-bello-1865`; the new record carries a printed birth (1910-11-29)."
+  },
+  {
+    "keep": "jurandir-1913",
+    "drop": "jurandir-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jurandir-1865`; the new record carries a printed birth (1913-04-26)."
+  },
+  {
+    "keep": "general-viana-1913",
+    "drop": "general-viana-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `general-viana-1865`; the new record carries a printed birth (1913-12-03)."
   }
 ]

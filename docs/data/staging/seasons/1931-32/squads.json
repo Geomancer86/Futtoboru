@@ -172,5 +172,70 @@
       "wilhelm-cutti-1900"
     ],
     "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1931, both legs (Cutti for Cisar in the second leg)), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "jozsef-hada-1911",
+      "geza-takacs-1899",
+      "lajos-koranyi-1907",
+      "antal-lyka-1908",
+      "gyorgy-sarosi-1912",
+      "gyula-lazar-1911",
+      "mihaly-tancos-1905",
+      "jozsef-takacs-1904",
+      "jozsef-turay-1905",
+      "geza-toldi-1909",
+      "vilmos-kohut-1906",
+      "ferenc-szedlacsik-1865",
+      "ignac-amsel-1899",
+      "laszlo-papp-lajos-1906",
+      "elemer-berkessy-1905",
+      "marton-bukovi-1903"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1931-32 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Zoltán Blum. Table top 3 as printed: 1 Ferencvaros 22-22-0-0 105-18 44 pts; 2 Ujpest 36 pts; 3 Hungaria 35 pts. Top scorer: József Takács II (42 goals). Source: https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "guillermo-gorostiza-1909",
+      "agustin-sauto-1908",
+      "jose-iraragorri-1912"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "jose-samitier-1902"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "rudolf-zohrer-1911",
+      "robert-pavlicek-1912",
+      "anton-janda-1904",
+      "karl-szoldatics-1865",
+      "johann-urbanek-1910",
+      "josef-mirschitzka-1914",
+      "karl-humenberger-1906",
+      "ernst-galli-1865",
+      "johann-porscht-1865",
+      "matthias-andre-1865",
+      "ignaz-sigl-1902",
+      "johann-klima-1900",
+      "karl-stoiber-1907",
+      "wilhelm-hahnemann-1914",
+      "leopold-facco-1907",
+      "anton-schall-1907",
+      "adolf-vogl-1910",
+      "johann-dostal-1865",
+      "anton-koch-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1931/32 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Hans Skolaut. Table top 3: 1 Admira 33 pts; 2 First Vienna 31 pts; 3 Rapid 31 pts. Top scorer Anton Schall (22). Scheilko (1 game) is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1931/32"
   }
 ]

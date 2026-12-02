@@ -3,17 +3,36 @@
     "club": "rcd-espanyol",
     "players": [
       "prat-espanyol-1911",
-      "ricardo-zamora-1901"
+      "ricardo-zamora-1901",
+      "ricardo-saprissa-1901",
+      "rafael-gonzalez-1903",
+      "ramon-trabal-1903",
+      "pedro-sole-1905",
+      "julio-kaiser-1903",
+      "marti-ventolra-1906",
+      "domingo-broto-1903",
+      "francisco-tena-1901",
+      "jose-padron-1865",
+      "crisant-bosch-1907"
     ],
-    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929. R-133: the XI of the 1929 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   },
   {
     "club": "madrid-fc",
     "players": [
       "jaime-lazcano-1909",
-      "gaspar-rubio-1907"
+      "gaspar-rubio-1907",
+      "jose-maria-cabo-1907",
+      "felix-quesada-1902",
+      "juan-urquizu-1901",
+      "pachuco-prats-1902",
+      "desiderio-esparza-1905",
+      "jose-maria-pena-1895",
+      "ramon-triana-1865",
+      "rafael-morera-1903",
+      "francisco-lopez-1865"
     ],
-    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929. R-133: the XI of the 1929 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   },
   {
     "club": "athletic-club-de-madrid",

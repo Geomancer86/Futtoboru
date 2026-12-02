@@ -1,0 +1,38 @@
+[
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "sam-bartram-1914",
+      "peter-croker-1921",
+      "jack-shreeve-1917",
+      "bert-johnson-1916",
+      "harold-phipps-1916",
+      "bill-whittaker-1922",
+      "gordon-hurst-1924",
+      "tommy-dawson-1915",
+      "bill-robinson-1919",
+      "don-welsh-1911",
+      "chris-duffy-1918"
+    ],
+    "ground": "the-valley-charlton",
+    "notes": "R-136: 1947 FA Cup final winners 1-0 a.e.t.; manager Jimmy Seed; Don Welsh captain; 19th in the First Division (34 points). Positions as the page prints them (GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL). William Robinson = Bill Robinson (staged id from R-134)."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "george-strong-1916",
+      "arthur-woodruff-1913",
+      "harry-mather-1921",
+      "reg-attwell-1920",
+      "alan-brown-1914",
+      "george-bray-1918",
+      "jackie-chew-1920",
+      "billy-morris-1918",
+      "ray-harrison-1921",
+      "harry-potts-1920",
+      "peter-kippax-1922"
+    ],
+    "ground": "turf-moor",
+    "notes": "R-136: 1947 FA Cup final runners-up; manager Cliff Britton; Alan Brown captain; 2nd in the Second Division (58 points, promoted)."
+  }
+]

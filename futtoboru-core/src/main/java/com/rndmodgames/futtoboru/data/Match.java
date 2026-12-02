@@ -84,6 +84,9 @@ public class Match implements Serializable {
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
     private String awayWord;
+    /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
+    private String homeIntervalWord;
+    private String awayIntervalWord;
 
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
@@ -321,6 +324,23 @@ public class Match implements Serializable {
 
     public void setAwayWord(String awayWord) {
         this.awayWord = awayWord;
+    }
+
+    /** MATCH-02: the home side's word at the interval ({@link IntervalWord} name); null when none was said. */
+    public String getHomeIntervalWord() {
+        return homeIntervalWord;
+    }
+
+    public void setHomeIntervalWord(String homeIntervalWord) {
+        this.homeIntervalWord = homeIntervalWord;
+    }
+
+    public String getAwayIntervalWord() {
+        return awayIntervalWord;
+    }
+
+    public void setAwayIntervalWord(String awayIntervalWord) {
+        this.awayIntervalWord = awayIntervalWord;
     }
 
     public java.util.List<Long> getHomeOutIds() {

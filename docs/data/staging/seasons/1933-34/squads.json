@@ -68,5 +68,136 @@
       "walter-hay-1865"
     ],
     "notes": "R-117: the 11 men of the 1934 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "jozsef-hada-1911",
+      "gyula-polgar-1912",
+      "laszlo-papp-lajos-1906",
+      "antal-lyka-1908",
+      "janos-more-1910",
+      "gyula-lazar-1911",
+      "mihaly-tancos-1905",
+      "jozsef-takacs-1904",
+      "gyorgy-sarosi-1912",
+      "geza-toldi-1909",
+      "tibor-kemeny-1913",
+      "bela-szekely-1865",
+      "lajos-koranyi-1907",
+      "janos-hunyadi-1865",
+      "karoly-ratkai-1865",
+      "laszlo-hoffmann-1865",
+      "karoly-kutasi-1907",
+      "sandor-barna-1911"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1933-34 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Zoltán Blum. Table top 3 as printed: 1 Ferencvaros 22-19-1-2 89-31 39 pts; 2 Ujpest 37 pts; 3 Bocskai 27 pts. Top scorer: Géza Toldi (27 goals). Source: https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "players": [
+      "alexander-hutchinson-1908",
+      "bill-marshalsey-1910",
+      "bob-adams-1917",
+      "bob-calder-1865",
+      "eddie-jenkins-1909",
+      "eli-postin-1908",
+      "enoch-mort-1912",
+      "ernest-lewis-1865",
+      "ernie-curtis-1907",
+      "freddie-hill-1914",
+      "george-russell-1865-3",
+      "harold-friend-1909",
+      "harry-perks-1865",
+      "jack-durkan-1915",
+      "jack-galbraith-1898",
+      "jim-henderson-1865",
+      "joe-west-1865",
+      "john-duthie-1865",
+      "leslie-adlam-1865",
+      "leslie-jones-1911",
+      "peter-molloy-1909",
+      "reg-keating-1904",
+      "ted-marcroft-1865",
+      "thomas-rogers-1865-2",
+      "tom-farquharson-1899",
+      "tom-maidment-1905",
+      "tommy-paget-1865"
+    ],
+    "notes": "R-131: the 27 men of the squad table (no appearances printed; Third Division South, bottom, re-election; managers Bartley Wilson then Ben Watts-Jones from March 1934) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "isidro-langara-1912"
+    ],
+    "ground": "buenavista-oviedo",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "francisco-iriondo-1865"
+    ],
+    "ground": "sarria-barcelona",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-iraragorri-1912",
+      "agustin-sauto-1908",
+      "guillermo-gorostiza-1909"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "marti-ventolra-1906"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "luis-regueiro-1908"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "real-betis",
+    "players": [
+      "simon-lecue-1912"
+    ],
+    "ground": "patronato-obrero-sevilla",
+    "notes": "R-133: men the 1933-34 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "rudolf-zohrer-1911",
+      "peter-platzer-1910",
+      "robert-pavlicek-1912",
+      "anton-janda-1904",
+      "johann-urbanek-1910",
+      "karl-humenberger-1906",
+      "josef-mirschitzka-1914",
+      "johann-klima-1900",
+      "ernst-galli-1865",
+      "leopold-vogl-1865",
+      "wilhelm-hahnemann-1914",
+      "karl-stoiber-1907",
+      "anton-schall-1907",
+      "adolf-vogl-1910",
+      "leopold-facco-1907",
+      "ignaz-sigl-1902",
+      "karl-durspekt-1913"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1933/34 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Johann Skolaut. Table top 3: 1 Admira 33 pts; 2 Rapid 31 pts; 3 Austria Wien 27 pts. Top scorer Josef Bican (Rapid, 29). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1933/34"
   }
 ]

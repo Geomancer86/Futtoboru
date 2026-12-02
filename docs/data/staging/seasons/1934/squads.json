@@ -264,9 +264,15 @@
       "hilario-1905",
       "jacinto-quincoces-1905",
       "luis-regueiro-1908",
-      "ricardo-zamora-1901"
+      "ricardo-zamora-1901",
+      "pedro-regueiro-1909",
+      "antonio-bonet-1908",
+      "leoncito-1909",
+      "jaime-lazcano-1909",
+      "jose-samitier-1902",
+      "eugenio-1865"
     ],
-    "notes": "R-120: the 1934 World Cup squad men printed with this club on the en.wikipedia squads page (1934 FIFA World Cup, Italy, 27 May - 10 June 1934); calendar-year season. No other men of the club read."
+    "notes": "R-120: the 1934 World Cup squad men printed with this club on the en.wikipedia squads page (1934 FIFA World Cup, Italy, 27 May - 10 June 1934); calendar-year season. No other men of the club read. R-133: the XI of the 1934 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1934 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   },
   {
     "club": "mtk-budapest",
@@ -533,5 +539,22 @@
       "frank-sechehaye-1907"
     ],
     "notes": "R-124: the 1934 World Cup men printed with this club on the en.wikipedia squads page (1934 FIFA World Cup, Italy, 27 May - 10 June 1934); calendar-year season. No other men of the club read."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "cano-1865",
+      "benito-torregaray-1908",
+      "luis-pasarin-1902",
+      "inocencio-bertoli-1911",
+      "carlos-iturraspe-1910",
+      "conde-1865",
+      "torredeflot-1865",
+      "abdon-1865",
+      "vilanova-1865",
+      "costa-valencia-1865",
+      "vilagra-1865"
+    ],
+    "notes": "R-133: the XI of the 1934 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1934 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   }
 ]

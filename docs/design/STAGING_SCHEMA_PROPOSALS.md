@@ -118,5 +118,6 @@ marks every staged squad under 11 or without positions `named`. **Validator.** `
 
 Core `countries.json` has no Yugoslavia (Kingdom of Serbs, Croats and Slovenes 1918, Yugoslavia 1929), so R-112 staged the
 1930 World Cup Yugoslav men and matches as `serbia` with a note on each. Proposal: add period countries with `from`/`until`
-(`yugoslavia` 1918-1992, later also `czechoslovakia`, `ussr`, `irish-free-state`) and repoint those staged records at
+(`yugoslavia` 1918-1992, later also `czechoslovakia`, `ussr`, `irish-free-state`, `dutch-east-indies`) and repoint those staged records at
 promotion. Until then a staged `serbia` on a 1918-1992 record means Yugoslavia.
+Also staged this way: Czechoslovakia as `czech-republic` (R-120, R-122, R-130) and the Dutch East Indies 1938 team as `indonesia` (R-130).

@@ -214,5 +214,51 @@
       "georg-schumann-1898"
     ],
     "notes": "R-109: XI of the 1921 final (1921-06-12; the English Wikipedia season page https://en.wikipedia.org/wiki/1921_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kropacsek-1899",
+      "gyula-mandi-1899",
+      "imre-senkey-1898",
+      "vilmos-kertesz-1890",
+      "bela-guttmann-1899",
+      "antal-vago-1891",
+      "jozsef-braun-1901",
+      "gyorgy-molnar-1901",
+      "gyorgy-orth-1901",
+      "imre-schlosser-1889",
+      "jozsef-karoly-1865"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1920-21 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Jimmy Hogan (English). Table top 3 as printed: 1 MTK 24-21-2-1 82-9 44 pts; 2 Ujpesti TE 36 pts; 3 Ferencvarosi TC 30 pts. Top scorer: György Orth (21 goals). Source: https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "eduard-bauer-1894",
+      "hans-beran-1865",
+      "josef-brandstetter-1891",
+      "vinzenz-dittrich-1893",
+      "josef-dworak-1865",
+      "hans-geiger-1905",
+      "leopold-grundwald-1891",
+      "karl-klar-1865",
+      "heinrich-korner-1865",
+      "august-kraupar-1865",
+      "richard-kuthan-1891",
+      "johann-niessner-1865",
+      "leopold-nitsch-1897",
+      "franz-schediwy-1865",
+      "franz-schlosser-1898",
+      "stefan-sudrich-1888",
+      "julius-tomsche-1865",
+      "josef-uridil-1895",
+      "hans-werner-1865",
+      "ferdinand-wesely-1897",
+      "gustav-wieser-1898",
+      "leopold-witka-1865",
+      "karl-wondrak-1895"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1920/21 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). No coach named (Dionys Schönecker section leader). Table top 3: 1 Rapid 24 games 40 pts 86:39; 2 Wiener Amateur-SV 34 pts; 3 SpC Rudolfshügel 26 pts. Top scorer Josef Uridil (35). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1920/21"
   }
 ]

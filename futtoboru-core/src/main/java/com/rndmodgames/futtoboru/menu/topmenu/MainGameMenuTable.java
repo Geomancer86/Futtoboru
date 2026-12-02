@@ -476,6 +476,10 @@ public class MainGameMenuTable extends VisTable {
 
     /** Shows the P2-5 save dialog; {@code afterSave} runs once after a successful save. */
     private void showSaveDialog(Stage stage, Runnable afterSave) {
+        // MATCH-02: a match waiting at the interval is recorded on its standing order before it is saved
+        if (((Futtoboru) game).getGameEngine() != null) {
+            ((Futtoboru) game).getGameEngine().settleInterval();
+        }
         if (saveGameDialog == null) {
             /**
              * Pass the reference to the Continue Game button so we can enable that after saving the game once
@@ -761,7 +765,8 @@ public class MainGameMenuTable extends VisTable {
         }
         matchResultButton.setDisabled(true);
         startFailsafeTimer();
-        playPlayerMatch(() -> {
+        // MATCH-02: followed minute by minute, the match stops at the change of ends for the secretary's word
+        playPlayerMatch(followMode() == GameOptions.FollowMode.TICKER, () -> {
             matchResultButton.setDisabled(false);
             // CMP-01 / MD-01e: minute by minute (one press skips to the report), or the report at once
             showPlayedMatch();
@@ -806,6 +811,14 @@ public class MainGameMenuTable extends VisTable {
      * it on the ECS engine (seconds), applied on the render thread; then {@code then}. Same result either way.
      */
     private void playPlayerMatch(Runnable then) {
+        playPlayerMatch(false, then);
+    }
+
+    /**
+     * @param toInterval MATCH-02: the instant result stops at the change of ends (written, recorded at the word or when
+     *                   left); the ECS engine plays to the end as before
+     */
+    private void playPlayerMatch(boolean toInterval, Runnable then) {
         FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
         FuttoboruGameEngine.PlayerMatch match;
         try {
@@ -820,7 +833,11 @@ public class MainGameMenuTable extends VisTable {
             return;
         }
         if (!match.slow()) {
-            engine.finishMatchResult(match, match.compute());
+            if (toInterval) {
+                engine.playToInterval(match);
+            } else {
+                engine.finishMatchResult(match, match.compute());
+            }
             then.run();
             return;
         }

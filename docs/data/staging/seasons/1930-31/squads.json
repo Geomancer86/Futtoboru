@@ -213,5 +213,62 @@
       "karel-hejma-1905"
     ],
     "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1930, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "rezso-huba-1865",
+      "gyula-dudas-1902",
+      "jozsef-fogl-1897",
+      "ferenc-borsanyi-1902",
+      "janos-koves-1905",
+      "janos-vig-1907",
+      "albert-strock-1903",
+      "istvan-avar-1905",
+      "janos-stofian-1904",
+      "illes-spitz-1902",
+      "gabor-p-szabo-1902",
+      "miklos-saros-1906",
+      "bela-volentik-1907",
+      "janos-aknai-1908",
+      "karoly-kovago-1905",
+      "vilmos-possak-1865",
+      "antal-szalay-1912",
+      "jozsef-karman-1865",
+      "jeno-ligeti-1905",
+      "janos-havas-1865",
+      "istvan-lukacs-1912"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1930-31 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Lajos Bányai. Table top 3 as printed: 1 Ujpest 22-16-3-3 71-33 35 pts; 2 Hungaria 30 pts; 3 Ferencvaros 29 pts. Top scorer: Jenő Vincze of Bocskai (20 goals). Source: https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "agustin-sauto-1908"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1930-31 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1930%E2%80%9331_La_Liga"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "karl-horeschofsky-1905",
+      "karl-rainer-1901",
+      "josef-blum-1898",
+      "otto-kaller-1907",
+      "leopold-hofmann-1905",
+      "willibald-schmaus-1911",
+      "anton-brosenbauer-1909",
+      "josef-adelbrecht-1910",
+      "friedrich-gschweidl-1865",
+      "leonhard-machu-1909",
+      "leopold-marat-1865",
+      "gustav-togel-1907",
+      "franz-erdl-1911",
+      "leopold-giebisch-1865",
+      "karl-gerhold-1865",
+      "johann-penzinger-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1930/31 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Ferdinand Frithum. Table top 3: 1 First Vienna 18 games 12-5-1 53:25 29 pts; 2 Admira 27 pts; 3 Rapid 26 pts. Top scorer Anton Schall (Admira, 25). Pramer (1 game) is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1930/31"
   }
 ]

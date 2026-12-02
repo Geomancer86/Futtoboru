@@ -185,5 +185,48 @@
       "johann-luef-1905"
     ],
     "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1927, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "ignac-amsel-1899",
+      "geza-takacs-1899",
+      "janos-hungler-1900",
+      "karoly-furmann-1901",
+      "marton-bukovi-1903",
+      "gabor-obitz-1899",
+      "izidor-razso-1896",
+      "jozsef-takacs-1904",
+      "jozsef-turay-1905",
+      "ferenc-szedlacsik-1865",
+      "vilmos-kohut-1906",
+      "rezso-huber-1903",
+      "sandor-frohlich-1897",
+      "geza-toldi-1909",
+      "elemer-berkessy-1905",
+      "jozsef-sandor-1900"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1927-28 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach István Tóth Potya. Table top 3 as printed: 1 Ferencvaros 22-19-1-2 77-23 39 pts; 2 Hungaria 35 pts; 3 Ujpest 34 pts. Top scorer: József Takács II (31 goals). Source: https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "friedrich-franzl-1865",
+      "friedrich-wieser-1865",
+      "anton-janda-1904",
+      "georg-vozi-1865",
+      "johann-klima-1900",
+      "anton-koch-1865",
+      "karl-schott-1865",
+      "rudolf-wostrak-1865",
+      "edmund-stern-1865",
+      "ignaz-sigl-1902",
+      "franz-runge-1865",
+      "karl-stoiber-1907",
+      "anton-schall-1907",
+      "karl-klima-1908",
+      "karl-tringler-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1927/28 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Johann Skolaut. Last round 10 June 1928 (Admira 2-0 Hakoah, Schall both goals, the decider). Table top 3: 1 Admira 24 games 18-3-3 69:30 39 pts; 2 Rapid 36 pts; 3 First Vienna 32 pts. Top scorer Anton Schall (36). Cerny, Herich, Hödl and Bartosch are printed with surnames only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1927/28"
   }
 ]

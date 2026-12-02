@@ -122,5 +122,58 @@
     ],
     "notes": "R-109: XI of the 1920 final (1920-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1920_German_football_championship). Eleven men of the final only, not a full season squad.",
     "ground": "sportpark-ronhof-fuerth"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kropacsek-1899",
+      "gyula-feldmann-1865",
+      "gyula-mandi-1899",
+      "vilmos-kertesz-1890",
+      "gyorgy-orth-1901",
+      "ferenc-nyul-1865",
+      "jozsef-braun-1901",
+      "gyorgy-molnar-1901",
+      "jozsef-winkler-1898",
+      "imre-schlosser-1889",
+      "jozsef-nagy-1892",
+      "antal-vago-1891",
+      "adolf-kertesz-1892",
+      "endre-boros-1901",
+      "nandor-boros-1865",
+      "jeno-hertzka-1865",
+      "gyorgy-hlavay-1888",
+      "henrik-nadler-1901",
+      "miklos-szekely-1865",
+      "imre-taussig-1894",
+      "tibor-welser-1865"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1919-20 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Jimmy Hogan (English). Table top 3 as printed: 1 MTK 28-26-1-1 113-17 53 pts; 2 Kispesti AC 43 pts; 3 FTC 40 pts. Top scorer: György Orth (28 goals). Source: https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "hans-baron-1865",
+      "eduard-bauer-1894",
+      "josef-brandstetter-1891",
+      "vinzenz-dittrich-1893",
+      "leopold-grundwald-1891",
+      "engelbert-klein-1865",
+      "august-kraupar-1865",
+      "heinrich-korner-1865",
+      "richard-kuthan-1891",
+      "leopold-nitsch-1897",
+      "gustav-putzendopler-1865",
+      "karl-putzendopler-1865",
+      "franz-rolle-1865",
+      "rudolf-rupec-1865",
+      "franz-schediwy-1865",
+      "friedrich-stach-1865",
+      "julius-tomsche-1865",
+      "josef-uridil-1895",
+      "gustav-wieser-1898",
+      "karl-wondrak-1895"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1919/20 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). No coach named (Dionys Schönecker section leader). Table top 3: 1 Rapid 22 games 33 pts 71:29; 2 Wiener Amateur-SV 33 pts 55:24; 3 Wiener Sport-Club 30 pts. Top scorer Ernst Winkler (SpC Rudolfshügel, 23). One man (Sittler) has no first name on the page and is not staged. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1919/20"
   }
 ]

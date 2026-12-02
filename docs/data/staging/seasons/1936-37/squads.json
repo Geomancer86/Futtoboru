@@ -86,5 +86,61 @@
       "johnny-lang-1908"
     ],
     "notes": "R-125: the 11 men of the 1937 Scottish Cup final (Aberdeen, beaten 1-2 by Celtic; manager Paddy Travers); not a full squad. Source: https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+  },
+  {
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "players": [
+      "albert-pinxton-1865",
+      "arthur-granville-1911",
+      "arthur-welsby-1902",
+      "bill-fielding-1915",
+      "bill-main-1915",
+      "billy-bassett-1912",
+      "bob-mcauley-1904",
+      "cecil-smith-1904",
+      "cliff-godfrey-1909",
+      "daniel-williams-1865",
+      "davie-ovenstone-1865",
+      "doug-redwood-1865",
+      "george-nicholson-1905",
+      "george-poland-1913",
+      "george-walton-1911",
+      "harold-smith-1865",
+      "harry-roper-1910",
+      "jack-eslor-1865",
+      "jack-mellor-1906",
+      "jack-prescott-1865",
+      "james-mckenzie-1865",
+      "james-smith-1865-6",
+      "les-talbot-1910",
+      "louis-ford-1914",
+      "reg-pugh-1917",
+      "ted-melaniphy-1912"
+    ],
+    "notes": "R-131: the 26 men of the squad table (no appearances printed; Third Division South, 18th; manager Ben Watts-Jones, Bill Jennings from April) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1936%E2%80%9337_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "peter-platzer-1910",
+      "emil-buchberger-1865",
+      "anton-schall-1907",
+      "otto-marischka-1912",
+      "johann-urbanek-1910",
+      "josef-drapella-1865",
+      "ludwig-opl-1865",
+      "siegfried-joksch-1917",
+      "franz-hartl-1865",
+      "johann-weiss-1865",
+      "leopold-vogl-1865",
+      "wilhelm-hahnemann-1914",
+      "karl-stoiber-1907",
+      "josef-bican-1913",
+      "friedrich-klacl-1865",
+      "adolf-vogl-1910",
+      "fritz-herdin-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1936/37 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Viktor Hierländer. Table top 3: 1 Admira 35 pts; 2 Austria Wien 35 pts; 3 First Vienna 30 pts. Top scorer Franz Binder (Rapid, 29); Admira's best Wilhelm Hahnemann (19). Kaulich is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1936/37"
   }
 ]

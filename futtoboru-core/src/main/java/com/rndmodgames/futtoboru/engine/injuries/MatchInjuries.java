@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.injuries;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
@@ -81,12 +82,21 @@ public final class MatchInjuries {
             }
             double s = rules.get(k).strengthWhileHurt;
             int hurt = i.getMinute();
-            if (k == InjuryKind.PASSENGER) {
-                men -= (1 - s) * overlap(hurt, MINUTES, from, to) / span;
+            // MATCH-03: the passenger spell (from his minute, or his return) and what the interval made of it
+            int spell = k == InjuryKind.PASSENGER ? hurt
+                    : i.getReturnedMinute() != null ? i.getReturnedMinute() : MINUTES;
+            if (k != InjuryKind.PASSENGER) {
+                men -= overlap(hurt, spell, from, to) / span;
+            }
+            HurtCall call = i.getCallEnum();
+            if (call == null) {
+                men -= (1 - s) * overlap(spell, MINUTES, from, to) / span;
             } else {
-                int back = i.getReturnedMinute() != null ? i.getReturnedMinute() : MINUTES;
-                men -= overlap(hurt, back, from, to) / span;
-                men -= (1 - s) * overlap(back, MINUTES, from, to) / span;
+                int half = HurtMen.HALF;
+                int end = i.getWorsenedMinute() != null ? i.getWorsenedMinute() : MINUTES;
+                men -= (1 - s) * overlap(spell, half, from, to) / span;
+                men -= (1 - HurtMen.worth(call, s)) * overlap(Math.max(spell, half), end, from, to) / span;
+                men -= overlap(Math.max(end, half), MINUTES, from, to) / span;
             }
         }
         return Math.max(0, men);

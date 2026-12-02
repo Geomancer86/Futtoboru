@@ -241,5 +241,39 @@
       "segundo-castillo-1913"
     ],
     "notes": "R-124: the 1936 Olympic football squad men printed with this club on the en.wikipedia squads page (1936 Berlin Olympic football tournament, 3-15 August 1936); calendar-year season. No other men of the club read."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "ricardo-zamora-1901",
+      "ciriaco-1904",
+      "jacinto-quincoces-1905",
+      "pedro-regueiro-1909",
+      "antonio-bonet-1908",
+      "jose-ramon-sauto-1912",
+      "eugenio-1865",
+      "luis-regueiro-1908",
+      "fernando-sanudo-1912",
+      "simon-lecue-1912",
+      "emilin-1865"
+    ],
+    "notes": "R-133: the XI of the 1936 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1936 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "jose-iborra-1908",
+      "pedro-areso-1911",
+      "josep-bayo-1917",
+      "josep-argemi-1911",
+      "antonio-franco-1911",
+      "domenec-balmanya-1914",
+      "marti-ventolra-1906",
+      "josep-raich-1913",
+      "josep-escola-1914",
+      "enrique-fernandez-1912",
+      "julio-munlloch-1916"
+    ],
+    "notes": "R-133: the XI of the 1936 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1936 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
   }
 ]

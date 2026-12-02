@@ -44,6 +44,8 @@ public class TeamSheet implements Serializable {
     private TeamShape ordersShape;
     private ClubStyle ordersStyle;
     private Long ordersCaptainId;
+    /** MATCH-02: the standing order for the change of ends (null: none, as {@link StandingOrder#NONE}). */
+    private StandingOrder standingOrder;
 
     public TeamSheet() {
     }
@@ -73,6 +75,7 @@ public class TeamSheet implements Serializable {
         c.ordersShape = ordersShape;
         c.ordersStyle = ordersStyle;
         c.ordersCaptainId = ordersCaptainId;
+        c.standingOrder = standingOrder;
         return c;
     }
 
@@ -274,6 +277,15 @@ public class TeamSheet implements Serializable {
 
     public Long getOrdersCaptainId() {
         return ordersCaptainId;
+    }
+
+    /** MATCH-02: the standing order for the change of ends, never null ({@link StandingOrder#NONE}: none). */
+    public StandingOrder getStandingOrder() {
+        return StandingOrder.orNone(standingOrder);
+    }
+
+    public void setStandingOrder(StandingOrder standingOrder) {
+        this.standingOrder = standingOrder;
     }
 
     /** MD-01c: records the orders given for {@code matchId}: the sheet's shape, style and captain as they are now. */

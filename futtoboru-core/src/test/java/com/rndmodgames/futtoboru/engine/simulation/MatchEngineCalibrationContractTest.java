@@ -32,6 +32,45 @@ class MatchEngineCalibrationContractTest extends BaseTest {
         assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12));
     }
 
+    /** MATCH-02: every captain an AI captain, choosing his word at the interval by the score: still inside the bands. */
+    @Test
+    void instantResultWithAiIntervalWordsLandsInsideTheBands() throws Exception {
+        assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(IntervalWords.AI), 1888, 12));
+    }
+
+    /**
+     * MOR-03: spirits spread the worst way for the bands: the stronger the club, the higher its men's spirits (30 for
+     * the weakest club up to 85 for the strongest, each man a seeded few points either side): still inside the bands.
+     */
+    @Test
+    void instantResultWithSpiritsSpreadLandsInsideTheBands() throws Exception {
+        assertInsideBands(MatchEngineCalibration.run(new InstantMatchEngine(), 1888, 12, clubs -> {
+            java.util.List<com.rndmodgames.futtoboru.data.Club> byStrength = new java.util.ArrayList<>(clubs);
+            byStrength.sort(java.util.Comparator.comparingDouble(MatchEngineCalibrationContractTest::squadLevel)
+                    .thenComparing(c -> c.getId()));
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng =
+                    com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(1888).fork("spirits");
+            for (int i = 0; i < byStrength.size(); i++) {
+                double mean = 30 + 55.0 * i / Math.max(1, byStrength.size() - 1);
+                for (com.rndmodgames.futtoboru.data.Player p : byStrength.get(i).getPlayers()) {
+                    if (p != null) {
+                        p.setSpirits(Math.max(0, Math.min(100, mean + (rng.nextDouble() - 0.5) * 10)));
+                    }
+                }
+            }
+        }));
+    }
+
+    private static double squadLevel(com.rndmodgames.futtoboru.data.Club club) {
+        java.util.List<com.rndmodgames.futtoboru.data.Player> fit =
+                com.rndmodgames.futtoboru.engine.team.TeamSheets.available(club);
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = com.rndmodgames.futtoboru.engine.team.TeamSelector
+                .bestSheet(club.getId(), fit, java.util.Map.of());
+        com.rndmodgames.futtoboru.engine.team.TeamStrength s = com.rndmodgames.futtoboru.engine.team.TeamStrength
+                .of(sheet, com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(club));
+        return s.attack() + s.defence();
+    }
+
     /**
      * The ECS engine takes about a second a match; a full season once, on Jenkins. E-19d: the adapter plays a result
      * nobody watches, so this is the data's low-rate {@code unwatched} clock with its own tuning.

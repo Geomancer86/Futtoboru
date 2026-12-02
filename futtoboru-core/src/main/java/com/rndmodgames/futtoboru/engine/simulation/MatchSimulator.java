@@ -51,7 +51,13 @@ public class MatchSimulator {
      *             the order the day's matches are played
      */
     public MatchSimulator(Futtoboru gameInstance, RandomSource root) {
-        this(gameInstance, root, MatchEngines.selected());
+        this(gameInstance, root, MatchEngines.forGame(playerClubIdOf(gameInstance.getCurrentGame())));
+    }
+
+    /** MATCH-02: the secretary's club, whose interval word follows his orders; null when he has none. */
+    private static Long playerClubIdOf(SaveGame game) {
+        Club mine = game != null ? game.getCurrentClub() : null;
+        return mine != null ? mine.getId() : null;
     }
 
     public MatchSimulator(Futtoboru gameInstance, RandomSource root, MatchEngine engine) {
@@ -285,6 +291,31 @@ public class MatchSimulator {
         return engine.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
+    /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
+    public boolean hasInterval() {
+        return engine instanceof InstantMatchEngine;
+    }
+
+    /**
+     * MATCH-02: the instant result of a prepared match with the secretary's own word at the interval ({@code said};
+     * null: his standing order), on the same stream as {@link #compute}: the first half is the same draw for draw,
+     * only the second half follows the word. AI sides' words are theirs as ever.
+     */
+    public MatchOutcome computeWithWord(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said) {
+        return computeAtInterval(p, said, java.util.Map.of());
+    }
+
+    /**
+     * MATCH-03: as {@link #computeWithWord}, with the secretary's calls on his men hurt in the first half
+     * ({@code calls} by person id; a man not named gets the trainer's advice).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        InstantMatchEngine instant = new InstantMatchEngine(
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls));
+        return instant.play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
     /**
      * The outcomes of a day's prepared matches, in the same order. The ECS engine (slow, pure per match) is computed in
      * parallel on a shared daemon pool of {@code min(matches, processors - 1)} threads; the instant engine, or a single
@@ -372,6 +403,13 @@ public class MatchSimulator {
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // MATCH-03: the injuries as the second half left them (the interval's call, a worsening), else as kicked off
+        match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
+        match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
+        // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
+        IntervalDecisions interval = outcome.interval();
+        match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
+        match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)

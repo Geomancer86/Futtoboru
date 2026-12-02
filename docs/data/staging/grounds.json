@@ -4243,5 +4243,339 @@
       "https://en.wikipedia.org/wiki/Pogo%C5%84_Lw%C3%B3w"
     ],
     "notes": "R-124: Capacity 'about 10,000' as printed without a year; opening year not read."
+  },
+  {
+    "id": "estadio-monumental-river-plate",
+    "name": "Estadio Monumental (River Plate)",
+    "opened": 1938,
+    "description": "River Plate's stadium at Av. Figueroa Alcorta 7597, Belgrano, Buenos Aires (coordinates -34.5453, -58.4497 from the es page), inaugurated in May 1938 and planned for 120,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+    ],
+    "notes": "R-129: Inauguration 25 May 1938 (lead) or 26 May (infobox and match record: River Plate 3-1 Peñarol); about 65,000 attended on 25 May and 68,000 on 26 May. Architects José Aslan and Héctor Ezcurra (1934 competition), cost ARS 4,000,000 (citation needed on the page); it opened horseshoe-shaped because the loan did not cover all the stands. Original capacity not printed (today 85,018; 30,000 after the 1958 stand)."
+  },
+  {
+    "id": "estadio-pacaembu",
+    "name": "Estadio do Pacaembu",
+    "opened": 1940,
+    "capacity": 70000,
+    "description": "Municipal stadium of São Paulo in the Pacaembu neighbourhood (coordinates 23°32'55\"S 46°39'54\"W, decimal -23.54861, -46.665), opened 27 April 1940 with Palestra Itália 6-2 Coritiba.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Estádio_do_Pacaembu"
+    ],
+    "notes": "R-129: Capacity 70,000 at opening per the lead of the pt page (today 25,500 for matches). Architects Escritório Técnico Ramos de Azevedo - Severo e Villares. Palestra Itália won its first official title there on 8 December 1940."
+  },
+  {
+    "id": "estadio-la-bombonera",
+    "name": "La Bombonera (Boca Juniors)",
+    "opened": 1940,
+    "description": "Boca Juniors' stadium at Brandsen 805, La Boca, Buenos Aires (coordinates -34.63565, -58.36465 from the es page), opened 25 May 1940.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+    ],
+    "notes": "R-129: Opened with a friendly won 2-0 against San Lorenzo on 25 May 1940; first official match 2 June 1940, 2-0 against Newell's Old Boys; architect Viktor Sulčič. Original capacity not printed (57,000 after 1996). Boca had used a wooden-plank ground at Brandsen y Del Crucero from 1924 to 1938."
+  },
+  {
+    "id": "estadio-brandsen-y-del-crucero",
+    "name": "Estadio de Brandsen y Del Crucero (Boca Juniors)",
+    "opened": 1924,
+    "capacity": 25000,
+    "description": "Boca Juniors' wooden-plank ground at Brandsen y Del Crucero, La Boca, Buenos Aires, used from 1924 to 1938; staged Brazil 6-4 Chile on 3 January 1937 (Copa América).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1937"
+    ],
+    "notes": "R-129: Capacity 25,000 from the 1937 tournament page; the opening year 1924 and the use until 1938 from the Boca stadium page (which gives no capacity)."
+  },
+  {
+    "id": "estadio-italiano-santiago",
+    "name": "Estadio Italiano (Audax Italiano)",
+    "opened": 1928,
+    "capacity": 10000,
+    "description": "Audax Italiano's stadium in Santiago, inaugurated 29 June 1928 for 10,000 spectators.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Audax_Italiano"
+    ],
+    "notes": "R-129: Opening date and capacity from the Audax Italiano page; from its professional debut in 1933 the club also played at Santa Laura and the Campos de Sports de Ñuñoa, and from 1938 at the Estadio Nacional. Street address and coordinates not read."
+  },
+  {
+    "id": "estadio-telmo-carbajo",
+    "name": "Estadio Telmo Carbajo (Atlético Chalaco)",
+    "opened": 1927,
+    "description": "Callao ground long used by Atlético Chalaco, inaugurated 12 December 1927 (infobox of the club page).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Chalaco"
+    ],
+    "notes": "R-129: Opening date from the infobox as relayed in the lane's read of the Chalaco page; capacity and coordinates not read."
+  },
+  {
+    "id": "estadio-adriano-irala",
+    "name": "Estadio Dr. Adriano Irala (Cerro Porteño)",
+    "description": "Cerro Porteño's headquarters in Asunción, named Estadio Dr. Adriano Irala after the death of the club president on 18 August 1933.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Cerro_Porteño"
+    ],
+    "notes": "R-129: Name from the Cerro Porteño page; the page does not say when the ground opened; capacity and coordinates not read."
+  },
+  {
+    "id": "parc-des-princes-1932",
+    "name": "Parc des Princes (1932 stadium)",
+    "opened": 1932,
+    "capacity": 40000,
+    "ownedByClub": false,
+    "description": "Paris stadium rebuilt on the Parc des Princes velodrome site and opened on 23 April 1932; Red Star, Racing and Stade Français shared it until 1966.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_des_Princes"
+    ],
+    "notes": "R-130: capacity 40,000 including 26,000 seats and owner the Council of Paris (page); tenants Red Star (first game 4-2 v Athletic Bilbao on 9 October 1932), Racing (first league match 23 October 1932) and Stade Français. 1938 World Cup: Switzerland v Germany (4 June, replay 9 June) and the Hungary v Sweden semi-final (16 June). No coordinates on the page; architect not given for 1932. The earlier velodrome is staged as parc-des-princes-velodrome."
+  },
+  {
+    "id": "stade-velodrome-marseille",
+    "name": "Stade Vélodrome (Marseille)",
+    "opened": 1937,
+    "ownedByClub": false,
+    "description": "Marseille stadium opened on 13 June 1937 (architect Henri Ploquin), home of Olympique de Marseille.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_V%C3%A9lodrome"
+    ],
+    "notes": "R-130: owner the city of Marseille; tenant Olympique de Marseille from 1937. Coordinates on the page 43.26972 N, 5.39583 E. Capacity in 1938 not stated; 1938 World Cup matches Italy 2-1 Norway (5 June) and the Italy 2-1 Brazil semi-final (16 June)."
+  },
+  {
+    "id": "parc-lescure-bordeaux",
+    "name": "Parc Lescure (Bordeaux)",
+    "opened": 1938,
+    "capacity": 25000,
+    "ownedByClub": false,
+    "description": "Bordeaux stadium on a cycle track opened on 30 March 1924, rebuilt as a stadium opened on 12 June 1938 (architects Jacques d'Welles and Raoul Jourde).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parc_Lescure"
+    ],
+    "notes": "R-130: capacity 25,000 originally (1938); owner the city of Bordeaux; tenants Girondins de Bordeaux from 1938. Coordinates on the page 44.82917 N, 0.59778 W. The page lists the 12 June 1938 Brazil v Czechoslovakia quarter-final (22,021) as played there although it gives 12 June as the opening of the rebuilt stadium; the replay (14 June, 18,141) and the third-place match (19 June, 12,000) followed."
+  },
+  {
+    "id": "stade-de-la-meinau",
+    "name": "Stade de la Meinau (Strasbourg)",
+    "opened": 1914,
+    "capacity": 30000,
+    "ownedByClub": false,
+    "description": "Strasbourg stadium opened in 1914 (completed 1921), home of RC Strasbourg from 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_de_la_Meinau"
+    ],
+    "notes": "R-130: owner the town of Strasbourg; 30,000 on completion in 1921 (no 1938 figure); coordinates 48.56000 N, 7.75500 E. 1938 World Cup: Brazil 6-5 Poland a.e.t. on 5 June (13,452 on the knockout page)."
+  },
+  {
+    "id": "stade-chapou-toulouse",
+    "name": "Stade du T.O.E.C. (Stade Chapou), Toulouse",
+    "opened": 1908,
+    "capacity": 15000,
+    "ownedByClub": false,
+    "description": "Toulouse stadium of the T.O.E.C. club, opened in 1908 and renovated in 1922, later named Stade Chapou; demolished in 1965.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Chapou",
+      "https://en.wikipedia.org/wiki/Stadium_Municipal"
+    ],
+    "notes": "R-130: capacity 15,000; tenants Toulouse olympique employes club (rugby, 1912-65) and Toulouse FC (1937-49); coordinates 43.60861 N, 1.41917 E (43 36 31 N, 1 25 9 E on the page). Used in 1938 because the new Stadium Municipal was still unfinished: Cuba v Romania 3-3 (5 June, 7,000) and the replay 2-1 (9 June, 8,000)."
+  },
+  {
+    "id": "stade-jules-deschaseaux-le-havre",
+    "name": "Stade Jules Deschaseaux (Le Havre)",
+    "opened": 1932,
+    "capacity": 16382,
+    "ownedByClub": false,
+    "description": "Le Havre stadium opened in 1932, home of Le Havre AC until 2012 (called Stade municipal in 1938).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Jules_Deschaseaux"
+    ],
+    "notes": "R-130: capacity 16,382 (page infobox, today); tenant Le Havre AC 1932-2012; coordinates 49 30 07 N, 0 10 16 E. 1938 World Cup: Czechoslovakia 3-0 Netherlands a.e.t. on 5 June (11,000)."
+  },
+  {
+    "id": "stade-auguste-delaune-reims",
+    "name": "Vélodrome Municipal (Stade Auguste-Delaune), Reims",
+    "opened": 1935,
+    "ownedByClub": false,
+    "description": "Reims stadium opened on 2 June 1935, called Stade Municipal 1935-45 (the page does not clearly say it is the Vélodrome Municipal of 1938).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Auguste-Delaune"
+    ],
+    "notes": "R-130: owner the city of Reims; tenant Stade de Reims from 1935; capacity today 21,029 (none for 1938); coordinates 49 14 48 N, 4 1 30 E. 1938 World Cup: Hungary 6-0 Dutch East Indies on 5 June (9,000). Match venue name \"Vélodrome Municipal\" as on the knockout page; identification with this ground is the page navbox only."
+  },
+  {
+    "id": "stade-victor-boucquey-lille",
+    "name": "Stade Victor Boucquey (Lille)",
+    "opened": 1902,
+    "capacity": 15000,
+    "description": "Lille stadium opened in 1902, home of Olympique Lillois (1907-44) and Lille OSC (1944-74); demolished in 1975.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Victor_Boucquey"
+    ],
+    "notes": "R-130: capacity 15,000; coordinates 50 38 15 N, 3 2 10 E; owner not stated. 1938 World Cup: Hungary 2-0 Switzerland quarter-final on 12 June (15,000)."
+  },
+  {
+    "id": "stade-du-fort-carre-antibes",
+    "name": "Stade du Fort Carré (Antibes)",
+    "opened": 1935,
+    "capacity": 7000,
+    "description": "Antibes stadium opened in 1935 (renovated 1945), home of FC Antibes.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_du_Fort-Carr%C3%A9"
+    ],
+    "notes": "R-130: capacity 7,000; coordinates 43.59083 N, 7.12556 E; owner not stated. 1938 World Cup: Sweden 8-0 Cuba quarter-final on 12 June (7,000)."
+  },
+  {
+    "id": "mestalla-valencia",
+    "name": "Estadio de Mestalla",
+    "opened": 1923,
+    "description": "Valencia CF's ground, inaugurated on 20 May 1923 with a friendly against Levante; host of the 1929 and 1936 Copa finals and of the play-off of 26 November 1939.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valencia_CF",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929"
+    ],
+    "notes": "R-133: capacity and coordinates not read. Badly damaged in the Civil War and used as a concentration camp and a junk warehouse (Valencia page)."
+  },
+  {
+    "id": "mendizorroza-vitoria",
+    "name": "Mendizorroza",
+    "opened": 1924,
+    "capacity": 8000,
+    "description": "Deportivo Alavés's ground in Vitoria-Gasteiz, opened in 1924 (Alavés page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1930-31"
+    ],
+    "notes": "R-133: 8,000 is the capacity the es.wikipedia 1930-31 page prints for that season. Coordinates not read."
+  },
+  {
+    "id": "patronato-obrero-sevilla",
+    "name": "Patronato Obrero",
+    "description": "Betis's ground in Seville in the La Liga seasons 1932-33 to 1939-40 as the league pages name it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read; the Betis page itself names the Estadio de la Exposición (now Benito Villamarín) and not Patronato Obrero."
+  },
+  {
+    "id": "nervion-sevilla",
+    "name": "Nervión",
+    "description": "Sevilla FC's ground, named Nervión on the La Liga pages of 1934-35 to 1939-40; the 1929 relegation play-off was also played there (R-108).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "buenavista-oviedo",
+    "name": "Buenavista",
+    "description": "Real Oviedo's ground in the La Liga seasons 1933-34 to 1935-36; wrecked in the Civil War, so Oviedo could not play in 1939-40.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_La_Liga",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga",
+      "https://en.wikipedia.org/wiki/Real_Oviedo"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read. The Oviedo page says Franco's troops used the stadium as an ammunition dump and the pitch was unplayable for 1939-40."
+  },
+  {
+    "id": "bardin-alicante",
+    "name": "Estadio Bardín",
+    "opened": 1932,
+    "description": "Hércules's ground in Alicante, opened on 18 September 1932 with a friendly against Real Madrid.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9rcules_CF",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+    ],
+    "notes": "R-133: capacity and coordinates not read."
+  },
+  {
+    "id": "san-juan-pamplona",
+    "name": "San Juan",
+    "description": "Osasuna's ground in Pamplona in the 1935-36 La Liga as the league page names it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "balaidos-vigo",
+    "name": "Balaídos",
+    "description": "Celta's ground in Vigo, named on the 1939-40 La Liga page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "torrero-zaragoza",
+    "name": "Torrero",
+    "description": "Real Zaragoza's ground in Zaragoza (El Torrero) until La Romareda opened on 8 September 1957 (Zaragoza page); named on the 1939-40 La Liga page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga",
+      "https://en.wikipedia.org/wiki/Real_Zaragoza"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "montjuic-barcelona",
+    "name": "Estadio de Montjuïc",
+    "description": "Barcelona stadium that hosted the Copa finals of 1930, 1933, 1934 and 1939 (es.wikipedia Copa pages).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1930",
+      "https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1933",
+      "https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1934",
+      "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1939"
+    ],
+    "notes": "R-133: opening date, capacity and coordinates not read (the 1939 final drew 60,000)."
+  },
+  {
+    "id": "campo-de-vallecas-madrid",
+    "name": "Campo de Vallecas",
+    "description": "Ground the es.wikipedia 1939-40 page gives for Atlético Aviación (with some matches at Chamartín); the Atlético page names the Ronda de Vallecas as the club's original ground.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a_1939-40",
+      "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid"
+    ],
+    "notes": "R-133: the en.wikipedia 1939-40 page gives Chamartín instead; opening date, capacity and coordinates not read."
+  },
+  {
+    "id": "estadio-nacional-santiago-chile",
+    "name": "Estadio Nacional (Santiago)",
+    "opened": 1938,
+    "description": "Chile's national stadium in Ñuñoa, Santiago (coordinates -33.464444, -70.610556 from the es page), opened on 3 December 1938 with a gymnastics display and a parade of sports federations and clubs; first match the next day, a friendly Colo-Colo v São Cristóvão. Designed by Ricardo Muller, Aníbal Fuente-Alba and Alberto Cormatches within Karl Brunner's metropolitan plan. Original capacity 70,000 (capacity section).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos"
+    ],
+    "notes": "R-135: venue of every match of the 1941 and 1945 South American Championships; the Copa pages print a capacity of 48,665 (1941) and 65,000 (1945) against the 70,000 of the stadium page; no per-match detail on the stadium page."
+  },
+  {
+    "id": "layer-road-colchester",
+    "name": "Layer Road",
+    "description": "Colchester United's ground, built in 1910 (the page gives no opening date); Colchester United's home until the Community Stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colchester_United_F.C."
+    ],
+    "notes": "R-136: record 19,072 v Reading (FA Cup first round, 27 Nov 1948, abandoned after 35 minutes in fog); capacity cut to 4,900 after the Bradford City and Heysel disasters. Coordinates not read.",
+    "opened": 1910,
+    "ownedByClub": true
+  },
+  {
+    "id": "old-show-ground-scunthorpe",
+    "name": "Old Show Ground",
+    "description": "Scunthorpe United's home from 1899 to 1988 (Glanford Park opened in 1988).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scunthorpe_United_F.C."
+    ],
+    "notes": "R-136: record 23,935 v Portsmouth (FA Cup fourth round, 30 January 1954); opening date and capacity not on the page. Coordinates not read.",
+    "opened": 1899
+  },
+  {
+    "id": "gay-meadow-shrewsbury",
+    "name": "Gay Meadow",
+    "description": "Shrewsbury Town's ground from 1910 to 2007.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C."
+    ],
+    "notes": "R-136: the club page gives 1910 as the move there and no exact opening date, capacity or record; earlier grounds: Racecourse, Monkmoor (1886-89), Ambler's Field, Copthorne (1889-93, staged as amblers-field-shrewsbury), Sutton Lane, Sutton Farm (1893-95), Barracks Ground, Copthorne (1895-1910). Over 14,000 attended a match v Exeter City on 17 May 1979 (not called a record). Coordinates not read.",
+    "opened": 1910
   }
 ]

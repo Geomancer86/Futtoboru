@@ -9,6 +9,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.data.IntervalWord;
+import com.rndmodgames.futtoboru.engine.simulation.IntervalWords;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.Match;
@@ -116,8 +118,15 @@ public final class MatchVoices {
      *                ({@code regular_missing:Ross})
      * @param word    the word to the men ({@link DressingRoomWord}), null when none
      * @param hurt    the side's men hurt in the match
+     * @param interval MATCH-02: the side's word at the interval ({@code IntervalWord}), null when none
      */
-    public record Bench(boolean home, String captain, List<String> why, Orders orders, String word, List<Hurt> hurt) {
+    public record Bench(boolean home, String captain, List<String> why, Orders orders, String word, List<Hurt> hurt,
+            IntervalWord interval) {
+
+        /** With no word at the interval. */
+        public Bench(boolean home, String captain, List<String> why, Orders orders, String word, List<Hurt> hurt) {
+            this(home, captain, why, orders, word, hurt, null);
+        }
     }
 
     /**
@@ -210,7 +219,7 @@ public final class MatchVoices {
         // MD-01h: the change of ends, the captain and the trainer
         VARIANTS.put("ends", 2);
         for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
-                "regular_missing", "bold_shape", "ahead", "level", "behind" }) {
+                "regular_missing", "bold_shape", "low_spirits", "good_heart", "ahead", "level", "behind" }) {
             VARIANTS.put("cap_half_" + t, 2);
         }
         for (String t : new String[] { "kept", "changed", "none" }) {
@@ -220,11 +229,16 @@ public final class MatchVoices {
             VARIANTS.put("cap_full_" + t, 2);
         }
         for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
-                "regular_missing", "bold_shape" }) {
+                "regular_missing", "bold_shape", "low_spirits", "good_heart" }) {
             VARIANTS.put("cap_why_" + t, 1);
         }
         for (String t : new String[] { DressingRoomWord.STEADY, DressingRoomWord.MORE, DressingRoomWord.TOWN }) {
             VARIANTS.put("cap_word_" + t, 2);
+        }
+        // MATCH-02: the captain on his word at the interval
+        for (String t : new String[] { "tight", "attack", "steady" }) {
+            VARIANTS.put("cap_interval_" + t + "_worked", 1);
+            VARIANTS.put("cap_interval_" + t + "_failed", 1);
         }
         // MD-01i: the reporter tells a man hurt at its minute
         VARIANTS.put("injury_off", 3);
@@ -362,7 +376,8 @@ public final class MatchVoices {
                 }
             }
         }
-        return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurtOf(match, club, home));
+        return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurtOf(match, club, home),
+                IntervalWord.parse(home ? match.getHomeIntervalWord() : match.getAwayIntervalWord()));
     }
 
     /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
@@ -381,8 +396,13 @@ public final class MatchVoices {
             if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
                 continue;
             }
-            hurt.add(new Hurt(i.getMinute(), i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null,
-                    i.getKindEnum(), i.getReturnedMinute(), i.getDaysOut() != null ? i.getDaysOut() : 0));
+            String name = i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null;
+            hurt.add(new Hurt(i.getMinute(), name, i.getKindEnum(), i.getReturnedMinute(),
+                    i.getDaysOut() != null ? i.getDaysOut() : 0));
+            if (i.getWorsenedMinute() != null) {
+                // MATCH-03: kept on after the interval, his injury got worse and he was carried off
+                hurt.add(new Hurt(i.getWorsenedMinute(), name, InjuryKind.CARRIED_OFF, null, 0));
+            }
         }
         hurt.sort(Comparator.comparingInt(Hurt::minute));
         return hurt;
@@ -399,7 +419,7 @@ public final class MatchVoices {
     }
 
     /** a man's surname, his name when he has none, null without a person */
-    private static String surname(Player p) {
+    public static String surname(Player p) {
         if (p.getPerson() == null) {
             return null;
         }
@@ -677,6 +697,15 @@ public final class MatchVoices {
                 if (DressingRoomWord.isKind(b.word()) && !DressingRoomWord.NOTHING.equals(b.word())) {
                     add(end, O_CAPTAIN_FULL, Voice.CAPTAIN, side, pick("cap_word_" + b.word(), end, b.captain()));
                 }
+                // MATCH-02: whether the word at the interval worked, by the second half alone
+                int secondFor = fm - (b.home() ? halfHome : halfAway);
+                int secondAgainst = ft - (b.home() ? halfAway : halfHome);
+                Boolean worked = IntervalWords.worked(b.interval(), secondFor, secondAgainst);
+                if (worked != null) {
+                    add(end, O_CAPTAIN_FULL, Voice.CAPTAIN, side, pick("cap_interval_"
+                            + b.interval().name().toLowerCase(java.util.Locale.ROOT) + (worked ? "_worked" : "_failed"),
+                            end, b.captain()));
+                }
             }
             add(HALF, O_TRAINER, Voice.TRAINER, side, trainerHalf(hurt, jaded));
             add(end, O_TRAINER_FULL, Voice.TRAINER, side, trainerFull(hurt, jaded, end));
@@ -698,6 +727,8 @@ public final class MatchVoices {
                         }
                         break;
                     case MatchWhy.JADED:
+                    case MatchWhy.LOW_SPIRITS:
+                    case MatchWhy.GOOD_HEART:
                     case MatchWhy.STRONGER:
                     case MatchWhy.WEAKER:
                     case MatchWhy.BOLD_SHAPE:

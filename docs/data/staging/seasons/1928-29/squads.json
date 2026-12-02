@@ -207,8 +207,47 @@
       "johann-horvath-1903",
       "ferdinand-wesely-1897",
       "anton-witschel-1865",
-      "richard-kuthan-1891"
+      "richard-kuthan-1891",
+      "franz-griftner-1865",
+      "walter-feigl-1906",
+      "leopold-czejka-1903",
+      "toni-witschel-1865",
+      "josef-fruhwirth-1907",
+      "johann-luef-1905",
+      "matthias-kaburek-1911",
+      "mika-babic-1865",
+      "hans-kaburek-1865",
+      "franz-smistik-1865",
+      "wilhelm-cernic-1865"
     ],
-    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1928, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1928, both legs), not a full squad; calendar and season per the club's league (final played in autumn). R-132: the champions of the Austrian championship 1928/29 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Eduard Bauer; Ferdinand Wesely captain. Table top 3: 1 Rapid 33 pts; 2 Admira 30 pts; 3 Wiener AC 30 pts. Top scorer Anton Schall (Admira, 21). Valchar and Schneider are printed with surnames only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1928/29"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "erno-nemeth-1906",
+      "gyula-mandi-1899",
+      "ferenc-kocsis-1865",
+      "lajos-weber-1904",
+      "gabor-kleber-1901",
+      "josef-schneider-1901",
+      "moric-haar-1901",
+      "gyorgy-molnar-1901",
+      "jeno-kalmar-1908",
+      "gyorgy-skvarek-1903",
+      "ferenc-hirzer-1902",
+      "jozsef-ujvari-1904",
+      "zoltan-opata-1900",
+      "bela-rebro-1901",
+      "iuliu-baratky-1910",
+      "istvan-jeckl-1907",
+      "janos-nagy-1903",
+      "gusztav-sebes-1906",
+      "ferenc-feher-1902",
+      "henrik-nadler-1901",
+      "lorinc-tritz-1902",
+      "gabor-urbancsik-1907"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1928-29 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Béla Révész. Table top 3 as printed: 1 Hungaria 22-16-5-1 76-24 37 pts; 2 Ferencvaros 36 pts; 3 Ujpest 30 pts; 4 Bocskai 25 pts. Top scorer: József Takács II (Ferencvaros, 41 goals). Source: https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
   }
 ]
