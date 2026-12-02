@@ -7,10 +7,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS lane A: PT1-05 back to the match preview + PT1-07 mouse Back button (navigation) | WORKSTATION | `ws/PT1-nav` | 2026-12-01 |
-| WS lane B: PT1-11 ticker Skip does nothing + PT1-08 the draw on the single main button (match-day flow) | WORKSTATION | `ws/PT1-flow` | 2026-12-01 |
-| WS lane C: PT1-06 help line on every setting + PT1-04 candidates' trainer view: key words bold, a rating whose precision follows the observer | WORKSTATION | `ws/PT1-help` | 2026-12-01 |
-| WS design: RET-02 retained list redesign (PT1-09/10) + MD-01 match day experience (PT1-07 pre-match, PT1-12 watched match) — Fable, docs | WORKSTATION | `ws/PT1-design` | 2026-12-01 |
+| WS lane A (D45): CAL-01 ECS engine inside the E-20 bands (goals ~4.45, H/D/A ~59/17/24), from the parked ws/CAL-01-ecs-goals | WORKSTATION | `ws/CAL-01b` | 2026-12-02 |
+| WS lane B (D45): MD-02a+c+e watch screen: scoreboard over the pitch, feed level key/extended/full, stats at any moment | WORKSTATION | `ws/MD-02-viewer1` | 2026-12-02 |
+| WS lane C: RET-02a retained list closed state (no dead buttons outside 16-30 April; PT1-10) | WORKSTATION | `ws/RET-02a` | 2026-12-02 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | SCT-03 AI clubs choose signings and retentions through their judges' estimates, not true ability (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/SCT-03` | 2026-12-01 |
