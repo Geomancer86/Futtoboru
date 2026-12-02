@@ -1,0 +1,38 @@
+[
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "bert-williams-1920",
+      "roy-pritchard-1925",
+      "terry-springthorpe-1923",
+      "billy-crook-1926",
+      "bill-shorthouse-1922",
+      "billy-wright-1924",
+      "johnny-hancocks-1919",
+      "sammy-smyth-1925",
+      "jesse-pye-1919",
+      "jimmy-dunn-1923",
+      "jimmy-mullen-1923"
+    ],
+    "ground": "molineux",
+    "notes": "R-136: The XI of the 1949 FA Cup final only (marked); winners 3-1; manager Stan Cullis; Billy Wright captain; 6th in the First Division (46 points). The page prints shirt numbers only."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-bradley-1925",
+      "ted-jelly-1921",
+      "sandy-scott-1922",
+      "walter-harrison-1923",
+      "norman-plummer-1924",
+      "johnny-king-1926",
+      "mal-griffiths-1919",
+      "jack-lee-1920",
+      "jimmy-harrison-1921",
+      "ken-chisholm-1925",
+      "charlie-adam-1919"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-136: Leicester City (staged under the club id leicester-fosse: no 'leicester-city' id exists in staging). The XI of the 1949 FA Cup final only (marked); runners-up; manager Johnny Duncan; Norman Plummer captain; 19th in the Second Division (36 points). Ian McGraw (broken finger) and Don Revie (nose) were absent."
+  }
+]

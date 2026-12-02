@@ -1,0 +1,37 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "jack-crompton-1921",
+      "johnny-carey-1919",
+      "john-aston-1921",
+      "john-anderson-1921",
+      "allenby-chilton-1918",
+      "henry-cockburn-1921",
+      "jimmy-delaney-1914",
+      "johnny-morris-1923",
+      "jack-rowley-1920",
+      "stan-pearson-1919",
+      "charlie-mitten-1921"
+    ],
+    "notes": "R-136: Manchester United (staged under the club id newton-heath: no 'manchester-united' id exists in staging, see RESEARCH). The XI of the 1948 FA Cup final only (marked: not the whole squad); winners 4-2; manager Matt Busby; Johnny Carey captain; 2nd in the First Division (52 points). Ground not set: the page read does not name the club's home ground."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "joe-robinson-1919",
+      "eddie-shimwell-1920",
+      "john-crosland-1922",
+      "harry-johnston-1919",
+      "eric-hayward-1917",
+      "hugh-kelly-1865",
+      "stanley-matthews-1915",
+      "alex-munro-1912",
+      "stan-mortensen-1921",
+      "george-dick-1921",
+      "walter-rickett-1917"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-136: The XI of the 1948 FA Cup final only (marked); runners-up; manager Joe Smith; Harry Johnston captain; 9th in the First Division (44 points)."
+  }
+]
