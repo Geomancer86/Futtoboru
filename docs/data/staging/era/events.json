@@ -98456,5 +98456,987 @@
       "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
     ],
     "notes": "R-146: France 5-2 Netherlands, 10 December 1950, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1924-0113-allsvenskan-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-01-13",
+    "effective": "1924-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-0113-allsvenskan-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan founded on 13 January 1924 at a meeting of clubs in Stockholm to set up a nationwide series; the first league was a single table of twelve clubs. Per the en page the winners of 1924-25 to 1929-30 were given gold medals as league champions, but the Swedish champion title went to the winner of Svenska Masterskapet until 1925, to no one from 1926 to 1930, and to the Allsvenskan winner from 1931."
+  },
+  {
+    "id": "press-1925-svenska-masterskapet-champions-1896-1925",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-10-01",
+    "effective": "1925-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-svenska-masterskapet-champions-1896-1925",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Svenska_M%C3%A4sterskapet",
+      "https://en.wikipedia.org/wiki/%C3%96rgryte_IS"
+    ],
+    "notes": "R-149: Svenska Masterskapet, the Swedish championship cup tournament, winners and runners-up 1896-1925 (the last cup champions before Allsvenskan decided the title from 1931): 1896 Örgryte IS (runners-up IS Idrottens Vänner); 1897 Örgryte IS (Örgryte IS 2); 1898 Örgryte IS (AIK); 1899 Örgryte IS (Göteborgs FF); 1900 AIK (Örgryte IS); 1901 AIK (Örgryte IS 2); 1902 Örgryte IS (Jönköpings AIF); 1903 Göteborgs IF (Göteborgs FF); 1904 Örgryte IS (Djurgårdens IF); 1905 Örgryte IS (IFK Stockholm); 1906 Örgryte IS (Djurgårdens IF); 1907 Örgryte IS (IFK Uppsala); 1908 IFK Göteborg (IFK Uppsala); 1909 Örgryte IS (Djurgårdens IF); 1910 IFK Göteborg (Djurgårdens IF); 1911 AIK (IFK Uppsala); 1912 Djurgårdens IF (Örgryte IS); 1913 Örgryte IS (Djurgårdens IF); 1914 AIK (Hälsingborgs IF); 1915 Djurgårdens IF (Örgryte IS); 1916 AIK (Djurgårdens IF); 1917 Djurgårdens IF (AIK); 1918 IFK Göteborg (Hälsingborgs IF); 1919 GAIS (Djurgårdens IF); 1920 Djurgårdens IF (IK Sleipner); 1921 IFK Eskilstuna (IK Sleipner); 1922 GAIS (Hammarby IF); 1923 AIK (IFK Eskilstuna); 1924 Fässbergs IF (IK Sirius); 1925 Brynäs IF (BK Derby). Titles: Örgryte IS 11 (1896-99, 1902, 1904-07, 1909, 1913), AIK 6, Djurgårdens IF 4, IFK Göteborg 3, GAIS 2, Göteborgs IF, IFK Eskilstuna, Fässbergs IF and Brynäs IF 1 each. The page prints no final scores or venues."
+  },
+  {
+    "id": "press-1925-0501-allsvenskan-gais-champions-1924-25",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-01",
+    "effective": "1925-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-0501-allsvenskan-gais-champions-1924-25",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1924-25: GAIS champion with 38 points, 12 clubs. Top scorer: Filip Johansson (IFK Göteborg), 39 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (542); wins equal losses (109)): 1 GAIS 17-4-1 63-16 38; 2 IFK Göteborg 16-4-2 87-30 36; 3 Örgryte IS 15-5-2 67-17 35; 4 Hälsingborgs IF 12-4-6 50-29 28; 5 AIK 12-0-10 57-38 24; 6 Landskrona BoIS 7-6-9 30-52 20; 7 IK Sleipner 7-4-11 37-49 18; 8 IFK Norrköping 8-1-13 27-49 17; 9 IFK Eskilstuna 6-4-12 41-58 16; 10 IFK Malmö 5-5-12 39-55 15; 11 Västerås IK 2-5-15 21-66 9; 12 Hammarby IF 2-4-16 23-83 8."
+  },
+  {
+    "id": "press-1926-0501-allsvenskan-orgryte-is-champions-1925-26",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-01",
+    "effective": "1926-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-0501-allsvenskan-orgryte-is-champions-1925-26",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1925-26: Örgryte IS champion with 35 points, 12 clubs. Top scorer: Carl-Erik Holmberg (Örgryte IS), 29 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (603); wins equal losses (105)): 1 Örgryte IS 15-5-2 75-33 35; 2 GAIS 16-2-4 67-20 34; 3 IFK Göteborg 13-7-2 65-27 33; 4 Hälsingborgs IF 15-2-5 75-36 32; 5 AIK 7-7-8 45-50 21; 6 IFK Norrköping 9-2-11 47-57 20; 7 Landskrona BoIS 7-4-11 56-67 18; 8 IK Sleipner 8-2-12 40-52 18; 9 IFK Eskilstuna 6-5-11 40-63 17; 10 IFK Uddevalla 4-8-10 31-49 16; 11 IFK Malmö 4-6-12 30-66 14; 12 IK City 1-4-17 32-83 6."
+  },
+  {
+    "id": "press-1927-0501-allsvenskan-gais-champions-1926-27",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-06-01",
+    "effective": "1927-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0501-allsvenskan-gais-champions-1926-27",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1926-27: GAIS champion with 36 points, 12 clubs. Top scorer: Albert Olsson (GAIS), 24 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (544); wins equal losses (113)): 1 GAIS 16-4-2 70-25 36; 2 IFK Göteborg 16-1-5 58-27 33; 3 Hälsingborgs IF 16-0-6 74-34 32; 4 Örgryte IS 13-3-6 43-30 29; 5 AIK 10-3-9 38-36 23; 6 IK Sleipner 9-2-11 44-42 20; 7 IFK Eskilstuna 7-5-10 51-61 19; 8 IFK Norrköping 6-6-10 35-50 18; 9 Landskrona BoIS 7-2-13 36-56 16; 10 IF Elfsborg 6-4-12 33-60 16; 11 Westermalm 5-4-13 35-58 14; 12 IFK Uddevalla 2-4-16 27-65 8."
+  },
+  {
+    "id": "press-1928-0501-allsvenskan-orgryte-is-champions-1927-28",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-01",
+    "effective": "1928-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0501-allsvenskan-orgryte-is-champions-1927-28",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1927-28: Örgryte IS champion with 33 points, 12 clubs. Top scorer: Carl-Erik Holmberg, 27 goals (the page lists Hälsingborgs IF in the infobox and Örgryte IS in the top scorers table). Örgryte IS and Hälsingborgs IF finished level on 33 points; the page lists Örgryte IS first. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (564); wins equal losses (105)): 1 Örgryte IS 14-5-3 69-29 33; 2 Hälsingborgs IF 14-5-3 64-27 33; 3 GAIS 11-6-5 45-29 28; 4 IFK Göteborg 10-6-6 39-33 26; 5 IF Elfsborg 10-3-9 48-35 23; 6 IK Sleipner 8-5-9 50-44 21; 7 AIK 8-4-10 49-47 20; 8 IFK Norrköping 6-7-9 36-63 19; 9 Landskrona BoIS 8-2-12 49-52 18; 10 IFK Eskilstuna 7-4-11 42-65 18; 11 Djurgårdens IF 4-6-12 43-66 14; 12 Stattena IF 5-1-16 30-74 11."
+  },
+  {
+    "id": "press-1929-0501-allsvenskan-halsingborgs-if-champions-1928-29",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-06-01",
+    "effective": "1929-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0501-allsvenskan-halsingborgs-if-champions-1928-29",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1928-29: Hälsingborgs IF champion with 35 points, 12 clubs. Top scorer: Harry Lundahl (Hälsingborgs IF), 31 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (574); wins equal losses (112)): 1 Hälsingborgs IF 16-3-3 89-35 35; 2 Örgryte IS 15-3-4 71-41 33; 3 IFK Göteborg 14-4-4 56-34 32; 4 IK Sleipner 11-3-8 54-49 25; 5 GAIS 9-4-9 47-43 22; 6 IF Elfsborg 8-3-11 41-54 19; 7 Landskrona BoIS 8-2-12 37-47 18; 8 IFK Malmö 8-2-12 32-47 18; 9 AIK 7-3-12 47-55 17; 10 IFK Norrköping 4-8-10 25-33 16; 11 IFK Eskilstuna 7-2-13 41-74 16; 12 Westermalm 5-3-14 34-62 13."
+  },
+  {
+    "id": "press-1930-0501-allsvenskan-halsingborgs-if-champions-1929-30",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-06-01",
+    "effective": "1930-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0501-allsvenskan-halsingborgs-if-champions-1929-30",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1929-30: Hälsingborgs IF champion with 31 points, 12 clubs. Top scorer: Harry Lundahl (Hälsingborgs IF), 26 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (585); wins equal losses (108)): 1 Hälsingborgs IF 13-5-4 78-33 31; 2 IFK Göteborg 12-6-4 67-28 30; 3 IK Sleipner 12-5-5 48-37 29; 4 GAIS 11-6-5 46-31 28; 5 AIK 10-6-6 52-35 26; 6 Örgryte IS 12-2-8 59-43 26; 7 Landskrona BoIS 8-4-10 54-56 20; 8 IF Elfsborg 8-4-10 45-49 20; 9 Sandvikens IF 8-1-13 39-56 17; 10 IFK Malmö 6-4-12 37-59 16; 11 IFK Norrköping 5-2-15 32-77 12; 12 Stattena IF 3-3-16 28-81 9."
+  },
+  {
+    "id": "press-1931-0501-allsvenskan-gais-champions-1930-31",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-06-01",
+    "effective": "1931-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0501-allsvenskan-gais-champions-1930-31",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1930-31: GAIS champion with 36 points, 12 clubs. Top scorer: John \"Long-John\" Nilsson (GAIS), 26 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (582); wins equal losses (111)): 1 GAIS 16-4-2 70-34 36; 2 AIK 12-6-4 67-41 30; 3 IFK Göteborg 13-4-5 45-31 30; 4 Hälsingborgs IF 12-2-8 55-43 26; 5 Landskrona BoIS 11-1-10 47-49 23; 6 IFK Malmö 9-4-9 42-55 22; 7 Örgryte IS 8-5-9 45-46 21; 8 IK Sleipner 7-3-12 53-54 17; 9 IFK Eskilstuna 6-3-13 45-58 15; 10 IF Elfsborg 6-3-13 39-59 15; 11 Redbergslid 5-5-12 35-60 15; 12 Sandvikens IF 6-2-14 39-52 14."
+  },
+  {
+    "id": "press-1932-0501-allsvenskan-aik-champions-1931-32",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-06-01",
+    "effective": "1932-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0501-allsvenskan-aik-champions-1931-32",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1931-32: AIK champion with 33 points, 12 clubs. Top scorer: Carl-Erik Holmberg (Örgryte IS), 29 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (535); wins equal losses (97)): 1 AIK 12-9-1 58-33 33; 2 Örgryte IS 13-5-4 67-37 31; 3 GAIS 11-8-3 45-29 30; 4 IFK Göteborg 11-4-7 47-34 26; 5 IFK Eskilstuna 9-5-8 50-44 23; 6 IK Sleipner 8-6-8 41-35 22; 7 IF Elfsborg 8-6-8 38-35 22; 8 Hälsingborgs IF 9-3-10 45-44 21; 9 Malmö FF 6-4-12 48-68 16; 10 Landskrona BoIS 4-8-10 35-58 16; 11 IFK Malmö 4-6-12 32-55 14; 12 Hallstahammar 2-6-14 29-63 10."
+  },
+  {
+    "id": "press-1933-0501-allsvenskan-halsingborgs-if-champions-1932-33",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-01",
+    "effective": "1933-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0501-allsvenskan-halsingborgs-if-champions-1932-33",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1932-33: Hälsingborgs IF champion with 35 points, 12 clubs. Top scorer: Torsten Bunke (Hälsingborgs IF), 21 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (578); wins equal losses (115)): 1 Hälsingborgs IF 16-3-3 68-38 35; 2 GAIS 16-2-4 70-30 34; 3 IFK Göteborg 11-3-8 58-42 25; 4 AIK 11-2-9 60-40 24; 5 Örgryte IS 9-2-11 40-43 20; 6 IFK Eskilstuna 9-2-11 47-55 20; 7 Sandvikens IF 7-5-10 43-48 19; 8 IF Elfsborg 8-3-11 44-54 19; 9 Malmö FF 8-3-11 42-66 19; 10 IS Halmia 7-3-12 34-50 17; 11 IK Sleipner 7-3-12 34-52 17; 12 Landskrona BoIS 6-3-13 38-60 15."
+  },
+  {
+    "id": "press-1934-0501-allsvenskan-halsingborgs-if-champions-1933-34",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-01",
+    "effective": "1934-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0501-allsvenskan-halsingborgs-if-champions-1933-34",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1933-34: Hälsingborgs IF champion with 27 points, 11 clubs. Top scorer: Sven Jonasson (IF Elfsborg), 20 goals; 20 matches each (10 clubs completed), Malmö FF disqualified after 13 rounds. Malmö FF was disqualified after 13 rounds: the page prints 13 played, 5-0-8, 27-38 and 0 points for it and that row is left out of the table below (the other 11 clubs played 20). Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (20) and 2W+D equals the points on every row; goals for equal goals against (472); wins equal losses (90)): 1 Hälsingborgs IF 13-1-6 49-35 27; 2 GAIS 12-2-6 54-34 26; 3 IFK Göteborg 11-3-6 52-38 25; 4 Halmstads BK 9-4-7 43-38 22; 5 Örgryte IS 9-3-8 38-35 21; 6 IF Elfsborg 7-6-7 45-44 20; 7 AIK 6-6-8 40-42 18; 8 Sandvikens IF 7-3-10 49-57 17; 9 IFK Eskilstuna 7-3-10 42-52 17; 10 Gefle IF 6-4-10 37-56 16; 11 IS Halmia 3-5-12 23-41 11."
+  },
+  {
+    "id": "press-1935-0501-allsvenskan-ifk-goteborg-champions-1934-35",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-01",
+    "effective": "1935-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0501-allsvenskan-ifk-goteborg-champions-1934-35",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1934-35: IFK Göteborg champion with 33 points, 12 clubs. Top scorer: Harry Andersson (IK Sleipner), 23 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (545); wins equal losses (110)): 1 IFK Göteborg 15-3-4 48-22 33; 2 AIK 11-6-5 59-28 28; 3 IF Elfsborg 13-2-7 59-43 28; 4 Sandvikens IF 12-4-6 46-46 28; 5 GAIS 10-4-8 44-49 24; 6 Landskrona BoIS 10-2-10 47-47 22; 7 IK Sleipner 9-3-10 55-49 21; 8 Örgryte IS 9-2-11 40-42 20; 9 Halmstads BK 7-5-10 33-39 19; 10 IFK Eskilstuna 7-4-11 37-52 18; 11 Hälsingborgs IF 5-5-12 40-49 15; 12 Gefle IF 2-4-16 37-79 8."
+  },
+  {
+    "id": "press-1936-0501-allsvenskan-if-elfsborg-champions-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-06-01",
+    "effective": "1936-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0501-allsvenskan-if-elfsborg-champions-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1935-36: IF Elfsborg champion with 34 points, 12 clubs. Top scorer: Sven Jonasson (IF Elfsborg), 24 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (491); wins equal losses (101)): 1 IF Elfsborg 15-4-3 71-33 34; 2 AIK 13-4-5 58-39 30; 3 Sandvikens IF 11-5-6 40-32 27; 4 IFK Göteborg 9-7-6 36-28 25; 5 Landskrona BoIS 10-4-8 46-34 24; 6 Gårda BK 9-6-7 27-28 24; 7 Örgryte IS 9-3-10 38-41 21; 8 IK Sleipner 8-3-11 51-48 19; 9 IFK Norrköping 5-8-9 40-51 18; 10 GAIS 6-6-10 29-44 18; 11 Halmstads BK 5-7-10 31-46 17; 12 IFK Eskilstuna 1-5-16 24-67 7."
+  },
+  {
+    "id": "press-1937-0501-allsvenskan-aik-champions-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-01",
+    "effective": "1937-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0501-allsvenskan-aik-champions-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1936-37: AIK champion with 36 points, 12 clubs. Top scorer: Olle Zetherlund (AIK), 23 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (469); wins equal losses (113)): 1 AIK 17-2-3 59-24 36; 2 IK Sleipner 12-3-7 45-41 27; 3 Örgryte IS 10-5-7 45-32 25; 4 Sandvikens IF 12-1-9 46-34 25; 5 IF Elfsborg 10-4-8 41-33 24; 6 Malmö FF 9-3-10 39-45 21; 7 IFK Göteborg 8-5-9 34-40 21; 8 GAIS 9-3-10 27-36 21; 9 Landskrona BoIS 9-1-12 33-42 19; 10 Gårda BK 6-6-10 30-44 18; 11 Djurgårdens IF 6-2-14 39-52 14; 12 IFK Norrköping 5-3-14 31-46 13."
+  },
+  {
+    "id": "press-1938-0501-allsvenskan-ik-sleipner-champions-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-01",
+    "effective": "1938-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0501-allsvenskan-ik-sleipner-champions-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1937-38: IK Sleipner champion with 30 points, 12 clubs. Top scorer: Curt Hjelm (IK Sleipner), 13 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (413); wins equal losses (102)): 1 IK Sleipner 12-6-4 46-28 30; 2 Hälsingborgs IF 12-2-8 36-27 26; 3 Landskrona BoIS 10-6-6 40-31 26; 4 IF Elfsborg 12-2-8 44-37 26; 5 Gårda BK 8-9-5 29-28 25; 6 AIK 9-6-7 44-37 24; 7 IK Brage 9-3-10 45-44 21; 8 Sandvikens IF 8-5-9 29-32 21; 9 Malmö FF 6-8-8 20-30 20; 10 Örgryte IS 7-5-10 33-37 19; 11 IFK Göteborg 6-4-12 28-35 16; 12 GAIS 3-4-15 19-47 10."
+  },
+  {
+    "id": "press-1939-0501-allsvenskan-if-elfsborg-champions-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-06-01",
+    "effective": "1939-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0501-allsvenskan-if-elfsborg-champions-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1938-39: IF Elfsborg champion with 34 points, 12 clubs. Top scorer: Erik Persson (AIK), Ove Andersson (Malmö FF) and Yngve Lindgren (Örgryte IS), 16 goals each. Degerfors IF and Hallstahammar were relegated; Degerfors had the same 19 points as Örgryte IS. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (459); wins equal losses (102)): 1 IF Elfsborg 15-4-3 65-26 34; 2 AIK 11-3-8 49-34 25; 3 Malmö FF 9-7-6 30-29 25; 4 Landskrona BoIS 9-7-6 29-36 25; 5 Gårda BK 7-8-7 38-37 22; 6 IK Brage 6-9-7 33-38 21; 7 IK Sleipner 8-4-10 43-44 20; 8 Sandvikens IF 9-2-11 34-36 20; 9 Hälsingborgs IF 7-6-9 29-33 20; 10 Örgryte IS 8-3-11 39-43 19; 11 Degerfors IF 9-1-12 43-52 19; 12 Hallstahammar 4-6-12 27-51 14."
+  },
+  {
+    "id": "press-1940-0501-allsvenskan-if-elfsborg-champions-1939-40",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-01",
+    "effective": "1940-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0501-allsvenskan-if-elfsborg-champions-1939-40",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1939-40: IF Elfsborg champion with 32 points, 12 clubs. Top scorer: Anders Pålsson (Hälsingborgs IF), 17 goals. IF Elfsborg and IFK Göteborg were level on 32 points; the page lists Elfsborg first. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (471); wins equal losses (98)): 1 IF Elfsborg 13-6-3 66-31 32; 2 IFK Göteborg 15-2-5 49-27 32; 3 Hälsingborgs IF 12-3-7 49-32 27; 4 IK Brage 10-6-6 42-38 26; 5 Sandvikens IF 10-2-10 38-37 22; 6 AIK 8-5-9 38-38 21; 7 Landskrona BoIS 7-7-8 42-50 21; 8 IK Sleipner 8-5-9 33-49 21; 9 Gårda BK 5-10-7 27-39 20; 10 Malmö FF 4-10-8 25-28 18; 11 Örgryte IS 3-8-11 28-44 14; 12 Hammarby IF 3-4-15 34-58 10."
+  },
+  {
+    "id": "press-1941-0501-allsvenskan-halsingborgs-if-champions-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-06-01",
+    "effective": "1941-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0501-allsvenskan-halsingborgs-if-champions-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1940-41: Hälsingborgs IF champion with 31 points, 12 clubs. Top scorer: Stig Nyström (IK Brage), 17 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (466); wins equal losses (101)): 1 Hälsingborgs IF 14-3-5 46-26 31; 2 Degerfors IF 12-5-5 47-28 29; 3 AIK 11-4-7 45-36 26; 4 IF Elfsborg 11-3-8 54-37 25; 5 Landskrona BoIS 8-9-5 36-36 25; 6 IFK Göteborg 8-6-8 42-36 22; 7 IFK Norrköping 8-6-8 35-32 22; 8 Malmö FF 7-8-7 33-33 22; 9 Gårda BK 7-4-11 31-42 18; 10 Sandvikens IF 6-6-10 30-42 18; 11 IK Brage 6-4-12 39-53 16; 12 IK Sleipner 3-4-15 28-65 10."
+  },
+  {
+    "id": "press-1942-0501-allsvenskan-ifk-goteborg-champions-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-06-01",
+    "effective": "1942-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0501-allsvenskan-ifk-goteborg-champions-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1941-42: IFK Göteborg champion with 31 points, 12 clubs. Top scorer: Sven Jacobsson (GAIS), 20 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (448); wins equal losses (104)): 1 IFK Göteborg 14-3-5 48-29 31; 2 GAIS 10-7-5 46-31 27; 3 IFK Norrköping 12-2-8 50-35 26; 4 Hälsingborgs IF 11-4-7 42-27 26; 5 Malmö FF 9-7-6 37-33 25; 6 Degerfors IF 9-5-8 43-35 23; 7 IF Elfsborg 8-6-8 35-29 22; 8 Gårda BK 9-4-9 34-46 22; 9 AIK 7-7-8 37-34 21; 10 Sandvikens IF 6-3-13 27-45 15; 11 Landskrona BoIS 5-4-13 22-47 14; 12 Reymersholms IK 4-4-14 27-57 12."
+  },
+  {
+    "id": "press-1943-0501-allsvenskan-ifk-norrkoping-champions-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-06-01",
+    "effective": "1943-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0501-allsvenskan-ifk-norrkoping-champions-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1942-43: IFK Norrköping champion with 31 points, 12 clubs. Top scorer: Gunnar Nordahl (Degerfors IF), 16 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (498); wins equal losses (101)): 1 IFK Norrköping 12-7-3 52-25 31; 2 IF Elfsborg 14-2-6 58-32 30; 3 Hälsingborgs IF 12-6-4 46-28 30; 4 Degerfors IF 9-8-5 49-27 26; 5 Malmö FF 10-5-7 44-30 25; 6 Halmstads BK 9-7-6 38-50 25; 7 AIK 10-4-8 48-37 24; 8 IFK Göteborg 7-10-5 46-40 24; 9 Sandvikens IF 8-2-12 31-47 18; 10 GAIS 6-3-13 38-47 15; 11 Gårda BK 2-5-15 17-60 9; 12 IFK Eskilstuna 2-3-17 31-75 7."
+  },
+  {
+    "id": "press-1944-0501-allsvenskan-malmo-ff-champions-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-01",
+    "effective": "1944-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0501-allsvenskan-malmo-ff-champions-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1943-44: Malmö FF champion with 37 points, 12 clubs. Top scorer: Leif Larsson (IFK Göteborg), 19 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (505); wins equal losses (109)): 1 Malmö FF 17-3-2 54-22 37; 2 IF Elfsborg 15-2-5 63-29 32; 3 AIK 16-0-6 54-25 32; 4 IFK Norrköping 13-4-5 53-31 30; 5 IFK Göteborg 12-3-7 69-42 27; 6 Degerfors IF 9-7-6 42-31 25; 7 IS Halmia 10-1-11 47-56 21; 8 GAIS 5-5-12 20-48 15; 9 Halmstads BK 6-2-14 32-53 14; 10 Hälsingborgs IF 1-11-10 26-50 13; 11 IK Brage 4-3-15 22-59 11; 12 Sandvikens IF 1-5-16 23-59 7."
+  },
+  {
+    "id": "press-1945-0501-allsvenskan-ifk-norrkoping-champions-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-06-01",
+    "effective": "1945-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0501-allsvenskan-ifk-norrkoping-champions-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1944-45: IFK Norrköping champion with 37 points, 12 clubs. Top scorer: Gunnar Nordahl (IFK Norrköping), 27 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (513); wins equal losses (110)): 1 IFK Norrköping 17-3-2 71-23 37; 2 IF Elfsborg 13-6-3 52-31 32; 3 Malmö FF 12-4-6 58-31 28; 4 IFK Göteborg 12-3-7 57-43 27; 5 Degerfors IF 10-5-7 35-32 25; 6 GAIS 9-3-10 35-38 21; 7 AIK 7-5-10 38-38 19; 8 Halmstads BK 8-2-12 33-58 18; 9 IS Halmia 7-2-13 31-49 16; 10 Hälsingborgs IF 5-4-13 35-56 14; 11 Ludvika 6-2-14 30-56 14; 12 Landskrona BoIS 4-5-13 38-58 13."
+  },
+  {
+    "id": "press-1946-0501-allsvenskan-ifk-norrkoping-champions-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-01",
+    "effective": "1946-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0501-allsvenskan-ifk-norrkoping-champions-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1945-46: IFK Norrköping champion with 35 points, 12 clubs. Top scorer: Gunnar Nordahl (IFK Norrköping), 25 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (499); wins equal losses (103)): 1 IFK Norrköping 16-3-3 67-22 35; 2 Malmö FF 13-4-5 48-27 30; 3 IFK Göteborg 12-6-4 48-29 30; 4 GAIS 11-6-5 36-28 28; 5 Degerfors IF 9-5-8 31-23 23; 6 AIK 8-6-8 44-45 22; 7 IF Elfsborg 7-6-9 43-44 20; 8 Hälsingborgs IF 6-6-10 45-57 18; 9 IS Halmia 5-7-10 40-49 17; 10 Djurgårdens IF 7-2-13 42-64 16; 11 Jönköpings Södra IF 6-3-13 31-60 15; 12 Halmstads BK 3-4-15 24-51 10."
+  },
+  {
+    "id": "press-1947-0501-allsvenskan-ifk-norrkoping-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0501-allsvenskan-ifk-norrkoping-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1946-47: IFK Norrköping champion with 36 points, 12 clubs. Top scorer: Gunnar Gren (IFK Göteborg), 18 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (545); wins (105) do not equal losses (104) as printed, an error of the page left as printed): 1 IFK Norrköping 16-4-2 73-23 36; 2 AIK 13-5-4 59-32 31; 3 Malmö FF 10-8-4 51-30 28; 4 IF Elfsborg 12-2-8 55-42 26; 5 IFK Göteborg 9-6-7 52-48 24; 6 Degerfors IF 8-6-8 35-33 22; 7 IS Halmia 8-6-8 38-43 22; 8 Hälsingborgs IF 11-0-11 44-50 22; 9 Djurgårdens IF 8-4-10 40-46 20; 10 GAIS 5-8-9 30-40 18; 11 Örebro SK 5-3-14 40-74 13; 12 Billingsfors IK 0-3-19 28-84 3."
+  },
+  {
+    "id": "press-1948-0501-allsvenskan-ifk-norrkoping-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0501-allsvenskan-ifk-norrkoping-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1947-48: IFK Norrköping champion with 33 points, 12 clubs. Top scorer: Gunnar Nordahl (IFK Norrköping), 18 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (494); wins equal losses (101)): 1 IFK Norrköping 15-3-4 56-32 33; 2 Malmö FF 12-5-5 60-33 29; 3 AIK 12-3-7 51-34 27; 4 Hälsingborgs IF 9-6-7 46-46 24; 5 IFK Göteborg 9-4-9 40-33 22; 6 GAIS 7-6-9 36-41 20; 7 IS Halmia 6-7-9 34-41 19; 8 Degerfors IF 6-7-9 30-39 19; 9 Jönköpings Södra IF 6-7-9 31-53 19; 10 IF Elfsborg 7-4-11 40-51 18; 11 Djurgårdens IF 6-5-11 32-35 17; 12 Halmstads BK 6-5-11 38-56 17."
+  },
+  {
+    "id": "press-1949-0501-allsvenskan-malmo-ff-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-01",
+    "effective": "1949-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0501-allsvenskan-malmo-ff-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1948-49: Malmö FF champion with 29 points, 12 clubs. Top scorer: Carl-Johan Franck (Hälsingborgs IF), 19 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for (473) do not equal goals against (480) as the page prints them, an error of the page left as printed; wins equal losses (100)): 1 Malmö FF 12-5-5 72-29 29; 2 Hälsingborgs IF 11-7-4 48-30 29; 3 GAIS 12-3-7 41-29 27; 4 Degerfors IF 10-5-7 45-33 25; 5 AIK 11-3-8 42-38 25; 6 IFK Göteborg 9-5-8 36-33 23; 7 IFK Norrköping 8-6-8 38-33 22; 8 Jönköpings Södra IF 6-10-6 34-52 22; 9 IS Halmia 6-7-9 33-39 19; 10 IF Elfsborg 7-4-11 28-47 18; 11 Örebro SK 5-4-13 30-57 14; 12 Landskrona BoIS 3-5-14 26-60 11."
+  },
+  {
+    "id": "press-1950-0501-allsvenskan-malmo-ff-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0501-allsvenskan-malmo-ff-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Allsvenskan",
+      "https://en.wikipedia.org/wiki/Allsvenskan"
+    ],
+    "notes": "R-149: Allsvenskan 1949-50: Malmö FF champion with 42 points, 12 clubs. Top scorer: Ingvar Rydell (Malmö FF), 22 goals. Final table as printed on the en season page (position, club, W-D-L, GF-GA, points; checked in code: wins, draws and losses add to the matches played (22) and 2W+D equals the points on every row; goals for equal goals against (461); wins equal losses (104)): 1 Malmö FF 20-2-0 82-21 42; 2 Jönköpings Södra IF 12-3-7 50-37 27; 3 Hälsingborgs IF 10-6-6 45-38 26; 4 AIK 10-6-6 34-31 26; 5 GAIS 7-7-8 34-42 21; 6 IFK Norrköping 9-2-11 36-45 20; 7 IF Elfsborg 6-7-9 34-45 19; 8 Djurgårdens IF 8-2-12 34-39 18; 9 Kalmar FF 5-8-9 25-33 18; 10 Degerfors IF 6-6-10 26-35 18; 11 IFK Göteborg 5-5-12 33-49 15; 12 IS Halmia 6-2-14 28-46 14."
+  },
+  {
+    "id": "press-1937-0418-rasunda-opens-aik-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-04-18",
+    "effective": "1937-04-18",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0418-rasunda-opens-aik-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/R%C3%A5sunda_Stadium"
+    ],
+    "notes": "R-149: Råsunda Stadium in Solna opened: the en page's body text names the inaugural match as AIK 4-0 Malmö FF on 18 April 1937 while its infobox gives the opening as 17 May 1937 (the page does not reconcile them). Capacity 35,000-36,608 depending on use (infobox 36,608); owned by the Swedish Football Association; home of Sweden and AIK 1937-2013. The 1910 Råsunda IP on the site hosted football and shooting at the 1912 Olympics."
+  },
+  {
+    "id": "press-1949-0122-nordahl-gren-liedholm-join-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-22",
+    "effective": "1949-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0122-nordahl-gren-liedholm-join-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gre-No-Li",
+      "https://en.wikipedia.org/wiki/Gunnar_Nordahl",
+      "https://en.wikipedia.org/wiki/Knut_Nordahl",
+      "https://en.wikipedia.org/wiki/Bertil_Nordahl",
+      "https://en.wikipedia.org/wiki/IFK_G%C3%B6teborg"
+    ],
+    "notes": "R-149: Gre-No-Li: Gunnar Nordahl (IFK Norrköping, 1944-49) moved to AC Milan on 22 January 1949 and Gunnar Gren (IFK Göteborg, who left in 1949) and Nils Liedholm followed in the summer of 1949 (the en pages name no day for them). The three had been in Sweden's 1948 Olympic side. The en Nordahl page says the rules at the time prevented professionals from serving on the Sweden national team, which is why he left it after the move (33 caps, 43 goals, 1942-48). Nordahl scored 16 goals in 15 Serie A matches in 1948-49; Milan scored 118 goals in 1949-50 and won the 1950-51 Scudetto, its first title in 44 years. Nordahl's brothers Knut (IFK Norrköping to 1950, then Roma) and Bertil (Degerfors IF, then Atalanta 1949-51) were in the same Olympic squad; Knut never played for Milan. The pages name no transfer fees."
+  },
+  {
+    "id": "press-1903-kbu-founded-copenhagen-fa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-kbu-founded-copenhagen-fa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Danish_football_champions"
+    ],
+    "notes": "R-149: The Copenhagen Football Association (KBU, Kjøbenhavns Boldspil-Union) founded in 1903: it took over the Football Tournament (first run by the DBU, founded 1889, open only to Copenhagen clubs; those winners are not counted as official Danish champions) and ran yearly Copenhagen championships; five other regional associations later formed and ran their own. The en page says nothing about amateur status or an amateur period, so none is staged."
+  },
+  {
+    "id": "press-1950-denmark-champions-1912-13-to-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-denmark-champions-1912-13-to-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Danish_football_champions",
+      "https://en.wikipedia.org/wiki/Boldklubben_af_1893"
+    ],
+    "notes": "R-149: Danish football champions (national title, from 1912-13) and runners-up as printed on the en list: 1912-13 KB (runners-up B 1901); 1913-14 KB (B 93); 1914-15 no competition (First World War); 1915-16 B 93 (KB); 1916-17 KB (AB); 1917-18 KB (Randers Freja); 1918-19 AB (B 1901); 1919-20 B 1903 (B 1901); 1920-21 AB (AGF); 1921-22 KB (B 1901); 1922-23 Frem (AGF); 1923-24 B 1903 (B 1913); 1924-25 KB (AGF); 1925-26 B 1903 (B 1901); 1926-27 B 93 (Skovshoved); 1927-28 none awarded; 1928-29 B 93 (KB); 1929-30 B 93 (Frem); 1930-31 Frem (KB); 1931-32 KB (AB); 1932-33 Frem (B 1903); 1933-34 B 93 (B 1903); 1934-35 B 93 (Frem); 1935-36 Frem (AB); 1936-37 AB (Frem); 1937-38 B 1903 (Frem); 1938-39 B 93 (KB); 1939-40 KB (Fremad Amager); 1940-41 Frem (Fremad Amager); 1941-42 B 93 (AB); 1942-43 AB (KB); 1943-44 Frem (AB); 1944-45 AB (AGF); 1945-46 B 93 (KB); 1946-47 AB (KB); 1947-48 KB (Frem); 1948-49 KB (AB); 1949-50 KB (AB). Titles to 1950: KB 11, B 93 9, AB 6, Frem 6, B 1903 4. Format per the page: 1912-27 a single final (the Copenhagen KBU champion went straight to it, the regional champions played off for the other place, a semi-final 1914-17), so the final was usually between two Copenhagen clubs; 1927-29 the first nationwide Denmark Tournament (five groups and a final group); the 1928 title was not awarded because B 93, Frem and B 1903 finished level on 6 points and the rules did not cover it (the page says DBU proposed replays and B 1903 forfeited when B 93 and Frem refused); 1929-40 the Championship League with a promotion series (twice per season from 1936-37); 1940-45 single-final war tournaments during the German occupation. The 1927-28 runner-up is not printed."
+  },
+  {
+    "id": "press-1911-0525-idraetsparken-opens-copenhagen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-05-25",
+    "effective": "1911-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0525-idraetsparken-opens-copenhagen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Idr%C3%A6tsparken"
+    ],
+    "notes": "R-149: Idrætsparken (Copenhagen) opened on 25 May 1911 with a main stadium of 12,000; later listed at 51,000-52,211 (infobox 52,211, text 51,000). Home of the Denmark national team and Kjøbenhavns Boldklub (KB). Closed and demolished in 1990 and replaced by Parken in 1992 (the page's text; the infobox gives 1990 for both). Coordinates printed: 55.70250 N, 12.57222 E. No record attendance is printed."
+  },
+  {
+    "id": "press-1950-norwegian-cup-finals-1902-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-11-01",
+    "effective": "1950-11-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-norwegian-cup-finals-1902-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+    ],
+    "notes": "R-149: Norwegian Cup finals 1902-1950 as printed on the en page (winner score runner-up, venue and attendance where printed; the page's asterisk marks extra time): 1902 Grane 2-0 Odd (Gamle Frogner stadion, Kristiania); 1903 Odd 1-0 Grane; 1904 Odd 4-0 Porsgrunds FC (Skien, 800); 1905 Odd 2-1 Akademisk (3,000); 1906 Odd 1-0 Sarpsborg; 1907 Mercantile 3-0 Sarpsborg (Porsgrunn, 4,000); 1908 Lyn 3-2 Odd; 1909 Lyn 4-3 Odd (extra time; 4,000); 1910 Lyn 4-2 Odd (5,000); 1911 Lyn 5-2 Urædd (5,000); 1912 Mercantile 6-0 Fram (2,000); 1913 Odd 2-1 Mercantile (Porsgrunn, 10,000); 1914 Frigg 4-2 Gjøvik-Lyn (10,000); 1915 Odd 2-1 Kvik Fredrikshald (Sarpsborg, 6,000); 1916 Frigg 2-0 Ørn (Trondheim, 4,000); 1917 Sarpsborg 4-1 Brann (Stavanger, 10,000); 1918 Kvik Fredrikshald 4-0 Brann (Drammen, 12,000); 1919 Odd 1-0 Frigg (Larvik, 10,000); 1920 Ørn 1-0 Frigg (Kristiania, 14,000); 1921 Frigg 2-0 Odd (Kristiania, 20,000); 1922 Odd 5-1 Kvik Fredrikshald (Bergen, 8,000); 1923 Brann 2-1 Lyn (Skien, 8,000); 1924 Odd 3-0 Mjøndalen (Trondheim, 7,000); 1925 Brann 3-0 Sarpsborg (Fredrikstad, 10,000); 1926 Odd 3-0 Ørn (Ullevaal Stadion, 16,000); 1927 Ørn 4-0 Drafn (Sandefjord, 3,000); 1928 Ørn 2-1 Lyn (Halden, 6,717); 1929 Sarpsborg 2-1 Ørn (extra time; Stavanger, 13,000); 1930 Ørn 4-2 Drammens BK (Bergen, 6,000); 1931 Odd 3-1 Mjøndalen (Larvik, 13,000); 1932 Fredrikstad 6-1 Ørn (Drammen, 17,000); 1933 Mjøndalen 3-1 Viking (Ullevaal, 23,000); 1934 Mjøndalen 2-1 Sarpsborg (extra time; Trondheim, 8,000); 1935 Fredrikstad 4-0 Sarpsborg (Sarpsborg, 15,200); 1936 Fredrikstad 2-0 Mjøndalen (Ullevaal, 20,000); 1937 Mjøndalen 4-2 Odd (Porsgrunn, 17,000); 1938 Fredrikstad 3-2 Mjøndalen (extra time; Hamar, 14,500); 1939 Sarpsborg 2-1 Skeid (Tønsberg, 8,000); 1940 Fredrikstad 3-0 Skeid (Ullevaal, 30,000); 1945 Lyn v Fredrikstad (see the separate event); 1946 Lyn 3-2 Fredrikstad (extra time; Ullevaal, 35,000); 1947 Skeid 2-0 Viking (Bergen, 25,000); 1948 Sarpsborg 1-0 Fredrikstad (Ullevaal, 35,000); 1949 Sarpsborg 3-1 Skeid (Ullevaal, 36,000); 1950 Fredrikstad 3-0 Brann (Ullevaal, 35,367). No cup was played 1941-44 (the page lists no finals). Titles to 1950: Odd 10, Fredrikstad 6, Sarpsborg 5, Lyn 5, Ørn 4, Mjøndalen 3, Frigg 3, Brann 2, Mercantile 2, Skeid 1, Kvik Fredrikshald 1, Grane 1. Attendance is blank for 1902, 1903, 1906 and 1908."
+  },
+  {
+    "id": "press-1945-norwegian-cup-final-lyn-fredrikstad-replays",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-01-01",
+    "effective": "1945-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-norwegian-cup-final-lyn-fredrikstad-replays",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+    ],
+    "notes": "R-149: The 1945 Norwegian Cup final, the first after the war, took three matches: Lyn 1-1 Fredrikstad at Ullevaal Stadion, Oslo (34,162; extra time), the replay Lyn 1-1 Fredrikstad at Sarpsborg stadion (18,000; extra time) and the second replay Lyn 4-0 Fredrikstad at Bislett Stadium, Oslo (31,412), so Lyn won. The page prints no dates for the matches."
+  },
+  {
+    "id": "press-1937-norgesserien-top-flight-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-01",
+    "effective": "1938-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-norgesserien-top-flight-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norgesserien",
+      "https://en.wikipedia.org/wiki/Skeid_Fotball",
+      "https://en.wikipedia.org/wiki/Sarpsborg_FK"
+    ],
+    "notes": "R-149: Norgesserien, the Norwegian top flight, began in 1937-38 (the page calls the format groups of top-flight teams: eleven groups from eight districts, 74 teams in 1937-38, with a play-off of 11 teams deciding the champion in a knockout or a final between group winners). Champions and runners-up: 1937-38 Fredrikstad (Lyn); 1938-39 Fredrikstad (Skeid); 1939-40 abandoned because of the Second World War; 1940-47 no league championship; 1947-48 Freidig (Sparta). No bronze medals were awarded. Sarpsborg and Skeid were in the top flight from 1937-38 and 1938 on their club pages. League tables of the groups were not read (the en season page 1937-38 returned 404)."
+  },
+  {
+    "id": "press-1940-1122-norway-sports-strike-begins",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-11-22",
+    "effective": "1940-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-1122-norway-sports-strike-begins",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://no.wikipedia.org/wiki/Idrettsstreiken",
+      "https://en.wikipedia.org/wiki/Norwegian_Football_Cup"
+    ],
+    "notes": "R-149: The Norwegian sports strike: after a decree of 22 November 1940 dissolved the two sports federations (NLI and AIF) under the authorities then in place, the sports organisations' interim board declined to accept outside control and federations, districts and clubs stopped organised sport and public competition until the end of the war; the attempt to organise sport under the new structure was given up in 1942 and the strike was formally ended in June 1945. Before the war Norway had about 350,000 organised athletes (250,000 in NLI, 104,000 in AIF); unofficial sport continued in secret. The no.wikipedia page does not mention football; the football cup and league record stops after the 1940 final (see the cup event) and resumes with the 1945 cup final and the 1947-48 league. Sources: no.wikipedia Idrettsstreiken (en page not found). PM: the cited page (no.wikipedia Idrettsstreiken) does not mention football; the football effect is unverified until a football source is read."
+  },
+  {
+    "id": "press-1926-0926-ullevaal-stadion-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-09-26",
+    "effective": "1926-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-0926-ullevaal-stadion-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ullevaal_Stadion"
+    ],
+    "notes": "R-149: Ullevaal Stadion (Sognsveien 75, Oslo) opened on 26 September 1926 with Crown Prince Olav present and a friendly in which a reinforced Lyn beat Örgryte IS of Sweden 5-1. Capacity about 35,000 at the opening; cost NOK 416,000. A/S Ullevaal Stadion was founded on 27 January 1925, owned 73.5% by Lyn, 24% by Aker municipality and 5.1% by four other clubs (as printed); the stadium is owned by the Norwegian FA. Lyn's home 1926-2009. Record attendance 35,495 for Norway v Sweden on 22 September 1935. Coordinates printed: 59.94889 N, 10.73417 E."
+  },
+  {
+    "id": "press-1927-0529-norway-v-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-05-29",
+    "effective": "1927-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0529-norway-v-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ullevaal_Stadion"
+    ],
+    "notes": "R-149: The first international at Ullevaal Stadion, Oslo: Norway 0-1 Denmark on 29 May 1927. The en page prints no line-ups."
+  },
+  {
+    "id": "press-1929-finland-championship-cup-finals-1908-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-10-01",
+    "effective": "1929-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-finland-championship-cup-finals-1908-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions",
+      "https://en.wikipedia.org/wiki/HJK_Helsinki"
+    ],
+    "notes": "R-149: Finnish football champions 1908-1929 were decided by a cup competition; winners, runners-up and final scores as printed on the en list: 1908 Unitas 4-1 PUS; 1909 PUS 4-0 HIFK; 1910 ÅIFK 4-2 Reipas; 1911 HJK 7-1 ÅIFK; 1912 HJK 7-1 HIFK; 1913 KIF 5-3 ÅIFK; 1914 not played; 1915 KIF 1-0 ÅIFK; 1916 KIF 3-2 ÅIFK; 1917 HJK 4-2 ÅIFK; 1918 HJK 3-0 Reipas; 1919 HJK 1-0 Reipas; 1920 ÅIFK 2-1 HPS; 1921 HPS 1-1 and 2-1 (replay) HJK; 1922 HPS 4-2 Reipas; 1923 HJK 3-1 TPS; 1924 ÅIFK 4-3 HPS; 1925 HJK 3-2 TPS; 1926 HPS 5-2 TPS; 1927 HPS 6-0 Reipas; 1928 TPS 1-1 and 3-2 (replay) HIFK; 1929 HPS 4-0 HIFK. 1914 was not played (First World War). Titles: HJK 7 (1911, 1912, 1917, 1918, 1919, 1923, 1925), HPS 6, ÅIFK 3, KIF 3, TPS 1 (1928), Unitas 1, PUS 1. The Finnish FA was founded in 1907 and joined FIFA in 1908 (staged separately)."
+  },
+  {
+    "id": "press-1950-finland-mestaruussarja-champions-1930-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-10-01",
+    "effective": "1950-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-finland-mestaruussarja-champions-1930-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Finnish_football_champions",
+      "https://en.wikipedia.org/wiki/Mestaruussarja",
+      "https://en.wikipedia.org/wiki/Turun_Palloseura",
+      "https://en.wikipedia.org/wiki/HJK_Helsinki"
+    ],
+    "notes": "R-149: The Mestaruussarja (league) decided the Finnish championship from 1930; champions and runners-up as printed on the en list (no scores): 1930 HIFK (runners-up TPS); 1931 HIFK (HPS); 1932 HPS (VPS); 1933 HIFK (HJK); 1934 HPS (HIFK); 1935 HPS (HIFK); 1936 HJK (HPS); 1937 HIFK (HJK); 1938 HJK (TPS); 1939 TPS (HJK); 1940 Sudet (TPS); 1941 TPS (VPS); 1942 Toverit Helsinki (Sudet); 1943 not played; 1944 VIFK (TPS); 1945 VPS (HPS); 1946 VIFK (TPV); 1947 HIFK (TuTo); 1948 VPS (TPS); 1949 TPS (VPS); 1950 Ilves-Kissat (KuPS). Per the page 1940 and 1942 were decided by a cup competition because of the war, 1943 was not played because of the war, and the 1945 and 1946 titles went to the winners of a final between the champions of the SPL (Finnish FA) and of the TUL (Finnish Workers' Sports Federation). The Mestaruussarja page names the 1942 champion HT, the list names it Toverit (Toverit Helsinki on its article); 1939, 1941 and 1949 TPS (also 1928). HIFK football section was established in 1907 and HJK first played a league season in 1931 (relegated that year)."
   }
 ]

@@ -30,3 +30,13 @@ Dead (404): en Danish_Football_Championship, Norwegian_sports_strike(_(1940-1945
 1. Internationals of the four nations 1908-50 with XIs (RSSSF or national FA archives, if reachable) and the 1938 and 1950 World Cup squads of Sweden/Norway.
 2. Norgesserien group tables and play-offs 1937-48, Danish Championship League seasons 1929-40 with tables, Finnish Mestaruussarja tables 1930-50.
 3. Missing clubs: Frem, AB (history), Ørn, Brann, Viking, Freidig, HPS, VPS, ÅIFK, KIF; Svenska Cupen finals from 1941.
+
+## Fold (R-149, 2026-12-02)
+- `incoming/R-149/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 41 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
