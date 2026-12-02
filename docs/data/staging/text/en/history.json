@@ -4137,6 +4137,56 @@
         "https://en.wikipedia.org/wiki/Carlisle_United_F.C.",
         "https://en.wikipedia.org/wiki/Brunton_Park"
       ]
+    },
+    "vasco-da-gama": {
+      "hook": "The Rio rowing club whose football side refused to dismiss its black players in 1924.",
+      "history": [
+        "Vasco da Gama was founded on 21 August 1898 in the Saúde district of Rio de Janeiro as a rowing club, named for the 400th anniversary of Vasco da Gama's sea route to India. Its football department began in 1915-16, and after winning the second division in 1922 it won the Campeonato Carioca in 1923 on its first-division debut.",
+        "In 1924 the leading Rio clubs formed the AMEA, which would admit Vasco only if it dismissed twelve of its players, all black. President José Augusto Prestes refused in a letter known as the Resposta Histórica, and Vasco won the rival LMDT league unbeaten. It returned to the AMEA in 1925 and opened São Januário on 21 April 1927. Four of its men went to the 1930 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama"
+      ]
+    },
+    "colo-colo": {
+      "hook": "The Santiago club founded in 1925 by David Arellano, the first Chilean side to tour Europe.",
+      "history": [
+        "Colo-Colo was founded on 19 April 1925 by David Arellano and a group of young players who had left Magallanes; Luis Contreras named it after the Mapuche cacique Colo-Colo. It won the 1926 Metropolitan League of Honour unbeaten and took the Central League titles of 1928, 1929 and 1930.",
+        "In 1927 it became the first Chilean club to tour Europe. On 2 May 1927, in a match at Valladolid, Arellano collided with an opponent and died of peritonitis; the club has worn a black band on its badge in mourning ever since. Eight of its men were in Chile's squad at the 1930 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colo-Colo"
+      ]
+    },
+    "olimpia-asuncion": {
+      "hook": "Asunción's Club Olimpia, founded by a Dutch teacher in 1902 and champion three years running from 1927.",
+      "history": [
+        "Olimpia was founded on 25 July 1902 in Asunción, with the Dutchman William Paats as its main founder; he had organised a match between two teams of his pupils on 23 November 1901 and named the club after the Greek city of Olympia.",
+        "It won its first Primera División title in 1912, beating Sol de América in the final, and was champion in 1925 and in 1927, 1928 and 1929. Five of its men were in Paraguay's squad at the 1930 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Olimpia"
+      ]
+    },
+    "alianza-lima": {
+      "hook": "The Chacaritas club of Lima, the only survivor of the 1912 Peruvian league.",
+      "history": [
+        "Alianza began as Sport Alianza on 15 February 1901, formed by working-class youths of the Chacaritas district of Lima, and took its name from the Alianza Racing Horse Stud where it played its first matches. It became Alianza Lima in 1920.",
+        "It is the only surviving founding member of the amateur Peruvian league of 1912, won its first title in 1918 and was champion again in 1928. Eight of its players were chosen for Peru at the 1930 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Alianza_Lima"
+      ]
+    },
+    "universitario-de-deportes": {
+      "hook": "The Lima club of San Marcos students, founded in 1924 and league champion in 1929.",
+      "history": [
+        "Universitario began on 7 August 1924 as the Federación Universitaria, formed by students and teachers of the University of San Marcos, with José Rubio as first president. Plácido Galindo, Eduardo Astengo, Mario de las Casas, Alberto Denegri and Luis de Souza Ferreira were among those present.",
+        "Invited to the 1928 Primera División, it played its first match on 27 May 1928 (7-1 over José Olaya) and finished second behind Alianza Lima; it won its first championship in 1929. Several of its footballers made up the core of Peru's 1930 World Cup squad."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_Universitario_de_Deportes"
+      ]
     }
   },
   "person": {
@@ -4359,6 +4409,26 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Dixie_Dean",
         "https://en.wikipedia.org/wiki/1927%E2%80%9328_in_English_football"
+      ]
+    },
+    "john-langenus-1891": {
+      "bio": "Born in Antwerp on 9 December 1891, Langenus was the Belgian referee of the first World Cup final, Uruguay 4-2 Argentina on 30 July 1930, where he settled the quarrel over the ball by having each side's ball used in one half. He also refereed the 1928 Olympic bronze-medal match and the 1930 semi-final between Argentina and the United States, and took charge of games at the 1934 and 1938 World Cups. He died in Antwerp on 1 October 1952.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Langenus"
+      ]
+    },
+    "lucien-laurent-1907": {
+      "bio": "Born on 10 December 1907, the Sochaux forward Lucien Laurent scored the first goal in World Cup history, in the 19th minute of France's 4-1 win over Mexico at the Estadio Pocitos in Montevideo on 13 July 1930.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Estadio_Pocitos",
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      ]
+    },
+    "guillermo-stabile-1905": {
+      "bio": "Born on 17 January 1905, the Huracán forward Guillermo Stábile had no cap before the 1930 World Cup, yet scored a hat-trick against Mexico, two against Chile and two in the semi-final against the United States, and finished as top scorer of the tournament with 8 goals. He scored Argentina's second goal in the final lost 4-2 to Uruguay.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+        "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
       ]
     }
   }

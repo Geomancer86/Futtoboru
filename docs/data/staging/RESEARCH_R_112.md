@@ -32,3 +32,17 @@ Existing staged ids reused (17): Mazali, Médici, Campolo, Tarasconi, Tejera, Ba
 1. 1930 World Cup squads' clubs: Sochaux, Atlante, Marte, Club América, OFK Beograd, BASK, Juventus București, Oruro Royal, Bolívar, Anderlecht, Beerschot; Estudiantil Porteño, Sportivo Palermo, Sportivo Buenos Aires.
 2. 1928 Olympic line-ups of the earlier rounds (Argentina 11-2 USA, Uruguay 4-1 Germany ...) via es/pt Wikipedia or football-reference pages, and the other 15 squads.
 3. Copa América 1929/1935 and the Copa del Mundo's Uruguayan league 1930 (Uruguay's AUF/FUF season, Peñarol/Nacional 1930 champions).
+
+## Fold (R-112, 2026-12-02)
+- `incoming/R-112/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 247 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928/squads.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930/squads.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

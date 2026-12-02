@@ -363,9 +363,11 @@
       "https://en.wikipedia.org/wiki/Club_Nacional_de_Football",
       "https://es.wikipedia.org/wiki/Deutscher_Fussball_Klub",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
-      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903"
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1903",
+      "https://en.wikipedia.org/wiki/Estadio_Gran_Parque_Central",
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
     ],
-    "notes": "Capacity not sourced; whether Deutscher's ground and Nacional's were the same pitch is unsure (the Spanish Deutscher page says 'beside the current Gran Parque Central').",
+    "notes": "Capacity not sourced; whether Deutscher's ground and Nacional's were the same pitch is unsure (the Spanish Deutscher page says 'beside the current Gran Parque Central'). | R-112: the Estadio Gran Parque Central of Nacional (barrio La Blanqueada; en.wikipedia gives 25 May 1900 in the infobox and 25 March 1900 in the text; 34,361 capacity for domestic matches and 28,251 for internationals, 20,000 on the 1930 World Cup pages) staged six matches of the 1930 World Cup: United States 3-0 Belgium (13 Jul, the opening match), Yugoslavia 2-1 Brazil (14 Jul), Argentina 1-0 France (15 Jul), Chile 3-0 Mexico (16 Jul), Yugoslavia 4-0 Bolivia and United States 3-0 Paraguay (17 Jul).",
     "capacity": 7000
   },
   {
@@ -3718,5 +3720,30 @@
       "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
     ],
     "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages."
+  },
+  {
+    "id": "estadio-centenario",
+    "name": "Estadio Centenario",
+    "description": "Uruguay's national stadium in Parque Batlle, Montevideo (Avenida Américo Ricaldoni and Federico Videla), built for the 1930 World Cup and its centenary of the 1830 Constitution; host of the first final.",
+    "opened": 1930,
+    "capacity": 90000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Centenario",
+      "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1930"
+    ],
+    "notes": "R-112: opened 18 July 1930 (Uruguay 1-0 Peru); architect Juan Antonio Scasso; groundbreaking 21 July 1929; cost listed as 1,000,000 dollars. Capacity 90,000 for 1930 on the World Cup pages (today 60,235); record 79,867 (27 July 1930). Owned by the Montevideo Department and run by the CAFO; Peñarol played there 1933-2016. 10 matches of the 1930 World Cup. FIFA 'Historical Monument of World Football' 18 July 1983."
+  },
+  {
+    "id": "estadio-pocitos",
+    "name": "Estadio Pocitos",
+    "description": "Peñarol's ground in the Pocitos district of Montevideo, used from 1921 to 1933; one of the two venues of the opening day of the 1930 World Cup (France 4-1 Mexico on 13 July; Romania 3-1 Peru followed on 14 July).",
+    "opened": 1921,
+    "ownedByClub": true,
+    "capacity": 10000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Pocitos",
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+    ],
+    "notes": "R-112: inaugurated 6 November 1921 with Peñarol 1-1 River Plate (Argentina). Capacity about 10,000 (disputed; maximum recorded 15,000). Demolished in the 1930s (infobox 1940; streets laid over the pitch in 1937). Two 1930 World Cup matches: France-Mexico (13 July, Lucien Laurent scored the first World Cup goal) and Romania-Peru (14 July). Peñarol is staged as curcc."
   }
 ]

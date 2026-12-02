@@ -113,3 +113,10 @@ already completes gaps: generated men fill it to the season's `minimumSquad` (co
 is a non-playable club for that season (it can appear in news and cups only). **Migration.** The promotion script
 marks every staged squad under 11 or without positions `named`. **Validator.** `kind` enum; "only N players" and
 "no position" warnings apply to `full` squads only (that alone removes ~7,000 of the 7,299 staging warnings).
+
+## 8. Historical countries missing from core
+
+Core `countries.json` has no Yugoslavia (Kingdom of Serbs, Croats and Slovenes 1918, Yugoslavia 1929), so R-112 staged the
+1930 World Cup Yugoslav men and matches as `serbia` with a note on each. Proposal: add period countries with `from`/`until`
+(`yugoslavia` 1918-1992, later also `czechoslovakia`, `ussr`, `irish-free-state`) and repoint those staged records at
+promotion. Until then a staged `serbia` on a 1918-1992 record means Yugoslavia.

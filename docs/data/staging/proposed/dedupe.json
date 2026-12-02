@@ -3670,5 +3670,37 @@
       "https://en.wikipedia.org/wiki/Lot_Jones"
     ],
     "notes": "R-110: Lot (William) Jones, Wales and Manchester City; the 1865 id carries b. 1882-06-28, the 1882 id the Home Championship caps; both cite Lot_Jones"
+  },
+  {
+    "keep": "nilo-murtinho-braga-1903",
+    "drop": "nilo-1903",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2538934"
+    ],
+    "notes": "R-112: Nilo of Botafogo, born 3 Apr 1903, Brazil 1930 squad; the staged id carries the same birth from Wikidata.",
+    "applied": true
+  },
+  {
+    "keep": "hector-castro-1904",
+    "drop": "hector-castro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+    ],
+    "notes": "R-112: Héctor Castro of Nacional (1925 Europe tour in the placeholder; 1928 Olympic and 1930 World Cup squads, born 29 Nov 1904 per Wikidata and the squads pages).",
+    "applied": true
+  },
+  {
+    "keep": "victor-morales-1905",
+    "drop": "victor-morales-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://albicelestes.com/1924/argentina-chile"
+    ],
+    "notes": "R-112: the 1865 placeholder is the Chile defender of the 1924 Argentina-Chile match; the 1930 squad has Víctor Morales (Colo-Colo, 8 caps, born 10 May 1905); same name and country, no source links them."
   }
 ]
