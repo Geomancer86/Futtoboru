@@ -27,7 +27,7 @@
       "alex-spence-1865",
       "thomas-roberts-1865",
       "allan-bell-1865-2",
-      "jack-peddie-1865-2",
+      "jack-peddie-1865",
       "william-yates-1865",
       "dick-wombwell-1865",
       "david-axford-1865-2",
@@ -116,7 +116,7 @@
       "andrew-lyle-anderson-1865",
       "edward-riddell-1865-2",
       "robert-young-1865-2",
-      "andrew-wilson-1865-3",
+      "andrew-wilson-1879",
       "james-wilson-1865-2",
       "james-cunningham-1865"
     ],
@@ -438,7 +438,7 @@
     "club": "liverpool",
     "players": [
       "bob-blanthorne-1865",
-      "jimmy-bradley-1865",
+      "james-bradley-1865",
       "john-carlin-1865",
       "tom-chorlton-1865",
       "jack-cox-1865",
@@ -474,21 +474,21 @@
       "bob-bonthron-1865",
       "herbert-burgess-1883",
       "dick-holden-1865",
-      "alex-bell-1865",
+      "alexander-bell-1865",
       "frank-buckley-1865",
       "alex-downie-1865",
       "dick-duckworth-1865",
-      "charlie-roberts-1865",
+      "charles-roberts-1883",
       "arthur-young-1865",
       "jack-allan-1865",
       "jimmy-bannister-1865-2",
       "clem-beddow-1865",
       "bill-berry-1865",
-      "alex-menzies-1865-2",
+      "alex-menzies-1865",
       "billy-meredith-1874",
-      "jack-peddie-1865-2",
+      "jack-peddie-1865",
       "jack-picken-1865",
-      "charlie-sagar-1865-2",
+      "charlie-sagar-1865",
       "alf-schofield-1865-2",
       "sandy-turnbull-1865-2",
       "george-wall-1865",
@@ -527,16 +527,16 @@
       "william-hall-1865-2",
       "walter-smith-1865",
       "horace-blew-1878",
-      "james-buchan-1865-2",
+      "james-buchan-1865",
       "george-dorsett-1865",
       "lot-jones-1865",
       "davie-ross-1865-2",
       "george-stewart-1865-2",
-      "albert-fisher-1865-2",
+      "albert-fisher-1865",
       "irvine-thornley-1865",
       "william-baldwin-1865",
       "willie-banks-1865",
-      "jimmy-blair-1865",
+      "james-blair-1865",
       "john-christie-1865-2",
       "james-conlin-1881",
       "bill-eadie-1865",
@@ -562,7 +562,7 @@
       "nat-robinson-1865",
       "john-glover-1865-2",
       "john-kearns-1865",
-      "frank-stokes-1865-2",
+      "frank-stokes-1865",
       "billy-beer-1865",
       "frank-cornan-1865",
       "jim-dougherty-1865",
@@ -592,7 +592,7 @@
     "club": "stoke",
     "players": [
       "fred-rathbone-1865",
-      "leigh-richmond-roose-1865",
+      "leigh-roose-1877",
       "isaiah-turner-1865",
       "harry-benson-1865",
       "charlie-burgess-1865",
@@ -602,7 +602,7 @@
       "george-baddeley-1865",
       "harry-croxton-1865-2",
       "tom-holford-1865",
-      "albert-sturgess-1865",
+      "albert-sturgess-1882",
       "john-whitehouse-1865",
       "arthur-arrowsmith-1865",
       "charlie-axcell-1865",
@@ -678,7 +678,7 @@
       "tom-coxon-1865",
       "william-dodds-1865",
       "bert-eardley-1865",
-      "andy-mcguigan-1865-2",
+      "andrew-mcguigan-1865",
       "harry-mountford-1865",
       "john-paddock-1865",
       "george-price-1865",
@@ -722,13 +722,13 @@
   {
     "club": "everton",
     "players": [
-      "billy-scott-1865",
+      "william-scott-1882",
       "walter-balmer-1865",
       "bob-balmer-1865",
       "harry-makepeace-1865",
       "jack-taylor-1865",
-      "walter-abbott-1865-2",
-      "jack-sharp-1865",
+      "walter-abbott-1865",
+      "jack-sharp-1878",
       "hugh-bolton-1865-2",
       "sandy-young-1865",
       "jimmy-settle-1875",
@@ -751,12 +751,15 @@
       "bill-bartlett-1865",
       "harry-chapman-1865",
       "frank-bradshaw-1865",
-      "andrew-wilson-1865-3",
+      "andrew-wilson-1879",
       "tadger-stewart-1865",
       "george-simpson-1865",
-      "harry-davis-1873"
+      "harry-davis-1873",
+      "bill-hemmingfield-1865",
+      "john-napier-malloch-1865",
+      "herod-ruddlesdin-1876"
     ],
-    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907, winners) plus list-page man Harry Davis (1900-07). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players. No entry copied from another season.",
+    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907, winners) plus list-page man Harry Davis (1900-07). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
     "ground": "owlerton-hillsborough"
   },
   {
@@ -766,10 +769,10 @@
       "alex-gardner-1865",
       "colin-veitch-1865",
       "ronald-orr-1865-2",
-      "peter-mcwilliam-1865",
+      "peter-mcwilliam-1879",
       "jock-rutherford-1884",
       "bill-appleyard-1865",
-      "james-howie-1865-2",
+      "james-howie-1865",
       "bert-gosnell-1880",
       "jimmy-lawrence-1865",
       "andrew-mccombie-1876",
@@ -783,12 +786,12 @@
     "club": "sunderland",
     "players": [
       "james-farquhar-1865",
-      "billy-hogg-1865",
-      "jimmy-watson-1865",
+      "william-hogg-1879",
+      "james-watson-1865",
       "jimmy-gemmell-1865",
       "dusty-rhodes-1865",
       "arthur-bridgett-1865-2",
-      "george-holley-1865",
+      "george-holley-1885",
       "tommy-tait-1865"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Sunderland A.F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players. No entry copied from another season.",
@@ -804,9 +807,10 @@
       "john-lang-1865",
       "joe-lievesley-1865",
       "bert-lipsham-1865",
-      "ernest-needham-1873"
+      "ernest-needham-1873",
+      "bernard-wilkinson-1878"
     ],
-    "notes": "R-86: men from the Wikipedia \"List of Sheffield United F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players. No entry copied from another season.",
+    "notes": "R-86: men from the Wikipedia \"List of Sheffield United F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players. No entry copied from another season. R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
     "ground": "bramall-lane"
   },
   {
@@ -814,15 +818,15 @@
     "players": [
       "john-dick-1865",
       "archie-cross-1865",
-      "jimmy-ashcroft-1865",
-      "tim-coleman-1865",
+      "james-ashcroft-1878",
+      "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
       "archie-gray-1865",
       "david-neave-1865",
       "charlie-satterthwaite-1865-2",
       "andy-ducat-1886",
-      "jimmy-sharp-1865",
+      "james-sharp-1865-3",
       "hugh-mcdonald-1865-2"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Arsenal F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players. No entry copied from another season.",
@@ -831,7 +835,7 @@
   {
     "club": "blackburn-rovers",
     "players": [
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "arnie-whittaker-1865",
       "willie-mciver-1865",
       "adam-bowman-1865",
@@ -850,7 +854,7 @@
   {
     "club": "bolton-wanderers",
     "players": [
-      "walter-white-1865",
+      "wattie-white-1865",
       "sam-marsh-1865",
       "bert-baverstock-1865",
       "marshall-mcewan-1865-2"
@@ -908,7 +912,7 @@
   {
     "club": "nottingham-forest",
     "players": [
-      "alf-spouncer-1865",
+      "alf-spouncer-1877",
       "grenville-morris-1877",
       "harry-linacre-1865",
       "billy-shearman-1865",
@@ -935,7 +939,7 @@
     "players": [
       "tim-williamson-1884",
       "sam-aitken-1865",
-      "alf-common-1865-2",
+      "alf-common-1880",
       "steve-bloomer-1874",
       "billy-barker-1865",
       "sammy-cail-1865"
@@ -946,7 +950,7 @@
   {
     "club": "west-bromwich-albion",
     "players": [
-      "jesse-pennington-1865",
+      "jesse-pennington-1883",
       "sammy-timmins-1865-2"
     ],
     "notes": "R-86: men from the Wikipedia \"List of West Bromwich Albion F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players. No entry copied from another season.",
@@ -955,12 +959,12 @@
   {
     "club": "wolverhampton-wanderers",
     "players": [
-      "tom-baddeley-1865-2",
+      "tom-baddeley-1865",
       "jackery-jones-1865",
       "tommy-lunn-1865",
       "billy-wooldridge-1865",
       "alf-bishop-1865",
-      "george-hedley-1865-3"
+      "george-hedley-1865"
     ],
     "notes": "R-86: men from the Wikipedia \"List of Wolverhampton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players. No entry copied from another season.",
     "ground": "molineux"
@@ -970,14 +974,14 @@
     "players": [
       "billy-wedlock-1880",
       "harry-clay-1865",
-      "sam-gilligan-1865",
+      "samuel-gilligan-1865",
       "arthur-spear-1865",
       "archie-annan-1865-2",
       "andy-burton-1865",
       "joe-cottle-1886",
       "pat-hanlin-1865",
       "frank-hilton-1865",
-      "billy-maxwell-1865",
+      "willie-maxwell-1865",
       "reuben-marr-1865",
       "fred-staniforth-1865"
     ],
@@ -1020,5 +1024,54 @@
     ],
     "notes": "R-86: men from the Wikipedia \"List of Leicester City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players. No entry copied from another season.",
     "ground": "filbert-street"
+  },
+  {
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "players": [
+      "benjamin-warren-1879",
+      "charlie-morris-1880",
+      "george-davis-1881",
+      "george-richards-1865-2",
+      "harry-maskrey-1880",
+      "ben-hall-1865",
+      "john-davis-1865",
+      "john-nicholas-1879",
+      "james-bagshaw-1865",
+      "alf-bentley-1865"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "players": [
+      "fred-halliday-1865",
+      "jimmy-millar-1865",
+      "george-robinson-1865-2",
+      "jimmy-mclean-1865",
+      "willie-clarke-1865",
+      "wallace-smith-1865",
+      "albert-bartlett-1865",
+      "bob-campbell-1865",
+      "fred-farren-1865",
+      "george-handley-1865",
+      "harry-hanger-1865",
+      "sam-higginson-1865"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "chelsea",
+    "ground": "stamford-bridge",
+    "players": [
+      "tommy-miller-1865",
+      "bob-mcroberts-1865-2",
+      "jimmy-windridge-1882",
+      "ted-birnie-1865",
+      "george-hilsdon-1885",
+      "billy-bridgeman-1865"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Chelsea players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
   }
 ]

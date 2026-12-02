@@ -2792,5 +2792,16 @@
       "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
     ],
     "notes": "Probably Torino's Piazza d'Armi/Stupinigi ground; not confirmed."
+  },
+  {
+    "id": "leeds-road",
+    "name": "Leeds Road",
+    "ownedByClub": true,
+    "description": "Huddersfield Town's ground from 1908 to 1994; opened in September 1908 with a friendly against Bradford Park Avenue. After election in 1910 the club hired Archibald Leitch to rebuild it (plans: a 4,000-seat stand and terracing, 34,000 capacity); costs were too high and attendances fell below 7,000. Record attendance 67,037 (1-0 FA Cup sixth-round defeat to Arsenal, 27 Feb 1932).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_Road",
+      "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C."
+    ],
+    "notes": "R-92 minimal record: opening, Leitch plans and record from the two pages; the ground page gives no capacity; the club page names 34,000 as the planned capacity. Rent and value not researched."
   }
 ]

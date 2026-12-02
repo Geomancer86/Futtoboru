@@ -249,7 +249,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/James_Blessington"
     ],
-    "notes": "R-39: Hibernian 1890-92, loan to Leith Athletic 1891-92, Celtic 1892-98: one man.",
+    "notes": "R-39: Hibernian 1890-92, loan to Leith Athletic 1891-92, Celtic 1892-98: one man. R-90: same man, James Blessington b. 1874-02-28: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-02-28 (James).",
     "applied": true
   },
   {
@@ -1846,6 +1846,731 @@
       "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
     ],
     "notes": "R-88: Wikipedia page John Goodwin (footballer) puts one man at kilmarnock, rangers (page names Rangers); same birth applied to both ids in staging_corrections.json.",
+    "applied": true
+  },
+  {
+    "keep": "archie-montgomery-1865",
+    "drop": "archie-montgomery-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Montgomery"
+    ],
+    "notes": "R-90: same man, Archie Montgomery b. 1873-01-27: the Wikipedia page lists the clubs of both staged ids; the other id reads 1873-01-27 (Archie).",
+    "applied": true
+  },
+  {
+    "keep": "archie-montgomery-1865",
+    "drop": "archie-montgomery-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Montgomery"
+    ],
+    "notes": "R-90: same man, Archie Montgomery b. 1873-01-27: the Wikipedia page lists the clubs of both staged ids; the other id reads 1873-01-27 (Archie).",
+    "applied": true
+  },
+  {
+    "keep": "albert-fisher-1865",
+    "drop": "albert-fisher-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Fisher_(footballer)"
+    ],
+    "notes": "R-90: same man, Albert Fisher b. 1881-02: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-02 (Albert).",
+    "applied": true
+  },
+  {
+    "keep": "archie-goldie-1865",
+    "drop": "archie-goldie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
+    ],
+    "notes": "R-90: same man, Archie Goldie b. 1874-01-05: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-01-05 (Archie).",
+    "applied": true
+  },
+  {
+    "keep": "alf-common-1880",
+    "drop": "alf-common-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Common"
+    ],
+    "notes": "R-90: same man, Alf Common b. 1880-05-25: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-05-25 (Alf).",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mcguigan-1865",
+    "drop": "andy-mcguigan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McGuigan"
+    ],
+    "notes": "R-90: same man, Andy McGuigan b. 1878-02-24: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-02-24 (Andrew).",
+    "applied": true
+  },
+  {
+    "keep": "alexander-bell-1865",
+    "drop": "alex-bell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bell"
+    ],
+    "notes": "R-90: same man, Alex Bell b. 1882-10-20: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-10-20 (Alexander).",
+    "applied": true
+  },
+  {
+    "keep": "bert-hall-1865",
+    "drop": "albert-hall-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Hall_(footballer,_born_1882)"
+    ],
+    "notes": "R-90: same man, Albert Hall b. 1882-01-21: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882 (Bert)."
+  },
+  {
+    "keep": "albert-brown-1865",
+    "drop": "albert-brown-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Brown_(footballer,_born_1879)"
+    ],
+    "notes": "R-90: same man, Albert Brown b. 1879-04: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879-04-01 (Albert).",
+    "applied": true
+  },
+  {
+    "keep": "albert-sturgess-1882",
+    "drop": "albert-sturgess-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Sturgess"
+    ],
+    "notes": "R-90: same man, Albert Sturgess b. 1882-10-21: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-10-21 (Albert).",
+    "applied": true
+  },
+  {
+    "keep": "alex-menzies-1865",
+    "drop": "alex-menzies-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Menzies_(forward)"
+    ],
+    "notes": "R-90: same man, Alex Menzies b. 1882-11-25: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-11-25 (Alex).",
+    "applied": true
+  },
+  {
+    "keep": "alex-robertson-1865",
+    "drop": "alex-robertson-1865-4",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Robertson_(Scottish_footballer)"
+    ],
+    "notes": "R-90: same man, Alex Robertson b. 1878: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878 (Alex)."
+  },
+  {
+    "keep": "alf-spouncer-1877",
+    "drop": "alf-spouncer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Spouncer"
+    ],
+    "notes": "R-90: same man, Alf Spouncer b. 1877-07: the Wikipedia page lists the clubs of both staged ids; the other id reads 1877-07-01 (Alf).",
+    "applied": true
+  },
+  {
+    "keep": "ambrose-langley-1870",
+    "drop": "ambrose-langley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ambrose_Langley"
+    ],
+    "notes": "R-90: same man, Ambrose Langley b. 1870-03-10: the Wikipedia page lists the clubs of both staged ids; the other id reads 1870-03-10 (Ambrose).",
+    "applied": true
+  },
+  {
+    "keep": "william-hogg-1879",
+    "drop": "billy-hogg-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hogg"
+    ],
+    "notes": "R-90: same man, Billy Hogg b. 1879-05-29: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879-05-29 (William).",
+    "applied": true
+  },
+  {
+    "keep": "arthur-rowley-1865",
+    "drop": "arthur-rowley-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Rowley_(footballer,_born_1870)"
+    ],
+    "notes": "R-90: same man, Arthur Rowley b. 1870: the Wikipedia page lists the clubs of both staged ids; the other id reads 1870 (Arthur)."
+  },
+  {
+    "keep": "william-scott-1882",
+    "drop": "billy-scott-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Scott_(footballer,_born_1882)"
+    ],
+    "notes": "R-90: same man, Billy Scott b. 1882-05-17: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-05-17 (William).",
+    "applied": true
+  },
+  {
+    "keep": "bob-crompton-1879",
+    "drop": "bob-crompton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Crompton"
+    ],
+    "notes": "R-90: same man, Bob Crompton b. 1879-09-26: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879-09-26 (Robert).",
+    "applied": true
+  },
+  {
+    "keep": "charlie-sagar-1865",
+    "drop": "charlie-sagar-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Sagar"
+    ],
+    "notes": "R-90: same man, Charlie Sagar b. 1878-03-28: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-03-28 (Charlie).",
+    "applied": true
+  },
+  {
+    "keep": "richard-morris-1879",
+    "drop": "dickie-morris-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dickie_Morris"
+    ],
+    "notes": "R-90: same man, Dickie Morris b. 1879: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879-01-01 (Richard)."
+  },
+  {
+    "keep": "david-copeland-1865",
+    "drop": "david-copeland-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Copeland_(footballer)"
+    ],
+    "notes": "R-90: same man, David Copeland b. 1875-04-02: the Wikipedia page lists the clubs of both staged ids; the other id reads 1875-04-02 (David).",
+    "applied": true
+  },
+  {
+    "keep": "charles-roberts-1883",
+    "drop": "charlie-roberts-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Roberts_(footballer)"
+    ],
+    "notes": "R-90: same man, Charlie Roberts b. 1883-04-06: the Wikipedia page lists the clubs of both staged ids; the other id reads 1883-04-06 (Charles).",
+    "applied": true
+  },
+  {
+    "keep": "bob-mcroberts-1865",
+    "drop": "bob-mcroberts-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_McRoberts_(footballer)"
+    ],
+    "notes": "R-90: same man, Bob McRoberts b. 1874-07-12: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-06-29 (Bob)."
+  },
+  {
+    "keep": "bobby-templeton-1865-2",
+    "drop": "bobby-templeton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-90: same man, Bobby Templeton b. 1880-03-29: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-03-29 (Bobby).",
+    "applied": true
+  },
+  {
+    "keep": "george-holley-1885",
+    "drop": "george-holley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Holley"
+    ],
+    "notes": "R-90: same man, George Holley b. 1885-11-20: the Wikipedia page lists the clubs of both staged ids; the other id reads 1885-11-20 (George).",
+    "applied": true
+  },
+  {
+    "keep": "frank-booth-1882",
+    "drop": "frank-booth-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Booth_(English_footballer)"
+    ],
+    "notes": "R-90: same man, Frank Booth b. 1882-09: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-09 (Frank).",
+    "applied": true
+  },
+  {
+    "keep": "frank-stokes-1865",
+    "drop": "frank-stokes-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Stokes_(footballer)"
+    ],
+    "notes": "R-90: same man, Frank Stokes b. 1881-06-07: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-06-07 (Frank).",
+    "applied": true
+  },
+  {
+    "keep": "george-key-1865",
+    "drop": "george-key-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Key"
+    ],
+    "notes": "R-90: same man, George Key b. 1882-02-11: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-02-11 (George).",
+    "applied": true
+  },
+  {
+    "keep": "george-hedley-1865",
+    "drop": "george-hedley-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hedley_(footballer,_born_1876)"
+    ],
+    "notes": "R-90: same man, George Hedley b. 1876-07-20: the Wikipedia page lists the clubs of both staged ids; the other id reads 1876-07-20 (George).",
+    "applied": true
+  },
+  {
+    "keep": "jack-sharp-1878",
+    "drop": "jack-sharp-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Sharp"
+    ],
+    "notes": "R-90: same man, Jack Sharp b. 1878-02-15: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-02-15 (John).",
+    "applied": true
+  },
+  {
+    "keep": "jack-peddie-1865",
+    "drop": "jack-peddie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Peddie"
+    ],
+    "notes": "R-90: same man, Jack Peddie b. 1876-03-03: the Wikipedia page lists the clubs of both staged ids; the other id reads 1876-03-03 (Jack).",
+    "applied": true
+  },
+  {
+    "keep": "jack-hillman-1871",
+    "drop": "jack-hillman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hillman"
+    ],
+    "notes": "R-90: same man, Jack Hillman b. 1871-10-30: the Wikipedia page lists the clubs of both staged ids; the other id reads 1871-10-30 (Jack).",
+    "applied": true
+  },
+  {
+    "keep": "harry-wilcox-1865",
+    "drop": "harry-wilcox-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Wilcox"
+    ],
+    "notes": "R-90: same man, Harry Wilcox b. 1878-01-17: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-01-17 (Harry).",
+    "applied": true
+  },
+  {
+    "keep": "irvine-thornley-1883",
+    "drop": "irvine-thornley-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irvine_Thornley"
+    ],
+    "notes": "R-90: same man, Irvine Thornley b. 1883-12-06: the Wikipedia page lists the clubs of both staged ids; the other id reads 1883-10-11 (Irvine)."
+  },
+  {
+    "keep": "jack-whitley-1865",
+    "drop": "jack-whitley-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Whitley"
+    ],
+    "notes": "R-90: same man, Jack Whitley b. 1880: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880 (Jack)."
+  },
+  {
+    "keep": "james-buchan-1865",
+    "drop": "james-buchan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Buchan_(footballer)"
+    ],
+    "notes": "R-90: same man, James Buchan b. 1881-04-19: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-04-19 (James).",
+    "applied": true
+  },
+  {
+    "keep": "john-lyall-1881",
+    "drop": "jack-lyall-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lyall"
+    ],
+    "notes": "R-90: same man, Jack Lyall b. 1881-04-06: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-04-16 (John)."
+  },
+  {
+    "keep": "james-smith-raeside-1865",
+    "drop": "jimmy-raeside-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Raeside"
+    ],
+    "notes": "R-90: same man, Jimmy Raeside b. 1879: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879 (James Smith)."
+  },
+  {
+    "keep": "jesse-pennington-1883",
+    "drop": "jesse-pennington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesse_Pennington"
+    ],
+    "notes": "R-90: same man, Jesse Pennington b. 1883-08-23: the Wikipedia page lists the clubs of both staged ids; the other id reads 1883-08-23 (Jesse).",
+    "applied": true
+  },
+  {
+    "keep": "james-ashcroft-1878",
+    "drop": "jimmy-ashcroft-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Ashcroft"
+    ],
+    "notes": "R-90: same man, Jimmy Ashcroft b. 1878-09-12: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-09-12 (James).",
+    "applied": true
+  },
+  {
+    "keep": "jock-rutherford-1884",
+    "drop": "jock-rutherford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Rutherford"
+    ],
+    "notes": "R-90: same man, Jock Rutherford b. 1884-10-12: the Wikipedia page lists the clubs of both staged ids; the other id reads 1884-10-12 (John).",
+    "applied": true
+  },
+  {
+    "keep": "james-howie-1865",
+    "drop": "james-howie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Howie_(footballer)"
+    ],
+    "notes": "R-90: same man, James Howie b. 1878-03-19: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-03-19 (James).",
+    "applied": true
+  },
+  {
+    "keep": "james-howie-1865",
+    "drop": "jimmy-howie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Howie_(footballer)"
+    ],
+    "notes": "R-90: same man, Jimmy Howie b. 1878-03-19: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-03-19 (James).",
+    "applied": true
+  },
+  {
+    "keep": "james-watson-1865",
+    "drop": "jimmy-watson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Watson_(footballer,_born_1877)"
+    ],
+    "notes": "R-90: same man, Jimmy Watson b. 1877-10-04: the Wikipedia page lists the clubs of both staged ids; the other id reads 1877-10-04 (James).",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-windridge-1882",
+    "drop": "jimmy-windridge-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Windridge"
+    ],
+    "notes": "R-90: same man, Jimmy Windridge b. 1882-10-21: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-10-21 (James Edwin).",
+    "applied": true
+  },
+  {
+    "keep": "james-sharp-1865-3",
+    "drop": "jimmy-sharp-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Sharp"
+    ],
+    "notes": "R-90: same man, Jimmy Sharp b. 1880-10-11: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-10-11 (James).",
+    "applied": true
+  },
+  {
+    "keep": "john-sutcliffe-1868",
+    "drop": "john-willie-sutcliffe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Willie_Sutcliffe"
+    ],
+    "notes": "R-90: same man, John Willie Sutcliffe b. 1868-04-14: the Wikipedia page lists the clubs of both staged ids; the other id reads 1868-04-14 (John).",
+    "applied": true
+  },
+  {
+    "keep": "leigh-roose-1877",
+    "drop": "leigh-richmond-roose-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leigh_Richmond_Roose"
+    ],
+    "notes": "R-90: same man, Leigh Richmond Roose b. 1877-11-27: the Wikipedia page lists the clubs of both staged ids; the other id reads 1877-11-27 (Leigh).",
+    "applied": true
+  },
+  {
+    "keep": "peter-orourke-1865",
+    "drop": "peter-orourke-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_O%27Rourke_(footballer)"
+    ],
+    "notes": "R-90: same man, Peter O'Rourke b. 1873-06-01: the Wikipedia page lists the clubs of both staged ids; the other id reads 1873-06-01 (Peter).",
+    "applied": true
+  },
+  {
+    "keep": "john-love-jones-1885",
+    "drop": "john-love-jones-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Love_Jones"
+    ],
+    "notes": "R-90: same man, John Love Jones b. 1885: the Wikipedia page lists the clubs of both staged ids; the other id reads 1885 (John Love)."
+  },
+  {
+    "keep": "john-mcmillan-1871",
+    "drop": "johnny-mcmillan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
+    ],
+    "notes": "R-90: same man, Johnny McMillan b. 1871-02-16: the Wikipedia page lists the clubs of both staged ids; the other id reads 1871-02-16 (John).",
+    "applied": true
+  },
+  {
+    "keep": "maurice-pryce-parry-1877",
+    "drop": "maurice-parry-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Parry"
+    ],
+    "notes": "R-90: same man, Maurice Parry b. 1877-11-07: the Wikipedia page lists the clubs of both staged ids; the other id reads 1877 (Maurice Pryce)."
+  },
+  {
+    "keep": "peter-mcwilliam-1879",
+    "drop": "peter-mcwilliam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_McWilliam"
+    ],
+    "notes": "R-90: same man, Peter McWilliam b. 1879-09-21: the Wikipedia page lists the clubs of both staged ids; the other id reads 1879-09-21 (Peter).",
+    "applied": true
+  },
+  {
+    "keep": "tim-coleman-1881",
+    "drop": "tim-coleman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tim_Coleman"
+    ],
+    "notes": "R-90: same man, Tim Coleman b. 1881-10-26: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-10-26 (Tim).",
+    "applied": true
+  },
+  {
+    "keep": "tom-baddeley-1865",
+    "drop": "tom-baddeley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Baddeley"
+    ],
+    "notes": "R-90: same man, Tom Baddeley b. 1874-11-02: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-11-02 (Tom).",
+    "applied": true
+  },
+  {
+    "keep": "samuel-gilligan-1865",
+    "drop": "sam-gilligan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Gilligan"
+    ],
+    "notes": "R-90: same man, Sam Gilligan b. 1882-01-18: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-01-18 (Samuel).",
+    "applied": true
+  },
+  {
+    "keep": "alex-robertson-1865",
+    "drop": "sandy-robertson-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Robertson_(footballer,_born_1878)"
+    ],
+    "notes": "R-90: same man, Sandy Robertson b. 1878: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878 (Alex)."
+  },
+  {
+    "keep": "thomas-farnall-1865",
+    "drop": "thomas-farnall-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Farnall"
+    ],
+    "notes": "R-90: same man, Thomas Farnall b. 1874: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874 (Thomas)."
+  },
+  {
+    "keep": "walter-abbott-1865",
+    "drop": "walter-abbott-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Abbott_(footballer,_born_1877)"
+    ],
+    "notes": "R-90: same man, Walter Abbott b. 1877-12-07: the Wikipedia page lists the clubs of both staged ids; the other id reads 1877-12-07 (Walter).",
+    "applied": true
+  },
+  {
+    "keep": "thomas-blackstock-1865",
+    "drop": "tommy-blackstock-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Blackstock"
+    ],
+    "notes": "R-90: same man, Tommy Blackstock b. 1882: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882 (Thomas)."
+  },
+  {
+    "keep": "wattie-white-1865",
+    "drop": "walter-white-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer)"
+    ],
+    "notes": "R-90: same man, Walter White b. 1882-05-15: the Wikipedia page lists the clubs of both staged ids; the other id reads 1882-05-15 (Walter).",
+    "applied": true
+  },
+  {
+    "keep": "thomas-arkesden-1865",
+    "drop": "tommy-arkesden-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Arkesden"
+    ],
+    "notes": "R-90: same man, Tommy Arkesden b. 1878-07: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-07 (Thomas).",
+    "applied": true
+  },
+  {
+    "keep": "tom-hynds-1865",
+    "drop": "tommy-hynds-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hynds"
+    ],
+    "notes": "R-90: same man, Tommy Hynds b. 1880: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-11-05 (Tom)."
+  },
+  {
+    "keep": "thomas-mcdermott-1865",
+    "drop": "thomas-mcdermott-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_McDermott_(footballer,_born_1878)"
+    ],
+    "notes": "R-90: same man, Thomas McDermott b. 1878-01-12: the Wikipedia page lists the clubs of both staged ids; the other id reads 1878-01-12 (Thomas).",
+    "applied": true
+  },
+  {
+    "keep": "william-jones-1876",
+    "drop": "billy-jones-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Jones_(English_footballer,_born_1876)"
+    ],
+    "notes": "R-90: same man, Billy Jones b. 1876-03-06: the Wikipedia page lists the clubs of both staged ids; the other id reads 1876-03-06 (William).",
+    "applied": true
+  },
+  {
+    "keep": "bobby-templeton-1865-2",
+    "drop": "robert-templeton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-90: same man, Robert Templeton b. 1880-03-29: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-03-29 (Bobby).",
+    "applied": true
+  },
+  {
+    "keep": "james-bradley-1865",
+    "drop": "jimmy-bradley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bradley_(footballer)"
+    ],
+    "notes": "R-90: same man, Jimmy Bradley b. 1881-05-05: the Wikipedia page lists the clubs of both staged ids; the other id reads 1881-05-05 (James).",
+    "applied": true
+  },
+  {
+    "keep": "james-blair-1865",
+    "drop": "jimmy-blair-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Blair_(footballer)"
+    ],
+    "notes": "R-90: same man, Jimmy Blair b. 1883-08-08: the Wikipedia page lists the clubs of both staged ids; the other id reads 1883-08-08 (James).",
+    "applied": true
+  },
+  {
+    "keep": "william-foulke-1874",
+    "drop": "bill-foulke-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+    ],
+    "notes": "R-90: same man, Bill Foulke b. 1874-04-12: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-04-12 (William).",
+    "applied": true
+  },
+  {
+    "keep": "walter-corbett-1880",
+    "drop": "watty-corbett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watty_Corbett"
+    ],
+    "notes": "R-90: same man, Watty Corbett b. 1880-11-26: the Wikipedia page lists the clubs of both staged ids; the other id reads 1880-11-26 (Walter).",
+    "applied": true
+  },
+  {
+    "keep": "willie-maxwell-1865",
+    "drop": "billy-maxwell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+    ],
+    "notes": "R-90: same man, Billy Maxwell b. 1876-09-21: the Wikipedia page lists the clubs of both staged ids; the other id reads 1876-09-21 (Willie).",
+    "applied": true
+  },
+  {
+    "keep": "fred-priest-1875",
+    "drop": "fred-priest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Priest"
+    ],
+    "notes": "R-90: Both staged ids carry Fred Priest b. 1875-07-24 (Sheffield United, 1899 FA Cup final XI).",
+    "applied": true
+  },
+  {
+    "keep": "harry-thickett-1865",
+    "drop": "harry-thickett-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+    ],
+    "notes": "R-90: Harry Thickett: Sheffield United 1891-1904 then Bristol City (Wikipedia list rows and page): one man; b. 1873-03-28 on Wikipedia against the 1872 already staged on the keep id.",
+    "applied": true
+  },
+  {
+    "keep": "andrew-wilson-1879",
+    "drop": "andrew-wilson-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Wilson_(footballer,_born_1879)"
+    ],
+    "notes": "R-90: Andrew Wilson, Scotland forward at Sheffield Wednesday 1900-1920 (list row); the keep id has the same page and day (10 Dec).",
     "applied": true
   }
 ]
