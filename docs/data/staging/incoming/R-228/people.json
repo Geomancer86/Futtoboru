@@ -518,5 +518,161 @@
    "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
   ],
   "notes": "R-228: 1992 Barcelona Olympic football squad of Poland (silver); birth date as printed on the squads page, club as printed: Legia Warsaw. Country = the national team."
+ },
+ {
+  "id": "kazuyoshi-miura-1967",
+  "firstName": "Kazuyoshi",
+  "lastName": "Miura",
+  "born": "1967-02-26",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/1993_J.League",
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: Verdy Kawasaki forward: 1993 J.League MVP, 20 goals and two-goal Suntory Championship hero; scored the winner for Japan against Iran in the 1992 AFC Asian Cup group stage and was best player of that tournament as printed. Birth date from the Wikidata SPARQL endpoint (exact label, club list holds Tokyo Verdy, the club the 1993 pages place him at as Verdy Kawasaki).",
+  "knownAs": "Kazu"
+ },
+ {
+  "id": "jean-harbor-1965",
+  "firstName": "Jean",
+  "lastName": "Harbor",
+  "born": "1965-09-19",
+  "country": "united-states",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/1991_American_Professional_Soccer_League_season",
+   "https://en.wikipedia.org/wiki/1992_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: APSL top scorer 1991 (17 goals, Maryland Bays) and 1992 (13 goals, Tampa Bay Rowdies); scored the 1994 championship-winning goal for Montreal Impact. Birth date from the Wikidata SPARQL endpoint (exact label, club list holds Maryland Bays and Tampa Bay Rowdies, the clubs the APSL pages place him at). Nationality not read on the pages: country set to the United States as the country of his clubs."
+ },
+ {
+  "id": "alon-mizrahi-1971",
+  "firstName": "Alon",
+  "lastName": "Mizrahi",
+  "born": "1971-11-22",
+  "country": "israel",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Liga_Leumit"
+  ],
+  "notes": "R-228: Top scorer of the Israeli Liga Leumit 1991-92 (20 goals), 1992-93 (26) and 1993-94 (28, Maccabi Haifa). Birth date from the Wikidata SPARQL endpoint (exact label, club list holds Maccabi Haifa F.C., the club the 1993-94 page places him at)."
+ },
+ {
+  "id": "tanju-colak-1963",
+  "firstName": "Tanju",
+  "lastName": "Çolak",
+  "born": "1963-11-10",
+  "country": "turkey",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/1992%E2%80%9393_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig top scorer 1990-91 (31 goals) and 1992-93 (27 goals, Fenerbahce as printed). Birth date from the Wikidata SPARQL endpoint (exact label, club list holds Fenerbahce Istanbul, the club the 1992-93 page places him at)."
+ },
+ {
+  "id": "aykut-kocaman-1965",
+  "firstName": "Aykut",
+  "lastName": "Kocaman",
+  "born": "1965-04-05",
+  "country": "turkey",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_1.Lig"
+  ],
+  "notes": "R-228: Turkish 1.Lig top scorer 1991-92 (25 goals, Fenerbahce). Birth date from the Wikidata SPARQL endpoint (exact label, club list holds Fenerbahce Istanbul, the club the 1991-92 page places him at)."
+ },
+ {
+  "id": "rashidi-yekini-1865",
+  "firstName": "Rashidi",
+  "lastName": "Yekini",
+  "born": "1865-01-01",
+  "country": "nigeria",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/1994_African_Cup_of_Nations"
+  ],
+  "notes": "R-228: Nigeria's AFCON top scorer 1992 (4) and 1994 (5, best player). Wikidata gives a birth date but his club list holds none of the clubs the pages place him at (the AFCON pages name only the national team), so no birth is staged: placeholder."
+ },
+ {
+  "id": "zague-1865",
+  "firstName": "",
+  "lastName": "Zague",
+  "born": "1865-01-01",
+  "country": "mexico",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: Luis Roberto Alves, Mexico: 1993 Gold Cup top scorer (11 goals as printed). No Wikidata query run; the pages place him only with the national team: placeholder."
+ },
+ {
+  "id": "benjamin-galindo-1865",
+  "firstName": "Benjamín",
+  "lastName": "Galindo",
+  "born": "1865-01-01",
+  "country": "mexico",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-228: Mexico: 1991 Gold Cup top scorer (4 goals as printed). No qualifying Wikidata row (no club the page places him at): placeholder."
+ },
+ {
+  "id": "carlos-hermosillo-1865",
+  "firstName": "Carlos",
+  "lastName": "Hermosillo",
+  "born": "1865-01-01",
+  "country": "mexico",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991_CONCACAF_Gold_Cup",
+   "https://en.wikipedia.org/wiki/1993%E2%80%9394_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-228: Mexico forward, 3 goals at the 1991 Gold Cup; 1993-94 Mexican Primera top goalscorer (27 goals as printed, club not printed). No qualifying Wikidata row: placeholder."
+ },
+ {
+  "id": "alcindo-1865",
+  "firstName": "",
+  "lastName": "Alcindo",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_J.League",
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+  ],
+  "notes": "R-228: Kashima Antlers forward, 22 goals in the 1993 J.League as printed. The Wikidata label 'Alcindo' returns a different man (born 1945, no Kashima in the club list), so no birth is staged: placeholder."
+ },
+ {
+  "id": "paulinho-1865",
+  "firstName": "",
+  "lastName": "Paulinho",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: Los Angeles Salsa forward, 1993 APSL top scorer (15 goals as printed). No qualifying Wikidata row: placeholder."
+ },
+ {
+  "id": "paul-wright-1865",
+  "firstName": "Paul",
+  "lastName": "Wright",
+  "born": "1865-01-01",
+  "country": "united-states",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994_American_Professional_Soccer_League_season"
+  ],
+  "notes": "R-228: Los Angeles Salsa, 1994 APSL top scorer (12 goals as printed). Nationality not printed on the page (country of his club); no qualifying Wikidata row: placeholder."
  }
 ]
