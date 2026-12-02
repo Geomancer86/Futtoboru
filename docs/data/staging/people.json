@@ -197842,9 +197842,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q10326478"
+      "https://www.wikidata.org/wiki/Q10326478",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
     ],
-    "notes": "R-176: birth 1937-10-20 from Wikidata Q10326478 (exact English label 'Mario Rodríguez', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Mario Rodríguez. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1937-10-20 from Wikidata Q10326478 (exact English label 'Mario Rodríguez', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Mario Rodríguez. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "mario-trebbi-1939",
@@ -197890,9 +197891,14 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q577910"
+      "https://www.wikidata.org/wiki/Q577910",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://es.wikipedia.org/wiki/Miguel_Ángel_Santoro",
+      "https://query.wikidata.org/"
     ],
-    "notes": "R-176: birth 1942-02-27 from Wikidata Q577910 (exact English label 'Miguel Ángel Santoro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Miguel Ángel Santoro. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1942-02-27 from Wikidata Q577910 (exact English label 'Miguel Ángel Santoro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Miguel Ángel Santoro. Country as the team's country (nationality not read). R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; birth from Wikidata (his club list holds Independiente)."
   },
   {
     "id": "mustafa-hasanagic-1941",
@@ -197914,9 +197920,14 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q10342357"
+      "https://www.wikidata.org/wiki/Q10342357",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://es.wikipedia.org/wiki/Osvaldo_Mura",
+      "https://query.wikidata.org/"
     ],
-    "notes": "R-176: birth 1942-03-14 from Wikidata Q10342357 (exact English label 'Osvaldo Mura', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Osvaldo Mura. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1942-03-14 from Wikidata Q10342357 (exact English label 'Osvaldo Mura', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Osvaldo Mura. Country as the team's country (nationality not read). R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; birth from Wikidata (his club list holds Independiente)."
   },
   {
     "id": "osvaldo-da-silva-sporting-clube-de-portugal-1865",
@@ -198106,9 +198117,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q610064"
+      "https://www.wikidata.org/wiki/Q610064",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
     ],
-    "notes": "R-176: birth 1941-01-01 from Wikidata Q610064 (exact English label 'Raúl Bernao', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Wikidata prints two birth dates one day apart (1941-11-04 and 1941-11-05): staged as 1941-01-01 with this note. Printed in the XI as Raúl Bernao. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1941-01-01 from Wikidata Q610064 (exact English label 'Raúl Bernao', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Wikidata prints two birth dates one day apart (1941-11-04 and 1941-11-05): staged as 1941-01-01 with this note. Printed in the XI as Raúl Bernao. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "raul-decaria-club-atletico-independiente-1865",
@@ -198154,9 +198166,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q2096033"
+      "https://www.wikidata.org/wiki/Q2096033",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
     ],
-    "notes": "R-176: birth 1935-04-25 from Wikidata Q2096033 (exact English label 'Roberto Ferreiro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Roberto Ferreiro. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1935-04-25 from Wikidata Q2096033 (exact English label 'Roberto Ferreiro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Roberto Ferreiro. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "rodri-fc-barcelona-1865",
@@ -198313,5 +198326,2081 @@
       "https://en.wikipedia.org/wiki/1963_Intercontinental_Cup"
     ],
     "notes": "R-176: Zito in an XI printed on a source page (santos-futebol-clube); no Wikidata footballer with this exact label, a birth in 1906-1944 and a club list holding a club a staged page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read)."
+  },
+  {
+    "id": "mauro-1865",
+    "firstName": "",
+    "lastName": "Mauro",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "ruben-magdalena-1865",
+    "firstName": "Rubén",
+    "lastName": "Magdalena",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "angel-clemente-rojas-1865",
+    "firstName": "Ángel Clemente",
+    "lastName": "Rojas",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "alberto-mario-gonzalez-1865",
+    "firstName": "Alberto Mario",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "orlando-1865",
+    "firstName": "",
+    "lastName": "Orlando",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "elgar-baeza-1865",
+    "firstName": "Elgar",
+    "lastName": "Baeza",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "luis-ramos-1865",
+    "firstName": "Luis",
+    "lastName": "Ramos",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "jaburu-1865",
+    "firstName": "",
+    "lastName": "Jaburú",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "sergio-arias-1865",
+    "firstName": "Sergio",
+    "lastName": "Arias",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "jose-urruzmendi-1865",
+    "firstName": "José",
+    "lastName": "Urruzmendi",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "hector-zerrillo-1865",
+    "firstName": "Héctor",
+    "lastName": "Zerrillo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "tomas-rolan-1865",
+    "firstName": "Tomás",
+    "lastName": "Rolan",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "roberto-ferreiro-1865",
+    "firstName": "Roberto",
+    "lastName": "Ferreiro",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "jorge-maldonado-1865",
+    "firstName": "Jorge",
+    "lastName": "Maldonado",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "raul-bernao-1865",
+    "firstName": "Raúl",
+    "lastName": "Bernao",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "luis-suarez-1865",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "mario-rodriguez-1865",
+    "firstName": "Mario",
+    "lastName": "Rodríguez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "raul-savoy-1865",
+    "firstName": "Raúl",
+    "lastName": "Savoy",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "juan-c-guzman-1865",
+    "firstName": "Juan C.",
+    "lastName": "Guzmán",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "pedro-prospitti-1865",
+    "firstName": "Pedro",
+    "lastName": "Prospitti",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "jorge-oyarbide-1865",
+    "firstName": "Jorge",
+    "lastName": "Oyarbide",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "raul-decaria-1865",
+    "firstName": "Raúl",
+    "lastName": "Decaria",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "roque-avallay-1945",
+    "firstName": "Roque",
+    "lastName": "Avallay",
+    "born": "1945-12-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Roque_Avallay",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Independiente)."
+  },
+  {
+    "id": "ladislao-mazurkiewicz-1945",
+    "firstName": "Ladislao",
+    "lastName": "Mazurkiewicz",
+    "born": "1945-02-14",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Ladislao_Mazurkiewicz",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol)."
+  },
+  {
+    "id": "carlos-perez-1865",
+    "firstName": "Carlos",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "luis-varela-1865",
+    "firstName": "Luis",
+    "lastName": "Varela",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "pablo-forlan-1945",
+    "firstName": "Pablo",
+    "lastName": "Forlán",
+    "born": "1945-07-14",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Pablo_Forlán",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; birth from Wikidata (his club list holds Peñarol)."
+  },
+  {
+    "id": "miguel-reznik-1865",
+    "firstName": "Miguel",
+    "lastName": "Reznik",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "jose-paflik-1865",
+    "firstName": "José",
+    "lastName": "Paflik",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "miguel-mori-1865",
+    "firstName": "Miguel",
+    "lastName": "Mori",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, play-off; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "nelson-diaz-1865",
+    "firstName": "Nelson",
+    "lastName": "Díaz",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "j-carlos-guzman-1865",
+    "firstName": "J. Carlos",
+    "lastName": "Guzmán",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "abel-vieytez-1865",
+    "firstName": "Abel",
+    "lastName": "Vieytez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "juan-carlos-sarnari-1942",
+    "firstName": "Juan Carlos",
+    "lastName": "Sarnari",
+    "born": "1942-01-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Sarnari",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate)."
+  },
+  {
+    "id": "daniel-bayo-1865",
+    "firstName": "Daniel",
+    "lastName": "Bayo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "miguel-loayza-1865",
+    "firstName": "Miguel",
+    "lastName": "Loayza",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "daniel-onega-1945",
+    "firstName": "Daniel",
+    "lastName": "Onega",
+    "born": "1945-03-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Daniel_Onega",
+      "https://query.wikidata.org/"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate)."
+  },
+  {
+    "id": "jorge-solari-1865",
+    "firstName": "Jorge",
+    "lastName": "Solari",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "ermindo-onega-1865",
+    "firstName": "Ermindo",
+    "lastName": "Onega",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "juan-lallana-1865",
+    "firstName": "Juan",
+    "lastName": "Lallana",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, second leg; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "tabare-gonzalez-1865",
+    "firstName": "Tabaré",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "grispo-1865",
+    "firstName": "",
+    "lastName": "Grispo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "oscar-mas-1865",
+    "firstName": "Oscar",
+    "lastName": "Más",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "nadinho-1865",
+    "firstName": "",
+    "lastName": "Nadinho",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "helio-1865",
+    "firstName": "",
+    "lastName": "Hélio",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "roberto-1865-2",
+    "firstName": "",
+    "lastName": "Roberto",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "nilsinho-1865",
+    "firstName": "",
+    "lastName": "Nilsinho",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "mario-1865",
+    "firstName": "",
+    "lastName": "Mário",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "miro-1865",
+    "firstName": "",
+    "lastName": "Miro",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "hamilton-1865",
+    "firstName": "",
+    "lastName": "Hamilton",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "biriba-1865",
+    "firstName": "",
+    "lastName": "Biriba",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "ismael-1865",
+    "firstName": "",
+    "lastName": "Ismael",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "joel-1865",
+    "firstName": "",
+    "lastName": "Joel",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1963"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1963 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "carlos-alberto-1865",
+    "firstName": "Carlos",
+    "lastName": "Alberto",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "orlando-1865-2",
+    "firstName": "",
+    "lastName": "Orlando",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "toninho-guerreiro-1865",
+    "firstName": "Toninho",
+    "lastName": "Guerreiro",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "gainete-1865",
+    "firstName": "",
+    "lastName": "Gainete",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "ari-1865",
+    "firstName": "",
+    "lastName": "Ari",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "caxias-1865",
+    "firstName": "",
+    "lastName": "Caxias",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "ananias-1865",
+    "firstName": "",
+    "lastName": "Ananias",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "oldair-1865",
+    "firstName": "",
+    "lastName": "Oldair",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "maranhao-1865",
+    "firstName": "",
+    "lastName": "Maranhão",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "saulzinho-1865",
+    "firstName": "",
+    "lastName": "Saulzinho",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "celio-1865",
+    "firstName": "",
+    "lastName": "Célio",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "lorico-1865",
+    "firstName": "",
+    "lastName": "Lorico",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "danilo-menezes-1865",
+    "firstName": "Danilo",
+    "lastName": "Menezes",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "nivaldo-lima-1865",
+    "firstName": "Nivaldo",
+    "lastName": "Lima",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "abel-1865",
+    "firstName": "",
+    "lastName": "Abel",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
+  },
+  {
+    "id": "edgardo-norberto-andrada-1939",
+    "firstName": "Edgardo Norberto",
+    "lastName": "Andrada",
+    "born": "1939-01-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "norberto-claudio-bautista-1940",
+    "firstName": "Norberto Claudio",
+    "lastName": "Bautista",
+    "born": "1940-12-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nestor-lucas-cardoso-1935",
+    "firstName": "Néstor Lucas",
+    "lastName": "Cardoso",
+    "born": "1935-11-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roque-ditro-1936",
+    "firstName": "Roque",
+    "lastName": "Ditro",
+    "born": "1936-08-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jorge-hugo-fernandez-1942",
+    "firstName": "Jorge Hugo",
+    "lastName": "Fernández",
+    "born": "1942-02-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Atlanta'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "enrique-santiago-fernandez-1944",
+    "firstName": "Enrique Santiago",
+    "lastName": "Fernández",
+    "born": "1944-03-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ernesto-juarez-1934",
+    "firstName": "Ernesto",
+    "lastName": "Juárez",
+    "born": "1934-12-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Huracán'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-carlos-lallana-1938",
+    "firstName": "Juan Carlos",
+    "lastName": "Lallana",
+    "born": "1938-12-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-raimundo-martin-1934",
+    "firstName": "Óscar Raimundo",
+    "lastName": "Martín",
+    "born": "1934-06-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "cesar-luis-menotti-1938",
+    "firstName": "César Luis",
+    "lastName": "Menotti",
+    "born": "1938-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-mesiano-1942",
+    "firstName": "José",
+    "lastName": "Mesiano",
+    "born": "1942-05-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-marino-navarro-1933",
+    "firstName": "Rubén Marino",
+    "lastName": "Navarro",
+    "born": "1933-03-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-alberto-oleinicki-1865",
+    "firstName": "Juan Alberto",
+    "lastName": "Oleinicki",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Estudiantes (LP)'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "raul-savoy-1940",
+    "firstName": "Raúl",
+    "lastName": "Savoy",
+    "born": "1940-11-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-ricardo-vasquez-1940",
+    "firstName": "José Ricardo",
+    "lastName": "Vásquez",
+    "born": "1940-12-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "isaac-alvarez-1933",
+    "firstName": "Isaac",
+    "lastName": "Álvarez",
+    "born": "1933-07-16",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed '31 de Octubre'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ramiro-blacutt-1944",
+    "firstName": "Ramiro",
+    "lastName": "Blacutt",
+    "born": "1944-01-03",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Ferro Carril Oeste'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-cainzo-1931",
+    "firstName": "Roberto",
+    "lastName": "Cainzo",
+    "born": "1931-04-14",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-cardenas-1934",
+    "firstName": "Carlos",
+    "lastName": "Cárdenas",
+    "born": "1934-01-24",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'The Strongest'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fortunato-castillo-1939",
+    "firstName": "Fortunato",
+    "lastName": "Castillo",
+    "born": "1939-03-16",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Chaco Petrolero'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eduardo-espinoza-1934",
+    "firstName": "Eduardo",
+    "lastName": "Espinoza",
+    "born": "1934-01-09",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed '31 de Octubre'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jaime-herbas-1941",
+    "firstName": "Jaime",
+    "lastName": "Herbas",
+    "born": "1941-09-25",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Jorge Wilstermann'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jesus-herbas-1940",
+    "firstName": "Jesús",
+    "lastName": "Herbas",
+    "born": "1940-02-02",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Jorge Wilstermann'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-palenque-1937",
+    "firstName": "Hugo",
+    "lastName": "Palenque",
+    "born": "1937-12-01",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed '31 de Octubre'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "edgar-quinteros-1940",
+    "firstName": "Edgar",
+    "lastName": "Quinteros",
+    "born": "1940-07-19",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'San José'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "arturo-torres-1939",
+    "firstName": "Arturo",
+    "lastName": "Torres",
+    "born": "1939-12-21",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eulogio-vargas-1931",
+    "firstName": "Eulogio",
+    "lastName": "Vargas",
+    "born": "1931-03-21",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Chaco Petrolero'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-villarroel-1944",
+    "firstName": "Oscar",
+    "lastName": "Villarroel",
+    "born": "1944-02-27",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-zabalaga-1938",
+    "firstName": "Mario",
+    "lastName": "Zabalaga",
+    "born": "1938-03-04",
+    "country": "bolivia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of bolivia (club printed 'Jorge Wilstermann'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "almir-1938",
+    "firstName": "",
+    "lastName": "Almir",
+    "born": "1938-01-05",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "altamiro-1940",
+    "firstName": "",
+    "lastName": "Altamiro",
+    "born": "1940-04-15",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'São Cristóvão'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "amauri-horta-1942",
+    "firstName": "Amauri",
+    "lastName": "Horta",
+    "born": "1942-08-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Comercial-SP'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "amaury-silva-1942",
+    "firstName": "Amaury",
+    "lastName": "Silva",
+    "born": "1942-03-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Guarani'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ari-1941",
+    "firstName": "",
+    "lastName": "Ari",
+    "born": "1941-08-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "claudio-danni-1942",
+    "firstName": "Cláudio",
+    "lastName": "Danni",
+    "born": "1942-02-22",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Corinthians'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fernando-consul-1938",
+    "firstName": "Fernando",
+    "lastName": "Cônsul",
+    "born": "1938-05-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'America-RJ'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "flavio-minuano-1944",
+    "firstName": "Flávio",
+    "lastName": "Minuano",
+    "born": "1944-07-08",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Internacional'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "geraldino-1940",
+    "firstName": "",
+    "lastName": "Geraldino",
+    "born": "1940-01-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Cruzeiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ilton-chaves-1937",
+    "firstName": "Ílton",
+    "lastName": "Chaves",
+    "born": "1937-03-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'América Mineiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ilton-vaccari-1934",
+    "firstName": "Ílton",
+    "lastName": "Vaccari",
+    "born": "1934-10-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Guarani'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jorge-1939",
+    "firstName": "",
+    "lastName": "Jorge",
+    "born": "1939-07-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'America-RJ'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcial-1941",
+    "firstName": "",
+    "lastName": "Marcial",
+    "born": "1941-06-03",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Atlético Mineiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marco-antonio-1940",
+    "firstName": "Marco",
+    "lastName": "Antônio",
+    "born": "1940-12-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'América Mineiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-tito-1941",
+    "firstName": "Mário",
+    "lastName": "Tito",
+    "born": "1941-11-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Bangu'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "massinha-1939",
+    "firstName": "",
+    "lastName": "Massinha",
+    "born": "1939-09-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Cruzeiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oswaldo-1936",
+    "firstName": "",
+    "lastName": "Oswaldo",
+    "born": "1936-05-28",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Guarani'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "piter-1940",
+    "firstName": "",
+    "lastName": "Píter",
+    "born": "1940-04-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Comercial-SP'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "procopio-1939",
+    "firstName": "",
+    "lastName": "Procópio",
+    "born": "1939-03-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Atlético Mineiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "silas-pereira-1934",
+    "firstName": "Silas",
+    "lastName": "Pereira",
+    "born": "1934-09-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Santos'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tiao-macale-1936",
+    "firstName": "Tião",
+    "lastName": "Macalé",
+    "born": "1936-09-23",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Guarani'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "william-1933",
+    "firstName": "",
+    "lastName": "William",
+    "born": "1933-06-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of brazil (club printed 'Atlético Mineiro'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "conrado-arango-1865",
+    "firstName": "Conrado",
+    "lastName": "Arango",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Millonarios'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "alonso-botero-1865",
+    "firstName": "Alonso",
+    "lastName": "Botero",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Once Caldas'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "carlos-campillo-1865",
+    "firstName": "Carlos",
+    "lastName": "Campillo",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Millonarios'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "francisco-gonzalez-1936",
+    "firstName": "Francisco",
+    "lastName": "González",
+    "born": "1936-05-18",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Independiente Medellín'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gonzalo-gonzalez-1865",
+    "firstName": "Gonzalo",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Santa Fe'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "orlando-marin-1942",
+    "firstName": "Orlando",
+    "lastName": "Marín",
+    "born": "1942-09-23",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Once Caldas'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "senen-mosquera-1938",
+    "firstName": "Senén",
+    "lastName": "Mosquera",
+    "born": "1938-02-08",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Millonarios'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "saul-salla-1865",
+    "firstName": "Saúl",
+    "lastName": "Salla",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Deportivo Cali'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "joaquin-sanchez-1865",
+    "firstName": "Joaquín",
+    "lastName": "Sánchez",
+    "born": "1865-01-01",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Deportivo Cali'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "adelmo-vivas-1934",
+    "firstName": "Adelmo",
+    "lastName": "Vivas",
+    "born": "1934-03-01",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of colombia (club printed 'Deportivo Pereira'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pablo-ansaldo-1935",
+    "firstName": "Pablo",
+    "lastName": "Ansaldo",
+    "born": "1935-03-02",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nestor-azon-1937",
+    "firstName": "Néstor",
+    "lastName": "Azón",
+    "born": "1937-11-11",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Everest'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jorge-bolanos-1943",
+    "firstName": "Jorge",
+    "lastName": "Bolaños",
+    "born": "1943-09-26",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "miguel-bustamante-1939",
+    "firstName": "Miguel",
+    "lastName": "Bustamante",
+    "born": "1939-02-17",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Patria'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "patricio-echevarria-1938",
+    "firstName": "Patricio",
+    "lastName": "Echevarría",
+    "born": "1938-12-19",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club not printed). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-gando-1936",
+    "firstName": "Pedro",
+    "lastName": "Gando",
+    "born": "1936-07-20",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Everest'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-jhonson-1939",
+    "firstName": "José",
+    "lastName": "Jhonson",
+    "born": "1939-09-03",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Everest'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "armando-larrea-1943",
+    "firstName": "Armando",
+    "lastName": "Larrea",
+    "born": "1943-05-11",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'LDU Quito'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bolivar-merizalde-1941",
+    "firstName": "Bolívar",
+    "lastName": "Merizalde",
+    "born": "1941-11-26",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-pineda-1937",
+    "firstName": "Carlos",
+    "lastName": "Pineda",
+    "born": "1937-02-21",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alfonso-quijano-1941",
+    "firstName": "Alfonso",
+    "lastName": "Quijano",
+    "born": "1941-11-08",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Barcelona SC'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-alberto-raffo-1926",
+    "firstName": "Carlos Alberto",
+    "lastName": "Raffo",
+    "born": "1926-04-10",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "enrique-raymondi-1937",
+    "firstName": "Enrique",
+    "lastName": "Raymondi",
+    "born": "1937-12-05",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of ecuador (club printed 'Emelec'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "baldomero-amarilla-1935",
+    "firstName": "Baldomero",
+    "lastName": "Amarilla",
+    "born": "1935-08-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "felix-arambulo-1942",
+    "firstName": "Félix",
+    "lastName": "Arámbulo",
+    "born": "1942-01-07",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Olimpia'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-ayala-1865-2",
+    "firstName": "Juan",
+    "lastName": "Ayala",
+    "born": "1865-01-01",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Libertad'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "vicente-bobadilla-1938",
+    "firstName": "Vicente",
+    "lastName": "Bobadilla",
+    "born": "1938-04-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Sol de América'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "salvador-breglia-1935",
+    "firstName": "Salvador",
+    "lastName": "Breglia",
+    "born": "1935-09-15",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Cerro Porteño'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "cesar-cabrera-1938",
+    "firstName": "César",
+    "lastName": "Cabrera",
+    "born": "1938-03-30",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lucio-calonga-1939",
+    "firstName": "Lucio",
+    "lastName": "Calonga",
+    "born": "1939-12-13",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "victor-gonzalez-1932",
+    "firstName": "Víctor",
+    "lastName": "González",
+    "born": "1932-05-04",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Fluminense'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-insfran-1942",
+    "firstName": "Antonio",
+    "lastName": "Insfrán",
+    "born": "1942-01-17",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "cecilio-martinez-1943",
+    "firstName": "Cecilio",
+    "lastName": "Martínez",
+    "born": "1943-02-01",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Club Nacional'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ricardo-tabarelli-1942",
+    "firstName": "Ricardo",
+    "lastName": "Tabarelli",
+    "born": "1942-02-07",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Guaraní'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "arsenio-valdez-1942",
+    "firstName": "Arsenio",
+    "lastName": "Valdez",
+    "born": "1942-12-12",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jose-villamayor-1865",
+    "firstName": "José",
+    "lastName": "Villamayor",
+    "born": "1865-01-01",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'River Plate'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "rodolfo-bazan-1936",
+    "firstName": "Rodolfo",
+    "lastName": "Bazán",
+    "born": "1936-12-14",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-bravo-1865",
+    "firstName": "Carlos",
+    "lastName": "Bravo",
+    "born": "1865-01-01",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Deportivo Municipal'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "eloy-campos-1942",
+    "firstName": "Eloy",
+    "lastName": "Campos",
+    "born": "1942-05-31",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Sporting Cristal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "adolfo-donayre-1933",
+    "firstName": "Adolfo",
+    "lastName": "Donayre",
+    "born": "1933-08-10",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-elias-1940",
+    "firstName": "Roberto",
+    "lastName": "Elías",
+    "born": "1940-06-07",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Sporting Cristal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "felix-escobar-1865",
+    "firstName": "Félix",
+    "lastName": "Escobar",
+    "born": "1865-01-01",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Centro Iqueño'); no birth printed (placeholder). Country is the team he played for."
+  },
+  {
+    "id": "alberto-gallardo-1940",
+    "firstName": "Alberto",
+    "lastName": "Gallardo",
+    "born": "1940-11-28",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Sporting Cristal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-ladron-de-guevara-1940",
+    "firstName": "Héctor Ladrón",
+    "lastName": "de Guevara",
+    "born": "1940-03-04",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Sport Boys'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-pablo-leon-1943",
+    "firstName": "Pedro Pablo",
+    "lastName": "León",
+    "born": "1943-06-29",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Alianza Lima'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nemesio-mosquera-1936",
+    "firstName": "Nemesio",
+    "lastName": "Mosquera",
+    "born": "1936-12-19",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of peru (club printed 'Deportivo Municipal'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   }
 ]

@@ -30,3 +30,22 @@ Paraguay 1963-66, Bolivia 1963-66 and Peru 1966 tables (pages dead); Paulista 19
 1. Paraguay and Bolivia 1963-66 from RSSSF-based pages (try the en "1964 Paraguayan Primera División"-style titles in another form, or pt/es list pages) and Peru 1966; Paulista 1963 table.
 2. Club records and es/pt histories for Everest, 9 de Octubre, Deportivo Italia, Lara, Deportivo Galicia, Sud América, Deportivo Municipal (La Paz), Aurora's neighbours, 31 de Octubre, Chaco Petrolero; births for the Brazilian mononyms through pt Wikipedia.
 3. Copa América 1963 squads of the missing Peru men, the Libertadores 1963-66 group scorers (RSSSF), the 1966-67 Argentina-Uruguay-Brazil internationals.
+
+## Fold (R-177, 2026-12-02)
+- `incoming/R-177/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 245 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 165 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1963/squads.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1964/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1966/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `miguel-angel-santoro-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `osvaldo-mura-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `raul-bernao-1941` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-ferreiro-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mario-rodriguez-1937` differs from the top-level record (top-level kept, sources/notes merged)

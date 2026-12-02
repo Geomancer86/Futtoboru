@@ -501,3 +501,4 @@
 - 2026-12-02 · MERGE · R-173 @ 1e70f476, folded (6 corrections); Sívori duplicate merged · 1962 World Cup; validate 0 errors. CLAIM R-177 South America 1963-66.
 - 2026-12-02 · MERGE · R-175 @ cbd1c932, folded (1 correction) · England 1962-66; brief rule: scratch files inside the lane worktree; validate 0 errors. CLAIM R-178 Scotland/Wales/Ireland 1962-66.
 - 2026-12-02 · MERGE · R-176 @ 17faf763 (partial), folded · continental Europe 1962-66; validate 0 errors. CLAIM R-179 1966 World Cup. Queued R-180 continental gaps.
+- 2026-12-02 · MERGE · R-177 @ 6df67498 (partial), folded · South America 1963-66; validate 0 errors. CLAIM R-180 continental gaps 1962-66.

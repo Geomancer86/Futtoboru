@@ -7008,6 +7008,66 @@
         "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv",
         "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
       ]
+    },
+    "esporte-clube-bahia": {
+      "hook": "The Salvador club that became Brazil's first national champion in 1959.",
+      "history": [
+        "Bahia was founded on 1 January 1931 in Salvador by former players of the Clube Bahiano de Tênis and the Associação Atlética da Bahia, whose football sections had closed in 1930. The young doctor Waldemar Costa was the first president, and the colours blend blue, white and red.",
+        "The club won the Bahia state title every year from 1958 to 1962, and in 1959 it won the Taça Brasil, the first Brazilian national champion. It was the first Brazilian club to play the Copa Libertadores (1960, out against San Lorenzo) and lost the Taça Brasil finals of 1961 and 1963 to Santos, the second by 8-0 on aggregate."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Bahia"
+      ]
+    },
+    "sport-club-do-recife": {
+      "hook": "The Recife club founded by a Cambridge-trained Pernambucan, whose lion mascot dates from 1919.",
+      "history": [
+        "Sport Club do Recife was founded on 13 May 1905 in the hall of the Associação dos Empregados do Comércio do Recife by Guilherme de Aquino Fonseca, a Pernambucan who had studied at Cambridge. Its first match, on 22 June 1905, was a 2-2 draw with the English Eleven; the colours are black and red.",
+        "After winning the Leão do Norte trophy in Belém in 1919 the club adopted the lion as its mascot. It had won 19 Pernambuco titles by 1962 and has played at the Ilha do Retiro since 1937. In 1963-68 it finished runner-up to Náutico six times in a row."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_do_Recife"
+      ]
+    },
+    "clube-nautico-capibaribe": {
+      "hook": "The Recife rowing club turned football power that won six Pernambuco titles in a row from 1963.",
+      "history": [
+        "Náutico's official founding date is 7 April 1901 in Recife, though it was first formed in 1898 as the Club Náutico do Recife by two rowing groups. João Victor da Cruz Alfarra led the group and António Dias Ferreira presided the founding meeting; the colours are red and white.",
+        "The club won its first state title in 1934, beating Santa Cruz in a single final, and later the titles of 1939, 1945, 1950-52, 1954 and 1960. From 1963 to 1968 it won six in a row, with Sport runner-up each time. In 1966 it won the north-north-east zone of the Taça Brasil and beat Santos 5-3 at the Pacaembu. It plays at the Aflitos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_N%C3%A1utico_Capibaribe"
+      ]
+    },
+    "santa-cruz-futebol-clube": {
+      "hook": "The Recife club founded by boys of 14 to 16 around a church courtyard in 1914.",
+      "history": [
+        "Santa Cruz was founded on 3 February 1914 at Rua da Mangueira no. 2 in the Boa Vista district of Recife, at about seven in the evening, by boys aged 14 to 16 who played in the courtyard of the Igreja de Santa Cruz. José Luiz Vieira was the first president; the first colours were black and white, and red was added in 1915.",
+        "The club won its first Pernambuco title on 13 December 1931 (2-0 v Torre) and others in 1935, 1940, 1946, 1947 and 1957 (3-2 v Sport on 16 March). The city granted it definitive possession of the land at Arruda in 1954 and work began in 1965; the Estádio José do Rego Maciel opened on 4 July 1972 with a 0-0 draw against Flamengo."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube"
+      ]
+    },
+    "cruzeiro-esporte-clube": {
+      "hook": "The Belo Horizonte club of the Italian community, Palestra Itália until 1942, Taça Brasil champion in 1966.",
+      "history": [
+        "Cruzeiro was founded on 2 January 1921 in Belo Horizonte by sportsmen of the Italian community as the Società Sportiva Palestra Itália, in the green, red and white of the Italian flag; membership was limited to people of Italian origin until 1925. It won the Minas Gerais state title in 1928, 1929 and 1930.",
+        "A decree of 30 January 1942 banned names linked to enemy nations; after the provisional Palestra Mineiro the club approved the name Cruzeiro Esporte Clube, for the Southern Cross, on 7 October 1942. It won the state titles of 1943-45 and 1965 and, in 1966, its first national title, the Taça Brasil, beating Santos 6-2 at the Mineirão and 3-2 at the Pacaembu after trailing 2-0."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Cruzeiro_Esporte_Clube"
+      ]
+    },
+    "jorge-wilstermann-cochabamba": {
+      "hook": "The Cochabamba club of Lloyd Aéreo Boliviano workers, four times Bolivian champion in a row from 1957.",
+      "history": [
+        "Jorge Wilstermann was founded in Cochabamba in 1949 by about 23 workers of the airline Lloyd Aéreo Boliviano (LAB), with Justo Mancilla as first president; the sources differ between 14 September and 24 November. It was first the Club Deportivo LAB and in 1953 took the name of Jorge Wilstermann, the first Bolivian commercial pilot. The colours are a red shirt and blue shorts.",
+        "The club won the Bolivian championship in 1957, 1958, 1959 and 1960. In the first match in the history of the Copa Libertadores, on 19 April 1960, it lost 7-1 at Peñarol; in 1961 it beat Independiente Santa Fe 3-2 at home but lost the away leg and went out on a coin toss. It plays at the Estadio Félix Capriles in Cochabamba."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Jorge_Wilstermann"
+      ]
     }
   },
   "person": {
