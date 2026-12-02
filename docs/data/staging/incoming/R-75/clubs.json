@@ -1,0 +1,28 @@
+[
+  {
+    "id": "bradford-city",
+    "name": "Bradford City",
+    "fullName": "Bradford City Association Football Club",
+    "founded": 1903,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+    ],
+    "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch)."
+  },
+  {
+    "id": "burton-united",
+    "name": "Burton United",
+    "fullName": "Burton United Football Club",
+    "founded": 1901,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League"
+    ],
+    "notes": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger."
+  }
+]

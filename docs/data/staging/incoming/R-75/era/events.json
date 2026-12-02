@@ -1,0 +1,148 @@
+[
+  {
+    "id": "press-1902-west-brom-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1902-04-01",
+    "effective": "1902-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-west-brom-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/New_Brighton_Tower_F.C.",
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "West Bromwich Albion won the 1902 Second Division with 55 points (25 won, 5 drawn, 4 lost, 82 goals for, 29 against, goal average 2.828) and went up with Middlesbrough, 2nd on 51 (23-5-6, 90-24, 3.750, the best goal average of the division but 4 points behind). Eighteen clubs, 34 games each. Full table as printed: 1 West Bromwich Albion 25-5-4 82-29 55 (champions, promoted); 2 Middlesbrough 23-5-6 90-24 51 (promoted); 3 Preston North End 18-6-10 71-32 42; 4 Woolwich Arsenal 18-6-10 50-26 42; 5 Lincoln City 14-13-7 45-35 41; 6 Bristol City 17-6-11 52-35 40 (new); 7 Doncaster Rovers 13-8-13 49-58 34 (new); 8 Glossop 10-12-12 36-40 32; 9 Burnley 10-10-14 41-45 30; 10 Burton United 11-8-15 46-54 30; 11 Barnsley 12-6-16 51-63 30; 12 Burslem Port Vale 10-9-15 43-59 29; 13 Blackpool 11-7-16 40-56 29; 14 Leicester Fosse 12-5-17 38-56 29; 15 Newton Heath 11-6-17 38-53 28; 16 Chesterfield Town 11-6-17 47-68 28; 17 Stockport County 8-7-19 36-72 23 (re-elected); 18 Gainsborough Trinity 4-11-19 30-80 19 (re-elected). Top scorer Chippy Simmons 23. The two new clubs of the season were Bristol City and Doncaster Rovers; Burton United (Burton Swifts and Burton Wanderers merged in 1901) took the Swifts' place and New Brighton Tower had folded in summer 1901. The page gives no Second Division attendances and no last match day, so the day is a month placeholder."
+  },
+  {
+    "id": "league-1902-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1902-05-01",
+    "effective": "1902-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1902-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+    ],
+    "notes": "End of the 1901-02 League season: Second Division champions West Bromwich Albion and Middlesbrough promoted; Small Heath (17th, 30 points) and Manchester City (18th, 28 points) relegated from the First Division. Stockport County (17th, 23 points) and Gainsborough Trinity (18th, 19 points) are marked re-elected; the page gives no vote counts, meeting date or venue, so the date is a month placeholder (1 May) and nothing is staged about the meeting itself. The same bottom two clubs had been re-elected before: Stockport also finished 17th in 1900-01 (R-70)."
+  },
+  {
+    "id": "press-1902-newton-heath-become-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-24",
+    "effective": "1902-04-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-newton-heath-become-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Newton_Heath_F.C._season",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
+    ],
+    "notes": "Newton Heath (15th in the 1901-02 Second Division, 28 points) became Manchester United, \"officially born on 24 April 1902\" per the club page, after the club was served with a winding-up order in January 1902 (debts 2,670 pounds). Captain Harry Stafford found four local businessmen including John Henry Davies (who became president), each investing 500 pounds. Bailiffs closed Bank Street temporarily in 1902 and a temporary ground at Harpurhey was found for an away game. Colours after the change: red shirts, white shorts, black socks. The page does not say who proposed the name; secretary James West (season page infobox); Ernest Mangnall took over managerial duties in 1903. The Football League table of 1901-02 still prints Newton Heath; the 1902-03 table prints Manchester United (5th, 38 points). Single-sourced date."
+  },
+  {
+    "id": "press-1903-man-city-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1903-04-01",
+    "effective": "1903-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-man-city-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Manchester_City_F.C._season"
+    ],
+    "notes": "Manchester City won the 1902-03 Second Division with 54 points (25 won, 4 drawn, 5 lost, 95 goals for, 29 against, goal average 3.276) and went up with Small Heath, 2nd on 51 (24-3-7, 74-36). Eighteen clubs, 34 games each. Full table as printed: 1 Manchester City 25-4-5 95-29 54 (champions, promoted); 2 Small Heath 24-3-7 74-36 51 (promoted); 3 Woolwich Arsenal 20-8-6 66-30 48; 4 Bristol City 17-8-9 59-38 42; 5 Manchester United 15-8-11 53-38 38; 6 Chesterfield Town 14-9-11 67-40 37; 7 Preston North End 13-10-11 56-40 36; 8 Barnsley 13-8-13 55-51 34; 9 Burslem Port Vale 13-8-13 57-62 34; 10 Lincoln City 12-6-16 46-53 30; 11 Glossop 11-7-16 43-57 29; 12 Gainsborough Trinity 11-7-16 41-59 29; 13 Burton United 11-7-16 39-59 29; 14 Blackpool 9-10-15 44-59 28; 15 Leicester Fosse 10-8-16 41-65 28; 16 Doncaster Rovers 9-7-18 35-72 25 (failed re-election); 17 Stockport County 7-6-21 38-74 20 (re-elected); 18 Burnley 6-8-20 30-77 20 (re-elected). Top scorer Billie Gillespie (Manchester City) 30. Manager Tom Maley (season page). Month only: no last match day on the page."
+  },
+  {
+    "id": "league-1903-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1903-05-01",
+    "effective": "1903-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1903-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League",
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "End of the 1902-03 League season: Manchester City and Small Heath promoted to the First Division; Grimsby Town (17th, 25 points) and Bolton Wanderers (18th, 19 points; 8 wins, 3 draws, 23 defeats) relegated. In the Second Division Stockport County (17th, 20 points) and Burnley (18th, 20 points) were re-elected and Doncaster Rovers (16th, 25 points) failed re-election and were demoted (page text: \"Failed re-election and demoted\"); no vote counts. Month placeholder for the date. For the election of Bradford City in Doncaster's place see league-1903-annual-meeting-bradford-city-elected."
+  },
+  {
+    "id": "league-1903-annual-meeting-bradford-city-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1903-05-31",
+    "effective": "1903-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1903-annual-meeting-bradford-city-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Valley_Parade",
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League"
+    ],
+    "notes": "Bradford City, a club formed in 1903 from the Manningham rugby league club (which switched to association football at its 23rd annual meeting) without having played a game, were elected to the Second Division in place of Doncaster Rovers, who finished 16th in 1902-03 (Wikipedia: elected at a League management committee meeting in London, four club representatives attending, by the end of May 1903; the Valley Parade page says \"the following month\" after the first association match at Valley Parade on 6 April 1903). No exact day, venue or vote count in any page read, so the date is a month placeholder (31 May). Doncaster went back to the Midland League for 1903-04 (11th of 18) and were voted back into the League for 1904-05 (finished bottom with 8 points and went out again, a later fact). Bradford City: first manager Robert Campbell (former Sunderland secretary-manager, appointed 20 June 1903 from 30 applicants), trainer George Cutts; colours claret and amber; first League match 1 September 1903 at Grimsby Town (lost 0-2), first home match 5 September 1903 v Gainsborough Trinity (11,000). The ground Valley Parade was Manningham's since 1886. Stockport County and Burnley were re-elected the same day."
+  }
+]
