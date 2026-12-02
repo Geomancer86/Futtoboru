@@ -77,7 +77,7 @@
       "william-lennie-1865",
       "peter-robertson-1865",
       "james-dickson-1865",
-      "hugh-morgan-1865-3",
+      "hugh-morgan-1865",
       "john-fowler-chaplin-1865",
       "john-darroch-1865-2",
       "charles-morris-1865",
@@ -398,5 +398,42 @@
       "howard-barclay-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1903-04 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190308221.html, https://londonhearts.com/scores/games/190402131.html, https://londonhearts.com/scores/games/190404091.html"
+  },
+  {
+    "club": "aberdeen",
+    "ground": "pittodrie",
+    "players": [
+      "william-ritchie-1865-2",
+      "hamilton-mcgregor-1865",
+      "william-brebner-1865",
+      "john-sangster-1865",
+      "thomas-strang-1865",
+      "robert-ritchie-1865",
+      "charles-mackie-1865",
+      "william-mcaulay-1865-2",
+      "alex-shiach-1865",
+      "robert-skinner-1865"
+    ],
+    "notes": "R-66: ten full names printed for Aberdeen in the 28 Sep 1903 East of Scotland League match (McHardy skipped: surname only); not a squad. Source: https://londonhearts.com/scores/games/190309281.html"
+  },
+  {
+    "club": "airdrieonians",
+    "ground": "broomfield-park",
+    "players": [
+      "william-duncan-1865",
+      "robert-mclaren-1865",
+      "david-rombach-1865",
+      "george-marshall-1865",
+      "guy-jarvie-1865",
+      "alexander-king-1865-2",
+      "thomas-collins-1865",
+      "john-edgar-1865",
+      "francis-orourke-1865",
+      "edward-mackenzie-tarbat-1865-2",
+      "david-tennant-1865",
+      "david-sutherland-1865",
+      "bernard-fox-1865"
+    ],
+    "notes": "R-66: the men printed for Airdrieonians in the League matches of 26 Dec 1903 and 27 Feb 1904 (Division 1); not a squad. Sources: https://londonhearts.com/scores/games/190312261.html https://londonhearts.com/scores/games/190402271.html"
   }
 ]
