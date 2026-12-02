@@ -1,0 +1,88 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "jack-bamber-1895",
+      "harry-beadles-1897",
+      "tom-bromilow-1894",
+      "harry-chambers-1896",
+      "frank-checkland-1865",
+      "willie-cunningham-1865",
+      "dick-forshaw-1895",
+      "cyril-gilhespy-1898",
+      "fred-hopkin-1895",
+      "billy-lacey-1865",
+      "harry-lewis-1896",
+      "ephraim-longworth-1865",
+      "tommy-lucas-1895",
+      "billy-matthews-1897",
+      "donald-mckinlay-1865",
+      "jock-mcnab-1894",
+      "frank-mitchell-1890",
+      "ted-parry-1892",
+      "elisha-scott-1865",
+      "danny-shone-1899",
+      "harold-wadsworth-1898",
+      "walter-wadsworth-1865"
+    ],
+    "notes": "R-104: the 22 men of the Wikipedia season page's squad table (all competitions); manager David Ashworth, champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season",
+    "ground": "anfield"
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "tommy-allen-1897",
+      "bert-shelley-1899",
+      "fred-titmuss-1898",
+      "arthur-dominy-1893",
+      "bill-rawlings-1896",
+      "tom-parker-1897",
+      "alec-campbell-1865",
+      "len-andrews-1888",
+      "bill-turner-1894",
+      "fred-foxall-1898",
+      "joe-barratt-1895",
+      "charlie-brown-1898",
+      "henry-johnson-1897",
+      "george-getgood-1892"
+    ],
+    "notes": "R-104: the 14 men of the Wikipedia season page's squad table (all competitions); manager Jimmy McIntyre, Third Division South champions. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_Southampton_F.C._season",
+    "ground": "the-dell-southampton"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "alex-mutch-1865",
+      "sam-wadsworth-1896",
+      "james-wood-1865-2",
+      "charlie-slade-1865-2",
+      "tom-wilson-1865-2",
+      "billy-watson-1865-2",
+      "george-richardson-1865",
+      "frank-mann-1865",
+      "ernie-islip-1865",
+      "clem-stephenson-1865",
+      "billy-smith-1865-2"
+    ],
+    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); manager Herbert Chapman, captain Tom Wilson. Headings swapped on the page; assigned by the scorer Billy Smith (penalty) and the captain. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final",
+    "ground": "leeds-road"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "james-mitchell-1897",
+      "tom-hamilton-1865",
+      "alex-doolan-1865",
+      "tom-duxbury-1865",
+      "joe-mccall-1886",
+      "johnny-williamson-1895",
+      "archibald-rawlings-1891",
+      "frank-jefferis-1884",
+      "tommy-roberts-1865",
+      "roland-woodhouse-1865",
+      "peter-quinn-1892"
+    ],
+    "notes": "R-104: the XI of the 29 April 1922 FA Cup final only (not a squad list); captain Joe McCall. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1922_FA_Cup_final",
+    "ground": "deepdale"
+  }
+]

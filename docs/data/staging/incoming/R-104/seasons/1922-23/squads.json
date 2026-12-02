@@ -1,0 +1,90 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "jack-bamber-1895",
+      "harry-beadles-1897",
+      "tom-bromilow-1894",
+      "harry-chambers-1896",
+      "dick-forshaw-1895",
+      "cyril-gilhespy-1898",
+      "fred-hopkin-1895",
+      "dick-johnson-1895",
+      "billy-lacey-1865",
+      "ephraim-longworth-1865",
+      "tommy-lucas-1895",
+      "donald-mckinlay-1865",
+      "jock-mcnab-1894",
+      "david-pratt-1896",
+      "jack-sambrook-1899",
+      "elisha-scott-1865",
+      "danny-shone-1899",
+      "harold-wadsworth-1898",
+      "walter-wadsworth-1865"
+    ],
+    "notes": "R-104: the 19 men of the Wikipedia season page's squad table (all competitions); managers David Ashworth and Matt McQueen, champions. Source: https://en.wikipedia.org/wiki/1922%E2%80%9323_Liverpool_F.C._season",
+    "ground": "anfield"
+  },
+  {
+    "club": "nelson",
+    "players": [
+      "harry-abbott-1895",
+      "william-bennett-1865",
+      "joseph-birds-1887",
+      "john-black-1865",
+      "ernie-braidwood-1895",
+      "jimmy-broadhead-1894",
+      "dick-crawshaw-1898",
+      "eddie-eastwood-1902",
+      "joe-eddleston-1896",
+      "sid-hoad-1865",
+      "charles-howson-1896",
+      "bob-hutchinson-1894",
+      "bob-lilley-1893",
+      "michael-mcculloch-1865",
+      "james-price-1865",
+      "clement-rigg-1865",
+      "john-steel-1895",
+      "david-wilson-1884",
+      "arthur-wolstenholme-1865"
+    ],
+    "notes": "R-104: the 19 men of the Wikipedia season page's squad table (league and FA Cup); player-manager David Wilson, Third Division North champions. Source: https://en.wikipedia.org/wiki/1922%E2%80%9323_Nelson_F.C._season",
+    "ground": "seedhill"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "dick-pym-1893",
+      "bob-haworth-1897",
+      "alex-finney-1865",
+      "harry-nuttall-1897",
+      "jimmy-seddon-1895",
+      "billy-jennings-1893",
+      "billy-butler-1900",
+      "david-jack-1898",
+      "jack-smith-1895",
+      "joe-smith-1889",
+      "ted-vizard-1889-2"
+    ],
+    "notes": "R-104: the XI of the 28 April 1923 FA Cup final only (not a squad list); manager Charles Foweraker, captain Joe Smith. Headings swapped on the page; assigned by the scorers David Jack and Jack Smith. Source: https://en.wikipedia.org/wiki/1923_FA_Cup_final",
+    "ground": "burnden-park"
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "ted-hufton-1892",
+      "billy-henderson-1900",
+      "jack-young-1895",
+      "sid-bishop-1865",
+      "george-kay-1891",
+      "jack-tresadern-1890",
+      "dick-richards-1890",
+      "billy-brown-1900",
+      "vic-watson-1897",
+      "billy-moore-1894",
+      "jimmy-ruffell-1900"
+    ],
+    "notes": "R-104: the XI of the 28 April 1923 FA Cup final only (not a squad list); manager Syd King, captain George Kay. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1923_FA_Cup_final",
+    "ground": "boleyn-ground-upton-park"
+  }
+]
