@@ -13,6 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
 | WS lane: RET-02e his answer and why, in the row and the replies letter; settled summary; Home desk count | WORKSTATION | `ws/RET-02e` | 2026-12-02 |
 | WS lane: MD-01h captain and trainer speak at half time and full time on the ticker | WORKSTATION | `ws/MD-01h` | 2026-12-02 |
+| WS lane (D45): MD-02d watched match plays key / extended highlights, not only the full 90 (clips around events, clock runs between) — PT1-12 | WORKSTATION | `ws/MD-02d` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
