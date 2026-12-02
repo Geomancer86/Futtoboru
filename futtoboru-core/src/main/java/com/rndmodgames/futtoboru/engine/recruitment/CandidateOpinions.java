@@ -90,15 +90,19 @@ public final class CandidateOpinions {
         return level;
     }
 
-    /** @return the trainer's own view when he has watched the man, else the club view */
-    public static Opinion trainer(Perception.Report report, boolean keeper) {
-        Map<Attr, Range> ranges = report.consensus();
+    /** @return the ranges the trainer's opinion reads: his own when he has watched the man, else the club view */
+    public static Map<Attr, Range> trainerRanges(Perception.Report report) {
         for (ObserverView v : report.observers()) {
             if (Observers.TRAINER.equals(v.observer().role()) && v.minutes() > 0) {
-                ranges = v.ranges();
-                break;
+                return v.ranges();
             }
         }
+        return report.consensus();
+    }
+
+    /** @return the trainer's own view when he has watched the man, else the club view */
+    public static Opinion trainer(Perception.Report report, boolean keeper) {
+        Map<Attr, Range> ranges = trainerRanges(report);
         Float a = ability(ranges, keeper);
         return new Opinion(level(a), Perception.confidenceKey(ranges, keeper), a);
     }

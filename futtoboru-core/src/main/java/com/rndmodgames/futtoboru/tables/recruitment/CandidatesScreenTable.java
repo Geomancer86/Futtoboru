@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
+import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -265,11 +266,27 @@ public class CandidatesScreenTable extends VisTable {
             rows.add(new VisLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
                     .left().top();
             // PT-C04: what the trainer thinks (level, how sure, period words)
-            VisLabel trainer = new VisLabel(CandidateSourcesText.trainerLine(v.trainer(), r.report().consensus(), p)
-                    + CandidateSourcesText.judgeLines(r.judges()));
-            trainer.setWrap(true);
-            if (!v.trainer().seen()) {
-                trainer.setColor(UiTheme.color("text.muted"));
+            // PT1-04: his level in strong type, then how sure and his words, then the word and stars per area (as
+            // precise as the trainer's own view), then each judge
+            VisTable trainer = new VisTable();
+            if (v.trainer().seen()) {
+                trainer.add(PerceptionCard.strong(CandidateSourcesText.trainerLevel(v.trainer()))).left().row();
+                VisLabel detail = Cards.dim(CandidateSourcesText.trainerDetail(v.trainer(), r.report().consensus(), p));
+                detail.setWrap(true);
+                trainer.add(detail).left().width(UiTheme.size("col.club")).row();
+                boolean keeper = p.getPosition() == Position.GOALKEEPER;
+                trainer.add(PerceptionCard.areas(CandidateOpinions.trainerRanges(r.report()), keeper, false)).left()
+                        .padTop(UiTheme.space("xxs")).row();
+            } else {
+                VisLabel unseen = new VisLabel(CandidateSourcesText.trainerLevel(v.trainer()));
+                unseen.setColor(UiTheme.color("text.muted"));
+                trainer.add(unseen).left().row();
+            }
+            String judges = CandidateSourcesText.judgeLines(r.judges());
+            if (!judges.isEmpty()) {
+                VisLabel said = new VisLabel(judges.substring(1));
+                said.setWrap(true);
+                trainer.add(said).left().width(UiTheme.size("col.club")).padTop(UiTheme.space("xxs")).row();
             }
             rows.add(trainer).left().top().width(UiTheme.size("col.club"));
             // what the committee favours

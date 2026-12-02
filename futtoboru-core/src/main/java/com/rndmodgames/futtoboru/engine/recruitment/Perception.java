@@ -336,6 +336,33 @@ public final class Perception {
         return new Range(l, h, Math.max(l, Math.min(h, (float) (centre / w))), true);
     }
 
+    /**
+     * PT1-04: one area's view (physical, technical, mental, in goal): the mean bounds and estimate of the group's
+     * seen attributes, so its width is the observer's precision for that area; unseen when none was seen. Reads the
+     * ranges only (no draw).
+     */
+    public static Range groupView(Map<Attr, Range> ranges, Group g) {
+        double lo = 0;
+        double hi = 0;
+        double centre = 0;
+        int n = 0;
+        for (Map.Entry<Attr, Range> e : ranges.entrySet()) {
+            Range r = e.getValue();
+            if (e.getKey().group == g && r != null && r.seen) {
+                lo += r.lo;
+                hi += r.hi;
+                centre += r.centre;
+                n++;
+            }
+        }
+        if (n == 0) {
+            return UNSEEN;
+        }
+        float l = (float) (lo / n);
+        float h = (float) (hi / n);
+        return new Range(l, h, Math.max(l, Math.min(h, (float) (centre / n))), true);
+    }
+
     static boolean isKeeper(Player p) {
         return p.getPosition() == Position.GOALKEEPER;
     }
