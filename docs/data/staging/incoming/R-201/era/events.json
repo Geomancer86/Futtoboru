@@ -1,0 +1,646 @@
+[
+ {
+  "id": "press-1975-0630-bundesliga-1974-75-borussia-monchengladbach-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-bundesliga-1974-75-borussia-monchengladbach-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_Bundesliga"
+  ],
+  "notes": "R-201: Bundesliga 1974-75 final table (P W D L GF GA Pts): Borussia Monchengladbach 34 21 8 5 86 40 50; Hertha BSC 34 19 6 9 61 43 44; Eintracht Frankfurt 34 18 7 9 89 49 43; Hamburger SV 34 18 7 9 55 38 43; 1. FC Koln 34 17 7 10 77 51 41; Fortuna Dusseldorf 34 16 9 9 66 55 41; Schalke 04 34 16 7 11 52 37 39; Kickers Offenbach 34 17 4 13 72 62 38; Eintracht Braunschweig 34 14 8 12 52 42 36; Bayern Munich 34 14 6 14 57 63 34; VfL Bochum 34 14 5 15 53 53 33; Rot-Weiss Essen 34 10 12 12 56 68 32; 1. FC Kaiserslautern 34 13 5 16 56 55 31; MSV Duisburg 34 12 6 16 59 77 30; Werder Bremen 34 9 7 18 45 69 25; VfB Stuttgart 34 8 8 18 50 79 24; Tennis Borussia Berlin 34 5 6 23 38 89 16; Wuppertaler SV 34 2 8 24 32 86 12. Champions Borussia Monchengladbach (manager Hennes Weisweiler); VfB Stuttgart, Tennis Borussia Berlin and Wuppertaler SV relegated; top scorer Jupp Heynckes, 27 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-bundesliga-1975-76-borussia-monchengladbach-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-bundesliga-1975-76-borussia-monchengladbach-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_Bundesliga"
+  ],
+  "notes": "R-201: Bundesliga 1975-76 final table (P W D L GF GA Pts): Borussia Monchengladbach 34 16 13 5 66 37 45; Hamburger SV 34 17 7 10 59 32 41; Bayern Munich 34 15 10 9 72 50 40; 1. FC Koln 34 14 11 9 62 45 39; Eintracht Braunschweig 34 14 11 9 52 48 39; Schalke 04 34 13 11 10 76 55 37; 1. FC Kaiserslautern 34 15 7 12 66 60 37; Rot-Weiss Essen 34 13 11 10 61 67 37; Eintracht Frankfurt 34 13 10 11 79 58 36; MSV Duisburg 34 13 7 14 55 62 33; Hertha BSC 34 11 10 13 59 61 32; Fortuna Dusseldorf 34 10 10 14 47 57 30; Werder Bremen 34 11 8 15 44 55 30; VfL Bochum 34 12 6 16 49 62 30; Karlsruher SC 34 12 6 16 46 59 30; Hannover 96 34 9 9 16 48 60 27; Kickers Offenbach 34 9 9 16 40 72 27; Bayer Uerdingen 34 6 10 18 28 69 22. Champions Borussia Monchengladbach (manager Udo Lattek); Hannover 96, Kickers Offenbach and Bayer Uerdingen relegated; top scorer Klaus Fischer (Schalke 04), 29 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-bundesliga-1976-77-borussia-monchengladbach-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-bundesliga-1976-77-borussia-monchengladbach-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_Bundesliga"
+  ],
+  "notes": "R-201: Bundesliga 1976-77 final table (P W D L GF GA Pts): Borussia Monchengladbach 34 17 10 7 58 34 44; Schalke 04 34 17 9 8 77 52 43; Eintracht Braunschweig 34 15 13 6 56 38 43; Eintracht Frankfurt 34 17 8 9 86 57 42; 1. FC Koln 34 17 6 11 83 61 40; Hamburger SV 34 14 10 10 67 56 38; Bayern Munich 34 14 9 11 74 65 37; Borussia Dortmund 34 12 10 12 73 64 34; MSV Duisburg 34 11 12 11 60 51 34; Hertha BSC 34 13 8 13 55 54 34; Werder Bremen 34 13 7 14 51 59 33; Fortuna Dusseldorf 34 11 9 14 52 54 31; 1. FC Kaiserslautern 34 12 5 17 53 59 29; 1. FC Saarbrucken 34 9 11 14 43 55 29; VfL Bochum 34 11 7 16 47 62 29; Karlsruher SC 34 9 10 15 53 75 28; Tennis Borussia Berlin 34 6 10 18 47 85 22; Rot-Weiss Essen 34 7 8 19 49 103 22. Champions Borussia Monchengladbach (manager Udo Lattek); Karlsruher SC, Tennis Borussia Berlin and Rot-Weiss Essen relegated; top scorer Dieter Muller, 34 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-bundesliga-1977-78-1-fc-koln-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-bundesliga-1977-78-1-fc-koln-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_Bundesliga"
+  ],
+  "notes": "R-201: Bundesliga 1977-78 final table (P W D L GF GA Pts): 1. FC Koln 34 22 4 8 86 41 48; Borussia Monchengladbach 34 20 8 6 86 44 48; Hertha BSC 34 15 10 9 59 48 40; VfB Stuttgart 34 17 5 12 58 40 39; Fortuna Dusseldorf 34 15 9 10 49 36 39; MSV Duisburg 34 15 7 12 62 59 37; Eintracht Frankfurt 34 16 4 14 59 52 36; 1. FC Kaiserslautern 34 16 4 14 64 63 36; Schalke 04 34 14 6 14 47 52 34; Hamburger SV 34 14 6 14 61 67 34; Borussia Dortmund 34 14 5 15 57 71 33; Bayern Munich 34 11 10 13 62 64 32; Eintracht Braunschweig 34 14 4 16 43 53 32; VfL Bochum 34 11 9 14 49 51 31; Werder Bremen 34 13 5 16 48 57 31; 1860 Munich 34 7 8 19 41 60 22; 1. FC Saarbrucken 34 6 10 18 39 70 22; FC St. Pauli 34 6 6 22 44 86 18. Champions 1. FC Koln (manager Hennes Weisweiler; level on 48 points with Gladbach, ahead on goal difference); TSV 1860 Munich, 1. FC Saarbrucken and FC St. Pauli relegated; top scorers Dieter Muller (Koln) and Gerd Muller (Bayern), 24 goals each. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-serie-a-1974-75-juventus-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-serie-a-1974-75-juventus-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_Serie_A"
+  ],
+  "notes": "R-201: Serie A 1974-75 final table (P W D L GF GA Pts): Juventus 30 18 7 5 49 19 43; Napoli 30 14 13 3 50 22 41; Roma 30 15 9 6 27 15 39; Lazio 30 14 9 7 34 28 37; Milan 30 12 12 6 37 22 36; Torino 30 11 13 6 40 30 35; Bologna 30 10 12 8 36 33 32; Fiorentina 30 9 13 8 31 27 31; Internazionale 30 10 10 10 26 26 30; Cagliari 30 6 14 10 22 30 26; Cesena 30 5 15 10 23 35 25; Ascoli 30 6 12 12 14 27 24; Sampdoria 30 4 16 10 21 35 24; Vicenza 30 5 11 14 19 34 21; Ternana 30 4 11 15 19 42 19; Varese 30 3 11 16 19 42 17. Champions Juventus; Vicenza, Ternana and Varese relegated; top scorer Paolo Pulici (Torino), 18 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-serie-a-1975-76-torino-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-serie-a-1975-76-torino-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_Serie_A"
+  ],
+  "notes": "R-201: Serie A 1975-76 final table (P W D L GF GA Pts): Torino 30 18 9 3 49 22 45; Juventus 30 18 7 5 46 26 43; Milan 30 15 8 7 42 28 38; Internazionale 30 14 9 7 36 28 37; Napoli 30 13 10 7 40 27 36; Cesena 30 9 14 7 39 35 32; Bologna 30 9 14 7 32 32 32; Perugia 30 10 11 9 31 34 31; Fiorentina 30 9 9 12 39 39 27; Roma 30 6 13 11 25 31 25; Hellas Verona 30 8 8 14 35 46 24; Sampdoria 30 8 8 14 21 32 24; Lazio 30 6 11 13 35 40 23; Ascoli 30 4 15 11 19 34 23; Como 30 5 11 14 28 36 21; Cagliari 30 5 9 16 25 52 19. Champions Torino; Ascoli, Como and Cagliari relegated; top scorer Paolo Pulici (Torino), 21 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-serie-a-1976-77-juventus-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-serie-a-1976-77-juventus-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_Serie_A"
+  ],
+  "notes": "R-201: Serie A 1976-77 final table (P W D L GF GA Pts): Juventus 30 23 5 2 50 20 51; Torino 30 21 8 1 51 14 50; Fiorentina 30 12 11 7 38 31 35; Internazionale 30 10 13 7 34 27 33; Lazio 30 10 11 9 34 28 31; Perugia 30 9 11 10 32 28 29; Napoli 30 9 11 10 37 38 28; Roma 30 9 10 11 27 33 28; Hellas Verona 30 7 14 9 26 32 28; Milan 30 5 17 8 30 33 27; Genoa 30 8 11 11 40 45 27; Bologna 30 8 11 11 24 31 27; Foggia 30 10 6 14 33 39 26; Sampdoria 30 6 12 12 28 42 24; Catanzaro 30 7 7 16 26 43 21; Cesena 30 3 8 19 22 48 14. Champions Juventus; Sampdoria, Catanzaro and Cesena relegated; top scorer Francesco Graziani (Torino), 21 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); page defects or exceptions as printed: Napoli 2W+D=29 v Pts=28. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-serie-a-1977-78-juventus-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-serie-a-1977-78-juventus-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_Serie_A"
+  ],
+  "notes": "R-201: Serie A 1977-78 final table (P W D L GF GA Pts): Juventus 30 15 14 1 46 17 44; Vicenza 30 14 11 5 50 34 39; Torino 30 14 11 5 36 23 39; Milan 30 12 13 5 38 25 37; Internazionale 30 13 10 7 35 24 36; Napoli 30 8 14 8 35 31 30; Perugia 30 10 10 10 36 35 30; Roma 30 8 12 10 31 34 28; Atalanta 30 6 15 9 28 32 27; Hellas Verona 30 6 14 10 25 30 26; Lazio 30 8 10 12 31 38 26; Bologna 30 7 12 11 21 32 26; Fiorentina 30 7 11 12 28 37 25; Genoa 30 5 15 10 23 33 25; Foggia 30 8 9 13 28 43 25; Pescara 30 4 9 17 21 44 17. Champions Juventus; Genoa, Foggia and Pescara relegated; top scorer Paolo Rossi (Vicenza), 24 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-la-liga-1974-75-real-madrid-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-la-liga-1974-75-real-madrid-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_La_Liga"
+  ],
+  "notes": "R-201: La Liga 1974-75 final table (P W D L GF GA Pts): Real Madrid 34 20 10 4 66 34 50; Zaragoza 34 15 8 11 58 47 38; Barcelona 34 15 7 12 57 36 37; Real Sociedad 34 12 12 10 37 32 36; Hércules 34 11 14 9 37 36 36; Atlético Madrid 34 11 13 10 46 34 35; Salamanca 34 10 15 9 33 29 35; Elche 34 13 8 13 35 44 34; Real Betis 34 14 6 14 35 41 34; Athletic Bilbao 34 13 7 14 40 42 33; Español 34 14 5 15 38 47 33; Valencia 34 12 8 14 53 48 32; Las Palmas 34 12 8 14 41 39 32; Sporting Gijón 34 11 10 13 40 40 32; Granada 34 10 11 13 35 47 31; Málaga 34 13 5 16 33 42 31; Celta Vigo 34 10 10 14 30 41 30; Murcia 34 7 9 18 31 66 23. Champions Real Madrid (16th title); Málaga, Celta Vigo and Murcia relegated; Pichichi Carlos (Athletic Bilbao), 19 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-la-liga-1975-76-real-madrid-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-la-liga-1975-76-real-madrid-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_La_Liga"
+  ],
+  "notes": "R-201: La Liga 1975-76 final table (P W D L GF GA Pts): Real Madrid 34 20 8 6 54 26 48; Barcelona 34 18 7 9 61 41 43; Atlético Madrid 34 18 6 10 60 38 42; Español 34 18 4 12 48 45 40; Athletic Bilbao 34 14 11 9 43 38 39; Hércules 34 12 12 10 33 37 36; Real Betis 34 15 5 14 34 50 35; Real Sociedad 34 12 10 12 45 45 34; Salamanca 34 12 10 12 31 33 34; Valencia 34 12 8 14 43 41 32; Sevilla 34 13 6 15 35 39 32; Racing Santander 34 14 4 16 45 56 32; Las Palmas 34 12 6 16 39 43 30; Zaragoza 34 11 8 15 45 43 30; Elche 34 8 12 14 38 49 28; Oviedo 34 11 5 18 41 45 27; Granada 34 8 10 16 29 50 26; Sporting Gijón 34 7 10 17 41 46 24. Champions Real Madrid (17th title); Oviedo, Granada and Sporting Gijón relegated; Pichichi Quini (Sporting Gijón), 21 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-la-liga-1976-77-atletico-madrid-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-la-liga-1976-77-atletico-madrid-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_La_Liga"
+  ],
+  "notes": "R-201: La Liga 1976-77 final table (P W D L GF GA Pts): Atlético Madrid 34 19 8 7 62 33 46; Barcelona 34 18 9 7 69 34 45; Athletic Bilbao 34 15 8 11 55 45 38; Las Palmas 34 15 6 13 56 51 36; Real Betis 34 15 6 13 42 42 36; Español 34 14 8 12 61 59 36; Valencia 34 13 10 11 53 47 36; Real Sociedad 34 13 8 13 54 41 34; Real Madrid 34 12 10 12 57 53 34; Sevilla 34 11 12 11 32 39 34; Elche 34 11 11 12 45 47 33; Salamanca 34 13 6 15 30 34 32; Hércules 34 11 10 13 35 41 32; Burgos 34 14 4 16 46 50 32; Racing Santander 34 12 7 15 41 62 31; Zaragoza 34 10 10 14 42 51 30; Celta Vigo 34 9 11 14 22 40 29; Málaga 34 6 6 22 27 60 18. Champions Atlético Madrid (8th title); Zaragoza, Celta Vigo and Málaga relegated; Pichichi Mario Kempes (Valencia), 24 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-la-liga-1977-78-real-madrid-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-la-liga-1977-78-real-madrid-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_La_Liga"
+  ],
+  "notes": "R-201: La Liga 1977-78 final table (P W D L GF GA Pts): Real Madrid 34 22 3 9 77 40 47; Barcelona 34 16 9 9 49 29 41; Athletic Bilbao 34 16 8 10 62 36 40; Valencia 34 16 7 11 54 33 39; Sporting Gijón 34 15 9 10 53 43 39; Atlético Madrid 34 16 4 14 61 52 36; Las Palmas 34 12 11 11 43 41 35; Sevilla 34 13 8 13 38 45 34; Salamanca 34 14 6 14 37 40 34; Rayo Vallecano 34 12 9 13 50 59 33; Real Sociedad 34 12 9 13 52 46 33; Burgos 34 10 11 13 33 47 31; Racing Santander 34 11 9 14 29 45 31; Español 34 12 6 16 48 60 30; Hércules 34 10 10 14 32 40 30; Real Betis 34 11 8 15 51 52 30; Elche 34 11 5 18 44 66 27; Cádiz 34 7 8 19 30 69 22. Champions Real Madrid (18th title); Real Betis, Elche and Cádiz relegated; Pichichi Mario Kempes (Valencia), 28 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-eredivisie-1974-75-psv-eindhoven-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-eredivisie-1974-75-psv-eindhoven-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_Eredivisie"
+  ],
+  "notes": "R-201: Eredivisie 1974-75 final table (P W D L GF GA Pts): PSV Eindhoven 34 23 9 2 82 26 55; Feyenoord 34 23 7 4 94 29 53; Ajax 34 21 7 6 76 34 49; FC Twente 34 17 8 9 56 35 42; AZ '67 34 14 12 8 50 32 40; Sparta Rotterdam 34 9 18 7 43 37 36; Telstar 34 11 14 9 42 45 36; Roda JC 34 11 10 13 50 61 32; FC Amsterdam 34 10 11 13 49 48 31; FC Den Haag 34 7 16 11 33 42 30; MVV Maastricht 34 7 14 13 43 55 28; Go Ahead Eagles 34 9 10 15 40 55 28; De Graafschap 34 10 8 16 32 56 28; SBV Excelsior 34 7 12 15 32 53 26; FC Utrecht 34 8 10 16 40 62 26; NAC 34 8 9 17 38 62 25; HFC Haarlem 34 7 10 17 36 69 24; FC Wageningen 34 7 9 18 39 74 23. Champions PSV Eindhoven (5th title); HFC Haarlem and FC Wageningen relegated; top scorer Ruud Geels (Ajax), 30 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-eredivisie-1975-76-psv-eindhoven-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-eredivisie-1975-76-psv-eindhoven-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_Eredivisie"
+  ],
+  "notes": "R-201: Eredivisie 1975-76 final table (P W D L GF GA Pts): PSV Eindhoven 34 24 5 5 89 27 53; Feyenoord 34 23 6 5 88 40 52; Ajax 34 21 8 5 74 38 50; FC Twente 34 19 8 7 64 32 46; AZ '67 34 15 9 10 46 39 39; FC Den Haag 34 15 7 12 65 51 37; NEC 34 11 15 8 43 38 37; Roda JC 34 13 11 10 40 36 37; Telstar 34 7 15 12 42 48 29; Sparta Rotterdam 34 7 15 12 32 42 29; NAC 34 9 10 15 26 53 28; De Graafschap 34 7 14 13 41 69 28; Go Ahead Eagles 34 6 15 13 43 58 27; FC Utrecht 34 9 9 16 36 57 27; FC Eindhoven 34 9 9 16 40 63 27; FC Amsterdam 34 7 10 17 39 52 24; MVV Maastricht 34 8 7 19 34 64 23; SBV Excelsior 34 7 5 22 24 59 19. Champions PSV Eindhoven; MVV Maastricht and SBV Excelsior relegated; top scorer Ruud Geels (Ajax), 29 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-eredivisie-1976-77-ajax-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-eredivisie-1976-77-ajax-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_Eredivisie"
+  ],
+  "notes": "R-201: Eredivisie 1976-77 final table (P W D L GF GA Pts): Ajax 34 23 6 5 62 26 52; PSV Eindhoven 34 20 7 7 64 31 47; AZ '67 34 19 8 7 75 29 46; Feyenoord 34 16 12 6 65 35 44; Roda JC 34 17 8 9 53 35 42; FC Utrecht 34 16 6 12 59 66 38; Sparta Rotterdam 34 12 12 10 52 47 36; NAC 34 11 12 11 41 53 34; FC Twente 34 12 9 13 52 40 33; FC Den Haag 34 10 12 12 50 42 32; Go Ahead Eagles 34 10 11 13 43 63 31; HFC Haarlem 34 11 7 16 35 47 29; VVV-Venlo 34 8 11 15 37 60 27; Telstar 34 7 12 15 35 57 26; FC Amsterdam 34 7 11 16 41 58 25; NEC 34 6 12 16 41 54 24; FC Eindhoven 34 6 12 16 28 63 24; De Graafschap 34 6 10 18 29 56 22. Champions Ajax (17th title); FC Eindhoven and De Graafschap relegated; top scorer Ruud Geels (Ajax), 34 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-eredivisie-1977-78-psv-eindhoven-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-eredivisie-1977-78-psv-eindhoven-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_Eredivisie"
+  ],
+  "notes": "R-201: Eredivisie 1977-78 final table (P W D L GF GA Pts): PSV Eindhoven 34 21 11 2 74 21 53; Ajax 34 20 9 5 85 36 49; AZ '67 34 19 9 6 75 30 47; FC Twente 34 18 9 7 61 32 45; Sparta Rotterdam 34 14 12 8 54 33 40; Roda JC 34 12 12 10 41 40 36; FC Volendam 34 13 8 13 50 58 34; FC Utrecht 34 11 11 12 40 45 33; Vitesse Arnhem 34 10 13 11 48 62 33; Feyenoord 34 10 12 12 52 47 32; NAC 34 10 11 13 37 51 31; FC Den Haag 34 11 6 17 45 57 28; HFC Haarlem 34 8 12 14 37 55 28; VVV-Venlo 34 9 10 15 46 66 28; NEC 34 10 8 16 39 59 28; Go Ahead Eagles 34 11 5 18 49 53 27; FC Amsterdam 34 9 8 17 41 73 26; Telstar 34 3 8 23 25 81 14. Champions PSV Eindhoven (7th title); FC Amsterdam and Telstar relegated; top scorer Ruud Geels (Ajax), 30 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-french-division-1-1974-75-saint-etienne-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-french-division-1-1974-75-saint-etienne-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_French_Division_1"
+  ],
+  "notes": "R-201: French Division 1 1974-75 final table (P W D L GF GA Pts): Saint-Étienne 38 23 6 9 70 39 58; Marseille 38 18 9 11 65 45 49; Lyon 38 16 11 11 64 53 48; Nîmes 38 16 11 11 56 49 47; Nantes 38 16 11 11 50 42 45; Bastia 38 15 11 12 54 47 45; Lens 38 16 8 14 59 59 44; Metz 38 15 10 13 54 56 44; Strasbourg 38 16 8 14 49 56 43; Monaco 38 18 4 16 64 68 42; Reims 38 15 8 15 57 57 41; Bordeaux 38 15 7 16 48 49 39; Lille 38 15 5 18 53 56 39; Nice 38 13 10 15 59 63 39; Paris Saint-Germain 38 12 12 14 57 65 37; Troyes 38 12 10 16 46 55 37; Sochaux 38 11 10 17 41 49 34; Angers 38 9 10 19 48 60 33; Rennes 38 10 11 17 38 52 33; Red Star 38 7 12 19 43 55 29. Champions Saint-Étienne; Angers, Rennes and Red Star relegated; top scorer Delio Onnis (Monaco), 30 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); page defects or exceptions as printed: the points column differs from 2W+D for 20 clubs (French offensive-bonus points of those years; 2W+D not checked). Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-french-division-1-1975-76-saint-etienne-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-french-division-1-1975-76-saint-etienne-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_French_Division_1"
+  ],
+  "notes": "R-201: French Division 1 1975-76 final table (P W D L GF GA Pts): Saint-Étienne 38 18 15 5 69 38 57; Nice 38 17 13 8 67 40 54; Sochaux 38 16 14 8 59 50 52; Nantes 38 15 14 9 67 44 50; Reims 38 17 8 13 67 49 47; Metz 38 18 4 16 72 62 47; Nancy 38 14 10 14 67 59 45; Bastia 38 14 13 11 59 53 45; Marseille 38 20 1 17 60 60 42; Bordeaux 38 15 9 14 59 59 40; Nîmes 38 14 9 15 50 53 40; Valenciennes 38 13 10 15 44 54 40; Lille 38 14 8 16 59 73 40; Paris Saint-Germain 38 13 11 14 63 60 39; Lens 38 10 16 12 58 66 38; Lyon 38 13 7 18 55 61 37; Troyes 38 9 16 13 48 55 37; Monaco 38 12 9 17 53 73 35; Strasbourg 38 9 11 18 39 56 32; Avignon 38 7 6 25 30 80 20. Champions Saint-Étienne; Monaco, Strasbourg and Avignon relegated; top scorer Carlos Bianchi (Reims), 34 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); page defects or exceptions as printed: the points column differs from 2W+D for 19 clubs (French offensive-bonus points of those years; 2W+D not checked). Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-french-division-1-1976-77-nantes-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-french-division-1-1976-77-nantes-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_French_Division_1"
+  ],
+  "notes": "R-201: French Division 1 1976-77 final table (P W D L GF GA Pts): Nantes 38 25 8 5 80 40 58; Lens 38 19 11 8 73 53 49; Bastia 38 20 7 11 82 53 47; Nancy 38 18 9 11 78 53 45; Saint-Étienne 38 17 11 10 55 36 45; Lyon 38 17 10 11 54 47 44; Nice 38 19 6 13 60 54 44; Metz 38 17 9 12 67 54 43; Paris Saint-Germain 38 17 8 13 65 55 42; Bordeaux 38 15 8 15 66 57 38; Reims 38 12 12 14 53 60 36; Marseille 38 14 8 16 48 63 36; Nîmes 38 12 10 16 45 56 34; Sochaux 38 12 10 16 44 56 34; Troyes 38 13 7 18 41 59 33; Laval 38 11 10 17 46 62 32; Valenciennes 38 9 13 16 41 56 31; Angers 38 8 11 19 44 65 27; Lille 38 7 7 24 40 67 21; Rennes 38 6 9 23 43 79 21. Champions Nantes; Angers, Lille and Rennes relegated; top scorer Carlos Bianchi (Reims), 28 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-french-division-1-1977-78-monaco-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-french-division-1-1977-78-monaco-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_French_Division_1"
+  ],
+  "notes": "R-201: French Division 1 1977-78 final table (P W D L GF GA Pts): Monaco 38 22 9 7 79 46 53; Nantes 38 21 10 7 60 26 52; Strasbourg 38 19 12 7 70 40 50; Marseille 38 20 7 11 70 41 47; Bastia 38 19 6 13 62 44 44; Nancy 38 17 9 12 63 49 43; Saint-Étienne 38 18 6 14 50 49 42; Nice 38 17 7 14 72 70 41; Sochaux 38 15 10 13 65 54 40; Laval 38 15 7 16 50 58 37; Paris Saint-Germain 38 14 8 16 75 66 36; Metz 38 13 9 16 41 57 35; Nîmes 38 11 11 16 49 63 33; Valenciennes 38 11 10 17 48 58 32; Reims 38 11 10 17 42 55 32; Bordeaux 38 12 8 18 46 69 32; Lyon 38 12 7 19 56 59 31; Lens 38 12 7 19 56 71 31; Troyes 38 11 9 18 41 69 31; Rouen 38 6 6 26 40 91 18. Champions Monaco; Lens, Troyes and Rouen relegated; top scorer Carlos Bianchi (Paris Saint-Germain), 37 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-primeira-divisao-1974-75-benfica-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-primeira-divisao-1974-75-benfica-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-201: Primeira Divisão 1974-75 final table (P W D L GF GA Pts): Benfica 30 21 7 2 62 12 49; Porto 30 19 6 5 62 30 44; Sporting CP 30 17 9 4 59 25 43; Boavista 30 16 6 8 58 32 38; Vitória de Guimarães 30 16 6 8 64 36 38; Belenenses 30 14 7 9 45 37 35; Vitória de Setúbal 30 11 7 12 48 36 29; CUF Barreiro 30 10 9 11 41 41 29; Leixões 30 10 9 11 29 42 29; Atlético 30 10 6 14 38 69 26; Farense 30 11 3 16 38 52 25; União de Tomar 30 9 5 16 39 59 23; Académica 30 7 6 17 33 47 20; Oriental 30 5 10 15 21 51 20; Olhanense 30 6 5 19 41 70 17; Espinho 30 4 7 19 25 64 15. Champions Benfica; Oriental, Olhanense and Espinho relegated; top scorer Héctor Yazalde (Sporting), 30 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-primeira-divisao-1975-76-benfica-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-primeira-divisao-1975-76-benfica-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-201: Primeira Divisão 1975-76 final table (P W D L GF GA Pts): Benfica 30 23 4 3 94 20 50; Boavista 30 21 6 3 65 23 48; Belenenses 30 16 8 6 45 28 40; Porto 30 16 7 7 73 33 39; Sporting CP 30 16 6 8 54 31 38; Vitória de Guimarães 30 13 10 7 49 32 36; Braga 30 9 10 11 35 43 28; Estoril 30 10 8 12 31 45 28; Vitória de Setúbal 30 8 10 12 39 42 26; Atlético 30 9 5 16 26 49 23; Académica 30 7 9 14 32 47 23; Leixões 30 8 6 16 30 65 22; Beira-Mar 30 6 9 15 28 47 21; União de Tomar 30 7 7 16 32 61 21; Farense 30 8 3 19 33 65 19; CUF Barreiro 30 4 10 16 15 50 18. Champions Benfica; União de Tomar, Farense and CUF Barreiro relegated; top scorer Rui Jordão (Benfica), 30 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-primeira-divisao-1976-77-benfica-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-primeira-divisao-1976-77-benfica-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-201: Primeira Divisão 1976-77 final table (P W D L GF GA Pts): Benfica 30 23 5 2 67 24 51; Sporting CP 30 17 8 5 59 26 42; Porto 30 18 5 7 72 27 41; Boavista 30 13 8 9 41 33 34; Académica 30 14 6 10 29 25 34; Vitória de Setúbal 30 13 6 11 47 46 32; Varzim 30 10 11 9 36 36 31; Braga 30 10 9 11 36 36 29; Vitória de Guimarães 30 10 6 14 39 38 26; Belenenses 30 7 12 11 29 40 26; Estoril 30 6 13 11 26 36 25; Portimonense 30 8 9 13 34 46 25; Beira-Mar 30 7 9 14 33 57 23; Montijo 30 7 9 14 30 47 23; Leixões 30 4 15 11 15 31 23; Atlético CP 30 3 9 18 23 68 15. Champions Benfica; Beira-Mar, Montijo, Leixões and Atlético CP relegated. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-primeira-divisao-1977-78-porto-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-primeira-divisao-1977-78-porto-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-201: Primeira Divisão 1977-78 final table (P W D L GF GA Pts): Porto 30 22 7 1 81 21 51; Benfica 30 21 9 0 56 11 51; Sporting CP 30 19 4 7 63 30 42; Braga 30 16 6 8 42 27 38; Belenenses 30 14 8 8 25 21 36; Vitória de Guimarães 30 12 7 11 33 28 31; Boavista 30 10 8 12 36 38 28; Académica 30 11 4 15 41 49 26; Vitória de Setúbal 30 8 10 12 29 40 26; Varzim 30 9 7 14 26 38 25; Estoril 30 8 9 13 25 36 25; Marítimo 30 8 7 15 22 45 23; Portimonense 30 8 7 15 29 39 23; Espinho 30 8 6 16 30 52 22; Riopele 30 6 9 15 23 51 21; Feirense 30 5 2 23 24 59 12. Champions Porto (level on 51 points with Benfica); Portimonense, Espinho, Riopele and Feirense relegated; top scorer Fernando Gomes (Porto), 25 goals. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1975-0630-belgian-first-division-1974-75-r-w-d-molenbeek-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1975-06-30",
+  "effective": "1975-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1975-0630-belgian-first-division-1974-75-r-w-d-molenbeek-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1974%E2%80%9375_Belgian_First_Division"
+  ],
+  "notes": "R-201: Belgian First Division 1974-75 final table (P W D L GF GA Pts): R.W.D. Molenbeek 38 25 11 2 92 39 61; Royal Antwerp 38 22 8 8 75 29 52; Anderlecht 38 19 14 5 72 26 52; Club Brugge 38 19 11 8 79 34 49; Beerschot 38 19 10 9 58 34 48; Standard Liège 38 18 8 12 59 42 44; Lierse 38 18 6 14 52 52 42; Lokeren 38 15 12 11 51 48 42; Waregem 38 13 13 12 48 42 39; Cercle Brugge 38 12 13 13 37 43 37; RFC Liège 38 14 7 17 48 53 35; Beveren 38 11 12 15 29 42 34; Beringen 38 11 11 16 46 56 33; Charleroi 38 10 13 15 44 60 33; Berchem Sport 38 8 16 14 34 47 32; Oostende 38 9 12 17 60 81 30; Mechelen 38 9 10 19 25 47 28; Diest 38 8 7 23 32 70 23; Olympic Montignies 38 6 11 21 30 87 23; Winterslag 38 5 13 20 30 69 23. Champions R.W.D. Molenbeek; KFC Diest, Olympic Montignies and FC Winterslag marked relegated on the page (the three tie on 23 points; Winterslag stayed in the 1975-76 top flight per the next season page, so the relegation marks are as printed and unverified). Top scorer not printed. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1976-0630-belgian-first-division-1975-76-club-brugge-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1976-06-30",
+  "effective": "1976-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1976-0630-belgian-first-division-1975-76-club-brugge-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975%E2%80%9376_Belgian_First_Division"
+  ],
+  "notes": "R-201: Belgian First Division 1975-76 final table (P W D L GF GA Pts): Club Brugge 36 22 8 6 81 38 52; Anderlecht 36 19 10 7 65 36 48; R.W.D. Molenbeek 36 18 11 7 60 30 47; Lokeren 36 19 7 10 58 33 45; Waregem 36 16 12 8 61 39 44; Beveren 36 15 14 7 41 24 44; Beerschot 36 16 9 11 59 54 41; Standard Liège 36 15 9 12 53 46 39; Lierse 36 14 11 11 59 44 39; RFC Liège 36 12 11 13 59 62 35; Royal Antwerp 36 10 14 12 40 55 34; Oostende 36 10 11 15 42 61 31; Cercle Brugge 36 9 13 14 41 52 31; Louviéroise 36 7 16 13 42 59 30; KV Mechelen 36 9 11 16 45 62 29; Charleroi 36 9 9 18 47 62 27; Beringen 36 7 13 16 27 50 27; Berchem Sport 36 5 11 20 22 57 21; K.R.C. Mechelen 36 6 8 22 27 65 20. Champions Club Brugge; Louviéroise, Berchem Sport and K.R.C. Mechelen marked relegated. Top scorer not printed. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1977-0630-belgian-first-division-1976-77-club-brugge-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1977-06-30",
+  "effective": "1977-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1977-0630-belgian-first-division-1976-77-club-brugge-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976%E2%80%9377_Belgian_First_Division"
+  ],
+  "notes": "R-201: Belgian First Division 1976-77 final table (P W D L GF GA Pts): Club Brugge 34 23 6 5 72 30 52; Anderlecht 34 21 6 7 74 37 48; Standard Liège 34 18 9 7 51 26 45; R.W.D. Molenbeek 34 18 8 8 62 37 44; Lokeren 34 15 8 11 53 39 38; Waregem 34 14 7 13 46 39 35; Royal Antwerp 34 13 9 12 43 49 35; Cercle Brugge 34 12 11 11 58 53 35; Beerschot 34 11 13 10 58 51 35; Lierse 34 14 6 14 47 50 34; Winterslag 34 12 8 14 44 45 32; Kortrijk 34 11 10 13 42 47 32; Beveren 34 11 9 14 35 43 31; Beringen 34 8 10 16 40 57 26; RFC Liège 34 10 5 19 39 79 25; Charleroi 34 8 9 17 30 50 25; KV Mechelen 34 6 8 20 38 67 20; Oostende 34 6 8 20 39 72 20. Champions Club Brugge; KV Mechelen marked relegated. Top scorer not printed. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ },
+ {
+  "id": "press-1978-0630-belgian-first-division-1977-78-club-brugge-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1978-06-30",
+  "effective": "1978-06-30",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1978-0630-belgian-first-division-1977-78-club-brugge-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977%E2%80%9378_Belgian_First_Division"
+  ],
+  "notes": "R-201: Belgian First Division 1977-78 final table (P W D L GF GA Pts): Club Brugge 34 22 7 5 73 48 51; Anderlecht 34 22 6 6 69 24 50; Standard Liège 34 20 9 5 70 33 49; Lierse 34 21 5 8 70 41 47; Beveren 34 15 10 9 45 29 40; Beerschot 34 12 15 7 59 41 39; R.W.D. Molenbeek 34 15 6 13 55 46 36; Royal Antwerp 34 13 10 11 44 35 36; Winterslag 34 13 8 13 50 56 34; Beringen 34 13 7 14 38 44 33; Waregem 34 12 8 14 43 48 32; Charleroi 34 12 5 17 40 56 29; Lokeren 34 9 10 15 46 46 28; RFC Liège 34 9 10 15 43 48 28; Louviéroise 34 9 7 18 29 63 25; Kortrijk 34 6 12 16 35 53 24; Cercle Brugge 34 4 8 22 24 65 16; Boom 34 4 7 23 31 88 15. Champions Club Brugge; Cercle Brugge marked relegated. Top scorer not printed. Table checked in code (W+D+L=games, 2W+D=points, points in order, wins=losses, goals for=goals against); no defects. Dated by season: the page read prints no final-day date."
+ }
+]
