@@ -1,0 +1,138 @@
+package com.rndmodgames.futtoboru.engine.finances;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+import com.rndmodgames.futtoboru.data.AdmissionChoice;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubEconomy;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * GATE-01: the price at the gate. One function for every club (D31): the admission is the club's own choice for the
+ * kind of match when it has made one, else its standing's data price ({@code economy.json}). The steps a club may
+ * choose are sourced (2d, 3d, 4d, 6d: Burnley 4d, Bolton 3d and 6d, 2d at a fenced small ground).
+ *
+ * <p>How the crowd answers a price is a placeholder (D30), built so that no step wins everywhere: the crowd has a
+ * fair price, the data price scaled by how much the fixture draws (the two clubs' points a match, a Cup tie a little
+ * more). Below it the sale grows slowly (a cheap ground is not emptier but is not fuller by much), above it the
+ * sale falls fast. At the data price the answer is exactly 1, so a club that never chooses moves no number.
+ */
+public final class GatePrice {
+
+    /** How fast the sale grows as the price falls below the fair price (placeholder, D30). */
+    static final double CHEAP_GAIN = 0.6;
+    /** How fast the sale falls as the price rises above the fair price: x to the minus this (placeholder, D30). */
+    static final double DEAR_LOSS = 2.0;
+    /** The fixture's pull when a club has played too few matches to judge (average side). */
+    static final double NEUTRAL_PULL = 1.0;
+    static final int MIN_PLAYED = 3;
+    /** A Cup tie draws more than its two clubs' form says (placeholder). */
+    static final double CUP_PULL = 0.25;
+
+    private GatePrice() {
+    }
+
+    /** The admission in pence the club charges for {@code matchType}: its choice, else the data price. */
+    public static double pence(Club club, ClubEconomy economy, Integer matchType) {
+        AdmissionChoice choice = club != null ? club.getAdmissionChoice() : null;
+        Integer chosen = choice != null ? choice.get(matchType) : null;
+        return chosen != null ? chosen : economy.admissionPence(matchType);
+    }
+
+    /** The admission in pounds the club charges for {@code matchType} on {@code day}. */
+    public static BigDecimal admission(SaveGame game, Club club, Integer matchType, LocalDate day) {
+        ClubEconomy economy = ClubEconomies.of(game, club, day);
+        return ClubEconomy.pounds(pence(club, economy, matchType));
+    }
+
+    /** What a fixture draws, 0 (two clubs without a point) to 2 (two clubs winning everything); neutral when unknown. */
+    public static double pull(SaveGame game, Club home, Long awayClubId, Integer matchType) {
+        double home1 = pointsAMatch(home);
+        Club away = game != null && awayClubId != null ? game.getClubById(awayClubId) : null;
+        double away1 = pointsAMatch(away);
+        double pull = (home1 + away1) / 2;
+        if (matchType != null && matchType == Match.CUP_MATCH) {
+            pull += CUP_PULL;
+        }
+        return Math.max(0, Math.min(2, pull));
+    }
+
+    private static double pointsAMatch(Club club) {
+        if (club == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() < MIN_PLAYED
+                || club.getPoints() == null) {
+            return NEUTRAL_PULL;
+        }
+        return (double) club.getPoints() / club.getMatchesPlayed();
+    }
+
+    /** The price the crowd calls fair for a fixture of that pull, in pence. */
+    public static double fairPence(ClubEconomy economy, Integer matchType, double pull) {
+        return economy.admissionPence(matchType) * (0.5 + 0.5 * pull);
+    }
+
+    private static double answer(double x) {
+        return x < 1 ? 1 + CHEAP_GAIN * (1 - x) : Math.pow(x, -DEAR_LOSS);
+    }
+
+    /**
+     * The crowd's answer to {@code pence}: the factor on the tickets sold a day, 1 at the data price (the numbers
+     * the game had before GATE-01), above 1 for a cheaper gate (less than the price falls), below 1 for a dearer one.
+     */
+    public static double crowd(ClubEconomy economy, Integer matchType, double pull, double pence) {
+        double data = economy.admissionPence(matchType);
+        if (pence == data || data <= 0 || pence <= 0) {
+            return 1.0;
+        }
+        double fair = fairPence(economy, matchType, pull);
+        return answer(pence / fair) / answer(data / fair);
+    }
+
+    /** {@link #crowd(ClubEconomy, Integer, double, double)} for the price {@code club} charges for {@code match}. */
+    public static double crowd(SaveGame game, Club home, Match match, ClubEconomy economy) {
+        double pence = pence(home, economy, match.getMatchType());
+        double pull = pull(game, home, match.getAwayClubId(), match.getMatchType());
+        return crowd(economy, match.getMatchType(), pull, pence);
+    }
+
+    /** The choosable steps in pence, ascending. */
+    public static double[] steps(SaveGame game, Club club, LocalDate day) {
+        return ClubEconomies.of(game, club, day).getAdmissionSteps();
+    }
+
+    /**
+     * Moves the club's admission for {@code matchType} one step dearer ({@code direction > 0}) or cheaper, to the
+     * nearest step beyond the current price; stays at the end of the list. This is the one place a choice is made.
+     *
+     * @return the pence now charged
+     */
+    public static double step(SaveGame game, Club club, Integer matchType, int direction, LocalDate day) {
+        ClubEconomy economy = ClubEconomies.of(game, club, day);
+        double now = pence(club, economy, matchType);
+        double[] steps = economy.getAdmissionSteps();
+        double next = now;
+        if (direction > 0) {
+            for (double s : steps) {
+                if (s > now) {
+                    next = s;
+                    break;
+                }
+            }
+        } else {
+            for (int i = steps.length - 1; i >= 0; i--) {
+                if (steps[i] < now) {
+                    next = steps[i];
+                    break;
+                }
+            }
+        }
+        if (next != now) {
+            if (club.getAdmissionChoice() == null) {
+                club.setAdmissionChoice(new AdmissionChoice());
+            }
+            club.getAdmissionChoice().set(matchType, (int) Math.round(next));
+        }
+        return next;
+    }
+}

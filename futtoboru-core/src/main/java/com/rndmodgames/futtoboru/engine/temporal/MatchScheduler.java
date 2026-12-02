@@ -40,7 +40,8 @@ public class MatchScheduler {
      * friendly, 2d League, 2.5d Cup for every club).
      */
     private BigDecimal ticketPrice(Club seller, Match match) {
-        return economyOf(seller, match).admission(match.getMatchType());
+        return com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
+                .pence(seller, economyOf(seller, match), match.getMatchType()));
     }
 
     private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {
@@ -263,6 +264,10 @@ public class MatchScheduler {
                 }
                 // League and Cup matches use full multiplier (1.0)
                 
+                // GATE-01: the crowd's answer to the club's price (1.0 at the data price)
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.GatePrice.crowd(game.getCurrentGame(), club,
+                        scheduled, economyOf(club, scheduled));
+                
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
                 // Ensure maxPerDay is at least 1 for friendlies (even if capacity is small)
@@ -310,6 +315,7 @@ public class MatchScheduler {
                 // Get ticket price based on match type (v1.0)
                 BigDecimal ticketPrice = ticketPrice(club, scheduled);
                 BigDecimal dayCash = new BigDecimal(randomTickets).multiply(ticketPrice);
+                scheduled.setAdmissionCharged(ticketPrice); // GATE-01: the gate book shows the price charged
                 
                 Log.info(Log.ENGINE_SCHEDULING, "SOLD TICKETS: " + randomTickets);
                 Log.info(Log.ENGINE_SCHEDULING, "MATCH DAY CASH IS: " + Money.format(dayCash));
