@@ -83,7 +83,7 @@ public class MainGameScreen implements Screen {
         skin.backdrop(stage);
 
         // Full Game Window
-        final VisTable gameWindowTable = new VisTable();
+        gameWindowTable = new VisTable();
         gameWindowTable.setFillParent(true);
         gameWindowTable.pad(UiTheme.size("game.gap"));
 
@@ -122,7 +122,7 @@ public class MainGameScreen implements Screen {
         menuManager.setTopMenuTable(mainGameMenu);
         
         // U-20h: the menu as a sidebar on the left, the screen in one panel on the right
-        VisTable sidebar = new VisTable();
+        sidebar = new VisTable();
         sidebar.top();
         if (!skin.isStock()) {
             sidebar.setBackground(skin.card);
@@ -131,7 +131,7 @@ public class MainGameScreen implements Screen {
         gameWindowTable.add(sidebar).top().fillY().padRight(UiTheme.size("game.gap"));
 
         VisScrollPane contentScroll = UiScale.newFitPane(mainTable); // U-21: the screen fits the panel, no sideways scroll (PT-A02)
-        VisTable contentPanel = new VisTable();
+        contentPanel = new VisTable();
         if (!skin.isStock()) {
             contentPanel.setBackground(skin.panel);
             contentScroll.setStyle(skin.scrollBareStyle);
@@ -157,6 +157,11 @@ public class MainGameScreen implements Screen {
         stage.addActor(gameWindowTable);
         toastManager.toFront();
     }
+
+    /** the game window: the top bar across, the menu on the left, the screen's panel (PT1-03: they fill the window) */
+    private VisTable gameWindowTable;
+    private VisTable sidebar;
+    private VisTable contentPanel;
 
     /** U-20h: the theme of the front end, held while the screen lives; a new theme or UI scale builds a new screen */
     private ShellSkin skin;
@@ -288,6 +293,12 @@ public class MainGameScreen implements Screen {
             return;
         }
 
+        // PT1-03: a window maximized, restored or dragged whose size did not reach resize() still gets the layout
+        // of its size (as MatchWatchView does, U-21)
+        if (needsRefit(stage, Gdx.graphics.getWidth(), Gdx.graphics.getHeight())) {
+            resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        }
+
         // Clear blit
         UiTheme.clearScreen();
 
@@ -333,6 +344,36 @@ public class MainGameScreen implements Screen {
         // again from the game session (the screen shown, its Back history and the game stay; a day being processed
         // keeps this screen until it is done)
         rebuildIfStale();
+    }
+
+    /**
+     * PT1-03: true when the window is no longer the size the stage was laid out for, or the UI scale in use changed
+     * (Auto follows the window); a zero size (minimized) never counts.
+     */
+    static boolean needsRefit(Stage stage, int width, int height) {
+        if (width <= 0 || height <= 0) {
+            return false;
+        }
+        com.badlogic.gdx.utils.viewport.Viewport viewport = stage.getViewport();
+        if (viewport.getScreenWidth() != width || viewport.getScreenHeight() != height) {
+            return true;
+        }
+        return viewport instanceof com.badlogic.gdx.utils.viewport.ScreenViewport
+                && ((com.badlogic.gdx.utils.viewport.ScreenViewport) viewport).getUnitsPerPixel() != 1f / UiScale.currentScale();
+    }
+
+    /** PT1-03 tests: the stage and the parts of the game window */
+    Stage stage() {
+        return stage;
+    }
+
+    Actor[] windowParts() {
+        return new Actor[] { gameWindowTable, mainGameMenu, sidebar, contentPanel };
+    }
+
+    /** PT1-03 tests: the skin is no longer the current theme's or UI scale's (the game builds a new screen) */
+    boolean isStale() {
+        return !ShellSkin.isCurrent(skin);
     }
 
     private boolean rebuildPosted;

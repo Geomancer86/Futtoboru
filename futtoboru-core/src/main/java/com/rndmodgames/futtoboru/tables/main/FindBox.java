@@ -71,7 +71,7 @@ public class FindBox extends VisTable {
                 return false;
             }
         });
-        add(field).width(UiTheme.size("col.wide"));
+        add(field).prefWidth(UiTheme.size("col.wide")).minWidth(UiTheme.size("col.long")); // PT1-03: narrower at 1280x720
         // a touch outside the box and its list closes the list
         stage.addCaptureListener(new InputListener() {
             @Override
