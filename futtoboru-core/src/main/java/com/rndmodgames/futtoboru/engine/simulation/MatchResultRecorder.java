@@ -205,6 +205,8 @@ public class MatchResultRecorder {
 
         // R-04: the player's club's observers who were there saw the other side
         com.rndmodgames.futtoboru.engine.recruitment.Perception.afterMatch(game, match);
+        // SCT-02: the trialists of a practice match played, and the judges there saw them
+        com.rndmodgames.futtoboru.engine.recruitment.Trials.afterMatch(game, match, Futtoboru.randomOf(gameInstance));
 
         Log.info(Log.ENGINE_MATCH, "MatchResultRecorder",
             "Recorded " + homeClub.getName() + " " + match.getHomeGoals() + " - " + match.getAwayGoals()

@@ -402,6 +402,7 @@ public final class Signings {
             return;
         }
         Registrations.daily(game, now, root);
+        Trials.daily(game, now); // SCT-02: a trial whose friendly was called off lapses
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
@@ -575,8 +576,9 @@ public final class Signings {
             if (best == null) {
                 continue;
             }
-            if (WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
-                continue; // SCT-01 (D31): the trainer goes to see his first choice; the offer follows his report
+            if (Trials.aiTrial(game, club, best, now, root, judges)
+                    || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
+                continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
             }
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());
