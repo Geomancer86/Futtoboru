@@ -75,8 +75,9 @@ public class Club implements Serializable {
     private TeamSheet teamSheet;
 
     /**
-     * G-05: the club's committee (members, the season's expectations, its confidence in the secretary). Null until
-     * the first game day ({@code engine.committee.CommitteeManager}); optional in saves.
+     * G-05: the club's committee (members, the season's expectations, its confidence in the secretary). Made at the
+     * new game's setup and on loading a save without one (FIX-RED2, {@code CommitteeManager.ensureAll});
+     * optional in saves.
      */
     private ClubCommittee committee;
 
@@ -343,7 +344,7 @@ public class Club implements Serializable {
         this.teamSheet = teamSheet;
     }
 
-    /** G-05: the committee, or null before the first game day. */
+    /** G-05: the committee (every club has one from the new game's setup; null only in a bare test club). */
     public ClubCommittee getCommittee() {
         return committee;
     }

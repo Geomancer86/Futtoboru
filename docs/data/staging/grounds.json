@@ -2967,5 +2967,138 @@
     ],
     "notes": "Capacity, coordinates and exact opening not on the pages read.",
     "opened": 1904
+  },
+  {
+    "id": "de-diepput",
+    "name": "De Diepput",
+    "ownedByClub": true,
+    "description": "HVV Den Haag's ground on the border of Benoordenhout and Wassenaar in The Hague, used from 1898.",
+    "capacity": 1200,
+    "opened": 1898,
+    "sources": [
+      "https://en.wikipedia.org/wiki/HVV_Den_Haag"
+    ],
+    "notes": "R-96: the HVV page gives 1898 and capacity 1,200 (present figure); the page names no earlier ground. Rent and value not researched."
+  },
+  {
+    "id": "valkenboslaan",
+    "name": "Valkenboslaan",
+    "ownedByClub": true,
+    "description": "HBS Craeyenhout's ground from 1900 (after the Malieveld and the Beeklaan field of 1898), in The Hague.",
+    "opened": 1900,
+    "sources": [
+      "https://en.wikipedia.org/wiki/HBS_Craeyenhout"
+    ],
+    "notes": "R-96: no capacity on the page; HBS played here until moving to Houtrust in 1910."
+  },
+  {
+    "id": "houtrust",
+    "name": "Houtrust",
+    "ownedByClub": true,
+    "description": "HBS Craeyenhout's ground from 1910, at the start of the Sportlaan in The Hague; HBS had to leave it in 1943 (Atlantic Wall).",
+    "opened": 1910,
+    "sources": [
+      "https://en.wikipedia.org/wiki/HBS_Craeyenhout"
+    ],
+    "notes": "R-96: no capacity on the page."
+  },
+  {
+    "id": "het-houten-stadion",
+    "name": "Het Houten Stadion",
+    "ownedByClub": true,
+    "description": "Ajax's first stadium, built of wood in Amsterdam in 1911 after promotion to the Eerste Klasse.",
+    "opened": 1911,
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Ajax"
+    ],
+    "notes": "R-96: no capacity or exact opening date on the page."
+  },
+  {
+    "id": "schuttersveld",
+    "name": "Schuttersveld",
+    "ownedByClub": true,
+    "description": "Sparta's ground in Crooswijk, Rotterdam, after the flooded Binnenweg field of 1893; a 1905 article calls it the stadium \"for about ten years\", so the move was about 1895. Staged the Belgium v Netherlands matches of 30 Apr 1905 (Rotterdam, 30,000) and 13 May 1906.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups"
+    ],
+    "notes": "R-96: no opening year or capacity on the pages; Sparta moved to Het Kasteel on 15 Oct 1916 (27 residents largely funded it)."
+  },
+  {
+    "id": "de-hout-haarlem",
+    "name": "De Hout",
+    "ownedByClub": false,
+    "description": "Football ground in Haarlem used for Netherlands v Belgium on 9 May 1907 (10,000) and 10 Apr 1910 (7-0).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups"
+    ],
+    "notes": "R-96: venue name as printed on the cups page; ownership, opening and capacity not read."
+  },
+  {
+    "id": "prinsenlaan-rotterdam",
+    "name": "Prinsenlaan",
+    "ownedByClub": false,
+    "description": "Rotterdam ground used for Netherlands v Belgium on 26 Apr 1908 (6,000) and 25 Apr 1909 (10,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups"
+    ],
+    "notes": "R-96: venue name as printed; ownership, opening and capacity not read."
+  },
+  {
+    "id": "stade-du-vivier-d-oie",
+    "name": "Stade du Vivier d'Oie",
+    "ownedByClub": true,
+    "description": "Racing Club de Bruxelles' stadium at Drève des Gendarmes in Uccle, on the edge of the Sonian Forest, opened in 1902 (building started in 1901) with a reinforced-concrete main stand, one of the first covered stands not of wood. Staged Belgium's first official international, 3-3 with France on 1 May 1904, and home internationals to 1911.",
+    "capacity": 10000,
+    "opened": 1902,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_du_Vivier_d%27Oie",
+      "https://en.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1905"
+    ],
+    "notes": "R-96: before it Racing played at Koekelberg and at the Longchamps velodrome in Uccle."
+  },
+  {
+    "id": "velodrome-de-longchamps",
+    "name": "Vélodrome de Longchamps",
+    "ownedByClub": false,
+    "description": "Cycle track and football ground in Uccle where Racing Club de Bruxelles played before 1902; Belgium hosted England amateurs there in 1908, 1910, 1912 and 1914.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_national_football_team",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1908"
+    ],
+    "notes": "R-96: venue as printed on the fr Belgium season pages; capacity and dates not read."
+  },
+  {
+    "id": "beerschot-kiel",
+    "name": "Beerschot ground at the Kiel",
+    "ownedByClub": true,
+    "description": "Beerschot AC's pitch at Het Kiel, a southern outskirt of Antwerp; host of Belgium v Netherlands for the Coupe Vanden Abeele 1905-1914 (crowds from 800 in 1905 to 20,000 in 1914).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beerschot_AC",
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups"
+    ],
+    "notes": "R-96: the page read gives no opening year or capacity (the Olympic stadium of 1920 stood at the Kiel). The 1901 first-series match (8-0) was played here too."
+  },
+  {
+    "id": "sclessin",
+    "name": "Sclessin (Stade Maurice Dufrasne)",
+    "ownedByClub": true,
+    "description": "Standard Liège's ground from 1909; at first only a field, the players changing in a nearby pub; the first stand a year later.",
+    "opened": 1909,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+    ],
+    "notes": "R-96: 24,000 by 1924 and 43,000 about 1970 are outside the window; no 1909 capacity."
+  },
+  {
+    "id": "de-klokke",
+    "name": "De Klokke",
+    "ownedByClub": true,
+    "description": "FC Brugeois (Club Brugge) ground in Bruges from 1911 (later the Albert Dyserynckstadion), after the Rattenplein in Sint-Andries, a former rat-baiting venue.",
+    "opened": 1911,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+    ],
+    "notes": "R-96: no capacity on the page; Cercle Brugge played at Sint-Andries from 1900 on another pitch."
   }
 ]

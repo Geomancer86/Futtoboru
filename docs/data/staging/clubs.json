@@ -2044,9 +2044,11 @@
     "country": "netherlands",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "https://en.wikipedia.org/wiki/HVV_Den_Haag"
     ],
-    "notes": "Only seen as one of the six Eerste Klasse clubs of 1890 (RSSSF: 9 points, third in the 1889-90 table) and champion 1890-91 and 1895-96 (en list). Founding year and full name not read from a page (full name abbreviated as written there)."
+    "notes": "Only seen as one of the six Eerste Klasse clubs of 1890 (RSSSF: 9 points, third in the 1889-90 table) and champion 1890-91 and 1895-96 (en list). Founding year and full name not read from a page (full name abbreviated as written there).",
+    "founded": 1883
   },
   {
     "id": "concordia-rotterdam",
@@ -2102,9 +2104,11 @@
     "fullName": "Football Club Liegeois",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/R.F.C._Li%C3%A8ge"
     ],
-    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: 1895-96 champion with 9 wins, 2 draws, 1 loss in 12 games (32-11, 20 points)."
+    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: 1895-96 champion with 9 wins, 2 draws, 1 loss in 12 games (32-11, 20 points).",
+    "founded": 1892
   },
   {
     "id": "sporting-club-de-bruxelles",
@@ -2132,9 +2136,11 @@
     "fullName": "Racing Club de Bruxelles",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Racing_Club_de_Bruxelles"
     ],
-    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: fifth 1895-96 (12 points)."
+    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: fifth 1895-96 (12 points).",
+    "founded": 1894
   },
   {
     "id": "fc-brugeois",
@@ -2142,9 +2148,11 @@
     "fullName": "Football Club Brugeois",
     "country": "belgium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Club_Brugge_KV"
     ],
-    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: sixth 1895-96 (11 points); did not play the next season."
+    "notes": "Founding year not found. Member of the first Belgian league, 1895-96: sixth 1895-96 (11 points); did not play the next season.",
+    "founded": 1891
   },
   {
     "id": "union-fc-ixelles",
@@ -6204,5 +6212,288 @@
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
     ],
     "notes": "Founded 5 May 1896 in Pforzheim. Southern German champion 1906 (beat Karlsruher FV), then beat Cologne FC 99 4-2 and Berlin TuFC Union 4-0 to reach the 1906 final, lost 1-2 to VfB Leipzig at Nuremberg (27 May 1906; Stöhr 26 min). Home later the Stadion im Brötzinger Tal (10,000). Dissolved 30 June 2010 into 1. CfR Pforzheim."
+  },
+  {
+    "id": "hbs-craeyenhout",
+    "name": "HBS",
+    "fullName": "Houdt Braef Stant (HBS Craeyenhout)",
+    "founded": 1893,
+    "country": "netherlands",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HBS_Craeyenhout"
+    ],
+    "notes": "Founded 7 Oct 1893 in The Hague by J. Dijkman, A.W.G. Stigter and H. Tengbergen, pupils of a secondary school (HBS, Hogere Burgerschool); first shirt blue with white HBS lettering; played on the Malieveld until 1898, then Beeklaan, from 1900 the Valkenboslaan, from 1910 Houtrust. 1897 merger with HBS Hector (white shirt with a red stripe); 1898 renamed Houdt Braef Stant, keeping the initials. From 1905 all-black (nickname \"Crows\"). Cup 1900-01 (and 1907-08 with the reserves); Dutch champion 1903-04 and 1905-06 (also 1924-25). Beat Racing of Belgium 1-0 in the 1901 Coupe Ponthoz final."
+  },
+  {
+    "id": "quick-den-haag",
+    "name": "Quick",
+    "fullName": "Haagse Voetbal & Cricket Vereniging Quick (Quick Den Haag)",
+    "founded": 1896,
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quick_Den_Haag",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Founded 1 Mar 1896 in The Hague (nickname De Haantjes); HV & CV Quick in the 1907-08 tables. Dutch champion 1907-08 (West 29 points, then beat U.D. 4-1 in a replay); KNVB Cup 1908-09 and 1909-10 with the reserve side, 1910-11. Ground now Sportpark Nieuw Hanenburg; the 1896-1914 grounds are not on the page."
+  },
+  {
+    "id": "go-ahead-deventer",
+    "name": "Go Ahead",
+    "fullName": "Go Ahead (Be Quick, Deventer)",
+    "founded": 1902,
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+    ],
+    "notes": "Founded 2 Dec 1902 as Be Quick by the Hollander brothers in Deventer; renamed Go Ahead in 1905 at the Dutch association's request to avoid confusion with another team; started in the Tweede Klasse and won promotion to the Eastern Eerste Klasse in 1911 (a different Go Ahead Wageningen appears in the 1890s tables). First Dutch title 1916-17; De Adelaarshorst from 1920.",
+    "nameHistory": [
+      {
+        "name": "Be Quick",
+        "from": 1902,
+        "to": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+        ]
+      },
+      {
+        "name": "Go Ahead",
+        "from": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ajax-amsterdam",
+    "name": "Ajax",
+    "fullName": "Amsterdamsche Football Club Ajax",
+    "founded": 1900,
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AFC_Ajax",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Founded 18 Mar 1900 in Amsterdam (the 1902-08 tables name Ajax Sportman Combinatie). Promoted to the Eerste Klasse in 1911 under manager Jack Kirwan, entered the West in 1911-12; first stadium Het Houten Stadion (1911); changed to white shirts with a red vertical stripe after promotion because Sparta wore the same outfit. Founders not named on the page read."
+  },
+  {
+    "id": "feyenoord",
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam (Wilhelmina, SC Feijenoord)",
+    "founded": 1908,
+    "country": "netherlands",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feyenoord"
+    ],
+    "notes": "Founded 19 Jul 1908 as Wilhelmina in the pub \"De Vereeniging\" in the Feijenoord district; Hillesluise Football Club 1909, then RVV Celeritas; renamed SC Feijenoord in 1912 after promotion to the national association, adopting red-and-white shirts with black shorts. Top flight and the Kromme Zandweg ground from 1917 (after this batch); De Kuip 1937. Founders and early ground not named.",
+    "nameHistory": [
+      {
+        "name": "Wilhelmina",
+        "from": 1908,
+        "to": 1909,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feyenoord"
+        ]
+      },
+      {
+        "name": "SC Feijenoord",
+        "from": 1912,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Feyenoord"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "victoria-wageningen",
+    "name": "Victoria Wageningen",
+    "fullName": "Victoria Wageningen",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: East division champion in 1899-1900, 1900-01 and 1901-02, and the beaten finalist against HVV in each of those play-offs. Founding year and ground not read."
+  },
+  {
+    "id": "vitesse-arnhem",
+    "name": "Vitesse",
+    "fullName": "Vitesse Arnhem",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: East division in the 1897-98 table (first place, beaten 4-2 by RAP in the play-off), champion of the East 1902-03, 1912-13 (lost the play-off to Sparta 2-1, 2-1) and 1913-14 (level with HVV on 6 points in the final round, second on goal difference). Founding year not read."
+  },
+  {
+    "id": "pw-enschede",
+    "name": "PW",
+    "fullName": "Enschedese FC PW (EFC PW 1885)",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record (Enschede, the season page names \"PW Enschede\"): East champion 1898-99 (lost to RAP), 1903-04, 1904-05 (lost to HVV 4-1, 4-2), 1905-06 (lost to HBS) and 1906-07. Founding year read only as part of the 1885 in the name; not confirmed."
+  },
+  {
+    "id": "gvc-wageningen",
+    "name": "GVC",
+    "fullName": "GVC Wageningen",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: East champion (tied with Quick Nijmegen) 1910-11 and 1911-12; lost the national play-off to Sparta 1-6 and 1-8. Founding year not read."
+  },
+  {
+    "id": "quick-nijmegen",
+    "name": "Quick Nijmegen",
+    "fullName": "Quick Nijmegen",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: East champion 1909-10 (20 points), lost the play-off to HVV 2-0 and 2-3; second in the East 1910-11 on equal points with GVC. Founding year not read."
+  },
+  {
+    "id": "dfc-dordrecht",
+    "name": "DFC",
+    "fullName": "Dordrechtsche Football Club (DFC)",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: West division runner-up on equal points 1904-05 (30, behind HVV on goal difference) and 1911-12 (23, level with Sparta), second in 1912-13 (30). Its ground in Dordrecht hosted Netherlands v Belgium on 2 Apr 1911 and 28 Apr 1912. Expansion of \"DFC\" is an assumption from the city."
+  },
+  {
+    "id": "willem-ii",
+    "name": "Willem II",
+    "fullName": "Willem II",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Netherlands_Football_League_Championship"
+    ],
+    "notes": "Minimal record: champion of the new South division of 1913-14 (6 clubs, 15 points), last in the three-club final round (0 points). Founding year not read."
+  },
+  {
+    "id": "union-saint-gilloise",
+    "name": "Union Saint-Gilloise",
+    "fullName": "Royale Union Saint-Gilloise",
+    "founded": 1897,
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+    ],
+    "notes": "Founded 1 Nov 1897 in Saint-Gilles, Brussels (matricule 10); Belgian champion 1903-04, 1904-05, 1905-06, 1906-07, 1908-09, 1909-10 and 1912-13 (seven of its eleven titles before 1914, per the en page); Coupe Van der Straeten Ponthoz 1905; 1914 Belgian Cup final winner (2-1 v Club Brugge, per the Club Brugge page). Played at the Stade Joseph Marien from the 1920s; its ground before 1914 (Parc Duden) is not on the page read. Six of its men were in the XI of Belgium's first official match, 1 May 1904."
+  },
+  {
+    "id": "daring-club-de-bruxelles",
+    "name": "Daring",
+    "fullName": "Daring Club de Bruxelles",
+    "founded": 1895,
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daring_Club_de_Bruxelles",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Belgian_First_Division"
+    ],
+    "notes": "Founded 1895; second club to register with the Belgian association (matricule 2) but admitted to the league only in 1903. Champion 1911-12 and 1913-14 (and 1935-36, 1936-37), runner-up 1908-09, 1912-13 on play-off; Coupe Jean Dupuich runner-up 1912 and 1914. Moved to Molenbeek in 1920 (Stade Oscar Bossaert); erased in 1973 when matricule 47 took the name."
+  },
+  {
+    "id": "cercle-brugge",
+    "name": "Cercle Brugge",
+    "fullName": "Cercle Sportif Brugeois (Cercle Brugge KSV)",
+    "founded": 1899,
+    "country": "belgium",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V.",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Belgian_First_Division"
+    ],
+    "notes": "Founded 9 Apr 1899 in Bruges as Cercle Sportif Brugeois by former pupils of the Saint Francis Xavier Institute (\"De Frères\"), with football, cricket, lawn tennis, running and cycling; first field at Sint-Michiels, from 1900 a pitch at Sint-Andries near the railway station; joined the association in 1900 (matricule 12). Henri Fraeys Cup 1902; first title 1910-11, one point ahead of FC Brugeois (decided on the last matchday after a 1-1 draw); Belgian Cup finalist 1912-13; Tournoi Pascal 1914. Stadium of 1923 (Edgard De Smedt) after the window.",
+    "nameHistory": [
+      {
+        "name": "Cercle Sportif Brugeois",
+        "from": 1899,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V."
+        ]
+      },
+      {
+        "name": "Royal Cercle Sportif Brugeois",
+        "from": 1924,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "beerschot-ac",
+    "name": "Beerschot",
+    "fullName": "Beerschot Athletic Club",
+    "founded": 1899,
+    "country": "belgium",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Beerschot_AC",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+    ],
+    "notes": "Founded 1899 at Het Kiel, a southern outskirt of Antwerp (the Beerschot AC page names no day); runner-up of the 1900-01 league (25 points) and host of the Belgium v Netherlands matches 1901-1914 (\"Beerschot A.C. ground\"); its pre-1914 ground is not described; the 1920 Olympic stadium stood at the Kiel. Players left Antwerp FC for it in 1900. The en page lists no title before 1914. The present Beerschot is a different registered club (Germinal Ekeren, 1920)."
+  },
+  {
+    "id": "standard-liege",
+    "name": "Standard",
+    "fullName": "Standard Club Liégeois (Royal Standard de Liège)",
+    "founded": 1898,
+    "country": "belgium",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+    ],
+    "notes": "Founded in September 1898 by pupils of the Collège Saint-Servais in Liège on the first day of school; named after Standard Athletic Club of Paris. Based at Cointe and Grivegnée, from 1909 at Sclessin; first in the top league in 1909, 5th in 1909-10, dropped after a test match defeat to La Gantoise in 1913-14. Not the same club as the staged Parisian standard-athletic-club."
+  },
+  {
+    "id": "athletic-and-running-club-de-bruxelles",
+    "name": "Athletic and Running Club",
+    "fullName": "Athletic and Running Club de Bruxelles",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Belgian_First_Division"
+    ],
+    "notes": "Minimal record: entered the Belgian league after FC Brugeois and Union Ixelles withdrew; third in 1899-1900 Group A (12 points); withdrew mid-season in 1904-05. Founding year not read."
+  },
+  {
+    "id": "la-gantoise",
+    "name": "La Gantoise",
+    "fullName": "Association Athlétique La Gantoise",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Belgian_First_Division"
+    ],
+    "notes": "Minimal record (Ghent): 10th in 1913-14 with 15 points, level in the bottom places with Standard, and won the test match that relegated Standard. Founding year not read."
+  },
+  {
+    "id": "cs-vervietois",
+    "name": "CS Verviétois",
+    "fullName": "Cercle Sportif Verviétois",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Belgian_First_Division"
+    ],
+    "notes": "Minimal record (Verviers): in the first division 1901-02 to 1906-07; 10th and relegated to the Promotion Division in 1906-07. Founding year not read."
   }
 ]

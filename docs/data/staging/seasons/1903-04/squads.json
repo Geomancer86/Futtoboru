@@ -966,5 +966,46 @@
       "ben-hall-1865"
     ],
     "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "union-saint-gilloise",
+    "players": [
+      "edgard-poelmans-1883",
+      "guillaume-vanden-eynde-1884",
+      "maurice-tobias-1886",
+      "alexandre-wigand-1880",
+      "pierre-joseph-destrebecq-1881",
+      "charles-vanderstappen-1884"
+    ],
+    "notes": "R-96: partial entry (capped men only): the Belgian XI of 1 May 1904 (Belgium 3-3 France, Uccle) with the clubs printed in the fr Équipe de France de football en 1904 table (https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904); not a club line-up for the 1903-04 season. Cambier's club is printed KV Brugge there and FC Brugeois in the fr Belgium 1904 page."
+  },
+  {
+    "club": "racing-club-de-bruxelles",
+    "players": [
+      "camille-van-hoorden-1879",
+      "georges-queritet-1882"
+    ],
+    "notes": "R-96: partial entry (capped men only): the Belgian XI of 1 May 1904 (Belgium 3-3 France, Uccle) with the clubs printed in the fr Équipe de France de football en 1904 table (https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904); not a club line-up for the 1903-04 season. Cambier's club is printed KV Brugge there and FC Brugeois in the fr Belgium 1904 page."
+  },
+  {
+    "club": "antwerp-fc",
+    "players": [
+      "alfred-verdyck-1882"
+    ],
+    "notes": "R-96: partial entry (capped men only): the Belgian XI of 1 May 1904 (Belgium 3-3 France, Uccle) with the clubs printed in the fr Équipe de France de football en 1904 table (https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904); not a club line-up for the 1903-04 season. Cambier's club is printed KV Brugge there and FC Brugeois in the fr Belgium 1904 page."
+  },
+  {
+    "club": "beerschot-ac",
+    "players": [
+      "albert-friling-1879"
+    ],
+    "notes": "R-96: partial entry (capped men only): the Belgian XI of 1 May 1904 (Belgium 3-3 France, Uccle) with the clubs printed in the fr Équipe de France de football en 1904 table (https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904); not a club line-up for the 1903-04 season. Cambier's club is printed KV Brugge there and FC Brugeois in the fr Belgium 1904 page."
+  },
+  {
+    "club": "fc-brugeois",
+    "players": [
+      "charles-cambier-1884"
+    ],
+    "notes": "R-96: partial entry (capped men only): the Belgian XI of 1 May 1904 (Belgium 3-3 France, Uccle) with the clubs printed in the fr Équipe de France de football en 1904 table (https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904); not a club line-up for the 1903-04 season. Cambier's club is printed KV Brugge there and FC Brugeois in the fr Belgium 1904 page."
   }
 ]

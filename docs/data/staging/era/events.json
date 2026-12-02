@@ -24814,5 +24814,2730 @@
       "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
     ],
     "notes": "Netherlands v Germany, 1914-04-05, Amsterdam, 4-4 (attendance not listed). Scorers - Germany: Queck 49; Jäger 55; Harder 66; Wegele (minute cut off on the page). Netherlands: Vos 34; Buitenweg 66, 82; Lotsij 79. Germany's XI not on the results page (surnames of scorers only). Last international before the First World War per a note on the results page (ended a run of seven defeats)."
+  },
+  {
+    "id": "press-1891-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1890-91 Dutch championship (NVB / KNVB): HVV Den Haag champion. Five clubs from Amsterdam, The Hague, Haarlem and Rotterdam (HVV, Koninklijke HFC, RAP, Olympia Rotterdam, Concordia), 8 matches each (the later Eerste Klasse West; the only district with a competition, so it counts as the national championship and, on the en page, the first proper league in continental Europe). HVV 13 points (6-1-1, 17-3), HFC 10, RAP 9, Olympia 6, Concordia 2. First season in which all clubs played the same number of matches, so the first official title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1892-dutch-champion-rap",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-01-01",
+    "effective": "1892-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-dutch-champion-rap",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1891-92 Dutch championship (NVB / KNVB): RAP champion. Six clubs, the later Eerste Klasse West. RAP 16 points from 9 matches, RC en VV Rotterdam 12, HFC 8 (ahead of HVV on goal difference, both on 8 points). VVA withdrew mid-season. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1893-dutch-champion-hfc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-01-01",
+    "effective": "1893-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-dutch-champion-hfc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1892-93 Dutch championship (NVB / KNVB): Koninklijke HFC champion. Five clubs (Koninklijke HFC, RAP, HVV, RC en VV Rotterdam, Victoria Rotterdam): HFC 8 points, RAP and HVV 7 each. The en page calls the title not official because the clubs played unequal numbers of matches. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1894-dutch-champion-rap",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-01-01",
+    "effective": "1894-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-dutch-champion-rap",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1893-94 Dutch championship (NVB / KNVB): RAP champion. Six clubs (Go Ahead Wageningen and Sparta new), 10 matches each, the western district being the only competition. RAP 16 points, HFC 14, HVV 13. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1895-dutch-champion-hfc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-01-01",
+    "effective": "1895-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-dutch-champion-hfc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1894-95 Dutch championship (NVB / KNVB): Koninklijke HFC champion. Six clubs, 10 matches each. HFC 16 points (its third title on the page count), Sparta and HVV 13 each. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1896-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-01-01",
+    "effective": "1896-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1895-96 Dutch championship (NVB / KNVB): HVV Den Haag champion. Seven clubs (HVV, RAP, Sparta, Victoria Rotterdam, HFC, Rapiditas Rotterdam, Go Ahead Wageningen), a 12-match round robin. HVV 22 points, RAP and Sparta 17 each. HVV second title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1897-dutch-champion-rap",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-dutch-champion-rap",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1896-97 Dutch championship (NVB / KNVB): RAP champion. Seven clubs, 12 matches each; HBS Craeyenhout joined. RAP 21 points (10 wins, 1 draw), HVV 16, HBS 14. The last season with a single western competition. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1898-dutch-champion-rap",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-dutch-champion-rap",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1897-98 Dutch championship (NVB / KNVB): RAP champion. First season of two divisions: Eerste Klasse East (Vitesse, Go Ahead Wageningen, PW) and West (RAP, Sparta, HBS Craeyenhout, HFC Haarlem, Rapiditas, HVV, Celeritas). West: RAP 20, Sparta 16, HBS 13; East: Vitesse 7, Go Ahead 4, PW 1. RAP beat Vitesse Arnhem 4-2 in the national play-off. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1899-dutch-champion-rap",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-dutch-champion-rap",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1898-99 Dutch championship (NVB / KNVB): RAP champion. Twelve clubs in two divisions. East (5): PW 14, Go Ahead Wageningen 10, Vitesse 8, Quick Nijmegen 4, U.D. 4. West (7): RAP 22, HVV 14, HFC Haarlem 13, HBS 12, Sparta 10, Koninklijke HFC 7, Rapiditas 6. RAP beat PW 3-2 and 2-1 (5-3 aggregate) in the play-off; its fifth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1900-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1899-00 Dutch championship (NVB / KNVB): HVV Den Haag champion. Thirteen clubs, East (6) and West (7). East: Victoria Wageningen 15, Go Ahead Wageningen 12, Quick Nijmegen 10. West: HVV 21, Ajax Sportman Combinatie 16, RAP 15. Play-off: HVV won one leg 4-1, Victoria the other 0-2, and HVV took the decider 1-0 (its third title). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1901-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1900-01 Dutch championship (NVB / KNVB): HVV Den Haag champion. Fifteen clubs, East and West. East: Victoria Wageningen 20, Hercules 16, PW 14. West: HVV 24, Velocitas 21, HBS 18. Play-off: one win each (0-1 and 2-1), then HVV won the decider 2-1 (fourth title). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1902-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1901-02 Dutch championship (NVB / KNVB): HVV Den Haag champion. Fifteen clubs, East (7) and West (8). East: Victoria Wageningen 17, Hercules 15, Quick Nijmegen and Go Ahead Wageningen 13. West: HVV and HBS Craeyenhout both on 24, Velocitas 15. Play-off: HVV beat Victoria Wageningen 2-2 and 3-1 (5-3 aggregate), its fifth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1903-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1902-03 Dutch championship (NVB / KNVB): HVV Den Haag champion. Eighteen clubs in three divisions (East, West-A, West-B: the west split in two for the first time). East: Vitesse 18, PW 13, Go Ahead Wageningen 11. West-A: HVV 14, Sparta 12, Ajax Sportman Combinatie 11. West-B: Volharding 19, HBS 13, Koninklijke HFC 9. The three winners played a final round: HVV won all four matches (8 points), Vitesse and Volharding 2 each. HVV sixth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1904-dutch-champion-hbs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-dutch-champion-hbs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1903-04 Dutch championship (NVB / KNVB): HBS Craeyenhout champion. Seventeen clubs in three divisions: East (PW, Vitesse Arnhem, U.D., Quick Nijmegen, GVC Wageningen), West-A (HBS Craeyenhout, Koninklijke HFC, Sparta, RAP, Ajax Sportman Combinatie, Quick 1890) and West-B (Velocitas, HVV, Hercules, HFC Haarlem, Rapiditas, Volharding). Final round of the three winners: HBS 5 points (2-1-1, 7-6), Velocitas 4, PW 3. HBS first title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1905-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1904-05 Dutch championship (NVB / KNVB): HVV Den Haag champion. Eighteen clubs; the west reunited into one division of twelve. East: PW 16, Vitesse 15, Quick Nijmegen 10. West: HVV and DFC both 30 (HVV first on goal difference), Koninklijke HFC 25. HVV beat PW 4-1 and 4-2 (8-3) in the play-off: seventh title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1906-dutch-champion-hbs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-01-01",
+    "effective": "1906-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-dutch-champion-hbs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1905-06 Dutch championship (NVB / KNVB): HBS Craeyenhout champion. Sixteen clubs, East (6) and West (10). East: PW 18, U.D. 12, Wilhelmina 11. West: HBS 27, HVV 23, Koninklijke HFC 22. HBS beat PW 3-2 and 4-2 (7-4 aggregate), its second title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1907-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1906-07 Dutch championship (NVB / KNVB): HVV Den Haag champion. Seventeen clubs, East (7) and West (10); AFC Quick 1890 returned to the east. East: PW 21, GVC Wageningen 15, U.D. 13. West: HVV 31, Koninklijke HFC 30, Hercules 20. HVV beat PW 5-3 and 4-1 (9-4): eighth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1908-dutch-champion-quick",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-dutch-champion-quick",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1907-08 Dutch championship (NVB / KNVB): HV & CV Quick (The Hague) champion. Seventeen clubs, East (7) and West (10). East: U.D. 20 (12 matches). West: Quick 29 (14-1-3, 58-28 in 18), HVV 24, Sparta 20, HFC Haarlem 19. Play-off: 1-1 and 3-3 (one win each in aggregate terms), then Quick won the replay 4-1 against U.D. The club's only title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1909-dutch-champion-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-dutch-champion-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1908-09 Dutch championship (NVB / KNVB): Sparta Rotterdam champion. Seventeen clubs, East (7) and West (10). East: Wilhelmina 17, Vitesse 16, U.D. 15. West: Sparta and HVV both 29 points (13-3-2 each; Sparta 61-15, HVV 60-21), Quick 24. Sparta beat Wilhelmina 6-2 and 4-1 (10-3 aggregate): first title. The Sparta page gives the season as 1908-09. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1910-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1909-10 Dutch championship (NVB / KNVB): HVV Den Haag champion. Seventeen clubs, East (7) and West (10). East: Quick Nijmegen 20, GVC Wageningen 14, U.D. 13. West: HVV 28, Sparta and Velocitas 25. HVV beat Quick Nijmegen 2-0 and 3-2 (5-2): ninth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1911-dutch-champion-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-dutch-champion-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1910-11 Dutch championship (NVB / KNVB): Sparta Rotterdam champion. Seventeen clubs, East (6) and West (11). East: GVC Wageningen and Quick Nijmegen level on 15, Vitesse 11. West: Sparta 31, VOC 28, Velocitas 27. Sparta beat GVC 1-0 away and 5-1 at home (6-1): second title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1912-dutch-champion-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-dutch-champion-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1911-12 Dutch championship (NVB / KNVB): Sparta Rotterdam champion. Eighteen clubs, East (8) and West (10); Go Ahead, ZAC and Ajax were new entrants. East: GVC 24, Wilhelmina 17, Quick Nijmegen 15. West: Sparta and DFC both 23, Quick 21. Sparta beat GVC 3-1 and 5-0 (8-1): third title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1913-dutch-champion-sparta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-dutch-champion-sparta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1912-13 Dutch championship (NVB / KNVB): Sparta Rotterdam champion. Eighteen clubs, East (8) and West (10). East: Vitesse 21, Wilhelmina 19, U.D. 17. West: Sparta 31, DFC 30, HFC Haarlem 20. Sparta beat Vitesse 2-1 and 2-1 (4-2): fourth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1914-dutch-champion-hvv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-01",
+    "effective": "1914-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-dutch-champion-hvv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "1913-14 Dutch championship (NVB / KNVB): HVV Den Haag champion. Twenty-four clubs in three divisions: East (8 clubs, 14 matches, Vitesse 22), South (6 clubs, 10 matches, Willem II 15) and West (10 clubs, 18 matches, HVV 30). Final round of the three winners (4 matches each): HVV 6 points (3-0-1, 16-6), Vitesse 6 (3-0-1, 9-4), Willem II 0; HVV first on goal difference. HVV tenth title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1890-dutch-unofficial-champion-hfc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-04-26",
+    "effective": "1890-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-dutch-unofficial-champion-hfc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablesn/ned1890.html",
+      "https://en.wikipedia.org/wiki/HFC_Haarlem"
+    ],
+    "notes": "1889-90, the NVAB season before any official title: table of 26 Apr 1890 HFC 11 points, RAP 10, HVV 9 (RSSSF); HFC proclaimed champion by H.E.P. Coops of Nederlandsche Sport and later counted as champion 1889-90. The en champions list names HFC for 1889-90."
+  },
+  {
+    "id": "press-1897-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1896-97 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. Six clubs, double round robin of 10 matches, 2 points a win and 1 a draw. Racing 18 points (8-2-0), FC Liégeois 14, Antwerp 13; Sporting Club de Bruxelles finished last on 0 points after withdrawing mid-season (the remaining results were awarded). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1898-belgian-champion-liegeois",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-01-01",
+    "effective": "1898-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-belgian-champion-liegeois",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1897-98 Belgian championship (UBSSA, the future RBFA): FC Liégeois champion. Five clubs, 8 matches each. FC Liégeois 14 points (6-2-0), Racing 10, Léopold Club 8. Second title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1899-belgian-champion-liegeois",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-01",
+    "effective": "1899-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-belgian-champion-liegeois",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1898-99 Belgian championship (UBSSA, the future RBFA): FC Liégeois champion. Two leagues at the top level: Group A of five (FC Liégeois 16 points, 8 wins 31-5; Racing 8; Léopold 7; Athletic and Running Club 5; Antwerp 2) and Group B (FC Brugeois, Oostendensche, Gantois, Sport Pédestre de Gand, results not recorded). Final in two legs: Liège 2-0 and 4-3 against FC Brugeois (6-3 aggregate). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1900-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%9300_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1899-00 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. Ten clubs (Antwerp, Racing, Léopold, Athletic and Running Club, Skill, FC Liégeois, FC Brugeois, CS Brugeois, RC Gantois, SC Courtraisien); Group A of six: Racing 14 points and Antwerp 14 (Racing won the play-off 1-0), Athletic and Running Club 12; Group B of four unrecorded. National final: Racing beat FC Brugeois 3-0 and 8-1 (11-1). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1901-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-01-01",
+    "effective": "1901-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1900-01 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. One league of nine clubs. Racing 26 points, Beerschot 25, Léopold 23. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1902-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1901-02 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. Eleven clubs in two groups, Cup A (six) and Cup B (five), then a final round. Racing 17 points in Cup A (Beerschot 13, Antwerp 10). In the final round Racing and Léopold finished level on 9 (Union SG 4) and a test match decided the title: Racing 4-3. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1903-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1902-03 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. Ten clubs in two groups of five (Cup A: Beerschot, Léopold, CS Brugeois, Antwerp, FC Brugeois; Cup B: Union SG, Racing, Athletic Club Bruxelles, RFC Liège, Verviers); the top two of each reached a four-club final round. Racing 11 points, Union SG and Beerschot 6 each (Union ahead on goal difference). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1904-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1903-04 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Twelve clubs: Cup A of seven (Union SG 22 points, FC Brugeois 17, CS Brugeois 17, Antwerp 11, Olympia Bruxelles 6, Beerschot 5, Athletic Club Bruxelles 4) and Cup B of five (Racing 11, Léopold 10, Daring 8, Liège 6, Verviétois 5), then a final round of four: Union 12 points (6 wins, 25-4), Racing 6, FC Brugeois 4, Léopold 2. Union's first title; it also gave the club its first of four in a row to 1906-07. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1905-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1904-05 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Eleven clubs in a single league, the last season before promotion and relegation: Union 35 points, Racing 30, FC Brugeois 28. Athletic and Running Club de Bruxelles withdrew mid-season. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1906-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-01-01",
+    "effective": "1906-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1905-06 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Ten clubs, 18 matches each. Union 33 points, FC Brugeois 29, Racing 24. (The en league page says promotion and relegation came from 1906; the claim is uncited.) Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1907-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1906-07 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Ten clubs, double round robin of 18 matches, 2 points a win. Union 34 points (17 wins, 1 defeat), Racing 25, FC Brugeois 24. FC Liégeois (9th) and CS Verviétois (10th) went down to the Promotion Division by the table key. Fourth title in a row. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1908-belgian-champion-racing",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-belgian-champion-racing",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1907-08 Belgian championship (UBSSA, the future RBFA): Racing Club de Bruxelles champion. Ten clubs. Racing 35 points, Union SG 30, FC Brugeois 26. No relegation; the division grew from 10 to 12 clubs the next season (RC Gand and ESC Forest promoted, per the en league page). Racing's sixth and last pre-war title. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1909-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1908-09 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Twelve clubs, 22 matches each. Union 41 points, Daring 34, FC Brugeois 33. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1910-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1909-10 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Twelve clubs, 22 matches each. Union and FC Brugeois level on 38 points; Union won the play-off 1-0. CS Brugeois third on 36, then Daring and Standard Liège. FC Liégeois, last on 6 points, went down to the Promotion Division. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1911-belgian-champion-cercle",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-belgian-champion-cercle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1910-11 Belgian championship (UBSSA, the future RBFA): Cercle Brugge (CS Brugeois) champion. Twelve clubs. CS Brugeois 34 points (16-2-3, 76-24 in 21 matches), FC Brugeois 33, Daring 27. Decided on the last matchday after the two Bruges clubs drew 1-1. The first title of Cercle, one point ahead of its city rival. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1912-belgian-champion-daring",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-01",
+    "effective": "1912-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-belgian-champion-daring",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1911-12 Belgian championship (UBSSA, the future RBFA): Daring Club de Bruxelles champion. Twelve clubs (Antwerp, Beerschot, Cercle Brugge, Club Brugge, Daring, Excelsior, Léopold, Racing, Union SG, Racing Gand, RC Malines, Standard Liège), 22 matches each. Daring 38 points, Union 36, Racing 29. Léopold, last on 10 points, was relegated; from this season two clubs went up and two down each year (en page). Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1913-belgian-champion-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-belgian-champion-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1912-13 Belgian championship (UBSSA, the future RBFA): Union Saint-Gilloise champion. Twelve clubs. Union and Daring level on 38 points (goal difference Daring +70, Union +63, the table order is Union first); Union won the play-off 2-0. Racing third with 31. The en league page words the result as a goal-difference win; the season page names a play-off, which is used here. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1914-belgian-champion-daring",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-01",
+    "effective": "1914-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-belgian-champion-daring",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "1913-14 Belgian championship (UBSSA, the future RBFA): Daring Club de Bruxelles champion. Twelve clubs. Daring 36 points (22 matches: 16-4-2, 69-16), Union 33, CS Brugeois 30. La Gantoise and Standard were level at the bottom end and a test match (won by La Gantoise) kept La Gantoise up; Standard went down to the Promotion Division (the table lists La Gantoise 15 and Standard 13 points, which disagrees with the text). Léopold last on 9 points. Dates are placeholders for the season (the pages give no clinching day)."
+  },
+  {
+    "id": "press-1905-0430-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-30",
+    "effective": "1905-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0430-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1905-04-30: Belgium 1-4 Netherlands after extra time, Beerschot A.C. ground, Het Kiel, Antwerp. Own goal (Stom) for Belgium, de Neve 4 (80, 106, 117, 119) for the Netherlands; referee Frank (Franz) König; 800 spectators. 1-1 after 90 minutes. The first match of the Netherlands team. fr page: 14:00, own goal at 87'. Some historians credit one Dutch goal to Willem Hesselink. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1905-0514-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-05-14",
+    "effective": "1905-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0514-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1905-05-14: Netherlands 4-0 Belgium, Schuttersveld, Rotterdam. The en cups page: Hesselink 74, de Neve 76 (pen.), 84, Lutjens 80 (the fr Belgium 1905 page gives de Korver 74, de Neve 76, Lutjens 80, Kessler 84: conflict); referee Henry Vermeulen; 30,000 spectators. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1906-0429-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-29",
+    "effective": "1906-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-0429-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1906-04-29: Belgium 5-0 Netherlands, Beerschot A.C. ground, Antwerp. Vanden Eynde 15, Goetinck 40, De Veen 52, 68, 80; referee Pat Harrower (England); 2,000. Followed two weeks later by a third Belgian win in Rotterdam: the three wins of April-May 1906 are credited with confirming the Red Devils nickname. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1906-0513-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-05-13",
+    "effective": "1906-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-0513-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1906-05-13: Netherlands 2-3 Belgium, Schuttersveld, Rotterdam. Muller 32, Van der Vinne 54 for the Netherlands; Cambier 76, 88, Destrebecq 81 for Belgium; 7,000; referee Frank König (en) or Herbert Willing (fr: conflict). No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1907-0414-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-14",
+    "effective": "1907-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-0414-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1907-04-14: Belgium 1-3 Netherlands after extra time, Beerschot A.C. ground, Antwerp. Feye 13 for Belgium; Van Gogh 74, 118, Feith 99 for the Netherlands; referee Pat Harrower (England); 2,500. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1907-0509-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-05-09",
+    "effective": "1907-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-0509-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1907-05-09: Netherlands 1-2 Belgium, De Hout, Haarlem. Feith 54 for the Netherlands; Feye 14, Goetinck 60 for Belgium; referee Ernest Holland (England); 10,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1908-0329-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-03-29",
+    "effective": "1908-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0329-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1908-03-29: Belgium 1-4 Netherlands, Beerschot A.C. ground, Antwerp. Vertongen 81 for Belgium; Ruffelse 12, Thomée 50, 74, De Korver 85 for the Netherlands; referee Pat Harrower (England); 2,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1908-0426-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-26",
+    "effective": "1908-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0426-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1908-04-26: Netherlands 3-1 Belgium, Prinsenlaan, Rotterdam. Snethlage 17, Thomée 31 (pen.), 60 (pen.) for the Netherlands; Saeys 90 for Belgium; referee Jack Howcroft (England); 6,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1909-0321-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-03-21",
+    "effective": "1909-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0321-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1909-03-21: Belgium 1-4 Netherlands, Beerschot A.C. ground, Antwerp. Poelmans 63 for Belgium; Snethlage 11, Kessler 19, Welcker 38, Lutjens 79 for the Netherlands; referee Thomas Kyle (England); 6,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1909-0425-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-25",
+    "effective": "1909-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0425-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1909-04-25: Netherlands 4-1 Belgium, Prinsenlaan, Rotterdam. Lutjens 2, Snethlage 21, 32, 54 for the Netherlands; Goossens 58 for Belgium; referee Jack Howcroft (England); 10,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1910-0313-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-03-13",
+    "effective": "1910-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0313-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1910-03-13: Belgium 3-2 Netherlands after extra time, Beerschot A.C. ground, Antwerp. De Veen 19, 24, Six 119 for Belgium; Lutjens 21, Kessler 26 for the Netherlands; referee James Schumacher (England); 8,500. Belgium's first win in the series since 1906. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1910-0410-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-10",
+    "effective": "1910-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0410-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1910-04-10: Netherlands 7-0 Belgium, De Hout, Haarlem. Welcker 10, 28, M. Francken 15, 45, 62, Thomée 55, 80; referee John Howcroft (England). Attendance not listed. The biggest Dutch win of the series on the page. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1911-0319-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-03-19",
+    "effective": "1911-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0319-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1911-03-19: Belgium 1-5 Netherlands, Beerschot A.C. ground, Antwerp. Paternoster 78 for Belgium; M. Francken 8, 36, 55, Thomée 83, Welcker 88 for the Netherlands; referee Thomas Campbell (England); 12,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1911-0402-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-02",
+    "effective": "1911-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0402-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1911-04-02: Netherlands 3-1 Belgium, D.F.C. ground, Dordrecht. M. Francken 28, 76, van Breda Kolff 29 for the Netherlands; Six 36 for Belgium; referee George Miller (England); 9,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1912-0310-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-03-10",
+    "effective": "1912-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0310-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1912-03-10: Belgium 1-2 Netherlands, Beerschot A.C. ground, Antwerp. Nisot 60 for Belgium; Thomée 58, 72 for the Netherlands; referee Charles Crisp (England); 9,225. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1912-0428-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-28",
+    "effective": "1912-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0428-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1912-04-28: Netherlands 4-3 Belgium, D.F.C. ground, Dordrecht. Van Berckel 1, M. Francken 2, 20, 62 for the Netherlands; Musch 27, Nisot 43, 56 for Belgium; referee John Pearson (England); 10,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1913-0309-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-03-09",
+    "effective": "1913-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0309-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1913-03-09: Belgium 3-3 Netherlands, Beerschot A.C. ground, Antwerp. De Veen 17, 29, Nisot 30 for Belgium; Bosschart 1, Haak 44, M. Francken 63 for the Netherlands; referee Frederick Kirkham (England); 12,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1913-0420-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-20",
+    "effective": "1913-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0420-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1913-04-20: Netherlands 2-4 Belgium, Zwolsche Atletische Club Stadion, Zwolle. Bouvy 35 (pen.), de Groot 55 for the Netherlands; Suetens 2, Musch 20, 40, Nisot 36 for Belgium; referee John Baily (England); 12,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1914-0315-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-03-15",
+    "effective": "1914-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0315-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Coupe Vanden Abeele, 1914-03-15: Belgium 2-4 Netherlands, Beerschot A.C. ground, Antwerp. Brébart 18 (pen.), 68 for Belgium; Kessler 32, 74, Westra 63, J. Francken 80 for the Netherlands; referee James Schumacher (England); 20,000. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1914-0426-belgium-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-04-26",
+    "effective": "1914-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0426-belgium-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgium_vs_Netherlands_Cups",
+      "https://en.wikipedia.org/wiki/Belgium%E2%80%93Netherlands_football_rivalry",
+      "https://en.wikipedia.org/wiki/Netherlands_national_football_team"
+    ],
+    "notes": "Rotterdamsch Nieuwsblad Beker, 1914-04-26: Netherlands 4-2 Belgium, Het Nederlandsche Sportpark, Amsterdam. Buitenweg 15, 81, Vos 24, Kessler 62 for the Netherlands; Van Cant 37, Nisot 40 for Belgium; referee John Pearson (England); 28,282, the biggest crowd of the series. No line-ups on the sources read (the en page lists scorers only); the Cups were played twice a year, the Coupe Vanden Abeele in Belgium and the Rotterdamsch Nieuwsblad Beker in the Netherlands."
+  },
+  {
+    "id": "press-1904-0501-belgium-france-first-official",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-01",
+    "effective": "1904-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-0501-belgium-france-first-official",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1904",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1904",
+      "https://en.wikipedia.org/wiki/Belgium_national_football_team"
+    ],
+    "notes": "Trophée Évence Coppée, Stade du Vivier d'Oie, Uccle: Belgium 3-3 France (1-2 at half-time), 1,500 spectators, referee John C. Keene (England). Belgian goals Quéritet 7, 50, Destrebecq 65; French Mesnier 12, Royet 13, Cyprès 87. The first official match of both teams and the first official international between independent countries in continental Europe; the trophy stayed unclaimed. Twenty days later both associations were among FIFA's seven founders. XI Belgium: Verdyck (Antwerp FC); Friling (Beerschot), Poelmans (Union SG); Vanden Eynde (Union SG), Cambier (Brugge), Van Hoorden (captain, Racing); Tobias, Wigand, Quéritet (Racing), Destrebecq, Vanderstappen (Union SG). XI France: Guichard (US parisienne); Canelle (captain, Club français), Verlet (FC Paris); G. Bilot (FC Paris), Davy (US parisienne), C. Bilot (FC Paris); Mesnier (FC Paris), Royet (US parisienne), Garnier (Club français), Cyprès (FC Paris), Filez (US tourquennoise). The French XI was disputed for decades (Nicolaï and Grenne were long credited); Gabriel Hanot gave the present XI in 1956 (fr France 1904 page)."
+  },
+  {
+    "id": "press-1905-0507-belgium-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-05-07",
+    "effective": "1905-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0507-belgium-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1905"
+    ],
+    "notes": "Friendly, Stade du Vivier d'Oie, Uccle: Belgium 7-0 France, 16:00. Van Hoorden 15, 70, Destrebecq 19, 55, 86, Theunen 30, 80. Referee Rodolphe Seeldrayers, replaced after 16 minutes by John Lewis (who had got lost, delaying the kick-off by an hour); Crozier (France) sent off at 65. No XIs on the page."
+  },
+  {
+    "id": "press-1906-0422-france-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-22",
+    "effective": "1906-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-0422-france-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1906"
+    ],
+    "notes": "Friendly, Stade de la Faisanderie, Saint-Cloud: France 0-5 Belgium (0-3 at half-time), 515 spectators, referee Jack Wood (England). Feye 30, 35, Van Hoorden 40, De Veen 58, 60. No XIs on the page."
+  },
+  {
+    "id": "press-1907-0421-belgium-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-21",
+    "effective": "1907-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-0421-belgium-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1907"
+    ],
+    "notes": "Friendly, Stade du Vivier d'Oie, Uccle: Belgium 1-2 France (Cambier 18 for Belgium). The first French win over Belgium. No XIs read."
+  },
+  {
+    "id": "press-1908-0412-france-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-12",
+    "effective": "1908-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0412-france-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1908"
+    ],
+    "notes": "Friendly, Stade du Matin, Colombes: France 1-2 Belgium. De Veen 22, 29 for Belgium; Verlet 76 (pen.) for France. No XIs read."
+  },
+  {
+    "id": "press-1908-0418-belgium-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-18",
+    "effective": "1908-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0418-belgium-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1908"
+    ],
+    "notes": "Friendly, Vélodrome de Longchamps, Uccle: Belgium 2-8 England amateurs. De Veen 28, 46 for Belgium; Berry 4, 83, Stapley 11, 24, Woodward 66, 70, Hardman 85 and an own goal by Robert Hustin (39) for England. Belgium did not play the 1908 Olympic football tournament."
+  },
+  {
+    "id": "press-1908-1026-belgium-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-10-26",
+    "effective": "1908-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1026-belgium-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1908"
+    ],
+    "notes": "Friendly, Stade du Vivier d'Oie, Uccle: Belgium 2-1 Sweden. Kevorkian 30, Goossens 31 for Belgium; Karl Gustafsson 39 for Sweden."
+  },
+  {
+    "id": "press-1909-0419-england-amateurs-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-19",
+    "effective": "1909-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0419-england-amateurs-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1909"
+    ],
+    "notes": "Friendly, White Hart Lane, London: England amateurs 11-2 Belgium. Stapley 3, Woodward 2, Dunning 4, Raine, Chapman for England (minutes not recorded); De Veen 2 for Belgium. The Shepherd's Bush match of 3 Jan 1909 is listed as unofficial and not staged."
+  },
+  {
+    "id": "press-1909-0509-belgium-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-09",
+    "effective": "1909-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0509-belgium-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1909"
+    ],
+    "notes": "Friendly, Stade du Vivier d'Oie, Uccle: Belgium 5-2 France. De Veen 30, 41, 80, Van Hoorden 83, Theunen 85 for Belgium; Mouton 60, Rigal 89 for France."
+  },
+  {
+    "id": "press-1910-0326-belgium-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-03-26",
+    "effective": "1910-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0326-belgium-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1910"
+    ],
+    "notes": "Friendly, Vélodrome de Longchamps, Uccle: Belgium 2-2 England amateurs. Six 23, Paternoster 25 for Belgium."
+  },
+  {
+    "id": "press-1910-0403-france-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-03",
+    "effective": "1910-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0403-france-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1910"
+    ],
+    "notes": "Friendly, Gentilly (FGSPF ground): France 0-4 Belgium. Six 27, 70, 85, De Veen 73."
+  },
+  {
+    "id": "press-1910-0516-germany-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-16",
+    "effective": "1910-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0516-germany-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1910"
+    ],
+    "notes": "Friendly, Sportplatz am Grunewald, Duisburg: Germany 0-3 Belgium. Saeys 20, 48, Van Staceghem 75."
+  },
+  {
+    "id": "press-1911-0304-england-amateurs-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-03-04",
+    "effective": "1911-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0304-england-amateurs-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1911"
+    ],
+    "notes": "Friendly, Crystal Palace, London: England amateurs 4-0 Belgium. Poelmans (own goal, 2), Webb 20, 23, Woodward 55. The fr page lists all three 1911 matches as friendlies; whether they count as official is not stated."
+  },
+  {
+    "id": "press-1911-0423-belgium-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-23",
+    "effective": "1911-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0423-belgium-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1911"
+    ],
+    "notes": "Friendly, Stade de Cointe, Liège: Belgium 2-1 Germany. Van Houtte 32, Saeys 85 for Belgium; Förderer 50 for Germany."
+  },
+  {
+    "id": "press-1911-0430-belgium-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-04-30",
+    "effective": "1911-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0430-belgium-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1911"
+    ],
+    "notes": "Friendly, Stade de la rue de Forest, Uccle: Belgium 7-1 France. De Veen 20, 38, 42, 67, 86, Saeys 48, Bouttiau 60; Maës 75 for France. Belgium's biggest win over France before 1914."
+  },
+  {
+    "id": "press-1912-0128-france-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-01-28",
+    "effective": "1912-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0128-france-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1912"
+    ],
+    "notes": "Friendly, Stade Bauer, Saint-Ouen: France 1-1 Belgium. Maës 75 for France; Hubin 89 (pen.) for Belgium."
+  },
+  {
+    "id": "press-1912-0220-belgium-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-02-20",
+    "effective": "1912-02-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0220-belgium-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1912"
+    ],
+    "notes": "Friendly, Broodstraat stadium, Antwerp: Belgium 9-2 Switzerland. Van Cant 4, 11, Saeys 22, 41, 67, Six 39, 42, De Veen 80, 83; Weiss 61 (pen.), Wyss 77 for Switzerland."
+  },
+  {
+    "id": "press-1912-0408-belgium-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-04-08",
+    "effective": "1912-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0408-belgium-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1912"
+    ],
+    "notes": "Friendly, Vélodrome de Longchamps, Uccle: Belgium 1-2 England amateurs. Nisot 32 for Belgium; Bailey 30, 48 for England."
+  },
+  {
+    "id": "press-1912-1109-england-amateurs-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-11-09",
+    "effective": "1912-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-1109-england-amateurs-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1912"
+    ],
+    "notes": "Friendly, County Ground, Swindon: England amateurs 4-0 Belgium. Woodward 10, 40, Healey 15, Wright 25."
+  },
+  {
+    "id": "press-1913-0216-belgium-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-02-16",
+    "effective": "1913-02-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0216-belgium-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1913"
+    ],
+    "notes": "Friendly, Uccle: Belgium 3-0 France. Nisot 21, 31, Bessems 52."
+  },
+  {
+    "id": "press-1913-0501-italy-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-05-01",
+    "effective": "1913-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0501-italy-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1913"
+    ],
+    "notes": "Friendly, Turin: Italy 1-0 Belgium. Ara 57 (Italy)."
+  },
+  {
+    "id": "press-1913-0504-switzerland-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-05-04",
+    "effective": "1913-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0504-switzerland-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1913"
+    ],
+    "notes": "Friendly, Landhof, Basel: Switzerland 1-2 Belgium. Brébart 30, Saeys 80 for Belgium; Wydler 85 for Switzerland."
+  },
+  {
+    "id": "press-1913-1102-belgium-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-11-02",
+    "effective": "1913-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-1102-belgium-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1913"
+    ],
+    "notes": "Friendly, Verviers: Belgium 2-0 Switzerland. Wertz 26, Nisot 85."
+  },
+  {
+    "id": "press-1913-1123-belgium-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-11-23",
+    "effective": "1913-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-1123-belgium-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1913"
+    ],
+    "notes": "Friendly, Antwerp: Belgium 6-2 Germany. Brébart 16, 41, 63, Van Cant 27, 38, 87; Wegele 55, Fuchs 67 for Germany. A 5-4 win over a London selection on 1 Nov 1913 is listed as unofficial."
+  },
+  {
+    "id": "press-1914-0125-france-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-25",
+    "effective": "1914-01-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0125-france-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1914"
+    ],
+    "notes": "Friendly, Stade Victor-Boucquey, Lille: France 4-3 Belgium. Hanot 16 (pen.), Bard 24, Jourde 37, Dubly 65 for France; Van Cant 6, Brébart 8, Thys 41 for Belgium."
+  },
+  {
+    "id": "press-1914-0224-belgium-england-amateurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-02-24",
+    "effective": "1914-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0224-belgium-england-amateurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1914"
+    ],
+    "notes": "Friendly, Vélodrome de Longchamps, Uccle: Belgium 1-8 England amateurs. Brébart 6 for Belgium; Moore 43, 51, Sharpe 44, 55, Louch 49, 83, 87, Woodward 81 for England."
+  },
+  {
+    "id": "press-1915-16-regional-leagues-champions",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1915-09-01",
+    "effective": "1915-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-16-regional-leagues-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football",
+      "https://rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "1915-16, the first wartime season: four regional leagues replaced the League and FA Cup (Lancashire Section, Midland Section, London Combination, South-West Combination). Each except the South-West Combination had a principal and a subsidiary tournament; the Lancashire and Midland Sections were split into further regional divisions. Football League (Lancashire Section): principal tournament Manchester City (Burnley second per RSSSF); subsidiary tournament Burnley (Northern Division) and Manchester City (Southern Division). Football League (Midland Section): principal Nottingham Forest; subsidiary Leeds City (Northern), Nottingham Forest (Southern), Grimsby Town (Midland Division). London Combination: Chelsea won both principal and subsidiary tournaments (RSSSF: 17 wins in 22 games), a single league. South-West Combination: Portsmouth. Many footballers had enlisted, so teams fielded guest players (see press-1915-guest-player-system). Wartime appearances do not count in players' official records. Dated to the season start; no starting day is sourced."
+  },
+  {
+    "id": "press-1916-17-regional-leagues-champions",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1916-09-01",
+    "effective": "1916-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-17-regional-leagues-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football",
+      "https://www.wlv.ac.uk/research/research-centres/centre-for-historical-research/football-and-war-network/football-and-war-blog/2020/fulham-and-the-first-world-war"
+    ],
+    "notes": "1916-17: three regional leagues (the South-West Combination of 1915-16 was discontinued). Football League (Lancashire Section): principal tournament Liverpool; subsidiary tournament of four groups won by Rochdale (A), Everton (B), Burnley (C), Manchester United (D). Football League (Midland Section): principal Leeds City; subsidiary groups Bradford Park Avenue (A), Sheffield United (B), Birmingham (C), Chesterfield (D). London Combination: West Ham United, no subsidiary tournament. Each Section had a principal tournament of a single league, then a subsidiary tournament of four groups. Fulham finished 6th in the London Combination (40 games). Wartime appearances do not count in players' official records."
+  },
+  {
+    "id": "press-1917-18-regional-leagues-champions",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1917-09-01",
+    "effective": "1917-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-18-regional-leagues-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_in_English_football",
+      "https://www.wlv.ac.uk/research/research-centres/centre-for-historical-research/football-and-war-network/football-and-war-blog/2020/fulham-and-the-first-world-war"
+    ],
+    "notes": "1917-18: four regional leagues. Football League (Lancashire Section): principal tournament Stoke; subsidiary groups won by Liverpool (A), Manchester City (B), Preston North End (C), Bolton Wanderers (D). Football League (Midland Section): principal Leeds City; subsidiary groups Grimsby Town (A), Notts County (B), The Wednesday (C), Leeds City (D). Stoke and Leeds City played a championship playoff, which Leeds won 2-1 on aggregate. London Combination: Chelsea (Fulham 3rd). Bristol County Combination: Bristol City. Wartime appearances do not count in players' official records."
+  },
+  {
+    "id": "press-1918-19-regional-leagues-champions",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1918-09-01",
+    "effective": "1918-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-19-regional-leagues-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_in_English_football",
+      "https://www.wlv.ac.uk/research/research-centres/centre-for-historical-research/football-and-war-network/football-and-war-blog/2020/fulham-and-the-first-world-war"
+    ],
+    "notes": "1918-19: Football League (Lancashire Section): principal tournament Everton; subsidiary groups Blackpool (A), Oldham Athletic (B), Manchester City (C), Liverpool (D). Football League (Midland Section): principal Nottingham Forest; subsidiary groups Sheffield United (A), Birmingham (B), Bradford Park Avenue (C), Hull City (D). Championship playoff: Nottingham Forest beat Everton 1-0 on aggregate. London Combination: Brentford (no subsidiary tournament; Fulham 4th). Other leagues: Midland Victory League West Bromwich Albion, Northern Victory League Middlesbrough, Bristol County Combination Bristol Rovers. Wartime appearances do not count in players' official records."
+  },
+  {
+    "id": "press-1915-guest-player-system",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1915-09-01",
+    "effective": "1915-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-guest-player-system",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football",
+      "https://www.wlv.ac.uk/research/research-centres/centre-for-historical-research/football-and-war-network/football-and-war-blog/2020/fulham-and-the-first-world-war"
+    ],
+    "notes": "With so many professionals in the forces and scattered round the country, a significant alteration of the rules was the introduction of the 'guest' system: clubs relied on whoever they could persuade to play on the day (the 1915-16 season article says teams short of players fielded guest players instead). Example: Fulham used 66 different players in 40 London Combination matches in 1916-17. The exact guest rules (who could guest, how many, amateur status from July 1915) are NOT on any page read; a search snippet said the League put players on amateur status in July 1915 with only expenses payable, unconfirmed (the IWM page returned 403 and was not used). Dated to the season; no day is sourced."
+  },
+  {
+    "id": "press-1916-07-01-lintott-killed-somme",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-07-01",
+    "effective": "1916-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-07-01-lintott-killed-somme",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evelyn_Lintott",
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+    ],
+    "notes": "Evelyn Lintott (id evelyn-lintott-1883-2), born 2 November 1883 Godalming, killed in action on the first day of the Somme, 1 July 1916; Lieutenant, 15th Battalion West Yorkshire Regiment (the Leeds Pals). Clubs: Woking 1900-08, Plymouth Argyle 1906-07, Queens Park Rangers 1907-08, Bradford City 1908-12 (53 apps), Leeds City 1912-13; seven full England caps (1908-09) and five amateur caps. One of nine Bradford City men who died in the war: Bob Torrance, Jimmy Speirs, Evelyn Lintott, James Conlin, James Comrie, Gerald Kirk and reserves George Draycott, Ernest Goodwin, Harry Potter. His rank at death is not stated on the page."
+  },
+  {
+    "id": "press-1916-07-10-donald-bell-dies",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-07-10",
+    "effective": "1916-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-07-10-donald-bell-dies",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Simpson_Bell",
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+    ],
+    "notes": "Donald Simpson Bell VC (id donald-bell-1890), born 3 December 1890 Harrogate, died 10 July 1916 near Contalmaison aged 25. Amateur with Crystal Palace and Newcastle United, professional with Bradford (Park Avenue) from 1912 (6 games 1912-14). Second Lieutenant, Green Howards (Alexandra, Princess of Wales's Own Yorkshire Regiment); he had first enlisted in the West Yorkshire Regiment in 1915. Won the Victoria Cross for his action on 5 July 1916 at Horseshoe Trench, Somme, and was killed five days later."
+  },
+  {
+    "id": "press-1918-03-25-walter-tull-killed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-03-25",
+    "effective": "1918-03-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-03-25-walter-tull-killed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Tull",
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+    ],
+    "notes": "Walter Tull (id walter-tull-1888), born 28 April 1888 Folkestone, killed in action 25 March 1918 aged 29 near Favreuil, Pas-de-Calais. Clubs: Clapton 1908-09, Tottenham Hotspur 1909-11, Northampton Town 1911-14, Rangers (signed February 1917, no league appearances). Commissioned second lieutenant 30 May 1917 in the Middlesex Regiment (served in the 17th, 23rd and 5th Battalions): described as one of the first mixed-heritage infantry officers in a regular British Army regiment. No decoration; honoured on the Arras Memorial and at Sixfields Stadium."
+  },
+  {
+    "id": "press-1918-11-11-footballers-killed-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-11-11",
+    "effective": "1918-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-11-11-footballers-killed-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+    ],
+    "notes": "Summary of professional footballers' losses (Association football during World War I): the PFA site lists 296 players killed; about 2,000 of over 5,000 professional players joined the forces. Hearts lost seven players, Brechin City six, Bradford City nine. First English League player to die: Larrett Roebuck, 18 October 1914. William Baker (Plymouth Argyle) was killed at Serre. Decorated: Bernard Vann (MC, VC), Donald Bell (VC), William Angus (VC), Jimmy Speirs (MM), Tim Coleman (MM), Davie Glen (MM), Leigh Richmond Roose (MM), Philip Fullard (MC, AFC). Frank Buckley, who led the Footballers' Battalion, estimated that over 500 of its original 600 men died (see press-1914-footballers-battalion-formed). Dated to the Armistice as the end of the war; not a sourced day for any of the figures."
+  },
+  {
+    "id": "league-1919-03-10-expansion-to-22",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-03-10",
+    "effective": "1919-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1919-03-10-expansion-to-22",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://blog.woolwicharsenal.co.uk/archives/5215",
+      "https://www.skysports.com/football/news/11661/11564691/how-arsenal-were-voted-into-the-top-flight-over-tottenham-in-1919"
+    ],
+    "notes": "Special meeting of the Football League, Manchester, 10 March 1919: both divisions expanded from 20 to 22 clubs (membership 40 to 44) for 1919-20, the first season after the war. Chelsea, nominally relegated in 1915 after the Manchester United v Liverpool fix, were elected to the First Division unanimously (chairman Claude Kirby had written asking for reinstatement; C. E. Sutcliffe spoke). Preston North End and Derby County, the 1914-15 Second Division top two, were promoted. Rejected proposals: Everton wanted no expansion, Chelsea kept up and Manchester United relegated; West Bromwich Albion proposed a 21-club First Division with Chelsea as the 21st. Only six clubs opposed expansion. Wording conflict: the Wikipedia Arsenal page calls this an AGM; the Woolwich Arsenal history blog and Sky Sports give a special meeting on 10 March 1919. See league-1919-03-10-arsenal-elected."
+  },
+  {
+    "id": "league-1919-03-10-arsenal-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-03-10",
+    "effective": "1919-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1919-03-10-arsenal-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://www.skysports.com/football/news/11661/11564691/how-arsenal-were-voted-into-the-top-flight-over-tottenham-in-1919",
+      "https://blog.woolwicharsenal.co.uk/archives/5215"
+    ],
+    "notes": "The second new First Division place of 1919-20 went to a vote among seven applicants: Tottenham Hotspur (20th in the First Division in 1914-15), Barnsley (3rd in the Second), Wolves (4th), Birmingham (5th/6th), Arsenal (6th), Hull City (7th) and Nottingham Forest (18th). Votes (Sky Sports): Arsenal 18, Tottenham 8, Barnsley 5, Wolves 4, Nottingham Forest 3, Birmingham 2, Hull City 1 (41 votes; the Arsenal history page gives only Arsenal 18, Tottenham 8, Barnsley 5, Wolves 4 and six votes shared among the rest). Chairman Sir Henry Norris (Conservative MP, mayor of Fulham) argued Arsenal deserved promotion for long service as the first southern League club; Arsenal had been out of the First Division since relegation in 1912-13 (Highbury from 1913). It is alleged that Norris colluded with John McKenna (Liverpool chairman and League president; id john-mckenna-1855), who recommended Arsenal; the Wikipedia page says no conclusive proof has come to light and the Woolwich Arsenal blog says there is no evidence of bribery and calls the McKenna speech unverified. Wolves, founder members two points ahead of Arsenal in 1914-15, appeared to have the stronger claim; the affair fed the Arsenal-Tottenham rivalry. The club became plain 'Arsenal' in November 1919. Tottenham won the 1919-20 Second Division. The 1919-20 League page says Arsenal were elected 'ahead of nine applicants', at odds with the seven named here."
+  },
+  {
+    "id": "press-1919-10-leeds-city-expelled",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-10-01",
+    "effective": "1919-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-10-leeds-city-expelled",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_City_F.C.",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Leeds City were expelled from the Football League eight games into 1919-20 after refusing to co-operate with an FA inquiry into illegal payments to players during the war (the directors would not hand over financial records; the harsh sanction is put down mostly to their behaviour). The FA disbanded the club. Leeds United was formed in its wake and entered the League the following year; none of the auctioned players played for it. The expulsion day is not on the pages read; Port Vale took the fixtures from 4 October 1919 (see press-1919-10-04-port-vale-take-leeds-city-fixtures), so the month is October 1919."
+  },
+  {
+    "id": "press-1919-10-04-port-vale-take-leeds-city-fixtures",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-10-04",
+    "effective": "1919-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-10-04-port-vale-take-leeds-city-fixtures",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "Port Vale (staged as burslem-port-vale) took over Leeds City's place and Second Division fixture list from 4 October 1919 and inherited Leeds City's record up to that date (the League table shows 'Port Vale (Leeds City)' 13th: 42 played, 16 won, 8 drawn, 18 lost, 59-62, 40 points, with Leeds' eight games in parentheses). The Port Vale page says the club 'returned to the Football League in October 1919', taking over the fixture list of Leeds City in the Second Division."
+  },
+  {
+    "id": "press-1919-10-17-leeds-city-players-auction",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-10-17",
+    "effective": "1919-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-10-17-leeds-city-players-auction",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_City_F.C."
+    ],
+    "notes": "Auction at the Metropole Hotel, Leeds, 17 October 1919: Leeds City's playing staff and other assets were sold. The 16 squad members were bought by nine clubs for a total of 9,250 pounds. Billy McLeod to Notts County 1,250; Harry Millership to Rotherham County 1,000; John Hampson to Aston Villa 1,000; Frank Chipperfield to Lincoln City 100 (the lowest bid). The page does not tie Herbert Chapman to the scandal; it says only that he led the club to wartime honours (the 1916-17 and 1917-18 Midland Section principal tournaments)."
+  },
+  {
+    "id": "press-1920-west-bromwich-albion-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1920-04-30",
+    "effective": "1920-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-west-bromwich-albion-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "1919-20 First Division champions: West Bromwich Albion, their first English title: 42 played, 28 won, 4 drawn, 10 lost, 104-47, 60 points, nine clear of Burnley. Biggest home win 8-0 v Notts County on 25 October 1919; 4-0 away wins at Derby County (20 December 1919) and Bradford Park Avenue (3 April 1920). First Division top scorer Fred Morris (37 goals; the page does not name his club). The clinching date, manager and players are not on the page read; the effective date is the season, not a sourced day. Final table as printed (all 42 played; W-D-L GF-GA Pts): 1 West Bromwich Albion 28-4-10 104-47 60; 2 Burnley 21-9-12 65-59 51; 3 Chelsea 22-5-15 56-51 49; 4 Liverpool 19-10-13 59-44 48; 5 Sunderland 22-4-16 72-59 48; 6 Bolton Wanderers 19-9-14 72-65 47; 7 Manchester City 18-9-15 71-62 45; 8 Newcastle United 17-9-16 44-39 43; 9 Aston Villa 18-6-18 75-73 42; 10 Arsenal 15-12-15 56-58 42; 11 Bradford Park Avenue 15-12-15 60-63 42; 12 Manchester United 13-14-15 54-50 40; 13 Middlesbrough 15-10-17 61-65 40; 14 Sheffield United 16-8-18 59-69 40; 15 Bradford City 14-11-17 54-63 39; 16 Everton 12-14-16 69-68 38; 17 Oldham Athletic 15-8-19 49-52 38; 18 Derby County 13-12-17 47-57 38; 19 Preston North End 14-10-18 57-73 38; 20 Blackburn Rovers 13-11-18 64-77 37; 21 Notts County 12-12-18 56-74 36; 22 The Wednesday 7-9-26 28-64 23. Notts County and The Wednesday relegated."
+  },
+  {
+    "id": "press-1920-tottenham-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1920-04-30",
+    "effective": "1920-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-tottenham-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "1919-20 Second Division champions: Tottenham Hotspur (42 played, 32 won, 6 drawn, 4 lost, 102-32, 70 points), six points clear of Huddersfield Town (97-38, 64), both promoted; Huddersfield's first promotion. Second Division top scorer Sammy Taylor of Huddersfield (35 goals). Final table as printed (all 42 played; W-D-L GF-GA Pts): 1 Tottenham Hotspur 32-6-4 102-32 70; 2 Huddersfield Town 28-8-6 97-38 64; 3 Birmingham 24-8-10 85-34 56; 4 Blackpool 21-10-11 65-47 52; 5 Bury 20-8-14 60-44 48; 6 Fulham 19-9-14 61-50 47; 7 West Ham United 19-9-14 47-40 47; 8 Bristol City 13-17-12 46-43 43; 9 South Shields 15-12-15 58-48 42; 10 Stoke 18-6-18 60-54 42; 11 Hull City 18-6-18 78-72 42; 12 Barnsley 15-10-17 61-55 40; 13 Port Vale (Leeds City) 16-8-18 59-62 40; 14 Leicester City 15-10-17 41-61 40; 15 Clapton Orient 16-6-20 51-59 38; 16 Stockport County 14-9-19 52-61 37; 17 Rotherham County 13-8-21 51-83 34; 18 Nottingham Forest 11-9-22 43-73 31; 19 Wolverhampton Wanderers 10-10-22 55-80 30; 20 Coventry City 9-11-22 35-73 29; 21 Lincoln City 9-9-24 44-101 27; 22 Grimsby Town 10-5-27 34-75 25. Re-election: Grimsby Town and Lincoln City finished bottom; the League page says Grimsby went down to the newly formed Third Division after failing re-election and that Lincoln also failed, with 'Leeds United and Cardiff City elected in their place' (the page's wording is loose: the old Leeds City had been expelled in 1919, and the new Leeds United entered the League in 1920). The page also says Chelsea finished 19th in the First Division and were re-elected, but its table prints Chelsea 3rd; that sentence is inconsistent and was not used. Some match dates are unknown on the page."
+  },
+  {
+    "id": "fa-1920-cup-final-aston-villa-huddersfield",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1920-04-24",
+    "effective": "1920-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1920-cup-final-aston-villa-huddersfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Aston_Villa_F.C._season"
+    ],
+    "notes": "1920 FA Cup final, 24 April 1920, 15:00, Stamford Bridge, London, attendance 50,018, referee Jack Howcroft (Bolton): Aston Villa 1-0 Huddersfield Town after extra time, Billy Kirton 100'. The first final after the war; Villa's sixth Cup (a club record) and manager George Ramsay's sixth (a manager's record); Huddersfield (Second Division, manager Ambrose Langley) in their first final. The Cup was presented by Prince Henry, not the King. Frank Barson was warned by the referee before kick-off. Aston Villa (chairman Frederick Rinder): Sam Hardy (sam-hardy-1865); Tommy Smart, Tommy Weston; Andy Ducat (captain, andy-ducat-1886), Frank Barson, Frank Moss; Charlie Wallace, Billy Kirton, Billy Walker, Clem Stephenson, Arthur Dorrell. Four of them (Weston, Hardy, Stephenson, Wallace) had won the 1913 final. Huddersfield Town: Sandy Mutch; James Wood, Fred Bullock (captain); Charlie Slade, Tom Wilson, Billy Watson; George Richardson, Frank Mann, Sam Taylor, Jack Swann, Ernie Islip. Villa's route: R1 2-1 Queens Park Rangers, R2 2-1 Manchester United (a), R3 1-0 Sunderland, QF 1-0 Tottenham Hotspur (a), SF 3-1 Chelsea (Bramall Lane). Huddersfield's route: R1 2-1 Brentford, R2 1-0 Newcastle United (a), R3 3-1 Plymouth Argyle, QF 2-1 Liverpool, SF 2-1 Bristol City (Stamford Bridge). The Villa season page notes the line-up headings in the match section are mislabelled; its XI (the same eleven) is inferred from positions. Villa finished 9th in the First Division (18-6-18, 75-73, 42 points)."
+  },
+  {
+    "id": "press-1915-scotland-league-continues-cup-suspended",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1915-09-01",
+    "effective": "1915-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1915-scotland-league-continues-cup-suspended",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_football_during_World_War_I",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Division_One"
+    ],
+    "notes": "Scotland in the war: the Scottish League continued (to maintain morale) while the Scottish Cup was not held for five years (the page says five years; the 1919-20 resumption is not on the pages read). Division Two was abandoned at the outbreak of war; the top flight ran as the 'Football League' 1915-16 to 1919-20 on the season pages. In 1916-17 Aberdeen, Dundee and Raith Rovers were not relegated but withdrew because of travelling difficulties, and Clydebank were elected to keep the number of clubs even; no club was relegated. Hearts lost seven players, Brechin City six; McCrae's Battalion (Edinburgh City Pals) was raised in November 1914, 1,350 men recruited in six days. Dated to the season; no day is sourced."
+  },
+  {
+    "id": "press-1916-celtic-scottish-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-04-30",
+    "effective": "1916-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-celtic-scottish-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Division_One"
+    ],
+    "notes": "1915-16 Scottish League champions: Celtic, 67 points (32 won, 3 drawn, 3 lost, 116-23 in 38), eleven ahead of Rangers 56; Morton 3rd 51, Ayr United 4th 48, Hearts 5th 46. Dated to the season."
+  },
+  {
+    "id": "press-1917-celtic-scottish-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1917-04-30",
+    "effective": "1917-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1917-celtic-scottish-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Division_One"
+    ],
+    "notes": "1916-17 Scottish League champions: Celtic, 64 points (27 won, 10 drawn, 1 lost, 79-17 in 38), ten clear of Morton 54; Rangers 3rd 53, Airdrieonians 4th 50, Third Lanark 5th 49. Dated to the season."
+  },
+  {
+    "id": "press-1918-rangers-scottish-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1918-04-30",
+    "effective": "1918-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1918-rangers-scottish-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Division_One"
+    ],
+    "notes": "1917-18 Scottish League champions: Rangers, 56 points (25 won, 6 drawn, 3 lost, 66-24 in 34), one ahead of Celtic 55, the only wartime season Celtic did not win; Kilmarnock 3rd 43, Morton 4th 43, Motherwell 5th 41 (the page cites Brian McColl, A Record of British Wartime Football, 2014). Walter Tull had signed for Rangers in February 1917 without a league appearance. Dated to the season."
+  },
+  {
+    "id": "press-1919-celtic-scottish-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1919-04-30",
+    "effective": "1919-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1919-celtic-scottish-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1918%E2%80%9319_Scottish_Division_One"
+    ],
+    "notes": "1918-19 Scottish League champions: Celtic, 58 points (26 won, 6 drawn, 2 lost), one ahead of Rangers 57; Morton 3rd 47, Partick Thistle 4th 41, Motherwell 5th 38 (Ayr United also 38). Celtic's wartime titles: 1915-16, 1916-17 and 1918-19 (Rangers 1917-18). Dated to the season."
+  },
+  {
+    "id": "press-1920-rangers-scottish-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-04-30",
+    "effective": "1920-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-rangers-scottish-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Scottish_Division_One"
+    ],
+    "notes": "1919-20 Scottish League champions: Rangers, 71 points, three ahead of Celtic 68; Motherwell 3rd 57, Dundee 4th 50, Clydebank 5th 48 (the first peacetime season; the page does not mention the Cup or Division Two). Dated to the season."
   }
 ]

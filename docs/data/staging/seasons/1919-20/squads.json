@@ -1,0 +1,38 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "sam-hardy-1865",
+      "tommy-smart-1865",
+      "tommy-weston-1865",
+      "andy-ducat-1886",
+      "frank-barson-1865",
+      "frank-moss-1865",
+      "charlie-wallace-1865",
+      "billy-kirton-1865",
+      "billy-walker-1865-2",
+      "clem-stephenson-1865",
+      "arthur-dorrell-1865"
+    ],
+    "notes": "R-98: the final XI of the 24 April 1920 FA Cup final only (not a squad list); manager George Ramsay. Sources: https://en.wikipedia.org/wiki/1920_FA_Cup_final , https://en.wikipedia.org/wiki/1919%E2%80%9320_Aston_Villa_F.C._season",
+    "ground": "villa-park"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "sandy-mutch-1865",
+      "james-wood-1865-2",
+      "fred-bullock-1865",
+      "charlie-slade-1865-2",
+      "tom-wilson-1865-2",
+      "billy-watson-1865-2",
+      "george-richardson-1865",
+      "frank-mann-1865",
+      "sam-taylor-1865",
+      "jack-swann-1865",
+      "ernie-islip-1865"
+    ],
+    "notes": "R-98: the final XI of the 24 April 1920 FA Cup final only (not a squad list); manager Ambrose Langley; Second Division runners-up. Source: https://en.wikipedia.org/wiki/1920_FA_Cup_final",
+    "ground": "leeds-road"
+  }
+]
