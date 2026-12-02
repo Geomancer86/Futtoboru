@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 
 /**
  * G-02: injuries outlast the match. After a recorded match the hurt men get their days out ({@link PlayerInjury});
@@ -65,7 +66,8 @@ public final class InjuryManager {
             }
             int days = i.getDaysOut() != null ? i.getDaysOut() : 0;
             // G-09: the club's trainer takes a little off (rubbing down and care; nothing off at the lowest skill)
-            days = com.rndmodgames.futtoboru.engine.training.Training.recoveryDays(game, club, days);
+            days = com.rndmodgames.futtoboru.engine.training.Training.recoveryDays(game, club, days,
+                    com.rndmodgames.futtoboru.engine.training.TrainingRules.of(DatabaseLoader.getInstance()));
             i.setDaysOut(days); // S-02: the match's record says the days he is really out (as the letter does)
             if (days > 0) {
                 p.setInjury(new PlayerInjury(kind, day.toLocalDate().atStartOfDay(), days, match.getId()));

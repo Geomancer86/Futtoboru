@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * A-01: what must hold in any game on any day. Each check throws an {@link AssertionError} naming the seed, the
@@ -592,7 +593,7 @@ public final class GameInvariants {
         int n = 0;
         for (Club c : game.getAllClubs()) {
             for (Player p : c.getPlayers()) {
-                sum += com.rndmodgames.futtoboru.engine.training.Training.conditionOf(p);
+                sum += com.rndmodgames.futtoboru.engine.training.Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance()));
                 n++;
             }
         }

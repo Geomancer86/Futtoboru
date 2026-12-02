@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * RET-02b (docs/design/RETAINED_LIST.md section 4): the retained-list advice. For each man whose engagement ends with
@@ -264,7 +265,7 @@ public final class RetainedAdvice {
         Availability.Status status = Availability.of(p, day.atStartOfDay());
         int injured = status.getInjury() != null ? status.getDaysLeft() : 0;
         return new TrainerFacts(MatchRatings.seasonAverage(club, id, day), picked, matches,
-                ContractTerms.age(p, day), Training.conditionOf(p), injured, Spirits.of(p), others, needs);
+                ContractTerms.age(p, day), Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance())), injured, Spirits.of(p), others, needs);
     }
 
     /** Men a 2-3-5 needs in each line (goal, backs, halves, forwards), as {@code ContractManager.shortLine} */

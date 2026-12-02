@@ -13,6 +13,8 @@ import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.HurtMen;
 import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * MATCH-02: who says which word at the change of ends, pure and without draws (D31: one function for every club).
@@ -114,7 +116,7 @@ public final class IntervalWords {
     /** MATCH-03: the trainer's advice for a man of the club, from his condition ({@link HurtMen#advice}). */
     public static HurtCall trainerCall(Club club, Long personId) {
         Player p = playerOf(club, personId);
-        return HurtMen.advice(p != null ? Training.conditionOf(p) : HurtMen.ADVICE_KEEP_FROM);
+        return HurtMen.advice(p != null ? Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance())) : HurtMen.ADVICE_KEEP_FROM);
     }
 
     /** The club's man with that person id, or null. */

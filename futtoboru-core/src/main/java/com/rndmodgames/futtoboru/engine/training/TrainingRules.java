@@ -121,9 +121,13 @@ public final class TrainingRules {
         return new TrainingRules(a, i, new ArrayList<>(p), w, t, v);
     }
 
-    /** The rules of the loaded game data (code defaults when there is none). */
-    public static synchronized TrainingRules current() {
-        GameData data = DatabaseLoader.getInstance().getGameData();
+    /**
+     * RF-02: the rules of that database's game data (code defaults without a database or data). Callers pass the
+     * database they were given ({@link TrainingContext#database()}, {@code GameSession.database()}); this package
+     * never looks it up statically.
+     */
+    public static synchronized TrainingRules of(DatabaseLoader database) {
+        GameData data = database != null ? database.getGameData() : null;
         if (data == null) {
             return DEFAULTS;
         }

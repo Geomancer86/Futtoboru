@@ -831,8 +831,8 @@ public class FuttoboruGameEngine {
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
-        step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(
-                gameInstance.getCurrentGame(), newDate, gameInstance.random(), messageManager));
+        // RF-02: training takes its context from the session (no static lookups inside engine/training)
+        step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
         step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
@@ -963,6 +963,12 @@ public class FuttoboruGameEngine {
         }
     }
 
+    /** RF-02: what training needs (game, database, root random source, letters), built from the session. */
+    public com.rndmodgames.futtoboru.engine.training.TrainingContext trainingContext() {
+        return com.rndmodgames.futtoboru.engine.training.TrainingContext.of(gameInstance.getSession(),
+                gameInstance.random(), messageManager);
+    }
+
     public CompetitionScheduler getCompetitionScheduler() {
         return competitionScheduler;
     }
@@ -984,13 +990,15 @@ public class FuttoboruGameEngine {
         
         int playersUpdated = 0;
         LocalDateTime currentDate = gameInstance.getCurrentGame().getGameDate();
+        com.rndmodgames.futtoboru.engine.training.TrainingRules trainingRules = trainingContext().rules();
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
                     // G-09: the day's session shifts part of the random drift toward what was trained
                     com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
                             com.rndmodgames.futtoboru.engine.training.Training.driftFor(
-                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate());
+                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate(),
+                                    trainingRules);
                     int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
                             gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
                             drift);

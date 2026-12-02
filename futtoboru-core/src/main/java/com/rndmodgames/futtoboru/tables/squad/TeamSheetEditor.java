@@ -430,7 +430,7 @@ public class TeamSheetEditor extends VisTable {
             label.setColor(UiTheme.color("state.critical"));
         }
         UiTooltips.tip(label, "tip_team_sheet_condition");
-        return withStars(label, conditionStars(Training.conditionOf(p)));
+        return withStars(label, conditionStars(ConditionWords.conditionOf(p)));
     }
 
     /** STARS-02: a condition 0..100 as exact stars on its words' cuts ({@link ConditionWords#STAR_CUTS}) */
@@ -477,7 +477,7 @@ public class TeamSheetEditor extends VisTable {
 
     /** "Tired", or "Tired 62" with figures on */
     static String conditionText(Player p, boolean figures) {
-        double c = Training.conditionOf(p);
+        double c = ConditionWords.conditionOf(p);
         String word = LanguageModLoader.getValue(ConditionWords.of(c).key());
         return figures ? word + " " + ConditionWords.figure(c) : word;
     }
