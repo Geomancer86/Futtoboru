@@ -1,0 +1,49 @@
+[
+  {
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "players": [
+      "fred-priest-1875",
+      "harry-thickett-1865",
+      "bernard-wilkinson-1878"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "players": [
+      "robert-ferrier-1865",
+      "bill-hemmingfield-1865",
+      "willie-layton-1865",
+      "jack-lyall-1865",
+      "john-napier-malloch-1865",
+      "matt-moralee-1865",
+      "herod-ruddlesdin-1876",
+      "george-simpson-1865",
+      "vivian-simpson-1865",
+      "fred-spiksley-1870",
+      "tadger-stewart-1865",
+      "andrew-wilson-1879"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "players": [
+      "jimmy-methven-1868",
+      "steve-bloomer-1874",
+      "john-boag-1865",
+      "john-may-1878",
+      "charles-leckie-1865",
+      "benjamin-warren-1879",
+      "charlie-morris-1880",
+      "george-davis-1881",
+      "george-richards-1865-2",
+      "harry-maskrey-1880",
+      "ben-hall-1865"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  }
+]
