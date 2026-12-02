@@ -1,0 +1,244 @@
+[
+ {
+  "id": "leon-de-huanuco",
+  "name": "León de Huánuco",
+  "fullName": "Club Social Deportivo León de Huánuco",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/León_de_Huánuco"
+  ],
+  "notes": "R-269: Huánuco, Peru; founded 29 June 1946 in the facilities of the Colegio Gran Unidad Escolar Leoncio Prado (formerly Colegio de Minería) under Luis Alberto Marroquín Andía; nicknames Leones, Las Fieras, Los Cremas del Centro; cream shirt, granate alternate. Copa Perú champion 1980 and 2009, Copa Perú runner-up 1972, Zona Regional Centro champion 1991; national runner-up in 2010 (the Descentralizado final against Universidad San Martín, 3-2 on aggregate), its best result. The page prints no name changes. Its stadium, the Complejo Deportivo de Paucarbamba (12,000), is printed as inaugurated 23 December 2023, so no ground is staged for the 2010 season. First 100,000 of 148,725 characters read.",
+  "founded": 1946
+ },
+ {
+  "id": "guaratingueta-futebol",
+  "name": "Guaratinguetá",
+  "fullName": "Guaratinguetá Futebol Ltda.",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Guaratinguetá_Futebol"
+  ],
+  "notes": "R-269: Guaratinguetá, São Paulo; founded 1 October 1998 as Guaratinguetá Esporte Clube, became Guaratinguetá Futebol Ltda. in 2004, moved to Americana as Americana Futebol in 2011 and was extinguished on 6 March 2017 (as printed). Nicknames Garça, O Orgulho do Vale, Tricolor do Vale; red, blue and white. Campeão do Interior of the Campeonato Paulista 2007 (first title; it was tenth in the 2007 first phase table), 4th in the Paulista 2008, 3rd in Série C 2009. Ground Estádio Municipal Professor Dario Rodrigues Leite, capacity 16,095, opening year not printed.",
+  "founded": 1998,
+  "nameHistory": [
+   {
+    "name": "Guaratinguetá Esporte Clube",
+    "from": 1998,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Guaratinguetá_Futebol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mirassol-futebol-clube",
+  "name": "Mirassol",
+  "fullName": "Mirassol Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Mirassol_Futebol_Clube"
+  ],
+  "notes": "R-269: Mirassol, São Paulo; founded 9 November 1925 (place not printed); nicknames Leão Caipira, Leão da Alta Araraquarense. Played as Mirassol Atlético Clube in 1964-81 after a merger with Grêmio Recreação, Esporte e Cultura (GREC), when blue and white replaced green and yellow; the original name and colours were restored in 1981. Paulista Série A3 champion 1997, Torneio Fernando Vendramini 2003; eighth in the 2008 Paulista Série A1 table (19 played, 29 points) and seventh in the 2009 first phase. Ground Estádio Municipal José Maria de Campos Maia (Maião), capacity 15,023, inaugurated 3 March 1983. Later Série D 2020, Série C 2022 and 4th in Série A (the page's best finish).",
+  "founded": 1925,
+  "nameHistory": [
+   {
+    "name": "Mirassol Atlético Clube",
+    "from": 1964,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Mirassol_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gremio-barueri",
+  "name": "Grêmio Barueri",
+  "fullName": "Grêmio Barueri Futebol Ltda.",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Grêmio_Barueri"
+  ],
+  "notes": "R-269: Barueri, São Paulo; founded 26 March 1989 as a multi-sport social organisation (founding place and colours not printed); earlier name Grêmio Recreativo Barueri; called Grêmio Prudente from February 2010 (the 2010 Paulista and Série A tables name it so) and Grêmio Barueri again from 2011. Copa São Paulo de Futebol Júnior 2001, Paulista Série A3 2005, Série A2 2006, Troféu do Interior Paulista 2008 (Campeão do Interior); 4th in Série B 2008, 11th in the Série A 2009, 3rd in the Paulista 2010 as Grêmio Prudente. Ground Arena Barueri, capacity 31,452, opening year not printed. First 100,000 of 101,271 characters read.",
+  "founded": 1989,
+  "nameHistory": [
+   {
+    "name": "Grêmio Recreativo Barueri",
+    "from": 1989,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Grêmio_Barueri"
+    ]
+   },
+   {
+    "name": "Grêmio Prudente",
+    "from": 2010,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Grêmio_Barueri"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-de-deportes-nublense",
+  "name": "Ñublense",
+  "fullName": "Club Deportivo Ñublense S.A.D.P.",
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+  ],
+  "notes": "R-269: Chillán, Chile; founded 20 August 1916 as Liceo Football Club by a group of students led by the teacher Manuel Lara Gutiérrez (the page names no founding place); nickname Diablos Rojos; red with white and black. Names: Liceo Football Club 1916, Centro Deportivo Liceo Ñublense and Centro Deportivo Ñublense 1930, Club de Deportes Ñublense 1942, Ñuble Unido 1983, Ñublense again after 1985 (as printed). Segunda División/Primera B 1976 and 2020, Apertura de la Segunda División 1971, Tercera División titles Clausura 1985, 1992 and 2004; first place in the 2008 Apertura first phase (19 played, 41 points) and seventh in the 2007 Apertura; best Primera División finish 2nd in 2022. Ground Estadio Bicentenario Municipal Nelson Oyarzún, Chillán, infobox capacity 11,319; the opening is printed as 1935 in the lead and 1961 in the Stadium section. First 100,000 of 210,097 characters read.",
+  "founded": 1916,
+  "nameHistory": [
+   {
+    "name": "Liceo Football Club",
+    "from": 1916,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+    ]
+   },
+   {
+    "name": "Centro Deportivo Liceo Ñublense",
+    "from": 1930,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+    ]
+   },
+   {
+    "name": "Club de Deportes Ñublense",
+    "from": 1942,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+    ]
+   },
+   {
+    "name": "Ñuble Unido",
+    "from": 1983,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_de_Deportes_Ñublense"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-de-deportes-provincial-curico-unido",
+  "name": "Curicó Unido",
+  "fullName": "Club de Deportes Provincial Curicó Unido",
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Curicó_Unido"
+  ],
+  "notes": "R-269: Curicó, Chile; founded 26 February 1973 as Club de Deportes Curicó Unido (founders not named: 'the leaders of the time'); renamed Club de Deportes Provincial Curicó Unido on 2 August 2001; nicknames Albirrojos, El Curi, Torteros; white and red. Tercera División champion 2005, Primera B champion 2008 and 2016-17, best Primera División finish 3rd in 2022; in the 2009 Primera División (14th in the Apertura, 17th in the Clausura with a 3-point deduction for excess foreign players, relegated by the table after losing the play-off to San Luis). Ground Estadio La Granja, Curicó, capacity 12,000, opened 1949. First 100,000 of 319,641 characters read.",
+  "founded": 1973,
+  "nameHistory": [
+   {
+    "name": "Club de Deportes Curicó Unido",
+    "from": 1973,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Curicó_Unido"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zamora-futbol-club",
+  "name": "Zamora",
+  "fullName": "Zamora Fútbol Club",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Zamora_Fútbol_Club"
+  ],
+  "notes": "R-269: Barinas, Venezuela; founded 21 August 2002 after Club Atlético Zamora disappeared, the mayor of Barinas, Julio César Reyes, securing the funds to acquire the Atlético San Cristóbal franchise (founders and founding place not named); predecessor Club Atlético Zamora traced to a 1972 team founded as Pantera Hípicas; nicknames El Blanquinegro, La Furia Llanera, Los Federales; white and black. League: seventh in the 2007-08 aggregate table and third in the 2008-09 aggregate (Copa Sudamericana 2009 place as printed); Primera División champion 2012-13, 2013-14, 2016 and 2018. Ground Estadio Agustín Tovar, Barinas, capacity 30,000, opened 1956, reinaugurated 2007. First 100,000 of 220,474 characters read.",
+  "founded": 2002
+ },
+ {
+  "id": "club-deportivo-la-equidad",
+  "name": "La Equidad",
+  "fullName": "Club Deportivo La Equidad",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Equidad"
+  ],
+  "notes": "R-269: Bogotá; founded 1 December 1982 (founders not named); recognised as Club La Equidad Seguros in 1992 and renamed Club Deportivo La Equidad in 2003 (the page also says it will become Internacional de Bogotá from 2026, not staged); nicknames Los Aseguradores, El Verde Capitalino; green. Primera B champion 2006, Copa Colombia champion 2008; runner-up in the Finalización 2007 (final v Atlético Nacional, 0-3 and 0-0), Apertura 2010 and Apertura 2011; first-stage leader of the 2008 Apertura (35 points). Ground Estadio Metropolitano de Techo, Bogotá, capacity 10,000, opened 1954. First 100,000 of 279,819 characters read.",
+  "founded": 1982,
+  "nameHistory": [
+   {
+    "name": "La Equidad Seguros",
+    "from": 1992,
+    "sources": [
+     "https://es.wikipedia.org/wiki/La_Equidad"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cerro-largo-futbol-club",
+  "name": "Cerro Largo",
+  "fullName": "Cerro Largo Fútbol Club",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Cerro_Largo_Fútbol_Club"
+  ],
+  "notes": "R-269: Melo, Uruguay; founded 19 November 2002 (infobox; the history section gives 22 November 2002) with the support of Melo's 18 clubs and two Río Branco clubs, Artigas and Olimar; nickname Arachán; blue and white. Segunda División Profesional 2018; best finish in the Primera División annual table 4th (2011-12); 11th in the 2009-10 Apertura, 15th in the Clausura and relegated in 2010. Ground Estadio Municipal Arquitecto Antonio Eleuterio Ubilla, Melo, capacity 9,000 (infobox), reinaugurated 1990. The page ended with a block of text addressed to the reader that was not followed. First 100,000 of 148,525 characters read.",
+  "founded": 2002
+ },
+ {
+  "id": "club-atletico-atenas-san-carlos",
+  "name": "Atenas",
+  "fullName": "Club Atlético Atenas",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atenas_de_San_Carlos"
+  ],
+  "notes": "R-269: San Carlos, Maldonado Department, Uruguay; founded 1 May 1928, Héctor Páez Núñez and Rubén Borges proposing the club, Oriol Díaz accepting and giving it the name Atenas; nicknames Azulgrana, Ateniense, Los Negros; blue and red. Liga Carolina 24 titles (first 1937), Maldonado departmental tournament 13, Copa Nacional de Clubes 4 (1965, 1975, 1976, 2001), Supercopa de Clubes Campeones del Interior 3 (1971, 1972, 1974). Played the 2009-10 Primera División (15th in the Apertura, 16th in the Clausura and last in the aggregate, relegated). Grounds Estadio Ateniense (club-owned, 6,500, inaugurated 8 May 1955) and the municipal Estadio Domingo Burgueño Miguel (22,000).",
+  "founded": 1928
+ },
+ {
+  "id": "club-sport-huancayo",
+  "name": "Sport Huancayo",
+  "fullName": "Club Sport Huancayo",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sport_Huancayo"
+  ],
+  "notes": "R-269: Huancayo, Peru; founded 7 February 2007 in the district of El Tambo (founders not named; first board Luis Orellana, Gonzalo Castillón, Edilberto Cachuán, Henry Pocomucha and Raúl Rojas); nicknames Rojo Matador, Huancaínos; red and gold. Played in 2005 as Escuela de Fútbol Huancayo, in 2006 as Huancaína Sport Club and from 2008 as Sport Huancayo (as printed). Copa Perú champion 2008; in the 2009 Descentralizado fourth in the accumulated table (70 points); best Primera División finish 3rd in 2011. Ground Estadio Huancayo, capacity 8,000, opened 1962. First 100,000 of 178,681 characters read.",
+  "founded": 2007,
+  "nameHistory": [
+   {
+    "name": "Escuela de Fútbol Huancayo",
+    "from": 2005,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sport_Huancayo"
+    ]
+   },
+   {
+    "name": "Huancaína Sport Club",
+    "from": 2006,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Sport_Huancayo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-rubio-nu",
+  "name": "Rubio Ñu",
+  "fullName": "Club Rubio Ñu",
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Rubio_Ñu"
+  ],
+  "notes": "R-269: Asunción, Santísima Trinidad neighbourhood; founded 24 August 1913 by a group of young people under 18; nicknames Albiverdes, Laureado, Ñuenses; white and green. The page says the club was refounded through a merger of El Itá Ybaté and Flor de Mayo (no date). Segunda División titles 1926, 1941, 1954, 1961, 1963, 1972, 2008 and 2025, Tercera División 2005, Copa Visión Banco 2010; promoted in 2008, eighth in the 2009 Apertura and fourth in the 2009 Clausura (its best Primera División position). Ground La Arboleda, Asunción, capacity 8,000, inaugurated 1970.",
+  "founded": 1913
+ }
+]
