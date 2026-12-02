@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "event",
+    "id": "press-1907-fulham-elected-football-league",
+    "field": "notes",
+    "old": "Fulham, Southern League champions 1905-06 and 1906-07, were elected to the Football League Second Division for 1907-08, taking the place of Burton United (as the 1906-07 Southern League page says; no vote counts found; the 1907-08 League page lists Lincoln City as failing re-election). First League season: lost 1-0 at home to Hull City in September 1907, won 1-0 at Derby's Baseball Ground days later, finished fourth, three points short of promotion. In the 1908 FA Cup they won 8-3 at Luton, then lost 6-0 to Newcastle in the semi-final, still a semi-final record. Month a placeholder.",
+    "new": "Fulham, Southern League champions 1905-06 and 1906-07, were elected to the Football League Second Division for 1907-08, taking the place of Burton United (as the 1906-07 Southern League page says; no vote counts found; the 1907-08 League page lists Lincoln City as failing re-election). First League season: lost 1-0 at home to Hull City in September 1907, won 1-0 at Derby's Baseball Ground days later, finished fourth, three points short of promotion. In the 1908 FA Cup they won 8-3 at Luton, then lost 6-0 to Newcastle in the semi-final, still a semi-final record. Month a placeholder. R-86: the 1906-07 Football League page (Burton United marked failed re-election and demoted, Port Vale resigned) and the Burton United page confirm Burton's place went to Fulham; Port Vale's vacancy went to Oldham Athletic; see league-1907-promotion-relegation-reelection.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C."
+    ],
+    "notes": "R-86",
+    "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "burton-united",
+    "field": "notes",
+    "old": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place.",
+    "new": "R-75: formed in 1901 by the merger of Burton Swifts and Burton Wanderers; took the Swifts' place in the Football League Second Division and moved into the Swifts' ground, Peel Croft. League member 1901-07 (10th in 1901-02, 13th in 1902-03; never above 10th; bottom in 1906-07, replaced by Fulham). Merged with Burton All Saints in 1910. The page gives no exact dates for the merger. R-76: table-only record. Division Two A 1909-10 (fifth, six matches); resigned. The 1906-07 page says Fulham took its Football League place. R-86: second from bottom in 1904-05 and 1905-06 (19th of 20 in 1905-06, re-elected), 20th with 23 points in 1906-07 and failed re-election; applied for Port Vale's vacancy in 1907 but Oldham Athletic got it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "R-86",
+    "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "clapton-orient",
+    "field": "notes",
+    "old": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton).",
+    "new": "R-76: formed 1881 by members of the Glyn Cricket Club (ex-students of Homerton College); Eagle Cricket Club 1886, Orient 1888, Whittle's Athletic Ground (Millfields) from 1896, Clapton Orient from 1898. Southern League Division Two 1904-05 (eighth, 7-7-8) and, the only Southern League club to apply, elected to the Football League Second Division in 1905 with 1 vote (the League went from 36 to 40 clubs and took all candidates but Doncaster Rovers). Not the amateur Clapton FC of the 1894 Southern League (staged id clapton). R-86: 20th of 20 in 1905-06 (21 points, re-elected), 17th in 1906-07 (30 points); first League match 9 Sep 1905 at Millfields Road (millfields-road-clapton), 1-0 v Hull City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "notes": "R-86",
+    "applied": false
+  }
+]

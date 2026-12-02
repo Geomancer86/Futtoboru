@@ -1,0 +1,180 @@
+[
+  {
+    "id": "press-1906-liverpool-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-liverpool-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Liverpool won the 1905-06 First Division with 51 points (23 won, 5 drawn, 10 lost, 79-46), four ahead of Preston North End (47) and seven ahead of The Wednesday (44): their second title (the first was 1900-01) and the first season of 20 clubs. 38 games each. Top scorer Walter White (Bolton) 26. Full table as printed (W-D-L GF-GA Pts): 1 Liverpool 23-5-10 79-46 51 (champions); 2 Preston North End 17-13-8 54-39 47; 3 The Wednesday 18-8-12 63-52 44; 4 Newcastle United 18-7-13 74-48 43; 5 Manchester City 19-5-14 73-54 43; 6 Bolton Wanderers 17-7-14 81-67 41; 7 Birmingham 17-7-14 65-59 41; 8 Aston Villa 17-6-15 72-56 40; 9 Blackburn Rovers 16-8-14 54-52 40; 10 Stoke 16-7-15 54-55 39; 11 Everton 15-7-16 70-66 37; 12 Woolwich Arsenal 15-7-16 62-64 37; 13 Sheffield United 15-6-17 57-62 36; 14 Sunderland 15-5-18 61-70 35; 15 Derby County 14-7-17 39-58 35; 16 Notts County 11-12-15 55-71 34; 17 Bury 11-10-17 57-74 32; 18 Middlesbrough 10-11-17 56-71 31; 19 Nottingham Forest 13-5-20 58-79 31 (relegated); 20 Wolverhampton Wanderers 8-7-23 58-99 23 (relegated). The 1905-06 page names Nottingham Forest and Wolverhampton Wanderers as relegated (its infobox says none). Liverpool also won the Second Division in 1904-05. Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1906-bristol-city-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-bristol-city-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Bristol City won the 1905-06 Second Division with 66 points (30 won, 6 drawn, 2 lost, 83-28), four ahead of Manchester United (62), and were promoted with them; the first season of 20 clubs. Top scorer William Maxwell (Bristol City) 27. City were then runners-up in the First Division in 1906-07. Full table as printed (W-D-L GF-GA Pts): 1 Bristol City 30-6-2 83-28 66 (champions, promoted); 2 Manchester United 28-6-4 90-28 62 (promoted); 3 Chelsea 22-9-7 90-37 53; 4 West Bromwich Albion 22-8-8 79-36 52; 5 Hull City 19-6-13 67-54 44; 6 Leeds City 17-9-12 59-47 43; 7 Leicester Fosse 15-12-11 53-48 42; 8 Grimsby Town 15-10-13 46-46 40; 9 Burnley 15-8-15 42-53 38; 10 Stockport County 13-9-16 44-56 35; 11 Bradford City 13-8-17 46-60 34; 12 Barnsley 12-9-17 60-62 33; 13 Lincoln City 12-6-20 69-72 30; 14 Blackpool 10-9-19 37-62 29; 15 Gainsborough Trinity 12-4-22 44-57 28; 16 Glossop 10-8-20 49-71 28; 17 Burslem Port Vale 12-4-22 49-82 28; 18 Chesterfield Town 10-8-20 40-72 28; 19 Burton United 10-6-22 34-67 26 (re-elected); 20 Clapton Orient 7-7-24 35-78 21 (re-elected). Month only: the date is not on the page."
+  },
+  {
+    "id": "league-1906-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1906-05-01",
+    "effective": "1906-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1906-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "End of 1905-06: First Division Nottingham Forest (19th, 31 points) and Wolverhampton Wanderers (20th, 23) relegated; Second Division Bristol City (champions) and Manchester United up. Second Division bottom: Burton United (19th, 26 points) and Clapton Orient (20th, 21 points) are marked re-elected on the 1905-06 page; no club failed re-election and the League stayed at 40 clubs. No page read gives the date of the 1906 annual meeting or vote counts (month placeholder). The page also says nothing about elections beyond the general rule that the bottom three sought re-election (1894-95 to 1920-21)."
+  },
+  {
+    "id": "press-1907-newcastle-united-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-newcastle-united-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "Newcastle United won the 1906-07 First Division with 51 points (22 won, 7 drawn, 9 lost, 74-46), three ahead of newly promoted Bristol City (48) and six ahead of Everton and Sheffield United (45): their second title in three years. 38 games each. Top scorer Alex Young (Everton) 30. Derby County (19th, 27) and Stoke (20th, 26) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Newcastle United 22-7-9 74-46 51 (champions); 2 Bristol City 20-8-10 66-47 48; 3 Everton 20-5-13 70-46 45; 4 Sheffield United 17-11-10 57-55 45; 5 Aston Villa 19-6-13 78-52 44; 6 Bolton Wanderers 18-8-12 59-47 44; 7 Woolwich Arsenal 20-4-14 66-59 44; 8 Manchester United 17-8-13 53-56 42; 9 Birmingham 15-8-15 52-52 38; 10 Sunderland 14-9-15 65-66 37; 11 Middlesbrough 15-6-17 56-63 36; 12 Blackburn Rovers 14-7-17 56-59 35; 13 The Wednesday 12-11-15 49-60 35; 14 Preston North End 14-7-17 44-57 35; 15 Liverpool 13-7-18 64-65 33; 16 Bury 13-6-19 58-68 32; 17 Manchester City 10-12-16 53-77 32; 18 Notts County 8-15-15 46-50 31; 19 Derby County 9-9-20 41-59 27 (relegated); 20 Stoke 8-10-20 41-64 26 (relegated). Month only: the date is not on the page."
+  },
+  {
+    "id": "press-1907-nottingham-forest-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1907-04-01",
+    "effective": "1907-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-nottingham-forest-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+    ],
+    "notes": "Nottingham Forest won the 1906-07 Second Division with 60 points (28 won, 4 drawn, 6 lost, 74-36), three ahead of Chelsea (57); both were promoted. Leicester Fosse third (48). Top scorer Fred Shinton (West Bromwich Albion) 28. Burslem Port Vale (16th) resigned from the League and Burton United (20th, 23 points) failed re-election; Chesterfield Town and Lincoln City were re-elected. Full table as printed (W-D-L GF-GA Pts): 1 Nottingham Forest 28-4-6 74-36 60 (champions, promoted); 2 Chelsea 26-5-7 80-34 57 (promoted); 3 Leicester Fosse 20-8-10 62-39 48; 4 West Bromwich Albion 21-5-12 83-45 47; 5 Bradford City 21-5-12 70-53 47; 6 Wolverhampton Wanderers 17-7-14 66-53 41; 7 Burnley 17-6-15 62-47 40; 8 Barnsley 15-8-15 73-55 38; 9 Hull City 15-7-16 65-57 37; 10 Leeds City 13-10-15 55-63 36; 11 Grimsby Town 16-3-19 57-62 35; 12 Stockport County 12-11-15 42-52 35; 13 Blackpool 11-11-16 33-51 33; 14 Gainsborough Trinity 14-5-19 45-72 33; 15 Glossop 13-6-19 53-79 32; 16 Burslem Port Vale 12-7-19 60-83 31 (resigned); 17 Clapton Orient 11-8-19 45-67 30; 18 Chesterfield Town 11-7-20 50-66 29 (re-elected); 19 Lincoln City 12-4-22 46-73 28 (re-elected); 20 Burton United 8-7-23 34-68 23 (failed re-election). Month only: the date is not on the page."
+  },
+  {
+    "id": "league-1907-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1907-06-01",
+    "effective": "1907-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1907-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://en.wikipedia.org/wiki/Burton_United_F.C.",
+      "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
+    ],
+    "notes": "End of 1906-07: First Division Derby County and Stoke relegated, Second Division Nottingham Forest (champions) and Chelsea up. Second Division bottom three: Burton United (20th, 23 points) failed re-election and were replaced by Fulham (Southern League champions 1905-06 and 1906-07; see press-1907-fulham-elected-football-league); Lincoln City (19th) and Chesterfield Town (18th) were re-elected. Burslem Port Vale (16th) resigned from the League; the Burton United page says Burton applied for the vacancy but Oldham Athletic (Lancashire Combination champions 1906-07) received it. Fulham and Oldham Athletic are the two new clubs of 1907-08 (Oldham finished third, Fulham fourth in the Second Division). No vote counts or meeting date found on the pages read (month placeholder; the 1907-08 page says nothing about the elections beyond the re-election rule)."
+  },
+  {
+    "id": "press-1906-fa-cup-final-everton-newcastle",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1906-04-21",
+    "effective": "1906-04-21",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-fa-cup-final-everton-newcastle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 21 April 1906, Crystal Palace, attendance 75,609, referee Fred Kirkham (Preston): Everton 1-0 Newcastle United, Alex Young 77th minute; Everton's first Cup win (captain Jack Taylor). Everton (secretary William C. Cuff): Billy Scott; Jack Crelley, Walter Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. Newcastle United (captain Colin Veitch, manager Frank Watt): Jimmy Lawrence; Andy McCombie, Jack Carr; Alex Gardner, Andy Aitken, Peter McWilliam; Jock Rutherford, James Howie, Colin Veitch, Ronald Orr, Bert Gosnell. The fetched page printed the two XIs under swapped headings (the Everton scorer Young appears under the Newcastle heading); assigned here by the match result and the clubs' known players. Everton's route: West Bromwich Albion 3-1, Chesterfield 3-0 away, Bradford City 1-0, Sheffield Wednesday 4-3, semi-final Liverpool 2-0. Newcastle's route: Grimsby Town 6-0, Derby County 0-0 and 2-1 (replay), Blackpool 5-0, Birmingham 2-2 and 3-0 (replay), semi-final Woolwich Arsenal 2-0."
+  },
+  {
+    "id": "press-1907-fa-cup-final-sheffield-wednesday-everton",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1907-04-20",
+    "effective": "1907-04-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-fa-cup-final-sheffield-wednesday-everton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 20 April 1907, Crystal Palace, attendance 84,584, referee N. Whittaker: The Wednesday 2-1 Everton (James Stewart 20th, George Simpson 86th; Jack Sharp 45th for Everton). The Wednesday (captain Tommy Crawshaw, manager Arthur Dickinson): Jack Lyall; Willie Layton (printed Billy Layton), Harry Burton; Tom Brittleton, Tommy Crawshaw, Bill Bartlett; Harry Chapman, Frank Bradshaw, Andrew Wilson, James Stewart, George Simpson. Everton (captain Jack Taylor): Billy Scott; Walter Balmer, Bob Balmer; Harry Makepeace, Jack Taylor, Walter Abbott; Jack Sharp, Hugh Bolton, Alex Young, Jimmy Settle, Harold Hardman. The fetched page printed the two XIs under swapped headings; assigned by the scorers (Stewart and Simpson are in the Wednesday XI) and the clubs' known players. Wednesday's route: Wolverhampton Wanderers 3-2, Southampton 1-1 and 3-1, Sunderland 0-0 and 1-0 away, Liverpool 1-0, semi-final Woolwich Arsenal 3-1. Everton's route: Sheffield United 1-0, West Ham United 2-1 away, Bolton Wanderers 0-0 and 3-0 away, Crystal Palace 1-1 and 4-0, semi-final West Bromwich Albion 2-1. Wednesday's first Cup since 1896."
+  }
+]
