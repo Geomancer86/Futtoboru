@@ -440,5 +440,229 @@
    "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
   ],
   "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 20, MF, club Canon Yaounde as printed; birth date as printed on the squads page. Stand-by player."
+ },
+ {
+  "id": "adilson-batista-1968",
+  "firstName": "Adilson",
+  "lastName": "Batista",
+  "born": "1968-03-16",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Adilson_Batista",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "fabio-luciano-1975",
+  "firstName": "Fábio",
+  "lastName": "Luciano",
+  "born": "1975-04-29",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/F%C3%A1bio_Luciano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "vampeta-1974",
+  "firstName": "",
+  "lastName": "Vampeta",
+  "born": "1974-03-13",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Vampeta",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "edilson-1970",
+  "firstName": "",
+  "lastName": "Edílson",
+  "born": "1970-09-17",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Ed%C3%ADlson_(footballer,_born_1971)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "edu-1978",
+  "firstName": "",
+  "lastName": "Edu",
+  "born": "1978-05-16",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Edu_(footballer,_born_1978)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "gilmar-fuba-1975",
+  "firstName": "Gilmar",
+  "lastName": "Fubá",
+  "born": "1975-08-13",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Gilmar_Fub%C3%A1",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "fernando-baiano-1979",
+  "firstName": "Fernando",
+  "lastName": "Baiano",
+  "born": "1979-03-18",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Fernando_Baiano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "helton-1978",
+  "firstName": "",
+  "lastName": "Helton",
+  "born": "1978-05-18",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Helton_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "juninho-pernambucano-1975",
+  "firstName": "",
+  "lastName": "Juninho Pernambucano",
+  "born": "1975-01-30",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Juninho_Pernambucano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
+ },
+ {
+  "id": "indio-1865",
+  "firstName": "",
+  "lastName": "Índio",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "kleber-1865",
+  "firstName": "",
+  "lastName": "Kléber",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "marcelinho-1865",
+  "firstName": "",
+  "lastName": "Marcelinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "paulo-miranda-1865",
+  "firstName": "Paulo",
+  "lastName": "Miranda",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "gilberto-1865",
+  "firstName": "",
+  "lastName": "Gilberto",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "amaral-1865",
+  "firstName": "",
+  "lastName": "Amaral",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "alex-oliveira-1865",
+  "firstName": "Alex",
+  "lastName": "Oliveira",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth not sourced (the Wikidata label search returned no unambiguous man with a Corinthians / Vasco entry, or an ambiguous pair): placeholder."
+ },
+ {
+  "id": "ricardinho-1976",
+  "firstName": "",
+  "lastName": "Ricardinho",
+  "born": "1976-05-23",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/Ricardinho_(footballer,_born_May_1976)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool."
  }
 ]

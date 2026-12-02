@@ -3857,5 +3857,370 @@
    "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
   ],
   "notes": "R-251: 2002 CONCACAF Gold Cup (Rose Bowl, Pasadena, and Orange Bowl, Miami; 18 Jan-2 Feb 2002; 12 group, 4 quarter-final, 2 semi-final, third-place and final matches): 1 United States (second title), 2 Costa Rica, 3 Canada, 4 South Korea. Ecuador was an invited South American side: its two group matches (v Haiti, v Canada) are not staged, nor Group D's table. Group tables A-C computed from the staged matches at 3 points a win (agree with the printed ones): Group A: Mexico 2 2 0 0 4-1 6; El Salvador 2 1 0 1 1-1 3; Guatemala 2 0 0 2 1-4 0 Group B: United States 2 2 0 0 3-1 6; South Korea 2 0 1 1 1-2 1; Cuba 2 0 1 1 0-1 1 Group C: Costa Rica 2 1 1 0 3-1 4; Martinique 2 1 0 1 1-2 3; Trinidad and Tobago 2 0 1 1 1-2 1 Group D: Canada 1 1 0 0 2-0 3; Haiti 1 0 0 1 0-2 0 (columns P W D L GF-GA Pts). In Group D Canada, Haiti and Ecuador ended level on 3 points; the page gives no tiebreak explanation."
+ },
+ {
+  "id": "press-2000-0105-fifa-club-world-championship-2000-group-a-real-madrid-al-nassr",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-05",
+  "effective": "2000-01-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0105-fifa-club-world-championship-2000-group-a-real-madrid-al-nassr",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-05: Real Madrid 3-1 Al-Nassr at Morumbi, Sao Paulo. Att. 12,000. Ref. Oscar Ruiz (Colombia). Goals: Real Madrid: Anelka 21', Raul 61', Savio 69' (pen.). Al-Nassr: Al-Bishi 45+1' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0105-fifa-club-world-championship-2000-group-a-corinthians-raja-casablanca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-05",
+  "effective": "2000-01-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0105-fifa-club-world-championship-2000-group-a-corinthians-raja-casablanca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-05: Corinthians 2-0 Raja Casablanca at Morumbi, Sao Paulo. Att. 23,000. Ref. Stefano Braschi (Italy). Goals: Corinthians: Luizao 50', Fabio Luciano 64'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0107-fifa-club-world-championship-2000-group-a-real-madrid-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-07",
+  "effective": "2000-01-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0107-fifa-club-world-championship-2000-group-a-real-madrid-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-07: Real Madrid 2-2 Corinthians at Morumbi, Sao Paulo. Att. 55,000. Ref. William Mattus (Costa Rica). Goals: Real Madrid: Anelka 19', 71'. Corinthians: Edilson 28', 64'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0107-fifa-club-world-championship-2000-group-a-raja-casablanca-al-nassr",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-07",
+  "effective": "2000-01-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0107-fifa-club-world-championship-2000-group-a-raja-casablanca-al-nassr",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-07: Raja Casablanca 3-4 Al-Nassr at Morumbi, Sao Paulo. Att. 3,000. Ref. Derek Rugg (New Zealand). Goals: Raja Casablanca: Al-Bishi 25' (own goal, as printed), El Moubarki 67', El Karkouri 73'. Al-Nassr: Al-Amin 4', Bahja 49', Al-Bishi 51', Saib 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0110-fifa-club-world-championship-2000-group-a-real-madrid-raja-casablanca",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-10",
+  "effective": "2000-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0110-fifa-club-world-championship-2000-group-a-real-madrid-raja-casablanca",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-10: Real Madrid 3-2 Raja Casablanca at Morumbi, Sao Paulo. Att. 18,000. Ref. Horacio Elizondo (Argentina). Goals: Real Madrid: Hierro 49', Morientes 53', Geremi 88'. Raja Casablanca: Achami 28', Moustaoudia 59'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0110-fifa-club-world-championship-2000-group-a-al-nassr-corinthians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-10",
+  "effective": "2000-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0110-fifa-club-world-championship-2000-group-a-al-nassr-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group A, 2000-01-10: Al-Nassr 0-2 Corinthians at Morumbi, Sao Paulo. Att. 31,000. Ref. Dick Jol (Netherlands). Goals: Corinthians: Ricardinho 24', Rincon 81'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0106-fifa-club-world-championship-2000-group-b-manchester-united-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-06",
+  "effective": "2000-01-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0106-fifa-club-world-championship-2000-group-b-manchester-united-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-06: Manchester United 1-1 Necaxa at Maracana, Rio de Janeiro. Att. 50,000. Ref. Horacio Elizondo (Argentina). Goals: Manchester United: Yorke 81'. Necaxa: Montecinos 14'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0106-fifa-club-world-championship-2000-group-b-vasco-da-gama-south-melbourne",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-06",
+  "effective": "2000-01-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0106-fifa-club-world-championship-2000-group-b-vasco-da-gama-south-melbourne",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-06: Vasco da Gama 2-0 South Melbourne at Maracana, Rio de Janeiro. Att. 66,000. Ref. Dick Jol (Netherlands). Goals: Vasco da Gama: Felipe 53', Edmundo 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0108-fifa-club-world-championship-2000-group-b-manchester-united-vasco-da-gama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-08",
+  "effective": "2000-01-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0108-fifa-club-world-championship-2000-group-b-manchester-united-vasco-da-gama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-08: Manchester United 1-3 Vasco da Gama at Maracana, Rio de Janeiro. Att. 73,000. Ref. Saad Mane (Kuwait). Goals: Manchester United: Butt 81'. Vasco da Gama: Romario 24', 26', Edmundo 43'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0108-fifa-club-world-championship-2000-group-b-south-melbourne-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-08",
+  "effective": "2000-01-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0108-fifa-club-world-championship-2000-group-b-south-melbourne-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-08: South Melbourne 1-3 Necaxa at Maracana, Rio de Janeiro. Att. 5,000. Ref. Falla Ndoye (Senegal). Goals: South Melbourne: Anastasiadis 45+2'. Necaxa: Montecinos 19' (pen.), Delgado 29', Cabrera 79' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0111-fifa-club-world-championship-2000-group-b-manchester-united-south-melbourne",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-11",
+  "effective": "2000-01-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0111-fifa-club-world-championship-2000-group-b-manchester-united-south-melbourne",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-11: Manchester United 2-0 South Melbourne at Maracana, Rio de Janeiro. Att. 25,000. Ref. Stefano Braschi (Italy). Goals: Manchester United: Fortune 8', 20'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0111-fifa-club-world-championship-2000-group-b-necaxa-vasco-da-gama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-11",
+  "effective": "2000-01-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0111-fifa-club-world-championship-2000-group-b-necaxa-vasco-da-gama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Group B, 2000-01-11: Necaxa 1-2 Vasco da Gama at Maracana, Rio de Janeiro. Att. 45,000. Ref. Oscar Ruiz (Colombia). Goals: Necaxa: Aguinaga 5'. Vasco da Gama: Odvan 14', Romario 69'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0114-fifa-club-world-championship-2000-third-place-real-madrid-necaxa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-14",
+  "effective": "2000-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0114-fifa-club-world-championship-2000-third-place-real-madrid-necaxa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship in Brazil (5-14 January 2000), Third place, 2000-01-14: Real Madrid 1-1 Necaxa at Maracana, Rio de Janeiro. Att. 35,000. Ref. Oscar Ruiz (Colombia). Goals: Real Madrid: Raul 15'. Necaxa: Delgado 58'. After extra time (17:00 kick-off); Necaxa won the shoot-out 4-3. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0114-fifa-club-world-championship-2000-final-corinthians-vasco-da-gama",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-14",
+  "effective": "2000-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0114-fifa-club-world-championship-2000-final-corinthians-vasco-da-gama",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship final, 14 Jan 2000, 20:00, Maracana, Rio de Janeiro: Corinthians 0-0 Vasco da Gama after extra time, Corinthians won 4-3 on penalties. Att. 73,000. Ref. Dick Jol (Netherlands); assistants Jens Larsen (Denmark), Fernando Cresci (Uruguay); fourth official William Mattus (Costa Rica). Shoot-out as the final page lists it (alternating order assumed by the read): Rincon (COR) scored, Romario (VAS) scored, Fernando Baiano (COR) scored, Alex Oliveira (VAS) scored, Luizao (COR) scored, Gilberto (VAS) missed, Edu (COR) scored, Viola (VAS) scored, Marcelinho (COR) missed, Edmundo (VAS) missed. Corinthians (manager Oswaldo de Oliveira): Dida (1); Indio (2); Adilson Batista (3); Fabio Luciano (16); Kleber (6); Vampeta (5, off 91'); Freddy Rincon (8, captain); Marcelinho (7); Ricardinho (11, off 46'); Edilson (10, off 113'); Luizao (9); substitutes Edu (20) on 46', Gilmar Fuba (23) on 91', Fernando Baiano (17) on 113'. Cards: Rincon 43', Adilson Batista 75', Indio 97', Luizao 113'. Vasco da Gama (manager Antonio Lopes): Helton (12); Paulo Miranda (15); Odvan (3); Mauro Galvao (4); Gilberto (13); Amaral (5); Juninho Pernambucano (8, off 96'); Felipe (6, off 102'); Ramon Menezes (9, off 111'); Edmundo (10, captain); Romario (11); substitutes Viola (19) on 96', Alex Oliveira (23) on 102', Donizete (7) on 111'. Cards: Ramon Menezes 16', Amaral 33', Paulo Miranda 54', Edmundo 98'. Person ids Corinthians: dida-1865, indio-1865, adilson-batista-1968, fabio-luciano-1975, kleber-1865, vampeta-1974, freddy-rincon-1966, marcelinho-1865, ricardinho-1976, edilson-1970, luizao-1865, edu-1978, gilmar-fuba-1975, fernando-baiano-1979; Vasco da Gama: helton-1978, paulo-miranda-1865, odvan-1865, mauro-galvao-1961, gilberto-1865, amaral-1865, juninho-pernambucano-1975, felipe-1865, ramon-menezes-1865, edmundo-1971, romario-1966, viola-1969, alex-oliveira-1865, donizete-1865. Man of the match not listed on the page. Names and numbers as printed on the final page (a model's read); the main tournament page prints no line-ups."
+ },
+ {
+  "id": "press-2000-0114-fifa-club-world-championship-2000-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-14",
+  "effective": "2000-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "spain",
+    "mexico",
+    "england",
+    "saudi-arabia",
+    "morocco",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0114-fifa-club-world-championship-2000-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship"
+  ],
+  "notes": "R-251: 2000 FIFA Club World Championship (Brazil, 5-14 Jan 2000, eight clubs, 14 matches, 43 goals, attendance 514,000): champions Corinthians (CONMEBOL host, 1998 Brasileirao winners), runners-up Vasco da Gama (1998 Copa Libertadores), third Necaxa (1999 CONCACAF Champions' Cup), fourth Real Madrid (1998 Intercontinental Cup). Others: Manchester United (1998-99 Champions League), Al-Nassr (1998 Asian Super Cup), Raja Casablanca (1999 CAF Champions League), South Melbourne (1999 Oceania Club Championship). Group tables computed from the staged matches at 3 points a win (agree with the printed ones; Group A Corinthians first on 7 points with Real Madrid level, Group B Necaxa ahead of Manchester United on 4 points as printed): Group A: Corinthians 3 2 1 0 6-2 7; Real Madrid 3 2 1 0 8-5 7; Al-Nassr 3 1 0 2 5-8 3; Raja Casablanca 3 0 0 3 5-9 0 Group B: Vasco da Gama 3 3 0 0 7-2 9; Necaxa 3 1 1 1 5-4 4; Manchester United 3 1 1 1 4-4 4; South Melbourne 3 0 0 3 1-7 0 (columns P W D L GF-GA Pts). Prize money: Corinthians 6M, Vasco 5M, Necaxa 4M, Real Madrid 3M, others 2.5M (USD). Best player Edilson, best goalkeeper Dida (Corinthians); top scorers Romario and Anelka (3 each); Fair Play Award Al-Nassr. Man of the final: not listed."
  }
 ]
