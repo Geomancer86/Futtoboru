@@ -7201,5 +7201,16 @@
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
     ],
     "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "dan-petrescu-1967",
+    "drop": "dan-petrescu-steaua-bucuresti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final"
+    ],
+    "notes": "PM (R-231 fold): same birth date 1967-12-22; Steaua 1989 final, Romania 1994, Chelsea 1998 — one career.",
+    "applied": true
   }
 ]

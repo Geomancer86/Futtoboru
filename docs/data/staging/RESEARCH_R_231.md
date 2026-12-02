@@ -34,3 +34,23 @@ All 16 tables: W+D+L = 42 (Premier League 1994-95 and the 22-club Third Division
 1. Scotland, Wales and Ireland 1994-98 (Scottish Premier Division, Scottish Cup and League Cup finals, internationals incl. Euro 96).
 2. Euro 96 non-England matches and the English clubs' remaining European ties 1994-98 (Arsenal, Chelsea, Liverpool, Aston Villa, Leeds) with per-leg scores.
 3. Grounds of the period: Riverside, Stadium of Light, Reebok, Pride Park, McAlpine; all-seater rebuilding.
+
+## Fold (R-231, 2026-12-02)
+- `incoming/R-231/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 81 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 126 new, 0 identical, 8 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1994-95/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1995-96/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1996-97/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1997-98/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `daniel-amokachi-1972` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ed-de-goey-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frode-grodas-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gary-kelly-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gianfranco-zola-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jason-mcateer-1971` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marc-overmars-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `phil-babb-1970` differs from the top-level record (top-level kept, sources/notes merged)
