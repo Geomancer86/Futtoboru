@@ -237,9 +237,16 @@
       "neil-mccallum-1868",
       "alex-higgins-1863",
       "tinsley-lindley-1865",
-      "frank-burton-1865"
+      "frank-burton-1865",
+      "bill-brown-1865",
+      "jack-earp-1865",
+      "adam-scott-1865",
+      "thomas-jeacock-1865",
+      "tich-smith-1865",
+      "alexander-rowan-1865",
+      "arthur-shaw-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1890/Nottingham_Forest.html (only the players that page lists)."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1890/Nottingham_Forest.html (only the players that page lists). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189101031.html"
   },
   {
     "club": "rangers",
@@ -405,9 +412,10 @@
       "davie-ross-1865",
       "john-stirling-1865",
       "john-waterston-1865",
-      "caury-lumsden-1865"
+      "caury-lumsden-1865",
+      "robert-boyd-1867"
     ],
-    "notes": "Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/scores/games/189008161.html, https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189008301.html, https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189101241.html (and 15 more match pages)."
+    "notes": "Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/scores/games/189008161.html, https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189008301.html, https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189101241.html (and 15 more match pages). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html, https://londonhearts.com/scores/games/189101011.html, https://londonhearts.com/scores/games/189101021.html, https://londonhearts.com/scores/games/189101031.html, https://londonhearts.com/scores/games/189103301.html"
   },
   {
     "club": "celtic",
@@ -728,5 +736,32 @@
       "arthur-wharton-1865"
     ],
     "notes": "Wharton at Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Midland League 7th. Nobody else sourced for the season."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-quigley-1865",
+      "sandy-mcmahon-1870",
+      "james-blessington-1865-2",
+      "james-mcghee-1865-2"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "edmund-bee-1865",
+      "peter-connolly-1865",
+      "william-stewart-1865",
+      "bill-julian-1865",
+      "albert-christmas-1865",
+      "david-howat-1865",
+      "humphrey-barbour-1865",
+      "david-h-gloak-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189103301.html"
   }
 ]

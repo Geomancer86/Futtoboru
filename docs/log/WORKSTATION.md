@@ -264,3 +264,4 @@
 - 2026-12-01 · MERGE · R-01b @ 50b4783a (7 merges, 61 corrections) and R-23 @ 6f4d7344 (8 grounds, 26 fixes), folded. Tool fix: fold keyed correction rows by (kind,id,field) and dropped a second value for the same field (R-23 lost 5, R-11/R-27/R-30 1 each); now keyed with the value too, the lost rows re-folded from the lane branches and applied. validate_staging 0 errors. CLAIM R-26, R-28.
 - 2026-12-01 · MERGE · R-25 @ 8d9461e0, folded (35 corrections) · non-League squads + 1891 census; validate_staging 0 errors. CLAIM R-29 `ws/R-R-29`.
 - 2026-12-01 · MERGE · R-28 @ c720b3ea, folded (62 corrections) · Hungary, Chile, South Africa, Canada, USA; validate_staging 0 errors. CLAIM R-31 `ws/R-R-31` 1892-93 squads.
+- 2026-12-01 · MERGE · R-26 @ ca758798, folded · 204 men from londonhearts line-ups, squads 1888-93; validate_staging 0 errors. Told R-29 that queens-park/hibernian/royal-arsenal now exist (enrich via corrections). CLAIM R-32 `ws/R-R-32` Argentina 6.

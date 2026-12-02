@@ -51,3 +51,26 @@ Model: Sonnet, about 1.5 hours. Normal fetch tool only; no blocks met.
 1. R-26b: the unread Hearts pages of 1888-89, 1889-90, 1892-93 (minor clubs, cup ties) plus 1890-92 non-League opponents; Wikipedia births for the Hearts regulars.
 2. Hearts 1893-94 onward (the club's own seasons are the best-documented source found for Scotland).
 3. Irish pass via Linfield and Distillery club-history sites in another lane when the fetch tool reaches them (R-09 and R-26 found none).
+
+## Fold (R-26, 2026-12-01)
+- `incoming/R-26/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 204 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_squad_additions_1888-89.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 1 new, 0 identical, 8 differing, 8 squads unioned
+- `seasons/1890-91/squads.json`: 2 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1892-93/squads.json`: 14 new, 0 identical, 2 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1889-90/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `dumbarton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `st-mirren` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `third-lanark` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `vale-of-leven` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `celtic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `leith-athletic` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `heart-of-midlothian` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
