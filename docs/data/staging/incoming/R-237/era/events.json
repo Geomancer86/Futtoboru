@@ -892,5 +892,2747 @@
    "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament"
   ],
   "notes": "R-237: 1996 Atlanta Olympic women's football, the first women's Olympic tournament, as one entry: gold United States, silver China, bronze Norway, fourth Brazil. Group winners: Group E China, Group F Norway. Top scorers (4 goals each): Pretinha (BRA), Ann Kristin Aaronaes (NOR), Linda Medalen (NOR). Group-stage matches were not read (gap)."
+ },
+ {
+  "id": "press-1996-0113-afcon-1996-group-a-south-africa-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-13",
+  "effective": "1996-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0113-afcon-1996-group-a-south-africa-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-13: South Africa 3-0 Cameroon at FNB Stadium, Johannesburg. Att. 75,000. Goals: Masinga 15', Williams 37', Moshoeu 55'. Ref. Said Belqola (Morocco)."
+ },
+ {
+  "id": "press-1996-0115-afcon-1996-group-a-egypt-angola",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-15",
+  "effective": "1996-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "angola"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0115-afcon-1996-group-a-egypt-angola",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-15: Egypt 2-1 Angola at FNB Stadium, Johannesburg. Att. 6,000. Goals: El-Kass 30', 33' (EGY); Quinzinho 77' (ANG). Ref. Sidi Bekaye Magassa (Mali)."
+ },
+ {
+  "id": "press-1996-0118-afcon-1996-group-a-cameroon-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-18",
+  "effective": "1996-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0118-afcon-1996-group-a-cameroon-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-18: Cameroon 2-1 Egypt at FNB Stadium, Johannesburg. Att. 4,000. Goals: Omam-Biyik 36' pen., Tchami 59' (CMR); Maher 48' (EGY). Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1996-0120-afcon-1996-group-a-south-africa-angola",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-20",
+  "effective": "1996-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "angola"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0120-afcon-1996-group-a-south-africa-angola",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-20: South Africa 1-0 Angola at FNB Stadium, Johannesburg. Att. 28,000. Goals: Williams 57'. Ref. Fethi Boucetta (Tunisia)."
+ },
+ {
+  "id": "press-1996-0124-afcon-1996-group-a-south-africa-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-24",
+  "effective": "1996-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0124-afcon-1996-group-a-south-africa-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-24: South Africa 0-1 Egypt at FNB Stadium, Johannesburg. Att. 20,000. Goals: El-Kass 7'. Ref. Lucien Bouchardeau (Niger)."
+ },
+ {
+  "id": "press-1996-0124-afcon-1996-group-a-angola-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-24",
+  "effective": "1996-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0124-afcon-1996-group-a-angola-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group A, 1996-01-24: Angola 3-3 Cameroon at Kings Park Stadium, Durban. Att. 6,000. Goals: Joni 38' pen., Paulao 57', Quinzinho 80' (ANG); Omam-Biyik 25', Mouyeme 82', Vicente 90' own goal (CMR). Ref. Mohamed Kouradji (Algeria)."
+ },
+ {
+  "id": "press-1996-0114-afcon-1996-group-b-zambia-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-14",
+  "effective": "1996-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0114-afcon-1996-group-b-zambia-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-14: Zambia 0-0 Algeria at Free State Stadium, Bloemfontein. Att. 9,000. No goals. Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1996-0115-afcon-1996-group-b-sierra-leone-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-15",
+  "effective": "1996-01-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sierra-leone",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0115-afcon-1996-group-b-sierra-leone-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-15: Sierra Leone 2-1 Burkina Faso at Free State Stadium, Bloemfontein. Att. 1,500. Goals: Sessay 11', Kallon 89' (SLE); Ouedraogo 74' (BFA). Ref. Okoampa (Ghana)."
+ },
+ {
+  "id": "press-1996-0118-afcon-1996-group-b-algeria-sierra-leone",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-18",
+  "effective": "1996-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "sierra-leone"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0118-afcon-1996-group-b-algeria-sierra-leone",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-18: Algeria 2-0 Sierra Leone at Free State Stadium, Bloemfontein. Att. 1,500. Goals: Mecabih 41', 63'. Ref. Ian McLeod (South Africa)."
+ },
+ {
+  "id": "press-1996-0120-afcon-1996-group-b-zambia-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-20",
+  "effective": "1996-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0120-afcon-1996-group-b-zambia-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-20: Zambia 5-1 Burkina Faso at Free State Stadium, Bloemfontein. Att. 2,000. Goals: Malitoli 18', K. Bwalya 24', 35', Lota 44', J. Bwalya 45' (ZAM); Y. Traore 53' (BFA). Ref. Masayoshi Okada (Japan)."
+ },
+ {
+  "id": "press-1996-0124-afcon-1996-group-b-algeria-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-24",
+  "effective": "1996-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0124-afcon-1996-group-b-algeria-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-24: Algeria 2-1 Burkina Faso at EPRU Stadium, Port Elizabeth. Att. 180. Goals: Lounici 2', Dziri 75' (ALG); Zongo 83' (BFA). Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1996-0124-afcon-1996-group-b-zambia-sierra-leone",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-24",
+  "effective": "1996-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "sierra-leone"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0124-afcon-1996-group-b-zambia-sierra-leone",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group B, 1996-01-24: Zambia 4-0 Sierra Leone at Free State Stadium, Bloemfontein. Att. 200. Goals: K. Bwalya 2', 9', 84', Malitoli 87'. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1996-0116-afcon-1996-group-c-gabon-liberia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-16",
+  "effective": "1996-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "gabon",
+    "liberia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0116-afcon-1996-group-c-gabon-liberia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group C, 1996-01-16: Gabon 1-2 Liberia at Kings Park Stadium, Durban. Att. 5,000. Goals: Nzeng 59' (GAB); Sebwe 5' pen., Sarr 54' (LBR). Ref. Gamal Al-Ghandour (Egypt)."
+ },
+ {
+  "id": "press-1996-0119-afcon-1996-group-c-gabon-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-19",
+  "effective": "1996-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "gabon",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0119-afcon-1996-group-c-gabon-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group C, 1996-01-19: Gabon 2-0 Zaire at Kings Park Stadium, Durban. Att. 4,000. Goals: Mackaya 21' pen., Bekogo 34'. Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1996-0125-afcon-1996-group-c-zaire-liberia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-25",
+  "effective": "1996-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "liberia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0125-afcon-1996-group-c-zaire-liberia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group C, 1996-01-25: Zaire 2-0 Liberia at FNB Stadium, Johannesburg. Att. 3,000. Goals: Lukaku 5' pen., Essende 72'. Ref. Said Belqola (Morocco)."
+ },
+ {
+  "id": "press-1996-0114-afcon-1996-group-d-ghana-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-14",
+  "effective": "1996-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0114-afcon-1996-group-d-ghana-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-14: Ghana 2-0 Ivory Coast at EPRU Stadium, Port Elizabeth. Att. 8,000. Goals: Yeboah 20', Pele 70'. Ref. Masayoshi Okada (Japan)."
+ },
+ {
+  "id": "press-1996-0116-afcon-1996-group-d-tunisia-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-16",
+  "effective": "1996-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0116-afcon-1996-group-d-tunisia-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-16: Tunisia 1-1 Mozambique at EPRU Stadium, Port Elizabeth. Att. 1,000. Goals: Berkhissa 24' (TUN); Tico-Tico 4' (MOZ). Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1996-0119-afcon-1996-group-d-ghana-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-19",
+  "effective": "1996-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0119-afcon-1996-group-d-ghana-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-19: Ghana 2-1 Tunisia at EPRU Stadium, Port Elizabeth. Att. 1,000. Goals: Pele 50', Akonnor 77' (GHA); Ben Younes 72' (TUN). Ref. Petros Mathabela (South Africa)."
+ },
+ {
+  "id": "press-1996-0121-afcon-1996-group-d-ivory-coast-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-21",
+  "effective": "1996-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0121-afcon-1996-group-d-ivory-coast-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-21: Ivory Coast 1-0 Mozambique at EPRU Stadium, Port Elizabeth. Att. 500. Goals: Tiehi 32'. Ref. Gamal Al-Ghandour (Egypt)."
+ },
+ {
+  "id": "press-1996-0125-afcon-1996-group-d-tunisia-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-25",
+  "effective": "1996-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0125-afcon-1996-group-d-tunisia-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-25: Tunisia 3-1 Ivory Coast at EPRU Stadium, Port Elizabeth. Att. 1,000. Goals: Ben Younes 32', 38', Ben Hassen 48' (TUN); M. Traore 84' (CIV). Ref. Sidi Bekaye Magassa (Mali)."
+ },
+ {
+  "id": "press-1996-0125-afcon-1996-group-d-ghana-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-25",
+  "effective": "1996-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0125-afcon-1996-group-d-ghana-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Group D, 1996-01-25: Ghana 2-0 Mozambique at Free State Stadium, Bloemfontein. Att. 3,500. Goals: Pele 42', Aboagye 68'. Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1996-0127-afcon-1996-quarter-final-south-africa-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-27",
+  "effective": "1996-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0127-afcon-1996-quarter-final-south-africa-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Quarter-final, 1996-01-27: South Africa 2-1 Algeria at FNB Stadium, Johannesburg. Att. 80,000. Goals: Fish 72', Moshoeu 85' (RSA); Lazizi 84' (ALG). Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1996-0127-afcon-1996-quarter-final-zambia-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-27",
+  "effective": "1996-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0127-afcon-1996-quarter-final-zambia-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Quarter-final, 1996-01-27: Zambia 3-1 Egypt at Free State Stadium, Bloemfontein. Att. 8,500. Goals: Litana 58', Mutale 65', Lota 76' (ZAM); S. Kamouna 43' (EGY). Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1996-0128-afcon-1996-quarter-final-gabon-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-28",
+  "effective": "1996-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "gabon",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0128-afcon-1996-quarter-final-gabon-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Quarter-final, 1996-01-28: Gabon 1-1 Tunisia at Kings Park Stadium, Durban. Att. 4,000. Goals: Mackaya 16' (GAB); Baya 10' (TUN). Ref. Lim Kee Chong (Mauritius). After extra time; Tunisia won 4-1 on penalties (Gabon: Bekogo scored, Mackaya and Ngoma missed; Tunisia: Sellimi, Fekhi, Ben Slimane, El Ouaer scored)."
+ },
+ {
+  "id": "press-1996-0128-afcon-1996-quarter-final-ghana-zaire",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-28",
+  "effective": "1996-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0128-afcon-1996-quarter-final-ghana-zaire",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Quarter-final, 1996-01-28: Ghana 1-0 Zaire at EPRU Stadium, Port Elizabeth. Att. 8,000. Goals: Yeboah 22'. Ref. Sidi Bekaye Magassa (Mali)."
+ },
+ {
+  "id": "press-1996-0131-afcon-1996-semi-final-south-africa-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-31",
+  "effective": "1996-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0131-afcon-1996-semi-final-south-africa-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Semi-final, 1996-01-31: South Africa 3-0 Ghana at FNB Stadium, Johannesburg. Att. 75,000. Goals: Moshoeu 22', 87', Bartlett 46'. Ref. Gamal Al-Ghandour (Egypt)."
+ },
+ {
+  "id": "press-1996-0131-afcon-1996-semi-final-zambia-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-31",
+  "effective": "1996-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0131-afcon-1996-semi-final-zambia-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Semi-final, 1996-01-31: Zambia 2-4 Tunisia at Kings Park Stadium, Durban. Att. 5,000. Goals: Lota 68', Makasa 90' (ZAM); Sellimi 16', 85' pen., Baya 20', Ghodhbane 47' (TUN). Ref. Lucien Bouchardeau (Niger)."
+ },
+ {
+  "id": "press-1996-0203-afcon-1996-third-place-ghana-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-02-03",
+  "effective": "1996-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0203-afcon-1996-third-place-ghana-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Third place, 1996-02-03: Ghana 0-1 Zambia at FNB Stadium, Johannesburg. Att. 80,000. Goals: J. Bwalya 51'. Ref. Omer Yengo (Republic of the Congo)."
+ },
+ {
+  "id": "press-1996-0203-afcon-1996-final-south-africa-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-02-03",
+  "effective": "1996-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0203-afcon-1996-final-south-africa-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations (South Africa, 13 January to 3 February 1996; South Africa replaced Kenya as host), Final, 1996-02-03: South Africa 2-0 Tunisia at FNB Stadium, Johannesburg. Att. 80,000. Goals: Mark Williams 73', 75'. Ref. Charles Masembe (Uganda). South Africa won its first title. Line-ups not printed in the section read."
+ },
+ {
+  "id": "press-1996-0203-afcon-1996-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-02-03",
+  "effective": "1996-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "tunisia",
+    "zambia",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0203-afcon-1996-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1996 African Cup of Nations, final standings and group tables. Champions South Africa (first title), runners-up Tunisia, third Zambia, fourth Ghana. Top scorer Kalusha Bwalya (Zambia) 5; 4 goals Moshoeu and Mark Williams (RSA); 3 goals Abedi Pele, El-Kass, Ben Younes, Lota. 29 matches, 78 goals as printed. Nigeria withdrew under pressure (Abacha) and its three Group C matches (Zaire, Liberia, Gabon) were cancelled, leaving 15 teams; Group C had three teams. Printed tables: A South Africa 6 (4:1), Egypt 6 (4:3), Cameroon 4, Angola 1; B Zambia 7 (9:1), Algeria 7 (4:1), Sierra Leone 3, Burkina Faso 0; C Gabon 3 (3:2), Zaire 3 (2:2), Liberia 3 (2:3); D Ghana 9, Tunisia 4, Ivory Coast 3, Mozambique 1. Group tables recomputed in code from the staged scores (3 points a win; team P-W-D-L GF:GA Pts, order points, goal difference, goals for): Group A: South Africa 3-2-0-1 4:1 6 ; Egypt 3-2-0-1 4:3 6 ; Cameroon 3-1-1-1 5:7 4 ; Angola 3-0-1-2 4:6 1 | Group B: Zambia 3-2-1-0 9:1 7 ; Algeria 3-2-1-0 4:1 7 ; Sierra Leone 3-1-0-2 2:7 3 ; Burkina Faso 3-0-0-3 3:9 0 | Group C: Gabon 2-1-0-1 3:2 3 ; Zaire 2-1-0-1 2:2 3 ; Liberia 2-1-0-1 2:3 3 | Group D: Ghana 3-3-0-0 6:1 9 ; Tunisia 3-1-1-1 5:4 4 ; Ivory Coast 3-1-0-2 2:5 3 ; Mozambique 3-0-1-2 1:4 1."
+ },
+ {
+  "id": "press-1998-0207-afcon-1998-group-a-burkina-faso-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-07",
+  "effective": "1998-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0207-afcon-1998-group-a-burkina-faso-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-07: Burkina Faso 0-1 Cameroon at Stade du 4 Aout, Ouagadougou. Att. 30,000. Goals: Tchami 20'. Ref. Gamal Al-Ghandour (Egypt)."
+ },
+ {
+  "id": "press-1998-0208-afcon-1998-group-a-algeria-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-08",
+  "effective": "1998-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0208-afcon-1998-group-a-algeria-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-08: Algeria 0-1 Guinea at Stade Municipal, Ouagadougou. Att. 3,000. Goals: Oulare 19'. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1998-0211-afcon-1998-group-a-cameroon-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-11",
+  "effective": "1998-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0211-afcon-1998-group-a-cameroon-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-11: Cameroon 2-2 Guinea at Stade Municipal, Ouagadougou. Att. 2,000. Goals: Tchami 9', Wome 44' (CMR); Oulare 46', 77' (GUI). Ref. Young-Joo Kim (South Korea)."
+ },
+ {
+  "id": "press-1998-0211-afcon-1998-group-a-burkina-faso-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-11",
+  "effective": "1998-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0211-afcon-1998-group-a-burkina-faso-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-11: Burkina Faso 2-1 Algeria at Stade du 4 Aout, Ouagadougou. Att. 35,000. Goals: K. Ouedraogo 65' pen., Traore 77' (BFA); Saib 82' pen. (ALG). Ref. Pierre Mounguegui (Gabon)."
+ },
+ {
+  "id": "press-1998-0215-afcon-1998-group-a-burkina-faso-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-15",
+  "effective": "1998-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0215-afcon-1998-group-a-burkina-faso-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-15: Burkina Faso 1-0 Guinea at Stade du 4 Aout, Ouagadougou. Att. 40,000. Goals: Kambou 85'. Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1998-0215-afcon-1998-group-a-cameroon-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-15",
+  "effective": "1998-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0215-afcon-1998-group-a-cameroon-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group A, 1998-02-15: Cameroon 2-1 Algeria at Stade Municipal, Ouagadougou. Att. 1,000. Goals: Job 47', Tchami 65' (CMR); Dziri 40' (ALG). Ref. Kine Tibebu (Ethiopia)."
+ },
+ {
+  "id": "press-1998-0209-afcon-1998-group-b-dr-congo-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-09",
+  "effective": "1998-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0209-afcon-1998-group-b-dr-congo-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-09: DR Congo 2-1 Togo at Stade Municipal, Ouagadougou. Att. 4,000. Goals: Tondelua 57' pen., 73' pen. (COD); Tchangai 90' (TOG). Ref. Said Belqola (Morocco)."
+ },
+ {
+  "id": "press-1998-0209-afcon-1998-group-b-ghana-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-09",
+  "effective": "1998-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0209-afcon-1998-group-b-ghana-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-09: Ghana 2-0 Tunisia at Stade du 4 Aout, Ouagadougou. Att. 12,000. Goals: Nyarko 8', Gargo 90'. Ref. Ian McLeod (South Africa)."
+ },
+ {
+  "id": "press-1998-0212-afcon-1998-group-b-tunisia-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-12",
+  "effective": "1998-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0212-afcon-1998-group-b-tunisia-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-12: Tunisia 2-1 DR Congo at Stade Municipal, Ouagadougou. Att. 1,000. Goals: Ben Slimane 31', Tlemcani 76' (TUN); Kimoto 36' (COD). Ref. Kine Tibebu (Ethiopia)."
+ },
+ {
+  "id": "press-1998-0212-afcon-1998-group-b-togo-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-12",
+  "effective": "1998-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "togo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0212-afcon-1998-group-b-togo-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-12: Togo 2-1 Ghana at Stade du 4 Aout, Ouagadougou. Att. 3,000. Goals: Dote 26', Kader 90' (TOG); Johnson 83' pen. (GHA). Ref. Omer Yengo (Congo)."
+ },
+ {
+  "id": "press-1998-0216-afcon-1998-group-b-dr-congo-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-16",
+  "effective": "1998-02-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0216-afcon-1998-group-b-dr-congo-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-16: DR Congo 1-0 Ghana at Stade du 4 Aout, Ouagadougou. Att. 3,000. Goals: Kisombe 77'. Ref. Young-Joo Kim (South Korea)."
+ },
+ {
+  "id": "press-1998-0216-afcon-1998-group-b-tunisia-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-16",
+  "effective": "1998-02-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0216-afcon-1998-group-b-tunisia-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group B, 1998-02-16: Tunisia 3-1 Togo at Stade Municipal, Ouagadougou. Att. 800. Goals: Tlemcani 9', Ben Slimane 12', Gabsi 80' (TUN); Assignon 4' pen. (TOG). Ref. Pierre Mounguegui (Gabon)."
+ },
+ {
+  "id": "press-1998-0208-afcon-1998-group-c-south-africa-angola",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-08",
+  "effective": "1998-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "angola"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0208-afcon-1998-group-c-south-africa-angola",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-08: South Africa 0-0 Angola at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 20,000. No goals. Ref. Sidi Bekaye Magassa (Mali)."
+ },
+ {
+  "id": "press-1998-0208-afcon-1998-group-c-ivory-coast-namibia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-08",
+  "effective": "1998-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "namibia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0208-afcon-1998-group-c-ivory-coast-namibia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-08: Ivory Coast 4-3 Namibia at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 20,000. Goals: Tiehi 2', 39', Bakayoko 34', Diabate 83' (CIV); Shivute 46', 73', Mannetti 70' (NAM). Ref. Karim Dahou (Algeria)."
+ },
+ {
+  "id": "press-1998-0211-afcon-1998-group-c-ivory-coast-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-11",
+  "effective": "1998-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0211-afcon-1998-group-c-ivory-coast-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-11: Ivory Coast 1-1 South Africa at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 10,000. Goals: Ouattara 88' (CIV); Mkhalele 8' pen. (RSA). Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1998-0212-afcon-1998-group-c-angola-namibia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-12",
+  "effective": "1998-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "angola",
+    "namibia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0212-afcon-1998-group-c-angola-namibia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-12: Angola 3-3 Namibia at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 2,000. Goals: Lazaro 46', Paulo Silva 67' pen., Miguel Pereira 86' (ANG); Uri Khob 20', 51', Nauseb 33' (NAM). Ref. Falla N'Doye (Senegal)."
+ },
+ {
+  "id": "press-1998-0216-afcon-1998-group-c-ivory-coast-angola",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-16",
+  "effective": "1998-02-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "angola"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0216-afcon-1998-group-c-ivory-coast-angola",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-16: Ivory Coast 5-2 Angola at Stade Municipal, Ouagadougou. Att. 4,000. Goals: Guel 8', 23', Tiehi 43', 81' pen., Bakayoko 56' (CIV); Paulo Silva 27', Quinzinho 52' (ANG). Ref. Maxime Camara (Guinea)."
+ },
+ {
+  "id": "press-1998-0216-afcon-1998-group-c-south-africa-namibia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-16",
+  "effective": "1998-02-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "namibia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0216-afcon-1998-group-c-south-africa-namibia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group C, 1998-02-16: South Africa 4-1 Namibia at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 9,500. Goals: McCarthy 8', 11', 19', 21' (RSA); Uutoni 68' (NAM). Ref. Karim Dahou (Algeria)."
+ },
+ {
+  "id": "press-1998-0209-afcon-1998-group-d-morocco-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-09",
+  "effective": "1998-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0209-afcon-1998-group-d-morocco-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-09: Morocco 1-1 Zambia at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 10,000. Goals: Bahja 37' (MAR); Chilumba 87' (ZAM). Ref. Abdul Rahman Al-Zaid (Saudi Arabia)."
+ },
+ {
+  "id": "press-1998-0210-afcon-1998-group-d-egypt-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-10",
+  "effective": "1998-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0210-afcon-1998-group-d-egypt-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-10: Egypt 2-0 Mozambique at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 20,000. Goals: H. Hassan 14', 44'. Ref. Maxime Camara (Guinea)."
+ },
+ {
+  "id": "press-1998-0213-afcon-1998-group-d-egypt-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-13",
+  "effective": "1998-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0213-afcon-1998-group-d-egypt-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-13: Egypt 4-0 Zambia at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 5,000. Goals: H. Hassan 34', 57', 71', Radwan 80'. Ref. Kim Milton Nielsen (Denmark)."
+ },
+ {
+  "id": "press-1998-0213-afcon-1998-group-d-morocco-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-13",
+  "effective": "1998-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0213-afcon-1998-group-d-morocco-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-13: Morocco 3-0 Mozambique at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 3,000. Goals: Chiba 39', El Khattabi 40', Fertout 82'. Ref. Lucien Bouchardeau (Niger)."
+ },
+ {
+  "id": "press-1998-0217-afcon-1998-group-d-zambia-mozambique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-17",
+  "effective": "1998-02-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "mozambique"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0217-afcon-1998-group-d-zambia-mozambique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-17: Zambia 3-1 Mozambique at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 3,000. Goals: Kilambe 16', Bwalya 43', Tembo 73' (ZAM); Avelino 57' (MOZ). Ref. Falla N'Doye (Senegal)."
+ },
+ {
+  "id": "press-1998-0217-afcon-1998-group-d-morocco-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-17",
+  "effective": "1998-02-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0217-afcon-1998-group-d-morocco-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Group D, 1998-02-17: Morocco 1-0 Egypt at Stade Municipal, Ouagadougou. Att. 500. Goals: Hadji 90'. Ref. Kim Milton Nielsen (Denmark)."
+ },
+ {
+  "id": "press-1998-0220-afcon-1998-quarter-final-cameroon-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-20",
+  "effective": "1998-02-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0220-afcon-1998-quarter-final-cameroon-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Quarter-final, 1998-02-20: Cameroon 0-1 DR Congo at Stade General Aboubacar Sangoule Lamizana, Bobo-Dioulasso. Att. 5,000. Goals: Tondelua 30'. Ref. Abdul Rahman Al-Zaid (Saudi Arabia)."
+ },
+ {
+  "id": "press-1998-0221-afcon-1998-quarter-final-tunisia-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-21",
+  "effective": "1998-02-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0221-afcon-1998-quarter-final-tunisia-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Quarter-final, 1998-02-21: Tunisia 1-1 Burkina Faso at Stade Municipal, Ouagadougou. Goals: Gabsi 89' (TUN); K. Ouedraogo 45' pen. (BFA). After extra time; Burkina Faso won the shoot-out 8-7 as printed (Tunisia's Chihi, Baya and Trabelsi missed). Attendance and referee not read."
+ },
+ {
+  "id": "press-1998-0221-afcon-1998-quarter-final-ivory-coast-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-21",
+  "effective": "1998-02-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0221-afcon-1998-quarter-final-ivory-coast-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Quarter-final, 1998-02-21: Ivory Coast 0-0 Egypt at Stade Municipal, Ouagadougou. Att. 7,000. No goals. Ref. Ian McLeod (South Africa). After extra time; Egypt won 5-4 on penalties (Ivory Coast: Domoraud scored, Guel, Bakayoko, Ouattara scored, Diomande missed; Egypt: Ramzy, Radwan, Kamouna, Mostafa, Imam scored). Listed on the page as Ivory Coast v Egypt."
+ },
+ {
+  "id": "press-1998-0222-afcon-1998-quarter-final-morocco-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-22",
+  "effective": "1998-02-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0222-afcon-1998-quarter-final-morocco-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Quarter-final, 1998-02-22: Morocco 1-2 South Africa at Stade Municipal, Ouagadougou. Att. 3,000. Goals: Chiba 36' (MAR); McCarthy 22', Nyathi 79' (RSA). Ref. Lucien Bouchardeau (Niger)."
+ },
+ {
+  "id": "press-1998-0225-afcon-1998-semi-final-dr-congo-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-25",
+  "effective": "1998-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0225-afcon-1998-semi-final-dr-congo-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Semi-final, 1998-02-25: DR Congo 1-2 South Africa at Stade du 4 Aout, Ouagadougou. Att. 2,000. Goals: Bembuana-Keve 48' (COD); McCarthy 60', 112' golden goal (RSA). Ref. Charles Masembe (Uganda). After extra time."
+ },
+ {
+  "id": "press-1998-0225-afcon-1998-semi-final-burkina-faso-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-25",
+  "effective": "1998-02-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0225-afcon-1998-semi-final-burkina-faso-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Semi-final, 1998-02-25: Burkina Faso 0-2 Egypt at Stade Municipal, Bobo-Dioulasso. Att. 35,000. Goals: H. Hassan 40', 71'. Ref. Kim Milton Nielsen (Denmark)."
+ },
+ {
+  "id": "press-1998-0227-afcon-1998-third-place-dr-congo-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-27",
+  "effective": "1998-02-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0227-afcon-1998-third-place-dr-congo-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Third place, 1998-02-27: DR Congo 4-4 Burkina Faso at Stade Municipal, Ouagadougou. Att. 25,000. Goals: Mungongo 76', 90', Kasongo 88', Tondelua 89' (COD); A. Ouedraogo 6', Barro 52', Napon 56', Talle 86' (BFA). Ref. Gamal Al-Ghandour (Egypt). After extra time; DR Congo won 4-1 on penalties (Simba, Mamale, Kisombe, Selenge scored; Burkina Faso: S. Traore missed, Sanou scored, Diabate missed, the page lists three takers)."
+ },
+ {
+  "id": "press-1998-0228-afcon-1998-final-egypt-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-28",
+  "effective": "1998-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0228-afcon-1998-final-egypt-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations (Burkina Faso, 7 to 28 February 1998), Final, 1998-02-28: Egypt 2-0 South Africa at Stade du 4 Aout, Ouagadougou. Att. 33,000. Goals: A. Hassan 5', Mostafa 13'. Ref. Said Belqola (Morocco). Egypt won its fourth title. Line-ups not printed on the page read."
+ },
+ {
+  "id": "press-1998-0228-afcon-1998-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-28",
+  "effective": "1998-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "south-africa",
+    "democratic-republic-of-the-congo",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0228-afcon-1998-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_African_Cup_of_Nations"
+  ],
+  "notes": "R-237: 1998 African Cup of Nations, final standings and group tables. Champions Egypt (fourth title), runners-up South Africa, third DR Congo, fourth Burkina Faso (host). Top scorers 7 goals each: Hossam Hassan (EGY) and Benni McCarthy (RSA); best player McCarthy. Printed tables (3 points a win): A Cameroon 7, Burkina Faso 6, Guinea 4, Algeria 0; B Tunisia 6 (5:4), DR Congo 6 (4:3), Ghana 3 (3:3), Togo 3 (4:6); C Ivory Coast 7, South Africa 5, Angola 2, Namibia 1; D Morocco 7, Egypt 6, Zambia 4, Mozambique 0. Group tables recomputed in code from the staged scores (3 points a win; team P-W-D-L GF:GA Pts, order points, goal difference, goals for): Group A: Cameroon 3-2-1-0 5:3 7 ; Burkina Faso 3-2-0-1 3:2 6 ; Guinea 3-1-1-1 3:3 4 ; Algeria 3-0-0-3 2:5 0 | Group B: Tunisia 3-2-0-1 5:4 6 ; DR Congo 3-2-0-1 4:3 6 ; Ghana 3-1-0-2 3:3 3 ; Togo 3-1-0-2 4:6 3 | Group C: Ivory Coast 3-2-1-0 10:6 7 ; South Africa 3-1-2-0 5:2 5 ; Angola 3-0-2-1 5:8 2 ; Namibia 3-0-1-2 7:11 1 | Group D: Morocco 3-2-1-0 5:1 7 ; Egypt 3-2-0-1 6:1 6 ; Zambia 3-1-1-1 4:6 4 ; Mozambique 3-0-0-3 1:8 0."
+ },
+ {
+  "id": "press-1996-1204-asiancup-1996-group-a-united-arab-emirates-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-04",
+  "effective": "1996-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1204-asiancup-1996-group-a-united-arab-emirates-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-04: United Arab Emirates 1-1 South Korea at Sheikh Zayed Stadium, Abu Dhabi. Att. 35,000. Goals: K. Saad 40' (UAE); Hwang Sun-Hong 9' (KOR). Ref. Pirom Un-Prasert (Thailand)."
+ },
+ {
+  "id": "press-1996-1204-asiancup-1996-group-a-indonesia-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-04",
+  "effective": "1996-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "indonesia",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1204-asiancup-1996-group-a-indonesia-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-04: Indonesia 2-2 Kuwait at Sheikh Zayed Stadium, Abu Dhabi. Att. 15,000. Goals: Widodo 20', Ronny 40' (IDN); Al-Saqer 73', Haji 84' pen. (KUW). Ref. Jamal Al Sharif (Syria)."
+ },
+ {
+  "id": "press-1996-1207-asiancup-1996-group-a-united-arab-emirates-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-07",
+  "effective": "1996-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1207-asiancup-1996-group-a-united-arab-emirates-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-07: United Arab Emirates 3-2 Kuwait at Sheikh Zayed Stadium, Abu Dhabi. Att. 15,000. Goals: Saeed 53', Al-Talyani 55', B. Saad 80' (UAE); Al-Huwaidi 9', 44' (KUW). Ref. Charles Masembe (Uganda)."
+ },
+ {
+  "id": "press-1996-1207-asiancup-1996-group-a-south-korea-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-07",
+  "effective": "1996-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1207-asiancup-1996-group-a-south-korea-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-07: South Korea 4-2 Indonesia at Sheikh Zayed Stadium, Abu Dhabi. Att. 2,000. Goals: Kim Do-Hoon 5', Hwang Sun-Hong 7', 15', Ko Jeong-Woon 55' (KOR); Ronny 58', Widodo 65' (IDN). Ref. Shamsul Maidin (Singapore)."
+ },
+ {
+  "id": "press-1996-1210-asiancup-1996-group-a-united-arab-emirates-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-10",
+  "effective": "1996-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1210-asiancup-1996-group-a-united-arab-emirates-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-10: United Arab Emirates 2-0 Indonesia at Sheikh Zayed Stadium, Abu Dhabi. Att. 10,000. Goals: Saeed 15', Al-Talyani 64'. Ref. Lu Jun (China)."
+ },
+ {
+  "id": "press-1996-1210-asiancup-1996-group-a-kuwait-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-10",
+  "effective": "1996-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1210-asiancup-1996-group-a-kuwait-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group A, 1996-12-10: Kuwait 2-0 South Korea at Sheikh Zayed Stadium, Abu Dhabi. Att. 3,000. Goals: Al-Huwaidi 60', B. Abdullah 87'. Ref. Mohd Nazri Abdullah (Malaysia)."
+ },
+ {
+  "id": "press-1996-1205-asiancup-1996-group-b-saudi-arabia-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-05",
+  "effective": "1996-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1205-asiancup-1996-group-b-saudi-arabia-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-05: Saudi Arabia 6-0 Thailand at Al-Maktoum Stadium, Dubai. Att. 5,000. Goals: Al-Temawi 10' pen., 29' pen., Al-Mehallel 15', 54', Al-Muwallid 18', Al-Jaber 52'. Ref. Gamal Al-Ghandour (Egypt)."
+ },
+ {
+  "id": "press-1996-1205-asiancup-1996-group-b-iran-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-05",
+  "effective": "1996-12-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1205-asiancup-1996-group-b-iran-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-05: Iran 1-2 Iraq at Al-Maktoum Stadium, Dubai. Att. 15,000. Goals: Daei 90' pen. (IRN); Fawzi 37', Sabbar 69' (IRQ). Ref. Masayoshi Okada (Japan)."
+ },
+ {
+  "id": "press-1996-1208-asiancup-1996-group-b-saudi-arabia-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-08",
+  "effective": "1996-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1208-asiancup-1996-group-b-saudi-arabia-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-08: Saudi Arabia 1-0 Iraq at Al-Maktoum Stadium, Dubai. Att. 12,000. Goals: Al-Mehallel 26'. Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1996-1208-asiancup-1996-group-b-thailand-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-08",
+  "effective": "1996-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "thailand",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1208-asiancup-1996-group-b-thailand-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-08: Thailand 1-3 Iran at Al-Maktoum Stadium, Dubai. Att. 12,000. Goals: Kiatisuk 80' (THA); Saadavi 38', Minavand 54', Daei 70' (IRN). Ref. Lu Jun (China)."
+ },
+ {
+  "id": "press-1996-1211-asiancup-1996-group-b-saudi-arabia-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-11",
+  "effective": "1996-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1211-asiancup-1996-group-b-saudi-arabia-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-11: Saudi Arabia 0-3 Iran at Al-Maktoum Stadium, Dubai. Att. 12,000. Goals: Bagheri 12', Daei 37', Azizi 47'. Ref. Masayoshi Okada (Japan)."
+ },
+ {
+  "id": "press-1996-1211-asiancup-1996-group-b-iraq-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-11",
+  "effective": "1996-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1211-asiancup-1996-group-b-iraq-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group B, 1996-12-11: Iraq 4-1 Thailand at Al-Maktoum Stadium, Dubai. Att. 3,000. Goals: Mahmoud 17', 50', Hussein 23', 63' (IRQ); Dusit 26' (THA). Ref. Kim Young-Joo (South Korea)."
+ },
+ {
+  "id": "press-1996-1206-asiancup-1996-group-c-japan-syria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-06",
+  "effective": "1996-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "syria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1206-asiancup-1996-group-c-japan-syria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-06: Japan 2-1 Syria at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 10,000. Goals: Abbas 85' own goal, Takagi 88' (JPN); Joukhadar 8' (SYR). Ref. Mohd Nazri Abdullah (Malaysia)."
+ },
+ {
+  "id": "press-1996-1206-asiancup-1996-group-c-china-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-06",
+  "effective": "1996-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1206-asiancup-1996-group-c-china-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-06: China 0-2 Uzbekistan at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 3,000. Goals: Shkvyrin 78', Shatskikh 90'. Ref. Abdul Rahman Al-Zeid (Saudi Arabia)."
+ },
+ {
+  "id": "press-1996-1209-asiancup-1996-group-c-japan-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-09",
+  "effective": "1996-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1209-asiancup-1996-group-c-japan-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-09: Japan 4-0 Uzbekistan at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 3,000. Goals: Nanami 7', Miura 37', Maezono 86', 90'. Ref. Jalal Moradi (Iran)."
+ },
+ {
+  "id": "press-1996-1209-asiancup-1996-group-c-syria-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-09",
+  "effective": "1996-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "syria",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1209-asiancup-1996-group-c-syria-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-09: Syria 0-3 China at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 4,000. Goals: Ma Mingyu 35', Gao Feng 49', Li Bing 73'. Ref. Kim Young-Joo (South Korea)."
+ },
+ {
+  "id": "press-1996-1212-asiancup-1996-group-c-japan-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-12",
+  "effective": "1996-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1212-asiancup-1996-group-c-japan-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-12: Japan 1-0 China at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 2,000. Goals: Soma 90'. Ref. Abdul Rahman Al-Zeid (Saudi Arabia)."
+ },
+ {
+  "id": "press-1996-1212-asiancup-1996-group-c-uzbekistan-syria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-12",
+  "effective": "1996-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uzbekistan",
+    "syria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1212-asiancup-1996-group-c-uzbekistan-syria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Group C, 1996-12-12: Uzbekistan 1-2 Syria at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 2,000. Goals: Lebedev 53' pen. (UZB); Joukhadar 48', Cheikh-Dib 74' (SYR). Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1996-1215-asiancup-1996-quarter-final-united-arab-emirates-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-asiancup-1996-quarter-final-united-arab-emirates-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Quarter-final, 1996-12-15: United Arab Emirates 1-0 Iraq at Sheikh Zayed Stadium, Abu Dhabi. Att. 55,000. Goals: Abdulrahman Ibrahim 103'. Ref. Gamal Al-Ghandour (Egypt). After extra time, golden goal."
+ },
+ {
+  "id": "press-1996-1215-asiancup-1996-quarter-final-kuwait-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-asiancup-1996-quarter-final-kuwait-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Quarter-final, 1996-12-15: Kuwait 2-0 Japan at Tahnoun Bin Mohamed Stadium, Al Ain. Att. 2,000. Goals: Al-Huwaidi 17', 54'. Ref. Pirom Un-Prasert (Thailand)."
+ },
+ {
+  "id": "press-1996-1216-asiancup-1996-quarter-final-south-korea-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-16",
+  "effective": "1996-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1216-asiancup-1996-quarter-final-south-korea-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Quarter-final, 1996-12-16: South Korea 2-6 Iran at Al-Maktoum Stadium, Dubai. Att. 19,000. Goals: Kim Do-Hoon 11', Shin Tae-Yong 35' (KOR); Bagheri 31', Azizi 52', Daei 66', 76', 83', 89' pen. (IRN). Ref. Jamal Al Sharif (Syria)."
+ },
+ {
+  "id": "press-1996-1216-asiancup-1996-quarter-final-saudi-arabia-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-16",
+  "effective": "1996-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1216-asiancup-1996-quarter-final-saudi-arabia-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Quarter-final, 1996-12-16: Saudi Arabia 4-3 China at Sheikh Zayed Stadium, Abu Dhabi. Att. 5,000. Goals: Al-Thunayan 31', 65', Al-Jaber 34', Al-Mehallel 43' (KSA); Zhang Enhua 6', 89', Peng Weiguo 16' (CHN). Ref. Mohd Nazri Abdullah (Malaysia)."
+ },
+ {
+  "id": "press-1996-1219-asiancup-1996-semi-final-united-arab-emirates-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-19",
+  "effective": "1996-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1219-asiancup-1996-semi-final-united-arab-emirates-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Semi-final, 1996-12-19: United Arab Emirates 1-0 Kuwait at Sheikh Zayed Stadium, Abu Dhabi. Att. 55,000. Goals: Saeed 69'. Ref. Masayoshi Okada (Japan)."
+ },
+ {
+  "id": "press-1996-1219-asiancup-1996-semi-final-iran-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-19",
+  "effective": "1996-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1219-asiancup-1996-semi-final-iran-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Semi-final, 1996-12-19: Iran 0-0 Saudi Arabia at Sheikh Zayed Stadium, Abu Dhabi. Att. 35,000. No goals. Ref. Gamal Al-Ghandour (Egypt). After extra time; Saudi Arabia won 4-3 on penalties as printed. Iran: Daei missed, Peyrovani scored, Yazdani missed, Estili scored, Bagheri scored, Khakpour missed; Saudi Arabia: Al-Temawi missed, Sulaimani scored, Zubromawi scored, Al-Muwallid missed, Al-Harbi scored, Madani scored."
+ },
+ {
+  "id": "press-1996-1221-asiancup-1996-third-place-iran-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-21",
+  "effective": "1996-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1221-asiancup-1996-third-place-iran-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Third place, 1996-12-21: Iran 1-1 Kuwait at Sheikh Zayed Stadium, Abu Dhabi. Att. 45,000. Goals: Daei 40' (IRN); Al-Huwaidi 15' (KUW). Ref. Kim Young-Joo (South Korea). After extra time; Iran won 3-2 on penalties as printed (Iran: Moharrami missed, Estili, Peyrovani, Bagheri scored; Kuwait: Haji and B. Abdullah scored, Al-Lenqawi, Mubarak and Al-Huwaidi missed). Referee name was truncated on the page."
+ },
+ {
+  "id": "press-1996-1221-asiancup-1996-final-united-arab-emirates-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-21",
+  "effective": "1996-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1221-asiancup-1996-final-united-arab-emirates-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup (United Arab Emirates, 4 to 21 December 1996), Final, 1996-12-21: United Arab Emirates 0-0 Saudi Arabia at Sheikh Zayed Stadium, Abu Dhabi. Att. 60,000. No goals. Ref. Mohd Nazri Abdullah (Malaysia). After extra time; Saudi Arabia won 4-2 on penalties (UAE: M. Ali scored, Hussain missed, K. Saad scored, Saeed missed; Saudi Arabia: Al-Thunayan scored, Zubromawi scored, Al-Harbi missed, Al-Temawi scored, Al-Muwallid scored). Line-ups as printed. UAE XI: Muhsin Musabah (GK); Ismail Rashid Ismail, Yousuf Hussain, Hassan Mubarak, Munther Abdullah; Mohamed Ali, Hassan Saeed, Ahmed Ibrahim Ali; Saad Bakheet Mubarak, Adnan Al-Talyani (c), Abdel Ahmed; substitutes Abdul Aziz Mohamed, Zuhair Bakhit, Khamees Saad Mubarak. Saudi Arabia XI: Mohamed Al-Deayea (GK); Mohammed Al-Jahani, Mohammed Al-Khilaiwi, Abdullah Zubromawi, Hussein Abdulghani; Khamis Al-Owairan, Fahad Al-Mehallel, Khalid Al-Temawi, Khaled Al-Muwallid; Yousuf Al-Thunayan (c), Sami Al-Jaber; substitutes Abdullah Al-Dosari, Ibrahim Al-Harbi, Hamzah Idris. Managers and substitution minutes not read."
+ },
+ {
+  "id": "press-1996-1221-asiancup-1996-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-21",
+  "effective": "1996-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "united-arab-emirates",
+    "iran",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1221-asiancup-1996-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_AFC_Asian_Cup"
+  ],
+  "notes": "R-237: 1996 AFC Asian Cup, final standings and group tables. Champions Saudi Arabia (third title), runners-up United Arab Emirates (host), third Iran, fourth Kuwait. Top scorer Ali Daei (Iran) 8; best player Khodadad Azizi; best goalkeeper Mohamed Al-Deayea. 26 matches, 80 goals as printed. Two best third-placed teams (Iraq, South Korea) advanced. Printed tables (the page does not state the points system; 3 a win fits): A UAE 7, Kuwait 4, South Korea 4, Indonesia 1; B Iran 6 (7:3), Saudi Arabia 6 (7:3), Iraq 6 (6:3), Thailand 0; C Japan 9, China 3, Syria 3, Uzbekistan 3. Group tables recomputed in code from the staged scores (3 points a win; team P-W-D-L GF:GA Pts, order points, goal difference, goals for): Group A: United Arab Emirates 3-2-1-0 6:3 7 ; Kuwait 3-1-1-1 6:5 4 ; South Korea 3-1-1-1 5:5 4 ; Indonesia 3-0-1-2 4:8 1 | Group B: Saudi Arabia 3-2-0-1 7:3 6 ; Iran 3-2-0-1 7:3 6 ; Iraq 3-2-0-1 6:3 6 ; Thailand 3-0-0-3 2:13 0 | Group C: Japan 3-3-0-0 7:1 9 ; China 3-1-0-2 3:3 3 ; Syria 3-1-0-2 3:6 3 ; Uzbekistan 3-1-0-2 3:6 3."
+ },
+ {
+  "id": "press-1996-0110-goldcup-1996-group-a-mexico-saint-vincent-and-the-grenadines",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-10",
+  "effective": "1996-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "saint-vincent-and-the-grenadines"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0110-goldcup-1996-group-a-mexico-saint-vincent-and-the-grenadines",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group A, 1996-01-10: Mexico 5-0 Saint Vincent and the Grenadines at Jack Murphy Stadium, San Diego. Att. 15,352. Goals: L. Garcia 29', 37', Pelaez 70', 90', A. Garcia 80'. Ref. Esfandiar Baharmast (USA)."
+ },
+ {
+  "id": "press-1996-0114-goldcup-1996-group-a-mexico-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-14",
+  "effective": "1996-01-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0114-goldcup-1996-group-a-mexico-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group A, 1996-01-14: Mexico 1-0 Guatemala at Jack Murphy Stadium, San Diego. Att. 32,571. Goals: Rizo 88'. Ref. Ronald Gutierrez (Costa Rica)."
+ },
+ {
+  "id": "press-1996-0116-goldcup-1996-group-a-saint-vincent-and-the-grenadines-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-16",
+  "effective": "1996-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saint-vincent-and-the-grenadines",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0116-goldcup-1996-group-a-saint-vincent-and-the-grenadines-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group A, 1996-01-16: Saint Vincent and the Grenadines 0-3 Guatemala at Anaheim Stadium, Anaheim. Att. 52,345. Goals: Funes 28', Westphal 42', Machon 45'. Ref. Peter Prendergast (Jamaica)."
+ },
+ {
+  "id": "press-1996-0110-goldcup-1996-group-b-canada-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-10",
+  "effective": "1996-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0110-goldcup-1996-group-b-canada-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group B, 1996-01-10: Canada 3-1 Honduras at Anaheim Stadium, Anaheim. Att. 27,125. Goals: Corazzin 9', Holness 27', 63' (CAN); Carson 40' (HON). Ref. Peter Prendergast (Jamaica)."
+ },
+ {
+  "id": "press-1996-0110-goldcup-1996-group-c-trinidad-and-tobago-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-10",
+  "effective": "1996-01-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0110-goldcup-1996-group-c-trinidad-and-tobago-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group C, 1996-01-10: Trinidad and Tobago 2-3 El Salvador at Anaheim Stadium, Anaheim. Att. 27,125. Goals: Latapy 59', 64' (TRI); Diaz Arce 34', 72' pen., Cerritos 50' (SLV). Ref. Armando Archundia (Mexico)."
+ },
+ {
+  "id": "press-1996-0113-goldcup-1996-group-c-united-states-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-13",
+  "effective": "1996-01-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0113-goldcup-1996-group-c-united-states-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group C, 1996-01-13: United States 3-2 Trinidad and Tobago at Anaheim Stadium, Anaheim. Att. 12,425. Goals: Wynalda 15', 34', Moore 53' (USA); Dwarika 6', 43' (TRI). Ref. Argelio Sabillon (Honduras)."
+ },
+ {
+  "id": "press-1996-0116-goldcup-1996-group-c-united-states-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-16",
+  "effective": "1996-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0116-goldcup-1996-group-c-united-states-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Group C, 1996-01-16: United States 2-0 El Salvador at Anaheim Stadium, Anaheim. Att. 52,345. Goals: Wynalda 63', Balboa 75'. Ref. Ramesh Ramdhan (Trinidad and Tobago)."
+ },
+ {
+  "id": "press-1996-0119-goldcup-1996-semi-final-mexico-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-19",
+  "effective": "1996-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0119-goldcup-1996-semi-final-mexico-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Semi-final, 1996-01-19: Mexico 1-0 Guatemala at Jack Murphy Stadium, San Diego. Att. 42,221. Goals: Blanco 64'. Ref. Esfandiar Baharmast (USA)."
+ },
+ {
+  "id": "press-1996-0121-goldcup-1996-third-place-united-states-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-21",
+  "effective": "1996-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0121-goldcup-1996-third-place-united-states-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (United States, 10 to 21 January 1996), Third place, 1996-01-21: United States 3-0 Guatemala at LA Memorial Coliseum, Los Angeles. Att. 88,155. Goals: Wynalda 34', Agoos 37', Kirovski 87'. Ref. Rene Parra (Canada)."
+ },
+ {
+  "id": "press-1996-0121-goldcup-1996-final-mexico-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-21",
+  "effective": "1996-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0121-goldcup-1996-final-mexico-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup final, 1996-01-21: Mexico 2-0 Brazil at LA Memorial Coliseum, Los Angeles. Att. 88,155. Goals: L. Garcia 54', Blanco 75' (Mexico). Ref. Ramesh Ramdhan (Trinidad and Tobago). Staged as one Mexico entry; Brazil's other matches (invited South American side) are left to the South American lane. Line-ups not printed."
+ },
+ {
+  "id": "press-1996-0121-goldcup-1996-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-01-21",
+  "effective": "1996-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "united-states",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0121-goldcup-1996-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1996 CONCACAF Gold Cup (9 teams in 3 groups, 13 matches, 42 goals as printed): champions Mexico, runners-up Brazil (guest), third United States, fourth Guatemala. Golden Ball Raul Lara (Mexico), Golden Boot Eric Wynalda (USA, 4); 3 goals Caio Ribeiro (BRA), Luis Garcia (MEX). Printed tables (3 points a win, top two plus the semi-final path as the page states): A Mexico 6 (6:0), Guatemala 3 (3:1), Saint Vincent and the Grenadines 0; B Brazil 6 (9:1), Canada 3 (4:5), Honduras 0 (1:8); C United States 6 (5:2), El Salvador 3 (3:4), Trinidad and Tobago 0 (4:6). Semi-final United States 0-1 Brazil (Balboa 79' own goal, 1996-01-18, LA Memorial Coliseum, att. 20,708) is not staged as its own entry (Brazil lane). The page does not say how the best second-placed team was chosen."
+ },
+ {
+  "id": "press-1998-0201-goldcup-1998-group-a-el-salvador-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-01",
+  "effective": "1998-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0201-goldcup-1998-group-a-el-salvador-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group A, 1998-02-01: El Salvador 0-0 Guatemala at LA Memorial Coliseum, Los Angeles. Att. 26,391. No goals. Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1998-0208-goldcup-1998-group-a-guatemala-jamaica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-08",
+  "effective": "1998-02-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0208-goldcup-1998-group-a-guatemala-jamaica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group A, 1998-02-08: Guatemala 2-3 Jamaica at LA Memorial Coliseum, Los Angeles. Att. 55,017. Goals: Plata 16', Westphal 84' (GUA); Hall 14', 67', Williams 55' (JAM). Ref. Arturo Brizio Carter (Mexico). Page prints the same attendance for both 8 February matches."
+ },
+ {
+  "id": "press-1998-0209-goldcup-1998-group-a-jamaica-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-09",
+  "effective": "1998-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0209-goldcup-1998-group-a-jamaica-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group A, 1998-02-09: Jamaica 2-0 El Salvador at LA Memorial Coliseum, Los Angeles. Att. 5,790. Goals: Gayle 41', Simpson 62'. Ref. Mohammed Nazri (Malaysia)."
+ },
+ {
+  "id": "press-1998-0201-goldcup-1998-group-b-honduras-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-01",
+  "effective": "1998-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0201-goldcup-1998-group-b-honduras-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group B, 1998-02-01: Honduras 1-3 Trinidad and Tobago at Oakland Coliseum, Oakland. Att. 11,234. Goals: Pavon 66' (HON); Nixon 35', John 39', 70' (TRI). Ref. Peter Prendergast (Jamaica)."
+ },
+ {
+  "id": "press-1998-0204-goldcup-1998-group-b-mexico-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-04",
+  "effective": "1998-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0204-goldcup-1998-group-b-mexico-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group B, 1998-02-04: Mexico 4-2 Trinidad and Tobago at Oakland Coliseum, Oakland. Att. 17,256. Goals: Ramirez 37', Hernandez 63', 82', Palencia 65' (MEX); Marcelle 59', Nixon 75' (TRI). Ref. Mendonca (Brazil)."
+ },
+ {
+  "id": "press-1998-0207-goldcup-1998-group-b-mexico-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-07",
+  "effective": "1998-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0207-goldcup-1998-group-b-mexico-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group B, 1998-02-07: Mexico 2-0 Honduras at Oakland Coliseum, Oakland. Att. 36,240. Goals: Blanco 22', 86'. Ref. Esfandiar Baharmast (USA)."
+ },
+ {
+  "id": "press-1998-0201-goldcup-1998-group-c-united-states-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-01",
+  "effective": "1998-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "cuba"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0201-goldcup-1998-group-c-united-states-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group C, 1998-02-01: United States 3-0 Cuba at Oakland Coliseum, Oakland. Att. 11,234. Goals: Wegerle 55', Wynalda 58', Moore 76' pen.. Ref. Mourad Daami (Tunisia)."
+ },
+ {
+  "id": "press-1998-0204-goldcup-1998-group-c-costa-rica-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-04",
+  "effective": "1998-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "cuba"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0204-goldcup-1998-group-c-costa-rica-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group C, 1998-02-04: Costa Rica 7-2 Cuba at Oakland Coliseum, Oakland. Att. 17,256. Goals: Berry 3', Wanchope 21', 32', 64', 78', Lopez 29' pen., Myers 44' (CRC); Marten 50', Sebrango 90' (CUB). Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1998-0207-goldcup-1998-group-c-united-states-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-07",
+  "effective": "1998-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0207-goldcup-1998-group-c-united-states-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Group C, 1998-02-07: United States 2-1 Costa Rica at Oakland Coliseum, Oakland. Att. 36,240. Goals: Pope 7', Preki 78' (USA); Oviedo 56' (CRC). Ref. Mohammed Nazri (Malaysia)."
+ },
+ {
+  "id": "press-1998-0212-goldcup-1998-semi-final-jamaica-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-12",
+  "effective": "1998-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0212-goldcup-1998-semi-final-jamaica-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Semi-final, 1998-02-12: Jamaica 0-1 Mexico at LA Memorial Coliseum, Los Angeles. Att. 45,507. Goals: Hernandez 105'. Ref. Rodrigo Badilla (Costa Rica). After extra time, golden goal."
+ },
+ {
+  "id": "press-1998-0215-goldcup-1998-final-united-states-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-15",
+  "effective": "1998-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0215-goldcup-1998-final-united-states-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (United States, 1 to 15 February 1998), Final, 1998-02-15: United States 0-1 Mexico at LA Memorial Coliseum, Los Angeles. Att. 91,255. Goals: Hernandez 43'. Ref. Ramesh Ramdhan (Trinidad and Tobago). Kick-off 18:00. Mexico won its third title. Line-ups not printed on the page read."
+ },
+ {
+  "id": "press-1998-0210-goldcup-1998-semi-final-united-states-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-10",
+  "effective": "1998-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0210-goldcup-1998-semi-final-united-states-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup semi-final, 1998-02-10: United States 1-0 Brazil at LA Memorial Coliseum, Los Angeles. Att. 12,298. Goal: Preki 65'. Ref. Ali Bujsaim (UAE). Staged as one United States entry (Brazil, the invited South American side, belongs to another lane)."
+ },
+ {
+  "id": "press-1998-0215-goldcup-1998-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-02-15",
+  "effective": "1998-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "united-states",
+    "jamaica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0215-goldcup-1998-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-237: 1998 CONCACAF Gold Cup (10 teams, 16 matches, 44 goals as printed; a play-off Cuba 2-0 Saint Kitts and Nevis on 4 October 1997, venue and scorers not printed): 1 Mexico (third title), 2 United States, 3 Brazil (guest; third place match Brazil 1-0 Jamaica, Romario 77', 1998-02-15, att. 91,255, not staged as its own entry), 4 Jamaica. Top scorers: 4 goals Paulo Wanchope (CRC) and Luis Hernandez (MEX); 3 Romario (BRA). Printed tables (3 points a win): A Jamaica 7 (5:2), Brazil 5 (5:1), Guatemala 2 (3:4), El Salvador 1 (0:6); B Mexico 6 (6:2), Trinidad and Tobago 3 (5:5), Honduras 0 (1:5); C United States 6 (5:1), Costa Rica 3 (8:4), Cuba 0 (2:10). Brazil's three group matches (0-0 Jamaica, 1-1 Guatemala, 4-0 El Salvador) are left to the South American lane."
  }
 ]
