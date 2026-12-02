@@ -31,7 +31,10 @@ import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
  * false). The laws (E-16) and event detection (E-17) read {@link #contactCount()} / {@link #contact(int)} in the same
  * tick.</li>
  * </ul>
- * Bodies that are off the field take no part. No allocation per tick once the body set is fixed.
+ * <b>A man on the ground</b> (knocked down, or injured off and not yet helped off; E-21-PUSH) is not a body to shove:
+ * he does not move, a man who meets him is stopped along the normal (no bounce, no fall, no injury, no record) and the
+ * whole overlap is taken out of the man on his feet. Two men on the ground leave each other be. Bodies helped off the
+ * field take no part. No allocation per tick once the body set is fixed.
  */
 public final class ContactSystem extends EntitySystem implements SimSystem {
 
@@ -119,7 +122,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         }
         // E-19b-4: same rows, same (i, j) order as the brute loop; only pairs the broad phase proves apart are skipped
         for (int i = 0; i < n; i++) {
-            if (injury[i].isOff()) {
+            if (injury[i].carriedOff) {
                 continue;
             }
             long m = rowMask[i];
@@ -136,7 +139,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
                 }
                 j = Long.numberOfTrailingZeros(m);
                 m &= m - 1;
-                if (!injury[j].isOff()) {
+                if (!injury[j].carriedOff) {
                     pair(i, j);
                 }
             }
@@ -146,7 +149,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     /** The original all-pairs loop from row {@code from}. */
     private void bruteFrom(int from, int n) {
         for (int i = from; i < n; i++) {
-            if (!injury[i].isOff()) {
+            if (!injury[i].carriedOff) {
                 bruteRow(i, i + 1, n);
             }
         }
@@ -154,7 +157,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
 
     private void bruteRow(int i, int fromJ, int n) {
         for (int j = fromJ; j < n; j++) {
-            if (!injury[j].isOff()) {
+            if (!injury[j].carriedOff) {
                 pair(i, j);
             }
         }
@@ -311,6 +314,14 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             ny /= len;
         }
 
+        boolean aLies = lies(i);
+        boolean bLies = lies(j);
+        if (aLies || bLies) {
+            if (!(aLies && bLies)) {
+                block(i, j, aLies, nx, ny, r - (dx1 * nx + dy1 * ny));
+            }
+            return;
+        }
         double invA = 1 / a.massKg;
         double invB = 1 / b.massKg;
         double vn = (b.vx - a.vx) * nx + (b.vy - a.vy) * ny;
@@ -339,6 +350,35 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             a.y -= ny * pen * shareA;
             b.x += nx * pen * (1 - shareA);
             b.y += ny * pen * (1 - shareA);
+        }
+    }
+
+    /** On the ground: knocked down, or injured off and still lying where he fell (E-21-PUSH). */
+    private boolean lies(int i) {
+        return body[i].isDown() || injury[i].liesOnField();
+    }
+
+    /**
+     * A man on his feet meets one on the ground (normal n from A to B, overlap {@code pen}): the man down stays put and
+     * stops sliding; the other loses his speed into him (no bounce) and is moved clear of him.
+     */
+    private void block(int i, int j, boolean aLies, double nx, double ny, double pen) {
+        BodyComponent down = aLies ? body[i] : body[j];
+        BodyComponent up = aLies ? body[j] : body[i];
+        // n pointing from the man down to the man up
+        double ux = aLies ? nx : -nx;
+        double uy = aLies ? ny : -ny;
+        down.vx = 0;
+        down.vy = 0;
+        double vn = up.vx * ux + up.vy * uy;
+        if (vn < 0) {
+            up.vx -= vn * ux;
+            up.vy -= vn * uy;
+        }
+        if (pen > 0) {
+            up.x += ux * pen;
+            up.y += uy * pen;
+            drift += pen;
         }
     }
 

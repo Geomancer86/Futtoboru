@@ -246,7 +246,7 @@ class MatchWorldTest {
      * clearances land in play, throw-ins out of the own corner; E-19d (ecs-0.15): shot weight 1.4 to 1.45 (the 30 Hz
      * clock back in the draw band; the clock itself changes no bit at 30 Hz).
      */
-    static final long GOLDEN_SHORT_PLAY = 0x2a4bb72f405a77d5L; // E-19d value
+    static final long GOLDEN_SHORT_PLAY = 0x472e6a1ca9689c01L; // E-21-PUSH (ecs-0.17): men on the ground are not shoved
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {
