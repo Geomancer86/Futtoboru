@@ -29,9 +29,15 @@
       "allan-bell-1865-2",
       "jack-peddie-1865-2",
       "william-yates-1865",
-      "dick-wombwell-1865"
+      "dick-wombwell-1865",
+      "david-axford-1865-2",
+      "david-lindsay-1865-2",
+      "george-chapman-1865",
+      "william-henderson-1865-4",
+      "isaac-tomlinson-1865",
+      "james-dargue-1865-2"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1906-07 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1906-07.html); not every match page was read, so not a full-season squad."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1906-07 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1906-07.html); not every match page was read, so not a full-season squad. R-88: men printed in 14 further londonhearts.com match page(s) of 1906-07 (190609221, 190609291, 190611031, 190612151, 190612221, 190701011, 190701121, 190701261, 190702161, 190703231, 190703301, 190704131, 190704201, 190705251); appended to the existing squad, not a full-season list."
   },
   {
     "club": "aberdeen",
@@ -47,9 +53,12 @@
       "allan-lawrie-1865",
       "henry-low-1865",
       "john-edgar-1865-2",
-      "william-lennie-1865-2"
+      "william-lennie-1865-2",
+      "robert-macfarlane-1865-3",
+      "james-mcdonald-1865-2",
+      "david-mckinlay-1865"
     ],
-    "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190608151.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190608151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190611031); appended to the existing squad, not a full-season list."
   },
   {
     "club": "clyde",
@@ -77,15 +86,18 @@
       "william-leishman-1865",
       "john-hotchkiss-1865",
       "james-reid-1865-4",
-      "john-anderson-1865-4",
+      "john-anderson-1865-3",
       "harry-collins-1865",
       "john-simpson-1865",
       "john-kay-mctavish-1865",
       "alex-logan-1865-2",
       "william-mcaulay-1865-3",
-      "george-campbell-1865-2"
+      "george-campbell-1865-2",
+      "daniel-gordon-1865",
+      "william-raisbeck-1865",
+      "william-davidson-1865-5"
     ],
-    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/190608201.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/190608201.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190609291); appended to the existing squad, not a full-season list."
   },
   {
     "club": "st-mirren",
@@ -101,9 +113,14 @@
       "robert-mclean-1865",
       "david-wyllie-1865",
       "cumberland-hill-1865",
-      "andrew-lyle-anderson-1865"
+      "andrew-lyle-anderson-1865",
+      "edward-riddell-1865-2",
+      "robert-young-1865-2",
+      "andrew-wilson-1865-3",
+      "james-wilson-1865-2",
+      "james-cunningham-1865"
     ],
-    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190608251.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/190608251.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190612221); appended to the existing squad, not a full-season list."
   },
   {
     "club": "third-lanark",
@@ -119,9 +136,12 @@
       "james-mcluckie-1865-2",
       "thomas-gilchrist-1865",
       "hugh-wilson-1865",
-      "david-munro-1865"
+      "david-munro-1865",
+      "constantine-mcghee-1865-2",
+      "john-cross-1865",
+      "thomas-fairfoull-1865-2"
     ],
-    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190609011.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Third Lanark line-up on https://www.londonhearts.com/scores/games/190609011.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190612151); appended to the existing squad, not a full-season list."
   },
   {
     "club": "hibernian",
@@ -136,9 +156,18 @@
       "george-dalrymple-1865",
       "john-adams-1865",
       "william-duguid-1865",
-      "henry-mccann-1865"
+      "henry-mccann-1865",
+      "james-harrower-1865-2",
+      "thomas-findlay-1865-2",
+      "michael-fitzpatrick-1865",
+      "james-morton-1865-2",
+      "william-mcneil-1865",
+      "john-gordon-1865",
+      "william-mcaulay-1865-4",
+      "john-chalmers-1865-2",
+      "duncan-ritchie-1865-2"
     ],
-    "notes": "R-83: men printed in the Hibernian line-up on https://www.londonhearts.com/scores/games/190609031.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Hibernian line-up on https://www.londonhearts.com/scores/games/190609031.html (one sampled match; not a full-season squad). R-88: men printed in 3 further londonhearts.com match page(s) of 1906-07 (190609221, 190701011, 190705251); appended to the existing squad, not a full-season list."
   },
   {
     "club": "dundee",
@@ -171,9 +200,12 @@
       "jimmy-mcmenemy-1865",
       "jimmy-quinn-1865",
       "peter-somers-1865",
-      "david-hamilton-1865-2"
+      "david-hamilton-1865-2",
+      "davie-adams-1865",
+      "william-orr-1865",
+      "alex-bennett-1865"
     ],
-    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190609151.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/190609151.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704201); appended to the existing squad, not a full-season list."
   },
   {
     "club": "st-bernards",
@@ -206,9 +238,13 @@
       "john-mcfie-1865",
       "willie-henry-1865",
       "archie-kyle-1865",
-      "alec-smith-1865"
+      "alec-smith-1865",
+      "john-may-1865",
+      "james-stark-1865",
+      "john-mcdonald-1865",
+      "george-livingstone-1865-3"
     ],
-    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190609241.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Rangers line-up on https://www.londonhearts.com/scores/games/190609241.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190704131); appended to the existing squad, not a full-season list."
   },
   {
     "club": "leith-athletic",
@@ -259,9 +295,13 @@
       "alex-thomson-1865-3",
       "francis-orourke-1865",
       "david-anderson-1865",
-      "james-dargue-1865"
+      "james-dargue-1865",
+      "raeburn-mclay-1865",
+      "alex-graham-1865-3",
+      "thomas-gracie-1865-2",
+      "william-hunter-1865-2"
     ],
-    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190610201.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/190610201.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1906-07 (190701121, 190701261); appended to the existing squad, not a full-season list."
   },
   {
     "club": "queens-park",
@@ -277,9 +317,13 @@
       "andrew-templeton-1865",
       "andrew-armour-1865",
       "thomas-tindal-fitchie-1865",
-      "carrick-hamilton-1865"
+      "carrick-hamilton-1865",
+      "andrew-richmond-1865",
+      "john-riley-1865",
+      "john-maclean-1865",
+      "harold-mcdonald-paul-1865"
     ],
-    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190610271.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Queens Park line-up on https://www.londonhearts.com/scores/games/190610271.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190703301); appended to the existing squad, not a full-season list."
   },
   {
     "club": "port-glasgow-athletic",
@@ -312,9 +356,15 @@
       "james-walker-mcnab-wishart-1865",
       "john-skillen-1865",
       "david-howie-1865",
-      "andrew-brown-1865"
+      "andrew-brown-1865",
+      "robert-mackie-young-1865",
+      "archibald-crichton-1865",
+      "james-maxwell-1865-5",
+      "andrew-livingston-1865",
+      "thomas-drain-1865-2",
+      "hugh-morton-1865"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190611171.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190611171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190702161); appended to the existing squad, not a full-season list."
   },
   {
     "club": "partick-thistle",
@@ -382,7 +432,7 @@
       "james-gourlay-1865-2",
       "john-mcdonald-1865-3"
     ],
-    "notes": "R-83: men printed in the Raith Rovers line-up on https://www.londonhearts.com/scores/games/190703091.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Raith Rovers line-up on https://www.londonhearts.com/scores/games/190703091.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1906-07 (190703231); appended to the existing squad, not a full-season list."
   },
   {
     "club": "liverpool",
