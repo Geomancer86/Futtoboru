@@ -19,6 +19,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
 | CRAM-ACC: Accessibility settings tab (text size, high-contrast, colour-blind-safe star colours) for the Fri 4 Dec playtest, per SETTINGS_V2 §4 | WORKSTATION | `ws/CRAM-ACC` | 2026-12-02 |
 | CRAM-MATCH-UI: Match settings tab + expose the ECS graphics-quality switches in-game + fix G-1 (GraphicsQuality.adoptRenderer no caller), per MATCH_AUDIO_GRAPHICS MP-01/02 | WORKSTATION | `ws/CRAM-MATCH-UI` | 2026-12-02 |
+| CRAM-WORLD: read-only "World" settings mirror (season, match engine, seed + any world options) + badge non-default/World choices on the New Career summary & save header, serving the "why" lines, per SETTINGS_V2 §3-4 | WORKSTATION | `ws/CRAM-WORLD` | 2026-12-02 |
+| CRAM-FIGURES: upgrade Show-figures to the D46 3-way dial (words / words+stars / figures; default words+stars) wired to the rating surfaces (PerceptionStars/StarRating), per SETTINGS_V2 §4-5 | WORKSTATION | `ws/CRAM-FIGURES` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
