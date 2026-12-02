@@ -296,5 +296,103 @@
   "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
   "capacity": 20000,
   "opened": 1962
+ },
+ {
+  "id": "estadio-monumental-de-maturin",
+  "name": "Estadio Monumental de Maturín",
+  "description": "Stadium of Monagas in Maturín, capacity 51,796, opened 24 June 2007 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 51796,
+  "opened": 2007
+ },
+ {
+  "id": "estadio-ramon-tahuichi-aguilera-santa-cruz",
+  "name": "Estadio Ramón Tahuichi Aguilera",
+  "description": "Stadium of Santa Cruz de la Sierra used by Destroyers, capacity 38,500 (infobox; 38,000 in the stadium section); the page prints 1939, 1940 and 1941 as the opening year.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Destroyers"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 38500
+ },
+ {
+  "id": "estadio-bellavista-ambato",
+  "name": "Estadio Bellavista",
+  "description": "Stadium of Técnico Universitario in Ambato, capacity 16,467, inaugurated 24 July 1945 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 16467,
+  "opened": 1945
+ },
+ {
+  "id": "estadio-raul-goyenola-tacuarembo",
+  "name": "Estadio Ingeniero Raúl Saturnino Goyenola",
+  "description": "Stadium of Tacuarembó FC in Tacuarembó, capacity 12,000 (infobox; 9,000 seated in the text), opened 18 May 1955 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 12000,
+  "opened": 1955
+ },
+ {
+  "id": "estadio-jorge-basadre-tacna",
+  "name": "Estadio Jorge Basadre",
+  "description": "Stadium of Coronel Bolognesi in Tacna, capacity 20,000 (infobox; 19,850 in the text), opened 1954 (infobox).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 20000,
+  "opened": 1954
+ },
+ {
+  "id": "estadio-tierra-de-campeones-iquique",
+  "name": "Estadio Tierra de Campeones",
+  "description": "Stadium of Deportes Iquique in Iquique, capacity 13,171; in use since 5 December 1993, rebuilt and inaugurated 2 February 2020.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Iquique"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 13171,
+  "opened": 1993
+ },
+ {
+  "id": "estadio-regional-calvo-y-bascunan-antofagasta",
+  "name": "Estadio Regional Calvo y Bascuñán",
+  "description": "Stadium in Antofagasta, capacity 21,178 (infobox; 21,770 in the lead), opened 8 October 1964, re-inaugurated 23 March 2013 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 21178,
+  "opened": 1964
+ },
+ {
+  "id": "estadio-olimpico-jaime-moron-leon-cartagena",
+  "name": "Estadio Olímpico Jaime Morón León",
+  "description": "Stadium in Cartagena de Indias, capacity 17,000, opened 1958 as printed; home of Real Cartagena.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Cartagena"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 17000,
+  "opened": 1958
+ },
+ {
+  "id": "estadio-campeonisimo-talara",
+  "name": "Estadio Campeonísimo",
+  "description": "Stadium of Atlético Torino in Talara, capacity 8,000, opened 1977 as printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atlético_Torino"
+  ],
+  "notes": "R-247: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 8000,
+  "opened": 1977
  }
 ]

@@ -533,5 +533,197 @@
     ]
    }
   ]
+ },
+ {
+  "id": "monagas-sport-club",
+  "name": "Monagas",
+  "fullName": "Monagas Sport Club",
+  "founded": 1987,
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+  ],
+  "notes": "R-247: founded 23 September 1987 in Maturín, Monagas state; no former names printed (nicknames Guerreros del Guarapiche, Azulgrana Oriental; the R-243 tables print 'Monagas SC' and 'Atlético Monagas'); blue and maroon stripes. Ground Estadio Monumental de Maturín, capacity 51,796, opened 24 June 2007 (2-0 over Zamora FC); before that the club's earlier ground is not named on the part read. Second division 1988, runner-up 1989-90 and promoted for 1990-91 after Pepeganga Margarita FC disappeared; administratively relegated 1996-97, back in 2001; Copa Sudamericana 2002, 2003, 2012; relegated 2013, Segunda 2015, league champion 2017, Copa Venezuela runner-up 2019. First 100,000 of 218,096 characters read."
+ },
+ {
+  "id": "club-destroyers",
+  "name": "Destroyers",
+  "fullName": "Club Destroyers",
+  "founded": 1948,
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Destroyers"
+  ],
+  "notes": "R-247: founded 14 September 1948 in the Máquina Vieja district of Santa Cruz de la Sierra by young people of the old Cruceño neighbourhoods; the name comes from a film about a naval destroyer, first president Ricardo Kuramotto Medina; names considered at founding (Estrella Roja, Sirari, Splendid, Máquina Vieja) were not adopted. Yellow and black; nicknames Canario, Cuchuquis, El Decano del Fútbol Cruceño. Ground Estadio Ramón Tahuichi Aguilera, capacity 38,500 (infobox; 38,000 in the stadium section), opening given as 1939, 1940 and 1941 in different places; the stadium was called Estadio Departamental, then Willy Bendeck (1973) and has its present name since 1980. Won the first professional Cruceño titles in 1965 and 1966, reached the top flight in 1984 under Miguel Oliva, national semi-final in 1988, relegated 1999, Copa Simón Bolívar 2004, top flight again in late 2017. First 100,000 of 139,554 characters read."
+ },
+ {
+  "id": "cd-tecnico-universitario",
+  "name": "Técnico Universitario",
+  "fullName": "Club Deportivo Técnico Universitario",
+  "founded": 1971,
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+  ],
+  "notes": "R-247: founded 26 March 1971 in Ambato, from the student team of the Universidad Técnica de Ambato (first match against a Universidad Central side in 1970); the name was suggested by the university employee Juan Tapia; no former names printed. Red and white; nicknames Rodillo Rojo, Rojiblanco. Ground Estadio Bellavista, capacity 16,467, inaugurated 24 July 1945. Provincial champion 1974; Serie B 1975; promoted 1978 and national runner-up 1978 and 1980; Copa Libertadores 1979 and 1981; relegated 1993, back 1995; Copa Conmebol 1997; Serie B six times (the most of any club), promoted 2011 and 2017. First 100,000 of 294,527 characters read."
+ },
+ {
+  "id": "uniao-agricola-barbarense-futebol-clube",
+  "name": "União Barbarense",
+  "fullName": "União Agrícola Barbarense Futebol Clube",
+  "founded": 1914,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+  ],
+  "notes": "R-247: founded 22 November 1914 in Santa Bárbara d'Oeste, São Paulo, as União Foot-Ball Club; Athlético Barbarense Foot-Ball Club 1918; Sport Club Athlético Barbarense 1919; Sport Club União Agrícola Barbarense after a merger in May 1920; União Agrícola Barbarense Futebol Clube from 4 July 1920. White and black stripes. Ground Estádio Antônio Lins Ribeiro Guimarães, capacity and opening not printed (a stadium on Rua 13 de Maio was inaugurated in 1921; the page does not say it is the same ground). Professional from 1964, Série A3 1967, Série A2 1998, top state division 1999-2005 as a surprise package, Série C 2004 after a 2003 foreign investment group deal; unpaid wages, debts and a seized stadium followed; Série A4 2025.",
+  "nameHistory": [
+   {
+    "name": "União Foot-Ball Club",
+    "from": 1914,
+    "to": 1918,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Athlético Barbarense Foot-Ball Club",
+    "from": 1918,
+    "to": 1919,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Sport Club Athlético Barbarense",
+    "from": 1919,
+    "to": 1920,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Sport Club União Agrícola Barbarense",
+    "from": 1920,
+    "to": 1920,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tacuarembo-futbol-club",
+  "name": "Tacuarembó",
+  "fullName": "Tacuarembó Fútbol Club",
+  "founded": 1998,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+  ],
+  "notes": "R-247: founded 11 November 1998 in Tacuarembó from the merger of the city's clubs, after the AUF opened a tender for four interior clubs to enter the top division; adopted the colours of the local national-selection team (red and white); nicknames El Tacua, El Rojo del Norte; no former names printed. Ground Estadio Ingeniero Raúl Saturnino Goyenola, capacity 12,000 (infobox; 9,000 seated in the text), opened 18 May 1955. Top flight from 1999, Torneo Reclasificatorio 2004 (first interior club to win an official top-division title), 13 straight seasons, first relegated in 2011, Segunda División 2013-14."
+ },
+ {
+  "id": "cd-coronel-bolognesi",
+  "name": "Coronel Bolognesi",
+  "fullName": "Club Deportivo Coronel Bolognesi",
+  "founded": 1929,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+  ],
+  "notes": "R-247: founded 18 October 1929 in Tacna by Fausto Gallirgos, Manuel Chepote and a group of lawyers and merchants, shortly before Tacna returned to Peru; named for Francisco Bolognesi; red and white (the colours of the Peruvian flag). Ground Estadio Jorge Basadre, capacity 20,000 (infobox; 19,850 in the text), opened 1954 (infobox). Copa Perú 1976 (first Tacna club in professional football) and 2001; Clausura 2007 and national runner-up 2007; Copa Libertadores 2008; relegated 2009, back to the Copa Perú in 2012. Its youth divisions of 1998 were called Club Sport Bolito. First 100,000 of 103,174 characters read."
+ },
+ {
+  "id": "cd-iquique",
+  "name": "Deportes Iquique",
+  "fullName": "Club de Deportes Iquique",
+  "founded": 1978,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Iquique"
+  ],
+  "notes": "R-247: founded 21 May 1978 in Iquique on the application of the amateur side Estrella de Chile; promoted from the Segunda División in 1979; Copa Polla Gol (Copa Chile) 1980 over Colo-Colo; relegated to the third tier in 2002; Municipal Iquique 2003 to December 2010; Tercera División 2006; Copa Chile 2010 and 2014; Copa Libertadores group stage 2013. Sky blue (celeste) with black; Dragones Celestes. Ground Estadio Tierra de Campeones, capacity 13,171, in use since 5 December 1993 (friendly against Academia Tahuichi Aguilera); rebuilt and inaugurated 2 February 2020. First 100,000 of 174,992 characters read.",
+  "nameHistory": [
+   {
+    "name": "Municipal Iquique",
+    "from": 2003,
+    "to": 2010,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportes_Iquique"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cd-antofagasta",
+  "name": "Deportes Antofagasta",
+  "fullName": "Club de Deportes Antofagasta",
+  "founded": 1966,
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+  ],
+  "notes": "R-247: founded 14 May 1966 in Antofagasta as Club de Deportes Antofagasta Portuario (the merger of the amateur sides Unión Bellavista and Portuario Atacama, when the federation required one professional club for the city); Club Regional Antofagasta 1974-1979; Deportes Antofagasta from 1979. Celeste and white (from Britania FC). Ground Estadio Regional Calvo y Bascuñán, capacity 21,178 (infobox; 21,770 in the lead, 26,339 in the stadium section after 2007), opened 8 October 1964, re-inaugurated 23 March 2013. Segunda División 1968, Primera debut 1969; Apertura 1990; entered the top flight in 1991 by ANFP vote after Naval's withdrawal; Primera B 2011; fourth in 2018, Copa Sudamericana 2019, 2021, 2022; relegated 1977, 1984, 1997, 2008, 2022. First 100,000 of 203,985 characters read.",
+  "nameHistory": [
+   {
+    "name": "Club de Deportes Antofagasta Portuario",
+    "from": 1966,
+    "to": 1974,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+    ]
+   },
+   {
+    "name": "Club Regional Antofagasta",
+    "from": 1974,
+    "to": 1979,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "real-cartagena-futbol-club",
+  "name": "Real Cartagena",
+  "fullName": "Real Cartagena Fútbol Club",
+  "founded": 1971,
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Cartagena"
+  ],
+  "notes": "R-247: infobox founding 21 March 1971 in Cartagena de Indias (Dimayor and the federation recognise 2 February 1992); created in 1971 when the city rented the Dimayor membership of Atlético Bucaramanga for one top-flight season (11th); Millonarios affiliation 1983-1989; Atlético Cartagena in 1990 after Conrado Villegas bought it; in 1992 investors bought the Sporting Barranquilla membership and restored the Real Cartagena name (relegated from the top flight that year); Primera B 1999 and 2008, promotions 1999, 2004, 2008, runner-up 2005-II; relegated 2012. Yellow, green and red. Ground Estadio Olímpico Jaime Morón León, capacity 17,000, opened 1958. First 100,000 of 235,984 characters read.",
+  "nameHistory": [
+   {
+    "name": "Atlético Cartagena",
+    "from": 1990,
+    "to": 1992,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Cartagena"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "atletico-torino",
+  "name": "Atlético Torino",
+  "fullName": "Club Atlético Torino",
+  "founded": 1957,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atlético_Torino"
+  ],
+  "notes": "R-247: infobox and lead founding 20 March 1957 in Talara, Piura (the history section says 1952: the page contradicts itself); founded by a group led by Cosme Maldonado Luna and named by vote after Torino of Turin; no former names printed. Garnet and white. Ground Estadio Campeonísimo, capacity 8,000, opened 1977. Copa Perú 1970, 1975, 1977, 1982 and 1994 (a record); first division 1970, relegated after 1973; national runner-up 1980 and 1981 Copa Libertadores (no win); relegated again after 1997; Segunda División 2009-2016. First 100,000 of 101,470 characters read."
  }
 ]

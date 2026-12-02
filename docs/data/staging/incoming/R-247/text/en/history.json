@@ -299,6 +299,106 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
    ]
+  },
+  "monagas-sport-club": {
+   "hook": "The Guerreros del Guarapiche of Maturín, champions in 2017.",
+   "history": [
+    "Monagas Sport Club was founded on 23 September 1987 in Maturín and entered the second division in 1988. Runner-up in 1989-90, it went up for 1990-91 when another club disappeared.",
+    "It was relegated administratively in 1996-97 and came back in 2001, played the Copa Sudamericana in 2002, 2003 and 2012, went down in 2013, won the second division in 2015 and the league in 2017. It plays at the 51,796-seat Estadio Monumental de Maturín, opened in 2007."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+   ]
+  },
+  "club-destroyers": {
+   "hook": "The yellow Canario, dean of Santa Cruz football.",
+   "history": [
+    "Destroyers was founded on 14 September 1948 in the Máquina Vieja district of Santa Cruz de la Sierra and named after a film about a naval destroyer; Ricardo Kuramotto Medina was its first president. Its yellow shirt gave it the nickname Canario.",
+    "It won the first professional Santa Cruz titles in 1965 and 1966, reached the national top flight in 1984 and the national semi-final in 1988, went down in 1999, won the Copa Simón Bolívar in 2004 and returned to the top flight in 2017."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Destroyers"
+   ]
+  },
+  "cd-tecnico-universitario": {
+   "hook": "The Rodillo Rojo of Ambato, Ecuadorian runner-up in 1978 and 1980.",
+   "history": [
+    "Técnico Universitario grew out of the student team of the Universidad Técnica de Ambato and was founded on 26 March 1971. It won the Tungurahua title in 1974, reached the Serie B in 1975 and rose to the Serie A in 1978.",
+    "It finished runner-up in 1978 and 1980 and played the Copa Libertadores in 1979 and 1981. After relegation in 1993 and a return in 1995 it played the 1997 Copa Conmebol. It has won the Serie B six times, more than any other club, and plays in red and white at the Estadio Bellavista."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+   ]
+  },
+  "uniao-agricola-barbarense-futebol-clube": {
+   "hook": "Santa Bárbara d'Oeste's white-and-black club, Série C champion in 2004.",
+   "history": [
+    "União Agrícola Barbarense was founded on 22 November 1914 in Santa Bárbara d'Oeste as União Foot-Ball Club and changed its name several times before the merger of 1920 gave it its present one. It turned professional in 1964 and won the Série A3 in 1967.",
+    "After winning the Série A2 in 1998 it played seven years in the São Paulo top division from 1999, and won the Série C in 2004. Debts and unpaid wages followed and its stadium was seized; it won the Série A4 in 2025."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+   ]
+  },
+  "tacuarembo-futbol-club": {
+   "hook": "The interior club made in 1998 from Tacuarembó's old clubs.",
+   "history": [
+    "Tacuarembó Fútbol Club was founded on 11 November 1998, when the AUF reformed the top division and asked for bids from four interior clubs. Tacuarembó's bid merged the city's clubs into one team for the whole department, in the red and white of the local national selection.",
+    "It debuted in the top flight in 1999 and in 2004 won the Torneo Reclasificatorio, the first official top-division title for a club from outside Montevideo. It stayed thirteen seasons and was relegated in 2011."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+   ]
+  },
+  "cd-coronel-bolognesi": {
+   "hook": "The red club of Tacna, runner-up of Peru in 2007.",
+   "history": [
+    "Coronel Bolognesi was founded in Tacna on 18 October 1929 by a group of lawyers and merchants, named after the hero Francisco Bolognesi and dressed in the red and white of the Peruvian flag. It won the Copa Perú in 1976 and became the first Tacna club in professional football.",
+    "It won the Clausura of 2007 and finished national runner-up, played the 2008 Copa Libertadores, was relegated in 2009 and dropped back to the Copa Perú in 2012."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+   ]
+  },
+  "cd-iquique": {
+   "hook": "The Dragones Celestes of Iquique, Copa Chile winners in 1980.",
+   "history": [
+    "Deportes Iquique was founded on 21 May 1978 on the application of the amateur club Estrella de Chile and was promoted from the Segunda División in 1979. In 1980 it beat Colo-Colo in the Copa Polla Gol final, its first professional title.",
+    "Money troubles sent it to the third tier in 2002 and it played as Municipal Iquique from 2003 to 2010. It won the Copa Chile again in 2010 and 2014 and played the 2013 Copa Libertadores at the Estadio Tierra de Campeones."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Iquique"
+   ]
+  },
+  "cd-antofagasta": {
+   "hook": "The celeste-and-white port club of Antofagasta.",
+   "history": [
+    "Deportes Antofagasta was formed on 14 May 1966 as Antofagasta Portuario, from two amateur sides, when the federation asked for a single professional club for the city. It won the second division in 1968 and made its top-flight debut in 1969.",
+    "It became Club Regional Antofagasta in 1974 and took its present name in 1979. It moved between divisions several times, won the Primera B in 2011 and finished fourth in 2018, which gave it the Copa Sudamericana of 2019, 2021 and 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+   ]
+  },
+  "real-cartagena-futbol-club": {
+   "hook": "Cartagena's club, rebuilt on another club's licence in 1992.",
+   "history": [
+    "Real Cartagena began in 1971 when the city rented the Dimayor licence of Atlético Bucaramanga for one top-flight season. It then played amateur and reserve football, with a Millonarios affiliation from 1983 to 1989, and was Atlético Cartagena in 1990.",
+    "In 1992 investors bought the licence of Sporting Barranquilla and brought back the Real Cartagena name. The club went up in 1999, 2004 and 2008, was runner-up in 2005-II and went down in 2012. It plays at the Estadio Jaime Morón León, opened in 1958."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Cartagena"
+   ]
+  },
+  "atletico-torino": {
+   "hook": "Talara's garnet club, five times Copa Perú winner.",
+   "history": [
+    "Atlético Torino was founded in Talara by a group led by Cosme Maldonado Luna, who named it by vote after Torino of Turin. It won the Copa Perú in 1970 and played in the first division that year, going down after 1973.",
+    "It won the Copa Perú again in 1975, 1977, 1982 and 1994, a record of five, finished runner-up in the 1980 league and played the 1981 Copa Libertadores without a win. It plays in garnet and white at the Estadio Campeonísimo."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Atlético_Torino"
+   ]
   }
  }
 }

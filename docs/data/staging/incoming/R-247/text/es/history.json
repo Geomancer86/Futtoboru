@@ -299,6 +299,106 @@
    "sources": [
     "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
    ]
+  },
+  "monagas-sport-club": {
+   "hook": "Los Guerreros del Guarapiche de Maturín, campeones en 2017.",
+   "history": [
+    "El Monagas Sport Club se fundó el 23 de septiembre de 1987 en Maturín y entró a la segunda división en 1988. Subcampeón en 1989-90, ascendió para 1990-91 cuando desapareció otro club.",
+    "Descendió administrativamente en 1996-97 y volvió en 2001, jugó la Copa Sudamericana en 2002, 2003 y 2012, bajó en 2013, ganó la segunda división en 2015 y la liga en 2017. Juega en el Estadio Monumental de Maturín, de 51.796 plazas, abierto en 2007."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+   ]
+  },
+  "club-destroyers": {
+   "hook": "El Canario amarillo, decano del fútbol cruceño.",
+   "history": [
+    "Destroyers se fundó el 14 de septiembre de 1948 en el barrio Máquina Vieja de Santa Cruz de la Sierra y tomó su nombre de una película sobre un destructor naval; Ricardo Kuramotto Medina fue su primer presidente. Su camiseta amarilla le dio el apodo de Canario.",
+    "Ganó los primeros títulos profesionales cruceños en 1965 y 1966, llegó a la primera nacional en 1984 y a las semifinales nacionales en 1988, descendió en 1999, ganó la Copa Simón Bolívar en 2004 y volvió a primera en 2017."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Destroyers"
+   ]
+  },
+  "cd-tecnico-universitario": {
+   "hook": "El Rodillo Rojo de Ambato, subcampeón de Ecuador en 1978 y 1980.",
+   "history": [
+    "El Técnico Universitario nació del equipo estudiantil de la Universidad Técnica de Ambato y se fundó el 26 de marzo de 1971. Ganó el título de Tungurahua en 1974, llegó a la Serie B en 1975 y subió a la Serie A en 1978.",
+    "Fue subcampeón en 1978 y 1980 y jugó la Copa Libertadores en 1979 y 1981. Tras el descenso de 1993 y el regreso de 1995 jugó la Copa Conmebol 1997. Ha ganado la Serie B seis veces, más que ningún otro club, y juega de rojo y blanco en el Estadio Bellavista."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+   ]
+  },
+  "uniao-agricola-barbarense-futebol-clube": {
+   "hook": "El club blanquinegro de Santa Bárbara d'Oeste, campeón de la Série C en 2004.",
+   "history": [
+    "La União Agrícola Barbarense se fundó el 22 de noviembre de 1914 en Santa Bárbara d'Oeste como União Foot-Ball Club y cambió de nombre varias veces hasta que la fusión de 1920 le dio el actual. Se hizo profesional en 1964 y ganó la Série A3 en 1967.",
+    "Tras ganar la Série A2 en 1998 jugó siete años en la primera división paulista desde 1999, y ganó la Série C en 2004. Siguieron las deudas y los sueldos impagos y le embargaron el estadio; ganó la Série A4 en 2025."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+   ]
+  },
+  "tacuarembo-futbol-club": {
+   "hook": "El club del interior nacido en 1998 de los viejos clubes de Tacuarembó.",
+   "history": [
+    "El Tacuarembó Fútbol Club se fundó el 11 de noviembre de 1998, cuando la AUF reformó la primera división y pidió propuestas a cuatro clubes del interior. La candidatura de Tacuarembó fusionó los clubes de la ciudad en un solo equipo para todo el departamento, con el rojo y blanco de la selección local.",
+    "Debutó en primera en 1999 y en 2004 ganó el Torneo Reclasificatorio, el primer título oficial de primera para un club de fuera de Montevideo. Se mantuvo trece temporadas y descendió en 2011."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+   ]
+  },
+  "cd-coronel-bolognesi": {
+   "hook": "El club rojo de Tacna, subcampeón del Perú en 2007.",
+   "history": [
+    "El Coronel Bolognesi se fundó en Tacna el 18 de octubre de 1929 por un grupo de abogados y comerciantes, con el nombre del héroe Francisco Bolognesi y los colores rojo y blanco de la bandera peruana. Ganó la Copa Perú en 1976 y fue el primer club tacneño en el fútbol profesional.",
+    "Ganó el Clausura de 2007 y fue subcampeón nacional, jugó la Copa Libertadores 2008, descendió en 2009 y volvió a la Copa Perú en 2012."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+   ]
+  },
+  "cd-iquique": {
+   "hook": "Los Dragones Celestes de Iquique, campeones de la Copa Chile en 1980.",
+   "history": [
+    "Deportes Iquique se fundó el 21 de mayo de 1978 por solicitud del club aficionado Estrella de Chile y ascendió de la Segunda División en 1979. En 1980 venció a Colo-Colo en la final de la Copa Polla Gol, su primer título profesional.",
+    "Los problemas de dinero lo llevaron a tercera división en 2002 y jugó como Municipal Iquique de 2003 a 2010. Volvió a ganar la Copa Chile en 2010 y 2014 y jugó la Copa Libertadores 2013 en el Estadio Tierra de Campeones."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Iquique"
+   ]
+  },
+  "cd-antofagasta": {
+   "hook": "El club portuario celeste y blanco de Antofagasta.",
+   "history": [
+    "Deportes Antofagasta se formó el 14 de mayo de 1966 como Antofagasta Portuario, a partir de dos equipos aficionados, cuando la federación pidió un solo club profesional para la ciudad. Ganó la segunda división en 1968 y debutó en primera en 1969.",
+    "Pasó a llamarse Club Regional Antofagasta en 1974 y tomó su nombre actual en 1979. Alternó entre divisiones varias veces, ganó la Primera B en 2011 y fue cuarto en 2018, lo que le dio la Copa Sudamericana de 2019, 2021 y 2022."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+   ]
+  },
+  "real-cartagena-futbol-club": {
+   "hook": "El club de Cartagena, reconstruido en 1992 sobre la ficha de otro.",
+   "history": [
+    "El Real Cartagena nació en 1971, cuando la ciudad alquiló la ficha de Dimayor del Atlético Bucaramanga para una temporada en primera. Luego jugó fútbol aficionado y de reservas, con una filiación con Millonarios de 1983 a 1989, y en 1990 era Atlético Cartagena.",
+    "En 1992 unos inversionistas compraron la ficha del Sporting Barranquilla y recuperaron el nombre Real Cartagena. El club ascendió en 1999, 2004 y 2008, fue subcampeón en 2005-II y descendió en 2012. Juega en el Estadio Jaime Morón León, inaugurado en 1958."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Real_Cartagena"
+   ]
+  },
+  "atletico-torino": {
+   "hook": "El club granate de Talara, cinco veces campeón de la Copa Perú.",
+   "history": [
+    "El Atlético Torino se fundó en Talara por un grupo encabezado por Cosme Maldonado Luna, que eligió por votación el nombre del Torino de Turín. Ganó la Copa Perú en 1970 y jugó en primera ese año, de la que descendió tras 1973.",
+    "Volvió a ganar la Copa Perú en 1975, 1977, 1982 y 1994, un récord de cinco, fue subcampeón de la liga de 1980 y jugó la Copa Libertadores 1981 sin ganar un partido. Viste de granate y blanco y juega en el Estadio Campeonísimo."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Atlético_Torino"
+   ]
   }
  }
 }
