@@ -49,12 +49,15 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * weather of the ground and day and the G-02 men hurt in the match (as {@link MatchSimulator} rolls them), once per
  * seed; matches run on a thread pool (a result depends only on its fork).
  * Prints goals per game, home and away goals, H/D/A, 0-0s, the score histogram and its distance to the real one,
- * injuries, offsides and fouls per match. Prints only: the acceptance bands are the calibration's job, not a gate.
+ * injuries, offsides, fouls, corners and goal kicks per match. Prints only: the acceptance bands are the
+ * calibration's job, not a gate. E-19d: plays at the data's {@code unwatched} tick profile (what a result nobody
+ * watches runs at) unless {@code -Dfuttoboru.calibration.profile=watched}; {@code set=} overrides come on top.
  *
  * <pre>
  * mvnw -pl futtoboru-core test -Dtest=EcsCalibrationHarness -Dfuttoboru.calibration=true -Dsurefire.failIfNoSpecifiedTests=false
  *      [-Dfuttoboru.calibration.seeds=1888,1889] [-Dfuttoboru.calibration.matches=132] [-Dfuttoboru.calibration.threads=16]
  *      [-Dfuttoboru.calibration.set=ai.wShot=1.2;body.injuryRiskAtDouble=0.005]   (PhysicsParams overrides, for tuning)
+ *      [-Dfuttoboru.calibration.profile=watched|unwatched]   (tick profile from engine/ticks.json, default unwatched)
  * </pre>
  */
 @Tag("slow")
@@ -68,7 +71,8 @@ class EcsCalibrationHarness extends BaseTest {
     }
 
     /** What one simulated match gives the statistics. */
-    record Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls) {
+    record Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls, int corners,
+            int goalKicks) {
     }
 
     @AfterAll
@@ -82,7 +86,11 @@ class EcsCalibrationHarness extends BaseTest {
         int limit = Integer.getInteger("futtoboru.calibration.matches", real.size());
         int threads = Integer.getInteger("futtoboru.calibration.threads",
                 Math.max(1, Runtime.getRuntime().availableProcessors() / 2));
-        PhysicsParams params = overrides(new PhysicsParams(), System.getProperty("futtoboru.calibration.set", ""));
+        TickProfiles ticks = TickProfiles.loadDefault();
+        com.rndmodgames.futtoboru.match.ecs.TickProfile profile = "watched".equals(
+                System.getProperty("futtoboru.calibration.profile", "unwatched")) ? ticks.watched() : ticks.unwatched(null);
+        PhysicsParams params = overrides(ticks.apply(new PhysicsParams(), profile),
+                System.getProperty("futtoboru.calibration.set", ""));
         EcsMatchEngine engine = new EcsMatchEngine(params);
         List<Played> all = new ArrayList<>();
         long start = System.currentTimeMillis();
@@ -96,7 +104,8 @@ class EcsCalibrationHarness extends BaseTest {
             pool.shutdown();
         }
         long ms = System.currentTimeMillis() - start;
-        System.out.println(report(all, real, ms, threads, System.getProperty("futtoboru.calibration.set", "")));
+        System.out.println(report(all, real, ms, threads, "profile " + engine.tickProfile() + "; "
+                + System.getProperty("futtoboru.calibration.set", "")));
         assertTrue(!all.isEmpty());
     }
 
@@ -151,15 +160,35 @@ class EcsCalibrationHarness extends BaseTest {
             RandomSource rng = root.fork("match:" + key);
             java.util.concurrent.Callable<Played> job = () -> {
                 int[] inj = new int[3];
-                EcsMatchResult r = engine.play(EcsMatchEngineAdapter.input(f, h, a), rng, world -> {
-                    for (Entity e : world.engine().getEntitiesFor(Family.all(InjuryComponent.class).get())) {
-                        InjuryComponent c = e.getComponent(InjuryComponent.class);
-                        inj[0] += c.count;
-                        inj[1] += c.isOff() ? 1 : 0;
-                        inj[2] += c.state == InjuryComponent.PASSENGER ? 1 : 0;
+                EcsMatchEngine.Live live = engine.start(EcsMatchEngineAdapter.input(f, h, a), rng);
+                com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem laws = live.world().engine()
+                        .getSystem(com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem.class);
+                int gk = 0;
+                while (!live.finished()) {
+                    live.tick();
+                    for (int j = 0; j < laws.recordCount(); j++) {
+                        com.rndmodgames.futtoboru.match.ecs.laws.LawRecord lr = laws.record(j);
+                        if (lr.type == com.rndmodgames.futtoboru.match.ecs.laws.LawRecord.OUT_OF_PLAY
+                                && lr.restartType == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.GOAL_KICK
+                                        .ordinal()) {
+                            gk++;
+                        }
                     }
-                });
-                return new Played(r.homeGoals(), r.awayGoals(), inj[0], inj[1], inj[2], r.offsides(), r.fouls());
+                }
+                Family injured = com.rndmodgames.futtoboru.match.ecs.Families.all(InjuryComponent.class);
+                for (Entity e : live.world().engine().getEntitiesFor(injured)) {
+                    InjuryComponent c = e.getComponent(InjuryComponent.class);
+                    inj[0] += c.count;
+                    inj[1] += c.isOff() ? 1 : 0;
+                    inj[2] += c.state == InjuryComponent.PASSENGER ? 1 : 0;
+                }
+                EcsMatchResult r = live.result();
+                com.rndmodgames.futtoboru.engine.report.MatchStats st =
+                        com.rndmodgames.futtoboru.engine.report.MatchStats.decode(r.stats());
+                int corners = st.value(com.rndmodgames.futtoboru.engine.report.MatchStats.Row.CORNERS, true)
+                        + st.value(com.rndmodgames.futtoboru.engine.report.MatchStats.Row.CORNERS, false);
+                return new Played(r.homeGoals(), r.awayGoals(), inj[0], inj[1], inj[2], r.offsides(), r.fouls(),
+                        corners, gk);
             };
             futures.add(pool.submit(job));
         }
@@ -198,7 +227,15 @@ class EcsCalibrationHarness extends BaseTest {
         double pas = 0;
         double offs = 0;
         double fouls = 0;
+        double corners = 0;
+        double goalKicks = 0;
+        int cornersMin = Integer.MAX_VALUE;
+        int cornersMax = 0;
         for (Played p : sim) {
+            corners += p.corners();
+            goalKicks += p.goalKicks();
+            cornersMin = Math.min(cornersMin, p.corners());
+            cornersMax = Math.max(cornersMax, p.corners());
             inj += p.injuries();
             off += p.off();
             pas += p.passengers();
@@ -230,6 +267,9 @@ class EcsCalibrationHarness extends BaseTest {
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "passengers/match", pas / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "offsides/match", offs / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "fouls/match", fouls / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f   (min %d, max %d; band 2-16)%n", "corners/match", corners / n,
+                cornersMin, cornersMax));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f   (band 10-40)%n", "goal kicks/match", goalKicks / n));
         b.append("most common scores ECS: ").append(top(simHist, 8)).append(NL);
         b.append("most common scores real: ").append(top(realHist, 8)).append(NL);
         return b.toString();

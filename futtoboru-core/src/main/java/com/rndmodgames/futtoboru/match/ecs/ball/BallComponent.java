@@ -35,6 +35,12 @@ public final class BallComponent implements Component, HashedComponent {
     public int groundContacts;
     /** Where the last ground contact happened. */
     public double contactX, contactY;
+    /**
+     * Seconds of this tick the ball has already travelled before the ball system runs (E-19d): a man reached it at a
+     * 30 Hz instant inside a coarser tick and played it there, so only the rest of the tick is left to fly. Set by the
+     * action system, cleared by the ball system each tick (always 0 between ticks, so not hashed).
+     */
+    public double usedS;
 
     /** A ball at rest on the ground at (x, y). */
     public static BallComponent atRest(double x, double y, double startMassKg) {

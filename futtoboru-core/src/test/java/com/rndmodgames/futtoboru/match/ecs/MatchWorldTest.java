@@ -243,9 +243,10 @@ class MatchWorldTest {
      * by E-20 (ecs-0.8): home advantage and a fifth of the injury rate; E-20c (ecs-0.9): shot range 28 to 27 m; E-18 (ecs-0.10): crowd sections; E-23 (ecs-0.11): seeded toss;
      * CAL-01b (ecs-0.12): rating offset, shot range, away noise (CAL-01b re-pinned only EcsPlayGoldenTest; FIX-RED this);
      * FIX-CORNERS (ecs-0.13): body blocks, parry off the contact point, shot range 26.5 m; FIX-DEADBALL (ecs-0.14):
-     * clearances land in play, throw-ins out of the own corner.
+     * clearances land in play, throw-ins out of the own corner; E-19d (ecs-0.15): shot weight 1.4 to 1.45 (the 30 Hz
+     * clock back in the draw band; the clock itself changes no bit at 30 Hz).
      */
-    static final long GOLDEN_SHORT_PLAY = 0xf9af876a6adfed36L; // FIX-DEADBALL value
+    static final long GOLDEN_SHORT_PLAY = 0x2a4bb72f405a77d5L; // E-19d value
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

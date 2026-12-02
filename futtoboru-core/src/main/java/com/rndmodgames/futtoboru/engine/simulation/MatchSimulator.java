@@ -143,7 +143,7 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
-                InjuryRules.current(), match.getEngineSnapshot());
+                InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match));
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -167,9 +167,13 @@ public class MatchSimulator {
             return prepared;
         }
 
-        /** The match readied again from tick 0 with its saved orders queued (a new world each call). */
+        /**
+         * The match readied again from tick 0 with its saved orders queued (a new world each call), at the clock it
+         * was played at (E-19d: the saved tick profile; a match saved before it played at 30 Hz).
+         */
         public WatchedMatch start() {
             return adapter.replay(prepared.fixture, rng,
+                    com.rndmodgames.futtoboru.match.ecs.TickProfile.decode(match.getTickProfile()),
                     match.getOrders() == null ? java.util.List.of()
                             : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.decode(match.getOrders()));
         }
@@ -188,6 +192,26 @@ public class MatchSimulator {
                     && o.awayScorerIds().equals(match.getAwayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());
         }
+    }
+
+    /** E-19d: data id of the match's competition (null: a friendly, or a competition made without one). */
+    static String competitionDataId(SaveGame game, Match match) {
+        Long id = match.getCompetitionId();
+        if (id == null || game == null) {
+            return null;
+        }
+        for (List<com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(game.getAllLeagues(),
+                game.getAllCups())) {
+            if (list == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && id.equals(c.getId())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
     }
 
     static String matchKeyOf(Match match) {
@@ -254,7 +278,8 @@ public class MatchSimulator {
         MatchWeather weather = MatchWeather.of(root,
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
-                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules);
+                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
+                null, competitionDataId(currentGame, match));
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 
@@ -391,6 +416,8 @@ public class MatchSimulator {
         com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
         match.setEngineVersion(outcome.eventLog() != null ? com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION : null);
+        // E-19d: the clock it was played at, so "watch again" replays it at the same rate
+        match.setTickProfile(outcome.tickProfile());
         match.setOrders(outcome.orders());
         // F-07b: the exact engine inputs, so "watch again" never reads today's ratings
         match.setEngineSnapshot(outcome.engineSnapshot());

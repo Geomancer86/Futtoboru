@@ -88,6 +88,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
     private final BodyParams bp;
     private final BallPhysics physics;
     private final LaunchSolver solver;
+    /** E-19d: instants per tick the ball is offered to reach ({@link PhysicsParams#reachSamples()}). */
+    private final int reachSamples;
+    /** E-19d: where the bodies stand for the reach test, as a share of their move this tick (1 = where they are). */
+    private double bodyShare = 1;
     private final RandomSource noise;
     private final RandomSource lace;
     private MatchEnds ends = new MatchEnds(Team.HOME);
@@ -128,6 +132,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         this.bp = pp.body;
         this.physics = new BallPhysics(pp);
         this.solver = new LaunchSolver(pp, world.tickSeconds() / pp.ballSubsteps);
+        this.reachSamples = pp.reachSamples();
         this.noise = world.random().fork("action:noise");
         this.lace = world.random().fork("action:lace");
         for (int i = 0; i < records.length; i++) {
@@ -220,31 +225,48 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         }
 
         // 2. who can play the ball now
-        int c = 0;
         for (int i = 0; i < n; i++) {
             executed[i] = false;
-            ActionCommand cmd = command[i];
-            if (!cmd.armed()) {
-                continue;
-            }
-            double d = reach(i, cmd.intent, ball, poss);
-            if (d == ILLEGAL) {
-                finish(cmd, ActionCommand.RESULT_ILLEGAL_HANDLING, tick);
-                executed[i] = true;
-                continue;
-            }
-            if (d == NOT_IN_REACH) {
-                continue;
-            }
-            int at = c++;
-            while (at > 0 && candDist[at - 1] > d) {
-                cand[at] = cand[at - 1];
-                candDist[at] = candDist[at - 1];
-                at--;
-            }
-            cand[at] = i;
-            candDist[at] = d;
         }
+        int samples = poss.held ? 1 : reachSamples;
+        bodyShare = samples > 1 ? 1.0 / samples : 1; // E-19d: as at 30 Hz, the bodies one 30 Hz step ahead of the ball
+        int c = candidates(ball, poss, tick);
+        // E-19d: at a coarse tick, also at the 30 Hz instants inside it (the ball moved on by then), so a fast ball
+        // cannot skip through a man's reach between two ticks; played there, it flies only the rest of the tick
+        if (c == 0 && samples > 1) {
+            double x0 = ball.x;
+            double y0 = ball.y;
+            double z0 = ball.z;
+            double vz0 = ball.vz;
+            double h = world.tickSeconds() / samples;
+            for (int s = 1; s < samples && c == 0; s++) {
+                double t = h * s;
+                ball.x = x0 + ball.vx * t;
+                ball.y = y0 + ball.vy * t;
+                if (ball.state == BallComponent.AIR) {
+                    ball.z = z0 + vz0 * t - 0.5 * pp.gravity * t * t;
+                    ball.vz = vz0 - pp.gravity * t;
+                    if (ball.z < 0) {
+                        break; // it lands first: the next tick offers it again after the bounce
+                    }
+                }
+                if (Math.abs(ball.x) > pitch.halfLength() || Math.abs(ball.y) > pitch.halfWidth()) {
+                    break; // over a line first: the laws see it
+                }
+                bodyShare = (s + 1) / (double) samples;
+                c = candidates(ball, poss, tick);
+                if (c > 0) {
+                    ball.usedS = t;
+                }
+            }
+            if (c == 0) {
+                ball.x = x0;
+                ball.y = y0;
+                ball.z = z0;
+                ball.vz = vz0;
+            }
+        }
+        bodyShare = 1;
 
         // 3. the nearest plays it
         boolean played = false;
@@ -286,6 +308,38 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
                 finish(cmd, ActionCommand.RESULT_EXPIRED, tick);
             }
         }
+    }
+
+    /**
+     * The armed men who can play the ball where it is now, nearest first, into {@code cand}; refuses illegal handling.
+     * Men already done this tick are skipped. Returns how many.
+     */
+    private int candidates(BallComponent ball, PossessionComponent poss, long tick) {
+        int c = 0;
+        for (int i = 0; i < cached; i++) {
+            ActionCommand cmd = command[i];
+            if (executed[i] || !cmd.armed()) {
+                continue;
+            }
+            double d = reach(i, cmd.intent, ball, poss);
+            if (d == ILLEGAL) {
+                finish(cmd, ActionCommand.RESULT_ILLEGAL_HANDLING, tick);
+                executed[i] = true;
+                continue;
+            }
+            if (d == NOT_IN_REACH) {
+                continue;
+            }
+            int at = c++;
+            while (at > 0 && candDist[at - 1] > d) {
+                cand[at] = cand[at - 1];
+                candDist[at] = candDist[at - 1];
+                at--;
+            }
+            cand[at] = i;
+            candDist[at] = d;
+        }
+        return c;
     }
 
     private void expireAll() {
@@ -365,8 +419,10 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         }
         boolean mine = poss.held && poss.holderIndex == index[i];
         double f = b.stumbleTicks > 0 ? a.stumbleReachFactor : 1;
-        double dx = ball.x - b.x;
-        double dy = ball.y - b.y;
+        double bx = bodyShare >= 1 ? b.x : b.prevX + (b.x - b.prevX) * bodyShare;
+        double by = bodyShare >= 1 ? b.y : b.prevY + (b.y - b.prevY) * bodyShare;
+        double dx = ball.x - bx;
+        double dy = ball.y - by;
         double d = Math.sqrt(dx * dx + dy * dy);
         switch (intent) {
             case KEEPER_CATCH:
@@ -875,7 +931,7 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
         if (cut) {
             laceCuts++;
             if (injury[i] != null) {
-                injury[i].injure(InjuryComponent.KNOCK, lastImpulse, bp);
+                injury[i].injure(InjuryComponent.KNOCK, lastImpulse, pp.ticks(bp.knockTicks));
             }
         }
     }

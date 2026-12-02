@@ -1263,6 +1263,59 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
             rep.error(ew, "requires itself")
 
 
+TICK_USES = {"watched", "unwatched"}
+
+
+def check_engine_ticks(data, where: str, rep: Report, refs: list):
+    """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, one default `unwatched` (no
+    competition), at most one `unwatched` per competition; whole positive rates; a confidence (placeholder ok)."""
+    if not isinstance(data, list):
+        rep.error(where, "expected a list of tick profiles")
+        return
+    seen = set()
+    for i, r in enumerate(data):
+        w = f"{where}[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "expected an object")
+            continue
+        use = r.get("use")
+        if use not in TICK_USES:
+            rep.error(w, f"`use` must be one of {sorted(TICK_USES)}")
+        comp = r.get("competition")
+        if comp is not None:
+            if use != "unwatched":
+                rep.error(w, "only an `unwatched` profile may name a competition")
+            if not isinstance(comp, str):
+                rep.error(w, "`competition` must be a competition id")
+            else:
+                refs.append(("competition", comp, w))
+        key = (use, comp)
+        if key in seen:
+            rep.error(w, f"a second `{use}` profile for {comp or 'the default'}")
+        seen.add(key)
+        for f, hi in (("tickHz", 240), ("ballSubsteps", 16), ("thinkEveryTicks", 30)):
+            v = r.get(f)
+            if not is_int(v) or v < 1 or v > hi:
+                rep.error(w, f"`{f}` must be a whole number 1..{hi}")
+        tuning = r.get("tuning", {})
+        if not isinstance(tuning, dict) or not all(
+                isinstance(k, str) and "." in k and is_num(v) for k, v in tuning.items()):
+            rep.error(w, "`tuning` must map parameter paths (`ai.shotRangeM`) to numbers")
+        thinks = r.get("thinksPerCycle", 1)
+        if not is_int(thinks) or thinks < 1 or (is_int(r.get("thinkEveryTicks")) and thinks > r["thinkEveryTicks"]):
+            rep.error(w, "`thinksPerCycle` must be a whole number 1..thinkEveryTicks")
+        if r.get("confidence") not in DATA_CONFIDENCE:
+            rep.error(w, "`confidence` missing or unknown")
+        check_sourced(r, w, rep)
+        for k in r:
+            if k not in ("use", "competition", "tickHz", "ballSubsteps", "thinkEveryTicks", "thinksPerCycle", "confidence",
+                         "sources", "notes", "tuning"):
+                rep.error(w, f"unknown field `{k}`")
+    for need in (("watched", None), ("unwatched", None)):
+        if need not in seen:
+            rep.error(where, f"no `{need[0]}` profile without a competition")
+
+
 def load_json(path: Path, rep: Report, where: str):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -1355,6 +1408,12 @@ def scan(root: Path = DEFAULT_ROOT) -> Scan:
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
+                continue
+            if parts[0] == "engine":
+                if f == "engine/ticks.json":
+                    check_engine_ticks(data, where, rep, refs)
+                else:
+                    rep.error(where, "unknown engine file (ticks.json)")
                 continue
             if f == "aliases.json":
                 if not isinstance(data, dict):

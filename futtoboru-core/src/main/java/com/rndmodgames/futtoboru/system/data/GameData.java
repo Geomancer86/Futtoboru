@@ -775,6 +775,9 @@ public class GameData {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
                 continue;
             }
+            if (f.equals("engine/ticks.json")) {
+                continue; // E-19d: the match engine's tick profiles, read by TickProfiles (checked by validate.py)
+            }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);
                 continue;

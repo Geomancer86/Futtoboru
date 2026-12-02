@@ -1,0 +1,136 @@
+package com.rndmodgames.futtoboru.engine.simulation;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
+import com.rndmodgames.futtoboru.match.ecs.TickProfile;
+
+/**
+ * E-19d (D14): which {@link TickProfile} a match runs, from {@code gamedata/core/engine/ticks.json}. A watched match
+ * runs the {@code watched} profile; a match nobody watches runs its competition's {@code unwatched} profile, or the
+ * default {@code unwatched} one (no {@code competition}) when its competition has none, a friendly included.
+ * Without the file (or a record) the engine's full clock ({@link TickProfile#FULL}) is used.
+ *
+ * A profile may carry its own calibration ({@code tuning}: parameter path to value, e.g. {@code "ai.shotRangeM": 25}),
+ * applied on top of the engine's parameters whenever a match runs at that clock, a replay included (§6: a coarser
+ * profile is calibrated separately).
+ */
+public final class TickProfiles {
+
+    public static final String RESOURCE = "gamedata/core/engine/ticks.json";
+
+    private final TickProfile watched;
+    private final TickProfile unwatchedDefault;
+    private final Map<String, TickProfile> unwatchedByCompetition;
+    private final Map<TickProfile, Map<String, Double>> tuning;
+
+    TickProfiles(TickProfile watched, TickProfile unwatchedDefault, Map<String, TickProfile> unwatchedByCompetition) {
+        this(watched, unwatchedDefault, unwatchedByCompetition, Map.of());
+    }
+
+    TickProfiles(TickProfile watched, TickProfile unwatchedDefault, Map<String, TickProfile> unwatchedByCompetition,
+            Map<TickProfile, Map<String, Double>> tuning) {
+        this.watched = watched;
+        this.unwatchedDefault = unwatchedDefault;
+        this.unwatchedByCompetition = unwatchedByCompetition;
+        this.tuning = tuning;
+    }
+
+    private static TickProfiles defaults;
+
+    /** The profiles of the core pack (read once). */
+    public static synchronized TickProfiles loadDefault() {
+        if (defaults == null) {
+            defaults = parse(readResource(RESOURCE));
+        }
+        return defaults;
+    }
+
+    /** The full clock for every match (tests, calibration of the watched profile). */
+    public static TickProfiles full() {
+        return new TickProfiles(TickProfile.FULL, TickProfile.FULL, Map.of());
+    }
+
+    /** Profiles from the text of a {@code ticks.json} (null or empty: the full clock everywhere). */
+    public static TickProfiles parse(String json) {
+        TickProfile watched = TickProfile.FULL;
+        TickProfile unwatched = TickProfile.FULL;
+        Map<String, TickProfile> byCompetition = new LinkedHashMap<>();
+        Map<TickProfile, Map<String, Double>> tuning = new LinkedHashMap<>();
+        if (json != null && !json.isBlank()) {
+            for (JsonValue r = new JsonReader().parse(json).child; r != null; r = r.next) {
+                TickProfile p = new TickProfile(r.getInt("tickHz"), r.getInt("ballSubsteps"),
+                        r.getInt("thinkEveryTicks"), r.getInt("thinksPerCycle", 1));
+                String use = r.getString("use");
+                String competition = r.getString("competition", null);
+                if ("watched".equals(use)) {
+                    watched = p;
+                } else if ("unwatched".equals(use)) {
+                    if (competition == null) {
+                        unwatched = p;
+                    } else {
+                        byCompetition.put(competition, p);
+                    }
+                } else {
+                    throw new IllegalArgumentException("ticks.json: unknown use `" + use + "`");
+                }
+                JsonValue t = r.get("tuning");
+                if (t != null && t.child != null) {
+                    Map<String, Double> values = new LinkedHashMap<>();
+                    for (JsonValue v = t.child; v != null; v = v.next) {
+                        values.put(v.name, v.asDouble());
+                    }
+                    Map<String, Double> before = tuning.putIfAbsent(p, Collections.unmodifiableMap(values));
+                    if (before != null && !before.equals(values)) {
+                        throw new IllegalArgumentException("ticks.json: two tunings for the clock " + p.encode());
+                    }
+                }
+            }
+        }
+        return new TickProfiles(watched, unwatched, byCompetition, tuning);
+    }
+
+    /** The clock of a match someone watches. */
+    public TickProfile watched() {
+        return watched;
+    }
+
+    /** The clock of a match nobody watches, by its competition's data id (null: a friendly or unknown). */
+    public TickProfile unwatched(String competition) {
+        TickProfile p = competition != null ? unwatchedByCompetition.get(competition) : null;
+        return p != null ? p : unwatchedDefault;
+    }
+
+    /** The calibration of a clock (empty: none). */
+    public Map<String, Double> tuning(TickProfile profile) {
+        return tuning.getOrDefault(profile, Map.of());
+    }
+
+    /** {@code base} on the clock {@code profile} with that clock's calibration; {@code base} itself when nothing moves. */
+    public PhysicsParams apply(PhysicsParams base, TickProfile profile) {
+        Map<String, Double> t = tuning(profile);
+        if (t.isEmpty() && profile.equals(TickProfile.of(base))) {
+            return base;
+        }
+        return base.withTicks(profile).withTuning(t);
+    }
+
+    private static String readResource(String path) {
+        ClassLoader cl = Thread.currentThread().getContextClassLoader();
+        if (cl == null) {
+            cl = TickProfiles.class.getClassLoader();
+        }
+        try (InputStream in = cl.getResourceAsStream(path)) {
+            return in == null ? null : new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            return null;
+        }
+    }
+}

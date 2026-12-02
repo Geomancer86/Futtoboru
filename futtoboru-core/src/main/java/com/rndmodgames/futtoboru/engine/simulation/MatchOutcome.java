@@ -22,11 +22,23 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
  * MATCH-03: and each side's injuries as the second half left them ({@code homeInjuries} / {@code awayInjuries}: the
  * interval's choice on each hurt man and an injury that got worse), stored on the match in place of the kick-off
  * record; null when nothing was decided about a hurt man (the match keeps its record).
+ *
+ * E-19d: the ECS engine names the clock it played at ({@code tickProfile}, {@code TickProfile.encode} form; null for
+ * the instant result), saved on the match so "watch again" replays at that rate.
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
-        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries) {
+        List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile) {
+
+    /** MATCH-03: without a tick profile (the instant result). */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, null);
+    }
 
     /** MATCH-02: with the interval's words, the injuries as kicked off. */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
@@ -45,7 +57,7 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
             List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
             String engineSnapshot, String stats, HalfScore halfTime) {
         this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
-                engineSnapshot, stats, halfTime, null);
+                engineSnapshot, stats, halfTime, (IntervalDecisions) null);
     }
 
     /** Without a half-time score (an engine that times its own goals, or none). */

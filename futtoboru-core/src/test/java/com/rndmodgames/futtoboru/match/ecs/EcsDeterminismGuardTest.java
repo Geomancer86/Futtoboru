@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
@@ -16,6 +17,8 @@ import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
 
 /**
  * E-10 guard (docs/design/MATCH_ENGINE_ECS.md §2, §2.1): simulation code under {@code match/ecs} (except the viewer
@@ -96,6 +99,41 @@ class EcsDeterminismGuardTest {
             }
         }
         assertTrue(hits.isEmpty(), String.join("\n", hits));
+    }
+
+    /**
+     * E-19d: determinism holds per tick profile. The same match at the same profile gives the same state hash, score
+     * and events (twice, and with another match played in between on the same engine); the two profiles of the data
+     * are two different matches, and the watched one keeps the reference clock's tick counts.
+     */
+    @Test
+    void theSameMatchAtTheSameProfileIsTheSameMatch() {
+        com.rndmodgames.futtoboru.engine.simulation.TickProfiles data =
+                com.rndmodgames.futtoboru.engine.simulation.TickProfiles.loadDefault();
+        TickProfile[] profiles = { data.watched(), data.unwatched(null) };
+        assertEquals(TickProfile.FULL, profiles[0], "a watched match keeps the 30 Hz clock");
+        long[] hashes = new long[profiles.length];
+        for (int k = 0; k < profiles.length; k++) {
+            EcsMatchEngine engine = new EcsMatchEngine(data.apply(new PhysicsParams(), profiles[k]));
+            EcsMatchResult a = playShort(engine, "det");
+            playShort(engine, "other"); // an unrelated match on the same engine changes nothing
+            EcsMatchResult b = playShort(engine, "det");
+            assertEquals(a.finalStateHash(), b.finalStateHash(), profiles[k] + ": same hash");
+            assertEquals(a.homeGoals(), b.homeGoals(), String.valueOf(profiles[k]));
+            assertEquals(a.awayGoals(), b.awayGoals(), String.valueOf(profiles[k]));
+            assertEquals(a.events().encode(), b.events().encode(), profiles[k] + ": same events");
+            assertEquals(6L * 60 * profiles[k].tickHz(), a.ticks(), profiles[k] + ": two 3-minute halves");
+            assertEquals(profiles[k].tickHz(), a.events().tickHz(), "the log keeps its clock");
+            hashes[k] = a.finalStateHash();
+        }
+        assertNotEquals(hashes[0], hashes[1], "another clock is another match");
+        assertEquals(profiles[1], TickProfile.decode(profiles[1].encode()), "the saved form round-trips");
+        assertEquals(TickProfile.FULL, TickProfile.decode(null), "a match saved before E-19d played at 30 Hz");
+    }
+
+    private static EcsMatchResult playShort(EcsMatchEngine engine, String key) {
+        return engine.play(new EcsMatchInput(key, new UniformPitch(Surface.WET, 0.6), 0.0, 3),
+                RandomSource.seeded(1888L).fork("match:" + key));
     }
 
     @Test

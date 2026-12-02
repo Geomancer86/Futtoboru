@@ -35,6 +35,8 @@ public final class StatsDetector {
     private final int[] slotOf;
     private final MatchEventLog log;
     private final long[] ballTicks = new long[2];
+    private final long rekickTicks;
+    private final long tackleWindowTicks;
 
     /** The pass in flight: its side, passer and spot, -1 = none. */
     private int passTeam = -1;
@@ -54,6 +56,10 @@ public final class StatsDetector {
         this.teamOf = teamOf;
         this.slotOf = slotOf;
         this.log = log;
+        // E-19d: the windows keep their time at the log's tick rate (tuned at 30 Hz)
+        int hz = log.tickHz();
+        this.rekickTicks = hz == 30 ? REKICK_TICKS : Math.max(1, Math.round(REKICK_TICKS * hz / 30.0));
+        this.tackleWindowTicks = hz == 30 ? TACKLE_WINDOW_TICKS : Math.max(1, Math.round(TACKLE_WINDOW_TICKS * hz / 30.0));
     }
 
     /** One tick played with the ball last touched by {@code team} (-1 nobody yet). */
@@ -69,14 +75,14 @@ public final class StatsDetector {
                 || r.team < 0 || r.team > 1) {
             return;
         }
-        if (passTeam >= 0 && r.actor == passer && r.tick - passTick <= REKICK_TICKS) {
+        if (passTeam >= 0 && r.actor == passer && r.tick - passTick <= rekickTicks) {
             passTeam = -1; // the ball never left his feet: his next action is what he did with it
         }
         if (passTeam >= 0) {
             boolean found = r.actor != passer && r.team == passTeam;
             settlePass(now, found, ref(r.actor));
         }
-        if (dribbleTeam >= 0 && r.team != dribbleTeam && !r.handled && r.tick - dribbleTick <= TACKLE_WINDOW_TICKS) {
+        if (dribbleTeam >= 0 && r.team != dribbleTeam && !r.handled && r.tick - dribbleTick <= tackleWindowTicks) {
             log.add(now, MatchEventType.CHARGE, r.team, ref(r.actor), ref(dribbler), r.beforeX, r.beforeY,
                     MatchEvent.BALL_WON);
         }

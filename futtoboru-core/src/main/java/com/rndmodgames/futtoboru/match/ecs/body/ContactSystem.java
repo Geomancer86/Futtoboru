@@ -8,6 +8,7 @@ import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
+import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 
@@ -47,6 +48,10 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
     private final BodyParams p;
     private final RandomSource injuryRandom;
     private final double cosBehind;
+    private final int stumbleTicks;
+    private final int knockDownTicks;
+    private final double knockDownTicksPerDeltaV;
+    private final int knockTicks;
     private final ContactRecord[] records = new ContactRecord[MAX_CONTACTS_PER_TICK];
     private int recordCount;
     private long dropped;
@@ -67,6 +72,12 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         this.p = world.params().body;
         this.injuryRandom = world.random().fork("body:contact:injury");
         this.cosBehind = StrictMath.cos(p.fromBehindHalfAngle);
+        // E-19d: the falls and knocks keep their time at any tick rate
+        PhysicsParams pp = world.params();
+        this.stumbleTicks = pp.ticks(p.stumbleTicks);
+        this.knockDownTicks = pp.ticks(p.knockDownTicks);
+        this.knockDownTicksPerDeltaV = pp.ticks(p.knockDownTicksPerDeltaV);
+        this.knockTicks = pp.ticks(p.knockTicks);
         for (int i = 0; i < records.length; i++) {
             records[i] = new ContactRecord();
         }
@@ -254,12 +265,12 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
         double scale = 1 + p.balanceSpread * (athlete.balance01 - 0.5);
         double knock = p.knockDownDeltaV * scale;
         if (dv >= knock) {
-            body.downTicks = p.knockDownTicks + (int) (p.knockDownTicksPerDeltaV * (dv - knock));
+            body.downTicks = knockDownTicks + (int) (knockDownTicksPerDeltaV * (dv - knock));
             body.stumbleTicks = 0;
             return ContactRecord.DOWN;
         }
         if (dv >= p.stumbleDeltaV * scale) {
-            body.stumbleTicks = Math.max(body.stumbleTicks, p.stumbleTicks);
+            body.stumbleTicks = Math.max(body.stumbleTicks, stumbleTicks);
             return ContactRecord.STUMBLE;
         }
         return ContactRecord.NONE;
@@ -271,7 +282,7 @@ public final class ContactSystem extends EntitySystem implements SimSystem {
             return 0;
         }
         int severity = InjuryModel.severity(injuryRandom.nextDouble(), impulse, p);
-        injury[i].injure(severity, impulse, p);
+        injury[i].injure(severity, impulse, knockTicks);
         if (injury[i].isOff()) {
             body[i].vx = 0;
             body[i].vy = 0;
