@@ -36,3 +36,12 @@ Wikipedia player pages (Arthur Wharton, Bob Herrod, Billy Bridgewater, Ambrose L
 1. Leicestershire Football Archive "Results & Match Details" PDFs 1889-90, 1890-91, 1891-92 (friendlies, Fosse line-ups; URLs on the season-summary pages /1889-90-season-summary-3/, /1890-91-season-summary-2/, /1891-92-season-summary-3/ and `wp-content/uploads/2026/06/...`) and the Kettering Cup / 1892-93 Midland League PDFs.
 2. 1893-94 Ironopolis squad (11 names on Wikipedia) and the 1892-93 Newcastle United/Lincoln City season pages for men who came from East End/Midland clubs; Gainsborough Trinity and Burton Wanderers via Football League 1892-93 season pages (previous clubs on player pages).
 3. Vision of Britain USD units for Burslem, Kidderminster, Shrewsbury, Aldershot and the Welsh towns by trying the USD list page `types/status/USD` on the mirror.
+
+## Fold (R-25, 2026-12-01)
+- `incoming/R-25/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `people.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 35 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

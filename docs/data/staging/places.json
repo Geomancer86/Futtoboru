@@ -625,9 +625,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Halliwell,_Greater_Manchester"
+      "https://en.wikipedia.org/wiki/Halliwell,_Greater_Manchester",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Halliwell,_Bolton"
     ],
-    "notes": "Halliwell FC, Halliwell Road (district of Bolton). No census figure found."
+    "notes": "Halliwell FC, Halliwell Road (district of Bolton). No census figure found.",
+    "lat": 53.59,
+    "lon": -2.447
   },
   {
     "id": "heeley",
@@ -1809,11 +1812,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Luton"
+      "https://en.wikipedia.org/wiki/Luton",
+      "https://test.visionofbritain.org.uk/unit/10207563/cube/TOT_POP"
     ],
     "notes": "Luton Town, Dallow Lane. No census figure read.",
     "lat": 51.8783,
-    "lon": -0.4147
+    "lon": -0.4147,
+    "population": {
+      "count": 32401,
+      "year": 1891
+    }
   },
   {
     "id": "watford",
@@ -1823,11 +1831,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Watford"
+      "https://en.wikipedia.org/wiki/Watford",
+      "https://test.visionofbritain.org.uk/unit/10038637/cube/TOT_POP"
     ],
     "notes": "Watford Rovers, Cassio Road. No census figure read.",
     "lat": 51.655,
-    "lon": -0.3957
+    "lon": -0.3957,
+    "population": {
+      "count": 20269,
+      "year": 1891
+    }
   },
   {
     "id": "swindon",
@@ -1837,11 +1850,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Swindon"
+      "https://en.wikipedia.org/wiki/Swindon",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Swindon Town, The Croft. No census figure read.",
     "lat": 51.56,
-    "lon": -1.78
+    "lon": -1.78,
+    "population": {
+      "count": 33001,
+      "year": 1891
+    }
   },
   {
     "id": "ipswich",
@@ -1851,11 +1869,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ipswich"
+      "https://en.wikipedia.org/wiki/Ipswich",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Ipswich Town, Portman Road. No census figure read.",
     "lat": 52.0594,
-    "lon": 1.1556
+    "lon": 1.1556,
+    "population": {
+      "count": 57433,
+      "year": 1891
+    }
   },
   {
     "id": "aldershot",
@@ -1879,11 +1902,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Darlington"
+      "https://en.wikipedia.org/wiki/Darlington",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Darlington and Darlington St Augustine's, Feethams. No census figure read.",
     "lat": 54.527,
-    "lon": -1.5526
+    "lon": -1.5526,
+    "population": {
+      "count": 38060,
+      "year": 1891
+    }
   },
   {
     "id": "stockton-on-tees",
@@ -1893,11 +1921,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Stockton-on-Tees"
+      "https://en.wikipedia.org/wiki/Stockton-on-Tees",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Stockton FC, Victoria Ground. No census figure read.",
     "lat": 54.57,
-    "lon": -1.32
+    "lon": -1.32,
+    "population": {
+      "count": 49708,
+      "year": 1891
+    }
   },
   {
     "id": "middlesbrough",
@@ -1907,11 +1940,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough"
+      "https://en.wikipedia.org/wiki/Middlesbrough",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Middlesbrough and Ironopolis (Paradise Ground); South Bank nearby. No census figure read.",
     "lat": 54.5761,
-    "lon": -1.2347
+    "lon": -1.2347,
+    "population": {
+      "count": 75532,
+      "year": 1891
+    }
   },
   {
     "id": "south-bank",
@@ -1921,9 +1959,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/South_Bank_F.C."
+      "https://en.wikipedia.org/wiki/South_Bank_F.C.",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=South_Bank,_Redcar_and_Cleveland"
     ],
-    "notes": "Teesside district near Middlesbrough; South Bank FC, Normanby Road. Coordinates and population not read."
+    "notes": "Teesside district near Middlesbrough; South Bank FC, Normanby Road. Coordinates and population not read.",
+    "lat": 54.58,
+    "lon": -1.17
   },
   {
     "id": "bishop-auckland",
@@ -1933,11 +1974,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bishop_Auckland"
+      "https://en.wikipedia.org/wiki/Bishop_Auckland",
+      "https://test.visionofbritain.org.uk/unit/10165556/cube/TOT_POP"
     ],
     "notes": "Auckland Town / Bishop Auckland. No census figure read.",
     "lat": 54.663,
-    "lon": -1.676
+    "lon": -1.676,
+    "population": {
+      "count": 10527,
+      "year": 1891
+    }
   },
   {
     "id": "rotherham",
@@ -1947,9 +1993,17 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Rotherham"
     ],
-    "notes": "Rotherham Town, Clifton Grove. Coordinates and census not read."
+    "notes": "Rotherham Town, Clifton Grove. Coordinates and census not read.",
+    "population": {
+      "count": 42061,
+      "year": 1891
+    },
+    "lat": 53.43,
+    "lon": -1.357
   },
   {
     "id": "gainsborough",
@@ -1959,9 +2013,17 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://test.visionofbritain.org.uk/unit/10417259/cube/TOT_POP",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Gainsborough,_Lincolnshire"
     ],
-    "notes": "Gainsborough Trinity, the Northolme. Coordinates and census not read."
+    "notes": "Gainsborough Trinity, the Northolme. Coordinates and census not read.",
+    "population": {
+      "count": 14468,
+      "year": 1891
+    },
+    "lat": 53.4016,
+    "lon": -0.7732
   },
   {
     "id": "burslem",
@@ -1972,9 +2034,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Port_Vale_F.C.",
-      "https://en.wikipedia.org/wiki/Burslem"
+      "https://en.wikipedia.org/wiki/Burslem",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Burslem"
     ],
-    "notes": "Burslem Port Vale, Moorland Road. Coordinates and census not read. Port Vale, Athletic Ground (Cobridge) and earlier grounds; a Potteries town in North Staffordshire. No census figure or coordinates looked up."
+    "notes": "Burslem Port Vale, Moorland Road. Coordinates and census not read. Port Vale, Athletic Ground (Cobridge) and earlier grounds; a Potteries town in North Staffordshire. No census figure or coordinates looked up.",
+    "lat": 53.0456,
+    "lon": -2.198
   },
   {
     "id": "higher-walton",
@@ -1984,9 +2049,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Higher_Walton_F.C."
+      "https://en.wikipedia.org/wiki/Higher_Walton_F.C.",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Higher_Walton,_Lancashire"
     ],
-    "notes": "Higher Walton FC, Lancashire League champions 1889-90. Coordinates and census not read."
+    "notes": "Higher Walton FC, Lancashire League champions 1889-90. Coordinates and census not read.",
+    "lat": 53.743,
+    "lon": -2.644
   },
   {
     "id": "bury",
@@ -1996,9 +2064,17 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bury_F.C."
+      "https://en.wikipedia.org/wiki/Bury_F.C.",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Bury,_Greater_Manchester"
     ],
-    "notes": "Bury FC, Gigg Lane. Coordinates and census not read."
+    "notes": "Bury FC, Gigg Lane. Coordinates and census not read.",
+    "population": {
+      "count": 57212,
+      "year": 1891
+    },
+    "lat": 53.593,
+    "lon": -2.298
   },
   {
     "id": "doncaster",
@@ -2008,11 +2084,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Doncaster"
+      "https://en.wikipedia.org/wiki/Doncaster",
+      "https://test.visionofbritain.org.uk/unit/10210483/cube/TOT_POP"
     ],
     "notes": "Doncaster Rovers, Intake Ground. No census figure read.",
     "lat": 53.5228,
-    "lon": -1.1325
+    "lon": -1.1325,
+    "population": {
+      "count": 25933,
+      "year": 1891
+    }
   },
   {
     "id": "leicester",
@@ -2022,11 +2103,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Leicester"
+      "https://en.wikipedia.org/wiki/Leicester",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
     ],
     "notes": "Leicester Fosse, Filbert Street from 1891. No census figure read.",
     "lat": 52.6361,
-    "lon": -1.1331
+    "lon": -1.1331,
+    "population": {
+      "count": 174624,
+      "year": 1891
+    }
   },
   {
     "id": "leek",
@@ -2036,11 +2122,16 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Leek,_Staffordshire"
+      "https://en.wikipedia.org/wiki/Leek,_Staffordshire",
+      "https://test.visionofbritain.org.uk/unit/10287870/cube/TOT_POP"
     ],
     "notes": "Leek FC. No census figure read.",
     "lat": 53.107,
-    "lon": -2.021
+    "lon": -2.021,
+    "population": {
+      "count": 14122,
+      "year": 1891
+    }
   },
   {
     "id": "birtley",
@@ -2050,9 +2141,12 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Birtley,_Tyne_and_Wear"
     ],
-    "notes": "Birtley, Durham: Northern League 1889-90 only. Coordinates not read."
+    "notes": "Birtley, Durham: Northern League 1889-90 only. Coordinates not read.",
+    "lat": 54.9,
+    "lon": -1.577
   },
   {
     "id": "reducto-montevideo",
@@ -2106,11 +2200,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Rhyl"
+      "https://en.wikipedia.org/wiki/Rhyl",
+      "https://test.visionofbritain.org.uk/unit/10301350/cube/TOT_POP"
     ],
     "notes": "Flintshire seaside town; Rhyl FC from 1878. No census figure read.",
     "lat": 53.321,
-    "lon": -3.48
+    "lon": -3.48,
+    "population": {
+      "count": 6491,
+      "year": 1891
+    }
   },
   {
     "id": "newtown",
@@ -2260,11 +2359,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Mold,_Flintshire"
+      "https://en.wikipedia.org/wiki/Mold,_Flintshire",
+      "https://test.visionofbritain.org.uk/unit/10282676/cube/TOT_POP"
     ],
     "notes": "Flintshire county town; Mold FC (1891 semi-finalists). No census figure read.",
     "lat": 53.166,
-    "lon": -3.133
+    "lon": -3.133,
+    "population": {
+      "count": 4457,
+      "year": 1891
+    }
   },
   {
     "id": "holywell",
@@ -2274,11 +2378,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Holywell,_Flintshire"
+      "https://en.wikipedia.org/wiki/Holywell,_Flintshire",
+      "https://test.visionofbritain.org.uk/unit/10220014/cube/TOT_POP"
     ],
     "notes": "Flintshire; Holywell FC. No census figure read.",
     "lat": 53.274,
-    "lon": -3.223
+    "lon": -3.223,
+    "population": {
+      "count": 9471,
+      "year": 1891
+    }
   },
   {
     "id": "haarlem",
@@ -2486,8 +2595,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Fallowfield"
     ],
-    "notes": "Southern district of Manchester; the Fallowfield Stadium hosted the 1893 FA Cup final. No census figure or coordinates looked up."
+    "notes": "Southern district of Manchester; the Fallowfield Stadium hosted the 1893 FA Cup final. No census figure or coordinates looked up.",
+    "lat": 53.4425,
+    "lon": -2.2186
   }
 ]
