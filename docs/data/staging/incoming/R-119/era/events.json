@@ -1,0 +1,689 @@
+[
+ {
+  "id": "press-1933-arsenal-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1933-04-22",
+  "effective": "1933-04-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-arsenal-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League",
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Arsenal won the 1932-33 First Division with 58 points and 118 goals, four points ahead of Aston Villa (54), their second English title: the Arsenal season page says the 3-1 win at Chelsea on 22 April 1933 (attendance 72,260) clinched it. Manager Herbert Chapman, chairman Samuel Hill-Wood, Highbury. Jack Bowers topped the First Division scorers with 35 (no club named on the page). Biggest wins: Wolves 1-7 Arsenal on 5 Nov 1932 (biggest away win in the division), Arsenal 8-0 Blackburn Rovers on 25 Feb 1933 (biggest home win), Arsenal 9-2 Sheffield United on 24 Dec 1932; Sunderland 7-4 Bolton Wanderers on 20 Oct 1932 was the highest-scoring match. Arsenal were knocked out of the FA Cup 0-2 at Walsall (Third Division North) in the third round on 14 Jan 1933. Bolton Wanderers and Blackpool were relegated. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Arsenal 25-8-9 118-61 58; 2 Aston Villa 23-8-11 92-67 54; 3 Sheffield Wednesday 21-9-12 80-68 51; 4 West Bromwich Albion 20-9-13 83-70 49; 5 Newcastle United 22-5-15 71-63 49; 6 Huddersfield Town 18-11-13 66-53 47; 7 Derby County 15-14-13 76-69 44; 8 Leeds United 15-14-13 59-62 44; 9 Portsmouth 18-7-17 74-76 43; 10 Sheffield United 17-9-16 74-80 43; 11 Everton 16-9-17 81-74 41; 12 Sunderland 15-10-17 63-80 40; 13 Birmingham 14-11-17 57-57 39; 14 Liverpool 14-11-17 79-84 39; 15 Blackburn Rovers 14-10-18 76-102 38; 16 Manchester City 16-5-21 68-71 37; 17 Middlesbrough 14-9-19 63-73 37; 18 Chelsea 14-7-21 63-73 35; 19 Leicester City 11-13-18 75-89 35; 20 Wolverhampton Wanderers 13-9-20 80-96 35; 21 Bolton Wanderers 12-9-21 78-92 33; 22 Blackpool 14-5-23 69-85 33."
+ },
+ {
+  "id": "press-1933-stoke-second-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1933-05-01",
+  "effective": "1933-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-stoke-second-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+  ],
+  "notes": "R-119: Stoke City won the 1932-33 Second Division with 56 points (78 goals, 39 against), promoted with Tottenham Hotspur (55) in second place. Ted Harper topped the scorers with 37 (no club named on the page). Chesterfield and Charlton Athletic were relegated to the Third Division North and South; Port Vale 9-1 Chesterfield on 24 Sep 1932 was the division's biggest home win. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Stoke City 25-6-11 78-39 56; 2 Tottenham Hotspur 20-15-7 96-51 55; 3 Fulham 20-10-12 78-65 50; 4 Bury 20-9-13 84-59 49; 5 Nottingham Forest 17-15-10 67-59 49; 6 Manchester United 15-13-14 71-68 43; 7 Millwall 16-11-15 59-57 43; 8 Bradford (Park Avenue) 17-8-17 77-71 42; 9 Preston North End 16-10-16 74-70 42; 10 Swansea Town 19-4-19 50-54 42; 11 Bradford City 14-13-15 65-61 41; 12 Southampton 18-5-19 66-66 41; 13 Grimsby Town 14-13-15 79-84 41; 14 Plymouth Argyle 16-9-17 63-67 41; 15 Notts County 15-10-17 67-78 40; 16 Oldham Athletic 15-8-19 67-80 38; 17 Port Vale 14-10-18 66-79 38; 18 Lincoln City 12-13-17 72-87 37; 19 Burnley 11-14-17 67-79 36; 20 West Ham United 13-9-20 75-93 35; 21 Chesterfield 12-10-20 61-84 34; 22 Charlton Athletic 12-7-23 60-91 31."
+ },
+ {
+  "id": "press-1933-hull-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1933-05-01",
+  "effective": "1933-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-hull-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+  ],
+  "notes": "R-119: Hull City won the 1932-33 Third Division North with 59 points (100 goals, 45 against), their first title, and were promoted; Wrexham second (57). Bill McNaughton (Hull City) topped the scorers with 39. Darlington, bottom with 28 points, were re-elected; the page lists no club failing re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Hull City 26-7-9 100-45 59; 2 Wrexham 24-9-9 106-51 57; 3 Stockport County 21-12-9 99-58 54; 4 Chester 22-8-12 94-66 52; 5 Walsall 19-10-13 75-58 48; 6 Doncaster Rovers 17-14-11 77-79 48; 7 Gateshead 19-9-14 78-67 47; 8 Barnsley 19-8-15 92-80 46; 9 Barrow 18-7-17 60-60 43; 10 Crewe Alexandra 20-3-19 80-84 43; 11 Tranmere Rovers 17-8-17 70-66 42; 12 Southport 17-7-18 70-67 41; 13 Accrington Stanley 15-10-17 78-76 40; 14 Hartlepools United 16-7-19 87-116 39; 15 Halifax Town 15-8-19 71-90 38; 16 Mansfield Town 14-7-21 84-100 35; 17 Rotherham United 14-6-22 60-84 34; 18 Rochdale 13-7-22 58-80 33; 19 Carlisle United 13-7-22 51-75 33; 20 York City 13-6-23 72-92 32; 21 New Brighton 11-10-21 63-88 32; 22 Darlington 10-8-24 66-109 28."
+ },
+ {
+  "id": "press-1933-brentford-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1933-05-01",
+  "effective": "1933-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-brentford-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+  ],
+  "notes": "R-119: Brentford won the 1932-33 Third Division South with 62 points (90 goals, 49 against), their first title, and were promoted; Exeter City second (58), Norwich City third (57). Clarrie Bourton (Coventry City) topped the scorers with 40. Aldershot, in their first League season, finished 17th (36 points); Newport County, back in the League, finished 21st (29) and Swindon Town, bottom on 29 points, were re-elected. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Brentford 26-10-6 90-49 62; 2 Exeter City 24-10-8 88-48 58; 3 Norwich City 22-13-7 88-55 57; 4 Reading 19-13-10 103-71 51; 5 Crystal Palace 19-8-15 78-64 46; 6 Coventry City 19-6-17 106-77 44; 7 Gillingham 18-8-16 72-61 44; 8 Northampton Town 18-8-16 76-66 44; 9 Bristol Rovers 15-14-13 61-56 44; 10 Torquay United 16-12-14 72-67 44; 11 Watford 16-12-14 66-63 44; 12 Brighton & Hove Albion 17-8-17 66-65 42; 13 Southend United 15-11-16 65-82 41; 14 Luton Town 13-13-16 78-78 39; 15 Bristol City 12-13-17 83-90 37; 16 Queens Park Rangers 13-11-18 72-87 37; 17 Aldershot 13-10-19 61-72 36; 18 Bournemouth & Boscombe Athletic 12-12-18 60-81 36; 19 Cardiff City 12-7-23 69-99 31; 20 Clapton Orient 8-13-21 59-93 29; 21 Newport County 11-7-24 61-105 29; 22 Swindon Town 9-11-22 60-105 29."
+ },
+ {
+  "id": "press-1934-arsenal-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1934-05-01",
+  "effective": "1934-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-arsenal-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League",
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Arsenal won the 1933-34 First Division with 59 points (75 goals, 47 against), their third English title, three points ahead of Huddersfield Town (56). Herbert Chapman died of pneumonia at his home in Hendon in the early hours of 6 January 1934; the Arsenal season page names Joe Shaw as manager from January, and the Highbury crowd that day stood to remember him. Cliff Bastin was the club's top League scorer (13; 15 in all). Biggest League win 6-0 v Middlesbrough. They won the Charity Shield 3-0 at Everton (18 Oct 1933) and lost 1-2 to Aston Villa at Highbury in the FA Cup sixth round on 3 March 1934. Jack Bowers topped the First Division scorers with 34 (no club named). Newcastle United and Sheffield United were relegated. Middlesbrough 10-3 Sheffield United on 18 Nov 1933 was the highest-scoring match; Wolves 8-0 Manchester City (23 Dec 1933) and Leeds United 8-0 Leicester City (7 Apr 1934) the biggest home wins. Date: month only, the page gives none. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Arsenal 25-9-8 75-47 59; 2 Huddersfield Town 23-10-9 90-61 56; 3 Tottenham Hotspur 21-7-14 79-56 49; 4 Derby County 17-11-14 68-54 45; 5 Manchester City 17-11-14 65-72 45; 6 Sunderland 16-12-14 81-56 44; 7 West Bromwich Albion 17-10-15 78-70 44; 8 Blackburn Rovers 18-7-17 74-81 43; 9 Leeds United 17-8-17 75-66 42; 10 Portsmouth 15-12-15 52-55 42; 11 Sheffield Wednesday 16-9-17 62-67 41; 12 Stoke City 15-11-16 58-71 41; 13 Aston Villa 14-12-16 78-75 40; 14 Everton 12-16-14 62-63 40; 15 Wolverhampton Wanderers 14-12-16 74-86 40; 16 Middlesbrough 16-7-19 68-80 39; 17 Leicester City 14-11-17 59-74 39; 18 Liverpool 14-10-18 79-87 38; 19 Chelsea 14-8-20 67-69 36; 20 Birmingham 12-12-18 54-56 36; 21 Newcastle United 10-14-18 68-77 34; 22 Sheffield United 12-7-23 58-101 31."
+ },
+ {
+  "id": "press-1934-grimsby-second-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1934-05-01",
+  "effective": "1934-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-grimsby-second-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+  ],
+  "notes": "R-119: Grimsby Town won the 1933-34 Second Division with 59 points and 103 goals, promoted with Preston North End (52). Pat Glover topped the scorers with 42 (no club named on the page). Millwall and Lincoln City were relegated. Grimsby Town 7-3 Manchester United on 26 Oct 1933 was the highest-scoring match; the page marks parts of the Second and Third Division standings as needing citations. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Grimsby Town 27-5-10 103-59 59; 2 Preston North End 23-6-13 71-52 52; 3 Bolton Wanderers 21-9-12 79-55 51; 4 Brentford 22-7-13 85-60 51; 5 Bradford (Park Avenue) 23-3-16 86-67 49; 6 Bradford City 20-6-16 73-67 46; 7 West Ham United 17-11-14 78-70 45; 8 Port Vale 19-7-16 60-55 45; 9 Oldham Athletic 17-10-15 72-60 44; 10 Plymouth Argyle 15-13-14 69-70 43; 11 Blackpool 15-13-14 62-64 43; 12 Bury 17-9-16 70-73 43; 13 Burnley 18-6-18 60-72 42; 14 Southampton 15-8-19 54-58 38; 15 Hull City 13-12-17 52-68 38; 16 Fulham 15-7-20 48-67 37; 17 Nottingham Forest 13-9-20 73-74 35; 18 Notts County 12-11-19 53-62 35; 19 Swansea Town 10-15-17 51-60 35; 20 Manchester United 14-6-22 59-85 34; 21 Millwall 11-11-20 39-68 33; 22 Lincoln City 9-8-25 44-75 26."
+ },
+ {
+  "id": "press-1934-barnsley-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1934-05-01",
+  "effective": "1934-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-barnsley-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+  ],
+  "notes": "R-119: Barnsley won the 1933-34 Third Division North with 62 points and 118 goals, their first title, one point ahead of Chesterfield (61) with Stockport County third (59). Alf Lythgoe (Stockport County) topped the scorers with 46. Rochdale, bottom on 24 points, were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Barnsley 27-8-7 118-61 62; 2 Chesterfield 27-7-8 86-43 61; 3 Stockport County 24-11-7 115-52 59; 4 Walsall 23-7-12 97-60 53; 5 Doncaster Rovers 22-9-11 83-61 53; 6 Wrexham 23-5-14 102-73 51; 7 Tranmere Rovers 20-7-15 84-63 47; 8 Barrow 19-9-14 116-94 47; 9 Halifax Town 20-4-18 80-91 44; 10 Chester 17-6-19 89-86 40; 11 Hartlepools United 16-7-19 89-93 39; 12 York City 15-8-19 71-74 38; 13 Carlisle United 15-8-19 66-81 38; 14 Crewe Alexandra 15-6-21 81-97 36; 15 New Brighton 14-8-20 62-87 36; 16 Darlington 13-9-20 70-101 35; 17 Mansfield Town 11-12-19 81-88 34; 18 Southport 8-17-17 63-90 33; 19 Gateshead 12-9-21 76-110 33; 20 Accrington Stanley 13-7-22 65-101 33; 21 Rotherham United 10-8-24 53-91 28; 22 Rochdale 9-6-27 53-103 24."
+ },
+ {
+  "id": "press-1934-norwich-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1934-05-01",
+  "effective": "1934-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-norwich-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+  ],
+  "notes": "R-119: Norwich City won the 1933-34 Third Division South with 61 points (88 goals, 49 against), their first title, and were promoted; Coventry City, Reading and Queens Park Rangers were level on 54. Albert Dawes (Northampton Town and Crystal Palace) topped the scorers with 27. Cardiff City, bottom on 24 points, were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Norwich City 25-11-6 88-49 61; 2 Coventry City 21-12-9 100-54 54; 3 Reading 21-12-9 82-50 54; 4 Queens Park Rangers 24-6-12 70-51 54; 5 Charlton Athletic 22-8-12 83-56 52; 6 Luton Town 21-10-11 83-61 52; 7 Bristol Rovers 20-11-11 77-47 51; 8 Swindon Town 17-11-14 64-68 45; 9 Exeter City 16-11-15 68-57 43; 10 Brighton & Hove Albion 15-13-14 68-60 43; 11 Clapton Orient 16-10-16 75-69 42; 12 Crystal Palace 16-9-17 71-67 41; 13 Northampton Town 14-12-16 71-78 40; 14 Aldershot 13-12-17 52-71 38; 15 Watford 15-7-20 71-63 37; 16 Southend United 12-10-20 51-74 34; 17 Gillingham 11-11-20 75-96 33; 18 Newport County 8-17-17 49-70 33; 19 Bristol City 10-13-19 58-85 33; 20 Torquay United 13-7-22 53-93 33; 21 Bournemouth & Boscombe Athletic 9-9-24 60-102 27; 22 Cardiff City 9-6-27 57-105 24."
+ },
+ {
+  "id": "press-1935-arsenal-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1935-05-01",
+  "effective": "1935-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-arsenal-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League",
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Arsenal won the 1934-35 First Division with 58 points and 115 goals (46 against), their fourth English title and third in a row, four points ahead of Sunderland (54). Manager George Allison (full-time from summer 1934; Joe Shaw had been caretaker after Chapman's death in January 1934), chairman Samuel Hill-Wood. Ted Drake topped the First Division scorers with 42 (a club-record 42 from 41 League matches per the Arsenal page). Biggest wins 8-0 v Leicester City (15 Dec 1934) and 8-0 v Middlesbrough (19 Apr 1935), 8-1 v Liverpool, 7-0 v Wolves, 6-0 at Tottenham Hotspur (6 Mar 1935, the biggest away win of the division); Highbury's biggest crowd of the season 73,295 for 0-0 with Sunderland on 9 March 1935. They won the Charity Shield 4-0 v Manchester City (28 Nov 1934) and lost 1-2 to Sheffield Wednesday in the FA Cup sixth round at Hillsborough on 2 March 1935. Leicester City and Tottenham Hotspur were relegated. Derby County 9-3 West Bromwich Albion (8 Dec 1934) was the highest-scoring match; Huddersfield 8-0 Liverpool (10 Nov 1934) also an 8-0 home win. Date: month only. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Arsenal 23-12-7 115-46 58; 2 Sunderland 19-16-7 90-51 54; 3 Sheffield Wednesday 18-13-11 70-64 49; 4 Manchester City 20-8-14 82-67 48; 5 Grimsby Town 17-11-14 78-60 45; 6 Derby County 18-9-15 81-66 45; 7 Liverpool 19-7-16 85-88 45; 8 Everton 16-12-14 89-88 44; 9 West Bromwich Albion 17-10-15 83-83 44; 10 Stoke City 18-6-18 71-70 42; 11 Preston North End 15-12-15 62-67 42; 12 Chelsea 16-9-17 73-82 41; 13 Aston Villa 14-13-15 74-88 41; 14 Portsmouth 15-10-17 71-72 40; 15 Blackburn Rovers 14-11-17 66-78 39; 16 Huddersfield Town 14-10-18 76-71 38; 17 Wolverhampton Wanderers 15-8-19 88-94 38; 18 Leeds United 13-12-17 75-92 38; 19 Birmingham 13-10-19 63-81 36; 20 Middlesbrough 10-14-18 70-90 34; 21 Leicester City 12-9-21 61-86 33; 22 Tottenham Hotspur 10-10-22 54-93 30."
+ },
+ {
+  "id": "press-1935-brentford-second-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1935-05-01",
+  "effective": "1935-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-brentford-second-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+  ],
+  "notes": "R-119: Brentford won the 1934-35 Second Division with 61 points (93 goals, 48 against), a year after their promotion from the Third Division South as champions, promoted with Bolton Wanderers (56, level with West Ham United). Jack Milsom topped the scorers with 31 (no club named). Oldham Athletic and Notts County were relegated (to the Third Division North and South). Brentford 8-0 Port Vale on 20 Apr 1935 and Bolton 8-0 Barnsley on 6 Oct 1934 were the biggest home wins; Plymouth Argyle 6-4 Hull City the highest-scoring match. The page says its table is unsourced. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Brentford 26-9-7 93-48 61; 2 Bolton Wanderers 26-4-12 96-48 56; 3 West Ham United 26-4-12 80-63 56; 4 Blackpool 21-11-10 79-57 53; 5 Manchester United 23-4-15 76-55 50; 6 Newcastle United 22-4-16 89-68 48; 7 Fulham 17-12-13 76-56 46; 8 Plymouth Argyle 19-8-15 75-64 46; 9 Nottingham Forest 17-8-17 76-70 42; 10 Bury 19-4-19 62-73 42; 11 Sheffield United 16-9-17 79-70 41; 12 Burnley 16-9-17 63-73 41; 13 Hull City 16-8-18 63-74 40; 14 Norwich City 14-11-17 71-61 39; 15 Bradford (Park Avenue) 11-16-15 55-63 38; 16 Barnsley 13-12-17 60-83 38; 17 Swansea Town 14-8-20 56-67 36; 18 Port Vale 11-12-19 55-74 34; 19 Southampton 11-12-19 46-75 34; 20 Bradford City 12-8-22 50-68 32; 21 Oldham Athletic 10-6-26 56-95 26; 22 Notts County 9-7-26 46-97 25."
+ },
+ {
+  "id": "press-1935-doncaster-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1935-05-01",
+  "effective": "1935-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-doncaster-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+  ],
+  "notes": "R-119: Doncaster Rovers won the 1934-35 Third Division North with 57 points (87 goals, 44 against), their first title, promoted; Halifax Town second (55), Chester third (54). Gilbert Alsop (Walsall) topped the scorers with 39. Carlisle United, bottom on 23 points, were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Doncaster Rovers 26-5-11 87-44 57; 2 Halifax Town 25-5-12 76-67 55; 3 Chester 20-14-8 91-58 54; 4 Lincoln City 22-7-13 87-58 51; 5 Darlington 21-9-12 80-59 51; 6 Tranmere Rovers 20-11-11 74-55 51; 7 Stockport County 22-3-17 90-72 47; 8 Mansfield Town 19-9-14 75-62 47; 9 Rotherham United 19-7-16 86-73 45; 10 Chesterfield 17-10-15 71-52 44; 11 Wrexham 16-11-15 76-69 43; 12 Hartlepools United 17-7-18 80-78 41; 13 Crewe Alexandra 14-11-17 66-86 39; 14 Walsall 13-10-19 81-72 36; 15 York City 15-6-21 76-82 36; 16 New Brighton 14-8-20 59-76 36; 17 Barrow 13-9-20 58-87 35; 18 Accrington Stanley 12-10-20 63-89 34; 19 Gateshead 13-8-21 58-96 34; 20 Rochdale 11-11-20 53-71 33; 21 Southport 10-12-20 55-85 32; 22 Carlisle United 8-7-27 51-102 23."
+ },
+ {
+  "id": "press-1935-charlton-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1935-05-01",
+  "effective": "1935-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-charlton-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+  ],
+  "notes": "R-119: Charlton Athletic won the 1934-35 Third Division South with 61 points and 103 goals, their second title in the division per the page, and were promoted; Reading second (53), Coventry City third (51). Ralph Allen (Charlton Athletic) topped the scorers with 32. Newport County, bottom on 25 points (112 goals against), were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division, points descending): 1 Charlton Athletic 27-7-8 103-52 61; 2 Reading 21-11-10 89-65 53; 3 Coventry City 21-9-12 86-50 51; 4 Luton Town 19-12-11 92-60 50; 5 Crystal Palace 19-10-13 86-64 48; 6 Watford 19-9-14 76-49 47; 7 Northampton Town 19-8-15 65-67 46; 8 Bristol Rovers 17-10-15 73-77 44; 9 Brighton & Hove Albion 17-9-16 69-62 43; 10 Torquay United 18-6-18 81-75 42; 11 Exeter City 16-9-17 70-75 41; 12 Millwall 17-7-18 57-62 41; 13 Queens Park Rangers 16-9-17 63-72 41; 14 Clapton Orient 15-10-17 65-65 40; 15 Bristol City 15-9-18 52-68 39; 16 Swindon Town 13-12-17 67-78 38; 17 Bournemouth & Boscombe Athletic 15-7-20 54-71 37; 18 Aldershot 13-10-19 50-75 36; 19 Cardiff City 13-9-20 62-82 35; 20 Gillingham 11-13-18 55-75 35; 21 Southend United 11-9-22 65-78 31; 22 Newport County 10-5-27 54-112 25."
+ },
+ {
+  "id": "fa-1933-cup-final-everton-manchester-city",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1933-04-29",
+  "effective": "1933-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1933-cup-final-everton-manchester-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+  ],
+  "notes": "R-119: Everton 3-0 Manchester City at Wembley, 29 April 1933, 15:00, attendance 92,950, referee E. Wood (Sheffield). Goals: Jimmy Stein 41, Dixie Dean 52, Jimmy Dunn 80. The first FA Cup final in which the players wore numbered shirts (Everton 1-11, Manchester City 12-22, goalkeepers included); the 62nd final and the 11th at Wembley; Everton's first Cup win since 1906. Bad weather kept George V away, so the Duke of York was guest of honour. Everton (secretary-manager Thomas H. McIntosh; captain Dixie Dean): 1 Ted Sagar; 2 Billy Cook, 3 Warney Cresswell; 4 Cliff Britton, 5 Tommy White, 6 Jock Thomson; 7 Albert Geldard, 8 Jimmy Dunn, 9 Dixie Dean, 10 Tommy Johnson, 11 Jimmy Stein. Manchester City (manager Wilf Wild; captain Sam Cowan): 12 Eric Brook, 13 Jimmy McMullan (as printed; see RESEARCH), 14 Alec Herd, 15 Bobby Marshall, 16 Ernie Toseland, 17 Jackie Bray, 18 Sam Cowan, 19 Matt Busby, 20 Bill Dale, 21 Sid Cann, 22 Len Langford. Herd replaced the absent Fred Tilson at centre-forward. The page puts the Everton list under the Manchester City heading; assigned by the article text (the numbering and Dean's captaincy). Route, Everton: Leicester City 3-2 (a), Bury 2-0, Leeds United 4-2, Luton Town 6-0, West Ham United 2-1 (semi-final, Molineux). Manchester City: Gateshead 1-1 (a) and 9-0 (replay, Maine Road), Walsall 2-0, Bolton Wanderers 4-2 (a), Burnley 1-0 (a), Derby County 3-2 (semi-final, Leeds Road)."
+ },
+ {
+  "id": "fa-1934-cup-final-manchester-city-portsmouth",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1934-04-28",
+  "effective": "1934-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1934-cup-final-manchester-city-portsmouth",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+  ],
+  "notes": "R-119: Manchester City 2-1 Portsmouth at Wembley, 28 April 1934, 15:00, attendance 93,258, referee Stanley Rous (Hertfordshire), in wet weather. Goals: Septimus Rutherford 28 for Portsmouth (the page text elsewhere says 26), Fred Tilson 74 and 88 for City: the latest a side had come from behind to win a final since 1877. Teenage goalkeeper Frank Swift, who had chosen not to wear gloves in the wet, conceded the early goal and, the page says, \"fainted in relief\" at the final whistle; he later captained England and died in the Munich air disaster of 1958. Manchester City (manager Wilf Wild; captain Sam Cowan): Swift; Laurie Barnett, Bill Dale; Matt Busby, Sam Cowan, Jackie Bray; Ernie Toseland, Bobby Marshall, Alec Herd, Eric Brook, Fred Tilson (eight of them had started the 1933 final). Portsmouth (manager Jack Tinn, in his white spats; captain Jimmy Allen): Jock Gilfillan; Alec Mackie, Billy Smith; Jimmy Nichol, Jimmy Allen, David Thackeray; Fred Worrall, Jack Smith, Jack Weddle, Jimmy Easson, Septimus Rutherford. The page's headings are mismatched (the list under \"Portsmouth\" is City's); assigned by the players. Gate receipts 24,950 pounds; about 93,000 tickets (53,000 standing, 40,000 seats), resale prices above face value were raised in Parliament; the LMS ran 65 special trains. Portsmouth conceded five goals in the whole competition. Route, City: Blackburn Rovers 3-1 (a), Hull City 2-2 (a) and 4-1, Sheffield Wednesday 2-2 and 2-0, Stoke City 1-0 (Maine Road, 3 March 1934 attendance 84,569 per the ground record), Aston Villa 6-1 (semi-final, Leeds Road). Portsmouth: Manchester United 1-1 (a) and 4-1, Grimsby Town 2-0, Swansea Town 1-0 (a), Bolton Wanderers 3-0 (a), Leicester City 4-1 (semi-final, St Andrew's). Matt Busby, the last survivor of City's side, died in 1994."
+ },
+ {
+  "id": "fa-1935-cup-final-sheffield-wednesday-west-bromwich-albion",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1935-04-27",
+  "effective": "1935-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1935-cup-final-sheffield-wednesday-west-bromwich-albion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+  ],
+  "notes": "R-119: Sheffield Wednesday 4-2 West Bromwich Albion at Wembley, 27 April 1935, 15:00, attendance 93,204, referee Bert Fogg. Goals: Jack Palethorpe 2, Wally Boyes 21 (Albion), Mark Hooper 70, Teddy Sandford 75 (Albion), Ellis Rimmer 85 and 89; the page says it is the last time Wednesday won the Cup. Sheffield Wednesday (manager Billy Walker per the page, whose headings are ambiguous; captain Ronnie Starling): Jack Brown; Joe Nibloe, Ted Catlin; Wilf Sharp, Walter Millership, Horace Burrows; Mark Hooper, Jack Surtees, Jack Palethorpe, Ronnie Starling, Ellis Rimmer. West Bromwich Albion (secretary-manager Fred Everiss; captain Tommy Glidden): Harold Pearson; George Shaw, Bert Trentham; Jimmy Murphy, Bill Richardson, Jimmy Edwards; Tommy Glidden, Joe Carter, W. G. Richardson, Teddy Sandford, Wally Boyes (22, the youngest on the pitch). The page's headings are misplaced; assigned by the players and the text. The teams had drawn 1-1 at The Hawthorns five days earlier (Easter Monday). Wednesday used the same XI in every round but the third and Rimmer scored in every round; Albion recalled Joe Carter from a knee injury and left out Arthur Gale (four goals in earlier rounds). Wednesday's last major trophy until the 1991 League Cup. Route, Wednesday: Oldham Athletic 3-1, Wolves 2-1 (a), Norwich City 1-0 (a), Arsenal 2-1 (sixth round, home), Burnley 3-0 (semi-final, Villa Park). Albion: Port Vale 2-1, Sheffield United 7-1, Stockport County 5-0, Preston North End 1-0, Bolton Wanderers 1-1 (Elland Road) and 2-0 (replay, Victoria Ground)."
+ },
+ {
+  "id": "fa-1927-charity-shield-cardiff-city-corinthians",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1927-10-12",
+  "effective": "1927-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1927-charity-shield-cardiff-city-corinthians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927_FA_Charity_Shield"
+  ],
+  "notes": "R-119: The 14th FA Charity Shield: Cardiff City 2-1 Corinthians at Stamford Bridge, 12 October 1927 (the first Shield for both clubs; Cardiff qualified by winning the 1926-27 FA Cup, Corinthians had won the Sheriff of London Charity Shield three times). Goals: Gilbert Ashton 49 (Corinthians), Hughie Ferguson 77 and Len Davies 87 (Cardiff). Cardiff (manager Fred Stewart, captain Fred Keenor): Tom Farquharson; James Nelson, Billy Hardy; Fred Keenor, George Blackburn, Sam Irving; Ernie Curtis, George McLachlan, Hughie Ferguson, Len Davies, Billy Thirlaway. Corinthians: A. M. Russell (for Benjamin Howard Baker); Arthur Knight, Alfred Bower; Tommy Whewell, A. H. Chadder, Fred Ewer; R. G. Jenkins, Gilbert Ashton, Claude Ashton, Frank Hartley, Kenneth Hegan. Billy Hardy moved to the other wing of defence after Tom Watson was hurt. No attendance or referee on the page."
+ },
+ {
+  "id": "fa-1928-charity-shield-everton-blackburn-rovers",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1928-10-24",
+  "effective": "1928-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1928-charity-shield-everton-blackburn-rovers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928_FA_Charity_Shield"
+  ],
+  "notes": "R-119: The 15th FA Charity Shield: Everton 2-1 Blackburn Rovers at Old Trafford, Manchester, 24 October 1928, attendance 4,000 (Everton League champions, Blackburn FA Cup winners). Goals: Dean (two, no minutes) for Everton, George Thornewell for Blackburn. No referee or line-ups on the page, which carries a needs-citations tag."
+ },
+ {
+  "id": "fa-1929-charity-shield-professionals-amateurs",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1929-10-07",
+  "effective": "1929-10-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1929-charity-shield-professionals-amateurs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1929_FA_Charity_Shield"
+  ],
+  "notes": "R-119: The 1929 FA Charity Shield was played between a Professionals XI and an Amateurs XI, not between the League and Cup winners: Professionals 3-0 Amateurs at The Den, New Cross, 7 October 1929, attendance 6,000. Goals: Seed, Chandler, Pease (no minutes). Professionals: Olney (Aston Villa); Thompson (Nottingham Forest), Keeping (Southampton), Barrett (Fulham), Hart (Leeds United), Armitage (Stoke City), Pease (Middlesbrough), Seed (Sheffield Wednesday), Chandler (Leicester City), Davies (Huddersfield Town), Williams (Arsenal), reserves Harrison (Nottingham Forest) and Landells (Millwall). Amateurs: Howard Baker (Corinthians), F. J. Gregory (Wimbledon), E. H. Gates (London Caledonians), G. C. Glennister (R.N.), A. H. Chadder (Corinthians), J. G. Knight (Casuals), L. B. Morish (Dulwich Hamlet), E. Kail (Dulwich Hamlet), C. T. Ashton (Corinthians), A. G. Doggart (Corinthians), K. E. Hegan (Army), reserves F. H. Ewer (Casuals) and H. L. Coates (R.N.). The page does not explain the (R) marks."
+ },
+ {
+  "id": "fa-1930-charity-shield-arsenal-sheffield-wednesday",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1930-10-08",
+  "effective": "1930-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1930-charity-shield-arsenal-sheffield-wednesday",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1930_FA_Charity_Shield",
+   "https://en.wikipedia.org/wiki/1930%E2%80%9331_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Arsenal 2-1 Sheffield Wednesday at Stamford Bridge, 8 October 1930, attendance 18,000 (Arsenal 1929-30 FA Cup winners, Wednesday League champions). Goals: Joe Hulme and David Jack (before half-time) for Arsenal, Harry Burgess for Wednesday from a penalty given for a handball by Jack (no minutes). Arsenal (manager Herbert Chapman, captain Tom Parker): Gerrit Keizer; Tom Parker, Eddie Hapgood, Bill Seddon, Herbie Roberts, Bob John; Joe Hulme, Jimmy Brain, Jack Lambert, David Jack, Cliff Bastin. Wednesday (manager Robert Brown, captain Tony Leach): Jack Brown; Tommy Walker, Ernie Blenkinsop, Alfred Strange, Tony Leach, Charlie Wilson; Mark Hooper, Jimmy Seed, Jack Ball, Harry Burgess, Ellis Rimmer. Fills the gap R-116 listed (the Shield was only mentioned on the Arsenal page)."
+ },
+ {
+  "id": "fa-1931-charity-shield-arsenal-west-bromwich-albion",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1931-10-07",
+  "effective": "1931-10-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1931-charity-shield-arsenal-west-bromwich-albion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1931_FA_Charity_Shield"
+  ],
+  "notes": "R-119: The 18th Shield: Arsenal 1-0 West Bromwich Albion at Villa Park, Birmingham, 7 October 1931, attendance 21,276; Cliff Bastin scored (no minute). Arsenal (manager Herbert Chapman, captain Tom Parker): Charlie Preedy; Eddie Hapgood, Tom Parker; Alf Haynes, Charlie Jones, Herbie Roberts; Cliff Bastin, Joe Hulme, David Jack, Alex James, Jack Lambert. Albion (secretary-manager Fred Everiss, captain Tommy Glidden): Harold Pearson; George Shaw, Bert Trentham; Jimmy Edwards, Tommy Magee, Bill Richardson; Tommy Glidden, Harry Raw, W. G. Richardson, Teddy Sandford, Stan Wood. The page's headings are misplaced; lists assigned by the managers."
+ },
+ {
+  "id": "fa-1932-charity-shield-everton-newcastle-united",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1932-10-12",
+  "effective": "1932-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1932-charity-shield-everton-newcastle-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1932_FA_Charity_Shield"
+  ],
+  "notes": "R-119: Newcastle United 3-5 Everton at St James' Park, 12 October 1932, attendance 10,000 (Everton League champions, Newcastle FA Cup winners, \"over the line\"). Goals: Dixie Dean four (22, 45, 47, 88) and Tommy Johnson for Everton; Harry McMenemy (marked uncertain) and Jimmy Boyd for Newcastle (the page names two scorers for three goals). Newcastle (manager Andy Cunningham, captain Jimmy Nelson): Burns; Nelson, Fairhurst; Bell, Davidson, Weaver; Boyd, Richardson, Allen, McMenemy, Lang. Everton (manager Thomas H. McIntosh, captain Dean): Sagar; Williams, Cresswell; Britton, White, Thomson; Critchley, McGourty, Dean, Johnson, Stein. Line-up blocks matched to clubs by the managers and scorers."
+ },
+ {
+  "id": "fa-1933-charity-shield-arsenal-everton",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1933-10-18",
+  "effective": "1933-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1933-charity-shield-arsenal-everton",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Charity_Shield",
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Everton 0-3 Arsenal at Goodison Park, 18 October 1933 (Arsenal League champions, Everton FA Cup winners). Attendance 20,000 in the infobox but 40,000 in the match section: inconsistent on the page. Goals: Ralph Birkett and Ray Bowden named (no minutes; the page names two scorers for three goals). Arsenal (manager Herbert Chapman, captain Alex James): Frank Moss; George Male, Eddie Hapgood; Frank Hill, Norman Sidey, Charlie Jones; Ralph Birkett, Alex James, Ray Bowden, Bob John, Ernie Coleman. Everton (manager Thomas H. McIntosh, captain Dean): Ted Sagar; Billy Cook, Bill Bocking; Cliff Britton, Charles Gee, Jock Thomson; Albert Geldard, James Dunn, Dixie Dean, Tommy Johnson, Jimmy Stein. The page's headings are swapped; assigned by the scorers and managers. One of Chapman's last matches before his death on 6 January 1934. The page is a stub."
+ },
+ {
+  "id": "fa-1934-charity-shield-arsenal-manchester-city",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1934-11-28",
+  "effective": "1934-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1934-charity-shield-arsenal-manchester-city",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Charity_Shield",
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: The 21st Shield: Arsenal 4-0 Manchester City at Highbury, 28 November 1934, attendance 10,888 (Arsenal League champions, City FA Cup winners). Goals: Birkett, Marshall, Drake and Bastin (no minutes). Arsenal (manager George Allison, captain Eddie Hapgood): Frank Moss; George Male, Eddie Hapgood; Frank Hill, Norman Sidey, Wilf Copping; Ralph Birkett, James Marshall, Ted Drake, Bob John, Cliff Bastin. Manchester City (manager Wilf Wild, captain Sam Cowan): Frank Swift; Bill Dale, Laurie Barnett; Matt Busby, Sam Cowan, Jackie Bray; Ernie Toseland, Jimmy McLuckie, Fred Tilson, Jimmy Heale, Eric Brook."
+ },
+ {
+  "id": "fa-1935-charity-shield-sheffield-wednesday-arsenal",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1935-10-23",
+  "effective": "1935-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1935-charity-shield-sheffield-wednesday-arsenal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Charity_Shield"
+  ],
+  "notes": "R-119: The 22nd Shield: Arsenal 0-1 Sheffield Wednesday at Highbury, 23 October 1935, attendance under 15,000 (Arsenal League champions, Wednesday FA Cup winners; Arsenal's fifth appearance in six). Neil Dewar scored the winner for Wednesday from a corner Arsenal failed to clear (no minute). The page calls it a poor game in which Arsenal under-performed and Wednesday were praised for direct attacking; the second half was on the BBC Regional service with George Allison commentating. Captains Eddie Hapgood and Ronnie Starling; managers George Allison and Billy Walker; the lists on the page are under inconsistent headings and not copied. Outside the 1932-35 window, kept for the range 1927-35 asked."
+ },
+ {
+  "id": "press-1934-0106-herbert-chapman-dies",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-01-06",
+  "effective": "1934-01-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0106-herbert-chapman-dies",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Herbert_Chapman",
+   "https://en.wikipedia.org/wiki/1933%E2%80%9334_Arsenal_F.C._season"
+  ],
+  "notes": "R-119: Herbert Chapman, Arsenal manager since 1925 (born 19 January 1878, Kiveton Park), died of pneumonia in the early hours of 6 January 1934 at his home in Hendon, aged 55, after returning to London with a cold that worsened suddenly; buried four days later at St Mary's churchyard, Hendon. The Highbury crowd that Saturday stood in tribute. Joe Shaw took over as caretaker from January; the page names Shaw and George Allison as his successors without dating Allison's start."
+ },
+ {
+  "id": "press-1934-george-allison-arsenal-manager",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-07-01",
+  "effective": "1934-07-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-george-allison-arsenal-manager",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934%E2%80%9335_Arsenal_F.C._season",
+   "https://en.wikipedia.org/wiki/Herbert_Chapman"
+  ],
+  "notes": "R-119: George Allison became Arsenal's full-time manager in summer 1934 (the Arsenal 1934-35 season page: Joe Shaw had been caretaker after Chapman's death in January 1934); his first Shield, 4-0 v Manchester City at Highbury on 28 November 1934, and the 1934-35 League title (58 points, 115 goals) followed. The exact date of his appointment is not on any page read (the Chapman page also leaves it open; the George Allison article could not be fetched, 404 at the url tried), so effective 1 July is a season-level placeholder."
+ },
+ {
+  "id": "league-1932-newport-county-back-in-league",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1932-05-01",
+  "effective": "1932-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1932-newport-county-back-in-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
+   "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+  ],
+  "notes": "R-119: Newport County, which had not been re-elected after 1930-31, were back in the Third Division South for 1932-33 alongside Aldershot (the Newport page: \"elected back into the Football League the next year\"; no date or vote count on the page). They finished 21st with 29 points in 1932-33, 18th in 1933-34 and bottom (25 points, 112 goals against) in 1934-35, when they were re-elected. Month only, a placeholder."
+ }
+]

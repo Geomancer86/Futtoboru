@@ -1,0 +1,494 @@
+[
+ {
+  "id": "ted-sagar-1910",
+  "firstName": "Ted",
+  "lastName": "Sagar",
+  "born": "1910-02-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Moorends. Nationality from Wikidata country for sport (England). Everton goalkeeper."
+ },
+ {
+  "id": "billy-cook-1909",
+  "firstName": "Billy",
+  "lastName": "Cook",
+  "born": "1909-01-20",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Coleraine. Nationality: England from the birthplace (no country for sport printed). Nationality: Ireland (Wikidata club list has the Ireland team, birthplace Coleraine).Everton right-back; distinct from the older Sheffield United Billy Cook (b. 1890)."
+ },
+ {
+  "id": "warney-cresswell-1897",
+  "firstName": "Warney",
+  "lastName": "Cresswell",
+  "born": "1897-11-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born South Shields. Nationality from Wikidata country for sport (England). "
+ },
+ {
+  "id": "cliff-britton-1909",
+  "firstName": "Cliff",
+  "lastName": "Britton",
+  "born": "1909-08-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Bristol. Nationality from Wikidata country for sport (England). "
+ },
+ {
+  "id": "tommy-white-1908",
+  "firstName": "Tommy",
+  "lastName": "White",
+  "born": "1908-07-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Pendleton. Nationality: England from the birthplace (no country for sport printed). Everton centre-half; not the Watford Tommy White (b. 1881)."
+ },
+ {
+  "id": "jock-thomson-1906",
+  "firstName": "Jock",
+  "lastName": "Thomson",
+  "born": "1906-07-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Scotland (as printed; no town). Nationality from Wikidata birthplace (Scotland). "
+ },
+ {
+  "id": "albert-geldard-1914",
+  "firstName": "Albert",
+  "lastName": "Geldard",
+  "born": "1914-04-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born (no birthplace in the result). Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "jimmy-stein-1904",
+  "firstName": "Jimmy",
+  "lastName": "Stein",
+  "born": "1904-11-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Coatbridge. Nationality from Wikidata birthplace (Coatbridge, Scotland). "
+ },
+ {
+  "id": "eric-brook-1907",
+  "firstName": "Eric",
+  "lastName": "Brook",
+  "born": "1907-11-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Charity_Shield",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Mexborough. Nationality from Wikidata country for sport (England). "
+ },
+ {
+  "id": "alec-herd-1911",
+  "firstName": "Alec",
+  "lastName": "Herd",
+  "born": "1911-11-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Cardenden. Nationality from Wikidata birthplace (Cardenden, Scotland). "
+ },
+ {
+  "id": "bobby-marshall-1903",
+  "firstName": "Bobby",
+  "lastName": "Marshall",
+  "born": "1903-04-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Hucknall. Nationality: England from the birthplace (no country for sport printed). Not the older staged bobby-marshall-1865 (b. 1876, Edinburgh)."
+ },
+ {
+  "id": "ernie-toseland-1905",
+  "firstName": "Ernie",
+  "lastName": "Toseland",
+  "born": "1905-03-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Northampton. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "jackie-bray-1909",
+  "firstName": "Jackie",
+  "lastName": "Bray",
+  "born": "1909-04-22",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Oswaldtwistle. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "matt-busby-1909",
+  "firstName": "Matt",
+  "lastName": "Busby",
+  "born": "1909-05-26",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Bellshill. Nationality from Wikidata country for sport (Scotland). Last survivor of City's 1934 side (d. 1994)."
+ },
+ {
+  "id": "bill-dale-1905",
+  "firstName": "Bill",
+  "lastName": "Dale",
+  "born": "1905-02-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Manchester. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "sid-cann-1911",
+  "firstName": "Sid",
+  "lastName": "Cann",
+  "born": "1911-10-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Torquay. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "len-langford-1899",
+  "firstName": "Len",
+  "lastName": "Langford",
+  "born": "1899-05-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1933_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Alfreton. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "frank-swift-1913",
+  "firstName": "Frank",
+  "lastName": "Swift",
+  "born": "1913-12-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Blackpool. Nationality from Wikidata country for sport (England). Fainted at the 1934 final whistle; died in the Munich air disaster, 1958."
+ },
+ {
+  "id": "laurie-barnett-1893",
+  "firstName": "Laurie",
+  "lastName": "Barnett",
+  "born": "1893-05-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Bramley. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "fred-tilson-1903",
+  "firstName": "Fred",
+  "lastName": "Tilson",
+  "born": "1903-04-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Manchester. Nationality: England from the birthplace (no country for sport printed). Wikidata carries two birth statements, 19 April 1903 and 19 April 1904: 1903 used.Scored both goals in the 1934 final."
+ },
+ {
+  "id": "billy-smith-1865-3",
+  "firstName": "Billy",
+  "lastName": "Smith",
+  "born": "1865",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: left-back of Portsmouth in the 1934 final as printed (Billy Smith); no Wikidata birth found by exact name + Portsmouth in the club list (the Portsmouth Billy Smith, b. 1872 Bilston, is a 19th-century man). 1865 placeholder birth; nationality defaults to England."
+ },
+ {
+  "id": "jimmy-allen-1909",
+  "firstName": "Jimmy",
+  "lastName": "Allen",
+  "born": "1909-10-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Poole. Nationality: England from the birthplace (no country for sport printed). Portsmouth centre-half and captain of the 1934 final; not the Amble-born Jimmy Allen (b. 1913)."
+ },
+ {
+  "id": "fred-worrall-1910",
+  "firstName": "Fred",
+  "lastName": "Worrall",
+  "born": "1910-09-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Warrington. Nationality from Wikidata country for sport (England). "
+ },
+ {
+  "id": "jimmy-easson-1906",
+  "firstName": "Jimmy",
+  "lastName": "Easson",
+  "born": "1906-01-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Brechin. Nationality from Wikidata country for sport (Scotland). "
+ },
+ {
+  "id": "septimus-rutherford-1907",
+  "firstName": "Septimus",
+  "lastName": "Rutherford",
+  "born": "1907-11-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1934_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Percy Main. Nationality from Wikidata country for sport (England). Scored Portsmouth's goal in the 1934 final."
+ },
+ {
+  "id": "jack-brown-1899",
+  "firstName": "Jack",
+  "lastName": "Brown",
+  "born": "1899-03-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1930_FA_Charity_Shield",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Hodthorpe. Nationality from Wikidata country for sport (England). Sheffield Wednesday goalkeeper."
+ },
+ {
+  "id": "ted-catlin-1910",
+  "firstName": "Ted",
+  "lastName": "Catlin",
+  "born": "1910-01-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born South Bank. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "wilf-sharp-1907",
+  "firstName": "Wilf",
+  "lastName": "Sharp",
+  "born": "1907-04-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Bathgate. Nationality from Wikidata birthplace (Bathgate, Scotland). "
+ },
+ {
+  "id": "walter-millership-1910",
+  "firstName": "Walter",
+  "lastName": "Millership",
+  "born": "1910-06-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Market Warsop. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "horace-burrows-1910",
+  "firstName": "Horace",
+  "lastName": "Burrows",
+  "born": "1910-03-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Sutton in Ashfield. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "mark-hooper-1901",
+  "firstName": "Mark",
+  "lastName": "Hooper",
+  "born": "1901-07-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1930_FA_Charity_Shield",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Darlington. Nationality: England from the birthplace (no country for sport printed). "
+ },
+ {
+  "id": "jack-surtees-1911",
+  "firstName": "Jack",
+  "lastName": "Surtees",
+  "born": "1911-07-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Willington Quay. Nationality: England from the birthplace (no country for sport printed). Wikidata gives 1 July (possibly year only)."
+ },
+ {
+  "id": "jack-palethorpe-1909",
+  "firstName": "Jack",
+  "lastName": "Palethorpe",
+  "born": "1909-11-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Leicester. Nationality: England from the birthplace (no country for sport printed). Scored after two minutes in the 1935 final."
+ },
+ {
+  "id": "ronnie-starling-1909",
+  "firstName": "Ronnie",
+  "lastName": "Starling",
+  "born": "1909-10-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Pelaw. Nationality: England from the birthplace (no country for sport printed). Wednesday captain in the 1935 final."
+ },
+ {
+  "id": "ellis-rimmer-1907",
+  "firstName": "Ellis",
+  "lastName": "Rimmer",
+  "born": "1907-01-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1930_FA_Charity_Shield",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Birkenhead. Nationality: England from the birthplace (no country for sport printed). Wikidata gives 2 January (possibly year only).Scored twice in the 1935 final and in every round."
+ },
+ {
+  "id": "jimmy-murphy-1910",
+  "firstName": "Jimmy",
+  "lastName": "Murphy",
+  "born": "1910-08-08",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Glamorgan. Nationality from Wikidata country for sport (Wales). West Bromwich Albion right-half."
+ },
+ {
+  "id": "wally-boyes-1913",
+  "firstName": "Wally",
+  "lastName": "Boyes",
+  "born": "1913-01-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1935_FA_Cup_final",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-119: birth from Wikidata via the fetch tool (SPARQL, exact en label + club in his club list); born Killamarsh. Nationality: England from the birthplace (no country for sport printed). Wikidata label Walter Boyes.Scored Albion's first goal in the 1935 final."
+ }
+]
