@@ -1,0 +1,60 @@
+[
+  {
+    "club": "st-bernards",
+    "players": [
+      "james-sneddon-1865-2",
+      "bob-foyers-1865",
+      "coombe-hall-1865",
+      "george-murdoch-1865-2",
+      "tom-robertson-1865-4",
+      "patrick-mcmanus-1865",
+      "robert-laing-1865-2",
+      "daniel-paton-1865",
+      "jimmy-oswald-1868",
+      "bernard-crossan-1865-2",
+      "james-cleland-1865-2"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "renton",
+    "players": [
+      "matthew-dickie-1865",
+      "john-l-ritchie-1865",
+      "archie-mccall-1865",
+      "david-tait-1865-2",
+      "william-mccoll-1865",
+      "robert-glen-1865",
+      "john-mclean-1865-2",
+      "john-murray-1865-2",
+      "jack-pryce-1865",
+      "david-gilfillan-1865",
+      "robert-duncan-1865"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1895_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "david-haddow-1869",
+      "nicol-smith-1865",
+      "jock-drummond-1870",
+      "robert-marshall-1865",
+      "willie-gibson-1865-2",
+      "david-mitchell-1866",
+      "john-cowan-1865-2",
+      "hugh-mccreadie-1874",
+      "david-boyd-1865",
+      "john-mcpherson-1865",
+      "john-barker-1865",
+      "john-gray-1865-2",
+      "jack-pray-1865",
+      "archie-montgomery-1865",
+      "james-hamilton-1865-2",
+      "alec-smith-1865",
+      "neilly-gibson-1865",
+      "henry-gardiner-1865"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1894%E2%80%9395_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  }
+]
