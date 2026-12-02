@@ -12,6 +12,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
 | WS lane (D45): MD-02d watched match plays key / extended highlights, not only the full 90 (clips around events, clock runs between) — PT1-12 | WORKSTATION | `ws/MD-02d` | 2026-12-02 |
+| WS lane: MD-01i ticker modes (key events / all voices, speed) and an honest full-time panel | WORKSTATION | `ws/MD-01i` | 2026-12-02 |
+| WS lane: RET-02f a man's answer follows how he was treated (spirits, place, crowd, summer cut), refusal reason codes; re-pins ContractsTests on purpose | WORKSTATION | `ws/RET-02f` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
