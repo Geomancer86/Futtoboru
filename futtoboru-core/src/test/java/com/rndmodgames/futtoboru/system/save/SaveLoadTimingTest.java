@@ -57,11 +57,17 @@ class SaveLoadTimingTest {
         StringBuilder report = new StringBuilder("PT1-13b save loads:");
         for (File f : new File[] { fresh, autumn }) {
             long start = System.nanoTime();
-            LoadResult result = SaveLoadSystem.loadGame(f);
-            long ms = (System.nanoTime() - start) / 1_000_000L;
+            SaveLoadSystem.PendingLoad pending = SaveLoadSystem.readSave(f); // the worker's part
+            long read = System.nanoTime();
+            DatabaseLoader.rebuild(); // alone, to see its share of the render thread's part
+            long rebuilt = System.nanoTime();
+            LoadResult result = SaveLoadSystem.finishLoad(pending); // the render thread's part (rebuilds again)
+            long done = System.nanoTime();
             assertTrue(result.isLoaded(), f + ": " + result.getStatus());
-            report.append(' ').append(f.getName()).append(" (").append(f.length() / 1024).append(" KB) ")
-                    .append(ms).append(" ms;");
+            report.append(' ').append(f.getName()).append(" (").append(f.length() / 1024).append(" KB): worker ")
+                    .append((read - start) / 1_000_000L).append(" ms, render thread ")
+                    .append((done - rebuilt) / 1_000_000L).append(" ms of which database rebuild ")
+                    .append((rebuilt - read) / 1_000_000L).append(" ms;");
         }
         Log.info(Log.SYSTEM_INIT, "SaveLoadTimingTest", report.toString());
     }

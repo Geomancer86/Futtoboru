@@ -293,29 +293,65 @@ public final class SaveCodec {
      * in the lookups), then binds the lookups to the loaded game. Never throws.
      */
     public static LoadResult decode(String text) {
+        return build(parse(text));
+    }
+
+    /**
+     * PT1-13b: a save's text parsed, checked and migrated, not yet built into a game. Made by {@link #parse} (any
+     * thread: it only reads the game data, never rebuilds the database), built by {@link #build} (render thread).
+     */
+    public static final class Parsed {
+        private final JsonValue root;
+        private final LoadResult failure;
+
+        private Parsed(JsonValue root, LoadResult failure) {
+            this.root = root;
+            this.failure = failure;
+        }
+
+        /** True when the text cannot become a game (unreadable, older or newer version); build says why. */
+        public boolean failed() {
+            return failure != null;
+        }
+    }
+
+    /** PT1-13b: the first part of {@link #decode}; safe off the render thread (no database rebuild). */
+    public static Parsed parse(String text) {
         JsonValue root;
         try {
             root = new JsonReader().parse(text);
         } catch (SerializationException | IllegalArgumentException e) {
-            return LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE));
         }
         if (root == null || !root.isObject()) {
-            return LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE));
         }
         JsonValue sv = root.get(SAVE_VERSION_FIELD);
         if (sv == null || !sv.isLong()) {
-            return LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
         }
         int version = sv.asInt();
         if (version > SAVE_VERSION) {
-            return LoadResult.failed(LoadResult.Status.NEWER_VERSION, NEWER_VERSION_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.NEWER_VERSION, NEWER_VERSION_MESSAGE));
         }
         if (version < SAVE_VERSION) {
             root = SaveMigrations.migrate(root, version, SAVE_VERSION);
             if (root == null) {
-                return LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE);
+                return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
             }
         }
+        return new Parsed(root, null);
+    }
+
+    /**
+     * PT1-13b: the second part of {@link #decode} (render thread): the database rebuilt from the game's seed, the
+     * game read and bound to it. Never throws.
+     */
+    public static LoadResult build(Parsed parsed) {
+        if (parsed.failure != null) {
+            return parsed.failure;
+        }
+        JsonValue root = parsed.root;
         try {
             // the database is rebuilt from the game's own seed (P2-0), as it was when the game started
             JsonValue seed = root.has("game") ? root.get("game").get("seed") : null;

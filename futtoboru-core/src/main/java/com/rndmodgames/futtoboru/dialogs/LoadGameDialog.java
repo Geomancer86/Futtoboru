@@ -413,25 +413,34 @@ public class LoadGameDialog extends VisDialog {
         if (stage == null) {
             return startLoaded(game, null, SaveLoadSystem.loadGame(save.getFile()));
         }
-        // PT1-13b: the file read and decode on the worker while the window repaints behind a curtain that takes
-        // every press; the game and its screen are built here on the render thread when the curtain's act() polls
+        // PT1-13b: the file read and JSON parse on the worker while the window repaints behind a curtain that takes
+        // every press; the database rebuild, the game and its screen on the render thread when the curtain polls
         LoadingCurtain curtain = new LoadingCurtain();
         stage.addActor(curtain);
-        return LOADING.start(com.badlogic.gdx.utils.TimeUtils.millis(), () -> SaveLoadSystem.loadGame(save.getFile()),
-                result -> {
-                    curtain.remove();
-                    startLoaded(game, stage, result);
-                }, error -> {
-                    curtain.remove();
-                    com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
-                            "LoadGameDialog", "Error loading " + save.getFile(), error);
-                    UiDialogs.info(stage, LanguageModLoader.getValue("load_game"),
-                            reason(LoadResult.Status.UNREADABLE));
-                });
+        return loadOffThread(LOADING, save.getFile(), com.badlogic.gdx.utils.TimeUtils.millis(), result -> {
+            curtain.remove();
+            startLoaded(game, stage, result);
+        }, error -> {
+            curtain.remove();
+            com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT,
+                    "LoadGameDialog", "Error loading " + save.getFile(), error);
+            UiDialogs.info(stage, LanguageModLoader.getValue("load_game"), reason(LoadResult.Status.UNREADABLE));
+        });
+    }
+
+    /**
+     * PT1-13b: {@code file} read and parsed on {@code loading}'s worker; when {@code loading.poll()} sees it done, the
+     * database is rebuilt and the game built on the polling thread and handed to {@code loaded}. Nothing rebuilds
+     * the database off the polling thread, so a screen drawn meanwhile never sees it half built.
+     */
+    static boolean loadOffThread(SaveLoading<SaveLoadSystem.PendingLoad> loading, File file, long nowMs,
+            java.util.function.Consumer<LoadResult> loaded, java.util.function.Consumer<Throwable> failed) {
+        return loading.start(nowMs, () -> SaveLoadSystem.readSave(file),
+                pending -> loaded.accept(SaveLoadSystem.finishLoad(pending)), failed);
     }
 
     /** PT1-13b: one save loads at a time (render thread). */
-    private static final SaveLoading<LoadResult> LOADING = new SaveLoading<>();
+    private static final SaveLoading<SaveLoadSystem.PendingLoad> LOADING = new SaveLoading<>();
 
     /** PT1-13b: true while a save is being read and decoded. */
     public static boolean isLoading() {

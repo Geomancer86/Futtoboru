@@ -240,17 +240,46 @@ public class SaveLoadSystem {
 
     /** Loads a save file; never throws (see {@link LoadResult}). */
     public static LoadResult loadGame(File file) {
+        return finishLoad(readSave(file));
+    }
+
+    /** PT1-13b: a save read and parsed, waiting for {@link #finishLoad} on the render thread. */
+    public static final class PendingLoad {
+        private final File file;
+        private final SaveCodec.Parsed parsed;
+        private final String name;
+
+        private PendingLoad(File file, SaveCodec.Parsed parsed, String name) {
+            this.file = file;
+            this.parsed = parsed;
+            this.name = name;
+        }
+    }
+
+    /**
+     * PT1-13b: the slow first part of {@link #loadGame}: the file read, the JSON parsed and migrated, the slot name.
+     * Any thread: the database is not touched beyond reading the game data.
+     */
+    public static PendingLoad readSave(File file) {
         String text;
         try {
             text = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
         } catch (IOException e) {
             log("could not read " + file + ": " + e.getMessage());
-            return SaveCodec.decode("");
+            text = "";
         }
-        LoadResult result = SaveCodec.decode(text);
+        SaveCodec.Parsed parsed = SaveCodec.parse(text);
+        // a loaded autosave has no player slot: the next Save asks for a name (U-06)
+        String name = parsed.failed() || isAutosave(file) ? null : readSummary(file, text).getName();
+        return new PendingLoad(file, parsed, name);
+    }
+
+    /** PT1-13b: the second part of {@link #loadGame}, on the render thread: the database rebuilt, the game built. */
+    public static LoadResult finishLoad(PendingLoad pending) {
+        File file = pending.file;
+        LoadResult result = SaveCodec.build(pending.parsed);
         if (result.isLoaded()) {
-            // a loaded autosave has no player slot: the next Save asks for a name (U-06)
-            result.getGame().setSaveName(isAutosave(file) ? null : readSummary(file, text).getName());
+            result.getGame().setSaveName(pending.name);
             result.getGame().setIsSaved(true);
         }
         for (String problem : result.getProblems()) {
