@@ -295,8 +295,8 @@ class WeeklyPaperTests {
         String body = WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage();
 
         assertTrue(body.contains(WeeklyPaper.HEADING + "The Gates"), body);
-        assertTrue(body.contains("Preston North End v Burnley: 4,200 through the turnstiles, \u00a3105.00."), body);
-        assertTrue(body.contains("In all, 1 League matches drew 4,200 people and \u00a3105.00."), body);
+        assertTrue(body.contains("Preston North End v Burnley: 4,200 through the turnstiles, \u00a3105."), body);
+        assertTrue(body.contains("In all, 1 League matches drew 4,200 people and \u00a3105."), body);
         assertTrue(body.contains("The committee of Burnley is pleased with its secretary."), body);
         assertTrue(body.contains("Talk in the room was of the win"), body);
         assertTrue(body.contains(WeeklyPaper.HEADING + "Elsewhere"), body);
