@@ -33,3 +33,32 @@ Dead / not found: rsssf.org wc58qual (404), en "Battle of Belfast (1957)" (404; 
 1. New club records (en + es histories) for the clubs of the gap list that supplied three or more men: Dukla Prague, CH Bratislava, Toluca, Vasas, Wacker Wien, 1. FC Köln, Vojvodina.
 2. Qualifier details: scorers, referees and crowds for the 1957-58 qualifiers from federation pages (Czech, Hungarian, Spanish, Brazilian match archives) and the Wales v Israel legs.
 3. The 1962 World Cup (Chile) as the next in the series.
+
+## Fold (R-167, 2026-12-02)
+- `incoming/R-167/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 123 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 164 new, 0 identical, 16 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1958/squads.json`: 112 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 0 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `uwe-seeler-1936` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alfred-kelbassa-1925` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wolfgang-peters-1929` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dominique-colonna-1928` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `maurice-lafont-1927` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `yvon-douis-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `celestin-oliver-1930` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kurt-hamrin-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rudolf-szanwald-1931` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `franz-swoboda-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paul-kozlicek-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-buzek-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `helmut-senekowitsch-1933` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-ninaus-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ignaz-puschnik-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bruno-engelmeier-1927` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: person `just-fontaine-1933` differs (the longer text kept, sources unioned)
+  - text/es/history.json: person `just-fontaine-1933` differs (the longer text kept, sources unioned)
