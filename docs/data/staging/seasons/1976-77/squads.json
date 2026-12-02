@@ -13,10 +13,14 @@
       "steve-heighway-1947",
       "david-johnson-1951",
       "terry-mcdermott-1951",
-      "ian-callaghan-1942"
+      "ian-callaghan-1942",
+      "david-fairclough-1957",
+      "peter-mcdonnell-1953",
+      "alan-waddle-1954",
+      "alec-lindsay-1948"
     ],
     "ground": "anfield",
-    "notes": "R-198: the XI and named substitutes of the FA Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_FA_Cup_final."
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_FA_Cup_final. R-198: the XI and named substitutes of the European Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_European_Cup_final."
   },
   {
     "club": "newton-heath",
@@ -80,29 +84,6 @@
     ],
     "ground": "goodison-park",
     "notes": "R-198: the XI and named substitutes of the League Cup final 1977 (Everton) as printed on https://en.wikipedia.org/wiki/1977_Football_League_Cup_final."
-  },
-  {
-    "club": "liverpool",
-    "players": [
-      "ray-clemence-1948",
-      "phil-neal-1951",
-      "joey-jones-1955",
-      "tommy-smith-1945",
-      "ray-kennedy-1951",
-      "emlyn-hughes-1947",
-      "kevin-keegan-1951",
-      "jimmy-case-1954",
-      "steve-heighway-1947",
-      "ian-callaghan-1942",
-      "terry-mcdermott-1951",
-      "david-fairclough-1957",
-      "peter-mcdonnell-1953",
-      "david-johnson-1951",
-      "alan-waddle-1954",
-      "alec-lindsay-1948"
-    ],
-    "ground": "anfield",
-    "notes": "R-198: the XI and named substitutes of the European Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_European_Cup_final."
   },
   {
     "club": "borussia-monchengladbach",

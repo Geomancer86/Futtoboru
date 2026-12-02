@@ -28,3 +28,16 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), 2W+D = points, goals 
 1. England 1978-79 to 1981-82 (Liverpool 1979-80-82, Forest's European Cups 1979-80, Villa 1981, Ipswich UEFA Cup 1981, Euro 1980 and the 1982 World Cup squad under Greenwood).
 2. Scotland 1974-78 (Celtic, Rangers' 1975-78 titles, Scottish Cup finals, Scotland at the 1974 and 1978 World Cups).
 3. Clubs and grounds: Carrow Road, Parc des Princes, Stadio Olimpico, Bokelberg, Jan Breydel and the squads of Bayern, Brugge and Moenchengladbach of the 1970s.
+
+## Fold (R-198, 2026-12-02)
+- `incoming/R-198/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 66 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 153 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1974-75/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975-76/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1976-77/squads.json`: 5 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1977-78/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `bjorn-andersson-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `uli-hoene-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1976-77/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
