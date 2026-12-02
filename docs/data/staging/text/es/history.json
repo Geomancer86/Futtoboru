@@ -2548,6 +2548,137 @@
         "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n",
         "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
       ]
+    },
+    "juventus": {
+      "hook": "Un club de estudiantes nacido en un taller de bicicletas de Turín, que ganó su primer título en 1905.",
+      "history": [
+        "La Juventus nació a finales de 1897 como Sport-Club Juventus, fundado por estudiantes del liceo Massimo d'Azeglio de Turín, entre ellos Eugenio y Enrico Canfari. Las primeras reuniones tuvieron lugar en la trastienda del taller de bicicletas de los hermanos Canfari, en el número 42 del Corso Re Umberto, y en 1899 el nombre pasó a ser Foot-Ball Club Juventus.",
+        "Las primeras camisetas eran rosas y negras; desde 1901-02 el club vistió rayas blancas y negras, tomadas del Notts County. La Juventus jugó su primer partido de liga en 1900 y lo perdió 1-0 ante el Torinese. En 1904 Marco Ajmone-Marsan saneó las finanzas y el equipo se mudó al Velodromo Umberto I, donde ganó su primer campeonato en 1905. En 1906 el presidente Alfred Dick se marchó con varios jugadores y fundó el Torino."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juventus_FC",
+        "https://en.wikipedia.org/wiki/History_of_Juventus_F.C."
+      ]
+    },
+    "ac-milan": {
+      "hook": "Fundado por el inglés Herbert Kilpin, campeón en 1901, 1906 y 1907.",
+      "history": [
+        "El Milan Foot-Ball and Cricket Club se fundó en diciembre de 1899 por expatriados ingleses; el club dice que el 16 de diciembre, las pruebas apuntan al 18, y el acta se perdió. Herbert Kilpin, un hombre de Nottingham que había jugado en Turín, fue jugador y entrenador; Alfred Edwards fue el primer presidente.",
+        "El Milan ganó su primer título nacional en 1901, y puso fin a tres años del Genoa; añadió los de 1906 y 1907. Sus campos fueron el Trotter, el de Acquabella (1903-05) y el de Porta Monforte (1906-14). Una disputa por fichar extranjeros dividió al club en 1908 y dio origen al Internazionale."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AC_Milan",
+        "https://en.wikipedia.org/wiki/History_of_AC_Milan",
+        "https://en.wikipedia.org/wiki/Herbert_Kilpin"
+      ]
+    },
+    "internazionale-milano": {
+      "hook": "Nació en 1908 de una escisión del Milan por los extranjeros y fue campeón dos años después.",
+      "history": [
+        "El Internazionale se fundó en Milán el 9 de marzo de 1908 por socios que dejaron el Milan porque querían aceptar jugadores extranjeros; Giorgio Muggiani dijo la noche fundacional que eran «hermanos del mundo». Giovanni Paramithiotti fue su primer presidente.",
+        "En 1909-10 el Inter terminó igualado a 25 puntos con el Pro Vercelli y ganó el desempate por 10-3 en Vercelli el 24 de abril de 1910, después de que los piamonteses protestaran por la fecha y alinearan a niños. Virgilio Fossati fue el capitán y el primer jugador-entrenador, de 1909 a 1915."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Milan",
+        "https://en.wikipedia.org/wiki/History_of_AC_Milan",
+        "https://en.wikipedia.org/wiki/Virgilio_Fossati"
+      ]
+    },
+    "pro-vercelli": {
+      "hook": "Una sociedad gimnástica de una pequeña ciudad del Piamonte que ganó cinco títulos en seis años.",
+      "history": [
+        "El Pro Vercelli nació en 1892 como sociedad gimnástica, la Societa Ginnastica Pro Vercelli, y abrió una sección de fútbol en 1903; su primer partido oficial fue el 3 de agosto de 1903 contra el Forza e Costanza. Ganó la segunda categoría en 1907 y entró en la liga nacional.",
+        "El Pro Vercelli fue campeón en 1908, 1909, 1910-11, 1911-12 y 1912-13, y subcampeón en 1909-10 tras la protesta del desempate. Su mediocampo de Ara, Milano I y Leone se llamó la Línea de las Maravillas, y nueve de sus hombres fueron la base de las primeras selecciones de Italia."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Pro_Vercelli_1892",
+        "https://en.wikipedia.org/wiki/History_of_F.C._Pro_Vercelli_1892"
+      ]
+    },
+    "torino-fc": {
+      "hook": "Fundado en 1906 por rebeldes de la Juventus en una cervecería de Turín.",
+      "history": [
+        "El Foot-Ball Club Torino se fundó el 3 de diciembre de 1906 en la cervecería Voigt de la Via Pietro Micca, cuando disidentes de la Juventus dirigidos por el suizo Alfred Dick se unieron al Football Club Torinese. Su primer partido oficial fue una victoria por 3-1 en Vercelli el 16 de diciembre, y el primer derbi, el 13 de enero de 1907, un 2-1 sobre la Juventus.",
+        "El Torino llegó a la fase final de 1907 y fue segundo detrás del Milan. En 1908 no disputó el campeonato nacional por la norma sobre los extranjeros. Jugó en el Velodromo Umberto I y en la Piazza d'Armi, y a finales de 1913 se trasladó a la Stradale Stupinigi."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torino_FC",
+        "https://en.wikipedia.org/wiki/Alfred_Dick_(entrepreneur)"
+      ]
+    },
+    "lazio": {
+      "hook": "El primer gran club de Roma, subcampeón frente a los campeones del norte en 1913 y 1914.",
+      "history": [
+        "La Societa Podistica Lazio se fundó el 9 de enero de 1900 en el barrio romano de Prati; el fundador Luigi Bigiarelli eligió el águila como símbolo. Fue un club aficionado hasta 1910 y entró en competiciones de liga en 1912, cuando la federación organizó campeonatos del centro y del sur.",
+        "En 1912-13 el Lazio ganó el grupo del Lacio, venció al Virtus Juventusque y al Naples, y perdió la final nacional por 6-0 ante el Pro Vercelli. En 1913-14 volvió a ganar las rondas del centro y del sur y perdió la final ante el Casale por 9-1 en el global."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SS_Lazio",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+      ]
+    },
+    "naples-fbc": {
+      "hook": "Fundado por un marinero en 1905, antepasado del club de Nápoles.",
+      "history": [
+        "El Naples Foot-Ball & Cricket Club se fundó en 1905 por el marinero inglés William Poths y Hector Bayon, con napolitanos como Amedeo Salsi, su primer presidente. Su camiseta era a rayas celeste y azul marino; el primer partido fue una victoria por 3-2 sobre la tripulación del barco Arabik.",
+        "Los socios extranjeros se marcharon en 1911 y formaron el Internazionale Napoli. En 1912-13 el Naples ganó el título del sur y perdió la final del centro-sur ante el Lazio por 3-2 en el global. Los dos clubes se fusionaron en 1922 y el nombre Napoli llegó en 1926."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.S.C._Napoli",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+      ]
+    },
+    "bologna-fc-1909": {
+      "hook": "Fundado en 1909 por un austríaco, un suizo y un patrocinador italiano.",
+      "history": [
+        "El Bologna Football Club se fundó el 3 de octubre de 1909; el austríaco Emilio Arnstein lo organizó, el suizo Louis Rauch fue presidente y Carlo Sandoni su patrocinador y gerente. Jugó su primer partido el 20 de marzo de 1910 y ganó 9-1 al Virtus.",
+        "Ganó la liga regional y luego pasó cuatro temporadas en el grupo Véneto-Emilia sin terminar nunca por debajo del quinto puesto, antes de entrar en la Liga del Norte."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
+      ]
+    },
+    "casale-fbc": {
+      "hook": "Un club de una ciudad piamontesa cuyo único título llegó en julio de 1914.",
+      "history": [
+        "El Casale Foot Ball Club se fundó en 1909 en Casale Monferrato. Entró en la liga nacional en 1911-12 a través de una eliminatoria previa contra el Racing Libertas, y fue segundo en el Piamonte en 1912-13.",
+        "En 1913-14 el Casale ganó el grupo Piamonte-Liguria con 31 puntos y después el grupo final con 16 puntos en diez partidos, por delante del Genoa. Venció al Lazio por 7-1 y 2-0 en la final nacional del 5 y el 12 de julio de 1914, su único título. Cinco de aquel equipo jugaron después con Italia."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casale_F.B.C.",
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+      ]
+    },
+    "andrea-doria-genoa": {
+      "hook": "Un club gimnástico genovés que lleva el nombre del almirante, luego mitad de la Sampdoria.",
+      "history": [
+        "El Andrea Doria se fundó en 1895 y recibió el nombre del almirante genovés. Entró en el campeonato en 1902 y no ganó un partido hasta 1907, cuando venció 3-1 al Genoa, y llegó a la fase final de 1907.",
+        "En 1910-11 terminó cuarto, por encima de la Juventus, el Internazionale y el Genoa. En 1946 se fusionó con la Sampierdarenese para formar la Sampdoria."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+      ]
+    },
+    "internazionale-torino": {
+      "hook": "El primer subcampeón de Turín, derrotado por el Genoa en las finales de 1898 y 1899.",
+      "history": [
+        "El Internazionale Torino se formó en 1891 por la fusión del Torino Football and Cricket Club, fundado por Edoardo Bosio, y el Nobili Torino. Jugaba en la Piazza d'Armi.",
+        "Llegó a la final del primer campeonato en 1898 y perdió ante el Genoa, y volvió a perder ante el Genoa en 1899 en Ponte Carrega. En 1900 se fusionó con el FBC Torinese, que conservó el nombre Torinese."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Internazionale_Torino",
+        "https://en.wikipedia.org/wiki/Edoardo_Bosio"
+      ]
+    },
+    "fbc-torinese": {
+      "hook": "El segundo club de Turín en la década de 1890, subcampeón del Genoa en 1900.",
+      "history": [
+        "El Football Club Torinese se fundó en 1894 y fue el primer inquilino fijo del Velodromo Umberto I de 1900 a 1904. Absorbió al Internazionale Torino en 1900.",
+        "Fue subcampeón del Genoa en la final de 1900, que terminó 1-1 a los noventa minutos. Decayó después de 1906, cuando el Torino se llevó a sus jugadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Club_Torinese"
+      ]
     }
   },
   "person": {
@@ -2636,6 +2767,50 @@
       "bio": "Nacido el 13 de octubre de 1872, Walter Wild fue uno de los fundadores del FC Barcelona y su primer presidente, de diciembre de 1899 a diciembre de 1900. Consiguió el primer campo del club, jugó diez partidos y después se trasladó a Londres. Murió el 16 de diciembre de 1953.",
       "sources": [
         "https://en.wikipedia.org/wiki/Walter_Wild"
+      ]
+    },
+    "herbert-kilpin-1870": {
+      "bio": "Nacido en Nottingham el 24 de enero de 1870, Herbert Kilpin se mudó a Turín en 1891 para trabajar con un comerciante textil y jugó en el Internazionale Torino, con el que perdió las dos primeras finales ante el Genoa. Se instaló en Milán, ayudó a fundar el Milan Foot-Ball and Cricket Club en 1899 y fue su jugador-entrenador, con los títulos de 1901, 1906 y 1907. Murió en Milán el 22 de octubre de 1916.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbert_Kilpin"
+      ]
+    },
+    "virgilio-fossati-1891": {
+      "bio": "Nacido en Milán el 3 de enero de 1891, Virgilio Fossati fue un centrocampista que jugó toda su carrera en el Inter, de 1909 a 1915, como capitán y primer jugador-entrenador. Logró 12 internacionalidades con Italia y marcó en su primer partido oficial, el 6-2 sobre Francia el 15 de mayo de 1910. Murió cerca de Monfalcone el 29 de junio de 1916.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Virgilio_Fossati"
+      ]
+    },
+    "james-spensley-1865": {
+      "bio": "James Richardson Spensley, nacido en Stoke Newington, Londres, en 1867, jugó de portero y defensa en el Genoa y lo dirigió cuando ganó el título de 1898. Desde el 10 de abril de 1897 la sección de fútbol pasó a ser la actividad principal del club bajo su mando. Murió en Maguncia en 1915 tras ser internado.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/James_Richardson_Spensley",
+        "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+      ]
+    },
+    "edoardo-bosio-1864": {
+      "bio": "Nacido en Turín el 9 de noviembre de 1864, a Edoardo Bosio se le atribuye la fundación del primer club de fútbol de Italia, el Torino Football and Cricket Club, tras traer un balón de cuero de Inglaterra en 1886. Siguió en sus sucesores, el Internazionale Torino y el FBC Torinese, y marcó un triplete al Milan en 1900. Murió en Davos en 1927.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Edoardo_Bosio"
+      ]
+    },
+    "pietro-lana-1888": {
+      "bio": "Nacido en Milán el 10 de octubre de 1888, Pietro Lana jugó en el Milan de 1907 a 1914 y fue dos veces internacional con Italia en 1910. Marcó el primer gol de la historia de Italia y un triplete a Francia en la victoria por 6-2 del 15 de mayo de 1910. Murió en Milán en 1950.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pietro_Lana"
+      ]
+    },
+    "guido-ara-1888": {
+      "bio": "Nacido en Vercelli el 28 de agosto de 1888, Guido Ara jugó solo en el Pro Vercelli de 1908 a 1921 y fue 13 veces internacional con Italia, y marcó a Bélgica el 1 de mayo de 1913. Formó parte de la Línea de las Maravillas del club.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guido_Ara"
+      ]
+    },
+    "alfred-dick-1865": {
+      "bio": "Alfred Dick, un empresario suizo nacido en Yverdon-les-Bains en 1865, fue presidente de la Juventus en 1905-06. En 1906 se marchó con varios jugadores y fundó el Foot-Ball Club Torino. Murió en Turín en 1909.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alfred_Dick_(entrepreneur)",
+        "https://en.wikipedia.org/wiki/Torino_FC"
       ]
     }
   }
