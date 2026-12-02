@@ -260300,15 +260300,16 @@
     "id": "jose-cardozo-1865",
     "firstName": "José",
     "lastName": "Cardozo",
-    "born": "1971-03-19",
+    "born": "1971-03-14",
     "country": "chile",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
       "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
       "https://en.wikipedia.org/wiki/Jos%C3%A9_Saturnino_Cardozo",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
@@ -293480,12 +293481,13 @@
     "id": "willy-caballero-1865",
     "firstName": "Willy",
     "lastName": "Caballero",
-    "born": "1865",
+    "born": "1981-09-28",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
@@ -295653,5 +295655,317 @@
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup"
     ],
     "notes": "R-257: Porto scorer of the 2004 Champions League final and in the XI of the 2004 UEFA Super Cup. Wikidata Q723936: Carlos Alberto b. 1984-12-11, club list holds FC Porto (exact label). Not Carlos Alberto Torres of Santos (carlos-alberto-1865)."
+  },
+  {
+    "id": "fabricio-coloccini-1982",
+    "firstName": "Fabricio",
+    "lastName": "Coloccini",
+    "born": "1982-01-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (DF, club Milan); birth date as printed on the squads page."
+  },
+  {
+    "id": "javier-mascherano-1984",
+    "firstName": "Javier",
+    "lastName": "Mascherano",
+    "born": "1984-06-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (MF, club River Plate); birth date as printed on the squads page."
+  },
+  {
+    "id": "gabriel-heinze-1978",
+    "firstName": "Gabriel",
+    "lastName": "Heinze",
+    "born": "1978-04-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (DF, club Manchester United); birth date as printed on the squads page."
+  },
+  {
+    "id": "cesar-delgado-1981",
+    "firstName": "Cesar",
+    "lastName": "Delgado",
+    "born": "1981-08-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (FW, club Cruz Azul); birth date as printed on the squads page."
+  },
+  {
+    "id": "luciano-figueroa-1981",
+    "firstName": "Luciano",
+    "lastName": "Figueroa",
+    "born": "1981-05-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (FW, club Cruz Azul); birth date as printed on the squads page."
+  },
+  {
+    "id": "mauro-rosales-1981",
+    "firstName": "Mauro",
+    "lastName": "Rosales",
+    "born": "1981-02-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (FW, club Newell's Old Boys); birth date as printed on the squads page."
+  },
+  {
+    "id": "nicolas-medina-1982",
+    "firstName": "Nicolas",
+    "lastName": "Medina",
+    "born": "1982-02-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (MF, club Sunderland); birth date as printed on the squads page."
+  },
+  {
+    "id": "andres-d-alessandro-1981",
+    "firstName": "Andres",
+    "lastName": "D'Alessandro",
+    "born": "1981-04-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (MF, club Wolfsburg); birth date as printed on the squads page."
+  },
+  {
+    "id": "lucho-gonzalez-1981",
+    "firstName": "Lucho",
+    "lastName": "Gonzalez",
+    "born": "1981-01-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (MF, club River Plate); birth date as printed on the squads page."
+  },
+  {
+    "id": "mariano-gonzalez-1981",
+    "firstName": "Mariano",
+    "lastName": "Gonzalez",
+    "born": "1981-05-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (FW, club Palermo); birth date as printed on the squads page."
+  },
+  {
+    "id": "german-lux-1982",
+    "firstName": "German",
+    "lastName": "Lux",
+    "born": "1982-06-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (GK, club River Plate); birth date as printed on the squads page."
+  },
+  {
+    "id": "leandro-fernandez-1983",
+    "firstName": "Leandro",
+    "lastName": "Fernandez",
+    "born": "1983-01-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Argentina 2004 Olympic men's football squad (DF, club Newell's Old Boys); birth date as printed on the squads page."
+  },
+  {
+    "id": "rodrigo-romero-1982",
+    "firstName": "Rodrigo",
+    "lastName": "Romero",
+    "born": "1982-11-08",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (GK, club Nacional Asuncion); birth date as printed on the squads page."
+  },
+  {
+    "id": "emilio-martinez-1981",
+    "firstName": "Emilio",
+    "lastName": "Martinez",
+    "born": "1981-04-10",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club Libertad); birth date as printed on the squads page."
+  },
+  {
+    "id": "julio-manzur-1981",
+    "firstName": "Julio",
+    "lastName": "Manzur",
+    "born": "1981-06-22",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club Guarani); birth date as printed on the squads page."
+  },
+  {
+    "id": "jose-devaca-1982",
+    "firstName": "Jose",
+    "lastName": "Devaca",
+    "born": "1982-09-18",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club Cerro Porteno); birth date as printed on the squads page."
+  },
+  {
+    "id": "celso-esquivel-1981",
+    "firstName": "Celso",
+    "lastName": "Esquivel",
+    "born": "1981-03-20",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club San Lorenzo); birth date as printed on the squads page."
+  },
+  {
+    "id": "pablo-gimenez-1981",
+    "firstName": "Pablo",
+    "lastName": "Gimenez",
+    "born": "1981-06-29",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (FW, club Guarani); birth date as printed on the squads page."
+  },
+  {
+    "id": "edgar-barreto-1984",
+    "firstName": "Edgar",
+    "lastName": "Barreto",
+    "born": "1984-07-15",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (MF, club not shown on the page read); birth date as printed on the squads page."
+  },
+  {
+    "id": "freddy-bareiro-1982",
+    "firstName": "Freddy",
+    "lastName": "Bareiro",
+    "born": "1982-03-27",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (FW, club Libertad); birth date as printed on the squads page."
+  },
+  {
+    "id": "diego-figueredo-1982",
+    "firstName": "Diego",
+    "lastName": "Figueredo",
+    "born": "1982-04-28",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (MF, club Real Valladolid); birth date as printed on the squads page."
+  },
+  {
+    "id": "aureliano-torres-1982",
+    "firstName": "Aureliano",
+    "lastName": "Torres",
+    "born": "1982-06-16",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club Guarani); birth date as printed on the squads page."
+  },
+  {
+    "id": "julio-gonzalez-1981",
+    "firstName": "Julio",
+    "lastName": "Gonzalez",
+    "born": "1981-08-26",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (FW, club Nacional Asuncion); birth date as printed on the squads page."
+  },
+  {
+    "id": "ernesto-cristaldo-1984",
+    "firstName": "Ernesto",
+    "lastName": "Cristaldo",
+    "born": "1984-03-16",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (DF, club Cerro Porteno); birth date as printed on the squads page."
+  },
+  {
+    "id": "osvaldo-diaz-1981",
+    "firstName": "Osvaldo",
+    "lastName": "Diaz",
+    "born": "1981-12-22",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (MF, club Guarani); birth date as printed on the squads page."
+  },
+  {
+    "id": "diego-barreto-1981",
+    "firstName": "Diego",
+    "lastName": "Barreto",
+    "born": "1981-07-16",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_2004_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-260: Paraguay 2004 Olympic men's football squad (GK, club Cerro Porteno); birth date as printed on the squads page."
   }
 ]
