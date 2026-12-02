@@ -507,3 +507,4 @@
 - 2026-12-02 · MERGE · R-180 @ 12d12131 (partial), folded · continental gaps 1962-66; validate 0 errors. CLAIM R-183 Scotland/Wales/Ireland 1966-70.
 - 2026-12-02 · MERGE · R-181 @ f831c2d5, folded · rest of the world 1962-66; validate 0 errors. CLAIM R-184 South America 1967-70.
 - 2026-12-02 · MERGE · R-183 @ 7bf34d3e, folded · Scotland/Wales/Ireland 1966-70; validate 0 errors. CLAIM R-185 continental Europe 1966-70.
+- 2026-12-02 · MERGE · R-182 @ 4cdc5020, folded · England 1966-70; validate 0 errors. CLAIM R-186 1970 World Cup.

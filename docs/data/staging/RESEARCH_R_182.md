@@ -28,3 +28,22 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), 2W+D = points (Peterb
 1. Scotland 1966-70 (Celtic's nine-in-a-row start under Stein, the 1967 European Cup win at Lisbon, Scottish Cup finals).
 2. England 1970-71 to 1973-74 (Arsenal's 1971 double, Leeds, Derby 1972, the 1973 Wembley qualifier).
 3. Clubs and grounds for the missing finalists (Queens Park Rangers Loftus Road, Swindon County Ground, Gornik Zabrze, Benfica, Ferencvaros).
+
+## Fold (R-182, 2026-12-02)
+- `incoming/R-182/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 67 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 130 new, 0 identical, 9 differing, 0 squads unioned
+- `seasons/1966-67/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1967-68/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968-69/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969-70/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `bobby-hope-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `shay-brennan-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rod-thomas-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dezso-novak-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sandor-katona-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-craig-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-moncur-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-mann-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-krzywicki-1947` differs from the top-level record (top-level kept, sources/notes merged)

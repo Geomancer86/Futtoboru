@@ -173939,5 +173939,1664 @@
       "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
     "notes": "R-183: West Germany 2-1 Republic of Ireland, Olympiastadion, West Berlin, 9 May 1970, friendly. Goals: Seeler 17', Lohr 82'; Mulligan 86'. Attendance 60,000. The page prints scorers and attendance only; no XI."
+  },
+  {
+    "id": "press-1967-manchester-united-first-champions-1966-67",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-04-30",
+    "effective": "1967-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-manchester-united-first-champions-1966-67",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Football_League"
+    ],
+    "notes": "R-182: Manchester United won the 1966-67 First Division: 24-12-6, 84-45, 60 points; Nottingham Forest 56, Tottenham Hotspur 56. Manchester United won their seventh title (manager not on the page). Relegated: Aston Villa and Blackpool. Top scorer: Ron Davies (Southampton) 37. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester United 24-12-6 84-45 60; 2 Nottingham Forest 23-10-9 64-41 56; 3 Tottenham Hotspur 24-8-10 71-48 56; 4 Leeds United 22-11-9 62-42 55; 5 Liverpool 19-13-10 64-47 51; 6 Everton 19-10-13 65-46 48; 7 Arsenal 16-14-12 58-47 46; 8 Leicester City 18-8-16 78-71 44; 9 Chelsea 15-14-13 67-62 44; 10 Sheffield United 16-10-16 52-59 42; 11 Sheffield Wednesday 14-13-15 56-47 41; 12 Stoke City 17-7-18 63-58 41; 13 West Bromwich Albion 16-7-19 77-73 39; 14 Burnley 15-9-18 66-76 39; 15 Manchester City 12-15-15 43-52 39; 16 West Ham United 14-8-20 80-84 36; 17 Sunderland 14-8-20 58-72 36; 18 Fulham 11-12-19 71-83 34; 19 Southampton 14-6-22 74-92 34; 20 Newcastle United 12-9-21 39-81 33; 21 Aston Villa 11-7-24 54-85 29; 22 Blackpool 6-9-27 41-76 21. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1967-coventry-city-second-champions-1966-67",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-04-30",
+    "effective": "1967-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-coventry-city-second-champions-1966-67",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Football_League"
+    ],
+    "notes": "R-182: Coventry City won the 1966-67 Second Division: 23-13-6, 74-43, 59 points; Wolverhampton Wanderers 58, Carlisle United 52. Coventry City champions, promoted with Wolverhampton Wanderers. Relegated: Northampton Town and Bury. Top scorer: Bobby Gould 24. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Coventry City 23-13-6 74-43 59; 2 Wolverhampton Wanderers 25-8-9 88-48 58; 3 Carlisle United 23-6-13 71-54 52; 4 Blackburn Rovers 19-13-10 56-46 51; 5 Ipswich Town 17-16-9 70-54 50; 6 Huddersfield Town 20-9-13 58-46 49; 7 Crystal Palace 19-10-13 61-55 48; 8 Millwall 18-9-15 49-58 45; 9 Bolton Wanderers 14-14-14 64-58 42; 10 Birmingham City 16-8-18 70-66 40; 11 Norwich City 13-14-15 49-55 40; 12 Hull City 16-7-19 77-72 39; 13 Preston North End 16-7-19 65-67 39; 14 Portsmouth 13-13-16 59-70 39; 15 Bristol City 12-14-16 56-62 38; 16 Plymouth Argyle 14-9-19 59-58 37; 17 Derby County 12-12-18 68-72 36; 18 Rotherham United 13-10-19 61-70 36; 19 Charlton Athletic 13-9-20 49-53 35; 20 Cardiff City 12-9-21 61-87 33; 21 Northampton Town 12-6-24 47-84 30; 22 Bury 11-6-25 49-83 28. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1967-queens-park-rangers-third-champions-1966-67",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-04-30",
+    "effective": "1967-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-queens-park-rangers-third-champions-1966-67",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Football_League"
+    ],
+    "notes": "R-182: Queens Park Rangers won the 1966-67 Third Division: 26-15-5, 103-38, 67 points; Middlesbrough 55, Watford 54. Queens Park Rangers' first title, promoted with Middlesbrough. Relegated: Darlington, Doncaster Rovers, Swansea Town and Workington. Top scorer: Rodney Marsh (QPR) 30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Queens Park Rangers 26-15-5 103-38 67; 2 Middlesbrough 23-9-14 87-64 55; 3 Watford 20-14-12 61-46 54; 4 Reading 22-9-15 76-57 53; 5 Bristol Rovers 20-13-13 76-67 53; 6 Shrewsbury Town 20-12-14 77-62 52; 7 Torquay United 21-9-16 73-54 51; 8 Swindon Town 20-10-16 81-59 50; 9 Mansfield Town 20-9-17 84-79 49; 10 Oldham Athletic 19-10-17 80-63 48; 11 Gillingham 15-16-15 58-62 46; 12 Walsall 18-10-18 65-72 46; 13 Colchester United 17-10-19 76-73 44; 14 Orient 13-18-15 58-68 44; 15 Peterborough United 14-15-17 66-71 43; 16 Oxford United 15-13-18 61-66 43; 17 Grimsby Town 17-9-20 61-68 43; 18 Scunthorpe United 17-8-21 58-73 42; 19 Brighton & Hove Albion 13-15-18 61-71 41; 20 Bournemouth & Boscombe Athletic 12-17-17 39-57 41; 21 Swansea Town 12-15-19 85-89 39; 22 Darlington 13-11-22 47-81 37; 23 Doncaster Rovers 12-8-26 58-117 32; 24 Workington 12-7-27 55-89 31. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1967-stockport-county-fourth-champions-1966-67",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-04-30",
+    "effective": "1967-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-stockport-county-fourth-champions-1966-67",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Football_League"
+    ],
+    "notes": "R-182: Stockport County won the 1966-67 Fourth Division: 26-12-8, 69-42, 64 points; Southport 59, Barrow 59. Stockport County's first title; promoted with Southport, Barrow and Tranmere Rovers (Stockport and Southport level on goal average 1.643). York City, Bradford (Park Avenue) and Lincoln City were re-elected. Top scorer: Ernie Phythian (Hartlepools United) 23. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Stockport County 26-12-8 69-42 64; 2 Southport 23-13-10 69-42 59; 3 Barrow 24-11-11 76-54 59; 4 Tranmere Rovers 22-14-10 66-43 58; 5 Crewe Alexandra 21-12-13 70-55 54; 6 Southend United 22-9-15 70-49 53; 7 Wrexham 16-20-10 76-62 52; 8 Hartlepools United 22-7-17 66-64 51; 9 Brentford 18-13-15 58-56 49; 10 Aldershot 18-12-16 72-57 48; 11 Bradford City 19-10-17 74-62 48; 12 Halifax Town 15-14-17 59-68 44; 13 Port Vale 14-15-17 55-58 43; 14 Exeter City 14-15-17 50-60 43; 15 Chesterfield 17-8-21 60-63 42; 16 Barnsley 13-15-18 60-64 41; 17 Luton Town 16-9-21 59-73 41; 18 Newport County 12-16-18 56-63 40; 19 Chester 15-10-21 54-78 40; 20 Notts County 13-11-22 53-72 37; 21 Rochdale 13-11-22 53-75 37; 22 York City 12-11-23 65-79 35; 23 Bradford (Park Avenue) 11-13-22 52-79 35; 24 Lincoln City 9-13-24 58-82 31. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1968-manchester-city-first-champions-1967-68",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1968-04-30",
+    "effective": "1968-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-manchester-city-first-champions-1967-68",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Football_League"
+    ],
+    "notes": "R-182: Manchester City won the 1967-68 First Division: 26-6-10, 86-43, 58 points; Manchester United 56, Liverpool 55. Manchester City won the First Division under Joe Mercer (named on the 1969 FA Cup final page). Relegated: Sheffield United and Fulham. Top scorers: George Best and Ron Davies 28 each. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Manchester City 26-6-10 86-43 58; 2 Manchester United 24-8-10 89-55 56; 3 Liverpool 22-11-9 71-40 55; 4 Leeds United 22-9-11 71-41 53; 5 Everton 23-6-13 67-40 52; 6 Chelsea 18-12-12 62-68 48; 7 Tottenham Hotspur 19-9-14 70-59 47; 8 West Bromwich Albion 17-12-13 75-62 46; 9 Arsenal 17-10-15 60-56 44; 10 Newcastle United 13-15-14 54-67 41; 11 Nottingham Forest 14-11-17 52-64 39; 12 West Ham United 14-10-18 73-69 38; 13 Leicester City 13-12-17 64-69 38; 14 Burnley 14-10-18 64-71 38; 15 Sunderland 13-11-18 51-61 37; 16 Southampton 13-11-18 66-83 37; 17 Wolverhampton Wanderers 14-8-20 66-75 36; 18 Stoke City 14-7-21 50-73 35; 19 Sheffield Wednesday 11-12-19 51-63 34; 20 Coventry City 9-15-18 51-71 33; 21 Sheffield United 11-10-21 49-70 32; 22 Fulham 10-7-25 56-98 27. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1968-ipswich-town-second-champions-1967-68",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1968-04-30",
+    "effective": "1968-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-ipswich-town-second-champions-1967-68",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Football_League"
+    ],
+    "notes": "R-182: Ipswich Town won the 1967-68 Second Division: 22-15-5, 79-44, 59 points; Queens Park Rangers 58, Blackpool 58. Ipswich Town champions, promoted with Queens Park Rangers. Relegated: Rotherham United and Plymouth Argyle. Top scorer: John Hickton 24. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Ipswich Town 22-15-5 79-44 59; 2 Queens Park Rangers 25-8-9 67-36 58; 3 Blackpool 24-10-8 71-43 58; 4 Birmingham City 19-14-9 83-51 52; 5 Portsmouth 18-13-11 68-55 49; 6 Middlesbrough 17-12-13 60-54 46; 7 Millwall 14-17-11 62-50 45; 8 Blackburn Rovers 16-11-15 56-49 43; 9 Norwich City 16-11-15 60-65 43; 10 Carlisle United 14-13-15 58-52 41; 11 Crystal Palace 14-11-17 56-56 39; 12 Bolton Wanderers 13-13-16 60-63 39; 13 Cardiff City 13-12-17 60-66 38; 14 Huddersfield Town 13-12-17 46-61 38; 15 Charlton Athletic 12-13-17 63-68 37; 16 Aston Villa 15-7-20 54-64 37; 17 Hull City 12-13-17 58-73 37; 18 Derby County 13-10-19 71-78 36; 19 Bristol City 13-10-19 48-62 36; 20 Preston North End 12-11-19 43-65 35; 21 Rotherham United 10-11-21 42-76 31; 22 Plymouth Argyle 9-9-24 38-72 27. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1968-oxford-united-third-champions-1967-68",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1968-04-30",
+    "effective": "1968-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-oxford-united-third-champions-1967-68",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Football_League"
+    ],
+    "notes": "R-182: Oxford United won the 1967-68 Third Division: 22-13-11, 69-47, 57 points; Bury 56, Shrewsbury Town 55. Oxford United's first title, promoted with Bury. Relegated: Grimsby Town, Colchester United, Scunthorpe United and Peterborough United. Peterborough finished with W20-D10-L16 (50 points on the 2W+D rule) but were deducted 19 points for irregular payments to players, so the table prints 31 and they went down. Top scorer: Don Rogers (Swindon Town) 25. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points (Peterborough United: 31 printed after the 19-point deduction), goals for = goals against over the division, wins = losses, points descending): 1 Oxford United 22-13-11 69-47 57; 2 Bury 24-8-14 91-66 56; 3 Shrewsbury Town 20-15-11 61-49 55; 4 Torquay United 21-11-14 60-56 53; 5 Reading 21-9-16 70-60 51; 6 Watford 21-8-17 74-50 50; 7 Walsall 19-12-15 74-61 50; 8 Barrow 21-8-17 65-54 50; 9 Swindon Town 16-17-13 74-51 49; 10 Brighton & Hove Albion 16-16-14 57-55 48; 11 Gillingham 18-12-16 59-63 48; 12 Bournemouth & Boscombe Athletic 16-15-15 56-51 47; 13 Stockport County 19-9-18 70-75 47; 14 Southport 17-12-17 65-65 46; 15 Bristol Rovers 17-9-20 72-78 43; 16 Oldham Athletic 18-7-21 60-65 43; 17 Northampton Town 14-13-19 58-72 41; 18 Orient 12-17-17 46-62 41; 19 Tranmere Rovers 14-12-20 62-74 40; 20 Mansfield Town 12-13-21 51-67 37; 21 Grimsby Town 14-9-23 52-69 37; 22 Colchester United 9-15-22 50-87 33; 23 Scunthorpe United 10-12-24 56-87 32; 24 Peterborough United 20-10-16 79-67 31. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1968-luton-town-fourth-champions-1967-68",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1968-04-30",
+    "effective": "1968-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-luton-town-fourth-champions-1967-68",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Football_League"
+    ],
+    "notes": "R-182: Luton Town won the 1967-68 Fourth Division: 27-12-7, 87-44, 66 points; Barnsley 61, Hartlepools United 60. Luton Town's first title, promoted with Barnsley, Hartlepools United and Crewe Alexandra; nobody voted out. Port Vale were initially expelled over financial irregularities (the page says this was reduced to applying for re-election). Top scorers: Les Massie (Halifax Town) and Roy Chapman (Port Vale) 25 each. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Luton Town 27-12-7 87-44 66; 2 Barnsley 24-13-9 68-46 61; 3 Hartlepools United 25-10-11 60-46 60; 4 Crewe Alexandra 20-18-8 74-49 58; 5 Bradford City 23-11-12 72-51 57; 6 Southend United 20-14-12 77-58 54; 7 Chesterfield 21-11-14 71-50 53; 8 Wrexham 20-13-13 72-53 53; 9 Aldershot 18-17-11 70-55 53; 10 Doncaster Rovers 18-15-13 66-56 51; 11 Halifax Town 15-16-15 52-49 46; 12 Newport County 16-13-17 58-63 45; 13 Lincoln City 17-9-20 71-68 43; 14 Brentford 18-7-21 61-64 43; 15 Swansea Town 16-10-20 63-77 42; 16 Darlington 12-17-17 47-53 41; 17 Notts County 15-11-20 53-79 41; 18 Port Vale 12-15-19 61-72 39; 19 Rochdale 12-14-20 51-72 38; 20 Exeter City 11-16-19 45-65 38; 21 York City 11-14-21 65-68 36; 22 Chester 9-14-23 57-78 32; 23 Workington 10-11-25 54-87 31; 24 Bradford (Park Avenue) 4-15-27 30-82 23. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1969-leeds-united-first-champions-1968-69",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1969-04-30",
+    "effective": "1969-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-leeds-united-first-champions-1968-69",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Football_League"
+    ],
+    "notes": "R-182: Leeds United won the 1968-69 First Division: 27-13-2, 66-26, 67 points; Liverpool 61, Everton 57. Leeds United won their first First Division title under Don Revie (named on the 1968 League Cup final page); 27-13-2 and 67 points, 2 defeats only. Relegated: Leicester City and Queens Park Rangers. Top scorer: Jimmy Greaves 27. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Leeds United 27-13-2 66-26 67; 2 Liverpool 25-11-6 63-24 61; 3 Everton 21-15-6 77-36 57; 4 Arsenal 22-12-8 56-27 56; 5 Chelsea 20-10-12 73-53 50; 6 Tottenham Hotspur 14-17-11 61-51 45; 7 Southampton 16-13-13 57-48 45; 8 West Ham United 13-18-11 66-50 44; 9 Newcastle United 15-14-13 61-55 44; 10 West Bromwich Albion 16-11-15 64-67 43; 11 Manchester United 15-12-15 57-53 42; 12 Ipswich Town 15-11-16 59-60 41; 13 Manchester City 15-10-17 64-55 40; 14 Burnley 15-9-18 55-82 39; 15 Sheffield Wednesday 10-16-16 41-54 36; 16 Wolverhampton Wanderers 10-15-17 41-58 35; 17 Sunderland 11-12-19 43-67 34; 18 Nottingham Forest 10-13-19 45-57 33; 19 Stoke City 9-15-18 40-63 33; 20 Coventry City 10-11-21 46-64 31; 21 Leicester City 9-12-21 39-68 30; 22 Queens Park Rangers 4-10-28 39-95 18. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1969-derby-county-second-champions-1968-69",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1969-04-30",
+    "effective": "1969-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-derby-county-second-champions-1968-69",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Football_League"
+    ],
+    "notes": "R-182: Derby County won the 1968-69 Second Division: 26-11-5, 65-32, 63 points; Crystal Palace 56, Charlton Athletic 50. Derby County champions, promoted with Crystal Palace. Relegated: Bury and Fulham. Top scorer: John Toshack 22. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Derby County 26-11-5 65-32 63; 2 Crystal Palace 22-12-8 70-47 56; 3 Charlton Athletic 18-14-10 61-52 50; 4 Middlesbrough 19-11-12 58-49 49; 5 Cardiff City 20-7-15 67-54 47; 6 Huddersfield Town 17-12-13 53-46 46; 7 Birmingham City 18-8-16 73-59 44; 8 Blackpool 14-15-13 51-41 43; 9 Sheffield United 16-11-15 61-50 43; 10 Millwall 17-9-16 57-49 43; 11 Hull City 13-16-13 59-52 42; 12 Carlisle United 16-10-16 46-49 42; 13 Norwich City 15-10-17 53-56 40; 14 Preston North End 12-15-15 38-44 39; 15 Portsmouth 12-14-16 58-58 38; 16 Bristol City 11-16-15 46-53 38; 17 Bolton Wanderers 12-14-16 55-67 38; 18 Aston Villa 12-14-16 37-48 38; 19 Blackburn Rovers 13-11-18 52-63 37; 20 Oxford United 12-9-21 34-55 33; 21 Bury 11-8-23 51-80 30; 22 Fulham 7-11-24 40-81 25. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1969-watford-third-champions-1968-69",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1969-04-30",
+    "effective": "1969-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-watford-third-champions-1968-69",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Football_League"
+    ],
+    "notes": "R-182: Watford won the 1968-69 Third Division: 27-10-9, 74-34, 64 points; Swindon Town 64, Luton Town 61. Watford's first title (level on 64 points with Swindon Town, ahead on goal average), promoted with Swindon. Relegated: Northampton Town, Hartlepool, Crewe Alexandra and Oldham Athletic. Top scorer: Don Rogers (Swindon Town) 22. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Watford 27-10-9 74-34 64; 2 Swindon Town 27-10-9 71-35 64; 3 Luton Town 25-11-10 74-38 61; 4 Bournemouth & Boscombe Athletic 21-9-16 60-45 51; 5 Plymouth Argyle 17-15-14 53-49 49; 6 Torquay United 18-12-16 54-46 48; 7 Tranmere Rovers 19-10-17 70-68 48; 8 Southport 17-13-16 71-64 47; 9 Stockport County 16-14-16 67-68 46; 10 Barnsley 16-14-16 58-63 46; 11 Rotherham United 16-13-17 56-50 45; 12 Brighton & Hove Albion 16-13-17 72-65 45; 13 Walsall 14-16-16 50-49 44; 14 Reading 15-13-18 67-66 43; 15 Mansfield Town 16-11-19 58-62 43; 16 Bristol Rovers 16-11-19 63-71 43; 17 Shrewsbury Town 16-11-19 51-67 43; 18 Orient 14-14-18 51-58 42; 19 Barrow 17-8-21 56-75 42; 20 Gillingham 13-15-18 54-63 41; 21 Northampton Town 14-12-20 54-61 40; 22 Hartlepool 10-19-17 40-70 39; 23 Crewe Alexandra 13-9-24 52-76 35; 24 Oldham Athletic 13-9-24 50-83 35. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1969-doncaster-rovers-fourth-champions-1968-69",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1969-04-30",
+    "effective": "1969-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-doncaster-rovers-fourth-champions-1968-69",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Football_League"
+    ],
+    "notes": "R-182: Doncaster Rovers won the 1968-69 Fourth Division: 21-17-8, 65-38, 59 points; Halifax Town 57, Rochdale 56. Doncaster Rovers' second title, promoted with Halifax Town, Rochdale and Bradford City. The page marks Newport County, Grimsby Town and Bradford (Park Avenue) as re-elected; nobody was voted out. Top scorer: Gary Talbot (Chester) 22. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Doncaster Rovers 21-17-8 65-38 59; 2 Halifax Town 20-17-9 53-37 57; 3 Rochdale 18-20-8 68-35 56; 4 Bradford City 18-20-8 65-46 56; 5 Darlington 17-18-11 62-45 52; 6 Colchester United 20-12-14 57-53 52; 7 Southend United 19-13-14 78-61 51; 8 Lincoln City 17-17-12 54-52 51; 9 Wrexham 18-14-14 61-52 50; 10 Swansea Town 19-11-16 58-54 49; 11 Brentford 18-12-16 64-65 48; 12 Workington 15-17-14 40-43 47; 13 Port Vale 16-14-16 46-46 46; 14 Chester 16-13-17 76-66 45; 15 Aldershot 19-7-20 66-66 45; 16 Scunthorpe United 18-8-20 61-60 44; 17 Exeter City 16-11-19 66-65 43; 18 Peterborough United 13-16-17 60-57 42; 19 Notts County 12-18-16 48-57 42; 20 Chesterfield 13-15-18 43-50 41; 21 York City 14-11-21 53-75 39; 22 Newport County 11-14-21 49-74 36; 23 Grimsby Town 9-15-22 47-69 33; 24 Bradford (Park Avenue) 5-10-31 32-106 20. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1970-everton-first-champions-1969-70",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-04-30",
+    "effective": "1970-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-everton-first-champions-1969-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Football_League"
+    ],
+    "notes": "R-182: Everton won the 1969-70 First Division: 29-8-5, 72-34, 66 points; Leeds United 57, Chelsea 55. Everton won the First Division (seventh English title), 29-8-5 and 66 points. Relegated: Sunderland and Sheffield Wednesday. Top scorer: Jeff Astle (West Bromwich Albion) 25 league goals (the page also prints Peter Osgood 31 in all competitions). Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Everton 29-8-5 72-34 66; 2 Leeds United 21-15-6 84-49 57; 3 Chelsea 21-13-8 70-50 55; 4 Derby County 22-9-11 64-37 53; 5 Liverpool 20-11-11 65-42 51; 6 Coventry City 19-11-12 58-48 49; 7 Newcastle United 17-13-12 57-35 47; 8 Manchester United 14-17-11 66-61 45; 9 Stoke City 15-15-12 56-52 45; 10 Manchester City 16-11-15 55-48 43; 11 Tottenham Hotspur 17-9-16 54-55 43; 12 Arsenal 12-18-12 51-49 42; 13 Wolverhampton Wanderers 12-16-14 55-57 40; 14 Burnley 12-15-15 56-61 39; 15 Nottingham Forest 10-18-14 50-71 38; 16 West Bromwich Albion 14-9-19 58-66 37; 17 West Ham United 12-12-18 51-60 36; 18 Ipswich Town 10-11-21 40-63 31; 19 Southampton 6-17-19 46-67 29; 20 Crystal Palace 6-15-21 34-68 27; 21 Sunderland 6-14-22 30-68 26; 22 Sheffield Wednesday 8-9-25 40-71 25. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1970-huddersfield-town-second-champions-1969-70",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-04-30",
+    "effective": "1970-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-huddersfield-town-second-champions-1969-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Football_League"
+    ],
+    "notes": "R-182: Huddersfield Town won the 1969-70 Second Division: 24-12-6, 68-37, 60 points; Blackpool 53, Leicester City 51. Huddersfield Town champions, promoted with Blackpool. Relegated: Aston Villa and Preston North End. Top scorer: John Hickton (Middlesbrough), 24 in the summary box and 23 league goals in the top-scorers table (the page does not reconcile them). Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Huddersfield Town 24-12-6 68-37 60; 2 Blackpool 20-13-9 56-45 53; 3 Leicester City 19-13-10 64-50 51; 4 Middlesbrough 20-10-12 55-45 50; 5 Swindon Town 17-16-9 57-47 50; 6 Sheffield United 22-5-15 73-38 49; 7 Cardiff City 18-13-11 61-41 49; 8 Blackburn Rovers 20-7-15 54-50 47; 9 Queens Park Rangers 17-11-14 66-57 45; 10 Millwall 15-14-13 56-56 44; 11 Norwich City 16-11-15 49-46 43; 12 Carlisle United 14-13-15 58-56 41; 13 Hull City 15-11-16 72-70 41; 14 Bristol City 13-13-16 54-50 39; 15 Oxford United 12-15-15 35-42 39; 16 Bolton Wanderers 12-12-18 54-61 36; 17 Portsmouth 13-9-20 66-80 35; 18 Birmingham City 11-11-20 51-78 33; 19 Watford 9-13-20 44-57 31; 20 Charlton Athletic 7-17-18 35-76 31; 21 Aston Villa 8-13-21 36-62 29; 22 Preston North End 8-12-22 43-63 28. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1970-orient-third-champions-1969-70",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-04-30",
+    "effective": "1970-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-orient-third-champions-1969-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Football_League"
+    ],
+    "notes": "R-182: Orient won the 1969-70 Third Division: 25-12-9, 67-36, 62 points; Luton Town 60, Bristol Rovers 56. Orient's first title, promoted with Luton Town. Relegated: Barrow, Bournemouth & Boscombe Athletic, Southport and Stockport County. Top scorer: George Jones (Bury) 26. The page's Reading row is cut off in one read; the full Reading line (21-11-14, 87-77, 53) comes from the continuation of the same page. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Orient 25-12-9 67-36 62; 2 Luton Town 23-14-9 77-43 60; 3 Bristol Rovers 20-16-10 80-59 56; 4 Fulham 20-15-11 81-55 55; 5 Brighton & Hove Albion 23-9-14 57-43 55; 6 Mansfield Town 21-11-14 70-49 53; 7 Barnsley 19-15-12 68-59 53; 8 Reading 21-11-14 87-77 53; 9 Rochdale 18-10-18 69-60 46; 10 Bradford City 17-12-17 57-50 46; 11 Doncaster Rovers 17-12-17 52-54 46; 12 Walsall 17-12-17 54-67 46; 13 Torquay United 14-17-15 62-59 45; 14 Rotherham United 15-14-17 62-54 44; 15 Shrewsbury Town 13-18-15 62-63 44; 16 Tranmere Rovers 14-16-16 56-72 44; 17 Plymouth Argyle 16-11-19 56-64 43; 18 Halifax Town 14-15-17 47-63 43; 19 Bury 15-11-20 75-80 41; 20 Gillingham 13-13-20 52-64 39; 21 Bournemouth & Boscombe Athletic 12-15-19 48-71 39; 22 Southport 14-10-22 48-66 38; 23 Barrow 8-14-24 46-81 30; 24 Stockport County 6-11-29 27-71 23. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1970-chesterfield-fourth-champions-1969-70",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-04-30",
+    "effective": "1970-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-chesterfield-fourth-champions-1969-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Football_League"
+    ],
+    "notes": "R-182: Chesterfield won the 1969-70 Fourth Division: 27-10-9, 77-32, 64 points; Wrexham 61, Swansea City 60. Chesterfield won the Fourth Division, promoted with Wrexham, Swansea City and Port Vale. Bradford (Park Avenue) failed re-election and were replaced by Cambridge United; Darlington and Hartlepool were re-elected. Top scorer: Albert Kinsey (Wrexham) 27. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Chesterfield 27-10-9 77-32 64; 2 Wrexham 26-9-11 84-49 61; 3 Swansea City 21-18-7 66-45 60; 4 Port Vale 20-19-7 61-33 59; 5 Brentford 20-16-10 58-39 56; 6 Aldershot 20-13-13 78-65 53; 7 Notts County 22-8-16 73-62 52; 8 Lincoln City 17-16-13 66-52 50; 9 Peterborough United 17-14-15 77-69 48; 10 Colchester United 17-14-15 64-63 48; 11 Chester 21-6-19 58-66 48; 12 Scunthorpe United 18-10-18 67-65 46; 13 York City 16-14-16 55-62 46; 14 Northampton Town 16-12-18 64-55 44; 15 Crewe Alexandra 16-12-18 51-51 44; 16 Grimsby Town 14-15-17 54-58 43; 17 Southend United 15-10-21 59-85 40; 18 Exeter City 14-11-21 57-59 39; 19 Oldham Athletic 13-13-20 60-65 39; 20 Workington 12-14-20 46-64 38; 21 Newport County 13-11-22 53-74 37; 22 Darlington 13-10-23 53-73 36; 23 Hartlepool 10-10-26 42-82 30; 24 Bradford (Park Avenue) 6-11-29 41-96 23. Source: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "fa-1967-cup-final-tottenham-hotspur-chelsea",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1967-05-20",
+    "effective": "1967-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1967-cup-final-tottenham-hotspur-chelsea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_FA_Cup_final"
+    ],
+    "notes": "R-182: Tottenham Hotspur 2-1 Chelsea in the 1967 FA Cup final (the first all-London final). Wembley Stadium, London, 1967-05-20, attendance 100,000, referee Ken Dagnall (Bolton, Lancashire County FA). Scorers: Tottenham Hotspur: Jimmy Robertson 40', Frank Saul 67'; Chelsea: Bobby Tambling 85'. Tottenham Hotspur (manager Bill Nicholson, captain Dave Mackay, in the printed order): Pat Jennings (GK); Joe Kinnear; Cyril Knowles; Alan Mullery; Mike England; Dave Mackay (c); Jimmy Robertson; Jimmy Greaves; Alan Gilzean; Terry Venables; Frank Saul; substitute Cliff Jones (not said to have played). Chelsea (manager Tommy Docherty, captain Ron Harris): Peter Bonetti (GK); Allan Harris; Eddie McCreadie; John Hollins; Marvin Hinton; Ron Harris (c); Charlie Cooke; Tommy Baldwin; Tony Hateley; Bobby Tambling; John Boyle; substitute Joe Kirkup (not said to have played). Headings: the Tottenham XI is printed under the heading Chelsea and the Chelsea XI has no heading; assigned by managers, captains and scorers. The page prints no route or semi-finals."
+  },
+  {
+    "id": "fa-1968-cup-final-west-bromwich-albion-everton",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1968-05-18",
+    "effective": "1968-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1968-cup-final-west-bromwich-albion-everton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_FA_Cup_final"
+    ],
+    "notes": "R-182: West Bromwich Albion 1-0 Everton after extra time in the 1968 FA Cup final. Wembley Stadium, London, 1968-05-18 (15:00 BST), attendance 100,000, referee Leo Callaghan (Merthyr Tydfil). Scorer: Jeff Astle 93'. West Bromwich Albion (manager Alan Ashman, captain Graham Williams, printed order): John Osborne (GK); Doug Fraser; Graham Williams (c); Tony Brown; John Talbut; John Kaye (substituted); Graham Lovett; Ian Collard; Jeff Astle; Bobby Hope; Clive Clark; substitute Dennis Clarke (on for Kaye). Everton (manager Harry Catterick, captain Brian Labone): Gordon West (GK); Tommy Wright; Ray Wilson; Howard Kendall; Brian Labone (c); Colin Harvey; Jimmy Husband; Alan Ball; Joe Royle; John Hurst; Johnny Morrissey; substitute Roger Kenyon (not said to have played). Headings: the West Brom XI is printed under the heading Everton and the Everton XI has no heading; assigned by managers and captains. Route (venues and attendances printed, no dates): West Bromwich Albion: Colchester United 1-1 away then 4-0 home (R3); Southampton 1-1 home then 3-2 away (R4); Portsmouth 2-1 away (R5); Liverpool 0-0 home, 1-1 away, 2-1 at Maine Road in a second replay (R6); semi-final Birmingham City 2-0 at Villa Park (60,831). Everton: Southport 1-0 away (R3); Carlisle United 2-0 away (R4); Tranmere Rovers 2-0 home (R5); Leicester City 3-1 away (R6); semi-final Leeds United 1-0 at Old Trafford (63,000)."
+  },
+  {
+    "id": "fa-1969-cup-final-leicester-city-manchester-city",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1969-04-26",
+    "effective": "1969-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1969-cup-final-leicester-city-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_FA_Cup_final"
+    ],
+    "notes": "R-182: Leicester City 0-1 Manchester City in the 1969 FA Cup final. Wembley Stadium, London, 1969-04-26 (15:00 BST), attendance 100,000, referee George McCabe (South Yorkshire). Scorer: Neil Young (Manchester City) 24'. Leicester City (manager Frank O'Farrell, captain David Nish, printed order): Peter Shilton (GK); Peter Rodrigues; David Nish (c); Bobby Roberts; Alan Woollett; Graham Cross; Rodney Fern; Dave Gibson; Andy Lochhead; Allan Clarke; Lenny Glover (off 70'); substitute Malcolm Manley (on 70'). Manchester City (manager Joe Mercer, captain Tony Book): Harry Dowd (GK); Tony Book (c); Glyn Pardoe; Mike Doyle; Tommy Booth; Alan Oakes; Mike Summerbee; Colin Bell; Francis Lee; Neil Young; Tony Coleman; substitute David Connor (not said to have played). Headings: the Leicester XI is printed under the heading Manchester City and the City XI has no heading; assigned by managers and captains. Route (no dates printed): Leicester City: Barnsley 1-1 away, 2-1 home (R3); Millwall 1-0 away (R4); Liverpool 0-0 home, 1-0 away (R5); Mansfield Town 1-0 away (R6); semi-final West Bromwich Albion 1-0 at Hillsborough. Manchester City: Luton Town 1-0 home (R3); Newcastle United 0-0 away, 2-0 home (R4); Blackburn Rovers 4-1 away (R5); Tottenham Hotspur 1-0 home (R6); semi-final Everton 1-0 at Villa Park."
+  },
+  {
+    "id": "fa-1970-cup-final-chelsea-leeds-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1970-04-11",
+    "effective": "1970-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1970-cup-final-chelsea-leeds-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FA_Cup_final"
+    ],
+    "notes": "R-182: Chelsea won the 1970 FA Cup final over Leeds United after a replay. First match: Chelsea 2-2 Leeds United after extra time, Wembley Stadium, London, 1970-04-11 (15:00 BST), attendance 100,000, referee Eric Jennings (Stourbridge); scorers: Chelsea: Peter Houseman 41', Ian Hutchinson 86'; Leeds United: Jack Charlton 20', Mick Jones 84'. Replay: Chelsea 2-1 Leeds United after extra time, Old Trafford, Manchester, 1970-04-29, attendance 62,078, referee Eric Jennings; scorers: Chelsea: Peter Osgood 78', David Webb 104'; Leeds United: Mick Jones 35'. Managers: Dave Sexton (Chelsea), Don Revie (Leeds United); captains Ron Harris and Billy Bremner. Chelsea, first match (printed order): Peter Bonetti (GK); David Webb; Eddie McCreadie; John Hollins; John Dempsey; Ron Harris (c, off 90'); Tommy Baldwin; Peter Houseman; Peter Osgood; Ian Hutchinson; Charlie Cooke; substitute Marvin Hinton (on at 90'). Chelsea, replay: Bonetti; Ron Harris (c); McCreadie; Hollins; Dempsey; Webb; Baldwin; Charlie Cooke; Osgood (off 112'); Hutchinson; Houseman; substitute Marvin Hinton (on at 112'). Leeds United, first match: Gary Sprake (GK); Paul Madeley; Terry Cooper; Billy Bremner (c); Jack Charlton; Norman Hunter; Peter Lorimer; Allan Clarke; Mick Jones; Johnny Giles; Eddie Gray; substitute Mick Bates (not said to have played). Leeds United, replay: David Harvey (GK, in for Sprake); Madeley; Cooper; Bremner (c); Charlton; Hunter; Lorimer; Clarke; Jones; Giles; Gray; substitute Mick Bates (not said to have played). Headings: the Chelsea XI is printed under the heading Leeds United and the Leeds XI has no heading; assigned by managers and captains. Route (no dates printed except as noted): Chelsea: Birmingham City 3-0 (R3); Burnley 2-2, 3-1 away in the replay (R4); Crystal Palace 4-1 away (R5); Queens Park Rangers 4-2 away (R6); semi-final Watford 5-1 at White Hart Lane. Leeds United: Swansea City 2-1 (R3); Sutton United 6-0 away (R4); Mansfield Town 2-0 (R5); Swindon Town 2-0 away (R6); semi-final Manchester United 0-0 at Hillsborough, 0-0 in the replay at Villa Park, 1-0 in the second replay at Burnden Park, Bolton."
+  },
+  {
+    "id": "press-1967-0304-football-league-cup-final-queens-park-rangers-west-bromwich-albion",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-03-04",
+    "effective": "1967-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0304-football-league-cup-final-queens-park-rangers-west-bromwich-albion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Football_League_Cup_final"
+    ],
+    "notes": "R-182: Queens Park Rangers 3-2 West Bromwich Albion in the 1967 League Cup final, the first one-match final (Wembley Stadium, London, 1967-03-04, attendance 97,952, referee Walter Crossley, Lancaster). Scorers: Queens Park Rangers: Roger Morgan 63', Rodney Marsh 75', Mark Lazarus 81'; West Bromwich Albion: Clive Clark 7', 36'. QPR (manager Alec Stock, captain Mike Keen), printed order: Peter Springett (GK); Tony Hazell; Jim Langley; Mike Keen (c); Ron Hunt; Frank Sibley; Mark Lazarus; Keith Sanderson; Les Allen; Rodney Marsh; Roger Morgan; substitute Ian Morgan (not said to have played). West Bromwich Albion (manager Jimmy Hagan, captain Graham Williams): Dick Sheppard (GK); Bobby Cram; Graham Williams (c); Ian Collard; Dennis Clarke; Doug Fraser; Tony Brown; Jeff Astle; John Kaye; Bobby Hope; Clive Clark; substitute Ken Foggo (not said to have played). Headings: the QPR XI is printed under the heading West Bromwich Albion and the Albion XI has no heading; assigned by the body text, managers and captains. QPR were a Third Division club and won the League Cup after trailing 0-2. Route: QPR: Colchester United 5-0 home (23 August 1966), Aldershot 1-1 away and 2-0 home, Swansea Town 2-1 home, Leicester City 4-2 home, Carlisle United 2-1 home; semi-final Birmingham City 4-1 away and 3-1 home. West Bromwich Albion (bye in round 1): Aston Villa 6-1 home (the prose says 6-0), Manchester City 4-2 home (5 October 1966), Swindon Town 2-0 away, Northampton Town 3-1 away; semi-final West Ham United 4-0 home and 2-2 away, 6-2 on aggregate."
+  },
+  {
+    "id": "press-1968-0302-football-league-cup-final-leeds-united-arsenal",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1968-03-02",
+    "effective": "1968-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0302-football-league-cup-final-leeds-united-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Football_League_Cup_final"
+    ],
+    "notes": "R-182: Leeds United 1-0 Arsenal in the 1968 League Cup final (Wembley Stadium, London, 1968-03-02, 15:00 BST, attendance 97,887, referee Les Hamer, Horwich; half-time 1-0). Scorer: Terry Cooper 20'. Managers Don Revie (Leeds United) and Bertie Mee (Arsenal); captains Billy Bremner and Frank McLintock. Leeds United, printed order: Gary Sprake (GK); Paul Reaney; Terry Cooper; Billy Bremner (c); Jack Charlton; Norman Hunter; Jimmy Greenhoff; Peter Lorimer; Paul Madeley; Johnny Giles; Eddie Gray (substituted off); substitute Rod Belfitt (came on). Arsenal: Jim Furnell (GK); Peter Storey; Bob McNab; Frank McLintock (c); Ian Ure; Peter Simpson; John Radford; David Jenkins (substituted off); George Graham; Jon Sammels; George Armstrong; substitute Terry Neill (came on). Route (home team first, no dates printed): Leeds United: Luton Town 3-1, Bury 3-0, Sunderland 0-2 away, Stoke City 2-0; semi-final Derby County 0-1 away and 3-2 home, 4-2 on aggregate. Arsenal: Coventry City 1-2 away, Reading 1-0, Blackburn Rovers 2-1, Burnley 3-3 away then 2-1 in the replay; semi-final Huddersfield Town 3-2 home and 1-3 away, 6-3 on aggregate."
+  },
+  {
+    "id": "press-1969-0315-football-league-cup-final-arsenal-swindon-town",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1969-03-15",
+    "effective": "1969-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0315-football-league-cup-final-arsenal-swindon-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Football_League_Cup_final"
+    ],
+    "notes": "R-182: Arsenal 1-3 Swindon Town after extra time in the 1969 League Cup final (Wembley Stadium, London, 1969-03-15, 15:30 BST, attendance 98,189, referee William Handley, Cannock; the match box prints 'Bill Handley'). Scorers: Arsenal: Bobby Gould 86'; Swindon Town: Roger Smart 35', Don Rogers 104', 119'. Managers Bertie Mee (Arsenal) and Danny Williams (Swindon Town); captains Frank McLintock and Stan Harland. Arsenal, printed order: Bob Wilson (GK); Peter Storey; Bob McNab; Frank McLintock (c); Ian Ure; Peter Simpson (off 71'); John Radford; Jon Sammels; David Court; Bobby Gould; George Armstrong; substitute George Graham (on 71'). Swindon Town: Peter Downsborough (GK); Rod Thomas; John Trollope; Joe Butler; Frank Burrows; Stan Harland (c); Don Heath; Roger Smart; John Smith (off 77'); Peter Noble; Don Rogers; substitute Willie Penman (on 77'). Route (no dates printed): Arsenal: bye, Sunderland 1-0, Scunthorpe United 6-1 away, Liverpool 2-1, Blackpool 5-1; semi-final Tottenham Hotspur 1-0 home and 1-1 away, 2-1 on aggregate. Swindon Town: Torquay United 2-1, Bradford City 1-1 away and 4-3 in the replay, Blackburn Rovers 1-0, Coventry City 2-2 away and 3-0 in the replay, Derby County 0-0 away and 1-0 in the replay; semi-final Burnley 2-1 away, 1-2 home, then 3-2 away in a replay (6-5 on aggregate)."
+  },
+  {
+    "id": "press-1970-0307-football-league-cup-final-manchester-city-west-bromwich-albion",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-03-07",
+    "effective": "1970-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0307-football-league-cup-final-manchester-city-west-bromwich-albion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Football_League_Cup_final"
+    ],
+    "notes": "R-182: Manchester City 2-1 West Bromwich Albion after extra time in the 1970 League Cup final (Wembley Stadium, London, 1970-03-07, attendance 97,963, referee V. James, York). Scorers: Manchester City: Mike Doyle 60', Glyn Pardoe 102'; West Bromwich Albion: Jeff Astle 5'. Managers Joe Mercer (City) and Alan Ashman (Albion); captains Tony Book and Doug Fraser. Manchester City, printed order (shirt numbers, no positions): Joe Corrigan; Tony Book (c); Arthur Mann; Mike Doyle; Tommy Booth; Alan Oakes; George Heslop; Colin Bell; Mike Summerbee (substituted off); Francis Lee; Glyn Pardoe; substitute Ian Bowyer (brought on). West Bromwich Albion: John Osborne; Doug Fraser (c); Ray Wilson; Tony Brown; John Talbut; John Kaye; Len Cantello; Colin Suggett; Jeff Astle; Asa Hartford (substituted off); Bobby Hope; substitute Dick Krzywicki (brought on). The page prints no route or semi-finals."
+  },
+  {
+    "id": "press-1967-0920-european-cup-r1-manchester-united-hibernians",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-09-20",
+    "effective": "1967-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0920-european-cup-r1-manchester-united-hibernians",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-182: European Cup first round 1967-68, Manchester United v Hibernians (Malta), 4-0 on aggregate. First leg: Manchester United 4-0 Hibernians, Old Trafford, 1967-09-20, attendance 43,912 (Sadler 12', 58'; Law 43', 62'). Second leg: Hibernians 0-0 Manchester United, Empire Stadium, Gzira, 1967-09-27, attendance 23,217. Manchester United were English champions of 1966-67."
+  },
+  {
+    "id": "press-1967-1115-european-cup-r2-sarajevo-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-15",
+    "effective": "1967-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1115-european-cup-r2-sarajevo-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-182: European Cup second round 1967-68, Sarajevo (Yugoslavia) v Manchester United, 2-1 to United on aggregate. First leg: Sarajevo 0-0 Manchester United, Kosevo Stadium, Sarajevo, 1967-11-15, attendance 37,222, referee Francesco Francescon (Italy). Second leg: Manchester United 2-1 Sarajevo, Old Trafford, 1967-11-29, attendance 62,801, referee Roger Machin (France): Aston 10', Best 63'; Delalic 87' for Sarajevo. Yugoslavia is staged under the period country serbia."
+  },
+  {
+    "id": "press-1968-0228-european-cup-qf-manchester-united-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-02-28",
+    "effective": "1968-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0228-european-cup-qf-manchester-united-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-182: European Cup quarter-final 1967-68, Manchester United v Gornik Zabrze (Poland), 2-1 to United on aggregate (no replay). First leg: Manchester United 2-0 Gornik, Old Trafford, 1968-02-28, attendance 63,456, referee Jose Maria Ortiz de Mendibil (Spain): Florenski (own goal) 60', Kidd 90'. Second leg: Gornik Zabrze 1-0 Manchester United, Silesian Stadium, Chorzow, 1968-03-13, attendance 77,649, referee Concetto Lo Bello (Italy): Lubanski 70'."
+  },
+  {
+    "id": "press-1968-0424-european-cup-sf-manchester-united-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-04-24",
+    "effective": "1968-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0424-european-cup-sf-manchester-united-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-182: European Cup semi-final 1967-68, Manchester United v Real Madrid, 4-3 to United on aggregate. First leg: Manchester United 1-0 Real Madrid, Old Trafford, 1968-04-24, attendance 62,562, referee Tofik Bakhramov (USSR): Best 36'. Second leg: Real Madrid 3-3 Manchester United, Santiago Bernabeu, Madrid, 1968-05-15, attendance 77,299, referee Antonio Sbardella (Italy): Pirri 32', Gento 41', Amancio 45' for Real Madrid; Zoco (own goal) 44', Sadler 73', Foulkes 78' for United."
+  },
+  {
+    "id": "press-1968-0529-european-cup-final-benfica-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-29",
+    "effective": "1968-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0529-european-cup-final-benfica-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_European_Cup"
+    ],
+    "notes": "R-182: European Cup final, 29 May 1968 (19:45 BST), Wembley Stadium, London, attendance 92,225, referee Concetto Lo Bello (Italy): Benfica 1-4 Manchester United after extra time (1-1 after 90 minutes; man of the match John Aston). Scorers: Manchester United: Bobby Charlton 53' and 99', George Best 92' (the page's match summary puts Best's and Kidd's goals in the third and fifth minutes of extra time, i.e. 93' and 95'), Brian Kidd 94'; Benfica: Jaime Graca 79'. Managers Matt Busby (United) and Otto Gloria (Benfica); captains Bobby Charlton and Mario Coluna. Manchester United, printed order: Alex Stepney (GK); Shay Brennan; Tony Dunne; Paddy Crerand; Bill Foulkes; Nobby Stiles; George Best; Brian Kidd; Bobby Charlton (c); David Sadler; John Aston; substitute Jimmy Rimmer (GK, not said to have played). Benfica: Jose Henrique (GK); Adolfo Calisto; Humberto Fernandes (booked 20'); Jacinto Santos; Fernando Cruz; Jaime Graca; Mario Coluna (c); Jose Augusto; Jose Torres; Eusebio; Antonio Simoes; substitute Nascimento (GK, not said to have played). First English club to win the European Cup. Route: Benfica: Glentoran 1-1 away and 0-0 home (away goals), Saint-Etienne 2-0 home and 0-1 away, Vasas 0-0 away and 3-0 home, Juventus 2-0 home and 1-0 away. Manchester United: Hibernians 4-0 and 0-0, Sarajevo 0-0 and 2-1, Gornik Zabrze 2-0 and 0-1, Real Madrid 1-0 and 3-3 (4-3 on aggregate)."
+  },
+  {
+    "id": "press-1968-0911-fairs-cup-final-leeds-united-ferencvaros",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-08-07",
+    "effective": "1968-09-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0911-fairs-cup-final-leeds-united-ferencvaros",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-182: Inter-Cities Fairs Cup 1967-68 final, Leeds United 1-0 Ferencvaros on aggregate (the final was played at the start of 1968-69). First leg: Leeds United 1-0 Ferencvaros, Elland Road, 1968-08-07, attendance 25,268 (the match box prints 25,368), referee Rudolf Scheurer (Switzerland): Mick Jones 41'. Second leg: Ferencvaros 0-0 Leeds United, Nepstadion, Budapest, 1968-09-11, attendance 76,000 (the match box prints 70,000), referee Gerhard Schulenburg (West Germany). Managers Don Revie (Leeds) and Karoly Lakat (Ferencvaros); captains Billy Bremner and Dezso Novak. Leeds, first leg (printed order): Gary Sprake (GK); Paul Reaney; Terry Cooper; Billy Bremner (c); Jack Charlton; Norman Hunter; Peter Lorimer; Paul Madeley; Mick Jones (off 70'); Johnny Giles (off 65'); Eddie Gray; substitutes Rod Belfitt (on 70') and Jimmy Greenhoff (on 65'). Leeds, second leg: Sprake; Reaney; Cooper; Bremner (c); Jack Charlton; Hunter; Mike O'Grady; Paul Madeley; Lorimer; Mick Jones; Terry Hibbitt (off 62'); substitute Mick Bates (on 62'). Ferencvaros, first leg: Istvan Geczi (GK); Dezso Novak (c); Miklos Pancsics; Istvan Juhasz; Lajos Szucs; Sandor Havasi; Zoltan Varga; Istvan Szoke; Florian Albert; Gyula Rakosi; Mate Fenyvesi (off 65'); substitute Laszlo Balint (on 65'). Ferencvaros, second leg: Geczi; Novak (c); Pancsics; Juhasz; Szucs; Havasi; Varga; Szoke (off 60'); Albert; Rakosi; Sandor Katona; substitute Janos Karaba (on 60'). The page prints the second-leg XIs under swapped headings (Ferencvaros under Leeds United); assigned by players and managers. Leeds route: Spora Luxembourg 9-0 away and 7-0 home (3 and 17 October 1967), Partizan 2-1 away and 1-1 home (29 November and 6 December 1967), Hibernian 1-0 home (20 December 1967) and 1-1 away (10 January 1968, Easter Road, Stein 4', Charlton 87', attendance 40,503, referee Clive Thomas), Rangers 0-0 away (26 March 1968, Ibrox, 85,209) and 2-0 home (9 April, Elland Road, Giles 25' pen, Lorimer 31', 50,498), Dundee 1-1 away (1 May, Dens Park: Wilson 36', Madeley 26') and 1-0 home (15 May, Elland Road, E. Gray 80'). Ferencvaros route: Arges Pitesti 5-3, Zaragoza 4-2, Liverpool 2-0, Athletic Bilbao 4-2, Bologna 5-4. The Scottish clubs' ties are noted only as Leeds' route."
+  },
+  {
+    "id": "press-1969-0611-fairs-cup-final-newcastle-united-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-29",
+    "effective": "1969-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0611-fairs-cup-final-newcastle-united-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-182: Inter-Cities Fairs Cup 1968-69 final, Newcastle United 6-2 Ujpesti Dozsa on aggregate. First leg: Newcastle United 3-0 Ujpesti Dozsa, St James' Park, 1969-05-29, attendance 60,000, referee Joseph Hannet (Belgium): Bobby Moncur 63', 72', Jim Scott 83'. Second leg: Ujpesti Dozsa 2-3 Newcastle United, Megyeri uti Stadium, Budapest, 1969-06-11, attendance 37,000, referee Joseph Heymann (Switzerland): Bene 31', Gorocs 44' for Ujpest; Moncur 46', Preben Arentoft 50', Alan Foggon 74' for Newcastle. Managers Joe Harvey (Newcastle) and Lajos Baroti (Ujpest). Newcastle United, first leg (printed order): Willie McFaul (GK); David Craig; Frank Clark; Tommy Gibb; Ollie Burton; Bobby Moncur; Jim Scott; Pop Robson; Wyn Davies; Preben Arentoft; Jackie Sinclair (marked sub 75'); substitute Alan Foggon (on 75'). Second leg: the same eleven with Jim Scott marked sub 73', substitute Alan Foggon (on 73'; his goal is printed at 74'). Ujpesti Dozsa, both legs: Antal Szentmihalyi (GK); Beno Kaposzta; Erno Solymosi; Istvan Bankuti; Erno Nosko; Ede Dunai; Laszlo Fazekas; Janos Gorocs; Ferenc Bene; Antal Dunai; Sandor Zambo (no substitutes). The page prints the XIs under misplaced headings (Newcastle under Ujpest in the first leg, Ujpest under Newcastle in the second); assigned by players and managers. Newcastle route (first-leg dates from the season page): Feyenoord 4-0 home (11 September 1968) and 0-2 away (17 September 1968; Kindvall 28', Van der Heide 54'), Sporting CP 1-1 away (30 October, Scott 31'; Morais 89') and 1-0 home (20 November, Robson 10'), Zaragoza 2-3 away and 2-1 home (4-4, Newcastle through on away goals), Vitoria de Setubal 5-1 home and 1-3 away (6-4), Rangers 0-0 away (14 May 1969) and 2-0 home (21 May 1969; Scott 52', Sinclair 77'). The final page's route list also prints ties against Union Luxembourg (walkover), Aris, Legia Warsaw, Leeds United and Goztepe; the read interleaves the two clubs' columns, so they are not assigned to either club here."
+  },
+  {
+    "id": "press-1970-0429-cup-winners-cup-final-manchester-city-gornik-zabrze",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-04-29",
+    "effective": "1970-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0429-cup-winners-cup-final-manchester-city-gornik-zabrze",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-182: European Cup Winners' Cup final 1969-70, Manchester City 2-1 Gornik Zabrze, Praterstadion, Vienna, 1970-04-29 (19:30), attendance 7,968, referee Paul Schiller (Austria). Scorers: Manchester City: Neil Young 12', Francis Lee 43' (penalty); Gornik: Stanislaw Oslizlo 68'. Managers Joe Mercer (City) and Michal Matyas (Gornik); captains Tony Book and Stanislaw Oslizlo. Manchester City (printed order): Joe Corrigan (GK); Tony Book (c); Tommy Booth; George Heslop; Glyn Pardoe; Mike Doyle (off 23'); Alan Oakes; Tony Towers; Colin Bell; Francis Lee; Neil Young; substitute Ian Bowyer (on for Doyle at 23'; the text also names Mike Summerbee as a substitute although he is not in the printed list). Gornik Zabrze (no squad staged: no staged Gornik club): Hubert Kostka (GK); Stanislaw Oslizlo (c); Jerzy Gorgon; Stefan Florenski (off 85'); Alfred Olek; Henryk Latocha; Erwin Wilczek (off 75'); Zygfryd Szoltysik; Jan Banas; Wladyslaw Szarynski; Wlodzimierz Lubanski; substitutes Alojzy Deja (on 85') and Hubert Skowronek (on 75'). Route: Manchester City: Athletic Bilbao 3-3 away and 3-0 home (6-3 on aggregate); the page's route table interleaves the two clubs' later rounds, so the other ties (Lierse 8-0 appears among them) are not assigned. Gornik: first Cup Winners' Cup campaign (seventh European campaign overall) as 1968-69 Polish Cup winners; semi-final Roma 1-1 away and 2-2 at home after extra time, then a 1-1 play-off after extra time in Strasbourg decided on a coin toss."
+  },
+  {
+    "id": "press-1966-1022-northern-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-10-22",
+    "effective": "1966-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1022-northern-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Northern Ireland 0-2 England, 1966-10-22, Windsor Park, Belfast, attendance 48,600 (half-time 0-1). European Championship qualifier and Home International Championship. Scorers: England: Hunt 40'; Peters 59'. Referee: Davidson (Scotland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Leicester City); George Cohen (Fulham); Ray Wilson (Everton); Nobby Stiles (Manchester United); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1966-1102-england-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-11-02",
+    "effective": "1966-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1102-england-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 0-0 Czechoslovakia, 1966-11-02, Wembley Stadium, London, attendance 75,000 (half-time 0-0). Friendly. Scorers: none. Referee: Roomer (Netherlands). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Leicester City); George Cohen (Fulham); Ray Wilson (Everton); Nobby Stiles (Manchester United); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1966-1116-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-11-16",
+    "effective": "1966-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1116-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 5-1 Wales, 1966-11-16, Wembley Stadium, London, attendance 75,380 (half-time 3-1). European Championship qualifier and Home International Championship. Scorers: England: Hurst 30', 34'; Bobby Charlton 43'; Hennessey 65' (own goal); Jack Charlton 84'. Wales: Wyn Davies 38'. Referee: Wharton (Scotland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); George Cohen (Fulham); Ray Wilson (Everton); Nobby Stiles (Manchester United); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-0415-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-04-15",
+    "effective": "1967-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0415-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-3 Scotland, 1967-04-15, Wembley Stadium, London, attendance 99,063 (half-time 0-1). European Championship qualifier and Home International Championship. Scorers: England: Jack Charlton 84'; Hurst 88'. Scotland: Law 27'; Lennox 78'; McCalliog 87'. Referee: Schulenburg (West Germany). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); George Cohen (Fulham); Ray Wilson (Everton); Nobby Stiles (Manchester United); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Jimmy Greaves (Tottenham Hotspur); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-0524-england-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-24",
+    "effective": "1967-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0524-england-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-0 Spain, 1967-05-24, Wembley Stadium, London, attendance 97,500 (half-time 0-0). Friendly. Scorers: England: Greaves 70'; Hunt 75'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Peter Bonetti (Chelsea); George Cohen (Fulham); Keith Newton (Blackburn Rovers); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Jimmy Greaves (Tottenham Hotspur); Roger Hunt (Liverpool); Geoff Hurst (West Ham United); John Hollins (Chelsea).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-0527-austria-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-27",
+    "effective": "1967-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0527-austria-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Austria 0-1 England, 1967-05-27, Praterstadion, Vienna, attendance 50,000 (half-time 0-1). Friendly. Scorers: England: Ball 21'. Referee: Kitabdjan (France). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Peter Bonetti (Chelsea); Keith Newton (Blackburn Rovers); Ray Wilson (Everton); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Mullery (Tottenham Hotspur); Alan Ball (Everton); Norman Hunter (Leeds United); Jimmy Greaves (Tottenham Hotspur); Geoff Hurst (West Ham United); Roger Hunt (Liverpool).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-1021-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-10-21",
+    "effective": "1967-10-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1021-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Wales 0-3 England, 1967-10-21, Ninian Park, Cardiff, attendance 44,960 (half-time 0-1). European Championship qualifier and Home International Championship. Scorers: England: Peters 34'; Bobby Charlton 87'; Ball 90' (penalty). Referee: Gordon (Scotland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); George Cohen (Fulham); Keith Newton (Blackburn Rovers); Alan Mullery (Tottenham Hotspur); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-1122-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-11-22",
+    "effective": "1967-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1122-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-0 Northern Ireland, 1967-11-22, Wembley Stadium, London, attendance 85,000 (half-time 1-0). European Championship qualifier and Home International Championship. Scorers: England: Hurst 43'; Bobby Charlton 62'. Referee: Callaghan (Wales). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); George Cohen (Fulham); Ray Wilson (Everton); Alan Mullery (Tottenham Hotspur); David Sadler (Manchester United); Bobby Moore (c) (West Ham United); Peter Thompson (Liverpool); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1967-1206-england-v-ussr",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-12-06",
+    "effective": "1967-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1206-england-v-ussr",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-2 USSR, 1967-12-06, Wembley Stadium, London, attendance 93,000 (half-time 1-2). Friendly. Scorers: England: Ball 23'; Peters 72'. USSR: Chislenko 42', 44'. Referee: Kreitlein (West Germany). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Cyril Knowles (Tottenham Hotspur); Ray Wilson (Everton); Alan Mullery (Tottenham Hotspur); David Sadler (Manchester United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0224-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-02-24",
+    "effective": "1968-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0224-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Scotland 1-1 England, 1968-02-24, Hampden Park, Glasgow, attendance 134,000 (half-time 1-1). European Championship qualifier and Home International Championship. Scorers: Scotland: Hughes 39'. England: Peters 20'. Referee: van Ravens (Netherlands). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Ray Wilson (Everton); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Mike Summerbee (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0403-england-v-spain-european-championship-qf-first-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-04-03",
+    "effective": "1968-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0403-england-v-spain-european-championship-qf-first-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 1-0 Spain, 1968-04-03, Wembley Stadium, London, attendance 100,000 (half-time 0-0). European Championship quarter-final, first leg. Scorers: England: Bobby Charlton 84'. Referee: Droz (Switzerland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Cyril Knowles (Tottenham Hotspur); Ray Wilson (Everton); Alan Mullery (Tottenham Hotspur); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Mike Summerbee (Manchester City); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0508-spain-v-england-european-championship-qf-second-leg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-08",
+    "effective": "1968-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0508-spain-v-england-european-championship-qf-second-leg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Spain 1-2 England, 1968-05-08, Estadio Santiago Bernabeu, Madrid, attendance 120,000 (half-time 0-0). European Championship quarter-final, second leg (England won 3-1 on aggregate). Scorers: Spain: Amancio 47'. England: Peters 55'; Norman Hunter 81'. Referee: Krnavek (Czechoslovakia). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Peter Bonetti (Chelsea); Keith Newton (Blackburn Rovers); Ray Wilson (Everton); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Norman Hunter (Leeds United); Bobby Charlton (Manchester United); Roger Hunt (Liverpool); Martin Peters (West Ham United). The first fetch of the RSSSF page cut the XI after Norman Hunter; a second read printed it in full (Bonetti ... Peters, Hunter 6/1 caps). Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0522-england-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-22",
+    "effective": "1968-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0522-england-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 3-1 Sweden, 1968-05-22, Wembley Stadium, London, attendance 72,500 (half-time 2-0). Friendly. Scorers: England: Peters 36'; Bobby Charlton 38'; Hunt 73'. Sweden: Rolf Andersson 90'. Referee: Huber (Switzerland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Alex Stepney (Manchester United); Keith Newton (Blackburn Rovers); Cyril Knowles (Tottenham Hotspur); Allan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Colin Bell (Manchester City); Norman Hunter (Leeds United); Bobby Charlton (Manchester United); [marked >70'] Geoff Hurst (West Ham United); Roger Hunt (Liverpool); Martin Peters (West Ham United). RSSSF reads with 12 England names (substitution marker on Hurst at 70'): the starting eleven is uncertain. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0601-west-germany-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-01",
+    "effective": "1968-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0601-west-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): West Germany 1-0 England, 1968-06-01, Hannover, attendance 79,124 (half-time 0-0). Friendly. Scorers: West Germany: Beckenbauer 82'. Referee: van Ravens (Netherlands). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Cyril Knowles (Tottenham Hotspur); Norman Hunter (Leeds United); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Colin Bell (Manchester City); Mike Summerbee (Manchester City); Geoff Hurst (West Ham United); Peter Thompson (Liverpool).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0605-england-v-yugoslavia-european-championship-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-05",
+    "effective": "1968-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0605-england-v-yugoslavia-european-championship-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 0-1 Yugoslavia, 1968-06-05, Stadio Artemio Franchi, Florence, attendance 22,000 (half-time 0-0). European Championship finals in Italy, semi-final. Scorers: Yugoslavia: Dzajic 87'. Referee: Ortiz de Mendibil (Spain). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Ray Wilson (Everton); Norman Hunter (Leeds United); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Alan Mullery (Tottenham Hotspur); Bobby Charlton (Manchester United); Roger Hunt (Liverpool); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-0608-england-v-ussr-european-championship-third-place",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-08",
+    "effective": "1968-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0608-england-v-ussr-european-championship-third-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-0 USSR, 1968-06-08, Stadio Olimpico, Rome, attendance 68,817 (half-time 1-0). European Championship finals in Italy, third-place match. Scorers: England: Bobby Charlton 39'; Hurst 63'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Ray Wilson (Everton); Nobby Stiles (Manchester United; printed 'Norbert Stiles'); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Norman Hunter (Leeds United); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-1106-romania-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-11-06",
+    "effective": "1968-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1106-romania-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Romania 0-0 England, 1968-11-06, 23rd August Stadium, Bucharest, attendance 60,000 (half-time 0-0). Friendly. Scorers: none. Referee: Fiala (Czechoslovakia). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); [marked >10'] Bob McNab (Arsenal); Keith Newton (Blackburn Rovers); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Roger Hunt (Liverpool); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United). RSSSF reads with 12 England names (substitution marker on McNab at 10'): the starting eleven is uncertain. Printed 'Rumania'. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1968-1211-england-v-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-12-11",
+    "effective": "1968-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1211-england-v-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 1-1 Bulgaria, 1968-12-11, Wembley Stadium, London, attendance 80,000 (half-time 1-1). Friendly. Scorers: England: Hurst 36'. Bulgaria: Asparoukhov 32'. Referee: Kitabjian (France). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon West (Everton); Keith Newton (Blackburn Rovers); [marked >84'] Paul Reaney (Leeds United); Bob McNab (Arsenal); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Colin Bell (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United). RSSSF reads with 12 England names (substitution marker on Reaney at 84'): the starting eleven is uncertain. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0115-england-v-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-01-15",
+    "effective": "1969-01-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0115-england-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 1-1 Romania, 1969-01-15, Wembley Stadium, London, attendance 80,000 (half-time 1-0). Friendly. Scorers: England: Jack Charlton 27'. Romania: Dumitrache 74' (penalty). Referee: Callaghan (Wales). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Bob McNab (Arsenal); Nobby Stiles (Manchester United); Jack Charlton (Leeds United); Norman Hunter (Leeds United); Alan Ball (Everton); John Radford (Arsenal); Bobby Charlton (c) (Manchester United); Geoff Hurst (West Ham United); Roger Hunt (Liverpool). Bobby Charlton is the captain marker on this line-up (no Moore). Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0312-england-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-03-12",
+    "effective": "1969-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0312-england-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 5-0 France, 1969-03-12, Wembley Stadium, London, attendance 85,000 (half-time 1-0). Friendly. Scorers: England: Mike O'Grady 33'; Hurst 48' (penalty), 49', 80' (penalty); Lee 75'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Colin Bell (Manchester City); Mike O'Grady (Leeds United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0503-northern-ireland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-03",
+    "effective": "1969-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0503-northern-ireland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Northern Ireland 1-3 England, 1969-05-03, Windsor Park, Belfast, attendance 23,000 (half-time 0-1). Home International Championship. Scorers: Northern Ireland: McMordie 63'. England: Peters 39'; Lee 64'; Hurst 74' (penalty). Referee: Mullan (Scotland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Bob McNab (Arsenal); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Francis Lee (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0507-england-v-wales-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-07",
+    "effective": "1969-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0507-england-v-wales-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 2-1 Wales, 1969-05-07, Wembley Stadium, London, attendance 70,000 (half-time 0-1). Home International Championship. Scorers: England: Bobby Charlton 58'; Lee 72'. Wales: Ron Davies 18'. Lee missed a penalty. Referee: Adair (Northern Ireland). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon West (Everton); Keith Newton (Blackburn Rovers); Terry Cooper (Leeds United); Norman Hunter (Leeds United); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Francis Lee (Manchester City); Bobby Charlton (Manchester United); Jeff Astle (West Bromwich Albion); Colin Bell (Manchester City).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0510-england-v-scotland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-10",
+    "effective": "1969-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0510-england-v-scotland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 4-1 Scotland, 1969-05-10, Wembley Stadium, London, attendance 89,902 (half-time 2-1). Home International Championship. Scorers: England: Peters 16', 64'; Hurst 20', 60' (penalty). Scotland: Stein 43'. Referee: Heliers (France). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Blackburn Rovers); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Francis Lee (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0601-mexico-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-01",
+    "effective": "1969-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0601-mexico-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Mexico 0-0 England, 1969-06-01, Estadio Azteca, Mexico City, attendance 105,000 (half-time 0-0). Friendly. Scorers: none. Referee: Tejada (Peru). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon West (Everton); Keith Newton (Blackburn Rovers); [marked >87'] Tommy Wright (Everton); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Francis Lee (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United). RSSSF reads with 12 England names (substitution marker on Wright at 87'): the starting eleven is uncertain. The unofficial match at Guadalajara on 4 June 1969 (Mexico 0-4 England) is not staged. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0608-uruguay-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-08",
+    "effective": "1969-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0608-uruguay-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Uruguay 1-2 England, 1969-06-08, Estadio Centenario, Montevideo, attendance 54,161 (half-time 0-1). Friendly. Scorers: Uruguay: Cubilla 53'. England: Lee 16'; Hurst 80'. Referee: Marques (Brazil). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Keith Newton (Blackburn Rovers); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Colin Bell (Manchester City); Francis Lee (Manchester City); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-0612-brazil-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-12",
+    "effective": "1969-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0612-brazil-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Brazil 2-1 England, 1969-06-12, Maracana Stadium, Rio de Janeiro, attendance 135,000 (half-time 0-1). Friendly. Scorers: Brazil: Tostao 79'; Jairzinho 81'. England: Bell 13'. Gordon Banks saved a Carlos Alberto penalty after 28'. Referee: Baretto (Uruguay). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Keith Newton (Blackburn Rovers); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Colin Bell (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-1105-netherlands-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-05",
+    "effective": "1969-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1105-netherlands-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Netherlands 0-1 England, 1969-11-05, Olympisch Stadion, Amsterdam, attendance 33,000 (half-time 0-0). Friendly. Scorers: England: Bell 84'. Referee: Kazakov (USSR). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Peter Bonetti (Chelsea); Tommy Wright (Everton); Emlyn Hughes (Liverpool); Alan Mullery (Tottenham Hotspur); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); [marked >84'] Peter Thompson (Liverpool); Colin Bell (Manchester City); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (West Ham United). RSSSF reads with 12 England names (substitution marker on Thompson at 84'): the starting eleven is uncertain. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1969-1210-england-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-10",
+    "effective": "1969-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1210-england-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres60.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 1-0 Portugal, 1969-12-10, Wembley Stadium, London, attendance 100,000 (half-time 1-0). Friendly. Scorers: England: Jack Charlton 24'. Lee missed a penalty at 70'. Referee: Mouton (France). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Peter Bonetti (Chelsea); Paul Reaney (Leeds United); Emlyn Hughes (Liverpool); Alan Mullery (Tottenham Hotspur); Jack Charlton (Leeds United); Bobby Moore (c) (West Ham United); Alan Ball (Everton); Francis Lee (Manchester City); [marked >74'] Martin Peters (West Ham United); Bobby Charlton (Manchester United); Jeff Astle (West Bromwich Albion); Colin Bell (Manchester City). RSSSF reads with 12 England names (substitution marker on Peters at 74'): the starting eleven is uncertain. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0114-england-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-01-14",
+    "effective": "1970-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0114-england-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 0-0 Netherlands, 1970-01-14, Wembley Stadium, London, attendance 75,000 (half-time 0-0). Friendly. Scorers: none. Referee: Siebert (West Germany). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Everton); Terry Cooper (Leeds United); Martin Peters (West Ham United); Jack Charlton (Leeds United); Norman Hunter (Leeds United); Francis Lee (Manchester City); Colin Bell (Manchester City); Michael Jones (Leeds United); Bobby Charlton (c) (Manchester United); Ian Storey-Moore (Nottingham Forest). Substitutes who entered (times not given): Alan Mullery (Tottenham Hotspur); Geoff Hurst (West Ham United). Printed 'Michael Jones' = Mick Jones (Leeds United). The 1970 page was read by a small model (the fetch summary); clubs as printed. Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0225-belgium-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-25",
+    "effective": "1970-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0225-belgium-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Belgium 1-3 England, 1970-02-25, Parc Astrid, Brussels, attendance 20,594 (half-time 0-1). Friendly. Scorers: England: Ball 29', 60'; Hurst 55'. Belgium: Dockx 58'. Referee: Savolainen (Italy). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Terry Cooper (Leeds United); Bobby Moore (c) (West Ham United); Brian Labone (Everton); Emlyn Hughes (Liverpool); Francis Lee (Manchester City); Alan Ball (Everton); Peter Osgood (Chelsea); Geoff Hurst (West Ham United); Martin Peters (West Ham United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0418-wales-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-04-18",
+    "effective": "1970-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0418-wales-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Wales 1-1 England, 1970-04-18, Ninian Park, Cardiff, attendance 50,000 (half-time 1-0). Home International Championship. Scorers: Wales: Krzywicki 40'. England: Lee 71'. Referee: not given. England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Tommy Wright (Everton); Emlyn Hughes (Liverpool); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0421-england-v-northern-ireland-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-04-21",
+    "effective": "1970-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0421-england-v-northern-ireland-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): England 3-1 Northern Ireland, 1970-04-21, Wembley Stadium, London, attendance 100,000 (half-time 1-0). Home International Championship. Scorers: England: Peters 6'; Hurst 57'; Bobby Charlton 81'. Northern Ireland: Best 50'. Referee: Viu (Spain). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Everton); Emlyn Hughes (Liverpool); Alan Mullery (Tottenham Hotspur); Bobby Moore (West Ham United); Nobby Stiles (Manchester United; printed 'Norman Stiles'); Ralph Coates (Burnley); Brian Kidd (Manchester United); Bobby Charlton (c) (Manchester United); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). Substitute who entered (time not given): Colin Bell (Manchester City).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0425-scotland-v-england-home-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-04-25",
+    "effective": "1970-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0425-scotland-v-england-home-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Scotland 0-0 England, 1970-04-25, Hampden Park, Glasgow, attendance 137,438 (half-time 0-0). Home International Championship. Scorers: none. Referee: Schulenburg (West Germany). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Everton); Emlyn Hughes (Liverpool); Nobby Stiles (Manchester United; printed 'Norman Stiles'); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Peter Thompson (Liverpool); Alan Ball (Everton); Jeff Astle (West Bromwich Albion); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). Substitute: Alan Mullery (Tottenham Hotspur), on at 58'.  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0520-colombia-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-05-20",
+    "effective": "1970-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0520-colombia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Colombia 0-4 England, 1970-05-20, Estadio El Campin, Bogota, attendance 36,000 (half-time 0-2). Friendly. Scorers: England: Peters 3', 38'; Bobby Charlton 55'; Ball 83'. Referee: Barrios (Venezuela). England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Everton); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
+  },
+  {
+    "id": "press-1970-0524-ecuador-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-05-24",
+    "effective": "1970-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0524-ecuador-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres70.html"
+    ],
+    "notes": "R-182: OFFICIAL England international (RSSSF): Ecuador 0-2 England, 1970-05-24, Estadio Olimpico, Quito, attendance 36,000 (half-time 0-1). Friendly. Scorers: England: Lee 4'; Kidd 75'. Referee: not given. England XI (as RSSSF prints it as read, with the club at the match; (c) = captain): Gordon Banks (Stoke City); Keith Newton (Everton); Terry Cooper (Leeds United); Alan Mullery (Tottenham Hotspur); Brian Labone (Everton); Bobby Moore (c) (West Ham United); Francis Lee (Manchester City); Alan Ball (Everton); Bobby Charlton (Manchester United); Geoff Hurst (West Ham United); Martin Peters (Tottenham Hotspur). Substitutes who entered (times not given): Brian Kidd (Manchester United); David Sadler (Manchester United).  Printed names that differ from the staged man: Michael O'Grady = Mike O'Grady, Allan Mullery = Alan Mullery, Robert McNab = Bob McNab, Michael Jones = Mick Jones, Norbert/Norman Stiles = Nobby Stiles."
   }
 ]
