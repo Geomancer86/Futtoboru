@@ -32,3 +32,13 @@ All 20 tables: W+D+L = games, 2W+D = points (League of Ireland 1982-83 fits 3W+D
 1. Wales XIs and referees from welshsoccerarchive.co.uk (1982-86), Northern Ireland and Republic of Ireland XIs from their federations' archives.
 2. Later rounds of the 1982-86 UEFA Cup, Cup Winners' Cup and European Cup for Scottish, Welsh and Irish clubs with dates and venues (read each competition page past offset 100000).
 3. Scotland squads 1982-86 for Aberdeen, Dundee United, Celtic, Rangers, Hearts from club-season pages.
+
+## Fold (R-212, 2026-12-02)
+- `incoming/R-212/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 164 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 46 new, 0 identical, 4 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `mo-johnston-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `graeme-sharp-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-nicol-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gordon-chisholm-1960` differs from the top-level record (top-level kept, sources/notes merged)

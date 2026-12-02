@@ -240247,9 +240247,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q5584977",
-      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1985_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Gordon_Chisholm",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-211: birth 1960-04-08 from Wikidata Q5584977 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85."
+    "notes": "R-211: birth 1960-04-08 from Wikidata Q5584977 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85. R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
   },
   {
     "id": "graeme-sharp-1960",
@@ -240264,9 +240266,11 @@
       "https://en.wikipedia.org/wiki/1984_Football_League_Cup_final",
       "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final",
       "https://en.wikipedia.org/wiki/1985_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Graeme_Sharp",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-211: birth 1960-10-16 from Wikidata Q46981 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86."
+    "notes": "R-211: birth 1960-10-16 from Wikidata Q46981 (exact English label, footballer, a club of the match in his Wikidata club list: Everton F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Everton 1983-84; Everton 1984-85; Everton 1985-86. R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Everton, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
   },
   {
     "id": "graham-moseley-1953",
@@ -240942,9 +240946,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1342936",
-      "https://en.wikipedia.org/wiki/1984_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1984_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Mo_Johnston",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-211: birth 1963-04-13 from Wikidata Q1342936 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84."
+    "notes": "R-211: birth 1963-04-13 from Wikidata Q1342936 (exact English label, footballer, a club of the match in his Wikidata club list: Watford F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Watford 1983-84. R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
   },
   {
     "id": "morten-olsen-1949",
@@ -241478,9 +241484,11 @@
       "https://www.wikidata.org/wiki/Q287911",
       "https://en.wikipedia.org/wiki/1984_European_Cup_final",
       "https://en.wikipedia.org/wiki/1985_European_Cup_final",
-      "https://en.wikipedia.org/wiki/1986_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Steve_Nicol",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-211: birth 1961-12-11 from Wikidata Q287911 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86; Liverpool 1983-84; Liverpool 1984-85."
+    "notes": "R-211: birth 1961-12-11 from Wikidata Q287911 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1985-86; Liverpool 1983-84; Liverpool 1984-85. R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Liverpool, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
   },
   {
     "id": "steve-sherwood-1953",
@@ -241628,5 +241636,601 @@
       "https://en.wikipedia.org/wiki/1985_European_Cup_Winners'_Cup_final"
     ],
     "notes": "R-211: birth 1956-11-15 from Wikidata Q207166 (exact English label, footballer, a club of the match in his Wikidata club list: SK Rapid Wien). Country is the nation of his club or national side (nationality not read). Seen at: Rapid Wien 1984-85."
+  },
+  {
+    "id": "frank-mcdougall-1958",
+    "firstName": "Frank",
+    "lastName": "McDougall",
+    "born": "1958-02-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_McDougall",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "andy-watson-1959",
+    "firstName": "Andy",
+    "lastName": "Watson",
+    "born": "1959-09-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Watson_(footballer,_born_1959)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "stewart-mckimmie-1962",
+    "firstName": "Stewart",
+    "lastName": "McKimmie",
+    "born": "1962-10-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stewart_McKimmie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "billy-stark-1956",
+    "firstName": "Billy",
+    "lastName": "Stark",
+    "born": "1956-12-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Stark",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "joe-miller-1967",
+    "firstName": "Joe",
+    "lastName": "Miller",
+    "born": "1967-12-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Miller_(footballer,_born_1967)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "tommy-mcqueen-1963",
+    "firstName": "Tommy",
+    "lastName": "McQueen",
+    "born": "1963-04-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_McQueen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "brian-mitchell-1963",
+    "firstName": "Brian",
+    "lastName": "Mitchell",
+    "born": "1963-07-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_Mitchell_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "willie-mcstay-1961",
+    "firstName": "Willie",
+    "lastName": "McStay",
+    "born": "1961-11-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McStay_(footballer,_born_1961)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "paul-mcstay-1964",
+    "firstName": "Paul",
+    "lastName": "McStay",
+    "born": "1964-10-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_McStay",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "jim-melrose-1958",
+    "firstName": "Jim",
+    "lastName": "Melrose",
+    "born": "1958-10-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Melrose",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "mark-reid-1961",
+    "firstName": "Mark",
+    "lastName": "Reid",
+    "born": "1961-09-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Reid",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "brian-mcclair-1963",
+    "firstName": "Brian",
+    "lastName": "McClair",
+    "born": "1963-12-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_McClair",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "tom-mcadam-1954",
+    "firstName": "Tom",
+    "lastName": "McAdam",
+    "born": "1954-04-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McAdam",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "pierce-o-leary-1959",
+    "firstName": "Pierce",
+    "lastName": "O'Leary",
+    "born": "1959-11-05",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierce_O%27Leary",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "graeme-sinclair-1957",
+    "firstName": "Graeme",
+    "lastName": "Sinclair",
+    "born": "1957-07-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graeme_Sinclair",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "ally-mccoist-1962",
+    "firstName": "Ally",
+    "lastName": "McCoist",
+    "born": "1962-09-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ally_McCoist",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "dave-mcpherson-1964",
+    "firstName": "Dave",
+    "lastName": "McPherson",
+    "born": "1964-01-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_McPherson_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "sandy-clark-1956",
+    "firstName": "Sandy",
+    "lastName": "Clark",
+    "born": "1956-10-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Clark",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "charlie-nicholas-1961",
+    "firstName": "Charlie",
+    "lastName": "Nicholas",
+    "born": "1961-12-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Nicholas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Celtic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "dave-mackinnon-1956",
+    "firstName": "Dave",
+    "lastName": "MacKinnon",
+    "born": "1956-05-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_MacKinnon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "richard-gough-1962",
+    "firstName": "Richard",
+    "lastName": "Gough",
+    "born": "1962-04-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Gough",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Dundee United, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "craig-paterson-1959",
+    "firstName": "Craig",
+    "lastName": "Paterson",
+    "born": "1959-10-02",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craig_Paterson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "stuart-beedie-1960",
+    "firstName": "Stuart",
+    "lastName": "Beedie",
+    "born": "1960-08-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stuart_Beedie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Dundee United, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "maurice-malpas-1962",
+    "firstName": "Maurice",
+    "lastName": "Malpas",
+    "born": "1962-08-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Malpas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Dundee United, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "mark-fulton-1959",
+    "firstName": "Mark",
+    "lastName": "Fulton",
+    "born": "1959-09-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Fulton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "gary-mackay-1964",
+    "firstName": "Gary",
+    "lastName": "Mackay",
+    "born": "1964-01-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gary_Mackay",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "craig-levein-1964",
+    "firstName": "Craig",
+    "lastName": "Levein",
+    "born": "1964-10-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craig_Levein",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "iain-ferguson-1962",
+    "firstName": "Iain",
+    "lastName": "Ferguson",
+    "born": "1962-08-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iain_Ferguson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "neil-berry-1963",
+    "firstName": "Neil",
+    "lastName": "Berry",
+    "born": "1963-04-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neil_Berry_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "john-colquhoun-1963",
+    "firstName": "John",
+    "lastName": "Colquhoun",
+    "born": "1963-07-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Colquhoun_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "kenny-black-1963",
+    "firstName": "Kenny",
+    "lastName": "Black",
+    "born": "1963-11-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kenny_Black",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "brian-whittaker-1956",
+    "firstName": "Brian",
+    "lastName": "Whittaker",
+    "born": "1956-09-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_Whittaker_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "walter-kidd-1958",
+    "firstName": "Walter",
+    "lastName": "Kidd",
+    "born": "1958-03-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Kidd",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Heart of Midlothian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "andy-goram-1964",
+    "firstName": "Andy",
+    "lastName": "Goram",
+    "born": "1964-04-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Goram",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Oldham Athletic, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "gordon-durie-1965",
+    "firstName": "Gordon",
+    "lastName": "Durie",
+    "born": "1965-12-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Durie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "paul-kane-1965",
+    "firstName": "Paul",
+    "lastName": "Kane",
+    "born": "1965-06-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Kane_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "gordon-hunter-1967",
+    "firstName": "Gordon",
+    "lastName": "Hunter",
+    "born": "1967-05-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gordon_Hunter_(footballer,_born_1967)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "david-speedie-1960",
+    "firstName": "David",
+    "lastName": "Speedie",
+    "born": "1960-02-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Speedie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Chelsea, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "steve-cowan-1963",
+    "firstName": "Steve",
+    "lastName": "Cowan",
+    "born": "1963-02-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Cowan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Hibernian, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "ian-angus-1961",
+    "firstName": "Ian",
+    "lastName": "Angus",
+    "born": "1961-11-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_Angus_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "pat-nevin-1963",
+    "firstName": "Pat",
+    "lastName": "Nevin",
+    "born": "1963-09-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Nevin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Chelsea, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "hugh-burns-1965",
+    "firstName": "Hugh",
+    "lastName": "Burns",
+    "born": "1965-12-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Burns_(footballer,_born_1965)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Rangers, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "bobby-connor-1960",
+    "firstName": "Bobby",
+    "lastName": "Connor",
+    "born": "1960-08-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Connor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Dundee, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "bryan-gunn-1963",
+    "firstName": "Bryan",
+    "lastName": "Gunn",
+    "born": "1963-12-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Gunn",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-212: birth date from a Wikidata SPARQL query (exact name; his club list holds Aberdeen, the club a staged R-212 event places him at); his Wikipedia article is cited. Named in a staged R-212 line-up."
+  },
+  {
+    "id": "steve-gray-1865",
+    "firstName": "Steve",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1985%E2%80%9386_Scottish_League_Cup"
+    ],
+    "notes": "R-212: named in a staged R-212 Aberdeen line-up; the Wikidata query returned no birth under this exact name, so 1865 is a placeholder (Burnley precedent). Country set from the club."
+  },
+  {
+    "id": "packie-bonner-1865",
+    "firstName": "Packie",
+    "lastName": "Bonner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982%E2%80%9383_Scottish_League_Cup"
+    ],
+    "notes": "R-212: named in a staged R-212 Celtic line-up; the Wikidata query returned no birth under this exact name, so 1865 is a placeholder (Burnley precedent). Country set from the club."
   }
 ]
