@@ -56,6 +56,10 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
 - **Never run the UI playthrough or launch the game on the WORKSTATION desktop** (it pops a window while the producer works). Show the producer a build only when they ask.
 - A new test class over 2 s gets `@Tag("slow")`.
 - Each machine merges its own green branches into `develop` (no waiting on the other machine).
+- **Delete the branch at merge (D49, producer 2026-12-02):** whoever merges a branch into `develop` deletes it on origin
+  right after (`git push origin --delete ws/<item>`) and drops the local branch and worktree. Parked or unmerged work keeps
+  its branch. There are no per-branch Jenkins jobs: Jenkins builds `develop` only; a branch is checked by hand with
+  "Futtoboru DEV" → Build with Parameters → `BUILD_BRANCH=<branch>` (BUILD.md "CI").
 - Never force-push. Never rewrite `develop` or `main`. `main` only gets tagged releases (fast-forward from a green `develop`); agents may do them (D25).
 - Parallel agents on one machine: one `git worktree` per item; never work in another session's worktree.
 - Record a handover line at the bottom of your machine's log (`docs/log/<MACHINE>.md`) when you stop mid-item.

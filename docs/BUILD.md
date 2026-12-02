@@ -139,14 +139,19 @@ git worktree add .worktrees/<item> -b b3/<item> origin/develop
   the only run that moves `green/develop` and archives `playable-latest`), full + smoke for main, the fast tier for
   other branches. The Futtoboru jobs live in the Jenkins list view "Futtoboru"; a job joins it by its name (it must
   start with "Futtoboru"). "Futtoboru Soak" (`Jenkinsfile.soak`) stays a by-hand soak with its own knobs.
-- **"Futtoboru Branches"** (multibranch, ws/* and b3/*): **before INF-03** every pushed lane branch was built on its
-  own (branch indexing every 5 min, one fast-tier build per push) and flooded the four executors. **Since INF-03** the
-  branch source has the property "Suppress automatic SCM triggering" (`NoTriggerBranchProperty`): indexing still
-  creates a job per branch, but nothing builds until someone presses "Build" / "Build with Parameters" on that branch
-  (the first build of a new branch runs the fast tier and defines the parameters). **To verify a lane's branch without a local full run:** "Build with Parameters",
+- **No per-branch jobs (INF-04 / D49, 2026-12-02).** The multibranch job "Futtoboru Branches" was deleted: it held one
+  job per lane branch (426, since branches were never deleted), built every new branch once on discovery although it
+  was meant to be manual, and its workspaces filled ~120 GB of the build VM. Branches are deleted at merge (CLAUDE.md
+  "Git rules"). **To verify a branch by hand:** "Futtoboru DEV" → "Build with Parameters",
   `BUILD_BRANCH=b3/<item>`, `TEST_TIER=full`, or on the home LAN `python tools/ci_jenkins.py run --branch b3/<item>
   [--tier full]` (`status`: the last builds), which reads `~/.futtoboru/jenkins.properties` (`url=`, and `user=` + `token=` or
   `credentials=<file with them>`; never in the repo). Publishes JUnit results and archives the desktop jar. Job setup
   (once): Pipeline job, "Pipeline script from SCM", this repo, script path `Jenkinsfile`, credentials
   `GITHUB_GEOMANCER86`. The job loads the Jenkinsfile from develop on every build, so a Jenkinsfile change (T-01's
   parameters and the nightly cron, whose `BUILD_BRANCH` default is `develop`) applies itself on the next develop build.
+- **Build VM housekeeping (2026-12-02):** the Jenkins controller runs on the EXECUTOR_BACKUP VM as the systemd service
+  `jenkins-ctrl` (starts at boot, restarts on failure); builds run on its built-in node (label `EXECUTOR_BACKUP`).
+  "Futtoboru Executors" sets 6 executors by day and 8 from 22:00 to 08:00 (server time, UTC); its script needs a
+  one-time approval in Manage Jenkins → In-process Script Approval after every edit. A cron on the VM
+  (`~/bin/jenkins-ws-prune.sh`, 03:30) deletes workspaces untouched for more than 2 days. Build records: DEV keeps 40,
+  Soak 30 (10 with artifacts).
