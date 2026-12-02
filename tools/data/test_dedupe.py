@@ -34,3 +34,16 @@ def test_merges_staged_duplicate_and_rewrites_references(tmp_path):
     assert get(tmp_path, "proposed/officials.json")[0]["person"] == "a-1870"
     assert any("proposal only" in m for m in notes) and any("skipped" in m for m in notes)
     assert ad.apply(tmp_path)[0] == 0
+
+
+def test_remove_squad_entries_only_mode(tmp_path):
+    put(tmp_path, "people.json", [{"id": "j-1870"}])
+    put(tmp_path, "seasons/1891-92/squads.json", [{"club": "wolves", "players": ["j-1870", "k"]},
+                                                  {"club": "ardwick", "players": ["j-1870"]}])
+    put(tmp_path, "proposed/dedupe.json", [{"mode": "remove-squad-entries-only", "drop": "j-1870",
+                                           "confidence": "certain",
+                                           "squads": [{"season": "1891-92", "club": "wolves"}]}])
+    assert ad.apply(tmp_path)[0] == 1
+    sq = get(tmp_path, "seasons/1891-92/squads.json")
+    assert sq[0]["players"] == ["k"] and sq[1]["players"] == ["j-1870"]
+    assert [p["id"] for p in get(tmp_path, "people.json")] == ["j-1870"]

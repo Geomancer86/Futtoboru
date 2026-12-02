@@ -35,6 +35,9 @@ def key_of(rec):
     # man (born + country) both survive the fold.
     if "field" in rec and "new" in rec:
         return (rec.get("kind", "person"), rec.get("id"), rec.get("field"))
+    # A dedupe row is one (keep, drop, mode) decision.
+    if "drop" in rec or "keep" in rec:
+        return ("dedupe", rec.get("keep"), rec.get("drop"), rec.get("mode"))
     # An official row is one role of one person at one body/club.
     if "person" in rec and "role" in rec:
         return (rec.get("person"), rec.get("club") or rec.get("body"), rec.get("role"), rec.get("from"))

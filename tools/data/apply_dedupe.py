@@ -43,6 +43,23 @@ def apply(staging: Path, probable: bool = False, dry_run: bool = False) -> tuple
         if e.get("applied"):
             continue
         keep, drop = e.get("keep"), e.get("drop")
+        if e.get("mode") == "remove-squad-entries-only":
+            # Not a merge: take one man out of the listed squads (he was placed at the wrong club/season).
+            man = drop or e.get("id") or e.get("person") or keep
+            if e.get("confidence") not in ok:
+                notes.append(f"skipped ({e.get('confidence')}): remove {man} from squads")
+                continue
+            removed = 0
+            for target in e.get("squads", []):
+                f = staging / "seasons" / str(target.get("season")) / "squads.json"
+                for sq in squads.get(f, []):
+                    if sq.get("club") == target.get("club") and man in sq.get("players", []):
+                        sq["players"] = [x for x in sq["players"] if x != man]
+                        removed += 1
+            notes.append(f"removed {man} from {removed} squad(s)")
+            e["applied"] = True
+            applied += 1
+            continue
         if e.get("confidence") not in ok:
             notes.append(f"skipped ({e.get('confidence')}): {drop} -> {keep}")
             continue
