@@ -1,0 +1,796 @@
+[
+ {
+  "id": "press-1992-0724-olympics-1992-group-a-italy-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-24",
+  "effective": "1992-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0724-olympics-1992-group-a-italy-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-24: Italy 2-1 United States at Camp Nou, Barcelona. Goals: Melli 15, Albertini 22 (Italy); Moore 65 (United States). Att. 18,000. Ref. Manuel Diaz Vega (Spain)."
+ },
+ {
+  "id": "press-1992-0724-olympics-1992-group-a-poland-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-24",
+  "effective": "1992-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0724-olympics-1992-group-a-poland-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-24: Poland 2-0 Kuwait at Estadio La Romareda, Zaragoza. Goals: Juskowiak 7, 80 (Poland). Att. 2,000. Ref. Juan Francisco Escobar (Paraguay)."
+ },
+ {
+  "id": "press-1992-0727-olympics-1992-group-a-united-states-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-27",
+  "effective": "1992-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0727-olympics-1992-group-a-united-states-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-27: United States 3-1 Kuwait at Estadio La Romareda, Zaragoza. Goals: Brose 56, Lagos 79, Snow 85 (United States); Marwi 16 (Kuwait). Att. 4,500. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1992-0727-olympics-1992-group-a-italy-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-27",
+  "effective": "1992-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0727-olympics-1992-group-a-italy-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-27: Italy 0-3 Poland at Estadi de Sarria, Barcelona. Goals: Juskowiak 5, Staniek 48, Mielcarski 90 (Poland). Att. 15,000. Ref. Philip Don (Great Britain)."
+ },
+ {
+  "id": "press-1992-0729-olympics-1992-group-a-united-states-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-29",
+  "effective": "1992-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0729-olympics-1992-group-a-united-states-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-29: United States 2-2 Poland at Estadio La Romareda, Zaragoza. Goals: Imler 20, Snow 85 (United States); Kozminski 31, Juskowiak 40 (Poland). Att. 3,000. Ref. Lim Kee Chong (Mauritius)."
+ },
+ {
+  "id": "press-1992-0729-olympics-1992-group-a-italy-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-29",
+  "effective": "1992-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0729-olympics-1992-group-a-italy-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group A, 1992-07-29: Italy 1-0 Kuwait at Estadi de Sarria, Barcelona. Goals: Melli 10 (Italy). Att. 8,000. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1992-0724-olympics-1992-group-b-spain-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-24",
+  "effective": "1992-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0724-olympics-1992-group-b-spain-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-24: Spain 4-0 Colombia at Estadio Luis Casanova, Valencia. Goals: Guardiola 10, Kiko 37, Berges 41, Luis Enrique 69 (Spain). Att. 18,000. Ref. Markus Merk (Germany)."
+ },
+ {
+  "id": "press-1992-0724-olympics-1992-group-b-egypt-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-24",
+  "effective": "1992-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0724-olympics-1992-group-b-egypt-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-24: Egypt 0-1 Qatar at Estadi de la Nova Creu Alta, Sabadell. Goals: Mustafa 74 (Qatar). Att. 2,000. Ref. Philip Don (Great Britain)."
+ },
+ {
+  "id": "press-1992-0727-olympics-1992-group-b-spain-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-27",
+  "effective": "1992-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0727-olympics-1992-group-b-spain-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-27: Spain 2-0 Egypt at Estadio Luis Casanova, Valencia. Goals: Solozabal 55, Soler 70 (Spain). Att. 15,000. Ref. Marcio Rezende de Freitas (Brazil)."
+ },
+ {
+  "id": "press-1992-0727-olympics-1992-group-b-colombia-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-27",
+  "effective": "1992-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0727-olympics-1992-group-b-colombia-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-27: Colombia 1-1 Qatar at Estadi de la Nova Creu Alta, Sabadell. Goals: Aristizabal 62 (Colombia); Soufi 89 (Qatar). Att. 2,000. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1992-0729-olympics-1992-group-b-spain-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-29",
+  "effective": "1992-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0729-olympics-1992-group-b-spain-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-29: Spain 2-0 Qatar at Estadio Luis Casanova, Valencia. Goals: Alfonso 40, Kiko 60 (Spain). Att. 19,300. Ref. Arturo Angeles (United States)."
+ },
+ {
+  "id": "press-1992-0729-olympics-1992-group-b-colombia-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-29",
+  "effective": "1992-07-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0729-olympics-1992-group-b-colombia-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group B, 1992-07-29: Colombia 3-4 Egypt at Estadi de la Nova Creu Alta, Sabadell. Goals: Gaviria 9, 84, Pacheco 14 (Colombia); Youssef 27, El-Masry 47, Khashaba 90+1, 90+4 (Egypt). Att. 4,500. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1992-0726-olympics-1992-group-c-sweden-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-26",
+  "effective": "1992-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0726-olympics-1992-group-c-sweden-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-26: Sweden 0-0 Paraguay at Camp Nou, Barcelona. Goals: no goals. Att. 15,000. Ref. Lube Spassov (Bulgaria)."
+ },
+ {
+  "id": "press-1992-0726-olympics-1992-group-c-morocco-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-26",
+  "effective": "1992-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0726-olympics-1992-group-c-morocco-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-26: Morocco 1-1 South Korea at Estadio Luis Casanova, Valencia. Goals: Bahja 64 (Morocco); Jung Jae-kwon 73 (South Korea). Att. 2,000. Ref. Arturo Angeles (United States)."
+ },
+ {
+  "id": "press-1992-0728-olympics-1992-group-c-sweden-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-28",
+  "effective": "1992-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0728-olympics-1992-group-c-sweden-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-28: Sweden 4-0 Morocco at Estadi de la Nova Creu Alta, Sabadell. Goals: Brolin 14, 69, Mild 20, Rodlund 57 (Sweden). Att. 5,000. Ref. Jose Torres Cadena (Colombia)."
+ },
+ {
+  "id": "press-1992-0728-olympics-1992-group-c-paraguay-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-28",
+  "effective": "1992-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0728-olympics-1992-group-c-paraguay-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-28: Paraguay 0-0 South Korea at Estadio Luis Casanova, Valencia. Goals: no goals. Att. 2,000. Ref. Mohamed Sendid (Algeria)."
+ },
+ {
+  "id": "press-1992-0730-olympics-1992-group-c-sweden-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-30",
+  "effective": "1992-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0730-olympics-1992-group-c-sweden-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-30: Sweden 1-1 South Korea at Camp Nou, Barcelona. Goals: Rodlund 52 (Sweden); Seo Jung-won 28 (South Korea). Att. 12,000. Ref. Manuel Diaz Vega (Spain)."
+ },
+ {
+  "id": "press-1992-0730-olympics-1992-group-c-paraguay-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-30",
+  "effective": "1992-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0730-olympics-1992-group-c-paraguay-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group C, 1992-07-30: Paraguay 3-1 Morocco at Estadio Luis Casanova, Valencia. Goals: Arce 43, Caballero 57, Gamarra 70 (Paraguay); Naybet 87 (Morocco). Att. 2,000. Ref. Markus Merk (Germany)."
+ },
+ {
+  "id": "press-1992-0726-olympics-1992-group-d-denmark-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-26",
+  "effective": "1992-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0726-olympics-1992-group-d-denmark-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-26: Denmark 1-1 Mexico at Estadio La Romareda, Zaragoza. Goals: Thomsen 85 (Denmark); Rotllan 39 pen. (Mexico). Att. 8,000. Ref. Fabio Baldas (Italy)."
+ },
+ {
+  "id": "press-1992-0726-olympics-1992-group-d-ghana-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-26",
+  "effective": "1992-07-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0726-olympics-1992-group-d-ghana-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-26: Ghana 3-1 Australia at Estadi de la Nova Creu Alta, Sabadell. Goals: Gargo 12, Ayew 83, 89 (Ghana); Vidmar 90+1 (Australia). Att. 4,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1992-0728-olympics-1992-group-d-denmark-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-28",
+  "effective": "1992-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0728-olympics-1992-group-d-denmark-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-28: Denmark 0-0 Ghana at Estadio La Romareda, Zaragoza. Goals: no goals. Att. 5,000. Ref. Juan Francisco Escobar (Paraguay)."
+ },
+ {
+  "id": "press-1992-0728-olympics-1992-group-d-mexico-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-28",
+  "effective": "1992-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0728-olympics-1992-group-d-mexico-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-28: Mexico 1-1 Australia at Estadi de Sarria, Barcelona. Goals: Castaneda 63 (Mexico); Arambasic 20 (Australia). Att. 10,000. Ref. Kiichiro Tachi (Japan)."
+ },
+ {
+  "id": "press-1992-0730-olympics-1992-group-d-denmark-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-30",
+  "effective": "1992-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "denmark",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0730-olympics-1992-group-d-denmark-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-30: Denmark 0-3 Australia at Estadio La Romareda, Zaragoza. Goals: Markovski 32, Mori 60, Vidmar 75 (Australia). Att. 3,000. Ref. Fabio Baldas (Italy)."
+ },
+ {
+  "id": "press-1992-0730-olympics-1992-group-d-mexico-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-07-30",
+  "effective": "1992-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0730-olympics-1992-group-d-mexico-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Group D, 1992-07-30: Mexico 1-1 Ghana at Estadi de la Nova Creu Alta, Sabadell. Goals: Rotllan 30 (Mexico); Ayew 79 (Ghana). Att. 6,000. Ref. Jose Torres Cadena (Colombia)."
+ },
+ {
+  "id": "press-1992-0801-olympics-1992-quarter-final-spain-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-01",
+  "effective": "1992-08-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0801-olympics-1992-quarter-final-spain-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Quarter-final, 1992-08-01: Spain 1-0 Italy at Estadio Luis Casanova, Valencia. Goals: Kiko 38 (Spain). Att. 28,000. Ref. Marcio Rezende de Freitas (Brazil)."
+ },
+ {
+  "id": "press-1992-0801-olympics-1992-quarter-final-poland-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-01",
+  "effective": "1992-08-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0801-olympics-1992-quarter-final-poland-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Quarter-final, 1992-08-01: Poland 2-0 Qatar at Camp Nou, Barcelona. Goals: Wojciech Kowalczyk 42, Marcin Jalocha 74 (Poland). Att. 25,000. Ref. Mohamed Sendid (Algeria)."
+ },
+ {
+  "id": "press-1992-0802-olympics-1992-quarter-final-paraguay-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-02",
+  "effective": "1992-08-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0802-olympics-1992-quarter-final-paraguay-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Quarter-final, 1992-08-02: Paraguay 2-4 Ghana at Estadio La Romareda, Zaragoza. Goals: Joachim Yaw own goal 78, Jorge Campos 81 (Paraguay); Kwame Ayew 17, 55, 120+1, Oli Rahman 114 (Ghana); after extra time. Att. 5,000. Ref. Ali Bujsaim (United Arab Emirates)."
+ },
+ {
+  "id": "press-1992-0802-olympics-1992-quarter-final-sweden-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-02",
+  "effective": "1992-08-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0802-olympics-1992-quarter-final-sweden-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Quarter-final, 1992-08-02: Sweden 1-2 Australia at Camp Nou, Barcelona. Goals: Patrik Andersson 60 (Sweden); John Markovski 30, Shaun Murphy 53 (Australia). Att. 22,000. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1992-0805-olympics-1992-semi-final-spain-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-05",
+  "effective": "1992-08-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0805-olympics-1992-semi-final-spain-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Semi-final, 1992-08-05: Spain 2-0 Ghana at Estadio Luis Casanova, Valencia. Goals: Abelardo 26, Rafael Berges 54 (Spain). Att. 36,000. Ref. Arturo Brizio Carter (Mexico)."
+ },
+ {
+  "id": "press-1992-0805-olympics-1992-semi-final-poland-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-05",
+  "effective": "1992-08-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "poland",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0805-olympics-1992-semi-final-poland-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Semi-final, 1992-08-05: Poland 6-1 Australia at Camp Nou, Barcelona. Goals: Wojciech Kowalczyk 27, 88, Andrzej Juskowiak 43, 52, 78, Shaun Murphy own goal 67 (Poland); Carl Veart 35 (Australia). Att. 45,000. Ref. Marcio Rezende de Freitas (Brazil)."
+ },
+ {
+  "id": "press-1992-0807-olympics-1992-bronze-medal-match-australia-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-07",
+  "effective": "1992-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0807-olympics-1992-bronze-medal-match-australia-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Bronze medal match, 1992-08-07: Australia 0-1 Ghana at Camp Nou, Barcelona. Goals: Isaac Asare 19 (Ghana). Att. 15,000. Ref. Manuel Diaz Vega (Spain)."
+ },
+ {
+  "id": "press-1992-0808-olympics-1992-gold-medal-match-spain-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-08",
+  "effective": "1992-08-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0808-olympics-1992-gold-medal-match-spain-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (24 July to 8 August 1992), Gold medal match, 1992-08-08: Spain 3-2 Poland at Camp Nou, Barcelona. Goals: Abelardo 65, Kiko 71, 90+1 (Spain); Wojciech Kowalczyk 45+1, Ryszard Staniek 76 (Poland). Att. 95,000. Ref. Jose Torres Cadena (Colombia). Line-ups as printed on the page (the fetch read attributed the two blocks by player names). Spain (manager Vicente Miera), 4-3-3 as listed: GK 13 Toni; RB 2 Albert Ferrer (captain); CB 4 Roberto Solozabal; CB 5 Juanma Lopez; CB 10 Abelardo; LB 3 Mikel Lasa (off 51'); CM 8 Luis Enrique; CM 9 Josep Guardiola; CM 17 Rafael Berges; CF 19 Kiko; CF 20 Alfonso; substitute 7 Amavisca (on 51'). Poland (manager Janusz Wojcik): GK 1 Aleksander Klak; RB 2 Marcin Jalocha (off 55'); CB 5 Tomasz Waldoch (booked 31'); CB 6 Dariusz Gesior; LB 3 Tomasz Lapinski; CM 4 Marek Kozminski; CM 10 Jerzy Brzeczek (captain); CM 15 Andrzej Kobylanski; AM 13 Ryszard Staniek; CF 20 Wojciech Kowalczyk (booked 74'); CF 11 Andrzej Juskowiak; substitute 7 Piotr Swierczewski (on 55'). No other substitutes printed."
+ },
+ {
+  "id": "press-1992-0808-olympics-1992-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-08-08",
+  "effective": "1992-08-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "poland",
+    "ghana",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-0808-olympics-1992-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
+  ],
+  "notes": "R-228: 1992 Barcelona Olympic football tournament (16 teams, 32 matches, 87 goals; top scorer Andrzej Juskowiak of Poland, 7). Final positions as printed: 1 Spain (gold), 2 Poland (silver), 3 Ghana (bronze), 4 Australia. Group tables recomputed in code from the staged scores (2 points a win, pos team P-W-D-L GF:GA Pts; order by points, then goal difference, then goals for) and agree with the printed standings (same points and goals): Group A: Poland 3-2-1-0 7:2 5 ; Italy 3-2-0-1 3:4 4 ; United States 3-1-1-1 6:5 3 ; Kuwait 3-0-0-3 1:6 0 | Group B: Spain 3-3-0-0 8:0 6 ; Qatar 3-1-1-1 2:3 3 ; Egypt 3-1-0-2 4:6 2 ; Colombia 3-0-1-2 4:9 1 | Group C: Sweden 3-1-2-0 5:1 4 ; Paraguay 3-1-2-0 3:1 4 ; South Korea 3-0-3-0 2:2 3 ; Morocco 3-0-1-2 2:8 1 | Group D: Ghana 3-1-2-0 4:2 4 ; Australia 3-1-1-1 5:4 3 ; Mexico 3-0-3-0 3:3 3 ; Denmark 3-0-2-1 1:4 2."
+ }
+]
