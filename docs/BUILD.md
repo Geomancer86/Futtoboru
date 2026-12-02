@@ -81,6 +81,8 @@ This is the one statement of the gate rule; CLAUDE.md "Tests: the whole rule" sa
 3. **No local fast tier** (`./mvnw verify`, `tools/test_level.py --run`), no slow/full/smoke/soak, no playthrough on the desktop, no re-test after merging develop. The PM merges at once (guards only after a code conflict) and checks the latest Jenkins develop build once per batch; red is fixed first (D31).
 4. **Jenkins** runs the fast tier on every develop commit, unattended; nobody waits for it. Full + smoke + `PlaythroughIT` + soak run once before a 0.x.0 release (and in a daily verdict once GATE-01 lands), plus the hand-played script [PLAYTEST.md](PLAYTEST.md) for a 0.x.0 tag.
 
+Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen from `MenuEntries`/`GameScreenId` (plus settings tabs and letters) on the v0.6.1 save at 1280x720 and 2560x1440, and fails on an exception or `Log.error`, sideways overflow, a button with no listener, or a raw key/"null" label; a lane touching screens runs it by name.
+
 ## Test tiers (T-01, D27: DarkBlade's cycle, from Gradle to Maven)
 | Tier | Command | What |
 |---|---|---|
