@@ -1,0 +1,134 @@
+[
+ {
+  "id": "tampa-bay-rowdies",
+  "name": "Tampa Bay Rowdies",
+  "founded": 1974,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampa_Bay_Rowdies_(1975%E2%80%931993)"
+  ],
+  "notes": "R-203: Bought on 19 June 1974 by George W. Strawbridge Jr. and Beau Rogers IV for $25,000 as a NASL expansion franchise; Tampa Stadium (71,000 as printed); NASL champions 1975 (Soccer Bowl '75), runners-up 1978 and 1979, regular-season premiers 1976; coaches Eddie Firmani 1975-77, Gordon Jago from 1978; green hoops from the kit images (colours not named in the text); folded 31 January 1994."
+ },
+ {
+  "id": "toronto-metros-croatia",
+  "name": "Toronto Metros-Croatia",
+  "founded": 1971,
+  "country": "canada",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toronto_Metros-Croatia"
+  ],
+  "notes": "R-203: Joined the NASL in 1971 as the Toronto Metros (infobox 1971, navbox 1970); renamed Metros-Croatia in 1975 when Toronto Croatia of the National Soccer League bought 50%; Varsity Stadium 1971-78 (21,739 as printed) and Lamport Stadium in 1976; NASL champions 1976 (Soccer Bowl '76 v Minnesota Kicks, Eusebio among the players); Toronto Blizzard from 1 February 1979; dissolved 1984 per the infobox. Colours not named in the text."
+ },
+ {
+  "id": "minnesota-kicks",
+  "name": "Minnesota Kicks",
+  "founded": 1976,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Minnesota_Kicks"
+  ],
+  "notes": "R-203: Moved from Denver (Denver Dynamos) in January 1976; bought in November 1975 by a ten-person Minnesota group led by Jack Crocker, sold in November 1980 to a group led by Ralph Sweet; Metropolitan Stadium about 45,000 (as printed); coach Freddie Goodwin 1976-78; Soccer Bowl '76 runners-up; players Ace Ntsoelengoe, Alan Willey, Ron Futcher, Bjorn Nordqvist; folded in December 1981 after losing about $2.5 million in 1981. Colours not named in the text (sky-blue stripes in the kit images)."
+ },
+ {
+  "id": "seattle-sounders-nasl",
+  "name": "Seattle Sounders (NASL)",
+  "founded": 1973,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seattle_Sounders_(1974%E2%80%931983)"
+  ],
+  "notes": "R-203: Awarded to Seattle as an NASL expansion team on 11 December 1973 (played from 1974), owners led by Walter Daggatt of Alpac Corporation; Memorial Stadium 1974-75 (17,925 as printed), Kingdome from 1976; coaches John Best 1974-76, Jimmy Gabriel 1977-79; Soccer Bowl '77 runners-up; players John Rowlands, Mike England, Barry Watling; dissolved 6 September 1983. Colours not named in the text. Not the modern MLS club."
+ },
+ {
+  "id": "portland-timbers-nasl",
+  "name": "Portland Timbers (NASL)",
+  "founded": 1975,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Portland_Timbers_(1975%E2%80%931982)"
+  ],
+  "notes": "R-203: Portland announced as the NASL's 20th franchise by commissioner Phil Woosnam on 23 January 1975; owners included former Cleveland Browns player Don Paul, sold to Louisiana-Pacific in 1979; Civic Stadium 35,000 outdoors and Memorial Coliseum 10,407 indoors (as printed); coaches Vic Crowe 1975-76, Brian Tiler 1977, Don Megson 1978-79; Soccer Bowl '75 runners-up; folded at the end of 1982. Colours not named in the text. Not the modern MLS club."
+ },
+ {
+  "id": "fort-lauderdale-strikers",
+  "name": "Fort Lauderdale Strikers",
+  "founded": 1977,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(1977%E2%80%931983)"
+  ],
+  "notes": "R-203: Infobox founded 1977 (previously the Miami Toros, five seasons in Miami); first Fort Lauderdale game an indoor friendly on 27 February 1977; Lockhart Stadium 20,450 (as printed); 19-7 in 1977, the regular-season premiers, lost the division final to the Cosmos; coach Ron Newman 1977-79 (NASL Coach of the Year 1977); players George Best, Gerd Mueller, Teofilo Cubillas, Gordon Banks, Jan van Beveren; moved to Minneapolis after 1983. Page gives conflicting founding dates for the earlier Washington club. Colours not named in the text."
+ },
+ {
+  "id": "tigres-uanl",
+  "name": "Tigres UANL",
+  "founded": 1960,
+  "country": "mexico",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tigres_UANL"
+  ],
+  "notes": "R-203: Founded 7 March 1960 as Club Deportivo Universitario de Nuevo Leon, renamed in 1967; previously Jabatos de Nuevo Leon; won the second-division title and promotion in 1973-74 under coach Jose Gomez; Estadio Universitario since 1967 (41,615 as printed; the page does not give its town); gold and dark blue; Copa Mexico 1975-76 (3-2 on aggregate v America, first major trophy) and first league title 1977-78 (3-1 on aggregate v UNAM)."
+ },
+ {
+  "id": "hapoel-beer-sheva",
+  "name": "Hapoel Be'er Sheva",
+  "founded": 1949,
+  "country": "israel",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hapoel_Be%27er_Sheva_F.C."
+  ],
+  "notes": "R-203: Infobox founded 1 May 1949 (the text says formed April 1950, first match 1 May 1950); Vasermil Stadium from 1960 (1970s capacity not given); red and white; coach Amazia Levkovich from 1974-75; first league title 1974-75 and second 1975-76; 1975 Super Cup 2-1 v Hapoel Kfar Saba; top scorers Efraim Zvi (1974-75) and Shalom Avitan (1975-76)."
+ },
+ {
+  "id": "trabzonspor",
+  "name": "Trabzonspor",
+  "founded": 1967,
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trabzonspor"
+  ],
+  "notes": "R-203: Founded 2 August 1967 by merging Idmanocagi and Idmanguecue with Karadenizguecue and Martispor; Huseyin Avni Aker Stadium (built 1951, 24,169 as printed); claret (bordo) and blue; coach Ahmet Suat Ozyazici from 1973; promoted in 1974; league champions 1975-76 (first club outside Istanbul to win the league) and 1976-77 (43 points both years)."
+ },
+ {
+  "id": "mc-alger",
+  "name": "MC Alger",
+  "founded": 1921,
+  "country": "algeria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MC_Alger"
+  ],
+  "notes": "R-203: Founded 1921 as Mouloudia Club Algerois (infobox 7 August 1921, history section 31 August 1921; founder credited Aouf Ahmed, meeting in a cafe on rue Benachere); red and green (infobox: green, red and gold); won the 1974-75 Algerian championship and the 1976 African Cup of Champions Clubs (3-3 v Hafia, 4-1 on penalties by the club page, 3-1 by the 1976 season page), the first African trophy for an Algerian club."
+ },
+ {
+  "id": "enugu-rangers",
+  "name": "Enugu Rangers",
+  "founded": 1970,
+  "country": "nigeria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rangers_International_F.C."
+  ],
+  "notes": "R-203: Founded 1970 as Enugu Rangers; Nnamdi Azikiwe Stadium, Enugu, 22,000 as printed; Nigerian league champions 1974, 1975 and 1977 among nine titles; lost the 1975 African Cup of Champions Clubs final to Hafia FC; won the 1977 African Cup Winners' Cup (5-2 on aggregate v Canon Yaounde). Colours not named in the text. The club is Rangers International on the page title."
+ },
+ {
+  "id": "tonnerre-yaounde",
+  "name": "Tonnerre Yaoundé",
+  "founded": 1934,
+  "country": "cameroon",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tonnerre_Yaound%C3%A9"
+  ],
+  "notes": "R-203: Infobox founded 1934 (page categories say 1974: sources conflict); Stade Omnisports Ahmadou Ahidjo, Yaounde, 42,500 as printed; won the first African Cup Winners' Cup in 1975 (5-1 on aggregate v Stella Club d'Adjame), lost the 1976 final to Shooting Stars; five Cameroon titles in 1981, 1983, 1984, 1987 and 1988 per the page. Colours not named in the text."
+ }
+]
