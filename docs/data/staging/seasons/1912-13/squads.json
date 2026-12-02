@@ -22,9 +22,11 @@
       "percy-dawson-1865",
       "duncan-currie-1865",
       "andrew-pattison-1865",
-      "eli-bradley-1865"
+      "eli-bradley-1865",
+      "alfie-briggs-1865",
+      "charles-hallwood-1865"
     ],
-    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1912-13 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1912-13.html); not every match page was read, so not a full-season squad."
+    "notes": "R-83: Hearts men printed in the line-ups of the sampled match pages of 1912-13 (about a dozen of the season index https://www.londonhearts.com/scores/sea/1912-13.html); not every match page was read, so not a full-season squad. R-88: men printed in 16 further londonhearts.com match page(s) of 1912-13 (191209281, 191210051, 191210191, 191211231, 191211301, 191212071, 191212141, 191212211, 191212281, 191301011, 191301041, 191301181, 191302081, 191302221, 191303081, 191303291); appended to the existing squad, not a full-season list."
   },
   {
     "club": "st-bernards",
@@ -57,9 +59,12 @@
       "john-jackson-1865",
       "george-reid-1865-3",
       "robert-carmichael-1865",
-      "thomas-stevens-1865"
+      "thomas-stevens-1865",
+      "john-gilligan-1865",
+      "john-fleming-1865-3",
+      "matthew-goldie-1865"
     ],
-    "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/191208171.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/191208171.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191301041); appended to the existing squad, not a full-season list."
   },
   {
     "club": "falkirk",
@@ -69,15 +74,18 @@
       "john-donaldson-1865",
       "robert-abbie-orrock-1865",
       "john-morrison-1865-2",
-      "john-anderson-1865-4",
+      "john-anderson-1865-3",
       "james-mcmillan-1865",
       "john-arthur-mcnaught-1865",
       "james-robertson-1865-5",
       "john-rattray-1865",
       "thomas-logan-1865",
-      "robert-terris-1865"
+      "robert-terris-1865",
+      "stephen-macdonald-1865",
+      "michael-gibbons-1865",
+      "james-anderson-croal-1865"
     ],
-    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/191208221.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Falkirk line-up on https://www.londonhearts.com/scores/games/191208221.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1912-13 (191210051, 191303291); appended to the existing squad, not a full-season list."
   },
   {
     "club": "queens-park",
@@ -100,7 +108,7 @@
   {
     "club": "hibernian",
     "players": [
-      "william-allan-1865-3",
+      "william-allan-1865",
       "neil-girdwood-1865",
       "bobby-templeton-1865-3",
       "peter-kerr-1865",
@@ -110,9 +118,12 @@
       "samuel-fleming-1865",
       "james-hendren-1865",
       "paddy-callaghan-1865",
-      "william-smith-1865-3"
+      "william-smith-1865-3",
+      "matthew-paterson-1865",
+      "george-rae-1865",
+      "james-williamson-1865"
     ],
-    "notes": "R-83: men printed in the Hibernian line-up on https://www.londonhearts.com/scores/games/191208281.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Hibernian line-up on https://www.londonhearts.com/scores/games/191208281.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1912-13 (191209281, 191301011); appended to the existing squad, not a full-season list."
   },
   {
     "club": "airdrieonians",
@@ -128,9 +139,10 @@
       "alex-thomson-1865-3",
       "james-greig-reid-1865",
       "andrew-donaldson-1865-2",
-      "james-conlin-1865"
+      "james-conlin-1865",
+      "robert-williams-1865"
     ],
-    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/191209071.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Airdrieonians line-up on https://www.londonhearts.com/scores/games/191209071.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191211231); appended to the existing squad, not a full-season list."
   },
   {
     "club": "rangers",
@@ -181,9 +193,12 @@
       "george-langlands-1865",
       "andrew-mcqueen-walker-1865",
       "george-steven-1865",
-      "david-hamilton-1865-3"
+      "david-hamilton-1865-3",
+      "thomas-somerville-tait-1865",
+      "david-ross-1865-2",
+      "alex-macfarlane-1865"
     ],
-    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/191210161.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/191210161.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191212141); appended to the existing squad, not a full-season list."
   },
   {
     "club": "kilmarnock",
@@ -199,9 +214,14 @@
       "alex-logan-1865-3",
       "bill-culley-1865",
       "andy-cunningham-1865",
-      "robert-templeton-1865-3"
+      "robert-templeton-1865-2",
+      "david-kirkwood-1865",
+      "james-steel-1865-3",
+      "harry-duff-1865-5",
+      "james-maxwell-1865-5",
+      "john-alexander-goodwin-1865"
     ],
-    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/191210261.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/191210261.html (one sampled match; not a full-season squad). R-88: men printed in 2 further londonhearts.com match page(s) of 1912-13 (191212281, 191302221); appended to the existing squad, not a full-season list."
   },
   {
     "club": "partick-thistle",
@@ -216,9 +236,13 @@
       "john-king-1865",
       "william-murray-1865",
       "alfred-gettins-1865",
-      "frank-branscombe-1865"
+      "frank-branscombe-1865",
+      "robert-houston-1865-2",
+      "archibald-mckenzie-1865-2",
+      "thomas-dunsmore-1865",
+      "william-gardiner-1865"
     ],
-    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/191211021.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Partick Thistle line-up on https://www.londonhearts.com/scores/games/191211021.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191212071); appended to the existing squad, not a full-season list."
   },
   {
     "club": "celtic",
@@ -234,9 +258,10 @@
       "patrick-gallagher-1865",
       "jimmy-quinn-1865",
       "jimmy-mcmenemy-1865",
-      "john-brown-1865-3"
+      "john-brown-1865-3",
+      "peter-johnstone-1865"
     ],
-    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/191211091.html (one sampled match; not a full-season squad)."
+    "notes": "R-83: men printed in the Celtic line-up on https://www.londonhearts.com/scores/games/191211091.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191303081); appended to the existing squad, not a full-season list."
   },
   {
     "club": "st-mirren",
@@ -255,5 +280,76 @@
       "fred-sowerby-1865-2"
     ],
     "notes": "R-83: men printed in the St Mirren line-up on https://www.londonhearts.com/scores/games/191211161.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "arthur-king-1865",
+      "donald-colman-1865",
+      "robert-hannah-1865",
+      "stewart-davidson-1865",
+      "george-wilson-1865-3",
+      "john-mcconnell-1865-4",
+      "james-soye-1865",
+      "patrick-travers-1865-2",
+      "joseph-walker-1865",
+      "john-wood-1865",
+      "william-lennie-1865-2"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191210191); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "raith-rovers",
+    "players": [
+      "robert-macleod-1865",
+      "david-philip-1865-2",
+      "arthur-cumming-1865",
+      "george-mclay-1865",
+      "william-morrison-1865-4",
+      "harry-anderson-1865-2",
+      "thomas-cranston-1865",
+      "john-stewart-1865-3",
+      "james-henry-logan-1865",
+      "james-hope-1865",
+      "james-gibson-1865-2",
+      "harry-graham-1865-2",
+      "james-gourlay-1865-2",
+      "john-hunter-1865-6"
+    ],
+    "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1912-13 (191211301, 191301181); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "maurice-slavin-1865-2",
+      "david-hardie-1865",
+      "james-thomson-1865-5",
+      "david-izatt-1865",
+      "james-brown-1865-10",
+      "william-crichton-1865",
+      "david-drummond-1865",
+      "thomas-kelly-1865",
+      "alex-hall-1865-3",
+      "john-whitelaw-1865",
+      "philip-cole-1865-4"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191302081); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "james-watson-1865-3",
+      "archie-garrett-1865",
+      "adam-miller-1865",
+      "john-waugh-1865-2",
+      "william-mcnamee-1865",
+      "guy-jarvie-1865-2",
+      "john-mclaughlin-1865",
+      "edward-mcbride-1865",
+      "willis-rippon-1865",
+      "samuel-anderson-1865",
+      "robert-mcneil-1865-2"
+    ],
+    "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1912-13 (191212211); appended to the existing squad, not a full-season list."
   }
 ]
