@@ -30,3 +30,13 @@
 1. UEFA Cup and Cup Winners' Cup 1994-95 to 1997-98 round by round (non-British ties); Eastern European, Scandinavian, Greek and Turkish tables.
 2. Euro 96 squads (Wikidata births for the national-team men) and the group-match XIs; the Euro 96 semi-final and quarter-final XIs.
 3. Wikidata births for the existing 1865 placeholders of the 1990s finals (Ajax 1995, Juventus 1996-98, Dortmund 1997, Real Madrid 1998).
+
+## Fold (R-236, 2026-12-02)
+- `incoming/R-236/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 174 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 103 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1994-95/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1995-96/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1996-97/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1997-98/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

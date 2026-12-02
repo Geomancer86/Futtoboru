@@ -105,5 +105,85 @@
     ],
     "ground": "brockville-park",
     "notes": "R-234: the XI and substitutes of the Kilmarnock 1-0 Falkirk Scottish Cup final staged for 1997-05-24 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "stefan-klos-1865",
+      "matthias-sammer-1967",
+      "jurgen-kohler-1965",
+      "martin-kree-1865",
+      "stefan-reuter-1966",
+      "jorg-heinrich-1865",
+      "paul-lambert-1969",
+      "paulo-sousa-1865",
+      "andreas-moller-1967",
+      "karl-heinz-riedle-1965",
+      "stephane-chapuisat-1969",
+      "heiko-herrlich-1865",
+      "lars-ricken-1976",
+      "michael-zorc-1865"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-borussia-dortmund-juventus); only men a page places in the match, see the events."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "angelo-peruzzi-1865",
+      "sergio-porrini-1865",
+      "ciro-ferrara-1967",
+      "paolo-montero-1865",
+      "mark-iuliano-1865",
+      "didier-deschamps-1968",
+      "angelo-di-livio-1865",
+      "vladimir-jugovic-1865",
+      "zinedine-zidane-1865",
+      "christian-vieri-1865",
+      "alen-boksic-1970",
+      "alessandro-del-piero-1865",
+      "nicola-amoruso-1974",
+      "alessio-tacchinardi-1865"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-borussia-dortmund-juventus); only men a page places in the match, see the events."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "vitor-baia-1969",
+      "albert-ferrer-1865",
+      "abelardo-valencia-1865",
+      "fernando-couto-1969",
+      "sergi-barjuan-1971",
+      "gheorghe-popescu-1967",
+      "pep-guardiola-1865",
+      "luis-figo-1972",
+      "ivan-de-la-pena-1976",
+      "luis-enrique-1970",
+      "ronaldo-1976",
+      "guillermo-amor-1865",
+      "hristo-stoichkov-1865",
+      "juan-antonio-pizzi-1968"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (cup-winners-cup-final-barcelona-paris-saint-germain); only men a page places in the match, see the events."
+  },
+  {
+    "club": "paris-saint-germain-fc",
+    "players": [
+      "bernard-lama-1963",
+      "laurent-fournier-1964",
+      "bruno-ngotty-1971",
+      "paul-le-guen-1964",
+      "didier-domi-1978",
+      "jerome-leroy-1974",
+      "vincent-guerin-1965",
+      "benoit-cauet-1969",
+      "rai-1965",
+      "patrice-loko-1970",
+      "leonardo-1969",
+      "jimmy-algerino-1971",
+      "julio-dely-valdes-1967",
+      "cyrille-pouget-1972"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (cup-winners-cup-final-barcelona-paris-saint-germain); only men a page places in the match, see the events."
   }
 ]
