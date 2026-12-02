@@ -4547,9 +4547,11 @@
     "opened": 1938,
     "description": "Chile's national stadium in Ñuñoa, Santiago (coordinates -33.464444, -70.610556 from the es page), opened on 3 December 1938 with a gymnastics display and a parade of sports federations and clubs; first match the next day, a friendly Colo-Colo v São Cristóvão. Designed by Ricardo Muller, Aníbal Fuente-Alba and Alberto Cormatches within Karl Brunner's metropolitan plan. Original capacity 70,000 (capacity section).",
     "sources": [
-      "https://es.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos"
+      "https://es.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos",
+      "https://en.wikipedia.org/wiki/Estadio_Nacional_Julio_Mart%C3%ADnez_Pr%C3%A1danos",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
     ],
-    "notes": "R-135: venue of every match of the 1941 and 1945 South American Championships; the Copa pages print a capacity of 48,665 (1941) and 65,000 (1945) against the 70,000 of the stadium page; no per-match detail on the stadium page."
+    "notes": "R-135: venue of every match of the 1941 and 1945 South American Championships; the Copa pages print a capacity of 48,665 (1941) and 65,000 (1945) against the 70,000 of the stadium page; no per-match detail on the stadium page. R-173: venue of ten matches of the 1962 World Cup (six Group 2 matches with 59,828 to 67,224, the quarter-final Yugoslavia 1-0 West Germany 63,324, the semi-final Brazil 4-2 Chile 76,594, the third-place match Chile 1-0 Yugoslavia 66,697 and the final Brazil 3-1 Czechoslovakia, 17 June 1962, 68,679); the tournament page prints a capacity of 66,660; the stadium page says seating was raised to 74,000 with overflow areas beyond 80,000 (its history section says around 95,000) and that in the early 1960s the velodrome around the pitch was replaced with galleries; current capacity 48,745 (48,665 official, 2014); record crowd 85,268 (Universidad de Chile v Universidad Católica, 29 December 1962)."
   },
   {
     "id": "layer-road-colchester",
@@ -5451,5 +5453,44 @@
     ],
     "notes": "R-170: capacity 42,000 as the es.wikipedia page prints it for the 1959 tournament (not a club figure); no coordinates or opening date read.",
     "capacity": 42000
+  },
+  {
+    "id": "estadio-sausalito-vina-del-mar",
+    "name": "Estadio Sausalito",
+    "description": "Municipal stadium of Viña del Mar, Chile (home of Everton de Viña del Mar), built in 1929; host of the Brazil group (Group 3) matches, a quarter-final and a semi-final of the 1962 World Cup.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Sausalito",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
+    ],
+    "notes": "R-173: opened 8 September 1929 under Carlos Ibáñez del Campo; owner the Municipality of Viña del Mar, tenant CD Everton; coordinates printed 33.01444 S, 71.53500 W; field 105 x 68 m. The 1960 Valdivia earthquake nearly destroyed it and the municipality financed a fast rebuild before 1962. 1962 capacity 18,037 from the tournament page (the stadium page gives no 1962 figure; today 23,423, 21,754 for internationals). Eight 1962 matches: Brazil 2-0 Mexico, Czechoslovakia 1-0 Spain, Brazil 0-0 Czechoslovakia (Pelé injured), Spain 1-0 Mexico, Brazil 2-1 Spain, Mexico 3-1 Czechoslovakia, the quarter-final Brazil 3-1 England (17,736) and the semi-final Czechoslovakia 3-1 Yugoslavia (5,890). Reopened 4 June 2015 after a renovation.",
+    "capacity": 18037,
+    "opened": 1929
+  },
+  {
+    "id": "estadio-carlos-dittborn-arica",
+    "name": "Estadio Carlos Dittborn",
+    "description": "Stadium of Arica, northern Chile, built for the 1962 World Cup and named after Carlos Dittborn, president of the organising committee, who died a month before the tournament; host of the six Group 1 matches and the quarter-final Chile 2-1 Soviet Union.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_Carlos_Dittborn",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
+    ],
+    "notes": "R-173: opened 15 April 1962; home ground of San Marcos de Arica (the page names it, and Deportivo Universidad de Tarapacá, as tenants; the owner is not stated); architect Bresciani Valdés Castillo Huidobro; coordinates printed 18.48750 S, 70.29917 W; field 105 x 68 m, grass. 1962 capacity 17,786 from the tournament page (current capacity 9,746). Group 1 attendances 7,167 to 9,973; the quarter-final Chile 2-1 Soviet Union drew 17,268. Marcos Coll of Colombia scored the only direct-from-a-corner goal in World Cup history here against Lev Yashin (4-4 v the Soviet Union, 3 June 1962).",
+    "capacity": 17786,
+    "opened": 1962
+  },
+  {
+    "id": "estadio-el-teniente-rancagua",
+    "name": "Estadio El Teniente (Braden Copper Co.)",
+    "description": "Stadium of Rancagua, central Chile, built by the American Braden Copper Company for the El Teniente mine; host of the six Group 4 matches (England, Hungary, Argentina, Bulgaria) and the quarter-final Czechoslovakia 1-0 Hungary at the 1962 World Cup.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Estadio_El_Teniente",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
+    ],
+    "notes": "R-173: built 1945 to 1947 (groundbreaking 1 June 1945), opened 1947 as Estadio Braden Copper Co. (1947-1971), then Estadio Parque El Teniente (1971-2014), now Estadio El Teniente-Codelco; coordinates printed 34.17778 S, 70.73750 W. Owned from construction by the Braden Copper Company (US mining interests), whose owners allowed its use as an emergency venue after the 1960 Valdivia earthquake damaged several planned host cities; the Chilean state took 51% of the company in 1967 and Codelco owned it from the early 1970s; O'Higgins have been tenants since 1955. 1962 capacity 18,000 from the tournament page (the stadium page gives none for 1962; today 14,087). Group 4 attendances 5,700 to 9,794; the quarter-final drew 11,690.",
+    "capacity": 18000,
+    "opened": 1947
   }
 ]

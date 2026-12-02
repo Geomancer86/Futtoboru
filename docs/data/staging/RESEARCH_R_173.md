@@ -53,3 +53,32 @@ for qualifiers. The two R-170 Santos placeholders Coutinho and Mengálvio are th
 1. New club records (en + es) for the clubs above that supplied three or more men: La Chaux-de-Fonds, TJ Slovnaft Bratislava (check the Slovan Bratislava naming first), Mantova and others.
 2. UEFA qualifier detail: scorers, referees and crowds from federation or national-team match archives (Scotland v Czechoslovakia play-off in Brussels, England v Portugal, the Wales-Spain ties).
 3. The 1966 World Cup (England) as the next in the series.
+
+## Fold (R-173, 2026-12-02)
+- `incoming/R-173/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 128 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 190 new, 0 identical, 14 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962/squads.json`: 101 new, 0 identical, 3 differing, 1 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `givi-chokheli-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `slava-metreveli-1936` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `viktor-ponedelnik-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vladimir-durkovic-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fahrudin-jusufi-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `milan-galic-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leo-wilden-1936` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `engelbert-kraus-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `heinz-strehl-1938` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `enrico-albertosi-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `enzo-robotti-1935` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-araquistain-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sigfrid-gracia-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `feliciano-rivilla-1936` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1962/squads.json: `curcc` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1962/squads.json: `santos-futebol-clube` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1962/squads.json: `madrid-fc` differs from the top-level record (top-level kept, sources/notes merged)

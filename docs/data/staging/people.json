@@ -179662,9 +179662,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
-      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads",
+      "https://www.wikidata.org/wiki/Q220700",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
     ],
-    "notes": "R-164: 1956, 1957 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-164: 1956, 1957 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Merged duplicate sivori-1935. R-165: Juventus forward Omar Sívori (River Plate to Juventus 1957; Argentina and Italy caps in his club list); 22 goals in Juventus's 1957-58 scudetto. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
   },
   {
     "id": "jose-varacka-1932",
@@ -180414,11 +180416,12 @@
     "id": "humberto-maschio-1937",
     "firstName": "Humberto",
     "lastName": "Maschio",
-    "born": "1937-02-20",
+    "born": "1933-02-20",
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
     "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
   },
@@ -182308,19 +182311,6 @@
       "https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1957"
     ],
     "notes": "R-165: Español inside-left in the 1957 Copa del Generalísimo final XI. No birth read: 1865 placeholder (Burnley precedent)."
-  },
-  {
-    "id": "sivori-1935",
-    "firstName": "Omar",
-    "lastName": "Sívori",
-    "born": "1935-10-02",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q220700",
-      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
-    ],
-    "notes": "R-165: Juventus forward Omar Sívori (River Plate to Juventus 1957; Argentina and Italy caps in his club list); 22 goals in Juventus's 1957-58 scudetto. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
   },
   {
     "id": "lorenzo-bettini-1931",
@@ -189611,12 +189601,13 @@
     "id": "mengalvio-1865",
     "firstName": "",
     "lastName": "Mengálvio",
-    "born": "1865",
+    "born": "1939-12-17",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
-      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962"
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
     "notes": "R-170: in the XI printed for the 1962 Copa Libertadores final (substitutes included) (lib62-san); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned.",
     "knownAs": "Mengálvio"
@@ -189638,14 +189629,15 @@
     "id": "coutinho-1865",
     "firstName": "",
     "lastName": "Coutinho",
-    "born": "1865",
+    "born": "1943-06-11",
     "country": "brazil",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://pt.wikipedia.org/wiki/Final_da_Copa_Libertadores_da_Am%C3%A9rica_de_1962",
       "https://es.wikipedia.org/wiki/Copa_Intercontinental_1962",
       "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1959",
-      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1961"
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_Futebol_de_1961",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
     "notes": "R-170: in the XI printed for the 1962 Copa Libertadores final (substitutes included) (lib62-san); country is the country of his club career, nationality not read on the pages. No birth read: 1865 placeholder (Burnley precedent); no Wikidata footballer with this exact label was returned.",
     "knownAs": "Coutinho"
@@ -192142,9 +192134,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q2522957"
+      "https://www.wikidata.org/wiki/Q2522957",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1932-03-27 from Wikidata Q2522957 (exact English label 'Sígfrid Gràcia', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Sígfrid Gràcia. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1932-03-27 from Wikidata Q2522957 (exact English label 'Sígfrid Gràcia', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Sígfrid Gràcia. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Spain (shirt 10), club as printed Barcelona; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "costa-pereira-benfica-1865",
@@ -192214,9 +192207,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1367004"
+      "https://www.wikidata.org/wiki/Q1367004",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1937-03-04 from Wikidata Q1367004 (exact English label 'José Araquistáin', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as José Araquistáin. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1937-03-04 from Wikidata Q1367004 (exact English label 'José Araquistáin', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as José Araquistáin. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Spain (shirt 1), club as printed Real Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "pedro-casado-1937",
@@ -192334,9 +192328,10 @@
     "country": "germany",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q535718"
+      "https://www.wikidata.org/wiki/Q535718",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1934-07-30 from Wikidata Q535718 (exact English label 'Engelbert Kraus', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Engelbert Kraus. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1934-07-30 from Wikidata Q535718 (exact English label 'Engelbert Kraus', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Engelbert Kraus. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of West Germany (shirt 17), club as printed Kickers Offenbach; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "siegfried-gast-1938",
@@ -192454,9 +192449,10 @@
     "country": "germany",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q567002"
+      "https://www.wikidata.org/wiki/Q567002",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1936-07-03 from Wikidata Q567002 (exact English label 'Leo Wilden', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Leo Wilden. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1936-07-03 from Wikidata Q567002 (exact English label 'Leo Wilden', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Leo Wilden. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of West Germany (shirt 5), club as printed 1. FC Köln; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "christian-breuer-1939",
@@ -192586,9 +192582,10 @@
     "country": "germany",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q698930"
+      "https://www.wikidata.org/wiki/Q698930",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1938-07-20 from Wikidata Q698930 (exact English label 'Heinz Strehl', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Heinz Strehl. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1938-07-20 from Wikidata Q698930 (exact English label 'Heinz Strehl', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Heinz Strehl. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of West Germany (shirt 19), club as printed 1. FC Nürnberg; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "heini-muller-1934",
@@ -192934,9 +192931,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1363074"
+      "https://www.wikidata.org/wiki/Q1363074",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1936-08-21 from Wikidata Q1363074 (exact English label 'Feliciano Rivilla', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Feliciano Rivilla. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1936-08-21 from Wikidata Q1363074 (exact English label 'Feliciano Rivilla', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Feliciano Rivilla. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Spain (shirt 11), club as printed Atlético Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "alberto-callejo-1932",
@@ -193318,9 +193316,10 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q459778"
+      "https://www.wikidata.org/wiki/Q459778",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1939-11-02 from Wikidata Q459778 (exact English label 'Enrico Albertosi', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Enrico Albertosi. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1939-11-02 from Wikidata Q459778 (exact English label 'Enrico Albertosi', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Enrico Albertosi. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Italy (shirt 13), club as printed Fiorentina; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "enzo-robotti-1935",
@@ -193330,9 +193329,10 @@
     "country": "italy",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q429693"
+      "https://www.wikidata.org/wiki/Q429693",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1935-06-13 from Wikidata Q429693 (exact English label 'Enzo Robotti', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Enzo Robotti. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1935-06-13 from Wikidata Q429693 (exact English label 'Enzo Robotti', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Enzo Robotti. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Italy (shirt 16), club as printed Fiorentina; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "saul-malatrasi-1938",
@@ -193366,9 +193366,10 @@
     "country": "russia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1373172"
+      "https://www.wikidata.org/wiki/Q1373172",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1937-06-27 from Wikidata Q1373172 (exact English label 'Givi Chokheli', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Givi Chokheli. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1937-06-27 from Wikidata Q1373172 (exact English label 'Givi Chokheli', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Givi Chokheli. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Soviet Union (shirt 5), club as printed Dinamo Tbilisi; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "anatoly-krutikov-1933",
@@ -193402,9 +193403,10 @@
     "country": "russia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q529656"
+      "https://www.wikidata.org/wiki/Q529656",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1936-05-30 from Wikidata Q529656 (exact English label 'Slava Metreveli', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Slava Metreveli. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1936-05-30 from Wikidata Q529656 (exact English label 'Slava Metreveli', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Slava Metreveli. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Soviet Union (shirt 18), club as printed Torpedo Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "viktor-ponedelnik-1937",
@@ -193414,9 +193416,10 @@
     "country": "russia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q175695"
+      "https://www.wikidata.org/wiki/Q175695",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1937-05-22 from Wikidata Q175695 (exact English label 'Viktor Ponedelnik', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Viktor Ponedelnik. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1937-05-22 from Wikidata Q175695 (exact English label 'Viktor Ponedelnik', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Viktor Ponedelnik. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Soviet Union (shirt 19), club as printed SKA Rostov; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "mikheil-meskhi-1937",
@@ -193450,9 +193453,10 @@
     "country": "serbia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q980940"
+      "https://www.wikidata.org/wiki/Q980940",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1937-01-01 from Wikidata Q980940 (exact English label 'Vladimir Durković', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Vladimir Durković. Country as the team's country (nationality not read). Born staged as year only: two Wikidata dates (1937-11-06 and 1939-11-06 on the same item)."
+    "notes": "R-172: birth 1937-01-01 from Wikidata Q980940 (exact English label 'Vladimir Durković', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Vladimir Durković. Country as the team's country (nationality not read). Born staged as year only: two Wikidata dates (1937-11-06 and 1939-11-06 on the same item). R-173: 1962 World Cup squad of Yugoslavia (shirt 2), club as printed Red Star Belgrade; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "jovan-miladinovic-1939",
@@ -193474,9 +193478,10 @@
     "country": "serbia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q672616"
+      "https://www.wikidata.org/wiki/Q672616",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1939-12-08 from Wikidata Q672616 (exact English label 'Fahrudin Jusufi', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Fahrudin Jusufi. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1939-12-08 from Wikidata Q672616 (exact English label 'Fahrudin Jusufi', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Fahrudin Jusufi. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Yugoslavia (shirt 3), club as printed Partizan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "ante-zanetic-1936",
@@ -193522,9 +193527,10 @@
     "country": "serbia",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q2318901"
+      "https://www.wikidata.org/wiki/Q2318901",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
-    "notes": "R-172: birth 1938-03-08 from Wikidata Q2318901 (exact English label 'Milan Galić', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Milan Galić. Country as the team's country (nationality not read)."
+    "notes": "R-172: birth 1938-03-08 from Wikidata Q2318901 (exact English label 'Milan Galić', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Milan Galić. Country as the team's country (nationality not read). R-173: 1962 World Cup squad of Yugoslavia (shirt 10), club as printed Partizan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "bora-kostic-1930",
@@ -193537,5 +193543,2291 @@
       "https://www.wikidata.org/wiki/Q2344945"
     ],
     "notes": "R-172: birth 1930-06-14 from Wikidata Q2344945 (exact English label 'Bora Kostić', occupation footballer, birth year 1906 to 1944; club list not checked, namesakes excluded only by the year window). Printed in the XI as Bora Kostić. Country as the team's country (nationality not read)."
+  },
+  {
+    "id": "sergey-kotrikadze-1936",
+    "firstName": "Sergey",
+    "lastName": "Kotrikadze",
+    "born": "1936-08-09",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 3), club as printed Dinamo Tbilisi; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eduard-dubinski-1935",
+    "firstName": "Eduard",
+    "lastName": "Dubinski",
+    "born": "1935-04-06",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 4), club as printed CSKA Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "albert-shesternyov-1941",
+    "firstName": "Albert",
+    "lastName": "Shesternyov",
+    "born": "1941-06-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 8), club as printed CSKA Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikolai-manoshin-1938",
+    "firstName": "Nikolai",
+    "lastName": "Manoshin",
+    "born": "1938-03-06",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 9), club as printed Torpedo Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "yozhef-sabo-1940",
+    "firstName": "Yozhef",
+    "lastName": "Sabo",
+    "born": "1940-03-01",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 11), club as printed Dynamo Kyiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "valery-voronin-1939",
+    "firstName": "Valery",
+    "lastName": "Voronin",
+    "born": "1939-07-17",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 12), club as printed Torpedo Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "viktor-kanevski-1936",
+    "firstName": "Viktor",
+    "lastName": "Kanevski",
+    "born": "1936-10-03",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 15), club as printed Dynamo Kyiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "aleksei-mamykin-1936",
+    "firstName": "Aleksei",
+    "lastName": "Mamykin",
+    "born": "1936-02-29",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 16), club as printed CSKA Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mikhail-meskhi-1937",
+    "firstName": "Mikhail",
+    "lastName": "Meskhi",
+    "born": "1937-01-12",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 17), club as printed Dinamo Tbilisi; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "viktor-serebryanikov-1940",
+    "firstName": "Viktor",
+    "lastName": "Serebryanikov",
+    "born": "1940-03-29",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 20), club as printed Dynamo Kyiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "galimzyan-khusainov-1937",
+    "firstName": "Galimzyan",
+    "lastName": "Khusainov",
+    "born": "1937-06-27",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 21), club as printed Spartak Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "igor-chislenko-1939",
+    "firstName": "Igor",
+    "lastName": "Chislenko",
+    "born": "1939-09-08",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Soviet Union (shirt 22), club as printed Dynamo Moscow; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "milutin-soskic-1937",
+    "firstName": "Milutin",
+    "lastName": "Šoškić",
+    "born": "1937-12-31",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 1), club as printed Partizan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "petar-radakovic-1937",
+    "firstName": "Petar",
+    "lastName": "Radaković",
+    "born": "1937-02-22",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 4), club as printed Rijeka; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vlatko-markovic-1937",
+    "firstName": "Vlatko",
+    "lastName": "Marković",
+    "born": "1937-01-01",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 5), club as printed Dinamo Zagreb; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "andrija-ankovic-1937",
+    "firstName": "Andrija",
+    "lastName": "Anković",
+    "born": "1937-07-16",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 7), club as printed Hajduk Split; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "josip-skoblar-1941",
+    "firstName": "Josip",
+    "lastName": "Skoblar",
+    "born": "1941-03-12",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 11), club as printed OFK Belgrade; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "slavko-svinjarevic-1935",
+    "firstName": "Slavko",
+    "lastName": "Svinjarević",
+    "born": "1935-04-16",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 13), club as printed Vojvodina Novi Sad; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "zeljko-matus-1935",
+    "firstName": "Željko",
+    "lastName": "Matuš",
+    "born": "1935-08-09",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 15), club as printed Dinamo Zagreb; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "muhamed-mujic-1933",
+    "firstName": "Muhamed",
+    "lastName": "Mujić",
+    "born": "1933-04-25",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 16), club as printed Velež Mostar; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vojislav-melic-1940",
+    "firstName": "Vojislav",
+    "lastName": "Melić",
+    "born": "1940-01-05",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 17), club as printed Red Star Belgrade; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladica-kovacevic-1940",
+    "firstName": "Vladica",
+    "lastName": "Kovačević",
+    "born": "1940-01-07",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 18), club as printed Partizan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mirko-stojanovic-1939",
+    "firstName": "Mirko",
+    "lastName": "Stojanović",
+    "born": "1939-06-11",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 19), club as printed Dinamo Zagreb; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "zarko-nikolic-1938",
+    "firstName": "Žarko",
+    "lastName": "Nikolić",
+    "born": "1938-10-16",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 20), club as printed Vojvodina Novi Sad; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikola-stipic-1937",
+    "firstName": "Nikola",
+    "lastName": "Stipić",
+    "born": "1937-12-18",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 21), club as printed Red Star Belgrade; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "aleksandar-ivos-1931",
+    "firstName": "Aleksandar",
+    "lastName": "Ivoš",
+    "born": "1931-06-28",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Yugoslavia (shirt 22), club as printed Sloboda Tuzla; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "emilio-alvarez-1939",
+    "firstName": "Emilio",
+    "lastName": "Álvarez",
+    "born": "1939-02-10",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 3), club as printed Nacional; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-cubilla-1933",
+    "firstName": "Pedro",
+    "lastName": "Cubilla",
+    "born": "1933-05-25",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 6), club as printed Rampla Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "julio-cesar-cortes-1941",
+    "firstName": "Julio César",
+    "lastName": "Cortés",
+    "born": "1941-03-29",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 8), club as printed Sud América; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-soria-1935",
+    "firstName": "Rubén",
+    "lastName": "Soria",
+    "born": "1935-01-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 15), club as printed Cerro; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eliseo-alvarez-1940",
+    "firstName": "Eliseo",
+    "lastName": "Álvarez",
+    "born": "1940-08-09",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 18), club as printed Nacional; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ronald-langon-1939",
+    "firstName": "Ronald",
+    "lastName": "Langón",
+    "born": "1939-08-06",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 19), club as printed Defensor; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-silva-1940",
+    "firstName": "Héctor",
+    "lastName": "Silva",
+    "born": "1940-02-01",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 21), club as printed Danubio; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "achito-vivas-1934",
+    "firstName": "Achito",
+    "lastName": "Vivas",
+    "born": "1934-03-01",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 2), club as printed Deportivo Pereira; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anibal-alzate-1933",
+    "firstName": "Aníbal",
+    "lastName": "Alzate",
+    "born": "1933-01-31",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 4), club as printed Deportes Tolima; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jaime-gonzalez-1938",
+    "firstName": "Jaime",
+    "lastName": "González",
+    "born": "1938-04-01",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 5), club as printed América de Cali; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ignacio-calle-1931",
+    "firstName": "Ignacio",
+    "lastName": "Calle",
+    "born": "1931-08-21",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 6), club as printed Atlético Nacional; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-aponte-1939",
+    "firstName": "Carlos",
+    "lastName": "Aponte",
+    "born": "1939-01-24",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 7), club as printed Independiente Santa Fe; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-echeverry-1938",
+    "firstName": "Héctor",
+    "lastName": "Echeverry",
+    "born": "1938-04-10",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 8), club as printed Independiente Medellín; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rolando-serrano-1938",
+    "firstName": "Rolando",
+    "lastName": "Serrano",
+    "born": "1938-11-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 10), club as printed América de Cali; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-lopez-1939",
+    "firstName": "Óscar",
+    "lastName": "López",
+    "born": "1939-04-02",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 11), club as printed Once Caldas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hernando-tovar-1938",
+    "firstName": "Hernando",
+    "lastName": "Tovar",
+    "born": "1938-06-07",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 12), club as printed Independiente Santa Fe; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "german-aceros-1938",
+    "firstName": "Germán",
+    "lastName": "Aceros",
+    "born": "1938-09-30",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 13), club as printed Deportivo Cali; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-paz-1942",
+    "firstName": "Luis",
+    "lastName": "Paz",
+    "born": "1942-06-25",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 14), club as printed América de Cali; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcos-coll-1935",
+    "firstName": "Marcos",
+    "lastName": "Coll",
+    "born": "1935-08-23",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 15), club as printed América de Cali; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ignacio-perez-1934",
+    "firstName": "Ignacio",
+    "lastName": "Pérez",
+    "born": "1934-12-19",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 16), club as printed Once Caldas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marino-klinger-1936",
+    "firstName": "Marino",
+    "lastName": "Klinger",
+    "born": "1936-02-07",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 17), club as printed Millonarios; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "eusebio-escobar-1936",
+    "firstName": "Eusebio",
+    "lastName": "Escobar",
+    "born": "1936-07-02",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 18), club as printed Deportivo Pereira; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-rada-1937",
+    "firstName": "Antonio",
+    "lastName": "Rada",
+    "born": "1937-06-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 20), club as printed Deportivo Pereira; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-gonzalez-1937",
+    "firstName": "Héctor",
+    "lastName": "González",
+    "born": "1937-07-07",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 21), club as printed Independiente Santa Fe; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jairo-arias-1938",
+    "firstName": "Jairo",
+    "lastName": "Arias",
+    "born": "1938-11-02",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Colombia (shirt 22), club as printed Atlético Nacional; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hans-tilkowski-1935",
+    "firstName": "Hans",
+    "lastName": "Tilkowski",
+    "born": "1935-07-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 1), club as printed Westfalia Herne; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "willi-schulz-1938",
+    "firstName": "Willi",
+    "lastName": "Schulz",
+    "born": "1938-10-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 4), club as printed Schalke 04; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "helmut-haller-1939",
+    "firstName": "Helmut",
+    "lastName": "Haller",
+    "born": "1939-07-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 8), club as printed BC Augsburg; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "albert-brulls-1937",
+    "firstName": "Albert",
+    "lastName": "Brülls",
+    "born": "1937-03-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 10), club as printed Borussia Mönchengladbach; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hans-nowak-1937",
+    "firstName": "Hans",
+    "lastName": "Nowak",
+    "born": "1937-08-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 12), club as printed Schalke 04; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jurgen-kurbjuhn-1940",
+    "firstName": "Jürgen",
+    "lastName": "Kurbjuhn",
+    "born": "1940-07-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 13), club as printed Hamburger SV; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "willi-giesemann-1937",
+    "firstName": "Willi",
+    "lastName": "Giesemann",
+    "born": "1937-09-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 15), club as printed Bayern Munich; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gunther-herrmann-1939",
+    "firstName": "Günther",
+    "lastName": "Herrmann",
+    "born": "1939-09-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 18), club as printed Karlsruher SC; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "heinz-vollmar-1936",
+    "firstName": "Heinz",
+    "lastName": "Vollmar",
+    "born": "1936-04-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 20), club as printed 1. FC Saarbrücken; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "wolfgang-fahrian-1941",
+    "firstName": "Wolfgang",
+    "lastName": "Fahrian",
+    "born": "1941-05-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of West Germany (shirt 22), club as printed TSG Ulm; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-contreras-1938",
+    "firstName": "Carlos",
+    "lastName": "Contreras",
+    "born": "1938-10-07",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 5), club as printed Universidad de Chile; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "honorino-landa-1942",
+    "firstName": "Honorino",
+    "lastName": "Landa",
+    "born": "1942-06-01",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 9), club as printed Unión Española; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-fouilloux-1940",
+    "firstName": "Alberto",
+    "lastName": "Fouilloux",
+    "born": "1940-11-22",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 10), club as printed Universidad Católica; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "adan-godoy-1936",
+    "firstName": "Adán",
+    "lastName": "Godoy",
+    "born": "1936-11-26",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 12), club as printed Santiago Morning; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hugo-lepe-1940",
+    "firstName": "Hugo",
+    "lastName": "Lepe",
+    "born": "1940-04-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 14), club as printed Santiago Morning; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "manuel-rodriguez-1938",
+    "firstName": "Manuel",
+    "lastName": "Rodríguez",
+    "born": "1938-01-18",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 15), club as printed Unión Española; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "humberto-cruz-1939",
+    "firstName": "Humberto",
+    "lastName": "Cruz",
+    "born": "1939-12-08",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 16), club as printed Santiago Morning; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "braulio-musso-1930",
+    "firstName": "Braulio",
+    "lastName": "Musso",
+    "born": "1930-03-08",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 19), club as printed Universidad de Chile; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlos-campos-1937",
+    "firstName": "Carlos",
+    "lastName": "Campos",
+    "born": "1937-02-14",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 20), club as printed Universidad de Chile; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "manuel-astorga-1937",
+    "firstName": "Manuel",
+    "lastName": "Astorga",
+    "born": "1937-05-15",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Chile (shirt 22), club as printed Universidad de Chile; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "lorenzo-buffon-1929",
+    "firstName": "Lorenzo",
+    "lastName": "Buffon",
+    "born": "1929-12-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 1), club as printed Internazionale; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giacomo-losi-1935",
+    "firstName": "Giacomo",
+    "lastName": "Losi",
+    "born": "1935-11-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 2), club as printed Roma; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "sandro-salvadore-1939",
+    "firstName": "Sandro",
+    "lastName": "Salvadore",
+    "born": "1939-11-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 4), club as printed Milan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giovanni-trapattoni-1939",
+    "firstName": "Giovanni",
+    "lastName": "Trapattoni",
+    "born": "1939-03-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 6), club as printed Milan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bruno-mora-1937",
+    "firstName": "Bruno",
+    "lastName": "Mora",
+    "born": "1937-03-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 7), club as printed Juventus; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giampaolo-menichelli-1938",
+    "firstName": "Giampaolo",
+    "lastName": "Menichelli",
+    "born": "1938-06-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 11), club as printed Roma; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "carlo-mattrel-1937",
+    "firstName": "Carlo",
+    "lastName": "Mattrel",
+    "born": "1937-04-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 12), club as printed Palermo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gianni-rivera-1943",
+    "firstName": "Gianni",
+    "lastName": "Rivera",
+    "born": "1943-08-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 14), club as printed Milan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "angelo-sormani-1939",
+    "firstName": "Angelo",
+    "lastName": "Sormani",
+    "born": "1939-07-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 15), club as printed Mantova; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ezio-pascutti-1937",
+    "firstName": "Ezio",
+    "lastName": "Pascutti",
+    "born": "1937-06-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 17), club as printed Bologna; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-david-1934",
+    "firstName": "Mario",
+    "lastName": "David",
+    "born": "1934-01-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 18), club as printed Milan; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "francesco-janich-1937",
+    "firstName": "Francesco",
+    "lastName": "Janich",
+    "born": "1937-03-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 19), club as printed Bologna; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "paride-tumburus-1939",
+    "firstName": "Paride",
+    "lastName": "Tumburus",
+    "born": "1939-03-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 20), club as printed Bologna; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giorgio-ferrini-1939",
+    "firstName": "Giorgio",
+    "lastName": "Ferrini",
+    "born": "1939-08-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 21), club as printed Torino; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "giacomo-bulgarelli-1940",
+    "firstName": "Giacomo",
+    "lastName": "Bulgarelli",
+    "born": "1940-10-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Italy (shirt 22), club as printed Bologna; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "karl-elsener-1934",
+    "firstName": "Karl",
+    "lastName": "Elsener",
+    "born": "1934-08-13",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 1), club as printed Grasshopper; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-permunian-1930",
+    "firstName": "Antonio",
+    "lastName": "Permunian",
+    "born": "1930-08-15",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 2), club as printed Luzern; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kurt-stettler-1932",
+    "firstName": "Kurt",
+    "lastName": "Stettler",
+    "born": "1932-08-21",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 3), club as printed Basel; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fritz-morf-1928",
+    "firstName": "Fritz",
+    "lastName": "Morf",
+    "born": "1928-01-29",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 5), club as printed Grenchen; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "peter-rosch-1930",
+    "firstName": "Peter",
+    "lastName": "Rösch",
+    "born": "1930-09-15",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 6), club as printed Servette; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "heinz-schneiter-1935",
+    "firstName": "Heinz",
+    "lastName": "Schneiter",
+    "born": "1935-04-12",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 7), club as printed Young Boys; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ely-tacchella-1936",
+    "firstName": "Ely",
+    "lastName": "Tacchella",
+    "born": "1936-05-25",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 8), club as printed Lausanne-Sport; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "andre-grobety-1933",
+    "firstName": "André",
+    "lastName": "Grobéty",
+    "born": "1933-06-22",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 9), club as printed Lausanne-Sport; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "fritz-kehl-1937",
+    "firstName": "Fritz",
+    "lastName": "Kehl",
+    "born": "1937-07-12",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 10), club as printed Zürich; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcel-vonlanthen-1933",
+    "firstName": "Marcel",
+    "lastName": "Vonlanthen",
+    "born": "1933-09-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 12), club as printed Lausanne-Sport; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hans-weber-1934",
+    "firstName": "Hans",
+    "lastName": "Weber",
+    "born": "1934-09-08",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 13), club as printed Basel; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "anton-allemann-1936",
+    "firstName": "Anton",
+    "lastName": "Allemann",
+    "born": "1936-01-06",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 14), club as printed Mantova; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "richard-durr-1938",
+    "firstName": "Richard",
+    "lastName": "Dürr",
+    "born": "1938-12-01",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 16), club as printed Lausanne-Sport; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "philippe-pottier-1938",
+    "firstName": "Philippe",
+    "lastName": "Pottier",
+    "born": "1938-07-09",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 18), club as printed Stade Français; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gilbert-rey-1930",
+    "firstName": "Gilbert",
+    "lastName": "Rey",
+    "born": "1930-10-30",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 19), club as printed Lausanne-Sport; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rolf-wuthrich-1938",
+    "firstName": "Rolf",
+    "lastName": "Wüthrich",
+    "born": "1938-09-04",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 21), club as printed Servette; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "roberto-frigerio-1938",
+    "firstName": "Roberto",
+    "lastName": "Frigerio",
+    "born": "1938-05-16",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Switzerland (shirt 22), club as printed La Chaux-de-Fonds; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jair-marinho-1936",
+    "firstName": "Jair",
+    "lastName": "Marinho",
+    "born": "1936-07-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 12), club as printed Fluminense; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jurandir-1940",
+    "firstName": "",
+    "lastName": "Jurandir",
+    "born": "1940-11-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 14), club as printed São Paulo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Jurandir"
+  },
+  {
+    "id": "altair-1938",
+    "firstName": "",
+    "lastName": "Altair",
+    "born": "1938-01-21",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 15), club as printed Fluminense; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Altair"
+  },
+  {
+    "id": "zequinha-1934",
+    "firstName": "",
+    "lastName": "Zequinha",
+    "born": "1934-11-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 16), club as printed Palmeiras; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Zequinha"
+  },
+  {
+    "id": "jair-da-costa-1940",
+    "firstName": "Jair",
+    "lastName": "da Costa",
+    "born": "1940-07-09",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 18), club as printed Portuguesa; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "amarildo-1939",
+    "firstName": "",
+    "lastName": "Amarildo",
+    "born": "1939-06-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Brazil (shirt 20), club as printed Botafogo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Amarildo"
+  },
+  {
+    "id": "jan-lala-1936",
+    "firstName": "Jan",
+    "lastName": "Lála",
+    "born": "1936-09-10",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 2), club as printed Dynamo Praha; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jozef-stibranyi-1940",
+    "firstName": "Jozef",
+    "lastName": "Štibrányi",
+    "born": "1940-04-11",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 7), club as printed Spartak Trnava; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jozef-adamec-1942",
+    "firstName": "Jozef",
+    "lastName": "Adamec",
+    "born": "1942-02-26",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 10), club as printed Dukla Prague; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "josef-jelinek-1941",
+    "firstName": "Josef",
+    "lastName": "Jelínek",
+    "born": "1941-01-09",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 11), club as printed Dukla Prague; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jiri-tichy-1933",
+    "firstName": "Jiří",
+    "lastName": "Tichý",
+    "born": "1933-12-06",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 12), club as printed TJ Slovnaft Bratislava; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "frantisek-schmucker-1940",
+    "firstName": "František",
+    "lastName": "Schmucker",
+    "born": "1940-01-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 13), club as printed RH Brno; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vaclav-masek-1941",
+    "firstName": "Václav",
+    "lastName": "Mašek",
+    "born": "1941-03-21",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 14), club as printed Spartak Praha Sokolovo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "vladimir-kos-1935",
+    "firstName": "Vladimír",
+    "lastName": "Kos",
+    "born": "1935-08-09",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 15), club as printed CKD Praha; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "tomas-pospichal-1936",
+    "firstName": "Tomáš",
+    "lastName": "Pospíchal",
+    "born": "1936-06-26",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 17), club as printed Baník Ostrava; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "josef-kadraba-1933",
+    "firstName": "Josef",
+    "lastName": "Kadraba",
+    "born": "1933-09-29",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 18), club as printed SONP Kladno; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "andrej-kvasnak-1936",
+    "firstName": "Andrej",
+    "lastName": "Kvašňák",
+    "born": "1936-05-19",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 19), club as printed Spartak Praha Sokolovo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pavel-kouba-1938",
+    "firstName": "Pavel",
+    "lastName": "Kouba",
+    "born": "1938-09-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 21), club as printed Dukla Prague; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "jozef-bomba-1939",
+    "firstName": "Jozef",
+    "lastName": "Bomba",
+    "born": "1939-03-30",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Czechoslovakia (shirt 22), club as printed Tatran Prešov; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alfredo-del-aguila-1935",
+    "firstName": "Alfredo",
+    "lastName": "del Águila",
+    "born": "1935-01-03",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 7), club as printed Toluca; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-hernandez-1935",
+    "firstName": "Héctor",
+    "lastName": "Hernández",
+    "born": "1935-12-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 9), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "guillermo-ortiz-camargo-1939",
+    "firstName": "Guillermo",
+    "lastName": "Ortiz Camargo",
+    "born": "1939-06-25",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 10), club as printed Necaxa; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "isidoro-diaz-1940",
+    "firstName": "Isidoro",
+    "lastName": "Díaz",
+    "born": "1940-03-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 11), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "arturo-chaires-1937",
+    "firstName": "Arturo",
+    "lastName": "Chaires",
+    "born": "1937-03-14",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 13), club as printed Guadalajara; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "pedro-romero-1937",
+    "firstName": "Pedro",
+    "lastName": "Romero",
+    "born": "1937-04-12",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 14), club as printed Toluca; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ignacio-jauregui-1938",
+    "firstName": "Ignacio",
+    "lastName": "Jáuregui",
+    "born": "1938-07-31",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 15), club as printed Atlas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "salvador-farfan-1932",
+    "firstName": "Salvador",
+    "lastName": "Farfán",
+    "born": "1932-06-22",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 16), club as printed Atlante; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "felipe-ruvalcaba-1941",
+    "firstName": "Felipe",
+    "lastName": "Ruvalcaba",
+    "born": "1941-02-16",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 17), club as printed Oro; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-jasso-1935",
+    "firstName": "Antonio",
+    "lastName": "Jasso",
+    "born": "1935-03-11",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 19), club as printed América; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "mario-velarde-1940",
+    "firstName": "Mario",
+    "lastName": "Velarde",
+    "born": "1940-03-29",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 20), club as printed Necaxa; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-baeza-1938",
+    "firstName": "Alberto",
+    "lastName": "Baeza",
+    "born": "1938-12-06",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 21), club as printed Necaxa; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antonio-mota-1939",
+    "firstName": "Antonio",
+    "lastName": "Mota",
+    "born": "1939-01-26",
+    "country": "mexico",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Mexico (shirt 22), club as printed Oro; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "salvador-sadurni-1941",
+    "firstName": "Salvador",
+    "lastName": "Sadurní",
+    "born": "1941-04-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Spain (shirt 2), club as printed Barcelona; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "luis-maria-echeberria-1940",
+    "firstName": "Luis María",
+    "lastName": "Echeberría",
+    "born": "1940-03-24",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Spain (shirt 7), club as printed Atlético Bilbao; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "severino-reija-1938",
+    "firstName": "Severino",
+    "lastName": "Reija",
+    "born": "1938-11-25",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Spain (shirt 16), club as printed Zaragoza; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rodri-1934",
+    "firstName": "",
+    "lastName": "Rodri",
+    "born": "1934-03-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Spain (shirt 17), club as printed Barcelona; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Rodri"
+  },
+  {
+    "id": "adelardo-1939",
+    "firstName": "",
+    "lastName": "Adelardo",
+    "born": "1939-09-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Spain (shirt 18), club as printed Atlético Madrid; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "knownAs": "Adelardo"
+  },
+  {
+    "id": "kalman-meszoly-1941",
+    "firstName": "Kálmán",
+    "lastName": "Mészöly",
+    "born": "1941-07-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 3), club as printed Vasas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "erno-solymosi-1940",
+    "firstName": "Ernő",
+    "lastName": "Solymosi",
+    "born": "1940-09-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 5), club as printed Újpest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "janos-gorocs-1939",
+    "firstName": "János",
+    "lastName": "Göröcs",
+    "born": "1939-05-08",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 8), club as printed Újpest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "florian-albert-1941",
+    "firstName": "Flórián",
+    "lastName": "Albert",
+    "born": "1941-09-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 9), club as printed Ferencváros; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kalman-sovari-1940",
+    "firstName": "Kálmán",
+    "lastName": "Sóvári",
+    "born": "1940-12-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 12), club as printed Újpest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kalman-ihasz-1941",
+    "firstName": "Kálmán",
+    "lastName": "Ihász",
+    "born": "1941-03-06",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 13), club as printed Vasas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "istvan-nagy-1939",
+    "firstName": "István",
+    "lastName": "Nagy",
+    "born": "1939-04-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 14), club as printed MTK Budapest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "janos-mencel-1941",
+    "firstName": "János",
+    "lastName": "Mencel",
+    "born": "1941-12-14",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 15), club as printed Salgótarján; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "janos-farkas-1942",
+    "firstName": "János",
+    "lastName": "Farkas",
+    "born": "1942-03-27",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 16), club as printed Vasas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "gyula-rakosi-1938",
+    "firstName": "Gyula",
+    "lastName": "Rákosi",
+    "born": "1938-10-09",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 17), club as printed Ferencváros; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "bela-kuharszki-1940",
+    "firstName": "Béla",
+    "lastName": "Kuharszki",
+    "born": "1940-04-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 19), club as printed Újpest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "laszlo-bodor-1933",
+    "firstName": "László",
+    "lastName": "Bödör",
+    "born": "1933-08-17",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 20), club as printed MTK Budapest; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "antal-szentmihalyi-1939",
+    "firstName": "Antal",
+    "lastName": "Szentmihályi",
+    "born": "1939-06-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Hungary (shirt 21), club as printed Vasas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "silvio-marzolini-1940",
+    "firstName": "Silvio",
+    "lastName": "Marzolini",
+    "born": "1940-10-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 3), club as printed Boca Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-sainz-1937",
+    "firstName": "Alberto",
+    "lastName": "Sainz",
+    "born": "1937-12-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 4), club as printed River Plate; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "federico-sacchi-1936",
+    "firstName": "Federico",
+    "lastName": "Sacchi",
+    "born": "1936-08-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 5), club as printed Racing Club; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "raul-paez-1937",
+    "firstName": "Raúl",
+    "lastName": "Páez",
+    "born": "1937-05-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 6), club as printed San Lorenzo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "martin-pando-1934",
+    "firstName": "Martín",
+    "lastName": "Pando",
+    "born": "1934-12-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 8), club as printed River Plate; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "marcelo-pagani-1941",
+    "firstName": "Marcelo",
+    "lastName": "Pagani",
+    "born": "1941-08-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 9), club as printed River Plate; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-rossi-1930",
+    "firstName": "Oscar",
+    "lastName": "Rossi",
+    "born": "1930-07-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 13), club as printed San Lorenzo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-mariotti-1935",
+    "firstName": "Alberto",
+    "lastName": "Mariotti",
+    "born": "1935-08-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 14), club as printed San Lorenzo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ruben-navarro-1933",
+    "firstName": "Rubén",
+    "lastName": "Navarro",
+    "born": "1933-03-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 15), club as printed Independiente; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "rafael-albrecht-1941",
+    "firstName": "Rafael",
+    "lastName": "Albrecht",
+    "born": "1941-08-28",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 17), club as printed Estudiantes (LP); birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "juan-carlos-oleniak-1942",
+    "firstName": "Juan Carlos",
+    "lastName": "Oleniak",
+    "born": "1942-03-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 20), club as printed Argentinos Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ramon-abeledo-1937",
+    "firstName": "Ramón",
+    "lastName": "Abeledo",
+    "born": "1937-04-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 21), club as printed Independiente; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alberto-gonzalez-1941",
+    "firstName": "Alberto",
+    "lastName": "González",
+    "born": "1941-08-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 22), club as printed Boca Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-naydenov-1931",
+    "firstName": "Georgi",
+    "lastName": "Naydenov",
+    "born": "1931-12-21",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 1), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "kiril-rakarov-1932",
+    "firstName": "Kiril",
+    "lastName": "Rakarov",
+    "born": "1932-05-24",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 2), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-dimitrov-1935",
+    "firstName": "Ivan",
+    "lastName": "Dimitrov",
+    "born": "1935-05-14",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 3), club as printed Lokomotiv Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "stoyan-kitov-1938",
+    "firstName": "Stoyan",
+    "lastName": "Kitov",
+    "born": "1938-08-27",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 4), club as printed Spartak Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-kostov-1936",
+    "firstName": "Dimitar",
+    "lastName": "Kostov",
+    "born": "1936-07-26",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 5), club as printed Slavia Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikola-kovachev-1934",
+    "firstName": "Nikola",
+    "lastName": "Kovachev",
+    "born": "1934-06-04",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 6), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "todor-diev-1934",
+    "firstName": "Todor",
+    "lastName": "Diev",
+    "born": "1934-01-28",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 7), club as printed Spartak Plovdiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-dimov-1937",
+    "firstName": "Dimitar",
+    "lastName": "Dimov",
+    "born": "1937-12-13",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 8), club as printed Spartak Plovdiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hristo-iliev-1936",
+    "firstName": "Hristo",
+    "lastName": "Iliev",
+    "born": "1936-05-11",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 9), club as printed Levski Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-kolev-1930",
+    "firstName": "Ivan",
+    "lastName": "Kolev",
+    "born": "1930-11-01",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 10), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dimitar-yakimov-1941",
+    "firstName": "Dimitar",
+    "lastName": "Yakimov",
+    "born": "1941-07-12",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 11), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dobromir-zhechev-1942",
+    "firstName": "Dobromir",
+    "lastName": "Zhechev",
+    "born": "1942-11-12",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 12), club as printed Spartak Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "petar-velichkov-1940",
+    "firstName": "Petar",
+    "lastName": "Velichkov",
+    "born": "1940-08-08",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 13), club as printed Slavia Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-sokolov-1942",
+    "firstName": "Georgi",
+    "lastName": "Sokolov",
+    "born": "1942-06-19",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 14), club as printed Levski Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-asparuhov-1943",
+    "firstName": "Georgi",
+    "lastName": "Asparuhov",
+    "born": "1943-05-04",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 15), club as printed Botev Plovdiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "aleksandar-kostov-1938",
+    "firstName": "Aleksandar",
+    "lastName": "Kostov",
+    "born": "1938-03-05",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 16), club as printed Levski Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "panteley-dimitrov-1940",
+    "firstName": "Panteley",
+    "lastName": "Dimitrov",
+    "born": "1940-11-02",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 17), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "ivan-ivanov-1942",
+    "firstName": "Ivan",
+    "lastName": "Ivanov",
+    "born": "1942-01-01",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 18), club as printed Cherno More; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "dinko-dermendzhiev-1941",
+    "firstName": "Dinko",
+    "lastName": "Dermendzhiev",
+    "born": "1941-06-02",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 19), club as printed Botev Plovdiv; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "nikola-parshanov-1934",
+    "firstName": "Nikola",
+    "lastName": "Parshanov",
+    "born": "1934-02-16",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 20), club as printed Spartak Pleven; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "panayot-panayotov-1930",
+    "firstName": "Panayot",
+    "lastName": "Panayotov",
+    "born": "1930-12-30",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 21), club as printed CDNA Sofia; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "georgi-dimitrov-1931",
+    "firstName": "Georgi",
+    "lastName": "Dimitrov",
+    "born": "1931-05-01",
+    "country": "bulgaria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Bulgaria (shirt 22), club as printed Cherno More; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "alan-peacock-1937",
+    "firstName": "Alan",
+    "lastName": "Peacock",
+    "born": "1937-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of England (shirt 19), club as printed Middlesbrough; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "george-eastham-1936",
+    "firstName": "George",
+    "lastName": "Eastham",
+    "born": "1936-09-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of England (shirt 20), club as printed Arsenal; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   }
 ]

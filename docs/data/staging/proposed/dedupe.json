@@ -3939,5 +3939,15 @@
     ],
     "notes": "PM (R-171 flag): same Partick Thistle / Scotland 1954 man; birth 23 Oct 1931 (Wikidata) vs 25 Oct (1954 squads page) - kept Wikidata.",
     "applied": true
+  },
+  {
+    "keep": "omar-sivori-1935",
+    "drop": "sivori-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori"
+    ],
+    "notes": "PM (R-173 flag): same man, born 2 Oct 1935, River Plate to Juventus 1957.",
+    "applied": true
   }
 ]

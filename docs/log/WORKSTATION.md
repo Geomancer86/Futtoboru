@@ -498,3 +498,4 @@
 - 2026-12-02 · MERGE · R-171 @ e836344a, folded; Mathers duplicate merged · Scotland/Wales/Ireland 1958-62; validate 0 errors. CLAIM R-174 rest of the world 1958-62.
 - 2026-12-02 · MERGE · R-174 @ aae06f47, folded · rest of the world 1958-62; validate 0 errors. CLAIM R-175 England 1962-66.
 - 2026-12-02 · MERGE · R-172 @ 7dc07182 (partial), folded · continental Europe 1958-62; validate 0 errors. CLAIM R-176 continental Europe 1962-66.
+- 2026-12-02 · MERGE · R-173 @ 1e70f476, folded (6 corrections); Sívori duplicate merged · 1962 World Cup; validate 0 errors. CLAIM R-177 South America 1963-66.
