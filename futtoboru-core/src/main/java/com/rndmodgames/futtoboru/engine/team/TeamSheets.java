@@ -8,6 +8,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeChange;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -15,6 +16,7 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeNight;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -180,10 +182,17 @@ public final class TeamSheets {
             club.setTeamSheet(frozen.copy());
         }
         frozen.setClubId(club.getId());
+        // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
+        CommitteeChange change = CommitteeNight.evaluate(club, frozen,
+                match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null,
+                root, matchKey(match));
+        CommitteeNight.apply(frozen, change);
         if (home) {
             match.setHomeSheet(frozen);
+            match.setHomeCommitteeChange(change);
         } else {
             match.setAwaySheet(frozen);
+            match.setAwayCommitteeChange(change);
         }
         return frozen;
     }

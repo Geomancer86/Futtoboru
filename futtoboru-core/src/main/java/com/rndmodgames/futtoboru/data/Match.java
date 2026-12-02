@@ -76,6 +76,9 @@ public class Match implements Serializable {
     // PT-C02b: why the match went as it did, per side (MatchWhy cause codes; optional, null before)
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
+    // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
+    private CommitteeChange homeCommitteeChange;
+    private CommitteeChange awayCommitteeChange;
 
     // Basic attendance stats to avoid overselling a Match
     private Integer attendance = 0;
@@ -257,6 +260,24 @@ public class Match implements Serializable {
 
     public void setAwayInjuries(java.util.List<MatchInjury> awayInjuries) {
         this.awayInjuries = awayInjuries;
+    }
+
+    /** D36-8a: the place the committee changed on the home side's sheet at kick-off; null when none. */
+    public CommitteeChange getHomeCommitteeChange() {
+        return homeCommitteeChange;
+    }
+
+    public void setHomeCommitteeChange(CommitteeChange homeCommitteeChange) {
+        this.homeCommitteeChange = homeCommitteeChange;
+    }
+
+    /** D36-8a: the place the committee changed on the away side's sheet at kick-off; null when none. */
+    public CommitteeChange getAwayCommitteeChange() {
+        return awayCommitteeChange;
+    }
+
+    public void setAwayCommitteeChange(CommitteeChange awayCommitteeChange) {
+        this.awayCommitteeChange = awayCommitteeChange;
     }
 
     /** PT-C02b: the home side's cause codes ({@code MatchWhy}); null for a match recorded before them. */
