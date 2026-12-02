@@ -1,0 +1,2041 @@
+[
+ {
+  "id": "press-2006-2006-07-champions-league-first-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-08-31",
+  "effective": "2006-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "armenia",
+    "azerbaijan",
+    "belarus",
+    "bosnia-and-herzegovina",
+    "estonia",
+    "georgia",
+    "iceland",
+    "kazakhstan",
+    "latvia",
+    "lithuania",
+    "luxembourg",
+    "malta",
+    "moldova",
+    "north-macedonia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-first-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League first qualifying round (8 of 11 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Elbasani v Ekranas: leg 1 1-0, leg 2 0-3, aggregate 1-3; TVMK v FH: leg 1 2-3, leg 2 1-1, aggregate 3-4; Liepājas Metalurgs v Aktobe: leg 1 1-0, leg 2 1-1, aggregate 2-1; Sioni Bolnisi v Baku: leg 1 2-0, leg 2 0-1, aggregate 2-1; F91 Dudelange v Rabotnicki: leg 1 0-1, leg 2 0-0, aggregate 0-1; Shakhtyor Soligorsk v Široki Brijeg: leg 1 0-1, leg 2 0-1, aggregate 0-2; Birkirkara v B36: leg 1 0-3, leg 2 2-2, aggregate 2-5; Pyunik v Sheriff Tiraspol: leg 1 0-0, leg 2 0-2, aggregate 0-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-second-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-08-31",
+  "effective": "2006-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "bulgaria",
+    "croatia",
+    "czech-republic",
+    "denmark",
+    "finland",
+    "georgia",
+    "hungary",
+    "iceland",
+    "latvia",
+    "lithuania",
+    "moldova",
+    "north-macedonia",
+    "norway",
+    "poland",
+    "romania",
+    "russia",
+    "slovakia",
+    "slovenia",
+    "sweden",
+    "switzerland",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-second-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League second qualifying round (12 of 14 ties staged; 2 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: HIT Gorica v Steaua București: leg 1 0-2, leg 2 0-3, aggregate 0-5; Levski Sofia v Sioni Bolnisi: leg 1 2-0, leg 2 2-0, aggregate 4-0; Zürich v Red Bull Salzburg: leg 1 2-1, leg 2 0-2, aggregate 2-3; Djurgårdens IF v Ružomberok: leg 1 1-0, leg 2 1-3, aggregate 2-3; Debrecen v Rabotnicki: leg 1 1-1, leg 2 1-4, aggregate 2-5; Fenerbahçe v B36: leg 1 4-0, leg 2 5-0, aggregate 9-0; Mladá Boleslav v Vålerenga: leg 1 3-1, leg 2 2-2, aggregate 5-3; Sheriff Tiraspol v Spartak Moscow: leg 1 1-1, leg 2 0-0, aggregate 1-1 (Spartak Moscow on away goals); Liepājas Metalurgs v Dynamo Kyiv: leg 1 1-4, leg 2 0-4, aggregate 1-8; FH v Legia Warsaw: leg 1 0-1, leg 2 0-2, aggregate 0-3; Copenhagen v MYPA: leg 1 2-0, leg 2 2-2, aggregate 4-2; Ekranas v Dinamo Zagreb: leg 1 1-4, leg 2 2-5, aggregate 3-9. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-third-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-08-31",
+  "effective": "2006-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "belgium",
+    "bulgaria",
+    "czech-republic",
+    "denmark",
+    "france",
+    "germany",
+    "italy",
+    "netherlands",
+    "north-macedonia",
+    "poland",
+    "portugal",
+    "romania",
+    "russia",
+    "serbia",
+    "slovakia",
+    "spain",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-third-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League third qualifying round (13 of 16 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Slovan Liberec v Spartak Moscow: leg 1 0-0, leg 2 1-2, aggregate 1-2; Shakhtar Donetsk v Legia Warsaw: leg 1 1-0, leg 2 3-2, aggregate 4-2; Red Bull Salzburg v Valencia: leg 1 1-0, leg 2 0-3, aggregate 1-3; Levski Sofia v Chievo: leg 1 2-0, leg 2 2-2, aggregate 4-2; CSKA Moscow v Ružomberok: leg 1 3-0, leg 2 2-0, aggregate 5-0; Milan v Red Star Belgrade: leg 1 1-0, leg 2 2-1, aggregate 3-1; Galatasaray v Mladá Boleslav: leg 1 5-2, leg 2 1-1, aggregate 6-3; Standard Liège v Steaua București: leg 1 2-2, leg 2 1-2, aggregate 3-4; Austria Wien v Benfica: leg 1 1-1, leg 2 0-3, aggregate 1-4; Copenhagen v Ajax: leg 1 1-2, leg 2 2-0, aggregate 3-2; Hamburger SV v Osasuna: leg 1 0-0, leg 2 1-1, aggregate 1-1 (Hamburger SV on away goals); Dynamo Kyiv v Fenerbahçe: leg 1 3-1, leg 2 2-2, aggregate 5-3; Lille v Rabotnicki: leg 1 3-0, leg 2 1-0, aggregate 4-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bulgaria",
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Barcelona 2-0 Werder Bremen; Barcelona 5-0 Levski Sofia; Werder Bremen 1-1 Barcelona; Werder Bremen 2-0 Levski Sofia; Levski Sofia 0-2 Barcelona; Levski Sofia 0-3 Werder Bremen. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "italy",
+    "portugal",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group B: 12 matches staged, scores home-away as printed: Bayern Munich 1-1 Internazionale; Bayern Munich 4-0 Spartak Moscow; Bayern Munich 0-0 Sporting CP; Internazionale 0-2 Bayern Munich; Internazionale 2-1 Spartak Moscow; Internazionale 1-0 Sporting CP; Spartak Moscow 2-2 Bayern Munich; Spartak Moscow 0-1 Internazionale; Spartak Moscow 1-1 Sporting CP; Sporting CP 0-1 Bayern Munich; Sporting CP 1-0 Internazionale; Sporting CP 1-3 Spartak Moscow. Table (P W-D-L GF-GA pts, recomputed): Bayern Munich 6 3-3-0 10-3 12 pts; Internazionale 6 3-1-2 5-5 10 pts; Spartak Moscow 6 1-2-3 7-11 5 pts; Sporting CP 6 1-2-3 3-6 5 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "netherlands",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group C: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: PSV Eindhoven 1-3 Bordeaux; PSV Eindhoven 2-0 Galatasaray; Bordeaux 0-1 PSV Eindhoven; Bordeaux 3-1 Galatasaray; Galatasaray 1-2 PSV Eindhoven; Galatasaray 0-0 Bordeaux. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "greece",
+    "italy",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group D: 12 matches staged, scores home-away as printed: Valencia 2-1 Roma; Valencia 2-0 Shakhtar Donetsk; Valencia 2-0 Olympiacos; Roma 1-0 Valencia; Roma 4-0 Shakhtar Donetsk; Roma 1-1 Olympiacos; Shakhtar Donetsk 2-2 Valencia; Shakhtar Donetsk 1-0 Roma; Shakhtar Donetsk 2-2 Olympiacos; Olympiacos 2-4 Valencia; Olympiacos 0-1 Roma; Olympiacos 1-1 Shakhtar Donetsk. Table (P W-D-L GF-GA pts, recomputed): Valencia 6 4-1-1 12-6 13 pts; Roma 6 3-1-2 8-4 10 pts; Shakhtar Donetsk 6 1-3-2 6-11 6 pts; Olympiacos 6 0-3-3 6-11 3 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "romania",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group E: 12 matches staged, scores home-away as printed: Lyon 2-0 Real Madrid; Lyon 1-1 Steaua București; Lyon 1-0 Dynamo Kyiv; Real Madrid 2-2 Lyon; Real Madrid 1-0 Steaua București; Real Madrid 5-1 Dynamo Kyiv; Steaua București 0-3 Lyon; Steaua București 1-4 Real Madrid; Steaua București 1-1 Dynamo Kyiv; Dynamo Kyiv 0-3 Lyon; Dynamo Kyiv 2-2 Real Madrid; Dynamo Kyiv 1-4 Steaua București. Table (P W-D-L GF-GA pts, recomputed): Lyon 6 4-2-0 12-3 14 pts; Real Madrid 6 3-2-1 14-8 11 pts; Steaua București 6 1-2-3 7-11 5 pts; Dynamo Kyiv 6 0-2-4 5-16 2 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group F: the group has an English, Scottish, Welsh or Irish club, so only the 2 matches between the other clubs are staged (no table), scores home-away as printed: Benfica 3-1 Copenhagen; Copenhagen 0-0 Benfica. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "portugal",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group G: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Porto 0-0 CSKA Moscow; Porto 4-1 Hamburger SV; CSKA Moscow 0-2 Porto; CSKA Moscow 1-0 Hamburger SV; Hamburger SV 1-3 Porto; Hamburger SV 3-2 CSKA Moscow. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2006-2006-07-champions-league-group-h",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belgium",
+    "france",
+    "greece",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-2006-07-champions-league-group-h",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League group stage, group H: 12 matches staged, scores home-away as printed: Milan 0-2 Lille; Milan 3-0 AEK Athens; Milan 4-1 Anderlecht; Lille 0-0 Milan; Lille 3-1 AEK Athens; Lille 2-2 Anderlecht; AEK Athens 1-0 Milan; AEK Athens 1-0 Lille; AEK Athens 1-1 Anderlecht; Anderlecht 0-1 Milan; Anderlecht 1-1 Lille; Anderlecht 2-2 AEK Athens. Table (P W-D-L GF-GA pts, recomputed): Milan 6 3-1-2 8-4 10 pts; Lille 6 2-3-1 8-5 9 pts; AEK Athens 6 2-2-2 6-9 8 pts; Anderlecht 6 0-4-2 7-11 4 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2006-07-champions-league-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2006-07-champions-league-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League round of 16 (3 of 8 ties staged; 5 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Real Madrid v Bayern Munich: leg 1 3-2, leg 2 1-2, aggregate 4-4 (Bayern Munich on away goals); Internazionale v Valencia: leg 1 2-2, leg 2 0-0, aggregate 2-2 (Valencia on away goals); Lyon v Roma: leg 1 0-0, leg 2 0-2, aggregate 0-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2006-07-champions-league-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2006-07-champions-league-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006%E2%80%9307_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2006-07 Champions League quarter-finals (1 of 1 ties staged; 0 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Milan v Bayern Munich: leg 1 2-2, leg 2 2-0, aggregate 4-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-first-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-08-31",
+  "effective": "2007-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "andorra",
+    "azerbaijan",
+    "belarus",
+    "bosnia-and-herzegovina",
+    "croatia",
+    "cyprus",
+    "estonia",
+    "finland",
+    "georgia",
+    "iceland",
+    "kazakhstan",
+    "lithuania",
+    "luxembourg",
+    "malta",
+    "moldova",
+    "montenegro",
+    "north-macedonia",
+    "san-marino",
+    "slovakia",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-first-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League first qualifying round (11 of 14 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Khazar Lankaran v Dinamo Zagreb: leg 1 1-1, leg 2 1-3, aggregate 2-4; APOEL v BATE Borisov: leg 1 2-0, leg 2 0-3, aggregate 2-3; Sheriff Tiraspol v Rànger's: leg 1 2-0, leg 2 3-0, aggregate 5-0; FH v HB: leg 1 4-1, leg 2 0-0, aggregate 4-1; Pobeda v Levadia Tallinn: leg 1 0-1, leg 2 0-0, aggregate 0-1; Olimpi Rustavi v Astana: leg 1 0-0, leg 2 0-3, aggregate 0-3; Zeta v Kaunas: leg 1 3-1, leg 2 2-3, aggregate 5-4; Murata v Tampere United: leg 1 1-2, leg 2 0-2, aggregate 1-4; F91 Dudelange v Žilina: leg 1 1-2, leg 2 4-5, aggregate 5-7; Marsaxlokk v Sarajevo: leg 1 0-6, leg 2 1-3, aggregate 1-9; Domžale v Tirana: leg 1 1-0, leg 2 2-1, aggregate 3-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-second-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-08-31",
+  "effective": "2007-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "armenia",
+    "austria",
+    "belarus",
+    "belgium",
+    "bosnia-and-herzegovina",
+    "bulgaria",
+    "croatia",
+    "czech-republic",
+    "denmark",
+    "estonia",
+    "finland",
+    "hungary",
+    "iceland",
+    "israel",
+    "kazakhstan",
+    "latvia",
+    "moldova",
+    "norway",
+    "poland",
+    "romania",
+    "serbia",
+    "slovakia",
+    "slovenia",
+    "sweden",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-second-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League second qualifying round (13 of 14 ties staged; 1 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Pyunik v Shakhtar Donetsk: leg 1 0-2, leg 2 1-2, aggregate 1-4; Red Star Belgrade v Levadia Tallinn: leg 1 1-0, leg 2 1-2, aggregate 2-2 (printed note on aggregate: a); Debrecen v IF Elfsborg: leg 1 0-1, leg 2 0-0, aggregate 0-1; Zagłębie Lubin v Steaua București: leg 1 0-1, leg 2 1-2, aggregate 1-3; Genk v Sarajevo: leg 1 1-2, leg 2 1-0, aggregate 2-2 (printed note on aggregate: a); Ventspils v Red Bull Salzburg: leg 1 0-3, leg 2 0-4, aggregate 0-7; Astana v Rosenborg: leg 1 1-3, leg 2 1-7, aggregate 2-10; FH v BATE Borisov: leg 1 1-3, leg 2 1-1, aggregate 2-4; Copenhagen v Beitar Jerusalem: leg 1 1-0, leg 2 1-1, aggregate 2-1; Žilina v Slavia Prague: leg 1 0-0, leg 2 0-0, aggregate 0-0 (printed note on aggregate: 3-4 p); Tampere United v Levski Sofia: leg 1 1-0, leg 2 1-0, aggregate 2-0; Domžale v Dinamo Zagreb: leg 1 1-2, leg 2 1-3, aggregate 2-5; Beşiktaş v Sheriff Tiraspol: leg 1 1-0, leg 2 3-0, aggregate 4-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-third-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-08-31",
+  "effective": "2007-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "belarus",
+    "belgium",
+    "bosnia-and-herzegovina",
+    "croatia",
+    "czech-republic",
+    "denmark",
+    "finland",
+    "germany",
+    "greece",
+    "italy",
+    "netherlands",
+    "norway",
+    "portugal",
+    "romania",
+    "spain",
+    "sweden",
+    "switzerland",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-third-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League third qualifying round (12 of 16 ties staged; 4 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: BATE Borisov v Steaua București: leg 1 2-2, leg 2 0-2, aggregate 2-4; Tampere United v Rosenborg: leg 1 0-3, leg 2 0-2, aggregate 0-5; Werder Bremen v Dinamo Zagreb: leg 1 2-1, leg 2 3-2, aggregate 5-3; Red Bull Salzburg v Shakhtar Donetsk: leg 1 1-0, leg 2 1-3, aggregate 2-3; Ajax v Slavia Prague: leg 1 0-1, leg 2 1-2, aggregate 1-3; Valencia v IF Elfsborg: leg 1 3-0, leg 2 2-1, aggregate 5-1; Sarajevo v Dynamo Kyiv: leg 1 0-1, leg 2 0-3, aggregate 0-4; Fenerbahçe v Anderlecht: leg 1 1-0, leg 2 2-0, aggregate 3-0; Benfica v Copenhagen: leg 1 2-1, leg 2 1-0, aggregate 3-1; Lazio v Dinamo București: leg 1 1-1, leg 2 3-1, aggregate 4-2; Zürich v Beşiktaş: leg 1 1-1, leg 2 0-2, aggregate 1-3; Sevilla v AEK Athens: leg 1 2-0, leg 2 4-1, aggregate 6-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "portugal",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Porto 2-1 Marseille; Porto 2-0 Beşiktaş; Marseille 1-1 Porto; Marseille 2-0 Beşiktaş; Beşiktaş 0-1 Porto; Beşiktaş 2-1 Marseille. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "norway",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Schalke 04 3-1 Rosenborg; Schalke 04 0-1 Valencia; Rosenborg 0-2 Schalke 04; Rosenborg 2-0 Valencia; Valencia 0-0 Schalke 04; Valencia 0-2 Rosenborg. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "greece",
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group C: 12 matches staged, scores home-away as printed: Real Madrid 4-2 Olympiacos; Real Madrid 2-1 Werder Bremen; Real Madrid 3-1 Lazio; Olympiacos 0-0 Real Madrid; Olympiacos 3-0 Werder Bremen; Olympiacos 1-1 Lazio; Werder Bremen 3-2 Real Madrid; Werder Bremen 1-3 Olympiacos; Werder Bremen 2-1 Lazio; Lazio 2-2 Real Madrid; Lazio 1-2 Olympiacos; Lazio 2-1 Werder Bremen. Table (P W-D-L GF-GA pts, recomputed): Real Madrid 6 3-2-1 13-9 11 pts; Olympiacos 6 3-2-1 11-7 11 pts; Werder Bremen 6 2-0-4 8-13 6 pts; Lazio 6 1-2-3 8-11 5 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy",
+    "portugal",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Milan 2-1 Benfica; Milan 4-1 Shakhtar Donetsk; Benfica 1-1 Milan; Benfica 0-1 Shakhtar Donetsk; Shakhtar Donetsk 0-3 Milan; Shakhtar Donetsk 1-2 Benfica. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Barcelona 3-0 Lyon; Barcelona 3-1 VfB Stuttgart; Lyon 2-2 Barcelona; Lyon 4-2 VfB Stuttgart; VfB Stuttgart 0-2 Barcelona; VfB Stuttgart 0-2 Lyon. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy",
+    "portugal",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group F: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Roma 2-1 Sporting CP; Roma 2-0 Dynamo Kyiv; Sporting CP 2-2 Roma; Sporting CP 3-0 Dynamo Kyiv; Dynamo Kyiv 1-4 Roma; Dynamo Kyiv 1-2 Sporting CP. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy",
+    "netherlands",
+    "russia",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group G: 12 matches staged, scores home-away as printed: Internazionale 3-0 Fenerbahçe; Internazionale 2-0 PSV Eindhoven; Internazionale 4-2 CSKA Moscow; Fenerbahçe 1-0 Internazionale; Fenerbahçe 2-0 PSV Eindhoven; Fenerbahçe 3-1 CSKA Moscow; PSV Eindhoven 0-1 Internazionale; PSV Eindhoven 0-0 Fenerbahçe; PSV Eindhoven 2-1 CSKA Moscow; CSKA Moscow 1-2 Internazionale; CSKA Moscow 2-2 Fenerbahçe; CSKA Moscow 0-1 PSV Eindhoven. Table (P W-D-L GF-GA pts, recomputed): Internazionale 6 5-0-1 12-4 15 pts; Fenerbahçe 6 3-2-1 8-6 11 pts; PSV Eindhoven 6 2-1-3 3-6 7 pts; CSKA Moscow 6 0-1-5 7-14 1 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-2007-08-champions-league-group-h",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "romania",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-2007-08-champions-league-group-h",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League group stage, group H: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Sevilla 4-2 Slavia Prague; Sevilla 2-1 Steaua București; Slavia Prague 0-3 Sevilla; Slavia Prague 2-1 Steaua București; Steaua București 0-2 Sevilla; Steaua București 1-1 Slavia Prague. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2007-08-champions-league-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "italy",
+    "portugal",
+    "spain",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2007-08-champions-league-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League round of 16 (3 of 8 ties staged; 5 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Schalke 04 v Porto: leg 1 1-0, leg 2 0-1, aggregate 1-1 (Schalke 04 won 4-1 on penalties after extra time in the second leg); Roma v Real Madrid: leg 1 2-1, leg 2 2-1, aggregate 4-2; Fenerbahçe v Sevilla: leg 1 3-2, leg 2 2-3, aggregate 5-5 (Fenerbahçe won 3-2 on penalties after extra time in the second leg). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2007-08-champions-league-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2007-08-champions-league-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007%E2%80%9308_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2007-08 Champions League quarter-finals (1 of 3 ties staged; 2 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Schalke 04 v Barcelona: leg 1 0-1, leg 2 0-1, aggregate 0-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-first-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-31",
+  "effective": "2008-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "andorra",
+    "armenia",
+    "azerbaijan",
+    "belarus",
+    "bosnia-and-herzegovina",
+    "cyprus",
+    "finland",
+    "georgia",
+    "iceland",
+    "kazakhstan",
+    "lithuania",
+    "luxembourg",
+    "malta",
+    "moldova",
+    "montenegro",
+    "north-macedonia",
+    "san-marino",
+    "slovakia",
+    "slovenia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-first-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League first qualifying round (11 of 14 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Valletta v Artmedia Petržalka: leg 1 0-2, leg 2 0-1, aggregate 0-3; Dinamo Tbilisi v NSÍ: leg 1 3-0, leg 2 0-1, aggregate 3-1; FC Santa Coloma v Kaunas: leg 1 1-4, leg 2 1-3, aggregate 2-7; Murata v IFK Göteborg: leg 1 0-5, leg 2 0-4, aggregate 0-9; Anorthosis Famagusta v Pyunik: leg 1 1-0, leg 2 2-0, aggregate 3-0; Inter Baku v Rabotnicki: leg 1 0-0, leg 2 1-1, aggregate 1-1 (printed note on aggregate: a); Tampere United v Budućnost Podgorica: leg 1 2-1, leg 2 1-1, aggregate 3-2; F91 Dudelange v Domžale: leg 1 0-1, leg 2 0-2, aggregate 0-3; Dinamo Tirana v Modriča Maxima: leg 1 0-2, leg 2 1-2, aggregate 1-4; Aktobe v Sheriff Tiraspol: leg 1 1-0, leg 2 0-4, aggregate 1-4; BATE Borisov v Valur: leg 1 2-0, leg 2 1-0, aggregate 3-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-second-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-31",
+  "effective": "2008-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "azerbaijan",
+    "belarus",
+    "belgium",
+    "bosnia-and-herzegovina",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "denmark",
+    "finland",
+    "georgia",
+    "greece",
+    "hungary",
+    "israel",
+    "latvia",
+    "moldova",
+    "norway",
+    "poland",
+    "serbia",
+    "slovakia",
+    "slovenia",
+    "sweden",
+    "switzerland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-second-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League second qualifying round (12 of 14 ties staged; 2 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Brann v Ventspils: leg 1 1-0, leg 2 1-2, aggregate 2-2 (printed note on aggregate: a); Inter Baku v Partizan: leg 1 1-1, leg 2 0-2, aggregate 1-3; Tampere United v Artmedia Petržalka: leg 1 1-3, leg 2 2-4, aggregate 3-7; Anorthosis Famagusta v Rapid Wien: leg 1 3-0, leg 2 1-3, aggregate 4-3; Domžale v Dinamo Zagreb: leg 1 0-3, leg 2 2-3, aggregate 2-6; Panathinaikos v Dinamo Tbilisi: leg 1 3-0, leg 2 0-0, aggregate 3-0; IFK Göteborg v Basel: leg 1 1-1, leg 2 2-4, aggregate 3-5; Sheriff Tiraspol v Sparta Prague: leg 1 0-1, leg 2 0-2, aggregate 0-3; Anderlecht v BATE Borisov: leg 1 1-2, leg 2 2-2, aggregate 3-4; Beitar Jerusalem v Wisła Kraków: leg 1 2-1, leg 2 0-5, aggregate 2-6; Fenerbahçe v MTK Budapest: leg 1 2-0, leg 2 5-0, aggregate 7-0; AaB v Modriča Maxima: leg 1 5-0, leg 2 2-1, aggregate 7-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-third-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-31",
+  "effective": "2008-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belarus",
+    "bulgaria",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "denmark",
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "lithuania",
+    "norway",
+    "poland",
+    "portugal",
+    "romania",
+    "russia",
+    "serbia",
+    "slovakia",
+    "spain",
+    "switzerland",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-third-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League third qualifying round (14 of 16 ties staged; 2 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Anorthosis Famagusta v Olympiacos: leg 1 3-0, leg 2 0-1, aggregate 3-1; Vitória de Guimarães v Basel: leg 1 0-0, leg 2 1-2, aggregate 1-2; Shakhtar Donetsk v Dinamo Zagreb: leg 1 2-0, leg 2 3-1, aggregate 5-1; Schalke 04 v Atlético Madrid: leg 1 1-0, leg 2 0-4, aggregate 1-4; AaB v Kaunas: leg 1 2-0, leg 2 2-0, aggregate 4-0; Barcelona v Wisła Kraków: leg 1 4-0, leg 2 0-1, aggregate 4-1; Levski Sofia v BATE Borisov: leg 1 0-1, leg 2 1-1, aggregate 1-2; Partizan v Fenerbahçe: leg 1 2-2, leg 2 1-2, aggregate 3-4; Spartak Moscow v Dynamo Kyiv: leg 1 1-4, leg 2 1-4, aggregate 2-8; Juventus v Artmedia Petržalka: leg 1 4-0, leg 2 1-1, aggregate 5-1; Brann v Marseille: leg 1 0-1, leg 2 1-2, aggregate 1-3; Fiorentina v Slavia Prague: leg 1 2-0, leg 2 0-0, aggregate 2-0; Galatasaray v Steaua București: leg 1 2-2, leg 2 0-1, aggregate 2-3; Sparta Prague v Panathinaikos: leg 1 1-2, leg 2 0-1, aggregate 1-3 (the page footnotes that the order of legs was reversed after the original draw). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "italy",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Roma 2-0 Bordeaux; Roma 1-2 CFR Cluj; Bordeaux 1-3 Roma; Bordeaux 1-0 CFR Cluj; CFR Cluj 1-3 Roma; CFR Cluj 1-2 Bordeaux. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "germany",
+    "greece",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group B: 12 matches staged, scores home-away as printed: Panathinaikos 0-2 Internazionale; Panathinaikos 2-2 Werder Bremen; Panathinaikos 1-0 Anorthosis Famagusta; Internazionale 0-1 Panathinaikos; Internazionale 1-1 Werder Bremen; Internazionale 1-0 Anorthosis Famagusta; Werder Bremen 0-3 Panathinaikos; Werder Bremen 2-1 Internazionale; Werder Bremen 0-0 Anorthosis Famagusta; Anorthosis Famagusta 3-1 Panathinaikos; Anorthosis Famagusta 3-3 Internazionale; Anorthosis Famagusta 2-2 Werder Bremen. Table (P W-D-L GF-GA pts, recomputed): Panathinaikos 6 3-1-2 8-7 10 pts; Internazionale 6 2-2-2 8-7 8 pts; Werder Bremen 6 1-4-1 7-9 7 pts; Anorthosis Famagusta 6 1-3-2 8-8 6 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "portugal",
+    "spain",
+    "switzerland",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group C: 12 matches staged, scores home-away as printed: Barcelona 3-1 Sporting CP; Barcelona 2-3 Shakhtar Donetsk; Barcelona 1-1 Basel; Sporting CP 2-5 Barcelona; Sporting CP 1-0 Shakhtar Donetsk; Sporting CP 2-0 Basel; Shakhtar Donetsk 1-2 Barcelona; Shakhtar Donetsk 0-1 Sporting CP; Shakhtar Donetsk 5-0 Basel; Basel 0-5 Barcelona; Basel 0-1 Sporting CP; Basel 1-2 Shakhtar Donetsk. Table (P W-D-L GF-GA pts, recomputed): Barcelona 6 4-1-1 18-8 13 pts; Sporting CP 6 4-0-2 8-8 12 pts; Shakhtar Donetsk 6 3-0-3 11-7 9 pts; Basel 6 0-1-5 2-16 1 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "netherlands",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Atlético Madrid 2-1 Marseille; Atlético Madrid 2-1 PSV Eindhoven; Marseille 0-0 Atlético Madrid; Marseille 3-0 PSV Eindhoven; PSV Eindhoven 0-3 Atlético Madrid; PSV Eindhoven 2-0 Marseille. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 2 matches between the other clubs are staged (no table), scores home-away as printed: Villarreal 6-3 AaB; AaB 2-2 Villarreal. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "italy",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group F: 12 matches staged, scores home-away as printed: Bayern Munich 1-1 Lyon; Bayern Munich 3-0 Fiorentina; Bayern Munich 3-0 Steaua București; Lyon 2-3 Bayern Munich; Lyon 2-2 Fiorentina; Lyon 2-0 Steaua București; Fiorentina 1-1 Bayern Munich; Fiorentina 1-2 Lyon; Fiorentina 0-0 Steaua București; Steaua București 0-1 Bayern Munich; Steaua București 3-5 Lyon; Steaua București 0-1 Fiorentina. Table (P W-D-L GF-GA pts, recomputed): Bayern Munich 6 4-2-0 12-4 14 pts; Lyon 6 3-2-1 14-10 11 pts; Fiorentina 6 1-3-2 5-8 6 pts; Steaua București 6 0-1-5 3-12 1 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "portugal",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group G: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Porto 0-1 Dynamo Kyiv; Porto 3-1 Fenerbahçe; Dynamo Kyiv 1-2 Porto; Dynamo Kyiv 1-0 Fenerbahçe; Fenerbahçe 1-2 Porto; Fenerbahçe 0-0 Dynamo Kyiv. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2008-2008-09-champions-league-group-h",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-12-31",
+  "effective": "2008-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belarus",
+    "italy",
+    "russia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2008-2008-09-champions-league-group-h",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League group stage, group H: 12 matches staged, scores home-away as printed: Juventus 2-1 Real Madrid; Juventus 1-0 Zenit Saint Petersburg; Juventus 0-0 BATE Borisov; Real Madrid 0-2 Juventus; Real Madrid 3-0 Zenit Saint Petersburg; Real Madrid 2-0 BATE Borisov; Zenit Saint Petersburg 0-0 Juventus; Zenit Saint Petersburg 1-2 Real Madrid; Zenit Saint Petersburg 1-1 BATE Borisov; BATE Borisov 2-2 Juventus; BATE Borisov 0-1 Real Madrid; BATE Borisov 0-2 Zenit Saint Petersburg. Table (P W-D-L GF-GA pts, recomputed): Juventus 6 3-3-0 7-3 12 pts; Real Madrid 6 4-0-2 9-5 12 pts; Zenit Saint Petersburg 6 1-2-3 4-7 5 pts; BATE Borisov 6 0-3-3 3-8 3 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2008-09-champions-league-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "greece",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2008-09-champions-league-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League round of 16 (4 of 8 ties staged; 4 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Villarreal v Panathinaikos: leg 1 1-1, leg 2 2-1, aggregate 3-2; Sporting CP v Bayern Munich: leg 1 0-5, leg 2 1-7, aggregate 1-12; Atlético Madrid v Porto: leg 1 2-2, leg 2 0-0, aggregate 2-2 (Atlético Madrid on away goals); Lyon v Barcelona: leg 1 1-1, leg 2 2-5, aggregate 3-6. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2008-09-champions-league-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2008-09-champions-league-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2008%E2%80%9309_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2008-09 Champions League quarter-finals (1 of 4 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Barcelona v Bayern Munich: leg 1 4-0, leg 2 1-1, aggregate 5-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-first-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-08-31",
+  "effective": "2009-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "andorra",
+    "malta",
+    "montenegro",
+    "san-marino"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-first-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League first qualifying round (2 of 2 ties staged; 0 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Tre Fiori v Sant Julià: leg 1 1-1, leg 2 1-1, aggregate 2-2 (Sant Julià won 5-4 on penalties after extra time in the second leg); Hibernians v Mogren: leg 1 0-2, leg 2 0-4, aggregate 0-6. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-second-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-08-31",
+  "effective": "2009-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "andorra",
+    "armenia",
+    "azerbaijan",
+    "belarus",
+    "bosnia-and-herzegovina",
+    "bulgaria",
+    "croatia",
+    "cyprus",
+    "denmark",
+    "estonia",
+    "finland",
+    "georgia",
+    "hungary",
+    "iceland",
+    "kazakhstan",
+    "latvia",
+    "lithuania",
+    "luxembourg",
+    "moldova",
+    "montenegro",
+    "north-macedonia",
+    "norway",
+    "poland",
+    "slovakia",
+    "slovenia",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-second-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League second qualifying round (14 of 17 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Tirana v Stabæk: leg 1 1-1, leg 2 0-4, aggregate 1-5; WIT Georgia v Maribor: leg 1 0-0, leg 2 1-3, aggregate 1-3; EB/Streymur v APOEL: leg 1 0-2, leg 2 0-3, aggregate 0-5; Copenhagen v Mogren: leg 1 6-0, leg 2 6-0, aggregate 12-0; Debrecen v Kalmar FF: leg 1 2-0, leg 2 1-3, aggregate 3-3 (printed note on aggregate: a); Makedonija GP v BATE Borisov: leg 1 0-2, leg 2 0-2, aggregate 0-4; FH v Aktobe: leg 1 0-4, leg 2 0-2, aggregate 0-6; Pyunik v Dinamo Zagreb: leg 1 0-0, leg 2 0-3, aggregate 0-3; Ventspils v F91 Dudelange: leg 1 3-0, leg 2 3-1, aggregate 6-1; Ekranas v Baku: leg 1 2-2, leg 2 2-4, aggregate 4-6; Zrinjski Mostar v Slovan Bratislava: leg 1 1-0, leg 2 0-4, aggregate 1-4; Inter Turku v Sheriff Tiraspol: leg 1 0-1, leg 2 0-1, aggregate 0-2; Wisła Kraków v Levadia Tallinn: leg 1 1-1, leg 2 0-1, aggregate 1-2; Levski Sofia v Sant Julià: leg 1 4-0, leg 2 5-0, aggregate 9-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-third-qualifying-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-08-31",
+  "effective": "2009-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "azerbaijan",
+    "belarus",
+    "belgium",
+    "bulgaria",
+    "croatia",
+    "cyprus",
+    "czech-republic",
+    "denmark",
+    "estonia",
+    "greece",
+    "hungary",
+    "israel",
+    "kazakhstan",
+    "latvia",
+    "moldova",
+    "netherlands",
+    "norway",
+    "portugal",
+    "romania",
+    "serbia",
+    "slovakia",
+    "slovenia",
+    "switzerland",
+    "turkey",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-third-qualifying-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League third qualifying round (14 of 15 ties staged; 1 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Red Bull Salzburg v Dinamo Zagreb: leg 1 1-1, leg 2 2-1, aggregate 3-2; Slovan Bratislava v Olympiacos: leg 1 0-2, leg 2 0-2, aggregate 0-4; Zürich v Maribor: leg 1 2-3, leg 2 3-0, aggregate 5-3; APOEL v Partizan: leg 1 2-0, leg 2 0-1, aggregate 2-1; Sheriff Tiraspol v Slavia Prague: leg 1 0-0, leg 2 1-1, aggregate 1-1 (printed note on aggregate: a); Aktobe v Maccabi Haifa: leg 1 0-0, leg 2 3-4, aggregate 3-4; Baku v Levski Sofia: leg 1 0-0, leg 2 0-2, aggregate 0-2; Ventspils v BATE Borisov: leg 1 1-0, leg 2 1-2, aggregate 2-2 (printed note on aggregate: a); Levadia Tallinn v Debrecen: leg 1 0-1, leg 2 0-1, aggregate 0-2; Copenhagen v Stabæk: leg 1 3-1, leg 2 0-0, aggregate 3-1; Sparta Prague v Panathinaikos: leg 1 3-1, leg 2 0-3, aggregate 3-4; Shakhtar Donetsk v Timișoara: leg 1 2-2, leg 2 0-0, aggregate 2-2 (printed note on aggregate: a); Sporting CP v Twente: leg 1 0-0, leg 2 1-1, aggregate 1-1 (printed note on aggregate: a); Anderlecht v Sivasspor: leg 1 5-0, leg 2 1-3, aggregate 6-3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-play-off-round",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-08-31",
+  "effective": "2009-08-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "belgium",
+    "bulgaria",
+    "cyprus",
+    "denmark",
+    "france",
+    "germany",
+    "greece",
+    "hungary",
+    "israel",
+    "italy",
+    "latvia",
+    "moldova",
+    "portugal",
+    "romania",
+    "spain",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-play-off-round",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League play-off round (9 of 10 ties staged; 1 involve English, Scottish, Welsh or Irish clubs and are another lane's; the page prints no round date, the date is a placeholder). Legs team 1 first as printed, sums checked in code against the printed aggregates: Sheriff Tiraspol v Olympiacos: leg 1 0-2, leg 2 0-1, aggregate 0-3; Red Bull Salzburg v Maccabi Haifa: leg 1 1-2, leg 2 0-3, aggregate 1-5; Ventspils v Zürich: leg 1 0-3, leg 2 1-2, aggregate 1-5; Copenhagen v APOEL: leg 1 1-0, leg 2 1-3, aggregate 2-3; Levski Sofia v Debrecen: leg 1 1-2, leg 2 0-2, aggregate 1-4; Lyon v Anderlecht: leg 1 5-1, leg 2 3-1, aggregate 8-2; Timișoara v VfB Stuttgart: leg 1 0-2, leg 2 0-0, aggregate 0-2; Sporting CP v Fiorentina: leg 1 2-2, leg 2 1-1, aggregate 3-3 (printed note on aggregate: a); Panathinaikos v Atlético Madrid: leg 1 2-3, leg 2 0-2, aggregate 2-5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "israel",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group A: 12 matches staged, scores home-away as printed: Bordeaux 2-1 Bayern Munich; Bordeaux 2-0 Juventus; Bordeaux 1-0 Maccabi Haifa; Bayern Munich 0-2 Bordeaux; Bayern Munich 0-0 Juventus; Bayern Munich 1-0 Maccabi Haifa; Juventus 1-1 Bordeaux; Juventus 1-4 Bayern Munich; Juventus 1-0 Maccabi Haifa; Maccabi Haifa 0-1 Bordeaux; Maccabi Haifa 0-3 Bayern Munich; Maccabi Haifa 0-1 Juventus. Table (P W-D-L GF-GA pts, recomputed): Bordeaux 6 5-1-0 9-2 16 pts; Bayern Munich 6 3-1-2 9-5 10 pts; Juventus 6 2-2-2 4-7 8 pts; Maccabi Haifa 6 0-0-6 0-8 0 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "russia",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: CSKA Moscow 2-1 VfL Wolfsburg; CSKA Moscow 2-1 Beşiktaş; VfL Wolfsburg 3-1 CSKA Moscow; VfL Wolfsburg 0-0 Beşiktaş; Beşiktaş 1-2 CSKA Moscow; Beşiktaş 0-3 VfL Wolfsburg. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "italy",
+    "spain",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group C: 12 matches staged, scores home-away as printed: Real Madrid 2-3 Milan; Real Madrid 3-0 Marseille; Real Madrid 1-0 Zürich; Milan 1-1 Real Madrid; Milan 1-1 Marseille; Milan 0-1 Zürich; Marseille 1-3 Real Madrid; Marseille 1-2 Milan; Marseille 6-1 Zürich; Zürich 2-5 Real Madrid; Zürich 1-1 Milan; Zürich 0-1 Marseille. Table (P W-D-L GF-GA pts, recomputed): Real Madrid 6 4-1-1 15-7 13 pts; Milan 6 2-3-1 8-7 9 pts; Marseille 6 2-1-3 10-10 7 pts; Zürich 6 1-1-4 5-14 4 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Porto 2-0 Atlético Madrid; Porto 2-1 APOEL; Atlético Madrid 0-3 Porto; Atlético Madrid 0-0 APOEL; APOEL 0-1 Porto; APOEL 1-1 Atlético Madrid. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "hungary",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Fiorentina 1-0 Lyon; Fiorentina 5-2 Debrecen; Lyon 1-0 Fiorentina; Lyon 4-0 Debrecen; Debrecen 3-4 Fiorentina; Debrecen 0-4 Lyon. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "italy",
+    "russia",
+    "spain",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group F: 12 matches staged, scores home-away as printed: Barcelona 2-0 Internazionale; Barcelona 1-2 Rubin Kazan; Barcelona 2-0 Dynamo Kyiv; Internazionale 0-0 Barcelona; Internazionale 2-0 Rubin Kazan; Internazionale 2-2 Dynamo Kyiv; Rubin Kazan 0-0 Barcelona; Rubin Kazan 1-1 Internazionale; Rubin Kazan 0-0 Dynamo Kyiv; Dynamo Kyiv 1-2 Barcelona; Dynamo Kyiv 1-2 Internazionale; Dynamo Kyiv 3-1 Rubin Kazan. Table (P W-D-L GF-GA pts, recomputed): Barcelona 6 3-2-1 7-3 11 pts; Internazionale 6 2-3-1 7-6 9 pts; Rubin Kazan 6 1-3-2 4-7 6 pts; Dynamo Kyiv 6 1-2-3 7-9 5 pts. Table recomputed in code and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany",
+    "romania",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group G: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Sevilla 1-1 VfB Stuttgart; Sevilla 2-0 Unirea Urziceni; VfB Stuttgart 1-3 Sevilla; VfB Stuttgart 3-1 Unirea Urziceni; Unirea Urziceni 1-0 Sevilla; Unirea Urziceni 1-1 VfB Stuttgart. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2009-2009-10-champions-league-group-h",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2009-12-31",
+  "effective": "2009-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belgium",
+    "greece",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2009-2009-10-champions-league-group-h",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League group stage, group H: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Olympiacos 2-1 Standard Liège; Olympiacos 1-0 AZ; Standard Liège 2-0 Olympiacos; Standard Liège 1-1 AZ; AZ 0-0 Olympiacos; AZ 1-1 Standard Liège. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-2009-10-champions-league-round-of-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-12-31",
+  "effective": "2010-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "greece",
+    "italy",
+    "russia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-2009-10-champions-league-round-of-16",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League round of 16 (5 of 8 ties staged; 3 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: VfB Stuttgart v Barcelona: leg 1 1-1, leg 2 0-4, aggregate 1-5; Olympiacos v Bordeaux: leg 1 0-1, leg 2 1-2, aggregate 1-3; Bayern Munich v Fiorentina: leg 1 2-1, leg 2 2-3, aggregate 4-4 (printed note on aggregate: a); CSKA Moscow v Sevilla: leg 1 1-1, leg 2 2-1, aggregate 3-2; Lyon v Real Madrid: leg 1 1-0, leg 2 1-1, aggregate 2-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-2009-10-champions-league-quarter-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-12-31",
+  "effective": "2010-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "italy",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-2009-10-champions-league-quarter-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League quarter-finals (2 of 4 ties staged; 2 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Lyon v Bordeaux: leg 1 3-1, leg 2 0-1, aggregate 3-2; Internazionale v CSKA Moscow: leg 1 1-0, leg 2 1-0, aggregate 2-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2010-2009-10-champions-league-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2010-12-31",
+  "effective": "2010-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "germany",
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2010-2009-10-champions-league-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2009%E2%80%9310_UEFA_Champions_League"
+  ],
+  "notes": "R-263: 2009-10 Champions League semi-finals (2 of 2 ties staged; 0 involve English, Scottish, Welsh or Irish clubs and are another lane's; no dates printed on the page read, the date is a placeholder). Scores per leg team 1 first as printed (orientation of a leg fixed by the printed aggregate); leg sums checked in code: Bayern Munich v Lyon: leg 1 1-0, leg 2 3-0, aggregate 4-0; Internazionale v Barcelona: leg 1 3-1, leg 2 0-1, aggregate 3-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "armenia",
+    "azerbaijan",
+    "belgium",
+    "finland",
+    "kazakhstan",
+    "poland",
+    "portugal",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_A"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group A: 54 played matches staged (of 56), scores home-away as printed: Belgium 0-0 Kazakhstan; Serbia 1-0 Azerbaijan; Poland 1-3 Finland; Azerbaijan 1-1 Kazakhstan; Armenia 0-1 Belgium; Finland 1-1 Portugal; Poland 1-1 Serbia; Kazakhstan 0-1 Poland; Armenia 0-0 Finland; Serbia 1-0 Belgium; Portugal 3-0 Azerbaijan; Kazakhstan 0-2 Finland; Serbia 3-0 Armenia; Poland 2-1 Portugal; Belgium 3-0 Azerbaijan; Finland 1-0 Armenia; Belgium 0-1 Poland; Portugal 3-0 Kazakhstan; Kazakhstan 2-1 Serbia; Poland 5-0 Azerbaijan; Portugal 4-0 Belgium; Azerbaijan 1-0 Finland; Poland 1-0 Armenia; Serbia 1-1 Portugal; Kazakhstan 1-2 Armenia; Azerbaijan 1-3 Poland; Finland 0-2 Serbia; Belgium 1-2 Portugal; Kazakhstan 1-1 Azerbaijan; Finland 2-0 Belgium; Armenia 1-0 Poland; Armenia 1-1 Portugal; Finland 2-1 Kazakhstan; Belgium 3-2 Serbia; Serbia 0-0 Finland; Portugal 2-2 Poland; Kazakhstan 2-2 Belgium; Finland 0-0 Poland; Portugal 1-1 Serbia; Armenia 0-0 Serbia; Azerbaijan 0-2 Portugal; Poland 3-1 Kazakhstan; Belgium 0-0 Finland; Kazakhstan 1-2 Portugal; Azerbaijan 1-6 Serbia; Belgium 3-0 Armenia; Finland 2-1 Azerbaijan; Poland 2-0 Belgium; Portugal 1-0 Armenia; Armenia 0-1 Kazakhstan; Azerbaijan 0-1 Belgium; Portugal 0-0 Finland; Serbia 2-2 Poland; Serbia 1-0 Kazakhstan. Table (P W-D-L GF-GA pts, recomputed): Poland 14 8-4-2 24-12 28 pts; Portugal 14 7-6-1 24-10 27 pts; Serbia 14 6-6-2 22-11 24 pts; Finland 14 6-6-2 13-7 24 pts; Belgium 14 5-3-6 14-16 18 pts; Kazakhstan 14 2-4-8 11-21 10 pts; Armenia 12 2-3-7 4-13 9 pts; Azerbaijan 12 1-2-9 6-28 5 pts. Table recomputed in code and equal to the printed table. The two armenia v azerbaijan fixtures were cancelled and carry no score on the page. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "france",
+    "georgia",
+    "italy",
+    "lithuania",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_B"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group B: the group has Scotland, so only the 30 matches between the other teams are staged (no table), scores home-away as printed: Faroe Islands 0-6 Georgia; Georgia 0-3 France; Italy 1-1 Lithuania; Ukraine 3-2 Georgia; France 3-1 Italy; Faroe Islands 0-1 Lithuania; Italy 2-0 Ukraine; Georgia 1-3 Italy; France 5-0 Faroe Islands; Faroe Islands 0-2 Ukraine; Lithuania 0-1 France; Ukraine 1-0 Lithuania; Georgia 3-1 Faroe Islands; Lithuania 1-0 Georgia; France 2-0 Ukraine; Faroe Islands 1-2 Italy; France 1-0 Georgia; Lithuania 0-2 Italy; Georgia 1-1 Ukraine; Italy 0-0 France; Lithuania 2-1 Faroe Islands; Ukraine 1-2 Italy; Faroe Islands 0-6 France; Italy 2-0 Georgia; Ukraine 5-0 Faroe Islands; France 2-0 Lithuania; Lithuania 2-0 Ukraine; Georgia 0-2 Lithuania; Italy 3-1 Faroe Islands; Ukraine 2-2 France. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bosnia-and-herzegovina",
+    "greece",
+    "hungary",
+    "malta",
+    "moldova",
+    "norway",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_C"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group C: 42 played matches staged (of 42), scores home-away as printed: Malta 2-5 Bosnia and Herzegovina; Hungary 1-4 Norway; Moldova 0-1 Greece; Norway 2-0 Moldova; Turkey 2-0 Malta; Bosnia and Herzegovina 1-3 Hungary; Moldova 2-2 Bosnia and Herzegovina; Hungary 0-1 Turkey; Greece 1-0 Norway; Malta 2-1 Hungary; Turkey 5-0 Moldova; Bosnia and Herzegovina 0-4 Greece; Moldova 1-1 Malta; Norway 1-2 Bosnia and Herzegovina; Greece 1-4 Turkey; Hungary 2-0 Moldova; Malta 0-1 Greece; Turkey 2-2 Norway; Greece 2-0 Hungary; Bosnia and Herzegovina 3-2 Turkey; Norway 4-0 Malta; Norway 4-0 Hungary; Bosnia and Herzegovina 1-0 Malta; Greece 2-1 Moldova; Hungary 1-0 Bosnia and Herzegovina; Malta 2-2 Turkey; Moldova 0-1 Norway; Norway 2-2 Greece; Turkey 3-0 Hungary; Bosnia and Herzegovina 0-1 Moldova; Hungary 2-0 Malta; Moldova 1-1 Turkey; Greece 3-2 Bosnia and Herzegovina; Malta 2-3 Moldova; Turkey 0-1 Greece; Bosnia and Herzegovina 0-2 Norway; Moldova 3-0 Hungary; Norway 1-2 Turkey; Greece 5-0 Malta; Malta 1-4 Norway; Turkey 1-0 Bosnia and Herzegovina; Hungary 1-2 Greece. Table (P W-D-L GF-GA pts, recomputed): Greece 12 10-1-1 25-10 31 pts; Turkey 12 7-3-2 25-11 24 pts; Norway 12 7-2-3 27-11 23 pts; Bosnia and Herzegovina 12 4-1-7 16-22 13 pts; Hungary 12 4-0-8 11-22 12 pts; Moldova 12 3-3-6 12-19 12 pts; Malta 12 1-2-9 10-31 5 pts. Table recomputed in code and equal to the printed table. Moldova and hungary are level on 12 points; the page footnote ranks moldova above hungary (head-to-head goal difference), the table rows are in the printed order. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "cyprus",
+    "czech-republic",
+    "germany",
+    "san-marino",
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_D"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group D: the group has Wales, Republic of Ireland, so only the 20 matches between the other teams are staged (no table), scores home-away as printed: Slovakia 6-1 Cyprus; Slovakia 0-3 Czech Republic; San Marino 0-13 Germany; Czech Republic 7-0 San Marino; Slovakia 1-4 Germany; Cyprus 1-1 Germany; Cyprus 1-3 Slovakia; Czech Republic 1-2 Germany; Czech Republic 1-0 Cyprus; Germany 6-0 San Marino; Germany 2-1 Slovakia; San Marino 0-1 Cyprus; San Marino 0-3 Czech Republic; Cyprus 3-0 San Marino; Slovakia 7-0 San Marino; Germany 0-3 Czech Republic; Germany 4-0 Cyprus; Czech Republic 3-1 Slovakia; Cyprus 0-2 Czech Republic; San Marino 0-5 Slovakia. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-e",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "andorra",
+    "croatia",
+    "estonia",
+    "israel",
+    "north-macedonia",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-e",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_E"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group E: the group has England, so only the 30 matches between the other teams are staged (no table), scores home-away as printed: Estonia 0-1 Macedonia; Estonia 0-1 Israel; Russia 0-0 Croatia; Israel 4-1 Andorra; Russia 1-1 Israel; Croatia 7-0 Andorra; Andorra 0-3 Macedonia; Russia 2-0 Estonia; Macedonia 0-2 Russia; Israel 3-4 Croatia; Estonia 0-2 Russia; Croatia 2-1 Macedonia; Israel 4-0 Estonia; Estonia 0-1 Croatia; Russia 4-0 Andorra; Macedonia 1-2 Israel; Andorra 0-2 Israel; Croatia 0-0 Russia; Estonia 2-1 Andorra; Russia 3-0 Macedonia; Croatia 2-0 Estonia; Andorra 0-6 Croatia; Macedonia 1-1 Estonia; Croatia 1-0 Israel; Macedonia 3-0 Andorra; Andorra 0-2 Estonia; Israel 2-1 Russia; Macedonia 2-0 Croatia; Israel 1-0 Macedonia; Andorra 0-1 Russia. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-f",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "denmark",
+    "iceland",
+    "latvia",
+    "liechtenstein",
+    "spain",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-f",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_F"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group F: the group has Northern Ireland, so only the 30 matches between the other teams are staged (no table), scores home-away as printed: Latvia 0-1 Sweden; Spain 4-0 Liechtenstein; Sweden 3-1 Liechtenstein; Iceland 0-2 Denmark; Latvia 4-0 Iceland; Sweden 2-0 Spain; Iceland 1-2 Sweden; Liechtenstein 0-4 Denmark; Spain 2-1 Denmark; Liechtenstein 1-0 Latvia; Spain 1-0 Iceland; Iceland 1-1 Liechtenstein; Denmark 0-3 Sweden; Latvia 0-2 Spain; Sweden 5-0 Iceland; Liechtenstein 0-2 Spain; Latvia 0-2 Denmark; Sweden 0-0 Denmark; Iceland 1-1 Spain; Denmark 4-0 Liechtenstein; Spain 2-0 Latvia; Iceland 2-4 Latvia; Liechtenstein 0-3 Sweden; Denmark 1-3 Spain; Denmark 3-1 Latvia; Liechtenstein 3-0 Iceland; Latvia 4-1 Liechtenstein; Spain 3-0 Sweden; Denmark 3-0 Iceland; Sweden 2-1 Latvia. Denmark v sweden (2 june 2007) is printed 0-3 and marked awarded (abandoned, awarded to sweden). Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-2007-euro-2008-qualifying-group-g",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2007-12-31",
+  "effective": "2007-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "albania",
+    "belarus",
+    "bulgaria",
+    "luxembourg",
+    "netherlands",
+    "romania",
+    "slovenia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2007-euro-2008-qualifying-group-g",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_qualifying_Group_G"
+  ],
+  "notes": "R-263: UEFA Euro 2008 qualifying, group G: 42 played matches staged (of 42), scores home-away as printed: Belarus 2-2 Albania; Romania 2-2 Bulgaria; Luxembourg 0-1 Netherlands; Bulgaria 3-0 Slovenia; Albania 0-2 Romania; Netherlands 3-0 Belarus; Romania 3-1 Belarus; Bulgaria 1-1 Netherlands; Slovenia 2-0 Luxembourg; Belarus 4-2 Slovenia; Luxembourg 0-1 Bulgaria; Netherlands 2-1 Albania; Luxembourg 1-2 Belarus; Albania 0-0 Slovenia; Netherlands 0-0 Romania; Bulgaria 0-0 Albania; Romania 3-0 Luxembourg; Slovenia 0-1 Netherlands; Albania 2-0 Luxembourg; Slovenia 1-2 Romania; Belarus 0-2 Bulgaria; Bulgaria 2-1 Belarus; Luxembourg 0-3 Albania; Romania 2-0 Slovenia; Luxembourg 0-3 Slovenia; Belarus 1-3 Romania; Netherlands 2-0 Bulgaria; Bulgaria 3-0 Luxembourg; Slovenia 1-0 Belarus; Albania 0-1 Netherlands; Belarus 0-1 Luxembourg; Romania 1-0 Netherlands; Slovenia 0-0 Albania; Luxembourg 0-2 Romania; Netherlands 2-0 Slovenia; Albania 1-1 Bulgaria; Bulgaria 1-0 Romania; Albania 2-4 Belarus; Netherlands 1-0 Luxembourg; Romania 6-1 Albania; Belarus 2-1 Netherlands; Slovenia 0-2 Bulgaria. Table (P W-D-L GF-GA pts, recomputed): Romania 12 9-2-1 26-7 29 pts; Netherlands 12 8-2-2 15-5 26 pts; Bulgaria 12 7-4-1 18-7 25 pts; Belarus 12 4-1-7 17-23 13 pts; Albania 12 2-5-5 12-18 11 pts; Slovenia 12 3-2-7 9-16 11 pts; Luxembourg 12 1-0-11 2-23 3 pts. Table recomputed in code and equal to the printed table. Albania and slovenia are level on 11 points; the page ranks them by overall goal difference, the rows are in the printed order. Match dates are not staged (the event date is a placeholder for the group). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080607-euro-2008-group-a",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-07",
+  "effective": "2008-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "portugal",
+    "switzerland",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080607-euro-2008-group-a",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_Group_A"
+  ],
+  "notes": "R-263: UEFA Euro 2008 finals (Austria and Switzerland), group A, 7 to 18 June 2008 is not all one day; the event is dated on the first match: 7 June, Switzerland 0-1 Czech Republic (St. Jakob-Park, Basel, 39,730; Svěrkoš 71'); 7 June, Portugal 2-0 Turkey (Stade de Genève, Geneva, 29,106; Pepe 61', Meireles 90+3'); 11 June, Czech Republic 1-3 Portugal (Geneva, 29,016; Sionko 17' / Deco 8', Ronaldo 63', Quaresma 90+1'); 11 June, Switzerland 1-2 Turkey (Basel, 39,730; Yakin 32' / Şentürk 57', Turan 90+2'); 15 June, Switzerland 2-0 Portugal (Basel, 39,730; Yakin 71', 83' pen.); 15 June, Turkey 3-2 Czech Republic (Geneva, 29,016; Turan 75', Kahveci 87', 89' / Koller 34', Plašil 62'). Portugal and Turkey finished level on 6 points; Portugal ranked first on the head-to-head result. Table (P W-D-L GF-GA pts, recomputed): Portugal 3 2-0-1 5-3 6 pts; Turkey 3 2-0-1 5-5 6 pts; Switzerland 3 1-0-2 3-3 3 pts; Czech Republic 3 1-0-2 4-6 3 pts. Table recomputed in code and equal to the printed one. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080608-euro-2008-group-b",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-08",
+  "effective": "2008-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "croatia",
+    "germany",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080608-euro-2008-group-b",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_Group_B"
+  ],
+  "notes": "R-263: UEFA Euro 2008 finals (Austria and Switzerland), group B, 7 to 18 June 2008 is not all one day; the event is dated on the first match: 8 June, Austria 0-1 Croatia (Ernst-Happel-Stadion, Vienna, 51,428; Modrić 4' pen.); 8 June, Germany 2-0 Poland (Wörthersee Stadion, Klagenfurt, 30,461; Podolski 20', 72'); 12 June, Croatia 2-1 Germany (Klagenfurt, 30,461; Srna 24', Olić 62' / Podolski 79'); 12 June, Austria 1-1 Poland (Vienna, 51,428; Vastić 90+3' pen. / Guerreiro 30'); 16 June, Poland 0-1 Croatia (Klagenfurt, 30,461; Klasnić 53'); 16 June, Austria 0-1 Germany (Vienna, 51,428; Ballack 49'). Austria and Poland were level on points and head-to-head; the page ranks Austria third on overall goal difference. Table (P W-D-L GF-GA pts, recomputed): Croatia 3 3-0-0 4-1 9 pts; Germany 3 2-0-1 4-2 6 pts; Austria 3 0-1-2 1-3 1 pts; Poland 3 0-1-2 1-4 1 pts. Table recomputed in code and equal to the printed one. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080609-euro-2008-group-c",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-09",
+  "effective": "2008-06-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "italy",
+    "netherlands",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080609-euro-2008-group-c",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_Group_C"
+  ],
+  "notes": "R-263: UEFA Euro 2008 finals (Austria and Switzerland), group C, 7 to 18 June 2008 is not all one day; the event is dated on the first match: 9 June, Romania 0-0 France (Letzigrund, Zürich, 30,585); 9 June, Netherlands 3-0 Italy (Stade de Suisse, Bern, 30,777; Van Nistelrooy 26', Sneijder 31', Van Bronckhorst 79'); 13 June, Italy 1-1 Romania (Zürich, 30,585; Panucci 56' / Mutu 55'); 13 June, Netherlands 4-1 France (Bern, 30,777; Kuyt 9', Van Persie 59', Robben 72', Sneijder 90+2' / Henry 71'); 17 June, Netherlands 2-0 Romania (Bern, 30,777; Huntelaar 54', Van Persie 87'); 17 June, France 0-2 Italy (Zürich, 30,585; Pirlo 25' pen., De Rossi 62'). Table (P W-D-L GF-GA pts, recomputed): Netherlands 3 3-0-0 9-1 9 pts; Italy 3 1-1-1 3-4 4 pts; Romania 3 0-2-1 1-3 2 pts; France 3 0-1-2 1-6 1 pts. Table recomputed in code and equal to the printed one. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080610-euro-2008-group-d",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-10",
+  "effective": "2008-06-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "greece",
+    "russia",
+    "spain",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080610-euro-2008-group-d",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_Group_D"
+  ],
+  "notes": "R-263: UEFA Euro 2008 finals (Austria and Switzerland), group D, 7 to 18 June 2008 is not all one day; the event is dated on the first match: 10 June, Spain 4-1 Russia (Tivoli-Neu, Innsbruck, 30,772; Villa 20', 44', 75', Fàbregas 90+1' / Pavlyuchenko 86'); 10 June, Greece 0-2 Sweden (Stadion Wals-Siezenheim, Salzburg, 31,063; Ibrahimović 67', Hansson 72'); 14 June, Sweden 1-2 Spain (Innsbruck, 30,772; Ibrahimović 34' / Torres 15', Villa 90+2'); 14 June, Greece 0-1 Russia (Salzburg, 31,063; Zyryanov 33'); 18 June, Greece 1-2 Spain (Salzburg, 30,883; Charisteas 42' / De la Red 61', Güiza 88'); 18 June, Russia 2-0 Sweden (Innsbruck, 30,772; Pavlyuchenko 24', Arshavin 50'). Table (P W-D-L GF-GA pts, recomputed): Spain 3 3-0-0 8-3 9 pts; Russia 3 2-0-1 4-4 6 pts; Sweden 3 1-0-2 3-4 3 pts; Greece 3 0-0-3 1-5 0 pts. Table recomputed in code and equal to the printed one. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080619-euro-2008-quarter-final-portugal-germany",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-19",
+  "effective": "2008-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080619-euro-2008-quarter-final-portugal-germany",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 quarter-final: Portugal 2-3 Germany, 19 June 2008, St. Jakob-Park, Basel (39,374; referee Peter Fröjdfeldt, Sweden). Portugal: Nuno Gomes 40', Postiga 87'. Germany: Schweinsteiger 22', Klose 26', Ballack 61'. Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080620-euro-2008-quarter-final-croatia-turkey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-20",
+  "effective": "2008-06-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "croatia",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080620-euro-2008-quarter-final-croatia-turkey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 quarter-final: Croatia 1-1 Turkey after extra time, Turkey won 3-1 on penalties, 20 June 2008, Ernst-Happel-Stadion, Vienna (51,428; referee Roberto Rosetti, Italy). Klasnić 119' (Croatia), Şentürk 120+2' (Turkey). Penalties as printed: Croatia scored once (Srna); Turkey scored three (Turan, Şentürk, Altıntop). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080621-euro-2008-quarter-final-netherlands-russia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-21",
+  "effective": "2008-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "russia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080621-euro-2008-quarter-final-netherlands-russia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 quarter-final: Netherlands 1-3 Russia after extra time, 21 June 2008, St. Jakob-Park, Basel (38,374; referee Ľuboš Micheľ, Slovakia). Van Nistelrooy 86' (Netherlands); Pavlyuchenko 56', Torbinski 112', Arshavin 116' (Russia). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080622-euro-2008-quarter-final-spain-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-22",
+  "effective": "2008-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080622-euro-2008-quarter-final-spain-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 quarter-final: Spain 0-0 Italy after extra time, Spain won 4-2 on penalties, 22 June 2008, Ernst-Happel-Stadion, Vienna (51,178; referee Herbert Fandel, Germany). Penalties as printed: Spain scored four (Villa, Cazorla, Senna, Fàbregas); Italy scored two (Grosso, Camoranesi). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080625-euro-2008-semi-final-germany-turkey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-25",
+  "effective": "2008-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany",
+    "turkey"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080625-euro-2008-semi-final-germany-turkey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 semi-final: Germany 3-2 Turkey, 25 June 2008, St. Jakob-Park, Basel (39,374; referee Massimo Busacca, Switzerland). Schweinsteiger 26', Klose 79', Lahm 90' (Germany); Boral 22', Şentürk 86' (Turkey). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-20080626-euro-2008-semi-final-russia-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-06-26",
+  "effective": "2008-06-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "russia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080626-euro-2008-semi-final-russia-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UEFA_Euro_2008_knockout_stage"
+  ],
+  "notes": "R-263: UEFA Euro 2008 semi-final: Russia 0-3 Spain, 26 June 2008, Ernst-Happel-Stadion, Vienna (51,428; referee Frank De Bleeckere, Belgium). Xavi 50', Güiza 73', Silva 82' (Spain). Line-ups are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ }
+]
