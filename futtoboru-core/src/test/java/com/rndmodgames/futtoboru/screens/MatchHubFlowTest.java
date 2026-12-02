@@ -30,11 +30,18 @@ import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.tables.match.preview.CaptainOrders;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -182,6 +189,113 @@ class MatchHubFlowTest {
         } finally {
             screen.dispose();
         }
+    }
+
+    /**
+     * MD-01c: step 3 opens the orders card in place; changing the style and shape there changes the club's team sheet
+     * itself, the captain answers each choice; no captain shows the warning on the step; Give the orders closes the
+     * card and the step is done.
+     */
+    @Test
+    @SuppressWarnings("unchecked")
+    void ordersToTheCaptain() {
+        Club club = game.getCurrentClub();
+        Match match = nextMatch(club);
+        assertNotNull(match, "Preston have a match to come");
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+
+        MainGameScreen screen = new MainGameScreen(application);
+        try {
+            screen.resize(1280, 720);
+            frame(screen);
+            MainMenuManager menu = screen.menuManager;
+            menu.openMenuEntry(GameScreenId.HOME);
+            menu.showMatchPreview(match);
+            frame(screen);
+            Group root = screen.stage().getRoot();
+            Button step = stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS);
+            assertFalse(step.isDisabled(), "step 3 is live");
+            assertNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the card is folded at first");
+
+            press(step);
+            frame(screen);
+            assertEquals(GameScreenId.MATCH_PREVIEW, current(), "the card opens in place, on the hub");
+            assertNotNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the orders card");
+
+            TeamSheet sheet = club.getTeamSheet();
+            assertNotNull(sheet, "the standing sheet");
+            Long captain = sheet.getCaptainId();
+            if (captain == null) { // name one so the answers are all there
+                captain = sheet.selectedIds().get(0);
+                sheet.setCaptainId(captain);
+                menu.showMatchPreview(match);
+                frame(screen);
+            }
+            ClubStyle other = sheet.getStyle() == ClubStyle.DRIBBLING ? ClubStyle.COMBINATION : ClubStyle.DRIBBLING;
+            ((VisSelectBox<ClubStyle>) root.findActor(MatchPreviewScreenTable.ORDERS_STYLE_NAME)).setSelected(other);
+            frame(screen);
+            assertEquals(other, club.getTeamSheet().getStyle(), "the card changes the team sheet itself");
+            assertEquals(LanguageModLoader.getValue(CaptainOrders.styleAnswerKey(other)),
+                    ((VisLabel) root.findActor(MatchPreviewScreenTable.ORDERS_ANSWER_NAME + 1)).getText().toString(),
+                    "the captain answers the style");
+
+            TeamShape had = sheet.getShape();
+            TeamShape shape = sheet.getShape() == TeamShape.TWO_TWO_SIX ? TeamShape.TWO_THREE_FIVE
+                    : TeamShape.TWO_TWO_SIX;
+            int men = sheet.selectedCount();
+            ((VisSelectBox<TeamShape>) root.findActor(MatchPreviewScreenTable.ORDERS_SHAPE_NAME)).setSelected(shape);
+            frame(screen);
+            assertEquals(shape, club.getTeamSheet().getShape(), "the shape on the sheet");
+            assertEquals(men, club.getTeamSheet().selectedCount(), "nobody dropped");
+            assertEquals(LanguageModLoader.getValue(CaptainOrders.shapeAnswerKey(shape)),
+                    ((VisLabel) root.findActor(MatchPreviewScreenTable.ORDERS_ANSWER_NAME + 0)).getText().toString(),
+                    "the captain answers the shape");
+            // and back to the shape it had
+            ((VisSelectBox<TeamShape>) root.findActor(MatchPreviewScreenTable.ORDERS_SHAPE_NAME)).setSelected(had);
+            frame(screen);
+            assertEquals(had, club.getTeamSheet().getShape());
+
+            // no captain: the warning on the step
+            club.getTeamSheet().setCaptainId(null);
+            menu.showMatchPreview(match);
+            frame(screen);
+            assertEquals(LanguageModLoader.getValue("hub_state_warning"),
+                    stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS));
+            club.getTeamSheet().setCaptainId(captain);
+            // the committee's best eleven for the shape (everyone in position), so the step can be done
+            TeamSheets.accept(club, TeamSheets.bestSuggestion(club));
+            menu.showMatchPreview(match);
+            frame(screen);
+            TeamSheets.Check before = TeamSheets.check(club.getTeamSheet(), club);
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "a sheet with nothing to look at: the orders are still to give " + before);
+
+            // give the orders: the card folds, the step is done (or warns for a man out of position)
+            if (root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME) == null) {
+                press(stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS));
+                frame(screen);
+            }
+            press((Button) root.findActor(MatchPreviewScreenTable.ORDERS_CONFIRM_NAME));
+            frame(screen);
+            assertNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the card folds");
+            assertTrue(CaptainOrders.confirmed(club.getTeamSheet(), match), "the orders are given for this match");
+            assertEquals(LanguageModLoader.getValue("hub_state_done"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "the orders are given: step 3 is done");
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /** the state word on a step's card */
+    private static String stateOf(MainGameScreen screen, MatchHub.Step step) {
+        Group card = stepButton(screen, step).getParent();
+        assertNotNull(card);
+        for (Actor a : card.getChildren()) {
+            if (a instanceof VisLabel) {
+                return ((VisLabel) a).getText().toString();
+            }
+        }
+        return null;
     }
 
     private static void assertHub(MainGameScreen screen, String when) {

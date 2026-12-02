@@ -29,19 +29,44 @@ class MatchHubTests {
     }
 
     @Test
-    void fourStepsInOrderAndOnlyTheTeamSheetOpensForNow() {
-        List<StepView> steps = MatchHub.steps(full(), false, "Ross");
+    void fourStepsInOrderAndTheTeamSheetAndOrdersOpenForNow() {
+        List<StepView> steps = MatchHub.steps(full(), false, "Ross", false, "2-3-5", "dribbling game");
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
-            if (v.step() == Step.TEAM_SHEET) {
+            if (v.step() == Step.TEAM_SHEET || v.step() == Step.CAPTAIN_ORDERS) {
                 assertTrue(v.opens());
                 continue;
             }
-            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/c/d)");
+            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/d)");
             assertFalse(v.opens(), "a coming step never opens: disabled with a tooltip");
             assertTrue(v.lineKey().startsWith("hub_coming_"), v.lineKey());
         }
+    }
+
+    @Test
+    void ordersAreToDoUntilConfirmedThenDone() {
+        StepView todo = MatchHub.orders(full(), false, "Ross", "2-3-5", "dribbling game");
+        assertEquals(State.TO_DO, todo.state());
+        assertEquals("hub_orders_to_do", todo.lineKey());
+        assertEquals(List.of("Ross", "2-3-5", "dribbling game"), todo.args());
+        StepView done = MatchHub.orders(full(), true, "Ross", "2-3-5", "dribbling game");
+        assertEquals(State.DONE, done.state());
+        assertEquals("hub_orders_done", done.lineKey());
+        assertEquals(State.TO_DO, MatchHub.orders(null, true, null, null, null).state(), "nobody named");
+    }
+
+    @Test
+    void ordersWarnForNoCaptainAShortSideOrAManOutOfPositionEvenWhenConfirmed() {
+        assertEquals("hub_sheet_no_captain",
+                MatchHub.orders(check(11, 16, List.of(), true, List.of()), true, null, "2-3-5", "x").lineKey());
+        assertEquals("hub_sheet_short",
+                MatchHub.orders(check(10, 10, List.of(), false, List.of()), true, "R", "2-3-5", "x").lineKey());
+        assertEquals("hub_sheet_empty",
+                MatchHub.orders(check(9, 16, List.of(), false, List.of()), true, "R", "2-3-5", "x").lineKey());
+        StepView out = MatchHub.orders(check(11, 16, List.of(4), false, List.of()), true, "R", "2-3-5", "x");
+        assertEquals(State.WARNING, out.state());
+        assertEquals("hub_sheet_out_of_position", out.lineKey());
     }
 
     @Test

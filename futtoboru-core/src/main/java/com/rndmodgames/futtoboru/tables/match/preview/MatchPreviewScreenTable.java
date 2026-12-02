@@ -12,13 +12,16 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
@@ -288,17 +291,184 @@ public class MatchPreviewScreenTable extends VisTable {
         TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
         boolean night = sheet != null
                 && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
-        String captain = null;
-        if (sheet != null && sheet.getCaptainId() != null) {
-            Player p = TeamSheets.squadById(mine).get(sheet.getCaptainId());
-            captain = p != null ? name(p) : null;
+        Player captainMan = null;
+        if (sheet != null && sheet.getCaptainId() != null && sheet.isSelected(sheet.getCaptainId())) {
+            captainMan = TeamSheets.squadById(mine).get(sheet.getCaptainId());
         }
+        String captain = captainMan != null ? name(captainMan) : null;
+        boolean confirmed = CaptainOrders.confirmed(sheet, match);
+        String shape = sheet != null ? sheet.getShape().label() : null;
+        String style = sheet != null ? LanguageModLoader.getValue(ordersStyleKey(sheet.getStyle())) : null;
         VisTable strip = new VisTable(true);
-        for (MatchHub.StepView view : MatchHub.steps(check, night, captain)) {
+        for (MatchHub.StepView view : MatchHub.steps(check, night, captain, confirmed, shape, style)) {
             strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
+        // MD-01c: step 3's card, in place under the strip
+        boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
+        if (ordersOpen && sheet != null && !frozen) {
+            this.row();
+            this.add(ordersCard(match, mine, sheet, check, captainMan)).center().padTop(UiTheme.space("xs"));
+        }
+    }
+
+    /** Name of step 3's card and its widgets, for the headless flow test. */
+    public static final String ORDERS_CARD_NAME = "hub-orders-card";
+    public static final String ORDERS_SHAPE_NAME = "hub-orders-shape";
+    public static final String ORDERS_STYLE_NAME = "hub-orders-style";
+    public static final String ORDERS_CAPTAIN_NAME = "hub-orders-captain";
+    public static final String ORDERS_CONFIRM_NAME = "hub-orders-confirm";
+    public static final String ORDERS_ANSWER_NAME = "hub-orders-answer-";
+
+    /** MD-01c: step 3's card is open (stays open while its choices rebuild the screen). */
+    private boolean ordersOpen;
+
+    /** {@code orders_style_dribbling}: the style in words for the hub line ("dribbling game"). */
+    static String ordersStyleKey(ClubStyle style) {
+        return "orders_style_" + style.name().toLowerCase(java.util.Locale.ROOT);
+    }
+
+    /** A captain's choice in the card's box (null id: nobody). */
+    private record CaptainChoice(Long id, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    /**
+     * MD-01c (PT1-07): orders to the captain. Shape, style and captain are the team sheet's own (changing them here
+     * changes the sheet), each with the captain's answer in a line; the sheet's warnings; an honest note that today
+     * the orders weigh only as the sheet does; Confirm marks the step done.
+     */
+    private VisTable ordersCard(Match match, Club club, TeamSheet sheet, TeamSheets.Check check, Player captain) {
+        VisTable card = new VisTable(true);
+        card.setName(ORDERS_CARD_NAME);
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("orders_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        card.add(title).colspan(2).left().row();
+
+        VisSelectBox<TeamShape> shapeBox = new VisSelectBox<TeamShape>() {
+            @Override
+            protected String toString(TeamShape shape) {
+                return shape.label();
+            }
+        };
+        shapeBox.setName(ORDERS_SHAPE_NAME);
+        shapeBox.setItems(TeamShape.values());
+        shapeBox.setSelected(sheet.getShape());
+        UiTooltips.tip(shapeBox, sheet.getShape().tipKey());
+        shapeBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setShape(sheet, shapeBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+
+        VisSelectBox<ClubStyle> styleBox = new VisSelectBox<ClubStyle>() {
+            @Override
+            protected String toString(ClubStyle style) {
+                return LanguageModLoader.getValue(style.labelKey());
+            }
+        };
+        styleBox.setName(ORDERS_STYLE_NAME);
+        styleBox.setItems(ClubStyle.values());
+        styleBox.setSelected(sheet.getStyle());
+        UiTooltips.tip(styleBox, sheet.getStyle().tipKey());
+        styleBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setStyle(sheet, styleBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+
+        java.util.Map<Long, Player> squad = TeamSheets.squadById(club);
+        com.badlogic.gdx.utils.Array<CaptainChoice> items = new com.badlogic.gdx.utils.Array<>();
+        CaptainChoice none = new CaptainChoice(null, "-");
+        items.add(none);
+        CaptainChoice selected = none;
+        for (Long id : sheet.selectedIds()) {
+            Player p = squad.get(id);
+            if (p != null) {
+                CaptainChoice c = new CaptainChoice(id, name(p));
+                items.add(c);
+                if (id.equals(sheet.getCaptainId())) {
+                    selected = c;
+                }
+            }
+        }
+        VisSelectBox<CaptainChoice> captainBox = new VisSelectBox<>();
+        captainBox.setName(ORDERS_CAPTAIN_NAME);
+        captainBox.setItems(items);
+        captainBox.setSelected(selected);
+        captainBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setCaptain(sheet, captainBox.getSelected().id());
+                updateDynamicComponents();
+            }
+        });
+
+        List<CaptainOrders.Line> answers = CaptainOrders.answers(sheet, captain);
+        Actor[] boxes = { shapeBox, styleBox, captainBox };
+        String[] labels = { "orders_shape", "orders_style", "orders_captain" };
+        for (int i = 0; i < boxes.length; i++) {
+            VisTable choice = new VisTable(true);
+            choice.add(CompetitionUi.dim(LanguageModLoader.getValue(labels[i]))).left()
+                    .width(UiTheme.size("preview.col.pos"));
+            choice.add(boxes[i]).left().width(UiTheme.size("preview.col.name"));
+            card.add(choice).left();
+            // the captain's answer to this choice (with no captain, one line for all)
+            CaptainOrders.Line line = answers.size() == boxes.length ? answers.get(i) : i == 0 ? answers.get(0) : null;
+            VisLabel answer = new VisLabel(line != null ? LanguageModLoader.format(line.key(), line.args().toArray())
+                    : "");
+            answer.setName(ORDERS_ANSWER_NAME + i);
+            answer.setWrap(true);
+            if (line != null && line.key().equals("orders_answer_no_captain")) {
+                answer.setColor(UiTheme.color("state.critical"));
+            }
+            card.add(answer).left().width(UiTheme.size("col.xwide")).row();
+        }
+
+        for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
+            VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
+            w.setColor(UiTheme.color("state.critical"));
+            card.add(w).colspan(2).left().row();
+        }
+        VisLabel honest = CompetitionUi.dim(LanguageModLoader.getValue("orders_honest_note"));
+        honest.setWrap(true);
+        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+
+        VisTable buttons = new VisTable(true);
+        VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
+                UiTheme.style("button.primary"));
+        confirm.setName(ORDERS_CONFIRM_NAME);
+        confirm.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Log.info(Log.UI_MENU, "MatchPreview", "Orders to the captain confirmed: " + sheet);
+                CaptainOrders.confirm(sheet, match);
+                ordersOpen = false;
+                updateDynamicComponents();
+            }
+        });
+        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("orders_close"));
+        close.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ordersOpen = false;
+                updateDynamicComponents();
+            }
+        });
+        buttons.add(confirm).pad(UiTheme.space("xs"));
+        buttons.add(close).pad(UiTheme.space("xs"));
+        card.add(buttons).colspan(2).center();
+        return card;
     }
 
     private VisTable stepCard(MatchHub.StepView view) {
@@ -339,6 +509,11 @@ public class MatchPreviewScreenTable extends VisTable {
     private void openStep(MatchHub.Step step) {
         Log.info(Log.UI_MENU, "MatchPreview", "Hub step " + step);
         MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+        if (step == MatchHub.Step.CAPTAIN_ORDERS) {
+            ordersOpen = !ordersOpen; // MD-01c: the card opens in place; a second press folds it
+            updateDynamicComponents();
+            return;
+        }
         if (menu != null && step == MatchHub.Step.TEAM_SHEET) {
             menu.openTeamSheet();
         }

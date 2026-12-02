@@ -38,6 +38,8 @@ public class TeamSheet implements Serializable {
     /** Player id per place, in slot order; {@code null} = empty. Always {@link TeamShape#SLOTS} entries. */
     private List<Long> playerIds = emptySlots();
     private Long captainId;
+    /** MD-01c: the match whose orders to the captain the player confirmed on this sheet (null: none). */
+    private Long ordersMatchId;
 
     public TeamSheet() {
     }
@@ -63,6 +65,7 @@ public class TeamSheet implements Serializable {
             c.playerIds.set(i, getPlayerId(i));
         }
         c.captainId = captainId;
+        c.ordersMatchId = ordersMatchId;
         return c;
     }
 
@@ -243,6 +246,15 @@ public class TeamSheet implements Serializable {
         if (captainId == null || isSelected(captainId)) {
             this.captainId = captainId;
         }
+    }
+
+    /** MD-01c: the match whose orders the player confirmed on this sheet, or null. */
+    public Long getOrdersMatchId() {
+        return ordersMatchId;
+    }
+
+    public void setOrdersMatchId(Long ordersMatchId) {
+        this.ordersMatchId = ordersMatchId;
     }
 
     /** @return the player ids in slot order (null = empty place), a copy */

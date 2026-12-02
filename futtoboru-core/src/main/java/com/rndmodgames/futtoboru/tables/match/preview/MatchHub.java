@@ -20,7 +20,7 @@ public final class MatchHub {
     public enum Step {
         OTHER_SIDE("hub_step_other_side", "hub_coming_other_side"),
         TEAM_SHEET("hub_step_team_sheet", null),
-        CAPTAIN_ORDERS("hub_step_orders", "hub_coming_orders"),
+        CAPTAIN_ORDERS("hub_step_orders", null),
         WORD_TO_MEN("hub_step_word", "hub_coming_word");
 
         private final String titleKey;
@@ -35,7 +35,7 @@ public final class MatchHub {
             return titleKey;
         }
 
-        /** @return true while this step's card is not built (MD-01b, MD-01c, MD-01d) */
+        /** @return true while this step's card is not built (MD-01b, MD-01d) */
         public boolean coming() {
             return comingKey != null;
         }
@@ -81,10 +81,43 @@ public final class MatchHub {
      * @param check           the player's sheet checked against his squad ({@link TeamSheets#check}); null: no sheet
      * @param committeeChange true when the committee will change a place at kick-off (D36-8b)
      * @param captainName     the captain's name, or null
+     * @param ordersConfirmed MD-01c: the player confirmed his orders to the captain for this match
+     * @param shapeLabel      the sheet's shape ("2-3-5")
+     * @param styleName       the sheet's style in words ("dribbling game")
      */
-    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName) {
+    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName,
+            boolean ordersConfirmed, String shapeLabel, String styleName) {
         return List.of(coming(Step.OTHER_SIDE), teamSheet(check, committeeChange, captainName),
-                coming(Step.CAPTAIN_ORDERS), coming(Step.WORD_TO_MEN));
+                orders(check, ordersConfirmed, captainName, shapeLabel, styleName), coming(Step.WORD_TO_MEN));
+    }
+
+    /**
+     * MD-01c, step 3: to do when nobody is named (the committee gives the orders) or the orders are not confirmed;
+     * a warning for no captain, a short side or men out of position (the sheet's check); done once confirmed.
+     */
+    public static StepView orders(TeamSheets.Check check, boolean confirmed, String captainName, String shapeLabel,
+            String styleName) {
+        Step step = Step.CAPTAIN_ORDERS;
+        if (check == null || check.filled() == 0) {
+            return new StepView(step, State.TO_DO, "hub_orders_none", List.of());
+        }
+        if (check.noCaptain()) {
+            return new StepView(step, State.WARNING, "hub_sheet_no_captain", List.of());
+        }
+        if (check.playsShort()) {
+            return new StepView(step, State.WARNING, "hub_sheet_short", List.of(check.fitMen()));
+        }
+        if (check.hasEmptyPlaces()) {
+            return new StepView(step, State.WARNING, "hub_sheet_empty", List.of(check.filled()));
+        }
+        if (!check.outOfPosition().isEmpty()) {
+            return new StepView(step, State.WARNING, "hub_sheet_out_of_position",
+                    List.of(check.outOfPosition().size()));
+        }
+        List<Object> args = List.of(captainName == null ? "" : captainName, shapeLabel == null ? "" : shapeLabel,
+                styleName == null ? "" : styleName);
+        return confirmed ? new StepView(step, State.DONE, "hub_orders_done", args)
+                : new StepView(step, State.TO_DO, "hub_orders_to_do", args);
     }
 
     private static StepView coming(Step step) {
