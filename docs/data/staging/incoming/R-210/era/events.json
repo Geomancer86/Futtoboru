@@ -690,5 +690,720 @@
       "https://en.wikipedia.org/wiki/1976_Mestaruussarja"
     ],
     "notes": "R-210 (en.wikipedia): Finnish Mestaruussarja 1976 (calendar year). Champions KuPS Kuopio; GBK Kokkola and KPT Kuopio relegated; top scorer not on the page read. Final table (pos club W-D-L GF-GA points): 1 KuPS Kuopio 13-6-3 40-21 32; 2 Haka Valkeakoski 14-2-6 46-28 30; 3 HJK Helsinki 12-5-5 40-25 29; 4 Reipas Lahti 10-5-7 37-24 25; 5 MiPK Mikkeli 8-9-5 24-21 25; 6 MP Mikkeli 10-3-9 35-31 23; 7 VPS Vaasa 9-4-9 27-31 22; 8 KPV Kokkola 8-5-9 36-35 21; 9 OPS Oulu 5-7-10 18-34 17; 10 TPS Turku 7-1-14 30-38 15; 11 GBK Kokkola 4-5-13 19-43 13; 12 KPT Kuopio 3-6-13 12-33 12. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1976-1231-soviet-top-league-1976-autumn-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1976-12-31",
+    "effective": "1976-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1976-1231-soviet-top-league-1976-autumn-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1976, autumn stage (calendar year; the page prints a spring and an autumn stage of 15 games each). Autumn stage champions Torpedo Moscow; the spring stage was won by Dynamo Moscow (22 points; spring table not read); the autumn standing decided European qualification and relegation: Spartak Moscow and Dinamo Minsk relegated; top scorer Aleksandr Markin (Zenit Leningrad), 13 goals; Zarya placed above Dnipro on head-to-head. Final table (pos club W-D-L GF-GA points): 1 Torpedo Moscow 9-2-4 20-9 20; 2 Dynamo Kyiv 6-6-3 22-16 18; 3 Dinamo Tbilisi 6-5-4 16-12 17; 4 Karpaty Lviv 6-5-4 22-19 17; 5 Zenit Leningrad 6-4-5 22-16 16; 6 Dynamo Moscow 7-2-6 15-13 16; 7 CSKA Moscow 5-5-5 21-16 15; 8 Lokomotiv Moscow 6-3-6 13-13 15; 9 Chornomorets Odesa 7-1-7 14-20 15; 10 Shakhtar Donetsk 5-4-6 12-10 14; 11 Krylya Sovetov Kuibyshev 5-4-6 12-15 14; 12 Zarya Voroshilovgrad 6-2-7 12-17 14; 13 Dnipro Dnipropetrovsk 6-2-7 12-17 14; 14 Ararat Yerevan 4-6-5 14-20 14; 15 Spartak Moscow 5-3-7 15-18 13; 16 Dinamo Minsk 2-4-9 10-21 8. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-ekstraklasa-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-ekstraklasa-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1976-77. Champions Slask Wroclaw (1st title); GKS Tychy and ROW Rybnik relegated; top scorer Wlodzimierz Mazur, 17 goals; Odra Opole won the Polish League Cup, which gave them the third UEFA Cup place. Final table (pos club W-D-L GF-GA points): 1 Śląsk Wrocław 17-7-6 38-32 41; 2 Widzew Łódź 14-10-6 46-31 38; 3 Górnik Zabrze 15-7-8 41-32 37; 4 Stal Mielec 14-8-8 42-30 36; 5 Zagłębie Sosnowiec 12-11-7 40-28 35; 6 Pogoń Szczecin 14-7-9 38-44 35; 7 ŁKS Łódź 12-9-9 35-29 33; 8 Legia Warsaw 12-6-12 40-38 30; 9 Wisła Kraków 9-9-12 32-33 27; 10 Szombierki Bytom 11-5-14 34-35 27; 11 Arka Gdynia 10-7-13 27-32 27; 12 Odra Opole 8-10-12 36-39 26; 13 Ruch Chorzów 8-10-12 30-40 26; 14 Lech Poznań 9-5-16 37-48 23; 15 GKS Tychy 5-11-14 33-41 21; 16 ROW Rybnik 5-8-17 29-46 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-nemzeti-bajnoksag-i-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-nemzeti-bajnoksag-i-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1976-77. Champions Vasas SC; Salgotarjan and Dorogi AC relegated; top scorer Bela Varady (Vasas), 36 goals. Final table (pos club W-D-L GF-GA points): 1 Vasas 25-3-6 100-45 53; 2 Újpesti Dózsa 22-6-6 88-47 50; 3 Ferencváros 18-11-5 78-42 47; 4 Budapest Honvéd 19-8-7 62-43 46; 5 Haladás 14-8-12 53-49 36; 6 Videoton 14-7-13 60-46 35; 7 Rába ETO Győr 15-5-14 51-46 35; 8 MTK-VM 15-5-14 56-53 35; 9 Tatabányai Bányász 15-3-16 58-56 33; 10 Diósgyőr 13-6-15 40-52 32; 11 Zalaegerszeg 12-7-15 47-47 31; 12 SZEOL 11-8-15 39-64 30; 13 Békéscsaba 9-10-15 40-57 28; 14 Kaposvár 9-9-16 39-45 27; 15 Dunaújvárosi Kohász 9-9-16 37-60 27; 16 Csepel 8-10-16 45-59 26; 17 Salgótarján 10-5-19 42-77 25; 18 Dorogi AC 5-6-23 28-75 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-czechoslovak-first-league-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-czechoslovak-first-league-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1976-77. Champions Dukla Prague; Frydek-Mistek and VSS Kosice relegated; top scorer Ladislav Jozsa, 18 goals. Final table (pos club W-D-L GF-GA points): 1 Dukla Prague 18-6-6 61-33 42; 2 Inter Bratislava 16-6-8 55-36 38; 3 Slavia Prague 13-10-7 53-36 36; 4 Zbrojovka Brno 13-9-8 49-40 35; 5 Lokomotíva Košice 16-1-13 60-59 33; 6 Škoda Plzeň 11-9-10 40-37 31; 7 Baník Ostrava 11-8-11 36-33 30; 8 Slovan Bratislava 12-5-13 44-38 29; 9 Bohemians Prague 8-13-9 32-34 29; 10 ZVL Žilina 10-9-11 40-43 29; 11 Jednota Trenčín 10-9-11 41-48 29; 12 Sklo Union Teplice 11-6-13 45-46 28; 13 Sparta Prague 11-6-13 40-44 28; 14 Spartak Trnava 9-8-13 26-47 26; 15 Frýdek-Místek 8-7-15 35-48 23; 16 VSS Košice 5-4-21 35-70 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-yugoslav-first-league-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-yugoslav-first-league-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1976-77. Champions Red Star Belgrade; Napredak Krusevac and Zeljeznicar relegated; top scorer Zoran Filipovic (Red Star), 21 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 20-10-4 67-37 50; 2 Dinamo Zagreb 15-11-8 52-36 41; 3 Sloboda Tuzla 14-11-9 43-32 39; 4 Partizan 14-11-9 37-31 39; 5 Rijeka 13-10-11 43-29 36; 6 Borac Banja Luka 14-8-12 53-43 36; 7 Radnički Niš 13-8-13 40-43 34; 8 Hajduk Split 12-9-13 41-35 33; 9 Budućnost 11-11-12 44-47 33; 10 NK Zagreb 12-8-14 48-48 32; 11 Velež 11-10-13 46-48 32; 12 Olimpija 10-12-12 36-42 32; 13 Čelik 11-9-14 33-38 31; 14 Vojvodina 8-14-12 40-50 30; 15 OFK Belgrade 9-12-13 39-51 30; 16 Sarajevo 10-10-14 40-55 30; 17 Napredak Kruševac 10-8-16 38-55 28; 18 Željezničar 8-10-16 33-53 26. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-romanian-divizia-a-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-romanian-divizia-a-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1976-77. Champions Dinamo Bucuresti; Rapid Bucuresti, Progresul Bucuresti and FCM Galati relegated; top scorer Dudu Georgescu (Dinamo Bucuresti), 47 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Dinamo București 20-9-5 84-34 49; 2 Steaua București 20-5-9 72-41 45; 3 Universitatea Craiova 16-9-9 54-36 41; 4 ASA Târgu Mureș 16-5-13 50-40 37; 5 Jiul Petroșani 16-5-13 57-49 37; 6 Politehnica Timișoara 16-4-14 44-37 36; 7 Sportul Studenţesc București 13-9-12 34-34 35; 8 Politehnica Iași 12-9-13 43-33 33; 9 Bihor Oradea 13-7-14 48-53 33; 10 SC Bacău 13-7-14 34-39 33; 11 Argeș Pitești 12-9-13 40-47 33; 12 UTA Arad 13-7-14 56-64 33; 13 FCM Reșița 13-6-15 43-55 32; 14 Corvinul Hunedoara 10-11-13 32-40 31; 15 FC Constanța 12-6-16 43-45 30; 16 Rapid București 11-8-15 38-49 30; 17 Progresul București 11-5-18 37-69 27; 18 FCM Galați 6-5-23 31-75 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-bulgarian-a-group-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-bulgarian-a-group-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1976-77. Champions Levski Sofia; Minyor Pernik and Dunav Ruse relegated; top scorer Pavel Panov, 20 goals. Final table (pos club W-D-L GF-GA points): 1 Levski Sofia 17-9-4 73-34 43; 2 CSKA Sofia 14-11-5 45-27 39; 3 Marek Dupnitsa 15-8-7 43-28 38; 4 Slavia Sofia 14-9-7 52-36 37; 5 Botev Vratsa 12-7-11 31-35 31; 6 Pirin Blagoevgrad 11-9-10 26-30 31; 7 Lokomotiv Sofia 9-12-9 42-40 30; 8 Lokomotiv Plovdiv 10-10-10 32-31 30; 9 Beroe Stara Zagora 10-9-11 38-51 29; 10 Sliven 10-8-12 41-46 28; 11 Botev Plovdiv 7-13-10 36-40 27; 12 Akademik Sofia 7-12-11 25-30 26; 13 Akademik Svishtov 9-8-13 32-45 26; 14 Spartak Varna 7-10-13 37-42 24; 15 Minyor Pernik 7-9-14 34-43 23; 16 Dunav Ruse 5-8-17 22-51 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-ddr-oberliga-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-ddr-oberliga-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1976-77. Champions Dynamo Dresden; Stahl Riesa and Hansa Rostock relegated; top scorer Joachim Streich (1. FC Magdeburg), 17 goals; the page marks the standings citation needed. Final table (pos club W-D-L GF-GA points): 1 SG Dynamo Dresden 16-6-4 66-27 38; 2 1. FC Magdeburg 14-6-6 47-28 34; 3 FC Carl Zeiss Jena 14-5-7 45-31 33; 4 BFC Dynamo 14-4-8 43-27 32; 5 1. FC Lokomotive Leipzig 10-9-7 40-29 29; 6 FC Rot-Weiss Erfurt 8-9-9 27-35 25; 7 Hallescher FC Chemie 7-10-9 34-39 24; 8 BSG Sachsenring Zwickau 7-8-11 32-34 22; 9 FC Karl-Marx-Stadt 10-2-14 35-39 22; 10 BSG Wismut Aue 6-10-10 27-45 22; 11 1. FC Union Berlin 7-7-12 30-42 21; 12 FC Vorwärts Frankfurt 9-3-14 23-36 21; 13 BSG Stahl Riesa 8-5-13 28-47 21; 14 F.C. Hansa Rostock 6-8-12 23-41 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-greek-alpha-ethniki-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-greek-alpha-ethniki-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1976-77. Champions Panathinaikos; Panetolikos and Atromitos relegated; top scorer Thanasis Intzoglou, 22 goals; the page says Atromitos were deducted 2 points. Final table (pos club W-D-L GF-GA points): 1 Panathinaikos 23-8-3 70-20 54; 2 Olympiacos 23-6-5 70-27 52; 3 PAOK 21-10-3 63-27 52; 4 AEK Athens 24-3-7 63-29 51; 5 Aris 17-8-9 58-34 42; 6 OFI 14-5-15 57-51 33; 7 Kavala 11-10-13 34-38 32; 8 Ethnikos Piraeus 13-5-16 47-47 31; 9 Panionios 10-11-13 35-35 31; 10 Kastoria 12-7-15 32-45 31; 11 PAS Giannina 10-9-15 47-54 29; 12 Pierikos 11-5-18 44-61 27; 13 Iraklis 10-7-17 33-47 27; 14 Panserraikos 9-8-17 35-56 26; 15 Panachaiki 11-4-19 36-62 26; 16 Apollon Athens 9-8-17 29-54 26; 17 Panetolikos 9-8-17 25-51 26; 18 Atromitos 6-4-24 28-68 13. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; defects kept as printed: Atromitos: 2W+D 16 != printed 13. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-austrian-bundesliga-1976-77-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-austrian-bundesliga-1976-77-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1976-77. Champions Wacker Innsbruck; Austria Salzburg relegated; top scorer Hans Krankl, 32 goals. Final table (pos club W-D-L GF-GA points): 1 FC Wacker Innsbruck 21-11-4 51-22 53; 2 SK Rapid Wien 18-11-7 72-39 47; 3 FK Austria WAC Wien 19-7-10 72-44 45; 4 Linzer ASK 12-11-13 47-48 35; 5 VÖEST Linz 10-14-12 46-47 34; 6 FC Admira/Wacker 11-12-13 43-52 34; 7 First Vienna FC 9-13-14 34-40 31; 8 Grazer AK 9-12-15 34-62 30; 9 SK Sturm Graz 9-10-17 40-55 28; 10 SV Austria Salzburg 9-5-22 34-64 23. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-1231-soviet-top-league-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1231-soviet-top-league-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1977 (calendar year). Champions Dynamo Kyiv; Karpaty Lviv and Krylya Sovetov Kuibyshev relegated; top scorer Oleg Blokhin, 17 goals; the page marks the standings citation needed. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 14-15-1 51-12 43; 2 Dinamo Tbilisi 13-13-4 43-26 39; 3 Torpedo Moscow 12-13-5 30-23 37; 4 Dynamo Moscow 9-17-4 34-20 35; 5 Shakhtar Donetsk 9-16-5 31-24 34; 6 Lokomotiv Moscow 9-14-7 27-25 32; 7 Chornomorets Odesa 11-8-11 33-41 30; 8 Kairat Alma-Ata 6-17-7 26-31 29; 9 Zarya Voroshilovgrad 8-12-10 28-24 28; 10 Zenit Leningrad 8-12-10 34-33 28; 11 Ararat Yerevan 7-13-10 28-34 27; 12 Dnipro Dnipropetrovsk 9-9-12 24-31 27; 13 Neftçi Baku 5-17-8 25-34 27; 14 CSKA Moscow 5-17-8 28-39 27; 15 Karpaty Lviv 6-14-10 26-30 26; 16 Krylya Sovetov Kuibyshev 2-7-21 18-59 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-1231-allsvenskan-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1231-allsvenskan-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Allsvenskan"
+    ],
+    "notes": "R-210 (en.wikipedia): Allsvenskan 1977 (calendar year). Champions Malmo FF; IFK Sundsvall and BK Derby relegated; top scorers Reine Almqvist (IFK Goteborg) and Mats Aronsson (Landskrona BoIS), 15 goals each. Final table (pos club W-D-L GF-GA points): 1 Malmö FF 15-8-3 41-19 38; 2 IF Elfsborg 10-11-5 37-23 31; 3 Kalmar FF 12-7-7 37-30 31; 4 IFK Norrköping 11-9-6 42-36 31; 5 Landskrona BoIS 12-5-9 43-34 29; 6 IFK Göteborg 9-9-8 48-49 27; 7 Hammarby IF 10-6-10 28-37 26; 8 Halmstads BK 8-9-9 39-33 25; 9 Östers IF 8-9-9 31-25 25; 10 Djurgårdens IF 7-10-9 34-37 24; 11 AIK 5-13-8 31-37 23; 12 Örebro SK 6-10-10 30-35 22; 13 IFK Sundsvall 5-10-11 32-43 20; 14 Derby 3-6-17 18-53 12. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-1231-danish-1st-division-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1231-danish-1st-division-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Danish_1st_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Danish 1st Division 1977 (calendar year). Champions Odense Boldklub; relegations and top scorer not on the page read. Final table (pos club W-D-L GF-GA points): 1 Odense Boldklub 19-9-2 66-27 47; 2 Boldklubben 1903 15-9-6 61-41 39; 3 Esbjerg fB 12-10-8 47-35 34; 4 Vejle Boldklub 13-8-9 57-46 34; 5 B 1901 12-10-8 51-42 34; 6 Kastrup Boldklub 14-6-10 45-36 34; 7 Kjøbenhavns Boldklub 12-8-10 60-52 32; 8 Køge BK 13-3-14 56-46 29; 9 Aarhus Gymnastikforening 11-7-12 45-46 29; 10 Randers Sportsklub Freja 13-3-14 47-68 29; 11 Boldklubben Frem 10-7-13 45-55 27; 12 Frederikshavn fI 9-7-14 40-59 25; 13 Boldklubben af 1893 8-8-14 47-59 24; 14 Aalborg Boldspilklub 6-10-14 33-43 22; 15 Boldklubben 1909 8-5-17 44-65 21; 16 Holbæk B&I 8-4-18 41-65 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-1231-norwegian-first-division-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1231-norwegian-first-division-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Norwegian_First_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Norwegian First Division 1977 (calendar year). Champions Lillestrom; Hamarkameratene, Mjondalen and Rosenborg relegated; top scorer Trygve Johannessen (Viking), 17 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Lillestrøm 16-4-2 42-11 36; 2 Bodø/Glimt 10-8-4 33-24 28; 3 Molde 12-3-7 31-28 27; 4 Start 9-7-6 37-30 25; 5 Viking 9-5-8 41-34 23; 6 Brann 8-6-8 40-35 22; 7 Vålerengen 8-4-10 37-37 20; 8 Bryne 6-8-8 36-36 20; 9 Moss 7-6-9 28-39 20; 10 Hamarkameratene 6-6-10 37-42 18; 11 Mjøndalen 7-4-11 17-32 18; 12 Rosenborg 1-5-16 17-48 7. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-1231-finnish-mestaruussarja-1977-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-12-31",
+    "effective": "1977-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-1231-finnish-mestaruussarja-1977-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977_Mestaruussarja"
+    ],
+    "notes": "R-210 (en.wikipedia): Finnish Mestaruussarja 1977 (calendar year). Champions Haka Valkeakoski; MP Mikkeli and VPS Vaasa relegated; top scorer not on the page read. Final table (pos club W-D-L GF-GA points): 1 Haka Valkeakoski 15-3-4 43-15 33; 2 KuPS Kuopio 12-2-8 40-35 26; 3 TPS Turku 10-5-7 43-25 25; 4 OPS Oulu 9-6-7 27-24 24; 5 Reipas Lahti 8-7-7 27-22 23; 6 KPV Kokkola 10-3-9 32-28 23; 7 HJK Helsinki 9-5-8 27-25 23; 8 Kiffen Helsinki 8-6-8 37-29 22; 9 MiPK Mikkeli 8-5-9 24-24 21; 10 OTP Oulu 9-3-10 24-34 21; 11 MP Mikkeli 6-3-13 22-40 15; 12 VPS Vaasa 2-4-16 18-63 8. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1977-0630-swiss-nationalliga-a-1976-77-qualifying-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1977-06-30",
+    "effective": "1977-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1977-0630-swiss-nationalliga-a-1976-77-qualifying-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1976-77, qualifying phase (12 clubs, 22 games). Qualifying phase table only (the later championship and relegation rounds were not read, so champions and relegated clubs are not stated here); points as listed on the page, without the bonus points of the later stage. Final table (pos club W-D-L GF-GA points): 1 Servette 14-7-1 68-27 35; 2 Basel 14-5-3 54-30 33; 3 Zürich 12-7-3 49-18 31; 4 Neuchâtel Xamax 10-7-5 37-27 27; 5 Young Boys 8-9-5 37-34 25; 6 Grasshopper Club 7-8-7 41-28 22; 7 Lausanne-Sport 8-6-8 39-31 22; 8 Chênois 6-8-8 29-39 20; 9 Sion 4-10-8 19-32 18; 10 St. Gallen 5-6-11 26-40 16; 11 Bellinzona 3-2-17 19-73 8; 12 Winterthur 1-5-16 19-58 7. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-ekstraklasa-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-ekstraklasa-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1977-78. Champions Wisla Krakow; Zawisza Bydgoszcz and Gornik Zabrze relegated; top scorer Kazimierz Kmiecik, 15 goals. Final table (pos club W-D-L GF-GA points): 1 Wisła Kraków 13-13-4 35-23 39; 2 Śląsk Wrocław 16-6-8 36-30 38; 3 Lech Poznań 12-13-5 29-25 37; 4 ŁKS Łódź 10-11-9 29-29 31; 5 Legia Warsaw 12-7-11 44-34 31; 6 Odra Opole 13-4-13 35-31 30; 7 Arka Gdynia 11-8-11 30-35 30; 8 Stal Mielec 11-7-12 31-29 29; 9 Zagłębie Sosnowiec 10-8-12 33-33 28; 10 Widzew Łódź 9-10-11 34-40 28; 11 Pogoń Szczecin 11-6-13 36-42 28; 12 Szombierki Bytom 8-11-11 25-35 27; 13 Polonia Bytom 7-13-10 26-26 27; 14 Ruch Chorzów 9-9-12 33-36 27; 15 Zawisza Bydgoszcz 11-5-14 29-32 27; 16 Górnik Zabrze 6-11-13 25-30 23. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-nemzeti-bajnoksag-i-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-nemzeti-bajnoksag-i-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1977-78. Champions Ujpesti Dozsa; Kaposvar and SZEOL relegated; top scorer Laszlo Fazekas (Ujpesti Dozsa), 24 goals. Final table (pos club W-D-L GF-GA points): 1 Újpesti Dózsa 19-13-2 95-46 51; 2 Budapest Honvéd 22-6-6 67-22 50; 3 MTK-VM 18-11-5 57-29 47; 4 Videoton 17-11-6 77-46 45; 5 Vasas 15-12-7 58-42 42; 6 Diósgyőr 11-14-9 44-36 36; 7 Dunaújvárosi Kohász 12-12-10 58-53 36; 8 Tatabányai Bányász 12-11-11 49-47 35; 9 Ferencváros 11-12-11 54-51 34; 10 Békéscsaba 12-7-15 43-57 31; 11 Csepel 11-8-15 46-57 30; 12 Zalaegerszeg 9-11-14 39-63 29; 13 Pécsi MSC 10-8-16 42-48 28; 14 Haladás 9-10-15 43-56 28; 15 Rába ETO Győr 6-13-15 37-52 25; 16 Székesfehérvári MÁV Előre 9-6-19 44-78 24; 17 Kaposvár 8-7-19 32-61 23; 18 SZEOL 6-6-22 35-76 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-czechoslovak-first-league-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-czechoslovak-first-league-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1977-78. Champions Zbrojovka Brno; ZVL Zilina relegated (to the Slovak National Football League); top scorer Karel Kroupa, 20 goals. Final table (pos club W-D-L GF-GA points): 1 Zbrojovka Brno 18-7-5 64-25 43; 2 Dukla Prague 19-3-8 73-33 41; 3 Lokomotíva Košice 17-5-8 53-34 39; 4 Slavia Prague 11-12-7 39-37 34; 5 Sklo Union Teplice 11-11-8 28-34 33; 6 Bohemians Prague 12-8-10 36-32 32; 7 Tatran Prešov 11-8-11 45-40 30; 8 Slovan Bratislava 11-7-12 53-46 29; 9 Spartak Trnava 8-12-10 26-31 28; 10 Baník Ostrava 11-6-13 35-41 28; 11 Jednota Trenčín 13-2-15 39-46 28; 12 Škoda Plzeň 12-2-16 29-42 26; 13 Dukla Banská Bystrica 9-8-13 32-46 26; 14 Sparta Prague 9-7-14 29-49 25; 15 Inter Bratislava 6-10-14 30-46 22; 16 ZVL Žilina 5-6-19 29-58 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-yugoslav-first-league-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-yugoslav-first-league-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1977-78. Champions Partizan; Celik and Trepca relegated; top scorer Radomir Savic (Sarajevo), 21 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Partizan 22-10-2 55-19 54; 2 Red Star Belgrade 21-7-6 58-26 49; 3 Hajduk Split 14-11-9 49-37 39; 4 Dinamo Zagreb 12-13-9 54-49 37; 5 Rijeka 12-13-9 47-42 37; 6 Sloboda Tuzla 15-5-14 47-46 35; 7 Velež 13-9-12 42-43 35; 8 Vojvodina 14-4-16 46-38 32; 9 Sarajevo 11-10-13 50-46 32; 10 Olimpija 13-6-15 44-44 32; 11 Budućnost 12-7-15 41-51 31; 12 Borac Banja Luka 10-10-14 44-50 30; 13 Osijek 9-12-13 32-42 30; 14 Radnički Niš 9-12-13 31-42 30; 15 NK Zagreb 9-11-14 37-46 29; 16 OFK Belgrade 10-8-16 38-54 28; 17 Čelik 9-10-15 34-50 28; 18 Trepça 7-10-17 28-52 24. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-romanian-divizia-a-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-romanian-divizia-a-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1977-78. Champions Steaua Bucuresti (ahead of Arges Pitesti on the printed order, both 41 points); FC Constanta, Petrolul Ploiesti and FCM Resita relegated; top scorer Dudu Georgescu, 24 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Steaua București 17-7-10 75-49 41; 2 Argeș Pitești 18-5-11 60-49 41; 3 Politehnica Timișoara 16-6-12 48-38 38; 4 Sportul Studenţesc București 18-2-14 49-42 38; 5 Dinamo București 15-6-13 50-40 36; 6 Universitatea Craiova 14-7-13 43-34 35; 7 Jiul Petroșani 14-6-14 53-49 34; 8 Corvinul Hunedoara 11-12-11 44-43 34; 9 CS Târgoviște 13-8-13 28-33 34; 10 UTA Arad 13-8-13 49-55 34; 11 SC Bacău 13-8-13 47-55 34; 12 ASA Târgu Mureș 13-7-14 48-40 33; 13 Olimpia Satu Mare 14-5-15 41-47 33; 14 Bihor Oradea 15-3-16 39-56 33; 15 Politehnica Iași 12-8-14 43-39 32; 16 FC Constanța 14-4-16 42-49 32; 17 Petrolul Ploiești 11-8-15 41-46 30; 18 FCM Reșița 8-4-22 29-65 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-bulgarian-a-group-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-bulgarian-a-group-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1977-78. Champions Lokomotiv Sofia (4th title); Spartak Varna and Akademik Svishtov relegated; top scorer Stoycho Mladenov, 21 goals. Final table (pos club W-D-L GF-GA points): 1 Lokomotiv Sofia 16-10-4 40-16 42; 2 CSKA Sofia 18-5-7 60-35 41; 3 Levski Sofia 15-8-7 53-30 38; 4 Botev Plovdiv 13-6-11 39-36 32; 5 Slavia Sofia 12-6-12 54-35 30; 6 Beroe Stara Zagora 12-5-13 37-37 29; 7 Pirin Blagoevgrad 12-5-13 32-40 29; 8 Akademik Sofia 10-8-12 34-38 28; 9 Cherno More Varna 8-12-10 27-34 28; 10 Chernomorets Burgas 11-5-14 44-43 27; 11 Lokomotiv Plovdiv 11-5-14 33-41 27; 12 Sliven 11-5-14 36-51 27; 13 Botev Vratsa 11-5-14 31-56 27; 14 Marek Dupnitsa 11-4-15 37-40 26; 15 Spartak Varna 11-3-16 30-46 25; 16 Akademik Svishtov 9-6-15 36-45 24. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-ddr-oberliga-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-ddr-oberliga-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1977-78. Champions Dynamo Dresden; Vorwarts Frankfurt and Wismut Gera relegated; top scorer Klaus Havenstein (BSG Chemie Bohlen), 15 goals; the page marks the table source citation needed. Final table (pos club W-D-L GF-GA points): 1 SG Dynamo Dresden 18-5-3 70-25 41; 2 1. FC Magdeburg 16-6-4 52-17 38; 3 BFC Dynamo 14-7-5 54-25 35; 4 1. FC Lokomotive Leipzig 13-6-7 57-34 32; 5 FC Carl Zeiss Jena 13-5-8 53-32 31; 6 Hallescher FC Chemie 11-8-7 44-34 30; 7 FC Karl-Marx-Stadt 6-12-8 34-37 24; 8 1. FC Union Berlin 9-6-11 27-36 24; 9 FC Rot-Weiss Erfurt 7-9-10 23-35 23; 10 BSG Sachsenring Zwickau 8-7-11 22-45 23; 11 BSG Wismut Aue 8-6-12 22-47 22; 12 BSG Chemie Böhlen 6-8-12 34-51 20; 13 FC Vorwärts Frankfurt 3-9-14 19-35 15; 14 BSG Wismut Gera 1-4-21 17-75 6. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-greek-alpha-ethniki-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-greek-alpha-ethniki-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1977-78. Champions AEK Athens; Pierikos and Veria relegated; top scorer Thomas Mavros (AEK Athens), 22 goals; Veria were deducted 10 points (as printed). Final table (pos club W-D-L GF-GA points): 1 AEK Athens 21-11-2 74-27 53; 2 PAOK 16-14-4 48-24 46; 3 Panathinaikos 19-7-8 63-25 45; 4 Olympiacos 17-10-7 46-20 44; 5 PAS Giannina 14-10-10 45-39 38; 6 Aris 12-12-10 39-35 36; 7 Ethnikos Piraeus 11-10-13 36-45 32; 8 OFI 9-14-11 32-47 32; 9 Iraklis 9-12-13 46-50 30; 10 Panachaiki 8-14-12 38-50 30; 11 Egaleo 13-4-17 32-51 30; 12 Apollon Athens 10-9-15 31-40 29; 13 Kavala 11-7-16 31-50 29; 14 Panserraikos 11-6-17 31-38 28; 15 Kastoria 10-8-16 33-42 28; 16 Panionios 8-12-14 29-42 28; 17 Pierikos 10-6-18 46-56 26; 18 Veria 10-8-16 33-52 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-austrian-bundesliga-1977-78-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-austrian-bundesliga-1977-78-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1977-78. Champions FK Austria Wien; LASK (Linzer ASK) relegated; top scorer Hans Krankl, 41 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 FK Austria Wien 23-10-3 77-34 56; 2 SK Rapid Wien 16-10-10 76-43 42; 3 FC Wacker Innsbruck 15-9-12 49-34 39; 4 SK Sturm Graz 13-12-11 51-54 38; 5 VÖEST Linz 10-13-13 45-49 33; 6 Grazer AK 10-13-13 44-49 33; 7 First Vienna FC 12-8-16 34-54 32; 8 Wiener Sportclub 8-15-13 47-61 31; 9 FC Admira/Wacker 8-12-16 45-67 28; 10 Linzer ASK 9-10-17 35-58 28. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-0630-swiss-nationalliga-a-1977-78-qualifying-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-06-30",
+    "effective": "1978-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-0630-swiss-nationalliga-a-1977-78-qualifying-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1977%E2%80%9378_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1977-78, qualifying phase (12 clubs, 22 games). Champions Grasshopper Club; Etoile Carouge and Young Fellows Zurich relegated; top scorer Fritz Kunzli (Zurich), 21 goals. After the qualifying phase (table below) the page prints a championship round of six (points include bonus points carried over, not checkable here): 1 Grasshopper 10 games 4-4-2 17-12 29; 2 Servette 3-5-2 10-10 28; 3 Basel 5-3-2 21-14 27; 4 Lausanne-Sport 4-3-3 21-14 26; 5 Zurich 5-2-3 15-15 26; 6 Sion 0-1-9 8-27 12; and a relegation round of six: 1 Young Boys 4-5-1 20-13 23; 2 Chenois 4-4-2 19-9 21; 3 St. Gallen 3-6-1 11-7 21; 4 Xamax 4-2-4 14-15 20; 5 Etoile Carouge 4-3-3 13-12 18; 6 Young Fellows Zurich 1-0-9 10-31 2. Qualifying-phase table follows. Final table (pos club W-D-L GF-GA points): 1 Grasshopper Club 15-4-3 60-27 34; 2 Servette 14-5-3 44-20 33; 3 Lausanne-Sport 13-4-5 47-21 30; 4 Basel 12-4-6 53-34 28; 5 FC Zürich 11-6-5 38-27 28; 6 Sion 6-9-7 29-33 21; 7 Xamax 8-3-11 32-42 19; 8 Young Boys 7-5-10 27-45 19; 9 Chênois 8-2-12 27-35 18; 10 St. Gallen 5-7-10 27-38 17; 11 Étoile Carouge 5-3-14 22-40 13; 12 Young Fellows Zürich 1-2-19 14-58 4. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-1231-soviet-top-league-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-soviet-top-league-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1978 (calendar year). Champions Dinamo Tbilisi; Dnipro Dnipropetrovsk relegated; top scorer Georgi Yartsev (Spartak Moscow), 19 goals; points deducted for exceeding the draw limit (as printed): Dynamo Kyiv 1, Dynamo Moscow 2, Torpedo Moscow 3; the table implies the same rule (one point per draw above eight) also cost Chornomorets Odesa 2 and Lokomotiv Moscow 1, which the summary did not name. Final table (pos club W-D-L GF-GA points): 1 Dinamo Tbilisi 17-8-5 45-24 42; 2 Dynamo Kyiv 15-9-6 42-20 38; 3 Shakhtar Donetsk 16-5-9 42-31 37; 4 Dynamo Moscow 14-10-6 37-23 36; 5 Spartak Moscow 14-5-11 42-33 33; 6 CSKA Moscow 14-4-12 36-40 32; 7 Chornomorets Odesa 12-10-8 41-26 32; 8 Torpedo Moscow 11-11-8 36-29 30; 9 Zarya Voroshilovgrad 9-8-13 38-44 26; 10 Zenit Leningrad 9-8-13 31-46 26; 11 Pakhtakor Tashkent 9-8-13 42-43 26; 12 Kairat Alma-Ata 9-7-14 29-41 25; 13 Neftchi Baku 8-7-15 28-39 23; 14 Ararat Yerevan 8-6-16 20-42 22; 15 Lokomotiv Moscow 7-9-14 26-40 22; 16 Dnipro Dnipropetrovsk 9-3-18 25-39 21. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-1231-allsvenskan-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-allsvenskan-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Allsvenskan"
+    ],
+    "notes": "R-210 (en.wikipedia): Allsvenskan 1978 (calendar year). Champions Osters IF; Orebro SK and Vasteras SK relegated; top scorer Tommy Berggren (Djurgardens IF), 19 goals. Final table (pos club W-D-L GF-GA points): 1 Östers IF 15-8-3 46-20 38; 2 Malmö FF 12-8-6 29-15 32; 3 IFK Göteborg 13-5-8 39-29 31; 4 Kalmar FF 11-9-6 35-30 31; 5 Djurgårdens IF 10-10-6 50-32 30; 6 IF Elfsborg 10-9-7 44-37 29; 7 AIK 10-7-9 31-35 27; 8 Halmstads BK 7-11-8 24-29 25; 9 Hammarby IF 9-5-12 32-38 23; 10 Landskrona BoIS 6-10-10 28-38 22; 11 IFK Norrköping 7-7-12 33-39 21; 12 Åtvidabergs FF 9-1-16 31-42 19; 13 Örebro SK 5-8-13 31-45 18; 14 Västerås SK 6-6-14 20-44 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-1231-danish-1st-division-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-danish-1st-division-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Danish_1st_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Danish 1st Division 1978 (calendar year). Champions Vejle Boldklub; relegations and top scorer not on the page read; the standings are tagged citation needed. Final table (pos club W-D-L GF-GA points): 1 Vejle Boldklub 19-6-5 64-33 44; 2 Esbjerg fB 16-8-6 50-32 40; 3 Aarhus Gymnastikforening 15-9-6 52-39 39; 4 Odense Boldklub 15-8-7 63-39 38; 5 Boldklubben 1903 13-9-8 48-32 35; 6 Kjøbenhavns Boldklub 15-4-11 54-39 34; 7 Boldklubben af 1893 12-9-9 45-40 33; 8 Slagelse B&I 10-10-10 50-53 30; 9 IK Skovbakken 10-8-12 47-49 28; 10 Boldklubben Frem 10-8-12 30-34 28; 11 Kastrup Boldklub 9-7-14 38-40 25; 12 B 1901 8-8-14 49-59 24; 13 Næstved IF 9-6-15 36-47 24; 14 Frederikshavn fI 7-7-16 37-53 21; 15 Køge BK 7-7-16 28-53 21; 16 Randers Sportsklub Freja 6-4-20 39-88 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-1231-norwegian-first-division-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-norwegian-first-division-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Norwegian_First_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Norwegian First Division 1978 (calendar year). Champions Start; Molde, Lyn and Steinkjer relegated; top scorer Tom Lund (Lillestrom), 17 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Start 13-7-2 30-13 33; 2 Lillestrøm 11-9-2 45-22 31; 3 Viking 12-7-3 42-22 31; 4 Skeid 12-2-8 38-33 26; 5 Brann 11-3-8 52-42 25; 6 Vålerengen 9-6-7 44-34 24; 7 Bryne 7-8-7 27-30 22; 8 Moss 8-4-10 39-38 20; 9 Bodø/Glimt 6-6-10 37-37 18; 10 Molde 5-2-15 36-58 12; 11 Lyn 3-5-14 23-53 11; 12 Steinkjer 1-9-12 20-51 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1978-1231-finnish-mestaruussarja-1978-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1978-12-31",
+    "effective": "1978-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1978-1231-finnish-mestaruussarja-1978-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_Mestaruussarja"
+    ],
+    "notes": "R-210 (en.wikipedia): Finnish Mestaruussarja 1978 (calendar year). Champions HJK Helsinki; Kiffen Helsinki and OTP Oulu relegated; top scorer not on the page read. Final table (pos club W-D-L GF-GA points): 1 HJK Helsinki 13-7-2 52-29 33; 2 KPT Kuopio 12-8-2 35-15 32; 3 Haka Valkeakoski 12-7-3 42-19 31; 4 TPS Turku 12-2-8 57-29 26; 5 OPS Oulu 11-4-7 34-21 26; 6 MiPK Mikkeli 11-3-8 29-22 25; 7 KuPS Kuopio 9-3-10 33-31 21; 8 KPV Kokkola 8-5-9 26-31 21; 9 Reipas Lahti 5-9-8 20-35 19; 10 Pyrkivä Turku 4-9-9 14-28 17; 11 Kiffen Helsinki 2-3-17 13-58 7; 12 OTP Oulu 1-4-17 15-52 6. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
   }
 ]
