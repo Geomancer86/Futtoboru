@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "press-1888-0204-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-02-04",
+  "effective": "1888-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-0204-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres1872.html"
+  ],
+  "notes": "R-128: England 5-1 Wales (RSSSF prints the home side first), Crewe, Nantwich Road, 1888-02-04, attendance 6,000; referee Sinclair (Ireland). England XI (RSSSF eng-intres1872.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): William Moon (Old Westminsters); Robert Howarth (Preston North End); Charles Mason (Wolverhampton Wanderers); Henry Allen (Wolverhampton Wanderers); Frank Saunders (Swifts); Cecil Holden-White (Corinthians); George Woodhall (West Bromwich Albion); John Goodall (Preston North End); Tinsley Lindley (Cambridge University); Dennis Hodgetts (Aston Villa); Frederick Dewhurst (Preston North End). Goals: England: Frederick Dewhurst 15' and 65', George Woodhall 70', Tinsley Lindley 75', John Goodall 88'; Wales: John Doughty (half-time 1-1). Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1888-0317-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-03-17",
+  "effective": "1888-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-0317-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres1872.html"
+  ],
+  "notes": "R-128: Scotland 0-5 England (RSSSF prints the home side first), Glasgow, 1st Hampden Park, 1888-03-17; referee Sinclair (Ireland). England XI (RSSSF eng-intres1872.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): William Moon (Old Westminsters); Robert Howarth (Preston North End); Percy Walters (Old Carthusians); Henry Allen (Wolverhampton Wanderers); George Haworth (Accrington Stanley); Cecil Holden-White (Corinthians); George Woodhall (West Bromwich Albion); John Goodall (Preston North End); Tinsley Lindley (Cambridge University, captain); Dennis Hodgetts (Aston Villa); Frederick Dewhurst (Preston North End). Goals: England: Tinsley Lindley 32' (printed Lindlay), Dennis Hodgetts 34', Frederick Dewhurst 40' and 49', John Goodall 43' (half-time 0-4); Scotland: none. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1888-0331-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1888-03-31",
+  "effective": "1888-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1888-0331-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres1872.html"
+  ],
+  "notes": "R-128: Ireland 1-5 England (RSSSF prints the home side first), Belfast, Ballynafeigh Park, 1888-03-31; referee McKillop (Scotland). England XI (RSSSF eng-intres1872.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Robert Roberts (West Bromwich Albion); Albert Aldridge (West Bromwich Albion); Percy Walters (Old Carthusians); Henry Allen (Wolverhampton Wanderers); Robert Holmes (Preston North End); Charles Shelton (Notts Rangers); William Bassett (West Bromwich Albion); Albert Allen (Aston Villa); Tinsley Lindley (Cambridge University, captain); Dennis Hodgetts (Aston Villa); Frederick Dewhurst (Preston North End). Goals: England: Frederick Dewhurst, Albert Allen 3, Tinsley Lindley (printed Tindley) (half-time 1-3); Ireland: one goal (scorer not read). Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1919-1025-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1919-10-25",
+  "effective": "1919-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1919-1025-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres1900.html"
+  ],
+  "notes": "R-128: Ireland 1-1 England (RSSSF prints the home side first), Belfast, Windsor Park, 1919-10-25; referee Dougray (Scotland). England XI (RSSSF eng-intres1900.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Samuel Hardy (Aston Villa); Joseph Smith (West Bromwich Albion); Arthur Knight (Portsmouth, captain); Jimmy Bagshaw (Derby County); Sidney Bowser (West Bromwich Albion); William Watson (Burnley); Robert Turnbull (Bradford City); John Carr (Middlesbrough); John Cock (Huddersfield Town); Joe Smith (Bolton Wanderers); Joseph Hodkinson (Blackburn Rovers). Goals: scorers and attendance not read. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1920-0410-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-04-10",
+  "effective": "1920-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-0410-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 5-4 Scotland (RSSSF prints the home side first), Sheffield, Hillsborough, 1920-04-10, attendance 40,000; referee Dougray (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Samuel Hardy (Aston Villa); Ephraim Longworth (Liverpool); Jesse Pennington (West Bromwich Albion, captain); Andrew Ducat (Aston Villa); Joseph McCall (Preston North End); Arthur Grimsdell (Tottenham Hotspur); Charles Wallace (Aston Villa); Robert Kelly (Burnley); John Cock (Chelsea); Frederick Morris (West Bromwich Albion); Alfred Quantrill (Derby County). Goals: England: John Cock 9', Alfred Quantrill 15', Robert Kelly 57' and 73', Frederick Morris 67'; Scotland: Thomas Miller 13' and 40', Andrew Wilson 21', Alexander Donaldson 31'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1920-1023-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-10-23",
+  "effective": "1920-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-1023-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 2-0 Northern Ireland (RSSSF prints the home side first), Sunderland, Roker Park, 1920-10-23, attendance 22,000; referee Jackson (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Mew (Manchester United); Richard Downs (Everton); Fred Bullock (Huddersfield Town); Andrew Ducat (Aston Villa); Joseph McCall (Preston North End, captain); Arthur Grimsdell (Tottenham Hotspur); Samuel Chedgzoy (Everton); Robert Kelly (Burnley); William Walker (Aston Villa); Frederick Morris (West Bromwich Albion); Alfred Quantrill (Derby County). Goals: England: Robert Kelly 10', William Walker 47'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1921-0409-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-04-09",
+  "effective": "1921-04-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0409-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Scotland 3-0 England (RSSSF prints the home side first), Glasgow, Hampden Park, 1921-04-09, attendance 100,000; referee Ward (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Harold Gough (Sheffield United); Thomas Smart (Aston Villa); John Silcock (Manchester United); Bert Smith (Tottenham Hotspur); George Wilson (Sheffield Wednesday); Arthur Grimsdell (Tottenham Hotspur, captain); Samuel Chedgzoy (Everton); Robert Kelly (Burnley); Henry Chambers (Liverpool); Herbert Bliss (Tottenham Hotspur); James Dimmock (Tottenham Hotspur). Goals: Scotland: Andrew Wilson 20', Alan Morton 43', Andrew Cunningham 53'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1921-0521-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-05-21",
+  "effective": "1921-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-0521-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 0-2 England (RSSSF prints the home side first), Brussels, Molenbeek Stadium, 1921-05-21, attendance 25,000; referee Mutters (Netherlands). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Howard Baker (Everton); John Fort (Millwall); Ephraim Longworth (Liverpool, captain); Albert Read (Tufnell Park); George Wilson (Sheffield Wednesday); Percy Barton (Birmingham City); Archibald Rawlings (Preston North End); James Seed (Tottenham Hotspur); Charles Buchan (Sunderland); Henry Chambers (Liverpool); George Harrison (Everton). Goals: England: Charles Buchan 33', Henry Chambers 76'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1921-1022-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-10-22",
+  "effective": "1921-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-1022-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Northern Ireland 1-1 England (RSSSF prints the home side first), Belfast, Windsor Park, 1921-10-22, attendance 30,000; referee Jackson (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Jeremiah Dawson (Burnley); Thomas Clay (Tottenham Hotspur); Thomas Lucas (Liverpool); Frank Moss (Aston Villa); George Wilson (Sheffield Wednesday, captain); Percy Barton (Birmingham City); Samuel Chedgzoy (Everton); William Kirton (Aston Villa); Ernest Simms (Luton Town); William Walker (Aston Villa); George Harrison (Everton). Goals: Northern Ireland: William Gillespie; England: William Kirton 35'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1922-0313-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-03-13",
+  "effective": "1922-03-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0313-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 1-0 Wales (RSSSF prints the home side first), Liverpool, Anfield, 1922-03-13, attendance 30,000; referee Forshaw (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Teddy Davison (Sheffield Wednesday); Thomas Clay (Tottenham Hotspur); Fred Titmuss (Southampton); Bert Smith (Tottenham Hotspur); Max Woosnam (Manchester City, captain); Thomas Bromilow (Liverpool); Fred Walden (Tottenham Hotspur); Robert Kelly (Burnley); William Rawlings (Southampton); William Walker (Aston Villa); William Smith (Huddersfield Town). Goals: England: Robert Kelly 3'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1922-0408-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-04-08",
+  "effective": "1922-04-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-0408-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 0-1 Scotland (RSSSF prints the home side first), Birmingham, Villa Park, 1922-04-08, attendance 33,646; referee Dougray (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Jeremiah Dawson (Burnley); Thomas Clay (Tottenham Hotspur); Samuel Wadsworth (Huddersfield Town); Frank Moss (Aston Villa); George Wilson (Sheffield Wednesday, captain); Thomas Bromilow (Liverpool); Richard York (Aston Villa); Robert Kelly (Burnley); William Rawlings (Southampton); William Walker (Aston Villa); William Smith (Huddersfield Town). Goals: Scotland: Andrew Wilson 62'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1922-1021-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-10-21",
+  "effective": "1922-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-1021-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 2-0 Northern Ireland (RSSSF prints the home side first), Birmingham, The Hawthorns, 1922-10-21, attendance 20,173; referee Jackson (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Joseph Smith (West Bromwich Albion); Jack Harrow (Chelsea); Frank Moss (Aston Villa); George Wilson (Sheffield Wednesday); Arthur Grimsdell (Tottenham Hotspur, captain); David Mercer (Sheffield United); James Seed (Tottenham Hotspur); Frank Osborne (Fulham); Henry Chambers (Liverpool); Owen Williams (Clapton Orient). Goals: England: Henry Chambers 66' and 85'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0305-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-03-05",
+  "effective": "1923-03-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0305-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Wales 2-2 England (RSSSF prints the home side first), Cardiff, Ninian Park, 1923-03-05, attendance 15,000; referee Bryan (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Ephraim Longworth (Liverpool); Fred Titmuss (Southampton); Thomas Magee (West Bromwich Albion); George Wilson (Sheffield Wednesday); Arthur Grimsdell (Tottenham Hotspur, captain); John Carr (Middlesbrough); James Seed (Tottenham Hotspur); Victor Watson (West Ham United); Henry Chambers (Liverpool); Owen Williams (Clapton Orient). Goals: Wales: Frederick Keenor, Ivor Jones; England: Henry Chambers 36', Victor Watson 48'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0319-england-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-03-19",
+  "effective": "1923-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0319-england-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 6-1 Belgium (RSSSF prints the home side first), London, Highbury, 1923-03-19, attendance 14,052; referee Watson (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Ephraim Longworth (Liverpool); Samuel Wadsworth (Huddersfield Town); Frederick Kean (Sheffield Wednesday); George Wilson (Sheffield Wednesday, captain); Thomas Bromilow (Liverpool); David Mercer (Sheffield United); James Seed (Tottenham Hotspur); Norman Bullock (Bury); Henry Chambers (Liverpool); Kenneth Hegan (Corinthians). Goals: England: Kenneth Hegan 10' and 35', Henry Chambers 55', David Mercer 77', James Seed 80', Norman Bullock 85'; Belgium: Honore Vlaminck 16'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0414-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-04-14",
+  "effective": "1923-04-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0414-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Scotland 2-2 England (RSSSF prints the home side first), Glasgow, Hampden Park, 1923-04-14, attendance 71,000; referee Ward (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Ephraim Longworth (Liverpool); Samuel Wadsworth (Huddersfield Town); Frederick Kean (Sheffield Wednesday); George Wilson (Sheffield Wednesday, captain); John Tresadern (West Ham United); Samuel Chedgzoy (Everton); Robert Kelly (Burnley); Victor Watson (West Ham United); Henry Chambers (Liverpool); Frederick Tunstall (Sheffield United). Goals: Scotland: Andrew Cunningham 28', Andrew Wilson 55'; England: Robert Kelly 31', Victor Watson 42'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0510-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-05-10",
+  "effective": "1923-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0510-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: France 1-4 England (RSSSF prints the home side first), Paris, Stade Pershing, 1923-05-10, attendance 30,000; referee Barette (Belgium). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Alderson (Crystal Palace); Warneford Cresswell (Sunderland); Harry Jones (Nottingham Forest); Seth Plum (Charlton Athletic); James Seddon (Bolton Wanderers); Percy Barton (Birmingham City); Frank Osborne (Fulham); Charles Buchan (Sunderland, captain); Norman Creek (Corinthians); Frank Hartley (Oxford City); Kenneth Hegan (Corinthians). Goals: France: Jules Dewaquez 89'; England: Kenneth Hegan 9' and 84', Charles Buchan 35', Norman Creek 55'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0521-sweden-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-05-21",
+  "effective": "1923-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0521-sweden-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Sweden 2-4 England (RSSSF prints the home side first), Stockholm, Rasunda Stadium, 1923-05-21, attendance 14,500; referee Meisl (Austria). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ernest Williamson (Arsenal); William Ashurst (Notts County); Jack Harrow (Chelsea); Basil Patchitt (Corinthians, captain); James Seddon (Bolton Wanderers); John Tresadern (West Ham United); George Thornewell (Derby County); James Moore (Derby County); Harry Bedford (Blackpool); William Walker (Aston Villa); Tom Urwin (Middlesbrough). Goals: Sweden: Harry Dahl 2; England: William Walker 22' and 75', George Thornewell 25' (printed Thornwell), James Moore 40'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-0524-sweden-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-05-24",
+  "effective": "1923-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-0524-sweden-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Sweden 1-3 England (RSSSF prints the home side first), Stockholm, Rasunda Stadium, 1923-05-24, attendance 12,000. England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ernest Williamson (Arsenal); William Ashurst (Notts County); Jack Silcock (Manchester United); Thomas Magee (West Bromwich Albion); James Seddon (Bolton Wanderers); Basil Patchitt (Corinthians, captain); George Thornewell (Derby County); William Moore (West Ham United); Harold Miller (Charlton Athletic); William Walker (Aston Villa); Tom Urwin (Middlesbrough). Goals: Sweden: Harry Dahl; England: William Moore 2, Harold Miller. The page heads this match as unofficial. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified. RSSSF heads this match as unofficial."
+ },
+ {
+  "id": "press-1923-1020-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-10-20",
+  "effective": "1923-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-1020-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Northern Ireland 2-1 England (RSSSF prints the home side first), Belfast, Windsor Park, 1923-10-20, attendance 23,000; referee Jackson (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Alfred Bowyer (Corinthians); Samuel Wadsworth (Huddersfield Town); Harold Pantling (Sheffield United); George Wilson (Sheffield Wednesday, captain); Thomas Meehan (Chelsea); Kenneth Hegan (Corinthians); Robert Kelly (Burnley); Joe Bradford (Birmingham City); Henry Chambers (Liverpool); Frederick Tunstall (Sheffield United). Goals: Northern Ireland: William Gillespie, Thomas Croft; England: Joe Bradford 7'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1923-1101-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-11-01",
+  "effective": "1923-11-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-1101-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 2-2 England (RSSSF prints the home side first), Antwerp, Bosuil Stadium, 1923-11-01, attendance 40,000; referee Mutters (Netherlands). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ted Hufton (West Ham United); Warneford Cresswell (Sunderland); Alfred Bowyer (Corinthians); Frank Moss (Aston Villa); James Seddon (Bolton Wanderers); Percy Barton (Birmingham City); Kenneth Hegan (Corinthians); William Brown (West Ham United); Tommy Roberts (Preston North End); Graham Doggart (Corinthians, captain); Tom Urwin (Middlesbrough). Goals: Belgium: Henri Larnoe 7', Achille Schelstraete 75' (pen); England: William Brown 32', Tommy Roberts 80'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1924-0303-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-03-03",
+  "effective": "1924-03-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0303-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 1-2 Wales (RSSSF prints the home side first), Blackburn, Ewood Park, 1924-03-03, attendance 30,000; referee Watson (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ronnie Sewell (Blackburn Rovers); Thomas Smart (Aston Villa); Thomas Mort (Aston Villa); Frederick Kean (Sheffield Wednesday); George Wilson (Sheffield Wednesday, captain); Percy Barton (Birmingham City); Samuel Chedgzoy (Everton); David Jack (Bolton Wanderers); Tommy Roberts (Preston North End); Clement Stephenson (Huddersfield Town); Frederick Tunstall (Sheffield United). Goals: England: Tommy Roberts 55'; Wales: William Davies, Ted Vizard. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1924-0412-england-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-04-12",
+  "effective": "1924-04-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0412-england-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 1-1 Scotland (RSSSF prints the home side first), London, Wembley Stadium, 1924-04-12, attendance 37,250; referee Dougray (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Thomas Smart (Aston Villa); Samuel Wadsworth (Huddersfield Town); Frank Moss (Aston Villa, captain); Charles Spencer (Newcastle United); Percy Barton (Birmingham City); William Butler (Bolton Wanderers); David Jack (Bolton Wanderers); Charles Buchan (Sunderland); William Walker (Aston Villa); Frederick Tunstall (Sheffield United). Goals: England: William Walker 60'; Scotland: Edward Taylor 40' (own goal). Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1924-0517-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-05-17",
+  "effective": "1924-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-0517-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: France 1-3 England (RSSSF prints the home side first), Paris, Stade Pershing, 1924-05-17, attendance 20,000; referee Eymers (Netherlands). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Taylor (Huddersfield Town); Thomas Lucas (Liverpool); Thomas Mort (Aston Villa); Frederick Ewer (Casuals); George Wilson (Sheffield Wednesday, captain); George Blackburn (Aston Villa); George Thornewell (Derby County); Stanley Earle (Clapton); Vivian Gibbins (Clapton); Harry Storer (Derby County); Frederick Tunstall (Sheffield United). Goals: France: Jules Dewaquez 58'; England: Vivian Gibbins 25' and 40', Harry Storer 83'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1924-1022-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-10-22",
+  "effective": "1924-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-1022-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 3-1 Northern Ireland (RSSSF prints the home side first), Liverpool, Goodison Park, 1924-10-22, attendance 25,000; referee Craigmoyle (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Fred Mitchell (Manchester City); Warneford Cresswell (Sunderland); Samuel Wadsworth (Huddersfield Town, captain); Frederick Kean (Sheffield Wednesday); Henry Healless (Blackburn Rovers); Percy Barton (Birmingham City); Samuel Chedgzoy (Everton); Robert Kelly (Burnley); Harry Bedford (Blackpool); William Walker (Aston Villa); Frederick Tunstall (Sheffield United). Goals: England: Robert Kelly 15', Harry Bedford 60', William Walker 70'; Northern Ireland: William Gillespie. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1924-1208-england-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1924-12-08",
+  "effective": "1924-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1924-1208-england-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 4-0 Belgium (RSSSF prints the home side first), Birmingham, The Hawthorns, 1924-12-08, attendance 15,405; referee MacFarlane (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hardy (Stockport County); William Ashurst (Notts County); Alfred Bowyer (Corinthians, captain); Thomas Magee (West Bromwich Albion); John Butler (Arsenal); Frederick Ewer (Casuals); Frank Osborne (Tottenham Hotspur); Frank Roberts (Manchester City); Joe Bradford (Birmingham City); William Walker (Aston Villa); Arthur Dorrell (Aston Villa). Goals: England: Joe Bradford 16' and 61', William Walker 59' and 67'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1925-0228-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-02-28",
+  "effective": "1925-02-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0228-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Wales 1-2 England (RSSSF prints the home side first), Swansea, Vetch Field, 1925-02-28, attendance 8,000; referee Cahill (Northern Ireland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Richard Pym (Bolton Wanderers); William Ashurst (Notts County); Alfred Bower (Corinthians, captain); John Hill (Burnley); Charles Spencer (Newcastle United); Leonard Graham (Millwall); Robert Kelly (Burnley); Frank Roberts (Manchester City); Thomas Cook (Brighton & Hove Albion); William Walker (Aston Villa); Arthur Dorrell (Aston Villa). Goals: England: Frank Roberts 11' and 15'; Wales: Frederick Keenor. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1925-0404-scotland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-04-04",
+  "effective": "1925-04-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-0404-scotland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Scotland 2-0 England (RSSSF prints the home side first), Glasgow, Hampden Park, 1925-04-04, attendance 92,000; referee Ward (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Richard Pym (Bolton Wanderers); William Ashurst (Notts County); Samuel Wadsworth (Huddersfield Town, captain); Thomas Magee (West Bromwich Albion); John Townrow (Clapton); Leonard Graham (Millwall); Robert Kelly (Burnley); James Seed (Tottenham Hotspur); Frank Roberts (Manchester City); William Walker (Aston Villa); Frederick Tunstall (Sheffield United). Goals: Scotland: Hugh Gallacher 36' and 85'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1925-1024-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-10-24",
+  "effective": "1925-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-1024-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Northern Ireland 0-0 England (RSSSF prints the home side first), Belfast, Windsor Park, 1925-10-24; referee Nunnerley (Wales). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Howard Baker (Chelsea); Thomas Smart (Aston Villa); Francis Hudspeth (Newcastle United); Frederick Kean (Sheffield Wednesday); George Armitage (Charlton Athletic); Thomas Bromilow (Liverpool); Sam Billy Austin (Manchester City); Sydney Puddlefoot (Blackburn Rovers); Claude Ashton (Corinthians, captain); William Walker (Aston Villa); Arthur Dorrell (Aston Villa). Goals: no goals. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1926-0301-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-03-01",
+  "effective": "1926-03-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0301-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 1-3 Wales (RSSSF prints the home side first), London, Selhurst Park, 1926-03-01, attendance 23,000; referee Russell (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Richard Pym (Bolton Wanderers); Warneford Cresswell (Sunderland); Samuel Wadsworth (Huddersfield Town, captain); Willis Edwards (Leeds United); John Townrow (Clapton); George Green (Sheffield United); Tom Urwin (Newcastle United); Robert Kelly (Sunderland); Norman Bullock (Bury); William Walker (Aston Villa); James Dimmock (Tottenham Hotspur). Goals: England: William Walker 47'; Wales: John Fowler 2, William Davies. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1926-0524-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-05-24",
+  "effective": "1926-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-0524-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 3-5 England (RSSSF prints the home side first), Antwerp, Olympic Stadium, 1926-05-24, attendance 33,000; referee Retschury (Austria). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): George Ashmore (West Bromwich Albion); Thomas Lucas (Liverpool, captain); Richard Hill (Millwall); Frederick Kean (Sheffield Wednesday); Samuel Cowan (Manchester City); George Green (Sheffield United); Joseph Spence (Manchester United); Joseph Carter (West Bromwich Albion); Frank Osborne (Tottenham Hotspur); Thomas Johnson (Manchester City); James Dimmock (Tottenham Hotspur). Goals: Belgium: Ivan Thys 17', Raymond Braine 51' and 58'; England: Frank Osborne 15', 78' and 86', Thomas Johnson 52', Joseph Carter 88'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1926-1020-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-10-20",
+  "effective": "1926-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-1020-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 3-3 Northern Ireland (RSSSF prints the home side first), Liverpool, Anfield, 1926-10-20, attendance 20,000; referee Sambrooke (Wales). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Albert McInroy (Sunderland); Warneford Cresswell (Sunderland); Samuel Wadsworth (Huddersfield Town, captain); Willis Edwards (Leeds United); John Hill (Burnley); George Green (Sheffield United); Joseph Spence (Manchester United); George Brown (Huddersfield Town); Norman Bullock (Bury); William Walker (Aston Villa); James Ruffell (West Ham United). Goals: England: George Brown 8', Joseph Spence 47', Norman Bullock 80'; Northern Ireland: William Gillespie, Hugh Davey, Robert Irvine. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-0212-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-02-12",
+  "effective": "1927-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0212-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Wales 3-3 England (RSSSF prints the home side first), Wrexham, Racecourse Ground, 1927-02-12, attendance 16,101; referee Fogg (England). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Brown (Sheffield Wednesday); Alfred Bower (Corinthians, captain); George Waterfield (Burnley); Willis Edwards (Leeds United); James Seddon (Sheffield United); George Green (Sheffield United); Willie Pease (Middlesbrough); George Brown (Huddersfield Town); Dixie Dean (Everton); William Walker (Aston Villa); Louis Page (Burnley). Goals: England: Dixie Dean 10' and 58', William Walker 20'; Wales: Leonard Davies 2 (one pen), Wilfred Lewis. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-0511-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-05-11",
+  "effective": "1927-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0511-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 1-9 England (RSSSF prints the home side first), Brussels, Molenbeek Stadium, 1927-05-11, attendance 35,000; referee Mutters (Netherlands). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Brown (Sheffield Wednesday); Roy Goodall (Huddersfield Town); Herbert Jones (Blackburn Rovers); Willis Edwards (Leeds United); John Hill (Burnley, captain); Sidney Bishop (Leicester City); Joseph Hulme (Arsenal); George Brown (Huddersfield Town); Dixie Dean (Everton); Arthur Rigby (Blackburn Rovers); Louis Page (Burnley). Goals: Belgium: Florimond van Halme 80'; England: George Brown 11' and 34', Joseph Hulme 17', Arthur Rigby 29' and 53', Dixie Dean 36', 47' and 70', Louis Page 63'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-0521-luxembourg-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-05-21",
+  "effective": "1927-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "luxembourg",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0521-luxembourg-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Luxembourg 2-5 England (RSSSF prints the home side first), Esch, Jeuness Stadium, 1927-05-21, attendance 5,000; referee Putz (Belgium). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Brown (Sheffield Wednesday); Roy Goodall (Huddersfield Town); Herbert Jones (Blackburn Rovers); Willis Edwards (Leeds United); Frederick Kean (Sheffield Wednesday, captain); Sidney Bishop (Leicester City); Robert Kelly (Huddersfield Town); George Brown (Huddersfield Town); Dixie Dean (Everton); Arthur Rigby (Blackburn Rovers); Louis Page (Burnley). Goals: Luxembourg: A. Hubert, L. Lefevre; England: Dixie Dean 18', 65' and 72', Robert Kelly 35', Sidney Bishop 86'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-0526-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-05-26",
+  "effective": "1927-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-0526-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: France 0-6 England (RSSSF prints the home side first), Colombes, Stade Olympique, 1927-05-26, attendance 25,000; referee Maeck (Belgium). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Brown (Sheffield Wednesday); Roy Goodall (Huddersfield Town); Herbert Jones (Blackburn Rovers); Willis Edwards (Leeds United); John Hill (Burnley, captain); Sidney Bishop (Leicester City); Joseph Hulme (Arsenal); George Brown (Huddersfield Town); Dixie Dean (Everton); Arthur Rigby (Blackburn Rovers); Louis Page (Burnley). Goals: England: George Brown 4' and 50', Dixie Dean 24' and 75', Arthur Rigby 87', own goal (Rollet) 55'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-1022-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-10-22",
+  "effective": "1927-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-1022-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Northern Ireland 2-0 England (RSSSF prints the home side first), Belfast, Windsor Park, 1927-10-22, attendance 30,000; referee Dougray (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ted Hufton (West Ham United); Thomas Cooper (Derby County); Herbert Jones (Blackburn Rovers); Henry Nuttall (Bolton Wanderers); John Hill (Burnley, captain); Joseph Hulme (Arsenal); Stanley Earle (West Ham United); Dixie Dean (Everton); John Ball (Bury); Louis Page (Burnley); Harry Storer (Derby County). Goals: Northern Ireland: own goal (Herbert Jones), Jackie Mahood. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1927-1128-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-11-28",
+  "effective": "1927-11-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-1128-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 1-2 Wales (RSSSF prints the home side first), Burnley, Turf Moor, 1927-11-28, attendance 32,089; referee Bell (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Dan Tremelling (Birmingham City); Roy Goodall (Huddersfield Town); Reginald Osborne (Leicester City); Alfred Baker (Arsenal); John Hill (Burnley, captain); Henry Nuttall (Bolton Wanderers); Joseph Hulme (Arsenal); George Brown (Huddersfield Town); Dixie Dean (Everton); Arthur Rigby (Blackburn Rovers); Louis Page (Burnley). Goals: Wales: Wilfred Lewis, own goal (John Hill); England: own goal (Frederick Keenor). Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1928-0517-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-05-17",
+  "effective": "1928-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-0517-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: France 1-5 England (RSSSF prints the home side first), Colombes, Stade Olympique, 1928-05-17, attendance 40,000; referee Meisz (Austria). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Benjamin Olney (Aston Villa); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United); Vincent Matthews (Sheffield United); George Green (Sheffield United); John Bruton (Burnley); David Jack (Bolton Wanderers); Dixie Dean (Everton); George Stephenson (Derby County); Leonard Barry (Leicester City). Goals: France: Marcel Langiller 2'; England: George Stephenson 21' and 80', David Jack 23', Dixie Dean 27' and 64'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1928-0519-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-05-19",
+  "effective": "1928-05-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-0519-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 1-3 England (RSSSF prints the home side first), Antwerp, Olympic Stadium, 1928-05-19, attendance 25,000; referee Retschury (Austria). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Benjamin Olney (Aston Villa); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United); Vincent Matthews (Sheffield United); George Green (Sheffield United); John Bruton (Burnley); David Jack (Bolton Wanderers); Dixie Dean (Everton); George Stephenson (Derby County); Leonard Barry (Leicester City). Goals: Belgium: Jacques Moeschal 25'; England: Dixie Dean 35' and 64', Vincent Matthews 66'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1928-1022-england-v-northern-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-10-22",
+  "effective": "1928-10-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-1022-england-v-northern-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 2-1 Northern Ireland (RSSSF prints the home side first), Liverpool, Goodison Park, 1928-10-22, attendance 34,000; referee Sambrooke (Wales). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Hacking (Oldham Athletic); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United, captain); John Barrett (West Ham United); Austin Campbell (Blackburn Rovers); Joseph Hulme (Arsenal); Ernest Hine (Leicester City); Dixie Dean (Everton); Joseph Bradford (Birmingham City); James Ruffell (West Ham United). Goals: England: Joseph Hulme 26', Dixie Dean 77'; Northern Ireland: Joe Bambrick. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1928-1117-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-11-17",
+  "effective": "1928-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-1117-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Wales 2-3 England (RSSSF prints the home side first), Swansea, Vetch Field, 1928-11-17, attendance 22,000; referee Bell (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Hacking (Oldham Athletic); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United, captain); Ernest Hart (Leeds United); Austin Campbell (Blackburn Rovers); Joseph Hulme (Arsenal); Ernest Hine (Leicester City); Dixie Dean (Everton); Joseph Bradford (Birmingham City); James Ruffell (West Ham United). Goals: Wales: John Fowler, Frederick Keenor; England: Joseph Hulme 11' and 25', Ernest Hine 86'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1929-0509-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-05-09",
+  "effective": "1929-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-0509-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: France 1-4 England (RSSSF prints the home side first), Colombes, Stade Olympique, 1929-05-09, attendance 35,000; referee Baert (Belgium). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ted Hufton (West Ham United); Ernest Blenkinsop (Sheffield Wednesday); Thomas Cooper (Derby County); Frederick Kean (Bolton Wanderers); John Hill (Newcastle United, captain); John Peacock (Middlesbrough); Hugh Adcock (Leicester City); Edgar Kail (Dulwich Hamlet); George Camsell (Middlesbrough); Joe Bradford (Birmingham City); Leonard Barry (Leicester City). Goals: France: Jules Dewaquez 54'; England: Edgar Kail 35' and 68', George Camsell 59' and 86'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1929-0511-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-05-11",
+  "effective": "1929-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-0511-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Belgium 1-5 England (RSSSF prints the home side first), Brussels, Parc Duden, 1929-05-11, attendance 35,000; referee Gama (Italy). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Ted Hufton (West Ham United); Ernest Blenkinsop (Sheffield Wednesday); Thomas Cooper (Derby County); Leonard Oliver (Fulham); John Hill (Newcastle United, captain); John Peacock (Middlesbrough); Hugh Adcock (Leicester City); Edgar Kail (Dulwich Hamlet); George Camsell (Middlesbrough); Joseph Carter (West Bromwich Albion); Leonard Barry (Leicester City). Goals: Belgium: Jacques Moeschal 88'; England: George Camsell 32', 34', 37' and 60', Joseph Carter 64'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1929-1019-northern-ireland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-10-19",
+  "effective": "1929-10-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-1019-northern-ireland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: Northern Ireland 0-3 England (RSSSF prints the home side first), Belfast, Windsor Park, 1929-10-19, attendance 40,000; referee Small (Scotland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): John Brown (Sheffield Wednesday); Ernest Blenkinsop (Sheffield Wednesday); Warneford Cresswell (Everton); Willis Edwards (Leeds United, captain); Ernest Hart (Leeds United); Albert Barrett (Fulham); Hugh Adcock (Leicester City); Ernest Hine (Leicester City); Joseph Bradford (Birmingham City); George Camsell (Middlesbrough); Eric Brook (Manchester City). Goals: England: George Camsell 37' (pen) and 42', Ernest Hine 80'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1929-1120-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1929-11-20",
+  "effective": "1929-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-1120-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres20.html"
+  ],
+  "notes": "R-128: England 6-0 Wales (RSSSF prints the home side first), London, Stamford Bridge, 1929-11-20, attendance 32,945; referee McLean (Northern Ireland). England XI (RSSSF eng-intres20.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Thomas Smart (Aston Villa); Ernest Blenkinsop (Sheffield Wednesday); Willis Edwards (Leeds United, captain); Ernest Hart (Leeds United); William Marsden (Sheffield Wednesday); Hugh Adcock (Leicester City); Ernest Hine (Leicester City); Thomas Johnson (Manchester City); George Camsell (Middlesbrough); James Ruffell (West Ham United). Goals: England: Thomas Johnson 12' and 65', George Camsell 16', 61' and 75', Hugh Adcock 70'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1930-0514-austria-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-05-14",
+  "effective": "1930-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-0514-austria-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Austria 0-0 England (RSSSF prints the home side first), Vienna, Praterstadion, 1930-05-14, attendance 61,000. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Samuel Cowan (Manchester City); Maurice Webster (Middlesbrough); Samuel Crooks (Derby County); David Jack (Arsenal); Victor Watson (West Ham United); Joe Bradford (Birmingham City); Ellis Rimmer (Sheffield Wednesday). Goals: no goals. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1930-1122-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-11-22",
+  "effective": "1930-11-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-1122-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Wales 0-4 England (RSSSF prints the home side first), Wrexham, Racecourse Ground, 1930-11-22, attendance 11,282. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday); Tony Leach (Sheffield Wednesday); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); Gordon Hodgson (Liverpool); James Hampson (Blackpool); Joe Bradford (Birmingham City); Eric Houghton (Aston Villa). Goals: England: James Hampson 12' and 70', Gordon Hodgson 35', Joe Bradford 72'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1931-0514-france-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-05-14",
+  "effective": "1931-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0514-france-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: France 5-2 England (RSSSF prints the home side first), Colombes, Stade Olympique, 1931-05-14, attendance 35,000. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Hugh Turner (Huddersfield Town); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday, captain); Thomas Graham (Nottingham Forest); Joseph Tate (Aston Villa); Samuel Crooks (Derby County); George Stephenson (Sheffield Wednesday); Thomas Waring (Aston Villa); Harry Burgess (Sheffield Wednesday); Eric Houghton (Aston Villa). Goals: France: Lucien Laurent 15', Robert Mercier 18' and 76', Marcel Langiller 29', Edmond Delfour 57'; England: Samuel Crooks 10', Thomas Waring 71'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1931-0516-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-05-16",
+  "effective": "1931-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-0516-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Belgium 1-4 England (RSSSF prints the home side first), Brussels, Stade Charles Malis, 1931-05-16, attendance 30,000. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Hugh Turner (Huddersfield Town); Roy Goodall (Huddersfield Town); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday, captain); Samuel Cowan (Manchester City); Joseph Tate (Aston Villa); Samuel Crooks (Derby County); Henry Roberts (Millwall); Thomas Waring (Aston Villa); Harry Burgess (Sheffield Wednesday); Eric Houghton (Aston Villa). Goals: Belgium: Jean Capelle 36'; England: Eric Houghton 42' (pen), Harry Burgess 65' and 75', Henry Roberts 80'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1931-1118-england-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-11-18",
+  "effective": "1931-11-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-1118-england-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: England 3-1 Wales (RSSSF prints the home side first), Liverpool, Anfield, 1931-11-18, attendance 15,000. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday); Alfred Strange (Sheffield Wednesday, captain); Charles Gee (Everton); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); John Smith (Portsmouth); Thomas Waring (Aston Villa); Ernest Hine (Leicester City); Cliff Bastin (Arsenal). Goals: England: John Smith 25', Samuel Crooks 50', Ernest Hine 65'; Wales: Walter Robbins. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1931-1209-england-v-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-12-09",
+  "effective": "1931-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-1209-england-v-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: England 7-1 Spain (RSSSF prints the home side first), London, Highbury, 1931-12-09, attendance 55,000. England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Thomas Cooper (Derby County); Ernest Blenkinsop (Sheffield Wednesday, captain); Alfred Strange (Sheffield Wednesday); Charles Gee (Everton); Austin Campbell (Huddersfield Town); Samuel Crooks (Derby County); John Smith (Portsmouth); Dixie Dean (Everton); Thomas Johnson (Everton); Ellis Rimmer (Sheffield Wednesday). Goals: England: John Smith 2' and 44', Thomas Johnson 3' and 70', Samuel Crooks 50' and 85', Dixie Dean 60'; Spain: Guillermo Gorostiza. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1932-1116-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-11-16",
+  "effective": "1932-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-1116-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Wales 0-0 England (RSSSF prints the home side first), Wrexham, Racecourse Ground, 1932-11-16, attendance 25,250; referee Thompson (Northern Ireland). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town); Ernest Blenkinsop (Sheffield Wednesday); Lewis Stoker (Birmingham City); Alfred Young (Huddersfield Town); Samuel Crooks (Derby County); David Jack (Arsenal, captain); George Brown (Aston Villa); Joseph Tate (Aston Villa); Edward Sandford (West Bromwich Albion); Arthur Cunliffe (Blackburn Rovers). Goals: no goals. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1933-0513-italy-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-05-13",
+  "effective": "1933-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0513-italy-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Italy 1-1 England (RSSSF prints the home side first), Rome, Stadio Nazionale, 1933-05-13, attendance 50,000; referee Bauwens (Germany). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Edris Hapgood (Arsenal); Alfred Strange (Sheffield Wednesday); David White (Manchester City); Wilfred Copping (Leeds United); Albert Geldard (Everton); James Richardson (Newcastle United); George Hunt (Tottenham Hotspur); William Furness (Leeds United); Cliff Bastin (Arsenal). Goals: Italy: Giovanni Ferrari 4'; England: Cliff Bastin 24'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1933-0525-switzerland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-05-25",
+  "effective": "1933-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "switzerland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-0525-switzerland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Switzerland 0-4 England (RSSSF prints the home side first), Berne, Neufeld Stadion, 1933-05-25, attendance 26,000; referee Bauwens (Germany). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Roy Goodall (Huddersfield Town, captain); Edris Hapgood (Arsenal); Alfred Strange (Sheffield Wednesday); James O'Dowd (Chelsea); Wilfred Copping (Leeds United); Albert Geldard (Everton); James Richardson (Newcastle United); George Hunt (Tottenham Hotspur); Eric Brook (Manchester City); Cliff Bastin (Arsenal). Goals: England: Cliff Bastin 15' and 75', James Richardson 71' and 77'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1934-0510-hungary-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-05-10",
+  "effective": "1934-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "hungary",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0510-hungary-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Hungary 2-1 England (RSSSF prints the home side first), Budapest, Ulloi Stadium, 1934-05-10, attendance 35,000; referee Barlassina (Italy). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Frank Moss (Arsenal); Thomas Cooper (Derby County, captain); Edris Hapgood (Arsenal); Lewis Stoker (Birmingham City); Ernest Hart (Leeds United); Horace Burrows (Sheffield Wednesday); Samuel Crooks (Derby County); Horatio Carter (Sunderland); Fred Tilson (Manchester City); Cliff Bastin (Arsenal); Eric Brook (Manchester City). Goals: Hungary: Gyorgy Sarosi, Istvan Avar; England: Fred Tilson 84'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1934-0516-czechoslovakia-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-05-16",
+  "effective": "1934-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0516-czechoslovakia-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Czechoslovakia 2-1 England (RSSSF prints the home side first), Prague, Sparta Letna Stadion, 1934-05-16, attendance 35,000; referee Langenus (Belgium). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Frank Moss (Arsenal); Thomas Cooper (Derby County, captain); Edris Hapgood (Arsenal); Thomas Gardner (Aston Villa); Ernest Hart (Leeds United); Horace Burrows (Sheffield Wednesday); Samuel Crooks (Derby County); Joseph Beresford (Aston Villa); Fred Tilson (Manchester City); Cliff Bastin (Arsenal); Eric Brook (Manchester City). Goals: Czechoslovakia: Oldrich Nejedly 42', Antonin Puc 62'; England: Fred Tilson 20'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1934-0929-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-09-29",
+  "effective": "1934-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-0929-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Wales 0-4 England (RSSSF prints the home side first), Cardiff, Ninian Park, 1934-09-29, attendance 51,000; referee Thompson (Northern Ireland). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); Thomas Cooper (Derby County, captain); Edris Hapgood (Arsenal); Cliff Britton (Everton); John Barker (Derby County); John Bray (Manchester City); Stanley Matthews (Stoke City); Ray Bowden (Arsenal); Fred Tilson (Manchester City); Ray Westwood (Bolton Wanderers); Eric Brook (Manchester City). Goals: England: Fred Tilson 10' and 85', Eric Brook 30', Stanley Matthews 84'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1935-0518-netherlands-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-05-18",
+  "effective": "1935-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-0518-netherlands-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Netherlands 1-0 England (RSSSF prints the home side first), Amsterdam, Olympisch Stadion, 1935-05-18, attendance 33,000; referee Bauwens (Germany). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Henry Hibbs (Birmingham City); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Thomas Gardner (Aston Villa); John Barker (Derby County); Horace Burrows (Sheffield Wednesday); Fred Worrall (Portsmouth); George Eastham (Bolton Wanderers); William Richardson (West Bromwich Albion); Ray Westwood (Bolton Wanderers); Walter Boyes (West Bromwich Albion). Goals: England: Fred Worrall 51'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1936-0506-austria-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-05-06",
+  "effective": "1936-05-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-0506-austria-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Austria 2-1 England (RSSSF prints the home side first), Vienna, Praterstadion, 1936-05-06, attendance 60,000; referee Langenus (Belgium). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Sagar (Everton); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Jack Crayston (Arsenal); John Barker (Derby County); William Copping (Arsenal); Richard Spence (Chelsea); Ray Bowden (Arsenal); George Camsell (Middlesbrough); Cliff Bastin (Arsenal); Harold Hobbis (Charlton Athletic). Goals: Austria: Rudolf Viertl 12', Rudolf Geiter 17'; England: George Camsell 54'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1936-0509-belgium-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-05-09",
+  "effective": "1936-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-0509-belgium-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Belgium 3-2 England (RSSSF prints the home side first), Brussels, Stade du Centenaire, 1936-05-09, attendance 40,000; referee van Moorsel (Netherlands). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Edward Sagar (Everton); George Male (Arsenal); Edris Hapgood (Arsenal, captain); Jack Crayston (Arsenal); Bernard Joy (Casuals); William Copping (Arsenal); Richard Spence (Chelsea); Samuel Barkas (Manchester City); George Camsell (Middlesbrough); Jimmy Nat Cunliffe (Everton); Harold Hobbis (Charlton Athletic). Goals: Belgium: Hendrik Isemborghs 62' and 82', Jean Fievez 84'; England: George Camsell 56', Harold Hobbis 88'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1936-1017-wales-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1936-10-17",
+  "effective": "1936-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "wales",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1936-1017-wales-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Wales 2-1 England (RSSSF prints the home side first), Cardiff, Ninian Park, 1936-10-17, attendance 44,729; referee McLean (Northern Ireland). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Harry Holdcroft (Preston North End); Bert Sproston (Leeds United); Ted Catlin (Sheffield Wednesday); Tom Smalley (Wolverhampton Wanderers); John Barker (Derby County, captain); Errington Keen (Derby County); Samuel Crooks (Derby County); William Scott (Brentford); Frederick Steele (Stoke City); Ray Westwood (Bolton Wanderers); Cliff Bastin (Arsenal). Goals: Wales: Seymour Morris, Ernest Glover; England: Cliff Bastin 44'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1937-0514-norway-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-05-14",
+  "effective": "1937-05-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "norway",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0514-norway-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Norway 0-6 England (RSSSF prints the home side first), Oslo, Ullevaal Stadion, 1937-05-14, attendance 20,000; referee Ullrich (Denmark). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Victor Woodley (Chelsea); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Alfred Young (Huddersfield Town); Wilfred Copping (Arsenal); Alfred Kirchen (Arsenal); Thomas Galley (Wolverhampton Wanderers); Frederick Steele (Stoke City); Leonard Goulden (West Ham United); Joseph Johnson (Stoke City). Goals: England: Alfred Kirchen 18', own goal (Oyvind Holmsen) 26', Thomas Galley 40', Frederick Steele 43' and 61', Leonard Goulden 85'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1937-0517-sweden-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-05-17",
+  "effective": "1937-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "sweden",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0517-sweden-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Sweden 0-4 England (RSSSF prints the home side first), Stockholm, Rasunda Stadion, 1937-05-17, attendance 34,119; referee Langenus (Belgium). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Victor Woodley (Chelsea); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Alfred Young (Huddersfield Town); Wilfred Copping (Arsenal); Alfred Kirchen (Arsenal); Thomas Galley (Wolverhampton Wanderers); Frederick Steele (Stoke City); Leonard Goulden (West Ham United); Joseph Johnson (Stoke City). Goals: England: Frederick Steele 7', 13' and 37', Joseph Johnson 34' (the page's disclaimer also gives Steele 15', 25', 33' and Johnson 68'). Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ },
+ {
+  "id": "press-1937-0520-finland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1937-05-20",
+  "effective": "1937-05-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "finland",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1937-0520-finland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres30.html"
+  ],
+  "notes": "R-128: Finland 0-8 England (RSSSF prints the home side first), Helsinki, Pallokentta Stadium, 1937-05-20, attendance 9,533; referee Eklow (Sweden). England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; GK, backs, half-backs, forwards): Victor Woodley (Chelsea); George Male (Arsenal, captain); Edris Hapgood (Arsenal); Ken Willingham (Huddersfield Town); Harry Betmead (Grimsby Town); Wilfred Copping (Arsenal); Alfred Kirchen (Arsenal); John Robinson (Sheffield Wednesday); Joseph Payne (Luton Town); Frederick Steele (Stoke City); Joseph Johnson (Stoke City). Goals: England: Alfred Kirchen 6', Joseph Payne 27' and 56', Frederick Steele 36' and 52', Joseph Johnson 44', Ken Willingham 75', John Robinson 87'. Source RSSSF England international results; the page was read through a summarising fetch, so spellings are the page's and confidence is unverified."
+ }
+]
