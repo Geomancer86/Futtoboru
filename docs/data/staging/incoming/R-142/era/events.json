@@ -1,0 +1,578 @@
+[
+  {
+    "id": "press-1950-0624-world-cup-brazil-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-24",
+    "effective": "1950-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0624-world-cup-brazil-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 24 June 1950: Brazil 4-0 Mexico at Estádio do Maracanã (Rio de Janeiro). Referee George Reader (England); attendance 81,649. Scorers (minute): Brazil: Ademir 30, 79; Jair 65; Baltazar 71. Brazil XI (manager Flávio Costa; position labels as the page prints them): GK Barbosa; RB Augusto (c); CB Juvenal; LB Bigode; RH Ely; LH Danilo; OR Friaça; IR Maneca; CF Baltazar; IL Ademir; OL Jair. Mexico XI (manager Octavio Vial): GK Antonio Carbajal; RB Felipe Zetter; LB Alfonso Montemayor (c); RH Rodrigo Ruiz; CH Mario Ochoa; LH José Antonio Roca; OR Carlos Septién; IR Héctor Ortiz; CF Horacio Casarín; IL Mario Pérez; OL José Velázquez. The first World Cup match at the Maracanã. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0625-world-cup-yugoslavia-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-25",
+    "effective": "1950-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0625-world-cup-yugoslavia-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 25 June 1950: Yugoslavia 3-0 Switzerland at Estádio Independência (Belo Horizonte). Referee Giovanni Galeati (Italy); attendance 7,336. Scorers (minute): Yugoslavia: Mitić 59; Tomašević 70; Ognjanov 84. Yugoslavia XI (manager Milorad Arsenijević; position labels as the page prints them): GK Srđan Mrkušić; RB Ivica Horvat; LB Branko Stanković; RH Zlatko Čajkovski; CH Miodrag Jovanović; LH Predrag Đajić; OR Tihomir Ognjanov; IR Rajko Mitić (c); CF Kosta Tomašević; IL Stjepan Bobek; OL Bernard Vukas. Switzerland XI (manager Franco Andreoli): GK Georges Stuber; RB André Neury; LB Roger Bocquet; RH Gerhard Lusenti; CH Oliver Eggimann; LH Roger Quinche; OR Alfred Bickel (c); IR Charles Antenen; CF Jean Tamini; IL René Bader; OL Jacques Fatton. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager. Yugoslavia staged as serbia (proposal 8)."
+  },
+  {
+    "id": "press-1950-0628-world-cup-brazil-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-28",
+    "effective": "1950-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0628-world-cup-brazil-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 28 June 1950: Brazil 2-2 Switzerland at Estádio do Pacaembu (São Paulo). Referee Ramón Azón Romá (Spain); attendance 42,032. Scorers (minute): Brazil: Alfredo 3; Baltazar 32. Switzerland: Fatton 17, 88. Brazil XI (manager Flávio Costa; position labels as the page prints them): GK Barbosa; RB Augusto (c); CB Juvenal; LB Noronha; RH Bauer; LH Rui; OR Alfredo; IR Maneca; CF Baltazar; IL Ademir; OL Friaça. Switzerland XI (manager Franco Andreoli): GK Georges Stuber; RB André Neury; LB Roger Bocquet; RH Gerhard Lusenti; CH Oliver Eggimann; LH Roger Quinche; OR Jean Tamini; IR Alfred Bickel (c); CF Hans-Peter Friedländer; IL René Bader; OL Jacques Fatton. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0628-world-cup-yugoslavia-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-28",
+    "effective": "1950-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0628-world-cup-yugoslavia-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 28 June 1950: Yugoslavia 4-1 Mexico at Estádio dos Eucaliptos (Porto Alegre). Referee Reginald Leafe (England); attendance 11,078. Scorers (minute): Yugoslavia: Bobek 20; Ž. Čajkovski 23, 51; Tomašević 81. Mexico: Ortiz 89 (pen.). Yugoslavia XI (manager Milorad Arsenijević; position labels as the page prints them): GK Srđan Mrkušić; RB Ivica Horvat; LB Branko Stanković; RH Zlatko Čajkovski; CH Miodrag Jovanović; LH Predrag Đajić; OR Prvoslav Mihajlović; IR Rajko Mitić (c); CF Kosta Tomašević; IL Stjepan Bobek; OL Željko Čajkovski. Mexico XI (manager Octavio Vial): GK Antonio Carbajal; RB Manuel Gutiérrez; CB Samuel Cuburu; LB Gregorio Gómez; RH José Antonio Roca; LH Héctor Ortiz; OR Carlos Septién; IR José Naranjo; CF Horacio Casarín (c); IL José Luis Borbolla; OL José Velázquez. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager. Yugoslavia staged as serbia (proposal 8)."
+  },
+  {
+    "id": "press-1950-0701-world-cup-brazil-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-01",
+    "effective": "1950-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0701-world-cup-brazil-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 1 July 1950: Brazil 2-0 Yugoslavia at Estádio do Maracanã (Rio de Janeiro). Referee Benjamin Griffiths (Wales); attendance 142,429. Scorers (minute): Brazil: Ademir 4; Zizinho 69. Brazil XI (manager Flávio Costa; position labels as the page prints them): GK Barbosa; RB Augusto (c); CB Juvenal; LB Bigode; RH Bauer; LH Danilo; OR Maneca; IR Zizinho; CF Ademir; IL Jair; OL Chico. Yugoslavia XI (manager Milorad Arsenijević): GK Srđan Mrkušić; RB Ivica Horvat; LB Branko Stanković; RH Zlatko Čajkovski (c); CH Miodrag Jovanović; LH Predrag Đajić; OR Bernard Vukas; IR Rajko Mitić; CF Kosta Tomašević; IL Stjepan Bobek; OL Željko Čajkovski. The group decider: Brazil won the group on 5 points to Yugoslavia's 4. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager. Yugoslavia staged as serbia (proposal 8)."
+  },
+  {
+    "id": "press-1950-0702-world-cup-switzerland-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-02",
+    "effective": "1950-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0702-world-cup-switzerland-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 1, 2 July 1950: Switzerland 2-1 Mexico at Estádio dos Eucaliptos (Porto Alegre). Referee Ivan Eklind (Sweden); attendance 3,580. Scorers (minute): Switzerland: Bader 10; Antenen 44. Mexico: Casarín 89. Switzerland XI (manager Franco Andreoli; position labels as the page prints them): GK Adolphe Hug; RB André Neury; LB Roger Bocquet; RH Gerhard Lusenti; CH Oliver Eggimann; LH Roger Quinche; OR Jean Tamini; IR Charles Antenen; CF Hans-Peter Friedländer (c); IL René Bader; OL Jacques Fatton. Mexico XI (manager Octavio Vial): GK Antonio Carbajal; RB Manuel Gutiérrez; CB Mario Ochoa; LB Gregorio Gómez; RH José Antonio Roca; LH Héctor Ortiz; OR Antonio Flores; IR José Naranjo; CF Horacio Casarín (c); IL José Luis Borbolla; OL José Velázquez. Mexico played in a kit supplied by EC Cruzeiro (the group page). Kick-off 15:40 BRT. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0625-world-cup-england-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-25",
+    "effective": "1950-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0625-world-cup-england-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 25 June 1950: England 2-0 Chile at Estádio do Maracanã (Rio de Janeiro). Referee Karel van der Meer (Netherlands); attendance 29,703. Scorers (minute): England: Mortensen 39; Mannion 51. England XI (manager Walter Winterbottom; position labels as the page prints them): GK Bert Williams; RB Alf Ramsey; LB John Aston; RH Billy Wright (c); CH Laurie Hughes; LH Jimmy Dickinson; OR Tom Finney; IR Stan Mortensen; CF Roy Bentley; IL Wilf Mannion; OL Jimmy Mullen. Chile XI (manager Alberto Buccicardi): GK Sergio Livingstone (c); RB Arturo Farías; CB Manuel Álvarez; LB Fernando Roldán; RH Miguel Busquets; LH Hernán Carvallo; OR Luis Mayanés; IR George Robledo; CF Atilio Cremaschi; IL Manuel Muñoz; OL Guillermo Díaz. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0625-world-cup-spain-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-25",
+    "effective": "1950-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0625-world-cup-spain-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 25 June 1950: Spain 3-1 United States at Estádio Vila Capanema (Curitiba). Referee Mário Vianna (Brazil); attendance 9,511. Scorers (minute): Spain: Igoa 81; Basora 83; Zarra 89. United States: Pariani 17. Spain XI (manager Guillermo Eizaguirre; position labels as the page prints them): GK Ignacio Eizaguirre (c); RB Gabriel Alonso; CB Francisco Antúnez; LB José Gonzalvo; RH Mariano Gonzalvo; LH Antonio Puchades; OR Estanislao Basora; IR Rosendo Hernández; CF Telmo Zarra; IL Silvestre Igoa; OL Agustín Gaínza. United States XI (manager William Jeffrey): GK Frank Borghi; RB Harry Keough (c); LB Joe Maca; RH Ed McIlvenny; CH Charlie Colombo; LH Walter Bahr; OR Robert Craddock; IR John Souza; CF Joe Gaetjens; IL Gino Pariani; OL Adam Wolanin. The United States led 1-0 until the 81st minute. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0629-world-cup-spain-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-29",
+    "effective": "1950-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0629-world-cup-spain-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 29 June 1950: Spain 2-0 Chile at Estádio do Maracanã (Rio de Janeiro). Referee Alberto Malcher (Brazil); attendance 19,790. Scorers (minute): Spain: Basora 17; Zarra 30. Spain XI (manager Guillermo Eizaguirre; position labels as the page prints them): GK Antoni Ramallets; RB Gabriel Alonso; CB José Parra; LB José Gonzalvo; RH Mariano Gonzalvo; LH Antonio Puchades; OR Estanislao Basora; IR José Luis Panizo; CF Telmo Zarra; IL Silvestre Igoa; OL Agustín Gaínza (c). Chile XI (manager Alberto Buccicardi): GK Sergio Livingstone (c); RB Arturo Farías; CB Manuel Álvarez; LB Fernando Roldán; RH Miguel Busquets; LH Hernán Carvallo; OR Andrés Prieto; IR George Robledo; CF Atilio Cremaschi; IL Manuel Muñoz; OL Guillermo Díaz. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0629-world-cup-united-states-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-29",
+    "effective": "1950-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0629-world-cup-united-states-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 29 June 1950: United States 1-0 England at Estádio Independência (Belo Horizonte). Referee Generoso Dattilo (Italy); assistant referees Charles de la Salle (France) and Giovanni Galeati (Italy); attendance 10,151. Scorers (minute): United States: Gaetjens 38. United States XI (manager William Jeffrey; position labels as the page prints them): GK Frank Borghi; RB Harry Keough; LB Joe Maca; RH Ed McIlvenny (c); CH Charlie Colombo; LH Walter Bahr; OR Frank Wallace; IR Gino Pariani; CF Joe Gaetjens; IL John Souza; OL Ed Souza. England XI (manager Walter Winterbottom): GK Bert Williams; RB Alf Ramsey; LB John Aston; WH Billy Wright (c); CH Laurie Hughes; WH Jimmy Dickinson; OR Tom Finney; IF Wilf Mannion; CF Roy Bentley; IF Stan Mortensen; OL Jimmy Mullen. United States 1-0 England at Belo Horizonte: Joe Gaetjens scored the only goal at 38 minutes (the group page prints no description of the goal). The Independência page prints the date as 19 June, the group, main and squads pages 29 June (29 June is staged). The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0702-world-cup-spain-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-02",
+    "effective": "1950-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0702-world-cup-spain-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 2 July 1950: Spain 1-0 England at Estádio do Maracanã (Rio de Janeiro). Referee Giovanni Galeati (Italy); attendance 74,462. Scorers (minute): Spain: Zarra 48. Spain XI (manager Guillermo Eizaguirre; position labels as the page prints them): GK Antoni Ramallets; RB Gabriel Alonso; CB José Parra; LB José Gonzalvo; RH Mariano Gonzalvo; LH Antonio Puchades; OR Estanislao Basora; IR José Luis Panizo; CF Telmo Zarra; IL Silvestre Igoa; OL Agustín Gaínza (c). England XI (manager Walter Winterbottom): GK Bert Williams; RB Alf Ramsey; LB Bill Eckersley; RH Billy Wright (c); CH Laurie Hughes; LH Jimmy Dickinson; OR Stanley Matthews; IR Stan Mortensen; CF Jackie Milburn; IL Eddie Baily; OL Tom Finney. Spain won the group (6 points); England, Chile and the United States finished on 2 each and England went out. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0702-world-cup-chile-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-02",
+    "effective": "1950-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0702-world-cup-chile-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 2, 2 July 1950: Chile 5-2 United States at Estádio Ilha do Retiro (Recife). Referee Mário Gardelli (Brazil); attendance 8,501. Scorers (minute): Chile: Robledo 16; Cremaschi 32, 60; Prieto 54; Riera 82. United States: Wallace 47; Maca 48 (pen.). Chile XI (manager Alberto Buccicardi; position labels as the page prints them): GK Sergio Livingstone (c); RB Arturo Farías; CB Manuel Álvarez; LB Manuel Machuca; RH Miguel Busquets; LH Carlos Rojas; OR Fernando Riera; IR Andrés Prieto; CF Atilio Cremaschi; IL George Robledo; OL Carlos Ibáñez. United States XI (manager William Jeffrey): GK Frank Borghi; RB Harry Keough; LB Joe Maca; RH Ed McIlvenny; CH Charlie Colombo; LH Walter Bahr (c); OR Frank Wallace; IR Gino Pariani; CF Joe Gaetjens; IL John Souza; OL Ed Souza. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0629-world-cup-sweden-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-29",
+    "effective": "1950-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0629-world-cup-sweden-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_3",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 3, 29 June 1950: Sweden 2-2 Paraguay at Estádio Vila Capanema (Curitiba). Referee George Mitchell (Scotland); attendance 7,903. Scorers (minute): Sweden: Sundqvist 17; Palmér 26. Paraguay: López Fretes 35; López 74. Sweden XI (manager George Raynor; position labels as the page prints them): GK Kalle Svensson; RB Lennart Samuelsson; LB Erik Nilsson (c); RH Knut Nordahl; CH Sune Andersson; LH Ingvar Gärd; OR Stig Sundqvist; IR Karl-Erik Palmér; CF Hasse Jeppson; IL Lennart Skoglund; OL Egon Jönsson. Paraguay XI (manager Manuel Fleitas Solich): GK Marcelino Vargas; RB Alberto González; CB Casiano Céspedes; LB Manuel Gavilán; RH Victoriano Leguizamón; LH Castor Cantero; OR Enrique Avalos; IR Atilio López; CF Darío Jara Saguier; IL César López Fretes (c); OL Leongino Unzaim. Kick-off 15:30 BRT. India withdrew before the finals, so Group 3 had three teams. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0702-world-cup-uruguay-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-02",
+    "effective": "1950-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0702-world-cup-uruguay-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Group_4",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Group 4, 2 July 1950: Uruguay 8-0 Bolivia at Estádio Independência (Belo Horizonte). Referee George Reader (England); attendance 5,284. Scorers (minute): Uruguay: Míguez 14, 40, 51; Vidal 18; Schiaffino 23, 54; Pérez 83; Ghiggia 87. Uruguay XI (manager Juan López Fontana; position labels as the page prints them): GK Roque Máspoli; RB Matías González; LB Eusebio Tejera; RH Juan Carlos González; CH Obdulio Varela (c); LH Víctor Rodríguez Andrade; OR Alcides Ghiggia; IR Julio Pérez; CF Óscar Míguez; IL Juan Alberto Schiaffino; OL Ernesto Vidal. Bolivia XI (manager Mario Pretto): GK Eduardo Gutiérrez; RB Alberto Achá; CB José Bustamante (c); LB Antonio Greco; RH Antonio Valencia; LH Leonardo Ferrel; OR Celestino Algarañaz; IR Víctor Ugarte; CF Roberto Capparelli; IL Benigno Gutiérrez; OL Benjamin Maldonado. The only match of Group 4: France withdrew after the draw (the main page: because of the travel between Group 4 venues), leaving Uruguay and Bolivia, and Uruguay went through on this one result. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0709-world-cup-uruguay-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-09",
+    "effective": "1950-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0709-world-cup-uruguay-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 9 July 1950: Uruguay 2-2 Spain at Estádio do Pacaembu (São Paulo). Referee Benjamin Griffiths (Wales); attendance 44,802. Scorers (minute): Uruguay: Ghiggia 29; Varela 73. Spain: Basora 37, 39. Uruguay XI (manager Juan López Fontana; position labels as the page prints them): names as the page lists them (positions not carried here): Roque Máspoli; Eusebio Tejera; Matías González; Juan Carlos González; Víctor Rodríguez Andrade; Obdulio Varela (c); Alcides Ghiggia; Julio Pérez; Juan Alberto Schiaffino; Óscar Míguez; Ernesto Vidal. Spain XI (manager Guillermo Eizaguirre): names as the page lists them (positions not carried here): Antoni Ramallets; Gabriel Alonso; José Parra; Josep Gonzalvo; Marià Gonzalvo; Antonio Puchades; Luis Molowny; Estanislau Basora; Agustín Gaínza (c); Silvestre Igoa; Telmo Zarra. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0709-world-cup-brazil-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-09",
+    "effective": "1950-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0709-world-cup-brazil-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 9 July 1950: Brazil 7-1 Sweden at Estádio do Maracanã (Rio de Janeiro). Referee Arthur Ellis (England); attendance 138,886. Scorers (minute): Brazil: Ademir 17, 36, 52, 58; Chico 39, 88; Maneca 85. Sweden: Andersson 67 (pen.). Brazil XI (manager Flávio Costa; position labels as the page prints them): GK Barbosa; RB Augusto (c); LB Juvenal; Bigode, Bauer and Danilo in the half-back line (labels as listed on the page); OR Maneca; IR Zizinho; CF Ademir; IL Jair; OL Chico. Sweden XI (manager George Raynor): GK Kalle Svensson; RB Lennart Samuelsson; CB Knut Nordahl; LB Erik Nilsson (c); RH Sune Andersson; LH Ingvar Gärd; OR Stig Sundqvist; IR Karl-Erik Palmér; CF Hasse Jeppson; IL Lennart Skoglund; OL Stellan Nilsson. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0713-world-cup-brazil-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-13",
+    "effective": "1950-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0713-world-cup-brazil-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 13 July 1950: Brazil 6-1 Spain at Estádio do Maracanã (Rio de Janeiro). Referee Reginald Leafe (England); attendance 152,772. Scorers (minute): Brazil: Ademir 15, 57; Jair 21; Chico 31, 55; Zizinho 67. Spain: Igoa 71. Brazil XI (manager Flávio Costa; position labels as the page prints them): GK Barbosa; RB Augusto (c); LB Juvenal; RH Bauer; CH Danilo; LH Bigode; OR Friaça; IR Zizinho; CF Ademir; IL Jair; OL Chico. Spain XI (manager Guillermo Eizaguirre): names as the page lists them (positions not carried here): Antoni Ramallets; Gabriel Alonso; José Parra; Josep Gonzalvo; Antonio Puchades; Marià Gonzalvo; José Luis Panizo; Estanislau Basora; Agustín Gaínza (c); Silvestre Igoa; Telmo Zarra. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0713-world-cup-uruguay-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-13",
+    "effective": "1950-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0713-world-cup-uruguay-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 13 July 1950: Uruguay 3-2 Sweden at Estádio do Pacaembu (São Paulo). Referee Giovanni Galeati (Italy); attendance 7,987. Scorers (minute): Uruguay: Ghiggia 39; Míguez 77, 85. Sweden: Palmér 5; Sundqvist 40. Uruguay XI (manager Juan López Fontana; position labels as the page prints them): GK Aníbal Paz; RB Matías González; LB Eusebio Tejera; RH Schubert Gambetta; CH Obdulio Varela (c); LH Víctor Rodríguez Andrade; OR Alcides Ghiggia; IR Julio Pérez; CF Óscar Míguez; IL Juan Alberto Schiaffino; OL Ernesto Vidal. Sweden XI (manager George Raynor): GK Kalle Svensson; RB Erik Nilsson (c); CB Lennart Samuelsson; LB Gunnar Johansson; RH Sune Andersson; LH Ingvar Gärd; OR Hasse Jeppson; IR Bror Mellberg; CF Egon Jönsson; IL Karl-Erik Palmér; OL Stig Sundqvist. Sweden led 1-0 (5) and 2-1 (40); Uruguay won with goals at 77 and 85. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0716-world-cup-sweden-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-16",
+    "effective": "1950-07-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0716-world-cup-sweden-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 16 July 1950: Sweden 3-1 Spain at Estádio do Pacaembu (São Paulo). Referee Karel van der Meer (Netherlands); attendance 11,227. Scorers (minute): Sweden: Sundqvist 15; Mellberg 33; Palmér 80. Spain: Zarra 82. Sweden XI (manager George Raynor; position labels as the page prints them): names as the page lists them (positions not carried here): Kalle Svensson; Erik Nilsson (c); Lennart Samuelsson; Gunnar Johansson; Sune Andersson; Ingvar Gärd; Bror Mellberg; Egon Jönsson; Ingvar Rydell; Karl-Erik Palmér; Stig Sundqvist. Spain XI (manager Guillermo Eizaguirre): names as the page lists them (positions not carried here): Ignacio Eizaguirre; Gabriel Alonso; José Parra; Vicente Asensi; Alfonso Silva; Antonio Puchades; José Luis Panizo; Estanislau Basora; Rosendo Hernández; José Juncosa; Telmo Zarra (c). Sweden took third place and Spain fourth. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0716-world-cup-uruguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-16",
+    "effective": "1950-07-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0716-world-cup-uruguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/Maracanazo"
+    ],
+    "notes": "R-142: 1950 FIFA World Cup, Final round, 16 July 1950: Uruguay 2-1 Brazil at Estádio do Maracanã (Rio de Janeiro). Referee George Reader (England); assistant referees Arthur Edward Ellis (England) and George Mitchell (Scotland); attendance 173,850 paid (the main page prints 199,954; the Maracanazo page says possibly over 200,000). Scorers (minute): Brazil: Friaça 47. Uruguay: Schiaffino 66; Ghiggia 79. Uruguay XI (manager Juan López Fontana; position labels as the page prints them): GK Roque Máspoli; RB Matías González; LB Eusebio Tejera; RH Schubert Gambetta; CH Obdulio Varela (c); LH Víctor Rodríguez Andrade; OR Alcides Ghiggia; IR Julio Pérez; CF Óscar Míguez; IL Juan Alberto Schiaffino; OL Rubén Morán. Brazil XI (manager Flávio Costa): GK Moacir Barbosa; RB Augusto (c); LB Juvenal; RH Bauer; CH Danilo; LH Bigode; OR Friaça; IR Zizinho; CF Ademir; IL Jair; OL Chico. The 'Maracanazo', the decider of the final round (no final was played): Brazil led the table and needed a draw, Friaça scored for the hosts two minutes into the second half, Schiaffino equalised at 66 and Ghiggia scored the winner at 79, so Uruguay finished first on 5 points to Brazil's 4. Goalkeeper Moacir Barbosa was blamed for the defeat for years. Uruguay captain Obdulio Varela. The page's team headings are misaligned in several lineup sections, so each XI was assigned by its manager."
+  },
+  {
+    "id": "press-1950-0101-world-cup-qualifying-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil",
+        "italy",
+        "england",
+        "scotland",
+        "turkey",
+        "india",
+        "switzerland",
+        "sweden",
+        "spain",
+        "serbia",
+        "bolivia",
+        "chile",
+        "uruguay",
+        "paraguay",
+        "mexico",
+        "united-states",
+        "argentina",
+        "france",
+        "austria",
+        "belgium",
+        "portugal",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0101-world-cup-qualifying-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_qualification",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+    ],
+    "notes": "R-142: Qualifying for the 1950 World Cup (the page prints dates match by match; this note is staged at the year, 1950, because no single day was read). 34 teams entered for 16 places; Brazil (hosts) and Italy (holders) were in without playing, the other 32 entries were split into ten geographic groups (groups 1-6 Europe and the Near East, 7 places; groups 7-9 the Americas, 6 places; group 10 Asia, 1 place); 19 teams played at least one qualifying match (26 matches, 121 goals) and 13 of the 16 qualifiers played in the finals. Group 1 was the 1949-50 British Home Championship used as a qualifying group: England won all three matches and qualified; Scotland finished second and also qualified but declined, because the Scottish FA would only go as Home Championship winners (Wales and Ireland did not qualify). Group 2: Turkey beat Syria 7-0, Syria withdrew, Austria withdrew (too inexperienced a team), so Turkey qualified, then withdrew itself over financial conditions (travel to South America); FIFA offered the place to Portugal, which declined, and no replacement was invited. Group 3: Yugoslavia beat Israel 6-0 and 5-2; France and Yugoslavia drew 1-1 twice and Yugoslavia won a play-off in Florence 3-2 after extra time; FIFA then offered France the place, which accepted and then declined (and France withdrew from Group 4 after the draw). Group 4: Switzerland beat Luxembourg 5-2 and 3-2 and qualified when Belgium withdrew. Group 5: Sweden won the group; Finland withdrew; the Republic of Ireland declined an invitation to take Finland's place because of travel costs. Group 6: Spain beat Portugal 5-1 and drew 2-2 in Lisbon; Portugal declined an invitation to take part. Group 7: Argentina withdrew (a dispute with the Brazilian confederation), so Bolivia and Chile qualified without playing; Group 8: Ecuador and Peru withdrew, so Uruguay and Paraguay qualified without playing; Group 9: Mexico and the United States qualified (Cuba did not). Group 10: Burma, Indonesia and the Philippines withdrew, India qualified without playing and later withdrew (cost of the journey and the AIFF's focus on the 1952 Olympics; some reports blame a FIFA rule against playing barefoot); no replacement was invited. Qualified (16): Brazil, Italy, England, Scotland, Turkey, India, Switzerland, Sweden, Spain, Yugoslavia, Bolivia, Chile, Uruguay, Paraguay, Mexico, United States; with Scotland, Turkey and India out (and France's withdrawal from its group) 13 teams played. Yugoslavia staged as serbia (proposal 8)."
+  },
+  {
+    "id": "press-1950-0716-world-cup-1950-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-16",
+    "effective": "1950-07-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "brazil",
+        "sweden",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0716-world-cup-1950-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_final_round",
+      "https://en.wikipedia.org/wiki/Ademir_Menezes",
+      "https://en.wikipedia.org/wiki/Jules_Rimet",
+      "https://en.wikipedia.org/wiki/Maracanazo"
+    ],
+    "notes": "R-142: The 1950 FIFA World Cup in Brazil (24 June-16 July 1950), the first after 12 years (the 1942 and 1946 tournaments were not played) and the first called the Jules Rimet Cup, marking 25 years of Jules Rimet's FIFA presidency. 13 teams played in six venues (Maracanã, Pacaembu, Independência, Eucaliptos, Vila Capanema, Ilha do Retiro; capacities on the main page 200,000 / 60,000 / 30,000 / 20,000 / 10,000 / 20,000). The group winners (Brazil, Spain, Sweden, Uruguay) played a four-team final round with no separate final: Uruguay 5 points (W 2, D 1, L 0; goals 7-5), Brazil 4 (14-4), Sweden 2 (6-11, third place), Spain 1 (4-11, fourth place). Groups: 1 Brazil 5, Yugoslavia 4, Switzerland 3, Mexico 0; 2 Spain 6, England 2, Chile 2, United States 2; 3 Sweden 3, Italy 2, Paraguay 1 (India withdrew); 4 Uruguay (Bolivia the only opponent after France withdrew). Top scorer Ademir (Brazil) with 9 goals. Decider: Uruguay 2-1 Brazil at the Maracanã on 16 July (Friaça 47, Schiaffino 66, Ghiggia 79), the 'Maracanazo'. Yugoslavia staged as serbia (proposal 8)."
+  }
+]
