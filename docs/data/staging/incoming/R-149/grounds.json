@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rasunda-stadium",
+    "name": "Råsunda Stadium",
+    "opened": 1937,
+    "capacity": 36608,
+    "description": "Stadium of the Swedish FA in Solna, home of Sweden and AIK 1937-2013.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/R%C3%A5sunda_Stadium"
+    ],
+    "notes": "R-149: opened 18 April 1937 (page text, AIK 4-0 Malmö FF) or 17 May 1937 (infobox); capacity 35,000-36,608 depending on use, infobox 36,608; record 52,943 on 26 September 1965 (Sweden v West Germany, not 1937-50); coordinates printed 59.36278 N, 17.99639 E; demolished 2013. Djurgårdens IF used it 1989-90 and 2004."
+  },
+  {
+    "id": "ullevaal-stadion",
+    "name": "Ullevaal Stadion",
+    "opened": 1926,
+    "capacity": 35000,
+    "description": "Oslo stadium opened in 1926, home of Lyn and later the Norway national team.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ullevaal_Stadion"
+    ],
+    "notes": "R-149: opened 26 September 1926 (capacity 'about 35,000' at opening); owned by the Norwegian FA, operated by Ullevaal Stadion Idrett AS; Lyn 1926-2009, Norway from 1927; record 35,495 (Norway v Sweden, 22 September 1935); address Sognsveien 75; coordinates printed 59.94889 N, 10.73417 E. Present capacity 27,182 (infobox) or 25,572 (text)."
+  },
+  {
+    "id": "idraetsparken-copenhagen",
+    "name": "Idrætsparken",
+    "opened": 1911,
+    "capacity": 12000,
+    "description": "Copenhagen stadium opened in 1911, home of KB and the Denmark national team until it was replaced by Parken.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Idr%C3%A6tsparken"
+    ],
+    "notes": "R-149: opened 25 May 1911 with 12,000 in the main stadium (page text); later capacity 51,000 (text) or 52,211 (infobox); coordinates printed 55.70250 N, 12.57222 E; demolished 1990, Parken opened 1992. The page does not print a record attendance and does not mention B 93 (who played at Østerbro Stadion, 7,000)."
+  },
+  {
+    "id": "stora-valla-degerfors",
+    "name": "Stora Valla",
+    "opened": 1938,
+    "capacity": 6000,
+    "description": "Ground of Degerfors IF in Degerfors, the club's home from 1938.",
+    "ownedByClub": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Degerfors_IF"
+    ],
+    "notes": "R-149: the page lists Stora Valla (capacity 6,000, present) as home from 1938; the 'opened' year is the first year of use, the opening date is not printed. Degerfors first played in Allsvenskan in 1939."
+  }
+]

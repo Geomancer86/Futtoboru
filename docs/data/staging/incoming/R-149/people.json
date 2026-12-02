@@ -1,0 +1,207 @@
+[
+  {
+    "id": "gunnar-nordahl-1921",
+    "firstName": "Gunnar",
+    "lastName": "Nordahl",
+    "born": "1921-10-19",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q110111",
+      "https://en.wikipedia.org/wiki/Gunnar_Nordahl"
+    ],
+    "notes": "R-149: born in Hörnefors, died 15 September 1995 in Alghero; Hörnefors IF 1937-40, Degerfors IF 1940-44, IFK Norrköping 1944-49 (top scorer of Allsvenskan 1942-43, 1944-45, 1945-46 and 1947-48), AC Milan 1949-56 (from 22 January 1949), Roma 1956-58, Karlstad BIK 1959-60; 33 caps and 43 goals for Sweden 1942-48; Olympic gold 1948."
+  },
+  {
+    "id": "bertil-nordahl-1917",
+    "firstName": "Bertil",
+    "lastName": "Nordahl",
+    "born": "1917-07-26",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q183274",
+      "https://en.wikipedia.org/wiki/Bertil_Nordahl"
+    ],
+    "notes": "R-149: born in Hörnefors, died 1 December 1998 in Degerfors; Hörnefors IF 1936-42, Degerfors IF 1942-49, Atalanta 1949-51, Degerfors IF 1951-52; 15 caps 1945-48; Olympic gold 1948. Brother of Knut and Gunnar."
+  },
+  {
+    "id": "gunnar-gren-1920",
+    "firstName": "Gunnar",
+    "lastName": "Gren",
+    "born": "1920-10-31",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q314511",
+      "https://en.wikipedia.org/wiki/Gre-No-Li"
+    ],
+    "notes": "R-149: Allsvenskan top scorer 1946-47 (18 goals, IFK Göteborg); left IFK Göteborg in 1949 for AC Milan (Gre-No-Li)."
+  },
+  {
+    "id": "nils-liedholm-1922",
+    "firstName": "Nils",
+    "lastName": "Liedholm",
+    "born": "1922-10-08",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q312633",
+      "https://en.wikipedia.org/wiki/Gre-No-Li"
+    ],
+    "notes": "R-149: joined AC Milan in summer 1949 with Gren (Gre-No-Li); captained Milan 1956-61 per the en Gre-No-Li page."
+  },
+  {
+    "id": "filip-johansson-1902",
+    "firstName": "Filip",
+    "lastName": "Johansson",
+    "born": "1902-01-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1377945",
+      "https://en.wikipedia.org/wiki/IFK_G%C3%B6teborg"
+    ],
+    "notes": "R-149: debuted for IFK Göteborg in 1924 and was the top scorer of the first Allsvenskan, 39 goals in 1924-25."
+  },
+  {
+    "id": "torsten-bunke-1908",
+    "firstName": "Torsten",
+    "lastName": "Bunke",
+    "born": "1908-09-26",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2444840",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Allsvenskan"
+    ],
+    "notes": "R-149: Hälsingborgs IF, top scorer of Allsvenskan 1932-33 with 21 goals (the staged Lennart Bunke is another man)."
+  },
+  {
+    "id": "leif-larsson-1921",
+    "firstName": "Leif",
+    "lastName": "Larsson",
+    "born": "1921-12-10",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1814954",
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Allsvenskan"
+    ],
+    "notes": "R-149: IFK Göteborg, top scorer of Allsvenskan 1943-44 with 19 goals; Wikidata has a second Leif Larsson (born 1954, no country) who is not him; the 1921 item was taken on name and the footballer occupation alone."
+  },
+  {
+    "id": "carl-johan-franck-1922",
+    "firstName": "Carl-Johan",
+    "lastName": "Franck",
+    "born": "1922-02-21",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1036534",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Allsvenskan"
+    ],
+    "notes": "R-149: Hälsingborgs IF, top scorer of Allsvenskan 1948-49 with 19 goals."
+  },
+  {
+    "id": "albert-olsson-1896",
+    "firstName": "Albert",
+    "lastName": "Olsson",
+    "born": "1896-11-28",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174878",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Allsvenskan"
+    ],
+    "notes": "R-149: GAIS, top scorer of Allsvenskan 1926-27 with 24 goals."
+  },
+  {
+    "id": "stig-nystrom-1919",
+    "firstName": "Stig",
+    "lastName": "Nyström",
+    "born": "1919-11-25",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q361736",
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Allsvenskan"
+    ],
+    "notes": "R-149: IK Brage, top scorer of Allsvenskan 1940-41 with 17 goals."
+  },
+  {
+    "id": "ove-andersson-1916",
+    "firstName": "Ove",
+    "lastName": "Andersson",
+    "born": "1916-03-14",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q445898",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Allsvenskan"
+    ],
+    "notes": "R-149: Malmö FF, joint top scorer of Allsvenskan 1938-39 with 16 goals."
+  },
+  {
+    "id": "anders-palsson-1917",
+    "firstName": "Anders",
+    "lastName": "Pålsson",
+    "born": "1917-11-10",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q491245",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Allsvenskan"
+    ],
+    "notes": "R-149: Hälsingborgs IF, top scorer of Allsvenskan 1939-40 with 17 goals (Wikidata also has a Anders Pålsson born 1958, who is not him)."
+  },
+  {
+    "id": "curt-hjelm-1913",
+    "firstName": "Curt",
+    "lastName": "Hjelm",
+    "born": "1913-11-03",
+    "country": "sweden",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1145142",
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Allsvenskan"
+    ],
+    "notes": "R-149: IK Sleipner, top scorer of Allsvenskan 1937-38 with 13 goals."
+  },
+  {
+    "id": "john-nilsson-1865",
+    "firstName": "John",
+    "lastName": "Nilsson",
+    "born": "1865",
+    "country": "sweden",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Allsvenskan"
+    ],
+    "notes": "R-149: John 'Long-John' Nilsson of GAIS, top scorer of Allsvenskan 1930-31 with 26 goals. Wikidata has four footballers named John Nilsson (born 1905, 1908, 1909 and 1923); which one is him was not settled, so the birth year is the 1865 placeholder."
+  },
+  {
+    "id": "olle-zetherlund-1865",
+    "firstName": "Olle",
+    "lastName": "Zetherlund",
+    "born": "1865",
+    "country": "sweden",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Allsvenskan"
+    ],
+    "notes": "R-149: AIK, top scorer of Allsvenskan 1936-37 with 23 goals; no Wikidata footballer with this exact English label was found, birth year is the 1865 placeholder."
+  },
+  {
+    "id": "yngve-lindgren-1865",
+    "firstName": "Yngve",
+    "lastName": "Lindgren",
+    "born": "1865",
+    "country": "sweden",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Allsvenskan"
+    ],
+    "notes": "R-149: Örgryte IS, joint top scorer of Allsvenskan 1938-39 with 16 goals; no Wikidata footballer with this exact English label was found, birth year is the 1865 placeholder."
+  }
+]
