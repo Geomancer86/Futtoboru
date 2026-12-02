@@ -58,7 +58,9 @@ public enum GameScreenId {
     // AN-01: the season page (from History and at the end of the annual meeting)
     SEASON_PAGE(10012),
     // BUG-12: the men the committee would sign on 1 May (from its letter)
-    SIGNING_PROPOSAL(10013);
+    SIGNING_PROPOSAL(10013),
+    // UI-REG: registrations pending, rivals' approaches, our offers and watch trips (read-only; from the menu)
+    REGISTRATIONS(50000);
 
     private final int id;
 

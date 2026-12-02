@@ -22,6 +22,7 @@ class GameScreenIdTests {
         assertEquals(10011, GameScreenId.ANNUAL_MEETING.id());
         assertEquals(10012, GameScreenId.SEASON_PAGE.id());
         assertEquals(10013, GameScreenId.SIGNING_PROPOSAL.id());
+        assertEquals(50000, GameScreenId.REGISTRATIONS.id());
     }
 
     @Test
@@ -33,5 +34,18 @@ class GameScreenIdTests {
         }
         assertEquals(GameScreenId.NONE, GameScreenId.fromId(null));
         assertEquals(GameScreenId.NONE, GameScreenId.fromId(12345));
+    }
+
+    /** UI-REG: an old save's unused or unknown number maps to a screen id the menu answers with Home. */
+    @Test
+    void unusedAndUnknownNumbersNeverReachAMenuEntry() {
+        assertEquals(GameScreenId.LEAGUE, GameScreenId.fromId(500));
+        assertEquals(GameScreenId.NONE, GameScreenId.fromId(777));
+        for (MenuEntries.MenuEntry entry : MenuEntries.ALL) {
+            assertEquals(false, entry.screen() == GameScreenId.LEAGUE || entry.screen() == GameScreenId.WORLD
+                    || entry.screen() == GameScreenId.NONE, "menu entry on an unused screen: " + entry.labelKey());
+        }
+        assertEquals(true, MenuEntries.forProfession(true).stream()
+                .anyMatch(e -> e.screen() == GameScreenId.REGISTRATIONS));
     }
 }
