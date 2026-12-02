@@ -1,0 +1,157 @@
+[
+ {
+  "id": "sharjah-fc",
+  "name": "Sharjah",
+  "fullName": "Sharjah Football Club",
+  "founded": 1966,
+  "country": "united-arab-emirates",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharjah_FC"
+  ],
+  "notes": "R-233: Founded 1966 as Al Oruba Club (no founding place printed); merged with Al Khaleej in 1974 to form Al Sharjah SCC. Nickname The King."
+ },
+ {
+  "id": "fc-sion",
+  "name": "Sion",
+  "fullName": "Football Club de Sion",
+  "founded": 1909,
+  "country": "switzerland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Sion"
+  ],
+  "notes": "R-233: Founded 1909 by Robert Gilliard (no founding place printed). Sion, Valais."
+ },
+ {
+  "id": "parma-calcio-1913",
+  "name": "Parma",
+  "fullName": "Parma Calcio 1913",
+  "founded": 1913,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+  ],
+  "notes": "R-233: Founded 27 July 1913 as Verdi Foot Ball Club (no founding place printed); names Parma Foot Ball Club 1913, A.S. Parma 1930, Parma A.C. 1970, Parma F.C. 2004, Parma Calcio 1913 2015. Declared bankrupt 19 March 2015 and refounded in July 2015 in Serie D; the squads pages' 'Parma' of 1990-94 is staged here as the same club by name. Nicknames I Crociati, I Gialloblu, I Ducali."
+ },
+ {
+  "id": "cs-herediano",
+  "name": "Herediano",
+  "fullName": "Club Sport Herediano",
+  "founded": 1921,
+  "country": "costa-rica",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.S._Herediano"
+  ],
+  "notes": "R-233: Infobox 12 June 1921; the history section says three Heredia clubs (Renacimiento, Juan J. Flores, Cristobal Colon) combined in 1918. Heredia. Nicknames El Team, Los Florenses, Los Rojiamarillos. The page is internally inconsistent on the number of titles."
+ },
+ {
+  "id": "al-wasl-fc",
+  "name": "Al-Wasl",
+  "fullName": "Al-Wasl Football Club",
+  "founded": 1960,
+  "country": "united-arab-emirates",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Wasl_FC"
+  ],
+  "notes": "R-233: Founded 1960 as Al-Zamalek at a house in Zabeel, Dubai; merged in 1974 with Al Shoula and Al Orouba and renamed Al-Wasl, colour yellow. Nicknames The Emperor, Cheetahs."
+ },
+ {
+  "id": "aek-athens",
+  "name": "AEK Athens",
+  "fullName": "Athlitiki Enosis Konstantinoupoleos",
+  "founded": 1924,
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+  ],
+  "notes": "R-233: Founded 13 April 1924 in Athens by refugees from Constantinople; based in Nea Filadelfeia. Nicknames Dikefalos, Enosi, Kitrinomavri."
+ },
+ {
+  "id": "olympiacos-fc",
+  "name": "Olympiacos",
+  "fullName": "Olympiacos Football Club",
+  "founded": 1924,
+  "country": "greece",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympiacos_F.C."
+  ],
+  "notes": "R-233: The article body gives 16 May 1924 in Piraeus; the infobox gives 10 March 1925, the date of official recognition. Formed by the merger of two local clubs. Nicknames Thrylos, Erythrolefkoi."
+ },
+ {
+  "id": "fc-swarovski-tirol",
+  "name": "Swarovski Tirol",
+  "fullName": "FC Swarovski Tirol",
+  "country": "austria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tirol_Innsbruck"
+  ],
+  "notes": "R-233: Founding year and place not printed on the page read. The FC Tirol Innsbruck page says FC Swarovski Tirol was the second split-off of FC Wacker Innsbruck and was dissolved in 1992; the later FC Tirol Innsbruck (founded 1993) is a different club and is not staged here."
+ },
+ {
+  "id": "rosenborg-bk",
+  "name": "Rosenborg",
+  "fullName": "Rosenborg Ballklub",
+  "founded": 1917,
+  "country": "norway",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rosenborg_BK"
+  ],
+  "notes": "R-233: Founded 19 May 1917 as Odd in Trondheim by twelve young men from the Rosenborg area; present name from 1928. Nickname Troillongan."
+ },
+ {
+  "id": "kac-marrakech",
+  "name": "KAC Marrakech",
+  "fullName": "Kawkab Athletic Club de Marrakech",
+  "founded": 1947,
+  "country": "morocco",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kawkab_Marrakech"
+  ],
+  "notes": "R-233: Founded 20 September 1947 by Hadj Idriss Talbi (founding place not printed); Marrakesh."
+ },
+ {
+  "id": "uc-sampdoria",
+  "name": "Sampdoria",
+  "fullName": "Unione Calcio Sampdoria",
+  "founded": 1946,
+  "country": "italy",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+  ],
+  "notes": "R-233: Founded 12 August 1946 by the merger of Sampierdarenese and Andrea Doria (roots in the 1890s); Genoa. Nicknames I Blucerchiati, La Samp, Il Doria."
+ },
+ {
+  "id": "universitatea-craiova",
+  "name": "Universitatea Craiova",
+  "fullName": "Universitatea Craiova",
+  "founded": 1948,
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CS_Universitatea_Craiova"
+  ],
+  "notes": "R-233: Page read: CS Universitatea Craiova (U Craiova 1948 Club Sportiv), founded 5 September 1948 as UNSR Craiova, refounded 2013; the honours of 1948-91 are claimed by it and disputed by the separate FC U Craiova 1948. Squad men of 1990-94 are staged under this id by name. Craiova, Dolj County. Names: CSU Craiova 1950, Stiinta Craiova 1953, CSO Craiova 1962, Stiinta 1963, Universitatea Craiova 1966."
+ },
+ {
+  "id": "ulsan-hyundai-horang-i",
+  "name": "Hyundai Horang-i",
+  "fullName": "Ulsan HD FC",
+  "founded": 1983,
+  "country": "south-korea",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ulsan_HD_FC"
+  ],
+  "notes": "R-233: Founded 6 December 1983 as Hyundai Horang-i (no founding city printed; original franchise area Incheon and Gyeonggi Province); joined the K League in 1984; moved to Ulsan in 1990; later Ulsan Hyundai FC and, from December 2023, Ulsan HD. Nickname Horang-i (Tigers). The squads page prints 'Horangi'."
+ }
+]

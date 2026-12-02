@@ -1,0 +1,123 @@
+[
+ {
+  "id": "sharjah-stadium",
+  "name": "Sharjah Stadium",
+  "capacity": 16899,
+  "ownedByClub": false,
+  "description": "Home ground of Sharjah as its club page prints it, capacity 16,899 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sharjah_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stade-de-tourbillon",
+  "name": "Stade de Tourbillon",
+  "capacity": 14283,
+  "ownedByClub": false,
+  "description": "Home ground of Sion as its club page prints it, capacity 14,283 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Sion"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-ennio-tardini",
+  "name": "Stadio Ennio Tardini",
+  "capacity": 27906,
+  "ownedByClub": false,
+  "description": "Home ground of Parma as its club page prints it, capacity 27,906 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parma_Calcio_1913"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "estadio-eladio-rosabal-cordero",
+  "name": "Estadio Eladio Rosabal Cordero",
+  "capacity": 8700,
+  "ownedByClub": false,
+  "description": "Home ground of Herediano as its club page prints it, capacity 8,700 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.S._Herediano"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "zabeel-stadium",
+  "name": "Zabeel Stadium",
+  "capacity": 8472,
+  "ownedByClub": false,
+  "description": "Home ground of Al-Wasl as its club page prints it, capacity 8,472 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Wasl_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "agia-sophia-stadium",
+  "name": "Agia Sophia Stadium",
+  "capacity": 32500,
+  "ownedByClub": false,
+  "description": "Home ground of AEK Athens as its club page prints it, capacity 32,500 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEK_Athens_F.C."
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "lerkendal-stadion",
+  "name": "Lerkendal Stadion",
+  "capacity": 21426,
+  "ownedByClub": false,
+  "description": "Home ground of Rosenborg as its club page prints it, capacity 21,426 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rosenborg_BK"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "marrakesh-stadium",
+  "name": "Marrakesh Stadium",
+  "capacity": 45240,
+  "ownedByClub": false,
+  "description": "Home ground of KAC Marrakech as its club page prints it, capacity 45,240 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kawkab_Marrakech"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadio-luigi-ferraris",
+  "name": "Stadio Comunale Luigi Ferraris",
+  "capacity": 33205,
+  "ownedByClub": false,
+  "description": "Home ground of Sampdoria as its club page prints it, capacity 33,205 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stadionul-ion-oblemenco",
+  "name": "Stadionul Ion Oblemenco",
+  "capacity": 30983,
+  "ownedByClub": false,
+  "description": "Home ground of Universitatea Craiova as its club page prints it, capacity 30,983 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CS_Universitatea_Craiova"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "ulsan-munsu-football-stadium",
+  "name": "Ulsan Munsu Football Stadium",
+  "capacity": 37897,
+  "ownedByClub": false,
+  "description": "Home ground of Hyundai Horang-i as its club page prints it, capacity 37,897 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ulsan_HD_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ }
+]
