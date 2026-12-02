@@ -34,5 +34,39 @@
     ],
     "ground": "bramall-lane",
     "notes": "R-121: the XI of the 1936 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Cup_final ; beaten finalists; manager Teddy Davison; Harry Hooper captain; Second Division 3rd."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "jerry-dawson-1909",
+      "dougie-gray-1905",
+      "william-cheyne-1865",
+      "davie-meiklejohn-1900",
+      "jimmy-simpson-1908",
+      "george-brown-1907",
+      "james-fiddes-1865",
+      "alex-venters-1865",
+      "jimmy-smith-1911",
+      "bob-mcphail-1905",
+      "jim-turnbull-1865"
+    ],
+    "notes": "R-125: the 11 men of the 1936 Scottish Cup final (Rangers 1-0 Third Lanark, 18 April 1936); not a full squad. Source: https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "robert-muir-1865-4",
+      "jimmy-carabine-1911",
+      "bob-hamilton-1907",
+      "james-blair-1865-3",
+      "jimmy-denmark-1865",
+      "jimmy-mcinnes-1912",
+      "bobby-howe-1865",
+      "pat-gallacher-1865",
+      "george-hay-1865",
+      "robert-kennedy-1865-2",
+      "alex-kinnaird-1865"
+    ],
+    "notes": "R-125: the 11 men of the 1936 Scottish Cup final (Third Lanark, beaten 0-1 by Rangers); not a full squad. Source: https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
   }
 ]

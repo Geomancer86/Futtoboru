@@ -52,5 +52,39 @@
     ],
     "ground": "highbury",
     "notes": "R-121: the XI of the 1936 Charity Shield only (28 Oct 1936; marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Charity_Shield ; manager George Allison; Eddie Hapgood captain; 3rd in the First Division 1936-37."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "joe-kennaway-1905",
+      "bobby-hogg-1914",
+      "john-morrison-1865-3",
+      "chic-geatons-1907",
+      "willie-lyon-1912",
+      "george-paterson-1914",
+      "jimmy-delaney-1914",
+      "willie-buchan-1914",
+      "jimmy-mcgrory-1904",
+      "johnny-crum-1912",
+      "frank-murphy-1915"
+    ],
+    "notes": "R-125: the 11 men of the 1937 Scottish Cup final (Celtic 2-1 Aberdeen, 24 April 1937; manager Willie Maley); not a full squad. Source: https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "george-johnstone-1914",
+      "willie-cooper-1909",
+      "bob-temple-1865",
+      "frank-dunlop-1913",
+      "eddie-falloon-1903",
+      "george-thomson-1865",
+      "jackie-beynon-1865",
+      "johnny-mckenzie-1865",
+      "matt-armstrong-1911",
+      "willie-mills-1915",
+      "johnny-lang-1908"
+    ],
+    "notes": "R-125: the 11 men of the 1937 Scottish Cup final (Aberdeen, beaten 1-2 by Celtic; manager Paddy Travers); not a full squad. Source: https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
   }
 ]

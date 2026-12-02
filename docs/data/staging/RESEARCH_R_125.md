@@ -35,3 +35,15 @@ No crowd or date conflict in the nine, apart from the list-page attendances wher
 1. Home Championship and Free State/Ireland XIs 1930-39 (englandfootballonline-style sources are off limits where they bot-check; try Wikipedia player pages' caps tables, the Scottish FA museum pages, FAI/IFA record pages) plus Scotland non-Home internationals 1935-39.
 2. Irish club squads 1930-40: Wikipedia Shamrock Rovers, Bohemians, St James's Gate, Belfast Celtic, Linfield, Derry City season pages; coordinates and capacities of Dalymount Park, Windsor Park, The Oval, Solitude, Celtic Park (Belfast) from pages read.
 3. Scotland 1939-40 (abandoned season), Scottish Cup 1939-40 not played, wartime Southern/Regional Leagues.
+
+## Fold (R-125, 2026-12-02)
+- `incoming/R-125/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 104 new, 0 identical, 1 differing, 0 squads unioned
+- `people.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935-36/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - era/events.json: `press-1939-0415-scotland-v-england` differs from the top-level record (top-level kept, sources/notes merged)

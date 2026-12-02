@@ -123633,5 +123633,887 @@
       "https://www.wikidata.org/wiki/Q8001695"
     ],
     "notes": "R-126: Wilfred Wild (1893 - 12 December 1950), Manchester City: joined 1920 as assistant to Ernest Mangnall, secretary 1924-32, manager 1932-46 while still secretary, secretary again until his death, caretaker manager in 1947. Birth year only (en.wikipedia gives 1893, no place; Wikidata Q8001695 1 January 1893, Manchester)."
+  },
+  {
+    "id": "william-cheyne-1865",
+    "firstName": "William",
+    "lastName": "Cheyne",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Rangers left back 1936 final. Wikidata William Cheyne b. 1912-01-01 (Q104820516) lists no club: not taken."
+  },
+  {
+    "id": "james-fiddes-1865",
+    "firstName": "James",
+    "lastName": "Fiddes",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Rangers outside right 1936 final; no Wikidata match."
+  },
+  {
+    "id": "jim-turnbull-1865",
+    "firstName": "Jim",
+    "lastName": "Turnbull",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Rangers outside left 1936 final. Wikidata has 'Jay Turnbull' b. 1911-01-01 (Q55419648, Rangers): a nickname variant, not taken."
+  },
+  {
+    "id": "robert-muir-1865-4",
+    "firstName": "Robert",
+    "lastName": "Muir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark goalkeeper 1936 final."
+  },
+  {
+    "id": "jimmy-carabine-1911",
+    "firstName": "Jimmy",
+    "lastName": "Carabine",
+    "born": "1911-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6199755"
+    ],
+    "notes": "R-125: birth 1911-11-23 from Wikidata (https://www.wikidata.org/wiki/Q6199755, exact name + club in his club list); Third Lanark right back 1936 final; Scotland international."
+  },
+  {
+    "id": "james-blair-1865-3",
+    "firstName": "James",
+    "lastName": "Blair",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark right half 1936 final. Wikidata John Blair b. 1905-08-23 (Q10467733, Third Lanark) is a different first name: not taken."
+  },
+  {
+    "id": "jimmy-denmark-1865",
+    "firstName": "Jimmy",
+    "lastName": "Denmark",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark centre half 1936 final."
+  },
+  {
+    "id": "jimmy-mcinnes-1912",
+    "firstName": "Jimmy",
+    "lastName": "McInnes",
+    "born": "1912-02-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6200782"
+    ],
+    "notes": "R-125: birth 1912-02-15 from Wikidata (https://www.wikidata.org/wiki/Q6200782, exact name + club in his club list); Third Lanark left half 1936 final (later Liverpool)."
+  },
+  {
+    "id": "bobby-howe-1865",
+    "firstName": "Bobby",
+    "lastName": "Howe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark outside right 1936 final. Wikidata 'Robert Howe' b. 1903-08-03 (Q19902429) lists Third Lanark among six clubs but under a different label: not taken."
+  },
+  {
+    "id": "pat-gallacher-1865",
+    "firstName": "Pat",
+    "lastName": "Gallacher",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark inside right 1936 final. Wikidata Pat Gallacher b. 1913-01-09 (Q25172150) lists Millwall only: not taken."
+  },
+  {
+    "id": "george-hay-1865",
+    "firstName": "George",
+    "lastName": "Hay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark centre forward 1936 final."
+  },
+  {
+    "id": "robert-kennedy-1865-2",
+    "firstName": "Robert",
+    "lastName": "Kennedy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark inside left 1936 final."
+  },
+  {
+    "id": "alex-kinnaird-1865",
+    "firstName": "Alex",
+    "lastName": "Kinnaird",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Third Lanark outside left 1936 final."
+  },
+  {
+    "id": "john-morrison-1865-3",
+    "firstName": "John",
+    "lastName": "Morrison",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Celtic left back 1937 final; no Wikidata match."
+  },
+  {
+    "id": "willie-lyon-1912",
+    "firstName": "Willie",
+    "lastName": "Lyon",
+    "born": "1912-03-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021645"
+    ],
+    "notes": "R-125: birth 1912-03-07 from Wikidata (https://www.wikidata.org/wiki/Q8021645, exact name + club in his club list); Celtic centre half and captain 1937 final; Celtic, Queen's Park."
+  },
+  {
+    "id": "george-paterson-1914",
+    "firstName": "George",
+    "lastName": "Paterson",
+    "born": "1914-09-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5543233"
+    ],
+    "notes": "R-125: birth 1914-09-26 from Wikidata (https://www.wikidata.org/wiki/Q5543233, exact name + club in his club list); Celtic left half 1937 final; not the staged george-paterson-1900 (Q5543231)."
+  },
+  {
+    "id": "jimmy-delaney-1914",
+    "firstName": "Jimmy",
+    "lastName": "Delaney",
+    "born": "1914-09-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q2607019"
+    ],
+    "notes": "R-125: birth 1914-09-03 from Wikidata (https://www.wikidata.org/wiki/Q2607019, exact name + club in his club list); Celtic outside right 1937 final (later Manchester United)."
+  },
+  {
+    "id": "willie-buchan-1914",
+    "firstName": "Willie",
+    "lastName": "Buchan",
+    "born": "1914-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3569068"
+    ],
+    "notes": "R-125: birth 1914-10-17 from Wikidata (https://www.wikidata.org/wiki/Q3569068, exact name + club in his club list); Celtic inside right 1937 final, scorer."
+  },
+  {
+    "id": "johnny-crum-1912",
+    "firstName": "Johnny",
+    "lastName": "Crum",
+    "born": "1912",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16006549"
+    ],
+    "notes": "R-125: birth 1912 (1 January in Wikidata, year only) from Wikidata (https://www.wikidata.org/wiki/Q16006549, exact name + club in his club list); Celtic inside left 1937 final, scorer."
+  },
+  {
+    "id": "frank-murphy-1915",
+    "firstName": "Frank",
+    "lastName": "Murphy",
+    "born": "1915-12-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5488588"
+    ],
+    "notes": "R-125: birth 1915-12-06 from Wikidata (https://www.wikidata.org/wiki/Q5488588, exact name + club in his club list); Celtic outside left 1937 final."
+  },
+  {
+    "id": "george-johnstone-1914",
+    "firstName": "George",
+    "lastName": "Johnstone",
+    "born": "1914-12-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5541146"
+    ],
+    "notes": "R-125: birth 1914-12-15 from Wikidata (https://www.wikidata.org/wiki/Q5541146, exact name + club in his club list); Aberdeen goalkeeper 1937 final."
+  },
+  {
+    "id": "willie-cooper-1909",
+    "firstName": "Willie",
+    "lastName": "Cooper",
+    "born": "1909-10-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021441"
+    ],
+    "notes": "R-125: birth 1909-10-24 from Wikidata (https://www.wikidata.org/wiki/Q8021441, exact name + club in his club list); Aberdeen right back 1937 final."
+  },
+  {
+    "id": "bob-temple-1865",
+    "firstName": "Bob",
+    "lastName": "Temple",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Aberdeen left back 1937 final; no Wikidata match."
+  },
+  {
+    "id": "frank-dunlop-1913",
+    "firstName": "Frank",
+    "lastName": "Dunlop",
+    "born": "1913-04-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5486339"
+    ],
+    "notes": "R-125: birth 1913-04-28 from Wikidata (https://www.wikidata.org/wiki/Q5486339, exact name + club in his club list); Aberdeen right half 1937 final."
+  },
+  {
+    "id": "eddie-falloon-1903",
+    "firstName": "Eddie",
+    "lastName": "Falloon",
+    "born": "1903-12-20",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5336017"
+    ],
+    "notes": "R-125: birth 1903-12-20 from Wikidata (https://www.wikidata.org/wiki/Q5336017, exact name + club in his club list); Aberdeen centre half and captain 1937 final; also Clyde in the 1939 final; Wikidata lists Ireland caps (Larne, Crusaders)."
+  },
+  {
+    "id": "george-thomson-1865",
+    "firstName": "George",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Aberdeen left half 1937 final; no Wikidata match."
+  },
+  {
+    "id": "jackie-beynon-1865",
+    "firstName": "Jackie",
+    "lastName": "Beynon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Aberdeen outside right 1937 final; no Wikidata match."
+  },
+  {
+    "id": "johnny-mckenzie-1865",
+    "firstName": "Johnny",
+    "lastName": "McKenzie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Aberdeen inside right 1937 final; no Wikidata match."
+  },
+  {
+    "id": "matt-armstrong-1911",
+    "firstName": "Matt",
+    "lastName": "Armstrong",
+    "born": "1911-11-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6788288"
+    ],
+    "notes": "R-125: birth 1911-11-12 from Wikidata (https://www.wikidata.org/wiki/Q6788288, exact name + club in his club list); Aberdeen centre forward 1937 final, scorer."
+  },
+  {
+    "id": "willie-mills-1915",
+    "firstName": "Willie",
+    "lastName": "Mills",
+    "born": "1915-01-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q8021707"
+    ],
+    "notes": "R-125: birth 1915-01-28 from Wikidata (https://www.wikidata.org/wiki/Q8021707, exact name + club in his club list); Aberdeen inside left 1937 final."
+  },
+  {
+    "id": "johnny-lang-1908",
+    "firstName": "Johnny",
+    "lastName": "Lang",
+    "born": "1908-06-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20712083"
+    ],
+    "notes": "R-125: birth 1908-06-09 from Wikidata (https://www.wikidata.org/wiki/Q20712083, label 'John Lang', club in his club list); Aberdeen outside left 1937 final; Wikidata John Lang lists Aberdeen (also Barnsley, Dumbarton, King's Park): first-name variant, unverified."
+  },
+  {
+    "id": "jimmy-milton-1865",
+    "firstName": "Jimmy",
+    "lastName": "Milton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife goalkeeper 1938 final."
+  },
+  {
+    "id": "willie-laird-1865",
+    "firstName": "Willie",
+    "lastName": "Laird",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife right back 1938 final."
+  },
+  {
+    "id": "bobby-tait-1865",
+    "firstName": "Bobby",
+    "lastName": "Tait",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife left back 1938 final."
+  },
+  {
+    "id": "davie-russell-1914",
+    "firstName": "Davie",
+    "lastName": "Russell",
+    "born": "1914-04-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5229748"
+    ],
+    "notes": "R-125: birth 1914-04-07 from Wikidata (https://www.wikidata.org/wiki/Q5229748, label 'Dave Russell', club in his club list); East Fife right half 1938 final; Wikidata Dave Russell lists East Fife (also Sheffield Wednesday, Dundee): first-name variant, unverified."
+  },
+  {
+    "id": "john-sneddon-1865-3",
+    "firstName": "John",
+    "lastName": "Sneddon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife centre half 1938 final."
+  },
+  {
+    "id": "andy-herd-1865",
+    "firstName": "Andy",
+    "lastName": "Herd",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife left half 1938 first match. Wikidata Sandy Herd b. 1902-06-28 (Q7417279, East Fife among clubs) is a different first name: not taken."
+  },
+  {
+    "id": "tommy-adams-1916",
+    "firstName": "Tommy",
+    "lastName": "Adams",
+    "born": "1916-02-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819159"
+    ],
+    "notes": "R-125: birth 1916-02-12 from Wikidata (https://www.wikidata.org/wiki/Q7819159, exact name + club in his club list); East Fife outside right 1938 final."
+  },
+  {
+    "id": "eddie-mcleod-1865-2",
+    "firstName": "Eddie",
+    "lastName": "McLeod",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife inside right 1938 final, scorer."
+  },
+  {
+    "id": "bobby-mccartney-1865",
+    "firstName": "Bobby",
+    "lastName": "McCartney",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife centre forward 1938 final."
+  },
+  {
+    "id": "larry-miller-1865",
+    "firstName": "Larry",
+    "lastName": "Miller",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife inside left 1938 final; scorer in the replay."
+  },
+  {
+    "id": "danny-mckerrell-1865",
+    "firstName": "Danny",
+    "lastName": "McKerrell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife outside left 1938 final; two goals in the replay."
+  },
+  {
+    "id": "john-harvey-1865-3",
+    "firstName": "John",
+    "lastName": "Harvey",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). East Fife left half in the 1938 replay (for Andy Herd)."
+  },
+  {
+    "id": "john-hunter-1865-5",
+    "firstName": "John",
+    "lastName": "Hunter",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock goalkeeper 1938 final; no Wikidata match."
+  },
+  {
+    "id": "andy-fyfe-1913",
+    "firstName": "Andy",
+    "lastName": "Fyfe",
+    "born": "1913-10-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20877058"
+    ],
+    "notes": "R-125: birth 1913-10-24 from Wikidata (https://www.wikidata.org/wiki/Q20877058, exact name + club in his club list); Kilmarnock right back 1938 final (the replay page lists him at left back)."
+  },
+  {
+    "id": "freddie-milloy-1865",
+    "firstName": "Freddie",
+    "lastName": "Milloy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock left back 1938 final."
+  },
+  {
+    "id": "george-robertson-1915",
+    "firstName": "George",
+    "lastName": "Robertson",
+    "born": "1915-09-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q17017216"
+    ],
+    "notes": "R-125: birth 1915-09-07 from Wikidata (https://www.wikidata.org/wiki/Q17017216, exact name + club in his club list); Kilmarnock right half 1938 final; Wikidata lists Kilmarnock only."
+  },
+  {
+    "id": "john-stewart-1914",
+    "firstName": "John",
+    "lastName": "Stewart",
+    "born": "1914-11-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q39078877"
+    ],
+    "notes": "R-125: birth 1914-11-14 from Wikidata (https://www.wikidata.org/wiki/Q39078877, exact name + club in his club list); Kilmarnock centre half 1938 final; Wikidata lists Kilmarnock only."
+  },
+  {
+    "id": "sammy-ross-1914",
+    "firstName": "Sammy",
+    "lastName": "Ross",
+    "born": "1914-11-13",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7409822"
+    ],
+    "notes": "R-125: birth 1914-11-13 from Wikidata (https://www.wikidata.org/wiki/Q7409822, exact name + club in his club list); Kilmarnock left half 1938 final."
+  },
+  {
+    "id": "benny-thomson-1865",
+    "firstName": "Benny",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock outside right 1938 final, scorer in the replay. Wikidata has Bertie Thomson (Celtic): not taken."
+  },
+  {
+    "id": "george-reid-1865-3",
+    "firstName": "George",
+    "lastName": "Reid",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock inside right 1938 final."
+  },
+  {
+    "id": "allan-collins-1918",
+    "firstName": "Allan",
+    "lastName": "Collins",
+    "born": "1918-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20737464"
+    ],
+    "notes": "R-125: birth 1918-01-24 from Wikidata (https://www.wikidata.org/wiki/Q20737464, exact name + club in his club list); Kilmarnock centre forward 1938 final."
+  },
+  {
+    "id": "doug-mcavoy-1865",
+    "firstName": "Doug",
+    "lastName": "McAvoy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock inside left 1938 final, scorer in the first match."
+  },
+  {
+    "id": "felix-mcgrogan-1914",
+    "firstName": "Felix",
+    "lastName": "McGrogan",
+    "born": "1914-07-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20709631"
+    ],
+    "notes": "R-125: birth 1914-07-27 from Wikidata (https://www.wikidata.org/wiki/Q20709631, exact name + club in his club list); Kilmarnock outside left 1938 final, scorer in the replay."
+  },
+  {
+    "id": "jock-brown-1865",
+    "firstName": "Jock",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde goalkeeper 1939 final."
+  },
+  {
+    "id": "jimmy-kirk-1913",
+    "firstName": "Jimmy",
+    "lastName": "Kirk",
+    "born": "1913-11-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q96010280"
+    ],
+    "notes": "R-125: birth 1913-11-04 from Wikidata (https://www.wikidata.org/wiki/Q96010280, exact name + club in his club list); Clyde right back 1939 final; Wikidata lists Clyde only."
+  },
+  {
+    "id": "jimmy-hickie-1865",
+    "firstName": "Jimmy",
+    "lastName": "Hickie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde left back 1939 final."
+  },
+  {
+    "id": "harry-beaton-1865",
+    "firstName": "Harry",
+    "lastName": "Beaton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde right half and captain 1939 final."
+  },
+  {
+    "id": "ned-weir-1910",
+    "firstName": "Ned",
+    "lastName": "Weir",
+    "born": "1910",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6986121"
+    ],
+    "notes": "R-125: birth 1910 (1 January in Wikidata, year only) from Wikidata (https://www.wikidata.org/wiki/Q6986121, exact name + club in his club list); Clyde left half 1939 final; Wikidata lists Falkirk, Dundalk, Clyde, Raith, St Bernard's and Ireland teams (country uncertain)."
+  },
+  {
+    "id": "tom-robertson-1865-6",
+    "firstName": "Tom",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde outside right 1939 final."
+  },
+  {
+    "id": "davie-noble-1865",
+    "firstName": "Davie",
+    "lastName": "Noble",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde inside right 1939 final; named scorer."
+  },
+  {
+    "id": "willie-martin-1865",
+    "firstName": "Willie",
+    "lastName": "Martin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde centre forward 1939 final; named scorer."
+  },
+  {
+    "id": "dougie-wallace-1865",
+    "firstName": "Dougie",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Clyde inside left 1939 final; named scorer."
+  },
+  {
+    "id": "john-gillies-1918",
+    "firstName": "John",
+    "lastName": "Gillies",
+    "born": "1918-10-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q24845941"
+    ],
+    "notes": "R-125: birth 1918-10-22 from Wikidata (https://www.wikidata.org/wiki/Q24845941, exact name + club in his club list); Clyde outside left 1939 final (Brentford and Clyde in Wikidata)."
+  },
+  {
+    "id": "andrew-murray-1865",
+    "firstName": "Andrew",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Motherwell goalkeeper 1939 final."
+  },
+  {
+    "id": "duncan-ogilvie-1911",
+    "firstName": "Duncan",
+    "lastName": "Ogilvie",
+    "born": "1911-10-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5314550"
+    ],
+    "notes": "R-125: birth 1911-10-08 from Wikidata (https://www.wikidata.org/wiki/Q5314550, exact name + club in his club list); Motherwell outside right 1939 final; Scotland international."
+  },
+  {
+    "id": "hutton-bremner-1912",
+    "firstName": "Hutton",
+    "lastName": "Bremner",
+    "born": "1912-07-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20876996"
+    ],
+    "notes": "R-125: birth 1912-07-18 from Wikidata (https://www.wikidata.org/wiki/Q20876996, exact name + club in his club list); Motherwell inside right 1939 final."
+  },
+  {
+    "id": "davie-mathie-1919",
+    "firstName": "Davie",
+    "lastName": "Mathie",
+    "born": "1919-08-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20641159"
+    ],
+    "notes": "R-125: birth 1919-08-15 from Wikidata (https://www.wikidata.org/wiki/Q20641159, exact name + club in his club list); Motherwell centre forward 1939 final."
+  },
+  {
+    "id": "johnny-mcculloch-1865",
+    "firstName": "Johnny",
+    "lastName": "McCulloch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_Scottish_Cup_final"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Motherwell outside left 1939 final."
+  },
+  {
+    "id": "malky-macdonald-1865",
+    "firstName": "Malky",
+    "lastName": "MacDonald",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Empire_Exhibition_Trophy"
+    ],
+    "notes": "R-125: born year unknown (1865 placeholder, Burnley precedent). Celtic inside right in the 1938 Empire Exhibition Trophy final; no Wikidata match."
+  },
+  {
+    "id": "john-divers-1911",
+    "firstName": "John",
+    "lastName": "Divers",
+    "born": "1911-08-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Empire_Exhibition_Trophy",
+      "https://www.wikidata.org/wiki/Q6229497"
+    ],
+    "notes": "R-125: birth 1911-08-06 from Wikidata (https://www.wikidata.org/wiki/Q6229497, exact name + club in his club list); Celtic inside left in the 1938 Empire Exhibition Trophy final (Celtic, Oldham Athletic); the staged john-divers-1865 (b. 1874) is a different man."
   }
 ]
