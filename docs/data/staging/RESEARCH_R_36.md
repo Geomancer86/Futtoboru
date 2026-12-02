@@ -40,3 +40,17 @@ Alumni's run: 1900-1903 and 1905-07, 1909-11 (es Wikipedia counts 1900 for Alumn
 1. Argentine clubs 1901-1910 as club records (Barracas Athletic, Estudiantes, San Isidro, Porteno, Reformer, San Martin, River Plate, Argentino de Quilmes) with their RSSSF XIs above.
 2. Uruguay v Argentina 1901-1910 Uruguayan men (Saporiti, Bertone, Zibechi, Piendibene, Scarone, Pena...) with births via es/en Wikipedia.
 3. Argentina 1911-1914 (South American Championship era) XIs from albicelestes year pages.
+
+## Fold (R-36, 2026-12-01)
+- `incoming/R-36/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

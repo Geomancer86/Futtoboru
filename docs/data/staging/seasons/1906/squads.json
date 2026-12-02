@@ -72,5 +72,57 @@
       "c-hargreaves-1865"
     ],
     "notes": "C. Hargreaves scored Paysandu's goal in the first league match."
+  },
+  {
+    "club": "buenos-aires-english-high-school",
+    "players": [
+      "jose-buruca-laforia-1865",
+      "juan-dodds-brown-1865",
+      "jorge-gibson-brown-1865",
+      "andres-arturo-mack-1865",
+      "carlos-buchanan-1865",
+      "patricio-barron-browne-1865",
+      "gottlob-eduardo-weiss-1865",
+      "carlos-arturo-lett-1865",
+      "arnoldo-pencliffe-watson-hutton-1886",
+      "ernesto-brown-1865",
+      "eliseo-brown-1865",
+      "harold-james-henman-1879",
+      "alfredo-carrow-brown-1886"
+    ],
+    "notes": "Alumni XI of the final, Alumni 4-0 Lomas, 7 Oct 1906 at Porteno (RSSSF arg1906: Laforia; J. D. Brown, G. Brown; Mack, Buchanan, Browne; Weiss, Lett, Watson Hutton, E. Brown, Eliseo Brown); plus Henman (albicelestes 21 Oct 1906: Alumni, Hector Henman) and Alfredo Brown (Alumni 1904-1911, en Wikipedia). Not a single line-up."
+  },
+  {
+    "club": "belgrano-athletic-club",
+    "players": [
+      "charles-edgard-dickinson-1865",
+      "wilfredo-a-stocks-1883"
+    ],
+    "notes": "Belgrano men on the albicelestes.com 21 Oct 1906 Copa Newton page (club column): Dickinson and Stocks. No Belgrano line-up for 1906 found.",
+    "ground": "belgrano-polo-ground"
+  },
+  {
+    "club": "lomas-athletic",
+    "players": [
+      "ricardo-e-green-1865",
+      "r-walker-lomas-1865",
+      "jack-b-campbell-1865",
+      "oswald-saint-john-gebbie-1865",
+      "william-newton-stirling-1865",
+      "otto-william-jamieson-pfeiffer-1865",
+      "robert-arthur-cotman-1865",
+      "duncan-edward-cotman-1865",
+      "george-e-evans-1865",
+      "arturo-godfrey-jacobs-1865",
+      "james-henry-lawrie-1865"
+    ],
+    "notes": "Lomas Athletic XI of the championship final, 7 Oct 1906 (RSSSF arg1906), lost 0-4 to Alumni. Stirling taken as the staged William Newton Stirling."
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "players": [
+      "ricardo-l-coulthurst-1865"
+    ],
+    "notes": "Coulthurst, Quilmes (club column of albicelestes.com, 21 Oct 1906 Copa Newton page); only man a source places there."
   }
 ]
