@@ -1,0 +1,146 @@
+[
+  {
+    "kind": "person",
+    "id": "juan-jose-moore-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-04-29",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Juan_Jos%C3%A9_Moore",
+      "https://www.zerozero.com.ar/jugador/juan-jose-moore/247930"
+    ],
+    "notes": "Born 29 Apr 1879 (pl Wikipedia and zerozero agree; zerozero says Buenos Aires, livefutbol Lobos). Lobos 1899, Alumni 1900-1907, then Quilmes Atletico; 3 caps 1902-05. Twin of Eugenio."
+  },
+  {
+    "kind": "person",
+    "id": "eugenio-francisco-moore-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1879-04-29",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Eugenio_Moore",
+      "https://www.zerozero.com.ar/jugador/juan-jose-moore/247930"
+    ],
+    "notes": "Born 29 Apr 1879 (pl Wikipedia), the same day as his twin Juan Jose. Lobos 1899, Alumni 1900-1905; one cap (13 Sep 1903 v Uruguay, 2-3)."
+  },
+  {
+    "kind": "person",
+    "id": "gottlob-eduardo-weiss-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886-01-01",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Gottlob_Weiss"
+    ],
+    "notes": "Born 1 Jan 1886, died 3 Mar 1946 (pl Wikipedia); the 1 Jan may be a year-only default, so unverified. Barracas Athletic 1902-03, Alumni 1904-1910; 7 caps 1903-10."
+  },
+  {
+    "kind": "person",
+    "id": "pablo-frers-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1881",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Pablo_Frers",
+      "https://www.racingclub.com.ar/efemerides/nota/2015/03/3874_idolos-academicos-pablo-frers-el-primer-gran-artillero/"
+    ],
+    "notes": "Born 1881 (year only, pl Wikipedia); died 1960 or 1962 (pl gives both; the Racing Club 2015 article points to 1962). Tigre, Belgrano AC (1904?-1906?), Racing Club 1906/07-1917; one cap, 15 Aug 1905 (Copa Lipton)."
+  },
+  {
+    "kind": "person",
+    "id": "eduardo-patricio-duggan-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Belgrano Athletic half-back, Argentina XI of 20 July 1902. Perhaps the E. L. Duggan of the RSSSF 1899 Belgrano line-up (el-duggan-1865): initials differ (L v P), not merged.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Belgrano Athletic half-back, Argentina XI of 20 July 1902. Perhaps the E. L. Duggan of the RSSSF 1899 Belgrano line-up (el-duggan-1865): initials differ (L v P), not merged. R-32: pl Wikipedia: Belgrano AC about 1899-1902 (won the 1899 title); one cap, 20 Jul 1902 (6-0 v Uruguay); no birth date found in any source.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Eduardo_Duggan",
+      "https://albicelestes.com/1902/uruguay-argentina"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-leslie-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Lomas forward, top scorer of the 1893 league; in the Lomas 1893 squad (W. Leslie).",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Lomas forward, top scorer of the 1893 league; in the Lomas 1893 squad (W. Leslie). R-32: pl Wikipedia: Lomas Athletic 1893-95 and 1897-99, Lomas Academy 1896, Quilmes Atletico 1900-04; one cap, 20 Jul 1902; no birth found.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/William_Leslie",
+      "https://albicelestes.com/1902/uruguay-argentina"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "eo-morgan-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1900 line-ups (English High School 5-0 Quilmes, 15 Aug 1900). Quilmes forward.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1900 line-ups (English High School 5-0 Quilmes, 15 Aug 1900). Quilmes forward. R-32: pl Wikipedia (Edward O. Morgan): St Andrew's (1891 champion) and Quilmes; one cap, 20 Jul 1902, scored the 64th-minute goal; birth and the expansion of the O. unknown. Albicelestes prints Edward Morgan.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Edward_O._Morgan",
+      "https://albicelestes.com/1902/uruguay-argentina"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "walter-buchanan-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Back: Lomas Academy 1896, Lanus 1897, Lobos 1898-99 and English High School 1900; the Spanish Lobos page says he left Lobos for English High School in 1900.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Back: Lomas Academy 1896, Lanus 1897, Lobos 1898-99 and English High School 1900; the Spanish Lobos page says he left Lobos for English High School in 1900. R-32: pl Wikipedia: Lomas Academy (to 1896), Lanus 1897, Lobos 1898-99, Alumni 1900-05; 2 caps (20 Jul 1902, 13 Sep 1903); no birth found.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Walter_Buchanan"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "carlos-buchanan-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Lobos 1899 ('C. Buchanan'), English High School 1900 ('Carlos Buchanan').",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Lobos 1899 ('C. Buchanan'), English High School 1900 ('Carlos Buchanan'). R-32: pl Wikipedia: Lobos 1899, Alumni 1900-08 (seven league titles); 5 caps 1902-08; no birth found.",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Carlos_Buchanan"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-burnett-tannahill-rodman-1865",
+    "field": "notes",
+    "old": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton.",
+    "new": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton. R-32: no page in en/es/pl Wikipedia (searched); in the 1905 Copa Lipton XI as Rodman; birth not found.",
+    "sources": [
+      "https://albicelestes.com/1905/argentina-uruguay"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1903-uruguay-first-win-v-argentina",
+    "field": "notes",
+    "old": "Argentina 2-3 Uruguay, friendly at the Sociedad Hipica Argentina ground, Buenos Aires, 4,500 present, referee Roberto W. Ruud (en Wikipedia results page; RSSSF and es/en rivalry pages say 'Palermo' or Sociedad Sportiva: venue disputed). Uruguay, Nacional alone: A. Cespedes; Carve Urioste, Bouton Reyes; Nebel, L. Carbone, Pigni; B. Cespedes, Rincon, C. Cespedes (2), Cordero, De Castro (B. Cespedes scored the third); Argentina's goals J. Brown (2); the Argentine XI was not found. First Uruguayan win.",
+    "new": "Argentina 2-3 Uruguay, friendly at the Sociedad Hipica Argentina ground, Buenos Aires, 4,500 present, referee Roberto W. Ruud (en Wikipedia results page; RSSSF and es/en rivalry pages say 'Palermo' or Sociedad Sportiva: venue disputed). Uruguay, Nacional alone: A. Cespedes; Carve Urioste, Bouton Reyes; Nebel, L. Carbone, Pigni; B. Cespedes, Rincon, C. Cespedes (2), Cordero, De Castro (B. Cespedes scored the third); Argentina's goals J. Brown (2); the Argentine XI was not found. First Uruguayan win. R-32 Argentina XI (albicelestes.com match page, names in its printed order, goalkeeper first): Jorge Howard (Belgrano); Carlos Brown (Carlos Carr Brown, Alumni), Walter Buchanan (Alumni); Emilio Firpo (Barracas Athletic), Carlos J. Buchanan (Alumni), Ernesto Brown (Alumni); Gottlob Weiss, Juan Jose Moore, Jorge (Gibson) Brown, Carlos Edgard Dickinson, Eugenio Moore. Scorers: Jorge Brown 51 and 80 minutes (es Clasico page: 52 and 84); Uruguay: Carlos Cespedes 21 and 58, Bolivar Cespedes 61. Uruguay (El Observador, 120 years article): A. Cespedes; Carve Urioste, Bouton Reyes; Nebel, Carbone, Pigni; B. Cespedes, Rincon, C. Cespedes, Cordero, De Castro. Pl Wikipedia gives the same Argentine men for Howard, Firpo and E. Moore. Only one source prints the Argentine XI: unverified. No Argentina match in 1904 and none besides 1902, 1903, 1905 in this span (albicelestes year pages, en Wikipedia results page).",
+    "sources": [
+      "https://albicelestes.com/1903/argentina-uruguay",
+      "https://www.elobservador.com.uy/nota/cuando-nacional-fue-uruguay-se-cumplen-120-anos-del-primer-triunfo-de-la-seleccion-celeste-2023913114141",
+      "https://pl.wikipedia.org/wiki/Emilio_Firpo",
+      "https://pl.wikipedia.org/wiki/Jorge_Howard",
+      "https://pl.wikipedia.org/wiki/Eugenio_Moore"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1902-first-uruguay-argentina-international",
+    "field": "notes",
+    "old": "First official Uruguay v Argentina match (friendly, 14:35), Albion F.C. ground at Paso del Molino, Montevideo, about 8,000 present, referee Roberto W. Ruud: Argentina 6-0 (Dickinson 3', own goal Arimalo 31', Morgan 64', own goal Carve Urioste 66', Anderson 71', J. Brown 86'). Uruguay (blue shirts, white sash): E. Sardeson (Albion); Carve Urioste, Arimalo; Nebel (capt, coach), Peixoto (Albion), L. Carbone; B. Cespedes, Rincon, J. Sardeson (Albion), Bouton Reyes, C. Cespedes (rest Nacional). Argentina (light blue): Buruca Laforia (Barracas); W. Leslie (Quilmes), W. Buchanan (Alumni); E. P. Duggan (Belgrano), C. J. Buchanan, E. Brown (Alumni); E. O. Morgan (Quilmes), J. J. Moore (capt, Alumni), J. O. Anderson (Lomas), C. Dickinson (Belgrano), J. Brown (Alumni). Chevallier-Boutell (AFA) and Anderson chose the Argentine side. One source dates it 16 July 1902 and one lineup box says 20 June: 20 July used (en Wikipedia, Aire de Santa Fe, AUF).",
+    "new": "First official Uruguay v Argentina match (friendly, 14:35), Albion F.C. ground at Paso del Molino, Montevideo, about 8,000 present, referee Roberto W. Ruud: Argentina 6-0 (Dickinson 3', own goal Arimalo 31', Morgan 64', own goal Carve Urioste 66', Anderson 71', J. Brown 86'). Uruguay (blue shirts, white sash): E. Sardeson (Albion); Carve Urioste, Arimalo; Nebel (capt, coach), Peixoto (Albion), L. Carbone; B. Cespedes, Rincon, J. Sardeson (Albion), Bouton Reyes, C. Cespedes (rest Nacional). Argentina (light blue): Buruca Laforia (Barracas); W. Leslie (Quilmes), W. Buchanan (Alumni); E. P. Duggan (Belgrano), C. J. Buchanan, E. Brown (Alumni); E. O. Morgan (Quilmes), J. J. Moore (capt, Alumni), J. O. Anderson (Lomas), C. Dickinson (Belgrano), J. Brown (Alumni). Chevallier-Boutell (AFA) and Anderson chose the Argentine side. One source dates it 16 July 1902 and one lineup box says 20 June: 20 July used (en Wikipedia, Aire de Santa Fe, AUF). R-32 cross-check: albicelestes.com prints the Argentine XI with full names: Jose Buruca Laforia; William Leslie, Walter Buchanan; Eduardo Patricio Duggan, Carlos Buchanan, Ernesto Brown; Edward Morgan, Juan Jose Moore, James Oswald Anderson, Carlos Edgard Dickinson, Jorge Brown. Same men as above; referee Roberto W. Ruud, attendance 8,000.",
+    "sources": [
+      "https://albicelestes.com/1902/uruguay-argentina"
+    ]
+  },
+  {
+    "kind": "event",
+    "id": "press-1905-copa-lipton-first",
+    "field": "notes",
+    "old": "First Copa Lipton, Sociedad Sportiva Argentina, Buenos Aires, referee Guillermo Jordan: Argentina 0-0 Uruguay; extra time abandoned (poor light, 21 minutes played), cup awarded to Uruguay as the visitors (RSSSF; Wikipedia pages say the trophy went to Uruguay; RSSSF says joint winners). Argentina: Laforia; Jorge Brown, J. Dodds Brown; E. Brown, Rodman, Humphreys Forrester; Lett, Weiss, Dickinson, Frers, J. J. Moore. Uruguay: Saporiti; Carve Urioste, Bouton Reyes; C. Camacho, L. Carbone, Rovegno; Cuadra, Cordero, A. Camacho, Pena, Hernandez Bentancor.",
+    "new": "First Copa Lipton, Sociedad Sportiva Argentina, Buenos Aires, referee Guillermo Jordan: Argentina 0-0 Uruguay; extra time abandoned (poor light, 21 minutes played), cup awarded to Uruguay as the visitors (RSSSF; Wikipedia pages say the trophy went to Uruguay; RSSSF says joint winners). Argentina: Laforia; Jorge Brown, J. Dodds Brown; E. Brown, Rodman, Humphreys Forrester; Lett, Weiss, Dickinson, Frers, J. J. Moore. Uruguay: Saporiti; Carve Urioste, Bouton Reyes; C. Camacho, L. Carbone, Rovegno; Cuadra, Cordero, A. Camacho, Pena, Hernandez Bentancor. R-32: albicelestes.com prints a different Argentine XI: Jose Buruca Laforia; Carlos Brown, Jorge Brown; John Burnett Tannahill Rodman, Patricio Browne, Carlos Edgard Dickinson; Gottlob Weiss, Juan Jose Moore, Arturo Forrester, Carlos Lett, Pablo Frers (no Ernesto, Eliseo or Dodds Brown). The two lists share 8 men; which is right is unresolved, so neither goes into a squad. Uruguay (albicelestes): Saporiti; Carve Urioste, Bouton Reyes; C. Camacho, L. Carbone, Rovegno; Cuadra, J. Pena, A. Camacho, Cordero, Hernandez Bentancor.",
+    "sources": [
+      "https://albicelestes.com/1905/argentina-uruguay"
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "alfredo-carrow-brown-1886",
+    "firstName": "Alfredo Carrow",
+    "lastName": "Brown",
+    "born": "1886-12-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfredo_Brown",
+      "https://es.wikipedia.org/wiki/Alfredo_Brown",
+      "https://pl.wikipedia.org/wiki/Alfredo_Brown"
+    ],
+    "notes": "Born 1 Dec 1886 (birthplace not given), died 30 Aug 1958; forward, Alumni 1904-1911 (top scorer of the 1904 season with 11 goals, captain 1907-1910); Argentina 1906-1911, 9 caps, 4 goals. Pl Wikipedia writes the middle name Carr; the English and Spanish pages Carrow. Brother of Jorge, Carlos, Diego, Tomas, Ernesto and Eliseo Brown."
+  },
+  {
+    "id": "carlos-carr-brown-1882",
+    "firstName": "Carlos Carr",
+    "lastName": "Brown",
+    "born": "1882-02-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Carlos_Brown",
+      "https://en.wikipedia.org/wiki/Brown_family_(Argentina)",
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club",
+      "https://albicelestes.com/1903/argentina-uruguay"
+    ],
+    "notes": "Born 25 Feb 1882, died 12 Aug 1926 (pl Wikipedia); Alumni defender, returned from Lanus to the school club in 1900 with Tomas Brown (es Alumni page); three league titles 1902, 1903, 1905; 2 Argentina caps 1903-05 (the \"Carlos Brown\" of the 13 Sep 1903 line-up on albicelestes is taken to be him)."
+  },
+  {
+    "id": "diego-hope-brown-1875",
+    "firstName": "Diego Hope",
+    "lastName": "Brown",
+    "born": "1875",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diego_Brown",
+      "https://en.wikipedia.org/wiki/Brown_family_(Argentina)"
+    ],
+    "notes": "Born 1875 (year only, en Brown family page; no date on his own page); played for Alumni, in the 1909 championship side; not capped. Of Scottish descent; one of the seven Brown sons who played for Alumni."
+  },
+  {
+    "id": "tomas-brown-1884",
+    "firstName": "Tomas",
+    "lastName": "Brown",
+    "born": "1884",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Brown",
+      "https://en.wikipedia.org/wiki/Brown_family_(Argentina)",
+      "https://es.wikipedia.org/wiki/Alumni_Athletic_Club"
+    ],
+    "notes": "Born 1884 (year only, en Brown family page); came back from Lanus to the school club in 1900 with Carlos Brown (es Alumni page); Alumni, 1909 championship side; not capped."
+  },
+  {
+    "id": "emilio-bartolo-firpo-1881",
+    "firstName": "Emilio Bartolo",
+    "lastName": "Firpo",
+    "born": "1881",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Emilio_Firpo",
+      "https://albicelestes.com/1903/argentina-uruguay"
+    ],
+    "notes": "Born 1881, died 1960 (pl Wikipedia, years only); Barracas Athletic, later Racing Club de Avellaneda (1908-1914, Argentine champion 1913 and 1914); one cap, 13 Sep 1903 v Uruguay (2-3)."
+  },
+  {
+    "id": "jorge-h-howard-1865",
+    "firstName": "Jorge H.",
+    "lastName": "Howard",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Jorge_Howard",
+      "https://albicelestes.com/1903/argentina-uruguay"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Goalkeeper of the Argentina side of 13 Sep 1903 (one cap, 2-3 v Uruguay); Belgrano AC, champion 1904 (pl Wikipedia). Albicelestes prints Jorge Howard, a Montevideo report J. W. Howard."
+  }
+]
