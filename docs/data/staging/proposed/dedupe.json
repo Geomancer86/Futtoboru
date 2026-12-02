@@ -7874,5 +7874,25 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1976-05-23 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "ole-gunnar-solskjaer-1973",
+    "drop": "ole-gunnar-solskj-r-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskjaer"
+    ],
+    "notes": "PM (R-253 flag): same man, birth 1973-02-26; mojibake id variants.",
+    "applied": true
+  },
+  {
+    "keep": "ole-gunnar-solskjaer-1973",
+    "drop": "ole-gunnar-solskjr-1973",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskjaer"
+    ],
+    "notes": "PM (R-253 flag): same man, birth 1973-02-26; mojibake id variants.",
+    "applied": true
   }
 ]

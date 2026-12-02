@@ -1,0 +1,114 @@
+[
+  {
+    "season": "1889-90",
+    "club": "motherwell",
+    "removed": "james-murray-1865",
+    "candidates": [],
+    "reason": "age 5 in 1889-90: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1892-93",
+    "club": "clyde",
+    "removed": "bobby-templeton-1865-2",
+    "candidates": [],
+    "reason": "age 12 in 1892-93: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1896-97",
+    "club": "newcastle-united",
+    "removed": "george-adams-1865",
+    "candidates": [],
+    "reason": "age 46 in 1896-97: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1903-04",
+    "club": "bradford-city",
+    "removed": "willie-wilson-1865",
+    "candidates": [],
+    "reason": "age 9 in 1903-04: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1904-05",
+    "club": "bradford-city",
+    "removed": "willie-wilson-1865",
+    "candidates": [],
+    "reason": "age 10 in 1904-05: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1956",
+    "club": "sport-club-corinthians-paulista",
+    "removed": "luizinho-1865",
+    "candidates": [],
+    "reason": "age -2 in 1956: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1963",
+    "club": "esporte-clube-bahia",
+    "removed": "russo-1915",
+    "candidates": [],
+    "reason": "age 48 in 1963: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1965",
+    "club": "club-atletico-independiente",
+    "removed": "vicente-de-la-mata-1918",
+    "candidates": [],
+    "reason": "age 47 in 1965: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1965",
+    "club": "vasco-da-gama",
+    "removed": "luisinho-1911",
+    "candidates": [],
+    "reason": "age 54 in 1965: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1975",
+    "club": "union-espanola",
+    "removed": "francisco-las-heras-1914",
+    "candidates": [],
+    "reason": "age 61 in 1975: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "1994-95",
+    "club": "airdrieonians",
+    "removed": "willie-mcculloch-1948",
+    "candidates": [],
+    "reason": "age 46 in 1994-95: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2000",
+    "club": "madrid-fc",
+    "removed": "cesar-sanchez-1935",
+    "candidates": [],
+    "reason": "age 65 in 2000: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2002",
+    "club": "madrid-fc",
+    "removed": "cesar-sanchez-1935",
+    "candidates": [],
+    "reason": "age 67 in 2002: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2002",
+    "club": "olimpia-asuncion",
+    "removed": "pedro-benitez-1901",
+    "candidates": [],
+    "reason": "age 101 in 2002: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2003-04",
+    "club": "futebol-clube-do-porto",
+    "removed": "carlos-alberto-1865",
+    "candidates": [],
+    "reason": "age 59 in 2003-04: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2004-05",
+    "club": "futebol-clube-do-porto",
+    "removed": "carlos-alberto-1865",
+    "candidates": [],
+    "reason": "age 60 in 2004-05: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  }
+]
