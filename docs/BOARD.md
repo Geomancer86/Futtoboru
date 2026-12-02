@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A (D45): CAL-01 ECS engine inside the E-20 bands (goals ~4.45, H/D/A ~59/17/24), from the parked ws/CAL-01-ecs-goals | WORKSTATION | `ws/CAL-01b` | 2026-12-02 |
 | WS fix: FIX-AGES every generated player is 20 at a new game (log: 1068/1068 'Age: 20'; sourced squads fine) | WORKSTATION | `ws/FIX-AGES` | 2026-12-02 |
+| WS lane: RET-02b retained-list advice engine (trainer + committee verdicts with reasons; committee keeps its word on 1 May) — PT1-09 | WORKSTATION | `ws/RET-02b` | 2026-12-02 |
+| WS lane (D45): MD-02b sides told apart on the pitch (kit clash, ground marks, labels) — PT1-12 | WORKSTATION | `ws/MD-02b` | 2026-12-02 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | TRN-01 engage and dismiss the trainer: advert, applicants in words, committee votes the wage, a week's notice (+TRN-02 AI side) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/TRN-01` | 2026-12-02 |
