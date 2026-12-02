@@ -34,3 +34,14 @@ All 37 tables (W+D+L = played for every row, 2W+D = points, goals for = goals ag
 1. Wartime Scotland: XIs of the Scotland v England wartime matches (a Scotland-side source other than londonhearts), Glasgow Cup / Scottish Qualifying Cup / North-Eastern League, and the Scottish League XI v Football League XI matches.
 2. Ireland 1946-50 depth: Irish Cup and FAI Cup season pages (scorers, referees, replays), Northern Ireland XIs from the nifootball blog or Wikipedia player caps pages for the matches against England, Belfast Celtic's 1948-49 withdrawal, the FAI/IFA positions in the 1950 World Cup qualification, FAI XIs via player pages.
 3. Wales 1940-50: Welsh Cup season pages (rounds, scorers), Cardiff City, Swansea Town and Merthyr Tydfil squads, Welsh Soccer Archive player pages for the 12+ Welsh-cap placeholders.
+
+## Fold (R-139, 2026-12-02)
+- `incoming/R-139/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 126 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 176 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947-48/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

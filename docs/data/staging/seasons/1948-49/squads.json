@@ -59,5 +59,58 @@
       "julius-schubert-1922"
     ],
     "notes": "R-140: the 18 players killed at Superga on 4 May 1949 (Superga air disaster page), all on Torino's books in 1948-49; the squad also had youth players who played the last four matches (names not on the pages read) and other men not on the plane. Staff killed: Egri Erbstein (technical director) and Lievesley (coach)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "sammy-cox-1924",
+      "willie-waddell-1865",
+      "jimmy-duncanson-1919",
+      "willie-thornton-1920",
+      "billy-williamson-1922",
+      "eddie-rutherford-1921",
+      "torry-gillick-1915",
+      "willie-paton-1925"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1949 (Rangers 4-1 Clyde, winners; the treble) (manager Bill Struth) / Scottish League Cup final 1949 (Rangers 2-0 Raith Rovers, winners; the treble) (manager Bill Struth; captain Jock Shaw). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "clyde",
+    "players": [
+      "stan-gullan-1926",
+      "alex-gibson-1865-2",
+      "frank-mennie-1865",
+      "jim-campbell-1865",
+      "bob-milligan-1865",
+      "hugh-long-1865",
+      "roy-davies-1924",
+      "archie-wright-1924",
+      "alec-linwood-1920",
+      "peter-galletly-1865",
+      "charlie-bootland-1865"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1949 (runners-up) (manager Paddy Travers). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "raith-rovers",
+    "players": [
+      "doug-westland-1865",
+      "malcolm-mclure-1865",
+      "willie-mcnaught-1922",
+      "andy-young-1925",
+      "harry-colville-1924",
+      "andy-leigh-1865",
+      "johnny-maule-1865",
+      "allan-collins-1918",
+      "tom-brady-1865",
+      "willie-penman-1922",
+      "frank-joyner-1918"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1949 (runners-up) (manager Bert Herdman; captain Willie McNaught). Sources: the Wikipedia final pages named in the cup-final events."
   }
 ]

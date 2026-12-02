@@ -51,5 +51,57 @@
       "guglielmo-gabetto-1916"
     ],
     "notes": "R-140: the ten Torino men the Grande Torino page lists as fielded by Italy v Hungary on 11 May 1947 (3-2, Turin). Not the whole squad; Sentimenti (Juventus) was the eleventh. The 1946-47 title side; Mazzola top scorer with 29."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "george-johnstone-1914",
+      "pat-mckenna-1920",
+      "george-taylor-1915",
+      "joe-mclaughlin-1865",
+      "frank-dunlop-1913",
+      "willie-waddell-1865",
+      "tony-harris-1923",
+      "george-hamilton-1917",
+      "stan-williams-1919",
+      "archie-baird-1919",
+      "willie-mccall-1920",
+      "willie-cooper-1909"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1947 (Aberdeen 2-1 Hibernian, winners) (manager Dave Halliday; captain Frank Dunlop) / Scottish League Cup final 1947 (runners-up) (manager Dave Halliday; captain Frank Dunlop). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "jimmy-kerr-1919",
+      "jock-govan-1923",
+      "davie-shaw-1917",
+      "hugh-howie-1924",
+      "peter-aird-1921",
+      "sammy-kean-1917",
+      "gordon-smith-1924",
+      "willie-finnigan-1912",
+      "jock-cuthbertson-1865",
+      "eddie-turnbull-1923",
+      "willie-ormond-1927"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1947 (runners-up) (manager Willie McCartney). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "willie-rae-1924",
+      "eddie-rutherford-1921",
+      "torry-gillick-1915",
+      "billy-williamson-1922",
+      "willie-thornton-1920",
+      "jimmy-duncanson-1919"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1947 (Rangers 4-0 Aberdeen, winners) (manager Bill Struth; captain Jock Shaw). Sources: the Wikipedia final pages named in the cup-final events."
   }
 ]
