@@ -1,0 +1,44 @@
+[
+  {
+    "club": "rangers",
+    "players": [
+      "stefan-klos-1865",
+      "sergio-porrini-1865",
+      "lorenzo-amoruso-1971",
+      "colin-hendry-1965",
+      "tony-vidmar-1970",
+      "neil-mccann-1974",
+      "derek-mcinnes-1971",
+      "giovanni-van-bronckhorst-1975",
+      "jorg-albertz-1971",
+      "rod-wallace-1969",
+      "gabriel-amato-1865",
+      "scott-wilson-1977",
+      "ian-ferguson-1967",
+      "andrei-kanchelskis-1969"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-248: the 1998-99 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1999_Scottish_Cup_final."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "jonathan-gould-1968",
+      "tom-boyd-1965",
+      "stephane-mahe-1968",
+      "alan-stubbs-1971",
+      "enrico-annoni-1865",
+      "morten-wieghorst-1971",
+      "paul-lambert-1969",
+      "johan-mjallby-1971",
+      "regi-blinker-1969",
+      "lubomir-moravcik-1965",
+      "henrik-larsson-1971",
+      "stewart-kerr-1974",
+      "phil-o-donnell-1972",
+      "tommy-johnson-1971"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-248: the 1998-99 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1999_Scottish_Cup_final."
+  }
+]

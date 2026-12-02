@@ -1163,5 +1163,1617 @@
       "https://en.wikipedia.org/wiki/FAI_Cup"
     ],
     "notes": "R-248: FAI Cup final 2001-02 (date not printed), Tolka Park, Dublin: Dundalk 2-1 Bohemians. Dundalk took a UEFA Cup place as winners. No scorers or line-ups printed. (The list also prints a 2002 'interim' final, Derry City 1-0 Shamrock Rovers at Tolka Park, from the changeover to a calendar-year season.) Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-0905-lithuania-v-scotland-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-09-05",
+    "effective": "1998-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-0905-lithuania-v-scotland-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19980905.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 1 of 10), 1998-09-05, Zalgiris Stadium, Vilnius, attendance 4,800 (the Wikipedia results page prints 4,500), referee Constantin Dan Zotta (Romania): Lithuania 0-0 Scotland (half-time 0-0). No scorers. Scotland (manager Craig Brown): Jim Leighton (Aberdeen); Matt Elliott (Leicester City); Tom Boyd (Celtic); Colin Calderwood (Tottenham Hotspur) off 69' for Callum Davidson; Colin Hendry (Rangers) (c); Christian Dailly (Blackburn Rovers); Kevin Gallacher (Blackburn Rovers); Paul Lambert (Celtic); Ally McCoist (Kilmarnock) off 83' for Neil McCann; Darren Jackson (Celtic) off 55' for Barry Ferguson; John Collins (Everton); substitutes Callum Davidson (Blackburn Rovers), on 69'; Neil McCann (Heart of Midlothian), on 83'; Barry Ferguson (Rangers), on 55'. Lithuania: Gintaras Stauce (MSV Duisburg); Andrius Skerla (PSV Eindhoven), off for Orestas Buitkus (Baltika Kaliningrad); Deividas Semberas (Dinamo Moscow); Raimondas Zutautas (Alania Vladikavkaz); Virginijus Baltusnikas (Zalgiris Vilnius); Tomas Zvirgzdauskas (Polonia Warszawa); Grazvydas Mikulenas (Croatia Zagreb), off for Vaidotas Slekys (FC Wil); Gediminas Sugzda (Rot-Weiss Erfurt); Aidas Preiksaitis (Stomil Olsztyn); Aurelijus Skarbalius (Brondby); Edgaras Jankauskas (Club Brugge); substitution minutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1010-scotland-v-estonia-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-10-10",
+    "effective": "1998-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1010-scotland-v-estonia-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19981010.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 2 of 10), 1998-10-10, Tynecastle Park, Edinburgh, attendance 16,930, referee Joaquim Bento Marques (Portugal): Scotland 3-2 Estonia (half-time 0-1). Scorers: Billy Dodds 70' and 85', Sergei Hohlov-Simson own goal 79' (Scotland); Hohlov-Simson 34', Maksim Smirnov 76' (Estonia). Marko Kristal (Estonia) sent off (83' on the match note, 88' in the red-card table). Scotland (manager Craig Brown): Jim Leighton (Aberdeen); David Weir (Heart of Midlothian); Tom Boyd (Celtic); Colin Calderwood (Tottenham Hotspur) off 56'; Colin Hendry (Rangers) (c); Callum Davidson (Blackburn Rovers); Kevin Gallacher (Blackburn Rovers) off 62'; Billy McKinlay (Blackburn Rovers); Ally McCoist (Kilmarnock) off 68'; Ian Durrant (Kilmarnock); Allan Johnston (Sunderland); substitutes Simon Donnelly (Celtic), on 56' for Calderwood; Darren Jackson (Celtic), on 62' for Gallacher; Billy Dodds (Dundee United), on 68' for McCoist. Estonia: Mart Poom (Derby County); Maksim Smirnov, Urmas Kirs, Sergei Hohlov-Simson, Urmas Rooba, Viktor Alonen, Sergei Terehhov, Andres Oper, Marko Kristal (sent off), Martin Reim (c), Indrek Zelinski (off 88' for Kristen Viikmae), all Flora Tallinn. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1014-scotland-v-faroe-islands-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-10-14",
+    "effective": "1998-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1014-scotland-v-faroe-islands-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19981014.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 3 of 10), 1998-10-14, Pittodrie Stadium, Aberdeen, attendance 18,517, referee Costas Kapitanis (Cyprus): Scotland 2-1 Faroe Islands. Scorers: Craig Burley 21', Billy Dodds 45' (Scotland); John Petersen penalty 86' (Faroe Islands). Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Heart of Midlothian); Tom Boyd (Celtic); Matt Elliott (Leicester City); Colin Hendry (Rangers); Callum Davidson (Blackburn Rovers); Billy McKinlay (Blackburn Rovers) off 45'; Craig Burley (Celtic); Simon Donnelly (Celtic); Billy Dodds (Dundee United); Allan Johnston (Sunderland) off 79'; substitutes Ian Durrant (Kilmarnock), on 45' for McKinlay; Stephen Glass (Newcastle United), on 79' for Johnston. Faroe Islands: Jakup Mikkelsen (Herfolge); Oli Johannesen (TB Tvoroyri); Jens Kristian Hansen (B36), Pal Thorsteinsson (B36); Hans Frodi Hansen (HB); Todi Jonsson (FC Copenhagen); Henning Jarnskor (GI), off 80' for John Hansen (KI); Julian Johnsson (Kongsvinger); Uni Arge (Leiftur), off 69' for Jakup a Borg (B36); John Petersen (B36); Samal Joensen (GI). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0331-scotland-v-czech-republic-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-03-31",
+    "effective": "1999-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0331-scotland-v-czech-republic-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990331.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 4 of 10), 1999-03-31, Celtic Park, Glasgow, attendance 44,513, referee Kim Milton Nielsen (Denmark): Scotland 1-2 Czech Republic (half-time 0-2). Scorers: Matt Elliott own goal 27', Vladimir Smicer 35' (Czech Republic); Eoin Jess 68' (Scotland). Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Everton); Tom Boyd (Celtic); Paul Lambert (Celtic); Matt Elliott (Leicester City); Callum Davidson (Blackburn Rovers) off 51'; David Hopkin (Leeds United); Craig Burley (Celtic); Eoin Jess (Aberdeen); Gary McAllister (Coventry City) off 63'; Neil McCann (Rangers); substitutes Allan Johnston (Sunderland), on 51' for Davidson; Don Hutchison (Everton), on 63' for McAllister. Czech Republic: Pavel Srnicek (Sheffield Wednesday); Tomas Votava (Sparta Prague); Jan Suchoparek (Strasbourg); Pavel Nedved (Lazio); Michal Hornak (Sparta Prague); Martin Hasek (Sparta Prague); Jiri Nemec (Schalke 04); Karel Poborsky (Benfica), off 76' for Karel Rada; Vratislav Lokvenc (Sparta Prague), off 70' for Pavel Kuka; Vladimir Smicer (Lens), off 84' for Miroslav Baranek; Patrik Berger (Liverpool). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0428-germany-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-04-28",
+    "effective": "1999-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0428-germany-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990428.html"
+    ],
+    "notes": "R-248: friendly, 1999-04-28, Weserstadion, Bremen, attendance 27,000, referee Urs Meier (Switzerland): Germany 0-1 Scotland. Scorer: Don Hutchison 66' (the Wikipedia results page summary printed the score as 1-0 from Scotland's side; the match page prints Germany 0 Scotland 1). Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Everton); Tom Boyd (Celtic); Paul Lambert (Celtic) off 84'; Colin Hendry (Rangers) off 64'; Callum Davidson (Blackburn Rovers) off 77'; Billy Dodds (Dundee United); Scot Gemmill (Everton) off 59'; Ian Durrant (Kilmarnock) off 72'; Don Hutchison (Everton); Allan Johnston (Sunderland) off 87'; substitutes Colin Cameron (Heart of Midlothian), on 84' for Lambert; Paul Ritchie (Heart of Midlothian), on 64' for Hendry; Derek Whyte (Aberdeen), on 77' for Davidson; Eoin Jess (Aberdeen), on 59' for Gemmill; Robbie Winters (Aberdeen), on 72' for Durrant; Brian O'Neil (VfL Wolfsburg), on 87' for Johnston. Germany: Jens Lehmann (Borussia Dortmund); Jens Nowotny (Bayer Leverkusen); Joerg Heinrich (Fiorentina); Christian Woerns (Paris Saint-Germain); Thomas Strunz (Bayern Munich); Jens Jeremies (Bayern Munich); Oliver Neuville (Hansa Rostock); Dietmar Hamann (Newcastle United); Oliver Bierhoff (AC Milan); Lothar Matthaeus (Bayern Munich); Horst Heldt (1860 Munich); substitutes Carsten Jancker for Strunz, Carsten Ramelow for Jeremies, Michael Ballack for Hamann, Ulf Kirsten for Bierhoff (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0605-faroe-islands-v-scotland-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-05",
+    "effective": "1999-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0605-faroe-islands-v-scotland-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990605.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 5 of 10), 1999-06-05, Toftir Stadium, attendance 4,100, referee Philippe Kalt (France): Faroe Islands 1-1 Scotland. Scorers: Allan Johnston 38' (Scotland); Hans Frodi Hansen 90' (Faroe Islands). Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Everton); Tom Boyd (Celtic); Colin Calderwood (Aston Villa); Matt Elliott (Leicester City); Callum Davidson (Blackburn Rovers); Billy Dodds (Dundee United); Paul Lambert (Celtic); Kevin Gallacher (Blackburn Rovers) off 89'; Ian Durrant (Kilmarnock) off 45'; Allan Johnston (Sunderland) off 86'; substitutes Eoin Jess (Aberdeen), on 89' for Gallacher; Colin Cameron (Heart of Midlothian), on 45' for Durrant; Scot Gemmill (Everton), on 86' for Johnston. Faroe Islands: Jakup Mikkelsen (Herfolge); Oli Johannesen; Hans Frodi Hansen (HB); Pal Thorsteinsson (B36); Ossur Hansen (B36), off 87' for Jens Kristian Hansen (KI); Julian Johnsson (Kongsvinger); Johannis Joensen (HB), off 73' for Jakup a Borg; Samal Joensen; Allan Moerkoere (HB); Todi Jonsson (FC Copenhagen); John Petersen (B36), off 82' for Uni Arge. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0609-czech-republic-v-scotland-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-09",
+    "effective": "1999-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0609-czech-republic-v-scotland-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990609.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 6 of 10), 1999-06-09, Sparta Stadion, Prague, attendance 21,149 (the results page summary printed 21,000), referee Hellmut Krug (Germany): Czech Republic 3-2 Scotland. Scorers: Paul Ritchie 30', Allan Johnston 62' (Scotland); Tomas Repka 65', Pavel Kuka 66', Jan Koller 87' (Czech Republic). The Wikipedia results-page summary printed the score as 2-3; the match page prints Czech Republic 3 Scotland 2. Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Everton); Tom Boyd (Celtic); Colin Calderwood (Aston Villa); Paul Ritchie (Heart of Midlothian); Callum Davidson (Blackburn Rovers); Billy Dodds (Dundee United); Paul Lambert (Celtic); Kevin Gallacher (Blackburn Rovers); Ian Durrant (Kilmarnock) off 70'; Allan Johnston (Sunderland); substitutes Eoin Jess (Aberdeen), on 70' for Durrant. Czech Republic: Pavel Srnicek (Sheffield Wednesday); Tomas Repka (Fiorentina); Jan Suchoparek (Strasbourg); Pavel Nedved (Lazio); Michal Hornak (Sparta Prague); Martin Hasek (Sparta Prague), off 61' for Miroslav Baranek; Jiri Nemec (Schalke 04); Karel Poborsky (Benfica), off 69' for Jan Koller (Lokeren); Vratislav Lokvenc (Sparta Prague), off 69' for Pavel Kuka; Vladimir Smicer (Lens); Patrik Berger (Liverpool). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0904-bosnia-and-herzegovina-v-scotland-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-04",
+    "effective": "1999-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0904-bosnia-and-herzegovina-v-scotland-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990904.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 7 of 10), 1999-09-04, Olympic Stadion, Sarajevo, attendance 26,000, referee Nikolai Levnikov (Russia): Bosnia and Herzegovina 1-2 Scotland. Scorers: Don Hutchison 13', Billy Dodds 45' (Scotland); Elvir Bolic 23' (Bosnia). Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); Colin Calderwood (Aston Villa) off 46'; Colin Hendry (Rangers); David Weir (Everton); David Hopkin (Leeds United); Craig Burley (Celtic); Barry Ferguson (Rangers) off 69'; John Collins (Everton); Neil McCann (Rangers) off 74'; Don Hutchison (Everton); Billy Dodds (Dundee United); substitutes Christian Dailly (Blackburn Rovers), on 46' for Calderwood; Ian Durrant (Kilmarnock), on 69' for Ferguson; Kevin Gallacher (Blackburn Rovers), on 74' for McCann. Bosnia and Herzegovina: Mirsad Dedic (FK Derzelez); Omer Joldic (Sloboda); Muhamed Konjic (Coventry City); Mirsad Hibic (Sevilla); Jasmin Mujdza (Hajduk Split); Sead Halilovic (Altay); Sergej Barbarez (Borussia Dortmund); Bakir Besirevic (Osijek); Marko Topic (Monza); Meho Kodro (Alaves); Elvir Bolic (Fenerbahce); substitutes Senad Repuh, Enes Demirovic, Edin Mujcin (35' in one place, 79' in another on the page). The results-page summary printed the score as 2-1 from Scotland's side. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0908-estonia-v-scotland-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-08",
+    "effective": "1999-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0908-estonia-v-scotland-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19990908.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 8 of 10), 1999-09-08, Kadriorg Stadium, Tallinn, attendance 4,500, referee Fritz Stuchlik (Austria): Estonia 0-0 Scotland. No scorers. Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); David Weir (Everton); Colin Hendry (Rangers) (c); Christian Dailly (Blackburn Rovers); Allan Johnston (Sunderland) off 55'; Craig Burley (Celtic); Ian Durrant (Kilmarnock) off 65'; Callum Davidson (Blackburn Rovers); John Collins (Everton); Don Hutchison (Everton); Billy Dodds (Dundee United); substitutes Neil McCann (Rangers), on 55' for Johnston; Barry Ferguson (Rangers), on 65' for Durrant. Estonia: Mart Poom (Derby County); Raio Piiroga (Flora); Urmas Kirs (KTP Kotka); Sergei Hohlov-Simson (Flora) (c); Erko Saviauk (Flora); Aivar Anniste (Flora); Sergei Terehhov (Flora); Andres Oper (Aalborg); Marko Kristal (Flora); Martin Reim (KTP Kotka); Ivan O'Konnel-Bronin (Levadia), off 46' for Indrek Zelinski. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1005-scotland-v-bosnia-and-herzegovina-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-10-05",
+    "effective": "1999-10-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1005-scotland-v-bosnia-and-herzegovina-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19991005.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 9 of 10), 1999-10-05, Ibrox Park, Glasgow, attendance 30,574, referee Leif Sundell (Sweden): Scotland 1-0 Bosnia and Herzegovina. Scorer: John Collins penalty 26'. Scotland (manager Craig Brown): Neil Sullivan (Wimbledon); Callum Davidson (Blackburn Rovers); David Hopkin (Leeds United); Christian Dailly (Blackburn Rovers); Colin Hendry (Rangers) off 36'; David Weir (Everton); John Collins (Everton); Paul Lambert (Celtic); Craig Burley (Celtic); Billy Dodds (Dundee United) off 89'; Kevin Gallacher (Newcastle United) off 79'; substitutes Colin Calderwood (Aston Villa), on 36' for Hendry; Gary McSwegan (Heart of Midlothian), on 89' for Dodds; Mark Burchill (Celtic), on 79' for Gallacher. Bosnia and Herzegovina: Adnan Guso (Erzurumspor); Sead Kapetanovic (Borussia Dortmund); Bakir Besirevic (Osijek); Faruk Hujdurovic (Bosna); Mirza Varesanovic (Bursaspor); Sergej Barbarez (Borussia Dortmund); Faruk Ihtijarevic (Bosna), off 8' for Marko Topic; Nermin Sabic (Croatia Zagreb); Elvir Bolic (Fenerbahce); Edin Mujcin (Croatia Zagreb), off 11' for Alen Avdic; Elvir Baljic (Real Madrid). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1009-scotland-v-lithuania-euro-2000-qualifier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-10-09",
+    "effective": "1999-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1009-scotland-v-lithuania-euro-2000-qualifier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19991009.html"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying (round 10 of 10), 1999-10-09, Hampden Park, Glasgow, attendance 22,059, referee Stephane Bre (France): Scotland 3-0 Lithuania. Scorers: Don Hutchison 48', Gary McSwegan 50', Colin Cameron 88'. Scotland (manager Craig Brown): Jonathan Gould (Celtic); David Weir (Everton); Callum Davidson (Blackburn Rovers); Paul Lambert (Celtic); Brian O'Neil (VfL Wolfsburg); Paul Ritchie (Heart of Midlothian); Christian Dailly (Blackburn Rovers); Craig Burley (Celtic) off 46'; Mark Burchill (Celtic) off 78'; Don Hutchison (Everton); Gary McSwegan (Heart of Midlothian) off 82'; substitutes Colin Cameron (Heart of Midlothian), on 46' for Burley; Billy Dodds (Dundee United), on 78' for Burchill; Kevin Gallacher (Newcastle United), on 82' for McSwegan. Lithuania: Pavelas Leusas (Zalgiris Vilnius); Andrius Skerla (PSV Eindhoven); Marius Skinderis (GKS Belchatow); Andrejus Tereskinas (Skonto Riga); Darius Zutautas (Alania Vladikavkaz); Tomas Zvirgzdauskas (Polonia Warszawa); Irmantas Stumbrys (Torpedo Moscow); Saulius Mikalajunas (Uralan Elista); Tomas Razanauskas (Malmo); Grazvydas Mikulenas (Polonia Warszawa); Vidas Dancenka (Uralan Elista); substitutes Arturas Fomenka, Donatas Vencevicius, Darius Maciulevicius (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0329-scotland-v-france-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-03-29",
+    "effective": "2000-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0329-scotland-v-france-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20000329.html"
+    ],
+    "notes": "R-248: friendly, 2000-03-29, Hampden Park, Glasgow, attendance 48,157, referee Rune Pedersen (Norway): Scotland 0-2 France. Scorers (France): Sylvain Wiltord 53', Thierry Henry 89'. Scotland (manager Craig Brown): Neil Sullivan (Tottenham Hotspur); Paul Telfer (Coventry City) off 67'; Callum Davidson (Blackburn Rovers); Christian Dailly (Blackburn Rovers); Colin Hendry (Coventry City); Paul Ritchie (Bolton Wanderers) off 46'; Billy Dodds (Rangers); Barry Ferguson (Rangers); Kevin Gallacher (Newcastle United) off 78'; Don Hutchison (Everton); Colin Cameron (Heart of Midlothian) off 46'; substitutes Allan Johnston (Bolton Wanderers), on 67' for Telfer; Steven Pressley (Heart of Midlothian), on 46' for Ritchie; Mark Burchill (Celtic), on 78' for Gallacher; Neil McCann (Rangers), on 46' for Cameron. France: Ulrich Rame (Bordeaux); Lilian Thuram (Parma); Laurent Blanc (Inter); Marcel Desailly (Chelsea); Bixente Lizarazu (Bayern Munich); Youri Djorkaeff (Kaiserslautern), replaced by Johan Micoud; Didier Deschamps (Valencia), replaced by Patrick Vieira; Emmanuel Petit (Barcelona); Ludovic Giuly (Monaco), replaced by Sylvain Wiltord; Thierry Henry (Monaco); Christophe Dugarry (Bordeaux), replaced by Robert Pires (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0426-netherlands-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-04-26",
+    "effective": "2000-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0426-netherlands-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20000426.html"
+    ],
+    "notes": "R-248: friendly, 2000-04-26, Gelredome, Arnhem, attendance 24,500 (the results page printed 25,000), referee Hartmut Strampe (Germany): Netherlands 0-0 Scotland. No scorers. Scotland (manager Craig Brown): Neil Sullivan (Tottenham Hotspur); Christian Dailly (Blackburn Rovers) off 84'; Paul Ritchie (Bolton Wanderers); David Weir (Everton); Matt Elliott (Leicester City); Paul Lambert (Celtic) (c); Billy Dodds (Rangers); Craig Burley (Derby County) off 46'; Jackie McNamara (Celtic) off 67'; Don Hutchison (Everton); Neil McCann (Rangers); substitutes Brian O'Neil (VfL Wolfsburg), on 84' for Dailly; Ian Durrant (Kilmarnock), on 46' for Burley; Mark Burchill (Celtic), on 67' for McNamara. Netherlands: Edwin van der Sar (Juventus); Andre Ooijer (PSV); Bert Konterman (Rangers); Frank de Boer (Ajax); Arthur Numan (PSV); Paul Bosvelt (Feyenoord); Roy Makaay (Vitesse); Edgar Davids (Ajax); Jimmy Floyd Hasselbaink (Chelsea); Dennis Bergkamp (Ajax); Marc Overmars (Ajax); substitutes Jeffrey Talan, Pierre van Hooijdonk, Patrick Kluivert, Boudewijn Zenden (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0530-republic-of-ireland-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-05-30",
+    "effective": "2000-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0530-republic-of-ireland-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20000530.html"
+    ],
+    "notes": "R-248: friendly, 2000-05-30, Lansdowne Road, Dublin, attendance 30,213, referee Victor Pereira (Portugal): Republic of Ireland 1-2 Scotland. Scorers: Don Hutchison 16', Barry Ferguson 29' (Scotland); Craig Burley own goal 2' (credited to the Republic of Ireland). The Wikipedia results-page summary printed the score as 2-1 from Scotland's side. Scotland (manager Craig Brown): Neil Sullivan (Tottenham Hotspur); Christian Dailly (Blackburn Rovers); Gary Naysmith (Heart of Midlothian) off 88'; Paul Lambert (Celtic) off 75'; Matt Elliott (Leicester City); Barry Ferguson (Rangers) off 83'; Billy Dodds (Rangers) off 46'; Brian O'Neil (VfL Wolfsburg); Neil McCann (Rangers) off 90'; Don Hutchison (Everton); Craig Burley (Derby County); substitutes Ian Durrant (Kilmarnock), on 88' for Naysmith; Allan Johnston (Bolton Wanderers), on 75' for Lambert; Colin Cameron (Heart of Midlothian), on 83' for Ferguson; Kevin Gallacher (Newcastle United), on 46' for Dodds; Steven Pressley (Heart of Midlothian), on 90' for McCann. Republic of Ireland: Alan Kelly (Blackburn Rovers); Stephen Carr (Tottenham Hotspur); Kevin Kilbane (Sunderland); Phil Babb (Liverpool); Gary Breen (Coventry City); Stephen McPhail (Leeds United); Jason McAteer (Blackburn Rovers); Steve Finnan (Fulham); Niall Quinn (Sunderland); Robbie Keane (Coventry City); Mark Kennedy (Manchester City); substitutes Richard Dunne (for Breen), Terry Phelan (for McPhail), Dominic Foley (for Quinn), Damien Duff (for Kennedy), no times printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-1115-scotland-v-australia-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-11-15",
+    "effective": "2000-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-1115-scotland-v-australia-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20001115.html"
+    ],
+    "notes": "R-248: friendly, 2000-11-15, Hampden Park, Glasgow, attendance 30,985, referee Pascal Garibian (France): Scotland 0-2 Australia. Scorers (Australia): Brett Emerton 12', David Zdrillic 66'. Scotland (manager Craig Brown): Jonathan Gould (Celtic); David Weir (Everton) off 16'; Tom Boyd (Celtic) (c); Brian O'Neil (VfL Wolfsburg) off 51'; Christian Dailly (Blackburn Rovers); Barry Ferguson (Rangers); Billy Dodds (Rangers); Craig Burley (Derby County) off 63'; Colin Cameron (Heart of Midlothian) off 18'; Don Hutchison (Sunderland); Dominic Matteo (Leeds United); substitutes Matt Elliott (Leicester City), on 16' for Weir; Colin Hendry (Coventry City), on 51' for O'Neil; Paul Dickov (Manchester City), on 63' for Burley; Neil McCann (Rangers), on 18' for Cameron. Australia: Mark Schwarzer (Middlesbrough); Tony Popovic (Sanfrecce Hiroshima); Shaun Murphy (Sheffield United); Kevin Muscat (Wolverhampton Wanderers); Stan Lazaridis (Birmingham City); Brett Emerton (Feyenoord); Josip Skoko (Genk); Paul Okon (Middlesbrough); Daniel Tiatto (Manchester City); Paul Agostino (1860 Munich); David Zdrillic (Unterhaching); substitutes Kasey Wehrman, Jacob Burns, Mile Sterjovski, Clayton Zane (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2001-0425-poland-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2001-04-25",
+    "effective": "2001-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2001-0425-poland-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20010425.html"
+    ],
+    "notes": "R-248: friendly, 2001-04-25, WKS Zawisza Stadium, Bydgoszcz, attendance 18,000, referee Juan Roca (Spain): Poland 1-1 Scotland. Scorers: Radoslaw Kaluzny 50' (Poland); Scott Booth penalty 69' (Scotland). Scotland (manager Craig Brown): Neil Sullivan (Tottenham Hotspur); Barry Nicholson (Dunfermline Athletic); Callum Davidson (Leicester City) off 72'; Tom Boyd (Celtic); Christian Dailly (West Ham United); John O'Neil (Hibernian) off 73'; Charlie Miller (Dundee United) off 56'; Gavin Rae (Dundee); Billy Dodds (Rangers) off 46'; Colin Cameron (Heart of Midlothian) off 46'; Scott Booth (Twente Enschede) off 80'; substitutes David Weir (Everton), on 72' for Davidson; Scot Gemmill (Everton), on 73' for O'Neil; Stephen Caldwell (Newcastle United), on 56' for Miller; Stevie Crawford (Dunfermline Athletic), on 46' for Dodds; Andy McLaren (Kilmarnock), on 46' for Cameron; Kenny Miller (Rangers), on 80' for Booth. Poland: Jerzy Dudek (Feyenoord); Tomasz Klos (Kaiserslautern); Tomasz Waldoch (Schalke 04); Jacek Zielinski (Legia Warsaw); Michal Zewlakow (Mouscron); Tomasz Iwan (Roosendaal); Tomasz Hajto (Schalke 04); Tomasz Zdebel (Genclerbirligi); Marek Kozminski (Brescia); Pawel Kryszalowicz (Eintracht Frankfurt); Marcin Zewlakow (Mouscron); substitutes Radoslaw Kaluzny, Jacek Krzynowek, Piotr Swierczewski, Maciej Zurawski, Marcin Miecel (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0327-france-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-03-27",
+    "effective": "2002-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0327-france-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20020327.html"
+    ],
+    "notes": "R-248: friendly, 2002-03-27, Stade de France, Saint-Denis, attendance 76,961, referee Jacek Granat (Poland): France 5-0 Scotland. Scorers (France): Zinedine Zidane 12', David Trezeguet 21' and 41', Thierry Henry 31', Steve Marlet 87'. Scotland (manager Berti Vogts): Neil Sullivan (Tottenham Hotspur); David Weir (Everton); Stephen Crainey (Celtic); Paul Lambert (Celtic) (c); Christian Dailly (West Ham United); Gary Caldwell (Newcastle United); Dougie Freedman (Crystal Palace) off 46'; Dominic Matteo (Leeds United); Stevie Crawford (Dunfermline Athletic) off 63'; Colin Cameron (Wolverhampton Wanderers) off 45'; Neil McCann (Rangers); substitutes Scot Gemmill (Everton), on 46' for Freedman; Steven Thompson (Dundee United), on 63' for Crawford; Gary Holt (Norwich City), on 45' for Cameron (per the starting-XI table); Jackie McNamara (Celtic), on 74'. France: Fabien Barthez (Manchester United); Vincent Candela (Roma); Frank Leboeuf (Marseille); Marcel Desailly (Chelsea) (c); Bixente Lizarazu (Bayern Munich); Patrick Vieira (Arsenal); Emmanuel Petit (Chelsea); Zinedine Zidane (Real Madrid); Sylvain Wiltord (Arsenal); Thierry Henry (Monaco); David Trezeguet (Juventus); seven substitutes used (Karembeu, Christanval, Silvestre, Makelele, Djorkaeff, Marlet, Carriere), no minutes printed. The page's Holt/McNamara substitution entries conflict (McNamara is also printed as replacing Holt at 74'); kept as printed. The Wikipedia results page also prints this match (0-5 from Scotland's side). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0417-scotland-v-nigeria-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-04-17",
+    "effective": "2002-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0417-scotland-v-nigeria-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20020417.html"
+    ],
+    "notes": "R-248: friendly, 2002-04-17, Pittodrie Stadium, Aberdeen, attendance 20,465, referee Tom Henning Ovrebo (Norway): Scotland 1-2 Nigeria. Scorers: Christian Dailly 7' (Scotland); Julius Aghahowa 41' and 67' (Nigeria). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Robbie Stockdale (Middlesbrough) off 46'; Stephen Crainey (Celtic); Paul Lambert (Celtic); David Weir (Everton); Christian Dailly (West Ham United); Kevin McNaughton (Aberdeen); Gareth Williams (Nottingham Forest) off 64'; Steven Thompson (Dundee United) off 75'; Scot Gemmill (Everton) off 46'; Neil McCann (Rangers) off 78'; substitutes Graham Alexander (Preston North End), on 46' for Stockdale; Michael Stewart (Manchester United), on 64' for Williams; Garry O'Connor (Hibernian), on 75' for Thompson; Gary Caldwell (Newcastle United), on 46' for Gemmill; Allan Johnston (Middlesbrough), on 78' for McCann. Nigeria: Austin Ejide (Gabros); Efe Sodje (Colchester United); Joseph Yobo (Standard Liege); Isaac Okoronkwo (Shakhtar Donetsk); Justice Christopher (Royal Antwerp); Jay-Jay Okocha (Paris Saint-Germain); Eric Ejiofor (Enyimba); John Utaka (Ismaily); Nwankwo Kanu (Arsenal); Julius Aghahowa (Shakhtar Donetsk); Bartholomew Ogbeche (Paris Saint-Germain); substitutes Emeka Ifejiagwa, Mutiu Adepoju, Pius Ikedia (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0516-south-korea-v-scotland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-05-16",
+    "effective": "2002-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0516-south-korea-v-scotland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20020516.html"
+    ],
+    "notes": "R-248: friendly, 2002-05-16, Busan (Asiad Main Stadium on the results page), attendance 52,384, referee Nagalingam (Singapore): South Korea 4-1 Scotland. Scorers: Lee Chun-Soo 15', Ahn Jung-Hwan 57' and 87', Yoon Jung-Hwan 67' (South Korea); Scott Dobie 75' (Scotland). The results-page summary printed 1-4 from Scotland's side. Scotland (manager Berti Vogts): Neil Sullivan (Tottenham Hotspur); Maurice Ross (Rangers); Christian Dailly (West Ham United); David Weir (Everton); Graham Alexander (Preston North End) off 62'; Allan Johnston (Middlesbrough) off 66'; Gary Caldwell (Newcastle United); Scot Gemmill (Everton); Garry O'Connor (Hibernian) off 46'; Michael Stewart (Manchester United) off 46'; Scott Dobie (West Bromwich Albion); substitutes Robbie Stockdale (Middlesbrough), on 62' for Alexander; Kevin Kyle (Sunderland), on 66' for Johnston; Gareth Williams (Nottingham Forest), on 46' for O'Connor; Scott Severin (Heart of Midlothian), on 46' for Stewart. South Korea: Kim Byung-ji (Pohang); Hong Myung-bo (Pohang); Kim Tae-young (Chunnam); Choi Jin-cheul (Jeonbuk); Yoo Sang-chul (Ulsan); Song Chong-gug (Feyenoord); Lee Eul-yong (Trabzonspor); Park Ji-sung (PSV); Lee Yong-pyo (PSV); Lee Chun-soo (Ulsan); Hwang Sun-hong (Kashiwa Reysol); substitutes Yoon Jung-hwan, Lee Min-sung, Cha Doo-ri, Choi Tae-uk, Ahn Jung-hwan (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0520-scotland-v-south-africa-reunification-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-05-20",
+    "effective": "2002-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0520-scotland-v-south-africa-reunification-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20020520.html"
+    ],
+    "notes": "R-248: HKSAR Reunification Cup, 2002-05-20, Hong Kong (Mong Kok Stadium on the results page), attendance 3,007, referee Chan Siu Kee (Hong Kong): South Africa 2-0 Scotland. Scorers (South Africa): Teboho Mokoena 32', George Koumantarakis 90'. Scotland (manager Berti Vogts): Rab Douglas (Celtic); Robbie Stockdale (Middlesbrough) off 69'; Gary Caldwell (Newcastle United) off 46'; Christian Dailly (West Ham United); David Weir (Everton); Maurice Ross (Rangers); Scot Gemmill (Everton) off 86'; Gareth Williams (Nottingham Forest) off 78'; Scott Dobie (West Bromwich Albion); Kevin Kyle (Sunderland); Allan Johnston (Middlesbrough) off 62'; substitutes Graham Alexander (Preston North End), on 69' for Stockdale; Lee Wilkie (Dundee), on 46' for Caldwell; Michael Stewart (Manchester United), on 86' for Gemmill; Scott Severin (Heart of Midlothian), on 78' for Williams; James McFadden (Motherwell), on 62' for Johnston. South Africa: Johannes Vonk (Heerenveen); Aaron Mokoena (Germinal Beerschot); Lucas Radebe (Leeds United); Pierre Issa (Olympic Beirut); Bradley Carnell (Stuttgart); Teboho Mokoena (Jomo Cosmos); MacBeth Sibaya (Rosenborg); Jabu Pule (Kaizer Chiefs); Quinton Fortune (Manchester United); Benni McCarthy (Celta Vigo); Sibusiso Zuma (FC Copenhagen); substitutes Cyril Nzama, MacDonald Mukansi, Delron Buckley, George Koumantarakis. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0523-hong-kong-league-xi-v-scotland-reunification-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-05-23",
+    "effective": "2002-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0523-hong-kong-league-xi-v-scotland-reunification-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/20020523.html"
+    ],
+    "notes": "R-248: HKSAR Reunification Cup, 2002-05-23, Hong Kong (Hong Kong Stadium on the results page), attendance 8,000, referee Ramachandran Krishnan (Malaysia): Hong Kong League XI 0-4 Scotland. Scorers (Scotland): Kevin Kyle 22', Steven Thompson 36', Christian Dailly 50', Scot Gemmill 72'. Scotland (manager Berti Vogts): Rab Douglas (Celtic) off 76'; Robbie Stockdale (Middlesbrough); Maurice Ross (Rangers) off 46'; David Weir (Everton); Christian Dailly (West Ham United); Lee Wilkie (Dundee) (c); Allan Johnston (Middlesbrough) off 61'; Scot Gemmill (Everton) off 87'; Scott Severin (Heart of Midlothian); Kevin Kyle (Sunderland) off 82'; Steven Thompson (Dundee United) off 62'; substitutes Paul Gallacher (Dundee United), on 76' for Douglas; Warren Cummings (West Bromwich Albion), on 46' for Ross; Gareth Williams (Nottingham Forest), on 61' for Johnston; Graham Alexander (Preston North End), on 87' for Gemmill; Garry O'Connor (Hibernian), on 82' for Kyle; Scott Dobie (West Bromwich Albion), on 62' for Thompson. Hong Kong League XI: Fan Chun-yip (Instant-Dict); Yau Kin-wai and Cristiano Cordeiro and Anilton da Conceicao (South China); Carlo Andre Bielemann Hartwig; Poon Yiu-cheuk, Shum Kwok-pui (Happy Valley); Gary McKeown (c) and Cornelius Udebuluzor (Sun Hei); Aderbal Filho; Chan Ho-man; six substitutions (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-0905-wales-v-italy-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-09-05",
+    "effective": "1998-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-0905-wales-v-italy-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1998-09-05, Anfield, Liverpool (printed as a neutral ground), attendance 23,160: Wales 0-2 Italy (Wales' score first as printed). No scorers listed. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1010-denmark-v-wales-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-10-10",
+    "effective": "1998-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1010-denmark-v-wales-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1998-10-10, Parken, Copenhagen, attendance 36,009: Denmark v Wales, printed 2-1 with Wales' score first, so a Wales win 2-1 (scorers printed: Ady Williams, Craig Bellamy). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1014-wales-v-belarus-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-10-14",
+    "effective": "1998-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1014-wales-v-belarus-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1998-10-14, Ninian Park, Cardiff, attendance 11,975: Wales 3-2 Belarus. Scorers printed (Wales): John Robinson, Chris Coleman, Kit Symons. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0331-switzerland-v-wales-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-03-31",
+    "effective": "1999-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0331-switzerland-v-wales-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1999-03-31, Letzigrund, Zurich, attendance 13,500: Switzerland v Wales, printed 0-2 with Wales' score first, so a Swiss win 2-0. No scorers listed. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0605-italy-v-wales-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-05",
+    "effective": "1999-06-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0605-italy-v-wales-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1999-06-05, Stadio Renato Dall'Ara, Bologna, attendance 12,392: Italy v Wales, printed 0-4 with Wales' score first, so an Italian win 4-0. No scorers listed. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0609-wales-v-denmark-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-09",
+    "effective": "1999-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0609-wales-v-denmark-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1999-06-09, Anfield, Liverpool (printed as a neutral ground), attendance 10,956: Wales 0-2 Denmark. No scorers listed. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0904-belarus-v-wales-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-04",
+    "effective": "1999-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0904-belarus-v-wales-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1999-09-04, Dinamo Stadium, Minsk, attendance 25,000: Belarus v Wales, printed 2-1 with Wales' score first, so a Wales win 2-1 (scorers printed: Dean Saunders, Ryan Giggs). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1009-wales-v-switzerland-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-10-09",
+    "effective": "1999-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1009-wales-v-switzerland-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying, 1999-10-09, Racecourse Ground, Wrexham, attendance 5,064: Wales 0-2 Switzerland. No scorers listed. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1009-wales-euro-2000-qualifying-record",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-10-09",
+    "effective": "1999-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1009-wales-euro-2000-qualifying-record",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2000_qualifying"
+    ],
+    "notes": "R-248: Wales' UEFA Euro 2000 qualifying group: fourth place, 8 played, 3 won, 0 drawn, 5 lost, goals 7-16, 9 points as printed on the qualifying page. Checked in code against the eight results printed on the results page with Wales' score first (0-2, 2-1, 3-2, 0-2, 0-4, 0-2, 2-1, 0-2): goals for 7, goals against 16, 3 wins, 5 losses, 3W = 9 points; no flags. The score order was read from this check (the results page does not say which side is first). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0223-qatar-v-wales-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-02-23",
+    "effective": "2000-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0223-qatar-v-wales-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-02-23, Al-Arabi Stadium, Doha, attendance 2,000, referee Abdul Hamed (Bahrain): Qatar 0-1 Wales. Scorer: John Robinson 10'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0329-wales-v-finland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-03-29",
+    "effective": "2000-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0329-wales-v-finland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-03-29, Millennium Stadium, Cardiff, attendance 65,614, referee Michael Ross (Northern Ireland): Wales 1-2 Finland. Scorers: Ryan Giggs 61' (Wales); Jari Litmanen 20' and Nathan Blake own goal 42' (Finland). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0523-wales-v-brazil-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-05-23",
+    "effective": "2000-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0523-wales-v-brazil-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-05-23, Millennium Stadium, Cardiff, attendance 71,495, referee Vitor Manuel de Melo Pereira (Portugal): Wales 0-3 Brazil. Scorers: Elber 62', Cafu 70', Rivaldo 72'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0602-portugal-v-wales-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-06-02",
+    "effective": "2000-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0602-portugal-v-wales-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-06-02, Estadio Municipal de Chaves, attendance 11,000, referee Frank De Bleeckere (Belgium): Portugal 3-0 Wales. Scorers: Luis Figo 21', Ricardo Sa Pinto 44', Capucho 66'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0213-wales-v-argentina-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-02-13",
+    "effective": "2002-02-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0213-wales-v-argentina-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-02-13, Millennium Stadium, Cardiff, attendance 61,738, referee Paul McKeon (Republic of Ireland): Wales 1-1 Argentina. Scorers: Craig Bellamy 34' (Wales); Julio Ricardo Cruz 62' (Argentina). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0327-wales-v-czech-republic-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-03-27",
+    "effective": "2002-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0327-wales-v-czech-republic-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-03-27, Millennium Stadium, Cardiff, attendance 21,209, referee Claus Bo Larsen (Denmark): Wales 0-0 Czech Republic. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0514-wales-v-germany-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-05-14",
+    "effective": "2002-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0514-wales-v-germany-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-05-14, Millennium Stadium, Cardiff, attendance 36,059, referee Roy Helge Olsen (Norway): Wales 1-0 Germany. Scorer: Robert Earnshaw 46'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0223-luxembourg-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-02-23",
+    "effective": "2000-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0223-luxembourg-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-02-23, Stade Josy Barthel, Luxembourg City, attendance 1,818, referee Manfred Schuttengruber (Austria): Luxembourg 1-3 Northern Ireland. Scorers: Healy 21' and 48', Quinn 87' (Northern Ireland); Cardoni 41' (Luxembourg). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0328-malta-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-03-28",
+    "effective": "2000-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0328-malta-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-03-28, Ta' Qali National Stadium, attendance 2,556, referee Massimo De Santis (Italy): Malta 0-3 Northern Ireland. Scorers: Hughes 14' (pen.), Quinn 16', Healy 41'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0426-northern-ireland-v-hungary-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-04-26",
+    "effective": "2000-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0426-northern-ireland-v-hungary-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-04-26, Windsor Park, Belfast, attendance 9,140, referee Ceri Richards (Wales): Northern Ireland 0-1 Hungary. Scorer: Horvath 61'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0816-northern-ireland-v-fr-yugoslavia-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-08-16",
+    "effective": "2000-08-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0816-northern-ireland-v-fr-yugoslavia-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-08-16, Windsor Park, Belfast, attendance 6,095, referee Willie Young (Scotland): Northern Ireland 1-2 FR Yugoslavia. Scorers: Healy 45' (Northern Ireland); Kezman 63', Mijatovic 78' (FR Yugoslavia). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2001-0228-northern-ireland-v-norway-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2001-02-28",
+    "effective": "2001-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2001-0228-northern-ireland-v-norway-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2001-02-28, Windsor Park, Belfast, attendance 7,502, referee Kenny Clark (Scotland): Northern Ireland 0-4 Norway. Scorers: Helstad 20' and 48', Carew 30', Stensaas 38'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0213-poland-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-02-13",
+    "effective": "2002-02-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0213-poland-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-02-13, Tsirio Stadium, Limassol, Cyprus, attendance 221, referee Tasos Papaioannou (Cyprus): Poland 4-1 Northern Ireland. Scorers: Kryszalowicz 6' and 66', Kaluzny 11', Zewlakow 69' (Poland); Lomas 17' (Northern Ireland). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0327-liechtenstein-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-03-27",
+    "effective": "2002-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0327-liechtenstein-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-03-27, Rheinpark, Vaduz, attendance 1,080, referee Rene Rogalla (Switzerland): Liechtenstein 0-0 Northern Ireland. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0417-northern-ireland-v-spain-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-04-17",
+    "effective": "2002-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0417-northern-ireland-v-spain-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-04-17, Windsor Park, Belfast, attendance 13,000, referee Kenny Clark (Scotland): Northern Ireland 0-5 Spain. Scorers: Raul 24' and 53', Baraja 48', Puyol 68', Morientes 77'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1117-northern-ireland-euro-2000-qualifying-group-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-11-17",
+    "effective": "1999-11-17",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1117-northern-ireland-euro-2000-qualifying-group-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2000_qualifying"
+    ],
+    "notes": "R-248: Northern Ireland's UEFA Euro 2000 qualifying group (Group 3 on the page): Northern Ireland finished fourth with 8 played, 1 won, 2 drawn, 5 lost, goals 4-19, 5 points (checked in code: 3W+D = 5; W+D+L = 8). Results as printed with no dates, venues or scorers (home club first): Germany 4-0 Northern Ireland; Northern Ireland 0-3 Germany; Turkey 3-0 Northern Ireland; Northern Ireland 0-3 Turkey; Finland 4-1 Northern Ireland; Northern Ireland 1-0 Finland; Moldova 0-0 Northern Ireland; Northern Ireland 2-2 Moldova (goals for 4 and against 19 summed from these eight scores). The event is dated at the end of the group (dates are not printed). Northern Ireland's September 1998 to June 1999 friendlies: only the Republic of Ireland match of 29 May 1999 was read (staged below); the Northern Ireland results page truncates after 1995. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-0905-republic-of-ireland-v-croatia-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-09-05",
+    "effective": "1998-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-0905-republic-of-ireland-v-croatia-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1998-09-05, Lansdowne Road, Dublin, attendance 35,000, referee Victor Pereira (Portugal): Republic of Ireland 2-0 Croatia. Scorers: Denis Irwin 2' (pen.), Roy Keane 16'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1014-republic-of-ireland-v-malta-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-10-14",
+    "effective": "1998-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1014-republic-of-ireland-v-malta-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1998-10-14, Lansdowne Road, Dublin, attendance 34,500, referee Olsen (Norway): Republic of Ireland 5-0 Malta. Scorers: Robbie Keane 17' and 19', Roy Keane 54', Niall Quinn 62', Gary Breen 82'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1998-1118-fr-yugoslavia-v-republic-of-ireland-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1998-11-18",
+    "effective": "1998-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1998-1118-fr-yugoslavia-v-republic-of-ireland-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1998-11-18, Stadion Crvene Zvezde, Belgrade, attendance 28,250, referee Nielson (Sweden): FR Yugoslavia 1-0 Republic of Ireland. Scorer: Mijatovic 64'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0210-republic-of-ireland-v-paraguay-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-02-10",
+    "effective": "1999-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0210-republic-of-ireland-v-paraguay-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: friendly, 1999-02-10, Lansdowne Road, Dublin, attendance 27,600, referee Orrason (Iceland): Republic of Ireland 2-0 Paraguay. Scorers: Irwin 37' (pen.), Connolly 74'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0428-republic-of-ireland-v-sweden-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-04-28",
+    "effective": "1999-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0428-republic-of-ireland-v-sweden-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: friendly, 1999-04-28, Lansdowne Road, Dublin, attendance 29,000, referee Garibian (France): Republic of Ireland 2-0 Sweden. Scorers: Kavanagh 75', Kennedy 77'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0529-republic-of-ireland-v-northern-ireland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-05-29",
+    "effective": "1999-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0529-republic-of-ireland-v-northern-ireland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: friendly, 1999-05-29, Lansdowne Road, Dublin, attendance 12,100, referee Richards (Wales): Republic of Ireland 0-1 Northern Ireland. Scorer: Griffin 83'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0609-republic-of-ireland-v-macedonia-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-06-09",
+    "effective": "1999-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0609-republic-of-ireland-v-macedonia-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1999-06-09, Lansdowne Road, Dublin, attendance 28,108, referee Meier (Switzerland): Republic of Ireland 1-0 Macedonia. Scorer: Quinn 60'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0901-republic-of-ireland-v-fr-yugoslavia-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-01",
+    "effective": "1999-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0901-republic-of-ireland-v-fr-yugoslavia-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1999-09-01, Lansdowne Road, Dublin, attendance 31,400, referee Collina (Italy): Republic of Ireland 2-1 FR Yugoslavia. Scorers: Robbie Keane 54', Kennedy 69' (Ireland); Stankovic 61' (FR Yugoslavia). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0904-croatia-v-republic-of-ireland-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-04",
+    "effective": "1999-09-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0904-croatia-v-republic-of-ireland-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1999-09-04, Maksimir, Zagreb, attendance 30,000, referee Vega (Spain): Croatia 1-0 Republic of Ireland. Scorer: Suker 90+1'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-0909-malta-v-republic-of-ireland-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-09-09",
+    "effective": "1999-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-0909-malta-v-republic-of-ireland-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1999-09-09, National Stadium, Ta' Qali, attendance 4,018, referee Carpodean (Romania): Malta 2-3 Republic of Ireland. Scorers: Robbie Keane 13', Breen 20', Staunton 72' (Ireland); Said 61', Carabott 68' pen. (Malta). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1009-macedonia-v-republic-of-ireland-euro-2000-qualifying",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-10-09",
+    "effective": "1999-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1009-macedonia-v-republic-of-ireland-euro-2000-qualifying",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying Group 8, 1999-10-09, City Stadium, Skopje, attendance 6,000, referee Marin (Spain): Macedonia 1-1 Republic of Ireland. Scorers: Quinn 18' (Ireland); Stavrevski 90' (Macedonia). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1113-republic-of-ireland-v-turkey-euro-2000-play-off",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-11-13",
+    "effective": "1999-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1113-republic-of-ireland-v-turkey-euro-2000-play-off",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying play-off, first leg, 1999-11-13, Lansdowne Road, Dublin, attendance 33,610, referee Frisk (Sweden): Republic of Ireland 1-1 Turkey. Scorers: Robbie Keane 79' (Ireland); Havutcu 83' pen. (Turkey). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-1999-1117-turkey-v-republic-of-ireland-euro-2000-play-off",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1999-11-17",
+    "effective": "1999-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1999-1117-turkey-v-republic-of-ireland-euro-2000-play-off",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)"
+    ],
+    "notes": "R-248: UEFA Euro 2000 qualifying play-off, second leg, 1999-11-17, Bursa Ataturk Stadium, Bursa, attendance 19,900, referee Veissiere (France): Turkey 0-0 Republic of Ireland; 1-1 on aggregate, Turkey went through on away goals. No scorers. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0223-republic-of-ireland-v-czech-republic-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-02-23",
+    "effective": "2000-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0223-republic-of-ireland-v-czech-republic-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-02-23, Lansdowne Road, Dublin, attendance 30,543, referee Coue (France): Republic of Ireland 3-2 Czech Republic. Scorers: Rada own goal 16', Harte 44', Robbie Keane 87' (Ireland); Koller 4' and 35' (Czech Republic). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0426-republic-of-ireland-v-greece-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-04-26",
+    "effective": "2000-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0426-republic-of-ireland-v-greece-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-04-26, Lansdowne Road, Dublin, attendance 23,157, referee Dallas (Scotland): Republic of Ireland 0-1 Greece. Scorer: Lakis 15'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0604-republic-of-ireland-v-mexico-us-cup-2000",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-06-04",
+    "effective": "2000-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0604-republic-of-ireland-v-mexico-us-cup-2000",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: U.S. Cup 2000, 2000-06-04, Soldier Field, Chicago, attendance 36,469: Republic of Ireland 2-2 Mexico. Scorers: Dunne 60', Foley 71' (Ireland); Osorno 38', Sanchez 54' (Mexico). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0606-united-states-v-republic-of-ireland-us-cup-2000",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-06-06",
+    "effective": "2000-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0606-united-states-v-republic-of-ireland-us-cup-2000",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: U.S. Cup 2000, 2000-06-06, Foxboro Stadium, Foxborough, attendance 16,319, referee Archundia (Mexico): United States 1-1 Republic of Ireland. Scorers: Razov 68' (USA); Foley 31' (Ireland). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-0611-republic-of-ireland-v-south-africa-us-cup-2000",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-06-11",
+    "effective": "2000-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-0611-republic-of-ireland-v-south-africa-us-cup-2000",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: U.S. Cup 2000, 2000-06-11, Giants Stadium, East Rutherford, attendance 45,008, referee Badilla (Costa Rica): Republic of Ireland 2-1 South Africa. Scorers: McPhail 24', Quinn 80' (Ireland); McCarthy 14' (South Africa). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2000-1115-republic-of-ireland-v-finland-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2000-11-15",
+    "effective": "2000-11-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2000-1115-republic-of-ireland-v-finland-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2000-11-15, Lansdowne Road, Dublin, attendance 22,368, referee Durkin (England): Republic of Ireland 3-0 Finland. Scorers: Finnan 14', Kilbane 85', Staunton 90'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2001-0815-republic-of-ireland-v-croatia-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2001-08-15",
+    "effective": "2001-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2001-0815-republic-of-ireland-v-croatia-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2001-08-15, Lansdowne Road, Dublin, attendance 27,000, referee Schluchter (Switzerland): Republic of Ireland 2-2 Croatia. Scorers: Duff 20', Morrison 77' (Ireland); Vugrinec 80', Suker 90' pen. (Croatia). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0213-republic-of-ireland-v-russia-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-02-13",
+    "effective": "2002-02-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0213-republic-of-ireland-v-russia-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-02-13, Lansdowne Road, Dublin, attendance 44,000, referee Gallagher (England): Republic of Ireland 2-0 Russia. Scorers: Steven Reid 3', Robbie Keane 20'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0327-republic-of-ireland-v-denmark-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-03-27",
+    "effective": "2002-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0327-republic-of-ireland-v-denmark-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-03-27, Lansdowne Road, Dublin, attendance 42,000, referee Lawlor (Wales): Republic of Ireland 3-0 Denmark. Scorers: Harte 19', Robbie Keane 54', Morrison 90'. No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0416-republic-of-ireland-v-united-states-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-04-16",
+    "effective": "2002-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0416-republic-of-ireland-v-united-states-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-04-16, Lansdowne Road, Dublin, attendance 39,000, referee Leuba (Switzerland): Republic of Ireland 2-1 United States. Scorers: Kinsella 19', Doherty 54' (Ireland); Pope 34' (USA). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-0516-republic-of-ireland-v-nigeria-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-05-16",
+    "effective": "2002-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-0516-republic-of-ireland-v-nigeria-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(2000%E2%80%932019)"
+    ],
+    "notes": "R-248: friendly, 2002-05-16, Lansdowne Road, Dublin, attendance 42,652, referee Costa (Portugal): Republic of Ireland 1-2 Nigeria. Scorers: Steven Reid 69' (Ireland); Aghahowa 13', Sodje 47' (Nigeria). No line-ups printed on the results page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
   }
 ]
