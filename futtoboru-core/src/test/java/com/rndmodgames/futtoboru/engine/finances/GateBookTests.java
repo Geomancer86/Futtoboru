@@ -109,4 +109,32 @@ public class GateBookTests extends BaseTest {
         assertFalse(awayRow.home());
         assertEquals(0, m.getGuarantee().compareTo(awayRow.net()), "the visitors' net is what they were paid");
     }
+
+    /** QOL-13: a League gate taken at home is in the book with its competition; away, unplayed or neutral it is not. */
+    @Test
+    void aLeagueGateTakenAtHomeIsInTheBook() {
+        com.rndmodgames.futtoboru.engine.EngineTestWorld world =
+                new com.rndmodgames.futtoboru.engine.EngineTestWorld(application, 2);
+        Club home = world.club(0);
+        Club away = world.club(1);
+        Match played = world.leagueMatch(home, away);
+        played.setCompetitionId(world.league.getId());
+        com.rndmodgames.futtoboru.engine.EngineTestWorld.score(played, 2, 0);
+        played.setMatchRevenue(new BigDecimal("55.00"));
+        Match unplayed = world.leagueMatch(away, home);
+        Match neutral = world.leagueMatch(home, away);
+        com.rndmodgames.futtoboru.engine.EngineTestWorld.score(neutral, 1, 1);
+        neutral.setVenue("kennington-oval");
+
+        List<GateBook.Row> rows = GateBook.of(world.game, home).rows();
+        assertEquals(1, rows.size(), "only the League gate taken at home");
+        GateBook.Row row = rows.get(0);
+        assertEquals(played.getId(), row.matchId());
+        assertEquals(Match.LEAGUE_MATCH, row.matchType());
+        assertEquals(world.league.getId(), row.competitionId());
+        assertFalse(row.friendly());
+        assertEquals(0, new BigDecimal("55.00").compareTo(row.gate()));
+        assertTrue(GateBook.of(world.game, away).rows().isEmpty(), "no gate for the visitors, none unplayed");
+        assertFalse(unplayed.getIsPlayed() != null && unplayed.getIsPlayed());
+    }
 }

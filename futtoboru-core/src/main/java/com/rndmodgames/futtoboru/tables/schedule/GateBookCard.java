@@ -1,6 +1,11 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
@@ -12,6 +17,8 @@ import com.rndmodgames.futtoboru.engine.finances.GatePrice;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
+import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -19,7 +26,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * FC-01c: the gate book on the Schedule screen: for each friendly of the club, newest first, the expected gate fixed
  * at agreement and, once played, what was taken, what the visitors were paid and the net. Reads {@link GateBook}
- * only; the screen changes nothing.
+ * only; the screen changes nothing. QOL-13: League and Cup gates are in the book too; a click on Date or Gate sorts
+ * it, a competition box filters it (the shared {@link ListControls}, the data work {@link GateBookData}).
  */
 final class GateBookCard {
 
@@ -78,7 +86,43 @@ final class GateBookCard {
         return pence == Math.rint(pence) ? Long.toString((long) pence) : Double.toString(pence);
     }
 
-    static VisTable build(SaveGame save, Club club, ShellSkin skin, Runnable refresh) {
+    /**
+     * QOL-13: the gate book's sort (date, gate) and competition filter, kept by the Schedule screen for the session.
+     */
+    static final class View {
+        final ListControls<GateBookData.Column> sort = new ListControls<>(GateBookData.Column.DATE,
+                GateBookData::defaultDescending, false);
+        /** the competition shown, null = every one */
+        String competition;
+    }
+
+    /** QOL-13: the competition a line of the book belongs to, as the filter names it. */
+    static String competitionOf(SaveGame save, GateBook.Row row) {
+        String name = row.friendly() || save == null ? null : HomeDashboard.competitionName(save, row.competitionId());
+        return name != null ? name : LanguageModLoader.getValue(row.friendly() ? "list_filter_friendly" : "unknown");
+    }
+
+    /**
+     * QOL-13: every competition the club plays this season (its fixtures, played or to come) and friendlies: the
+     * filter offers a cup before its first home gate, and then says the book has none.
+     */
+    private static List<String> competitionsOf(SaveGame save, Club club) {
+        List<String> out = new ArrayList<>();
+        List<Match> all = new ArrayList<>(club.getScheduledMatches());
+        all.addAll(club.getPlayedMatches());
+        for (Match m : all) {
+            if (m != null && !FriendlyArranger.isFriendly(m) && m.getCompetitionId() != null) {
+                String name = HomeDashboard.competitionName(save, m.getCompetitionId());
+                if (name != null && !out.contains(name)) {
+                    out.add(name);
+                }
+            }
+        }
+        out.add(LanguageModLoader.getValue("list_filter_friendly"));
+        return out;
+    }
+
+    static VisTable build(SaveGame save, Club club, ShellSkin skin, Runnable refresh, View view) {
         VisTable card = MonthView.card("gate_book_title", skin);
         addPrices(card, save, club, refresh);
         GateBook.Page page = GateBook.of(save, club);
@@ -88,12 +132,54 @@ final class GateBookCard {
             card.add(none).left().row();
             return card;
         }
+        List<GateBookData.Row<GateBook.Row>> all = new ArrayList<>();
         for (GateBook.Row row : page.rows()) {
+            BigDecimal gate = row.gate();
+            all.add(new GateBookData.Row<>(row, row.date(),
+                    gate == null ? 0 : gate.movePointRight(2).setScale(0, java.math.RoundingMode.HALF_UP).longValue(),
+                    competitionOf(save, row)));
+        }
+        Runnable redraw = refresh != null ? refresh : () -> { };
+        // QOL-13: the filter row (competition) and the sortable headings over the lines
+        List<String> competitions = competitionsOf(save, club);
+        for (String c : GateBookData.competitions(all)) {
+            if (!competitions.contains(c)) {
+                competitions.add(c);
+            }
+        }
+        if (view.competition != null && !competitions.contains(view.competition)) {
+            view.competition = null;
+        }
+        List<String> names = new ArrayList<>();
+        names.add(LanguageModLoader.getValue("list_filter_every_competition"));
+        names.addAll(competitions);
+        VisTable bar = ListControls.bar();
+        VisSelectBox<String> box = ListControls.choice(bar, "list_filter_competition", names,
+                view.competition == null ? 0 : competitions.indexOf(view.competition) + 1,
+                i -> view.competition = i == 0 ? null : competitions.get(i - 1), redraw);
+        bar.getCell(box).width(UiTheme.size("col.label"));
+        card.add(bar).left().padBottom(UiTheme.space("xs")).row();
+        VisTable heads = new VisTable(true);
+        heads.add(view.sort.heading("history_date", GateBookData.Column.DATE, redraw)).left();
+        heads.add(view.sort.heading("gate_book_col_gate", GateBookData.Column.GATE, redraw)).left()
+                .padLeft(UiTheme.space("md"));
+        card.add(heads).left().padBottom(UiTheme.space("xs")).row();
+        List<GateBookData.Row<GateBook.Row>> shown = GateBookData.apply(all, view.sort.column(),
+                view.sort.descending(), view.competition);
+        if (shown.isEmpty()) {
+            card.add(ListControls.noneLine("gate_book_filter_none")).growX().minWidth(UiTheme.space("none")).row();
+            return card;
+        }
+        for (GateBookData.Row<GateBook.Row> r : shown.subList(0, Math.min(shown.size(), GateBook.MAX_ROWS))) {
+            GateBook.Row row = r.ref();
             VisTable lines = new VisTable();
             lines.defaults().left();
-            VisLabel head = new VisLabel(LanguageModLoader.format(
-                    row.home() ? "gate_book_head_home" : "gate_book_head_away",
-                    FriendlyArranger.formatDate(row.date()), row.opponent()));
+            VisLabel head = new VisLabel(row.friendly()
+                    ? LanguageModLoader.format(row.home() ? "gate_book_head_home" : "gate_book_head_away",
+                            FriendlyArranger.formatDate(row.date()), row.opponent())
+                    : LanguageModLoader.format("gate_book_head_competition", FriendlyArranger.formatDate(row.date()),
+                            row.opponent(), r.competition()));
+            head.setName("gate-line");
             head.setWrap(true);
             lines.add(head).growX().minWidth(UiTheme.space("none")).row();
             if (row.expected() != null && row.home()) {
@@ -104,7 +190,10 @@ final class GateBookCard {
                 lines.add(small(LanguageModLoader.format("gate_price_charged", Money.format(row.charged())),
                         "text.secondary")).growX().minWidth(UiTheme.space("none")).row();
             }
-            if (row.played()) {
+            if (row.played() && !row.friendly()) {
+                lines.add(small(LanguageModLoader.format("gate_book_taken", Money.format(row.taken())),
+                        "text.secondary")).growX().minWidth(UiTheme.space("none")).row();
+            } else if (row.played()) {
                 String text = row.home()
                         ? LanguageModLoader.format("gate_book_played", Money.format(row.taken()),
                                 Money.format(row.visitors()), Money.format(row.net()))

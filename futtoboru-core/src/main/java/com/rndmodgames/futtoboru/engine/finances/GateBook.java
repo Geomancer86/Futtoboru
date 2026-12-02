@@ -22,7 +22,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * FC-01c: the gate book. A forecast of what a fixture should bring at the gate, fixed when the fixture is agreed
  * ({@link #fix}, kept on {@link Match#getExpectedGate()} and never changed after), and the read-out of the book:
- * for each friendly the expected gate, what was taken, what the visitors were paid and the net (G-13).
+ * for each friendly the expected gate, what was taken, what the visitors were paid and the net (G-13); QOL-13: and
+ * every League and Cup gate the club took at its own ground, so the book can be filtered by competition.
  * The forecast reads the existing gate model of {@code MatchScheduler.checkClubSheduledMatches}: the home club sells
  * tickets on the days up to the match ({@link #SELLING_DAYS}), between a minimum and a maximum a day, at the
  * standing's admission, never more than the crowd a friendly draws. AI clubs keep the same book (D31): the page is
@@ -32,18 +33,39 @@ public final class GateBook {
 
     /** The home club sells tickets from seven days before the match: eight selling days with the day itself. */
     public static final int SELLING_DAYS = 8;
-    /** The most rows the page lists, newest first. */
+    /** The most rows the card lists (after its sort and filter, QOL-13). */
     public static final int MAX_ROWS = 12;
 
     private GateBook() {
     }
 
-    /** One line of the book. {@code taken}, {@code visitors} and {@code net} are null until the match is played. */
+    /**
+     * One line of the book. {@code taken}, {@code visitors} and {@code net} are null until the match is played.
+     * QOL-13: {@code matchType} ({@link Match#FRIENDLY_MATCH}, league or cup) and the competition's id (null for a
+     * friendly).
+     */
     public record Row(Long matchId, LocalDateTime date, String opponent, boolean home, ExpectedGate expected,
-            BigDecimal taken, BigDecimal visitors, BigDecimal net, BigDecimal charged) {
+            BigDecimal taken, BigDecimal visitors, BigDecimal net, BigDecimal charged, int matchType,
+            Long competitionId) {
 
         public boolean played() {
             return net != null;
+        }
+
+        public boolean friendly() {
+            return matchType == Match.FRIENDLY_MATCH;
+        }
+
+        /** QOL-13: what came in once played, else the middle of the expected gate; zero without either. */
+        public BigDecimal gate() {
+            if (played()) {
+                return home && taken != null ? taken : net;
+            }
+            if (expected != null && expected.getLow() != null && expected.getHigh() != null) {
+                return expected.getLow().add(expected.getHigh()).divide(BigDecimal.valueOf(2), 2,
+                        java.math.RoundingMode.HALF_UP);
+            }
+            return BigDecimal.ZERO;
         }
     }
 
@@ -162,7 +184,10 @@ public final class GateBook {
         return forecast(game, probe, today);
     }
 
-    /** The club's gate book: its friendlies, played or agreed, newest first. */
+    /**
+     * The club's gate book, newest first: its friendlies, played or agreed, and (QOL-13) the League and Cup matches
+     * it played at its own ground. Every line: the card keeps {@link #MAX_ROWS} after its sort and filter.
+     */
     public static Page of(SaveGame game, Club club) {
         List<Row> rows = new ArrayList<>();
         if (game == null || club == null || club.getId() == null) {
@@ -173,15 +198,19 @@ public final class GateBook {
         all.addAll(club.getScheduledMatches());
         all.addAll(club.getPlayedMatches());
         for (Match m : all) {
-            if (m == null || m.getId() == null || !seen.add(m.getId()) || !FriendlyArranger.isFriendly(m)
-                    || m.getMatchDateTime() == null || !FriendlyArranger.isClubFixture(club, m)) {
+            if (m == null || m.getId() == null || !seen.add(m.getId()) || m.getMatchDateTime() == null
+                    || !FriendlyArranger.isClubFixture(club, m)) {
                 continue;
             }
+            boolean friendly = FriendlyArranger.isFriendly(m);
             boolean played = Boolean.TRUE.equals(m.getIsPlayed());
+            boolean home = club.getId().equals(m.getHomeClubId());
+            if (!friendly && (!played || !home || m.getVenue() != null)) {
+                continue; // QOL-13: a League or Cup gate once taken, at the club's own ground
+            }
             if (!played && m.getExpectedGate() == null) {
                 continue;
             }
-            boolean home = club.getId().equals(m.getHomeClubId());
             Club other = game.getClubById(home ? m.getAwayClubId() : m.getHomeClubId());
             BigDecimal visitors = null;
             BigDecimal taken = null;
@@ -195,9 +224,11 @@ public final class GateBook {
                 net = home ? gate.subtract(paid) : paid;
             }
             rows.add(new Row(m.getId(), m.getMatchDateTime(), other != null ? other.getName() : "", home,
-                    m.getExpectedGate(), taken, visitors, net, charged));
+                    m.getExpectedGate(), taken, visitors, net, charged,
+                    friendly || m.getMatchType() == null ? Match.FRIENDLY_MATCH : m.getMatchType(),
+                    friendly ? null : m.getCompetitionId()));
         }
         rows.sort(Comparator.comparing(Row::date).reversed());
-        return new Page(rows.size() > MAX_ROWS ? new ArrayList<>(rows.subList(0, MAX_ROWS)) : rows);
+        return new Page(rows);
     }
 }

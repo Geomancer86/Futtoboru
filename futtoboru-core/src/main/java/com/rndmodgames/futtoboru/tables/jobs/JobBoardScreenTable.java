@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import java.math.BigDecimal;
+import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
@@ -13,17 +15,22 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.club.Cards;
+import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Column;
+import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Row;
+import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -37,11 +44,20 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@link Money#format}, the deadline as a date, and for a post the player applied to the state of his
  * application (one per post) instead of Apply.
  *
+ * <p>QOL-13: a division column and the wage in words; a click on Club, Division or Salary sorts, a filter row keeps
+ * one division and, when ticked, only the posts he can still apply for (the shared {@link ListControls}, the data
+ * work {@link JobBoardData}); the choices stay for the session.
+ *
  * @author Geomancer86
  */
 public class JobBoardScreenTable extends VisTable {
 
-    private static final int COLUMNS = 6;
+    private static final int COLUMNS = 7;
+
+    /** QOL-13: sort and filter, kept while the screen lives (the session) */
+    private final ListControls<Column> controls = new ListControls<>(null, JobBoardData::defaultDescending, false);
+    private String division;
+    private boolean canApplyOnly;
 
     Game game;
     SaveGame currentGame;
@@ -95,29 +111,81 @@ public class JobBoardScreenTable extends VisTable {
             return;
         }
 
-        // Header
-        jobsListTable.row();
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_salary"))).width(UiTheme.size("col.number"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.number"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.label"));
-        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
-        jobsListTable.row();
-        jobsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
-
+        // QOL-13: the openings as rows of the pure list data
         Person owner = currentGame.getOwner();
+        List<Row<JobOpening>> all = new ArrayList<>();
+        List<Long> salaries = new ArrayList<>();
         for (JobOpening job : jobs) {
             Club club = currentGame.getClubById(job.getClubId());
             Profession profession = ((Futtoboru) game).getSession().database().getProfessionById(job.getProfessionId());
             if (club == null || profession == null) {
                 continue;
             }
+            League league = CommitteeManager.leagueOf(currentGame, club);
+            String division = league != null && league.getName() != null ? league.getName()
+                    : LanguageModLoader.getValue("jobs_no_division");
+            int level = league != null && league.getLevel() != null ? league.getLevel() : Integer.MAX_VALUE;
+            long pence = pence(job.getSalary());
+            boolean canApply = owner == null || jobManager.getApplicationFor(owner, job) == null;
+            all.add(new Row<>(job, club.getName(), division, level, pence, canApply));
+            salaries.add(pence);
+        }
+        List<String> divisions = JobBoardData.divisions(all);
+        if (division != null && !divisions.contains(division)) {
+            division = null;
+        }
+
+        // QOL-13: the filter row (division, posts I can apply for), remembered for the session
+        Runnable refresh = this::updateDynamicComponents;
+        VisTable bar = ListControls.bar();
+        List<String> names = new ArrayList<>();
+        names.add(LanguageModLoader.getValue("jobs_filter_every_division"));
+        names.addAll(divisions);
+        ListControls.choice(bar, "jobs_filter_division", names,
+                division == null ? 0 : divisions.indexOf(division) + 1,
+                i -> division = i == 0 ? null : divisions.get(i - 1), refresh);
+        ListControls.check(bar, "jobs_filter_can_apply", canApplyOnly, on -> canApplyOnly = on, refresh);
+        jobsListTable.row();
+        jobsListTable.add(bar).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
+
+        // Header: club, division and wage sort
+        jobsListTable.row();
+        jobsListTable.add(controls.heading("table_club", Column.CLUB, refresh)).width(UiTheme.size("col.wide"));
+        jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.label"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.number"));
+        jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.number"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.label"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
+        jobsListTable.row();
+        jobsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
+
+        List<Row<JobOpening>> shown = JobBoardData.apply(all, controls.column(), controls.descending(), division,
+                canApplyOnly);
+        if (shown.isEmpty()) {
+            jobsListTable.row();
+            jobsListTable.add(ListControls.noneLine("jobs_filter_none")).colspan(COLUMNS).left()
+                    .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+            return;
+        }
+        for (Row<JobOpening> r : shown) {
+            JobOpening job = r.ref();
+            Club club = currentGame.getClubById(job.getClubId());
+            Profession profession = ((Futtoboru) game).getSession().database().getProfessionById(job.getProfessionId());
 
             jobsListTable.row();
-            jobsListTable.add(new VisLabel(club.getName())).width(UiTheme.size("col.wide"));
-            jobsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.label"));
-            jobsListTable.add(new VisLabel(Money.format(job.getSalary()))).width(UiTheme.size("col.number"));
+            VisLabel clubName = new VisLabel(club.getName());
+            clubName.setName("job-row");
+            jobsListTable.add(clubName).width(UiTheme.size("col.wide"));
+            VisLabel divisionName = new VisLabel(r.division());
+            divisionName.setEllipsis(true);
+            jobsListTable.add(divisionName).width(UiTheme.size("col.label"));
+            jobsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.number"));
+            // QOL-13: the wage in words against the board, the figure after it
+            String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
+                    salaries)]);
+            jobsListTable.add(new VisLabel(LanguageModLoader.format("jobs_wage_line", word,
+                    Money.format(job.getSalary())))).width(UiTheme.size("col.wide"));
             jobsListTable.add(new VisLabel(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.number"));
             jobsListTable.add(new VisLabel(job.getApplicationDeadline() != null
                     ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
@@ -148,6 +216,11 @@ public class JobBoardScreenTable extends VisTable {
             }
             jobsListTable.add(applyButton).width(UiTheme.size("col.number"));
         }
+    }
+
+    /** QOL-13: a salary in pence (the figure behind its wage word); 0 when unknown. */
+    static long pence(BigDecimal salary) {
+        return salary == null ? 0 : salary.movePointRight(2).setScale(0, java.math.RoundingMode.HALF_UP).longValue();
     }
 
     private void apply(Long jobId, Club club, Profession profession) {
