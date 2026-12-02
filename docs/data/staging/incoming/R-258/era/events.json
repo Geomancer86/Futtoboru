@@ -1,0 +1,738 @@
+[
+ {
+  "id": "press-20031231-argentina-clausura-2003-river-plate-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-argentina-clausura-2003-river-plate-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2002-03_(Argentina)"
+  ],
+  "notes": "R-258: Clausura 2003: champion River Plate, runner-up Boca Juniors; top scorer Luciano Figueroa 17. River Plate 33rd title overall as printed; no dates for the tournament alone (season 26 July 2002 in the text, 28 July in the infobox, to 6 July 2003); no deductions mentioned; Boca Juniors second in the table, the page does not call it runner-up. Final table (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 13-4-2 43:18 43; 2. Boca Juniors 19 12-3-4 36:23 39; 3. Vélez Sarsfield 19 12-2-5 27:12 38; 4. Rosario Central 19 10-7-2 40:18 37; 5. Olimpo 19 9-4-6 22:17 31; 6. Colón 19 7-8-4 19:14 29; 7. San Lorenzo 19 8-5-6 27:28 29; 8. Estudiantes (LP) 19 7-7-5 24:18 28; 9. Nueva Chicago 19 7-5-7 29:33 26; 10. Gimnasia y Esgrima (LP) 19 7-5-7 21:26 26; 11. Racing Club 19 6-7-6 26:24 25; 12. Lanús 19 7-4-8 27:29 25; 13. Banfield 19 6-5-8 18:20 23; 14. Arsenal 19 4-10-5 12:13 22; 15. Newell's Old Boys 19 5-7-7 21:26 22; 16. Talleres (C) 19 5-6-8 23:26 21; 17. Independiente 19 4-6-9 13:25 18; 18. Unión 19 4-5-10 18:29 17; 19. Chacarita Juniors 19 2-5-12 11:24 11; 20. Huracán 19 1-3-15 12:46 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031231-argentina-apertura-2003-boca-juniors-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-argentina-apertura-2003-boca-juniors-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2003-04_(Argentina)"
+  ],
+  "notes": "R-258: Apertura 2003: champion Boca Juniors, runner-up San Lorenzo; top scorer Ernesto Farías 12. no dates or decider printed; second in the table San Lorenzo (the page does not call it runner-up); Chacarita Juniors had 3 points deducted at the end for disturbances in round 5, as printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 11-6-2 31:11 39; 2. San Lorenzo 19 11-3-5 26:13 36; 3. Banfield 19 9-5-5 27:18 32; 4. Quilmes 19 8-7-4 20:13 31; 5. Rosario Central 19 8-7-4 28:26 31; 6. Newell's Old Boys 19 7-8-4 27:20 29; 7. Arsenal 19 6-8-5 18:16 26; 8. River Plate 19 7-5-7 23:24 26; 9. Colón 19 5-9-5 23:24 24; 10. Talleres (C) 19 6-6-7 27:30 24; 11. Estudiantes (LP) 19 6-5-8 18:20 23; 12. Racing Club 19 4-10-5 23:23 22; 13. Lanús 19 4-10-5 21:23 22; 14. Independiente 19 5-7-7 15:19 22; 15. Vélez Sarsfield 19 5-7-7 20:28 22; 16. Chacarita Juniors 19 5-9-5 20:19 21; 17. Gimnasia y Esgrima (LP) 19 5-6-8 14:22 21; 18. Olimpo 19 5-5-9 17:23 20; 19. Atlético de Rafaela 19 3-8-8 19:28 17; 20. Nueva Chicago 19 2-5-12 14:31 11 [checked in code (3 points a win, draws 1); flags (kept as printed): Chacarita Juniors: printed 21 points, 3W+D=24]"
+ },
+ {
+  "id": "press-20041231-argentina-clausura-2004-river-plate-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-31",
+  "effective": "2004-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041231-argentina-clausura-2004-river-plate-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2003-04_(Argentina)"
+  ],
+  "notes": "R-258: Clausura 2004: champion River Plate, runner-up Boca Juniors; top scorer Rolando Zárate 13. no dates or decider printed; second in the table Boca Juniors (the page does not call it runner-up); no footnotes. Final table (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 12-4-3 41:21 40; 2. Boca Juniors 19 10-6-3 34:17 36; 3. Talleres (C) 19 10-5-4 30:19 35; 4. Banfield 19 9-5-5 27:17 32; 5. Vélez Sarsfield 19 9-4-6 31:21 31; 6. Quilmes 19 7-8-4 21:16 29; 7. Arsenal 19 7-8-4 21:22 29; 8. Racing Club 19 8-4-7 29:29 28; 9. San Lorenzo 19 6-8-5 18:16 26; 10. Atlético de Rafaela 19 7-5-7 25:24 26; 11. Colón 19 7-4-8 20:26 25; 12. Newell's Old Boys 19 4-10-5 28:25 22; 13. Independiente 19 5-7-7 21:27 22; 14. Estudiantes (LP) 19 5-6-8 19:29 21; 15. Lanús 19 5-5-9 21:27 20; 16. Olimpo 19 4-7-8 18:28 19; 17. Gimnasia y Esgrima (LP) 19 3-8-8 21:26 17; 18. Nueva Chicago 19 2-11-6 18:27 17; 19. Chacarita Juniors 19 3-8-8 21:34 17; 20. Rosario Central 19 2-7-10 16:29 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041231-argentina-apertura-2004-newell-s-old-boys-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-31",
+  "effective": "2004-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041231-argentina-apertura-2004-newell-s-old-boys-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2004-05_(Argentina)"
+  ],
+  "notes": "R-258: Apertura 2004: champion Newell's Old Boys, runner-up Vélez Sarsfield; top scorer Lisandro López 12. no dates for the tournament alone (season 13 August 2004 to 3 July 2005); no decider or deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Newell's Old Boys 19 10-6-3 22:11 36; 2. Vélez Sarsfield 19 10-4-5 21:16 34; 3. River Plate 19 9-6-4 28:19 33; 4. Estudiantes (LP) 19 7-9-3 22:14 30; 5. San Lorenzo 19 8-6-5 29:22 30; 6. Rosario Central 19 8-6-5 19:15 30; 7. Colón 19 7-6-6 24:22 27; 8. Boca Juniors 19 7-5-7 22:16 26; 9. Banfield 19 6-8-5 24:22 26; 10. Racing Club 19 8-2-9 23:22 26; 11. Lanús 19 6-8-5 25:26 26; 12. Gimnasia y Esgrima (LP) 19 6-7-6 16:23 25; 13. Arsenal 19 5-9-5 17:16 24; 14. Quilmes 19 6-6-7 14:18 24; 15. Independiente 19 6-5-8 23:26 23; 16. Argentinos Juniors 19 6-4-9 17:18 22; 17. Almagro 19 4-10-5 15:18 22; 18. Olimpo 19 4-5-10 21:29 17; 19. Instituto 19 2-8-9 16:30 14; 20. Huracán (TA) 19 2-6-11 19:34 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20051231-argentina-clausura-2005-velez-sarsfield-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-31",
+  "effective": "2005-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051231-argentina-clausura-2005-velez-sarsfield-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2004-05_(Argentina)"
+  ],
+  "notes": "R-258: Clausura 2005: champion Vélez Sarsfield, runner-up Banfield; top scorer Mariano Pavone 16. no dates for the tournament alone (season ended 3 July 2005); no decider or deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 11-6-2 32:14 39; 2. Banfield 19 10-3-6 25:16 33; 3. Racing Club 19 9-5-5 25:17 32; 4. Estudiantes (LP) 19 8-7-4 28:23 31; 5. Rosario Central 19 8-7-4 27:24 31; 6. Arsenal 19 8-6-5 27:22 30; 7. Gimnasia y Esgrima (LP) 19 9-2-8 25:25 29; 8. Lanús 19 7-7-5 36:27 28; 9. Instituto 19 8-4-7 32:30 28; 10. River Plate 19 8-3-8 31:29 27; 11. Colón 19 6-8-5 30:23 26; 12. Independiente 19 6-8-5 29:26 26; 13. Olimpo 19 7-5-7 18:22 26; 14. Newell's Old Boys 19 5-9-5 22:21 24; 15. Boca Juniors 19 6-4-9 26:30 22; 16. San Lorenzo 19 6-4-9 23:29 22; 17. Argentinos Juniors 19 5-6-8 28:30 21; 18. Quilmes 19 5-5-9 16:23 20; 19. Almagro 19 3-4-12 22:44 13; 20. Huracán (TA) 19 0-5-14 12:42 5 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 514 differs from sum GA 517]"
+ },
+ {
+  "id": "press-20051231-argentina-apertura-2005-boca-juniors-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-31",
+  "effective": "2005-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051231-argentina-apertura-2005-boca-juniors-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2005-06_(Argentina)"
+  ],
+  "notes": "R-258: Apertura 2005: champion Boca Juniors, runner-up Gimnasia y Esgrima (LP); top scorer Javier Cámpora 13. Boca Juniors' 27th title as printed; no dates for the tournament alone (season 5 August 2005 to 14 May 2006); no decider; Gimnasia y Esgrima (LP) second in the table (page does not call it runner-up); the printed rows for Banfield (28 points, 5-13-1) and River Plate (21 played) are kept as printed and fail the checks. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 12-4-3 36:17 40; 2. Gimnasia y Esgrima (LP) 19 11-4-4 28:19 37; 3. Vélez Sarsfield 19 10-3-6 26:16 33; 4. Independiente 19 8-8-3 34:22 32; 5. Banfield 19 5-13-1 25:15 28; 6. River Plate 21 10-4-7 31:22 34; 7. Estudiantes (LP) 19 8-4-7 23:22 28; 8. Argentinos Juniors 19 8-4-7 19:20 28; 9. San Lorenzo 19 8-4-7 33:39 28; 10. Colón 19 7-5-7 28:27 26; 11. Racing Club 19 7-4-8 28:27 25; 12. Olimpo 19 5-8-6 19:23 23; 13. Lanús 19 5-8-6 21:31 23; 14. Arsenal 19 5-7-7 23:24 22; 15. Rosario Central 19 5-7-7 20:29 22; 16. Newell's Old Boys 19 5-5-9 25:27 20; 17. Quilmes 19 4-7-8 20:27 19; 18. Gimnasia y Esgrima (J) 19 3-9-7 23:30 18; 19. Tiro Federal 19 4-3-12 22:31 15; 20. Instituto 19 2-9-8 11:27 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061231-argentina-clausura-2006-boca-juniors-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-argentina-clausura-2006-boca-juniors-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2005-06_(Argentina)"
+  ],
+  "notes": "R-258: Clausura 2006: champion Boca Juniors, runner-up Lanús; top scorer Gonzalo Vargas 12. Boca Juniors' 28th title as printed; no dates for the tournament alone (season ended 14 May 2006); no title decider (the Promociones section is about relegation play-offs); Lanús second in the table (page does not call it runner-up). Final table (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 13-4-2 37:12 43; 2. Lanús 19 10-5-4 26:15 35; 3. River Plate 19 9-7-3 39:23 34; 4. Gimnasia y Esgrima (J) 19 10-3-6 26:16 33; 5. Gimnasia y Esgrima (LP) 19 9-5-5 31:22 32; 6. Newell's Old Boys 19 8-7-4 27:18 31; 7. Banfield 19 10-1-8 28:22 31; 8. San Lorenzo 19 7-7-5 15:14 28; 9. Olimpo 19 7-5-7 22:22 26; 10. Vélez Sarsfield 19 5-10-4 19:17 25; 11. Estudiantes (LP) 19 6-6-7 25:31 24; 12. Independiente 19 6-5-8 18:18 23; 13. Rosario Central 19 5-8-6 15:17 23; 14. Argentinos Juniors 19 5-7-7 26:28 22; 15. Arsenal 19 5-7-7 17:20 22; 16. Colón 19 5-5-9 18:26 20; 17. Quilmes 19 5-5-9 15:28 20; 18. Racing Club 19 5-4-10 14:24 19; 19. Instituto 19 3-4-12 16:37 13; 20. Tiro Federal 19 3-3-13 15:39 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061213-argentina-apertura-2006-estudiantes-lp-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-13",
+  "effective": "2006-12-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061213-argentina-apertura-2006-estudiantes-lp-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2006-07_(Argentina)"
+  ],
+  "notes": "R-258: Apertura 2006: champion Estudiantes (LP), runner-up Boca Juniors; top scorer Mauro Zárate and Rodrigo Palacio 12 each. Estudiantes (LP) and Boca Juniors both finished on 44 points; play-off Boca Juniors 1-2 Estudiantes (LP), estadio José Amalfitani, 13 December 2006, 17:10 (as printed); Estudiantes' 4th title in the professional era, 5th overall as printed; no footnotes on the Apertura table. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Estudiantes (LP) 19 14-2-3 35:12 44; 2. Boca Juniors 19 14-2-3 41:17 44; 3. River Plate 19 11-5-3 33:17 38; 4. Independiente 19 10-2-7 33:24 32; 5. Arsenal 19 9-5-5 26:22 32; 6. Lanús 19 9-4-6 26:24 31; 7. Vélez Sarsfield 19 8-6-5 25:18 30; 8. Rosario Central 19 8-4-7 28:22 28; 9. San Lorenzo 19 8-4-7 30:33 28; 10. Racing Club 19 7-5-7 22:19 26; 11. Gimnasia y Esgrima (J) 19 8-2-9 19:19 26; 12. Belgrano 19 6-5-8 18:24 23; 13. Gimnasia y Esgrima (LP) 19 7-2-10 21:40 23; 14. Nueva Chicago 19 6-4-9 20:32 22; 15. Banfield 19 4-8-7 21:26 20; 16. Argentinos Juniors 19 5-5-9 22:28 20; 17. Colón 19 5-3-11 20:34 18; 18. Godoy Cruz 19 3-8-8 19:26 17; 19. Newell's Old Boys 19 3-7-9 21:28 16; 20. Quilmes 19 2-3-14 23:38 9 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031130-brazil-brasileiro-2003-serie-a-cruzeiro-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-30",
+  "effective": "2003-11-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031130-brazil-brasileiro-2003-serie-a-cruzeiro-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2003_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-258: Brasileiro 2003 Série A: champion Cruzeiro, runner-up Santos; top scorer Dimba (Goiás) 31. Cruzeiro's 2nd title as printed; round-robin of 24 clubs, 46 rounds, 29 March to 14 December 2003; title decided on 30 November 2003 (round 44): Cruzeiro 2-1 Paysandu, Mineirão, Belo Horizonte (Zinho 6', Mota 73' for Cruzeiro; Aldrovani 90' for Paysandu); relegated Fortaleza and Bahia (infobox lists both, table marks Bahia); footnotes as printed: Ponte Preta fielded the player Roberto irregularly in rounds 1 and 2 (v Internacional, Juventude) and lost those points, Internacional gaining 2 and Juventude 3; Paysandu fielded Júnior Amorim and Aldrovani irregularly and lost 8 points, said to pass to Ponte Preta (3), São Caetano (3), Corinthians (2) and Fluminense (2), which add to 10 not 8 (the page is inconsistent); tie-break order wins, goal difference, goals for, head-to-head, draw. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Cruzeiro 46 31-7-8 102:47 100; 2. Santos 46 25-12-9 93:60 87; 3. São Paulo 46 22-12-12 81:67 78; 4. São Caetano 46 19-14-13 53:37 74; 5. Coritiba 46 21-10-15 67:58 73; 6. Internacional 46 20-10-16 59:57 72; 7. Atlético Mineiro 46 19-15-12 76:62 72; 8. Flamengo 46 18-12-16 66:73 66; 9. Goiás 46 18-11-17 78:63 65; 10. Paraná 46 18-11-17 85:75 65; 11. Figueirense 46 17-14-15 62:54 65; 12. Atlético Paranaense 46 17-10-19 67:72 61; 13. Guarani 46 17-10-19 64:72 61; 14. Criciúma 46 17-9-20 57:69 60; 15. Corinthians 46 15-12-19 61:63 59; 16. Vitória 46 15-11-20 50:64 56; 17. Vasco da Gama 46 13-15-18 57:69 54; 18. Juventude 46 12-14-20 55:70 53; 19. Fluminense 46 13-11-22 52:77 52; 20. Grêmio 46 13-11-22 54:68 50; 21. Ponte Preta 46 11-18-17 63:73 50; 22. Paysandu 46 15-12-19 74:77 49; 23. Fortaleza 46 12-13-21 58:74 49; 24. Bahia 46 12-10-24 59:92 46 [checked in code (3 points a win, draws 1); flags (kept as printed): São Caetano: printed 74 points, 3W+D=71; Internacional: printed 72 points, 3W+D=70; Corinthians: printed 59 points, 3W+D=57; Juventude: printed 53 points, 3W+D=50; Fluminense: printed 52 points, 3W+D=50; Ponte Preta: printed 50 points, 3W+D=51; Paysandu: printed 49 points, 3W+D=57]"
+ },
+ {
+  "id": "press-20041219-brazil-brasileiro-2004-serie-a-santos-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-19",
+  "effective": "2004-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041219-brazil-brasileiro-2004-serie-a-santos-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2004_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-258: Brasileiro 2004 Série A: champion Santos, runner-up Atlético Paranaense; top scorer Washington (Atlético Paranaense) 34. Santos' 8th title as printed, coach Vanderlei Luxemburgo; season 21 April to 19 December 2004; deciding match 19 December 2004 Santos 2-1 Vasco da Gama, Teixeirão, São José do Rio Preto; relegated Criciúma, Guarani, Vitória, Grêmio; the page prints São Caetano with 53 points and a footnote that the STJD took 24 points over the death of the player Serginho, without saying whether the 53 already reflects it (the printed row 23-8-15 is 77 points, 77-24 = 53); the page was read to its first 100,000 characters. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Santos 46 27-8-11 103:58 89; 2. Atlético Paranaense 46 25-11-10 93:56 86; 3. São Paulo 46 24-10-12 78:43 82; 4. Palmeiras 46 22-13-11 72:47 79; 5. Corinthians 46 20-14-12 54:54 74; 6. Goiás 46 21-9-16 81:68 72; 7. Juventude 46 20-10-16 60:66 70; 8. Internacional 46 20-7-19 66:59 67; 9. Fluminense 46 18-13-15 65:68 67; 10. Ponte Preta 46 19-7-20 43:73 64; 11. Figueirense 46 17-12-17 57:59 63; 12. Coritiba 46 15-17-14 53:48 62; 13. Cruzeiro 46 16-8-22 69:81 56; 14. Paysandu 46 14-14-18 56:76 56; 15. Paraná 46 15-9-22 52:73 54; 16. Vasco da Gama 46 14-12-20 64:68 54; 17. Flamengo 46 13-15-18 51:53 54; 18. São Caetano 46 23-8-15 65:49 53; 19. Atlético Mineiro 46 12-17-17 60:66 53; 20. Botafogo 46 11-18-17 62:71 51; 21. Criciúma 46 13-11-22 61:78 50; 22. Guarani 46 11-16-19 43:55 49; 23. Vitória 46 13-9-24 68:87 48; 24. Grêmio 46 9-12-25 60:80 39 [checked in code (3 points a win, draws 1); flags (kept as printed): São Caetano: printed 53 points, 3W+D=77]"
+ },
+ {
+  "id": "press-20051204-brazil-brasileiro-2005-serie-a-corinthians-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-04",
+  "effective": "2005-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051204-brazil-brasileiro-2005-serie-a-corinthians-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2005_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-258: Brasileiro 2005 Série A: champion Corinthians, runner-up Internacional; top scorer Romário (Vasco da Gama) 22. Corinthians' 4th title as printed; season 23 April to 4 December 2005; last round 4 December 2005 Goiás 3-2 Corinthians, Serra Dourada, Goiânia (round 42, listed as 'o jogo do título'); third Goiás, fourth Palmeiras; relegated Coritiba, Atlético Mineiro, Paysandu, Brasiliense; eleven matches annulled after the 'Máfia do Apito' case (referee Edílson Pereira de Carvalho) by an STJD decision and replayed in October 2005 as printed (the replays, the tables here count the replays: not stated whether the table includes them); the page prints no point deductions; São Paulo (11th) already had a 2006 Copa Libertadores place as 2005 Libertadores champion; the page was read to its first 100,000 characters. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Corinthians 42 24-9-9 87:59 81; 2. Internacional 42 23-9-10 72:49 78; 3. Goiás 42 22-8-12 68:51 74; 4. Palmeiras 42 20-10-12 81:65 70; 5. Fluminense 42 19-11-12 79:70 68; 6. Atlético Paranaense 42 18-7-17 76:67 61; 7. Paraná 42 17-10-15 59:51 61; 8. Cruzeiro 42 17-9-16 73:72 60; 9. Botafogo 42 17-8-17 57:56 59; 10. Santos 42 16-11-15 68:71 59; 11. São Paulo 42 16-10-16 77:67 58; 12. Vasco da Gama 42 15-11-16 74:84 56; 13. Fortaleza 42 16-7-19 58:64 55; 14. Juventude 42 15-10-17 66:72 55; 15. Flamengo 42 14-13-15 56:60 55; 16. Figueirense 42 14-11-17 65:72 53; 17. São Caetano 42 14-10-18 54:60 52; 18. Ponte Preta 42 15-6-21 63:80 51; 19. Coritiba 42 13-10-19 51:60 49; 20. Atlético Mineiro 42 13-8-21 54:59 47; 21. Paysandu 42 12-5-25 63:92 41; 22. Brasiliense 42 10-11-21 47:67 41 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061203-brazil-brasileiro-2006-serie-a-sao-paulo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-03",
+  "effective": "2006-12-03",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061203-brazil-brasileiro-2006-serie-a-sao-paulo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2006_-_S%C3%A9rie_A"
+  ],
+  "notes": "R-258: Brasileiro 2006 Série A: champion São Paulo, runner-up Internacional; top scorer Souza (Goiás) 17. São Paulo's 4th title as printed; the infobox gives 15 April to 3 December 2006, the navigation box 15 April to 2 December (the page does not resolve this); no deciding match printed; relegated Ponte Preta, Fortaleza, São Caetano, Santa Cruz; Internacional and Flamengo already had 2007 Libertadores places (2006 Libertadores and Copa do Brasil winners); no deductions printed; the page was read to its first 100,000 characters. Final table (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 38 22-12-4 66:32 78; 2. Internacional 38 20-9-9 52:36 69; 3. Grêmio 38 20-7-11 64:45 67; 4. Santos 38 18-10-10 58:36 64; 5. Paraná 38 18-6-14 56:49 60; 6. Vasco da Gama 38 15-14-9 57:50 59; 7. Figueirense 38 15-12-11 52:44 57; 8. Goiás 38 15-10-13 63:49 55; 9. Corinthians 38 15-8-15 41:46 53; 10. Cruzeiro 38 14-11-13 52:45 53; 11. Flamengo 38 15-7-16 44:48 52; 12. Botafogo 38 13-12-13 52:50 51; 13. Atlético Paranaense 38 13-9-16 61:62 48; 14. Juventude 38 13-8-17 44:54 47; 15. Fluminense 38 11-12-15 48:58 45; 16. Palmeiras 38 12-8-18 58:70 44; 17. Ponte Preta 38 10-9-19 45:65 39; 18. Fortaleza 38 8-14-16 39:62 38; 19. São Caetano 38 9-9-20 37:53 36; 20. Santa Cruz 38 7-7-24 41:76 28 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20030323-brazil-campeonato-carioca-2003-vasco-da-gama-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-03-23",
+  "effective": "2003-03-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20030323-brazil-campeonato-carioca-2003-vasco-da-gama-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2003"
+  ],
+  "notes": "R-258: Campeonato Carioca 2003: champion Vasco da Gama, runner-up Fluminense; top scorer Fábio Bala (Fluminense) 10. Vasco da Gama's 22nd title as printed; 12 clubs, 18 January to 23 March 2003, 72 matches, 193 goals; the page names neither the Taça Guanabara nor the Taça Rio winner and no relegated club; semi-finals (two legs): Fluminense 1-1 Flamengo (8 March, Maracanã) and Flamengo 0-4 Fluminense (15 March), Americano 1-4 Vasco da Gama (9 March) and Vasco da Gama 2-0 Americano (16 March); final first leg 19 March 2003 Maracanã, Fluminense 1-2 Vasco da Gama (attendance 31,553, referee Edílson Soares da Silva), second leg 23 March 2003 Maracanã, Vasco da Gama 2-1 Fluminense (attendance 77,590, referee Samir Yarak); the page lists the scorers (Alex Oliveira 65', Marcelinho Carioca 29', Souza 57' and Léo Lima 1', Souza 60', Ademilson 21') without saying which side each belongs to, and prints no aggregate; the page carries banners saying it lacks reliable sources. Classificação da 1ª fase (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 11 7-3-1 21:15 24; 2. Flamengo 11 6-4-1 23:11 22; 3. Fluminense 11 6-2-3 16:12 20; 4. Americano 11 5-5-1 25:13 20; 5. Botafogo 11 5-2-4 18:20 17; 6. América 11 4-1-6 10:11 13; 7. Bangu 11 3-4-4 10:13 13; 8. Olaria 11 3-3-5 11:14 12; 9. Madureira 11 3-2-6 11:17 11; 10. Friburguense 11 2-5-4 10:13 11; 11. Cabofriense 11 2-4-5 11:18 10; 12. Volta Redonda 11 1-5-5 8:17 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20040418-brazil-campeonato-carioca-2004-flamengo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-04-18",
+  "effective": "2004-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040418-brazil-campeonato-carioca-2004-flamengo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Campeonato_Carioca"
+  ],
+  "notes": "R-258: Campeonato Carioca 2004: champion Flamengo, runner-up Vasco da Gama; top scorer Valdir (Vasco da Gama) 14. Flamengo's 28th title as printed; 24 January to 18 April 2004; Taça Guanabara won by Flamengo (final Fluminense 2-3 Flamengo), Taça Rio won by Vasco da Gama (final Vasco da Gama 2-1 Fluminense); championship final Flamengo v Vasco da Gama, 5-2 on aggregate (first leg 2-1, second leg 3-1), dates not printed; runner-up not labelled on the page; Bangu relegated, ending 90 consecutive participations; semi-finals as printed: Taça Guanabara Fluminense 2-1 Americano and Vasco da Gama 0-2 Flamengo, Taça Rio Fluminense 3-1 Americano and Vasco da Gama 1-1 Friburguense (5-4 on penalties); the group tables are marked 'updated to matches played on 11 February 2004' (Guanabara) and '21 March 2004' (Rio and aggregate), source RSSSF as the page prints; rules for classification points, wins, goal difference, goals scored; the pt page for 2004 returned 404 (en page used); the two page-printed phase finals are not dated. Taça Guanabara, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 5 3-2-0 8:2 11; 2. Americano 5 3-2-0 4:1 11; 3. Botafogo 5 3-1-1 9:5 10; 4. Portuguesa 5 1-1-3 2:5 4; 5. Bangu 5 1-0-4 4:8 3; 6. Olaria 5 0-2-3 0:6 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 5 4-0-1 15:6 12; 2. Flamengo 5 3-1-1 15:9 10; 3. Friburguense 5 2-2-1 3:4 8; 4. América 5 2-0-3 8:12 6; 5. Madureira 5 1-1-3 5:10 4; 6. Cabofriense 5 1-0-4 4:9 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 6 5-0-1 16:6 15; 2. Americano 6 3-3-0 10:7 12; 3. Botafogo 6 3-2-1 10:7 11; 4. Portuguesa 6 1-3-2 9:10 6; 5. Olaria 6 1-3-2 4:5 6; 6. Bangu 6 0-2-4 5:14 2 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 54 differs from sum GA 49] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 6 3-2-1 8:7 11; 2. Friburguense 6 3-1-2 7:6 10; 3. Cabofriense 6 1-4-1 8:10 7; 4. América 6 1-2-3 12:12 5; 5. Flamengo 6 1-2-3 4:6 5; 6. Madureira 6 1-2-3 10:13 5 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 49 differs from sum GA 54] Aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Vasco da Gama 11 8-2-1 24:8 26; 2. Fluminense 11 7-2-2 23:13 23; 3. Americano 11 6-5-0 14:8 23; 4. Botafogo 11 6-3-2 19:12 21; 5. Friburguense 11 5-3-3 10:10 18; 6. Flamengo 11 4-3-4 19:15 15; 7. América 11 3-2-6 20:24 11; 8. Portuguesa 11 2-4-5 11:17 10; 9. Cabofriense 11 2-4-5 12:19 10; 10. Madureira 11 2-3-6 15:23 9; 11. Olaria 11 1-5-5 4:11 8; 12. Bangu 11 1-2-8 9:22 5 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 180 differs from sum GA 182]"
+ },
+ {
+  "id": "press-20050417-brazil-campeonato-carioca-2005-fluminense-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-04-17",
+  "effective": "2005-04-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050417-brazil-campeonato-carioca-2005-fluminense-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2005"
+  ],
+  "notes": "R-258: Campeonato Carioca 2005: champion Fluminense, runner-up Volta Redonda; top scorer Túlio (Volta Redonda) 12. season dates not printed (match dates 20 February to 17 April 2005); Taça Guanabara won by Volta Redonda (final v Americano 20 February 2005, Maracanã, 0-0, Volta Redonda won on penalties, the page shows 2-3 in its listing; attendance 35,541); Taça Rio won by Fluminense (final v Flamengo 3 April 2005, Maracanã, Fluminense 4-1: Tuta 49', Leandro 51', Alex Terra 71', Preto Casagrande 74' for Fluminense; Zinho 90+1' for Flamengo; attendance 74,650); championship final first leg 10 April 2005 Maracanã Volta Redonda 4-3 Fluminense (Leo Guerra 45' and 84', Adriano Felício 61', Túlio 76'; Preto Casagrande 1', Mário César own goal 5', Tuta 88'; 37,955 paying), second leg 17 April 2005 Maracanã Fluminense 3-1 Volta Redonda (Aílson own goal 45+3', Marcão 67', Antônio Carlos 90+2'; Fábio 9' for Volta Redonda; 63,762 paying, 70,830 total); the page's prose says the title was decided in the 47th minute of the second half, which conflicts with the 90+2' listing; the page does not print an aggregate; the last first-division club in the final classification is Olaria (12th), the page does not say relegation outright; the second-division tables are not staged; the page was read to its first 100,000 characters. Taça Guanabara, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Volta Redonda 5 3-1-1 5:2 10; 2. Botafogo 5 3-1-1 7:5 10; 3. Vasco da Gama 5 2-2-1 8:5 8; 4. Friburguense 5 2-1-2 5:6 7; 5. América 5 1-2-2 6:8 5; 6. Portuguesa 5 0-1-4 2:7 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Americano 5 4-0-1 8:4 12; 2. Cabofriense 5 3-0-2 8:4 9; 3. Madureira 5 3-0-2 6:6 9; 4. Fluminense 5 1-2-2 9:10 5; 5. Olaria 5 1-1-3 8:8 4; 6. Flamengo 5 1-1-3 5:9 4 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 44 differs from sum GA 41] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Volta Redonda 6 4-1-1 11:10 13; 2. Vasco da Gama 6 3-2-1 13:10 11; 3. Botafogo 6 3-2-1 11:10 11; 4. Portuguesa 6 3-0-3 5:8 9; 5. Friburguense 6 1-2-3 8:12 5; 6. América 6 1-2-3 4:9 5 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 52 differs from sum GA 59] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 6 5-0-1 20:6 15; 2. Flamengo 6 2-3-1 10:7 9; 3. Americano 6 2-1-3 6:7 7; 4. Cabofriense 6 2-1-3 11:15 7; 5. Madureira 6 1-2-3 7:10 5; 6. Olaria 6 0-2-4 5:11 2 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 59 differs from sum GA 56]"
+ },
+ {
+  "id": "press-20061231-brazil-campeonato-carioca-2006-botafogo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-brazil-campeonato-carioca-2006-botafogo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_2006"
+  ],
+  "notes": "R-258: Campeonato Carioca 2006: champion Botafogo, runner-up Madureira; top scorer Dodô (Botafogo) 9. Botafogo's 18th title as printed (ending a nine-year drought; also the Troféu Luiz Zveiter for the 100 years of the Campeonato Carioca); 109th edition, 12 clubs; season dates not printed; Taça Guanabara won by Botafogo (final Botafogo 3-1 América; semi-finals Americano 1-2 Botafogo and América 1-1 Cabofriense, América through 5-4 on penalties); Taça Rio won by Madureira (final Americano 0-1 Madureira; semi-finals América 1-3 Americano and Cabofriense 1-1 Madureira, Madureira through 4-3 on penalties); championship final first leg Botafogo 2-0 Madureira, second leg Madureira 1-3 Botafogo, dates, venues and scorers not printed; the final classification marks Portuguesa 12th (relegation zone); the page prints only positions in its final classification; banners say the page lacks reliable sources; the page links the top scorer Dodô to Ricardo Lucas. Taça Guanabara, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Americano 5 3-1-1 12:10 10; 2. Cabofriense 5 3-0-2 8:7 9; 3. Nova Iguaçu 5 3-0-2 8:12 9; 4. Fluminense 5 2-2-1 14:5 8; 5. Flamengo 5 1-2-2 9:9 5; 6. Portuguesa 5 0-1-4 5:13 1 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Guanabara, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. América 5 3-0-2 10:6 9; 2. Botafogo 5 3-0-2 12:9 9; 3. Volta Redonda 5 3-0-2 10:8 9; 4. Vasco da Gama 5 2-1-2 10:10 7; 5. Friburguense 5 2-1-2 6:8 7; 6. Madureira 5 1-0-4 4:11 3 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Taça Rio, Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. Cabofriense 6 2-3-1 10:7 9; 2. Americano 6 2-2-2 9:9 8; 3. Fluminense 6 2-2-2 10:11 8; 4. Flamengo 6 1-3-2 11:12 6; 5. Portuguesa 6 1-2-3 5:11 5; 6. Nova Iguaçu 6 1-1-4 10:13 4 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 55 differs from sum GA 63] Taça Rio, Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. América 6 3-2-1 10:6 11; 2. Madureira 6 3-2-1 9:6 11; 3. Friburguense 6 3-1-2 14:15 10; 4. Vasco da Gama 6 2-3-1 12:11 9; 5. Volta Redonda 6 2-1-3 8:8 7; 6. Botafogo 6 1-4-1 10:9 7 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 63 differs from sum GA 55]"
+ },
+ {
+  "id": "press-20030706-chile-torneo-apertura-2003-cobreloa-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-07-06",
+  "effective": "2003-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20030706-chile-torneo-apertura-2003-cobreloa-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Apertura 2003: champion Cobreloa, runner-up Colo-Colo; top scorer Salvador Cabañas (Audax Italiano) 18. Cobreloa's 6th title as printed; final first leg 3 July 2003 Estadio Monumental, Santiago, Colo-Colo 0-0 Cobreloa (attendance 40,000), second leg 6 July 2003 Estadio Municipal de Calama, Cobreloa 4-0 Colo-Colo (attendance 10,776), 4-0 on aggregate; Cobreloa to the 2004 Copa Libertadores; Santiago Wanderers went through the repechaje as best-placed team after a 2-2 draw with Unión San Felipe; relegated not stated; the page's four group tables (A-D) are not staged here, only the aggregate table; the group tables carry 'citation needed' on the page; the en page was used (es page titles 404). Apertura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Cobreloa 15 10-1-4 26:16 31; 2. Audax Italiano 15 8-2-5 37:30 26; 3. Deportes Puerto Montt 15 7-4-4 26:22 25; 4. Universidad de Concepción 15 7-3-5 29:21 24; 5. Universidad Católica 15 6-6-3 27:20 24; 6. Colo-Colo 15 6-5-4 28:23 23; 7. Cobresal 15 6-3-6 27:19 21; 8. Huachipato 15 6-3-6 22:22 21; 9. Universidad de Chile 15 4-8-3 30:24 20; 10. Rangers 15 3-11-1 28:26 20; 11. Santiago Wanderers 15 5-4-6 24:23 19; 12. Unión Española 15 5-3-7 24:32 18; 13. Palestino 15 5-2-8 18:28 17; 14. Deportes Temuco 15 5-3-7 24:33 18; 15. Unión San Felipe 15 3-4-8 13:26 13; 16. Coquimbo Unido 15 2-2-11 12:30 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031221-chile-torneo-clausura-2003-cobreloa-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-21",
+  "effective": "2003-12-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031221-chile-torneo-clausura-2003-cobreloa-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Clausura 2003: champion Cobreloa, runner-up Colo-Colo; top scorer Gustavo Biscayzacú (Unión Española) 21. Cobreloa's 7th title as printed; final first leg 17 December 2003 Calama, Cobreloa 2-2 Colo-Colo, second leg 21 December 2003 Estadio Monumental, Santiago, Colo-Colo 1-2 Cobreloa (attendance 40,000), 4-3 on aggregate; the infobox prints '8 February - 6 July 2003' for both tournaments, which the page's December finals contradict; Audax Italiano went through the re-qualifier as best-placed team after a 1-1 draw with Deportes Puerto Montt; the Clausura aggregate lists Unión Española with 18 played while its group table shows 15 (as printed); group tables not staged. Clausura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 15 9-5-1 39:19 32; 2. Universidad de Concepción 15 9-5-1 35:15 32; 3. Unión Española 18 9-4-5 36:22 31; 4. Santiago Wanderers 15 7-6-2 27:22 27; 5. Palestino 15 8-2-5 35:28 26; 6. Universidad de Chile 15 7-2-6 28:21 23; 7. Cobreloa 15 6-4-5 30:24 22; 8. Cobresal 15 6-4-5 29:26 22; 9. Universidad Católica 15 6-2-7 22:24 20; 10. Huachipato 15 6-2-7 30:33 20; 11. Rangers 15 6-1-8 20:38 19; 12. Audax Italiano 15 5-2-8 15:22 17; 13. Deportes Puerto Montt 15 5-0-10 23:34 15; 14. Deportes Temuco 15 3-1-11 18:38 10; 15. Unión San Felipe 15 2-3-10 22:33 9; 16. Coquimbo Unido 15 2-3-10 15:27 9 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 424 differs from sum GA 426]"
+ },
+ {
+  "id": "press-20040627-chile-torneo-apertura-2004-universidad-de-chile-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-06-27",
+  "effective": "2004-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040627-chile-torneo-apertura-2004-universidad-de-chile-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Apertura 2004: champion Universidad de Chile, runner-up Cobreloa; top scorer Patricio Galaz (Cobreloa) 23. Universidad de Chile's 12th title as printed; final first leg 23 June 2004 Estadio Nacional, Santiago, Universidad de Chile 0-0 Cobreloa (attendance 30,515, referee Rubén Selman), second leg 27 June 2004 Estadio Municipal de Calama, Cobreloa 1-1 Universidad de Chile after extra time (Fuentes 35' and González 52' own goal, the page does not clearly say which side each belongs to; penalties 2-4; attendance 13,000; referee Carlos Chandía); the page calls neither finalist 'runner-up'; 181 matches, 606 goals; first-round ties, repechaje and group tables (A-D) not staged here, only the aggregate; group tables carry 'citation needed'; relegation not printed. Apertura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Cobreloa 17 11-4-2 39:19 37; 2. Santiago Wanderers 17 11-3-3 37:15 36; 3. Colo-Colo 17 10-3-4 29:25 33; 4. Universidad de Concepción 17 9-5-3 37:17 32; 5. Universidad de Chile 17 9-3-5 32:21 30; 6. Coquimbo Unido 17 9-2-6 39:37 29; 7. Huachipato 17 8-3-6 35:31 27; 8. Unión Española 17 7-5-5 35:32 26; 9. Deportes Temuco 17 7-3-7 24:34 24; 10. Audax Italiano 17 5-6-6 31:28 21; 11. Everton 17 6-3-8 22:25 21; 12. Deportes Puerto Montt 17 5-5-7 27:36 20; 13. Universidad Católica 17 6-1-10 29:19 19; 14. Rangers 17 5-3-9 21:33 18; 15. Deportes La Serena 17 5-3-9 32:46 18; 16. Unión San Felipe 17 4-5-8 15:27 17; 17. Palestino 17 4-2-11 34:42 14; 18. Cobresal 17 1-3-13 19:40 6 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 537 differs from sum GA 527]"
+ },
+ {
+  "id": "press-20041219-chile-torneo-clausura-2004-cobreloa-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-19",
+  "effective": "2004-12-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041219-chile-torneo-clausura-2004-cobreloa-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Clausura 2004: champion Cobreloa, runner-up Unión Española; top scorer Patricio Galaz (Cobreloa) 19. Cobreloa's 8th title as printed (a 2005 Copa Libertadores place); final first leg 16 December 2004 Estadio Santa Laura, Santiago, Unión Española 1-3 Cobreloa (Jerez 68' for Unión Española by line order, the page does not say so; D. Pérez 28', R. Pérez 52', Miranda 80' own goal for Cobreloa; attendance 14,175; referee Rubén Selman), second leg 19 December 2004 Estadio Municipal de Calama, Cobreloa 0-0 Unión Española (attendance 11,096; referee Pablo Pozo); aggregate 3-1 computed from the printed scores, not printed; 180 matches, 557 goals; the page calls neither finalist 'runner-up'; Clausura bracket values not attributable and not staged; group tables not staged. Clausura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 17 9-5-3 32:19 32; 2. Colo-Colo 17 9-5-3 28:18 32; 3. Universidad de Chile 17 8-6-3 27:14 30; 4. Cobresal 17 8-4-5 32:26 28; 5. Universidad de Concepción 17 8-4-5 22:16 28; 6. Audax Italiano 17 7-5-5 34:24 26; 7. Cobreloa 17 6-7-4 37:26 25; 8. Unión Española 17 6-5-6 24:20 23; 9. Everton 17 6-4-7 20:26 22; 10. Deportes Temuco 17 4-9-4 34:36 21; 11. Palestino 17 6-3-8 23:28 21; 12. Huachipato 17 6-2-9 24:26 20; 13. Coquimbo Unido 17 4-6-7 21:26 18; 14. Unión San Felipe 17 4-6-7 18:25 18; 15. Deportes Puerto Montt 17 4-5-8 16:20 17; 16. Deportes La Serena 17 4-4-9 23:38 16; 17. Rangers 17 3-6-8 19:33 15; 18. Santiago Wanderers 17 4-2-11 24:36 14 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 458 differs from sum GA 457]"
+ },
+ {
+  "id": "press-20050709-chile-torneo-apertura-2005-union-espanola-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-07-09",
+  "effective": "2005-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050709-chile-torneo-apertura-2005-union-espanola-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Apertura 2005: champion Unión Española, runner-up Coquimbo Unido; top scorer Joel Estay (Everton), Álvaro Sarabia (Deportes Puerto Montt) and Héctor Mancilla (Huachipato) 13 each (infobox). Unión Española's 7th title as printed; final first leg 3 July 2005 Estadio Santa Laura, Santiago, Unión Española 1-0 Coquimbo Unido (Neira 76'; attendance 14,000; referee P. Pozo), second leg 9 July 2005 Estadio Francisco Sánchez, Coquimbo, Coquimbo Unido 2-3 Unión Española (Robles 13' and 62'; Neira 43', Ribera 52', Sierra 88' pen.; attendance 11,000; referee R. Selman); aggregate not printed; the page calls Coquimbo Unido the losing finalist only; repechaje Coquimbo Unido 2-1 Everton and Deportes Concepción 4-3 Cobresal; relegated Deportes Temuco ('relegated to the Primera B' on the season table), Unión San Felipe 20th not marked; the page notes the aggregate row for Palestino (21 points) does not match its Group C row (18 points), both as printed; group tables not staged. Apertura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 19 14-2-3 39:13 44; 2. Universidad de Chile 19 12-3-4 36:19 39; 3. Cobreloa 19 10-3-6 35:29 33; 4. Colo-Colo 19 9-5-5 34:24 32; 5. Cobresal 19 9-5-5 32:25 32; 6. Huachipato 19 10-1-8 31:28 31; 7. Everton 19 8-6-5 32:27 30; 8. Coquimbo Unido 19 9-2-8 29:27 29; 9. Rangers 19 7-7-5 24:23 28; 10. Unión Española 19 7-5-7 32:31 26; 11. Deportes La Serena 19 7-5-7 28:35 26; 12. Deportes Concepción 19 6-7-6 20:21 25; 13. Santiago Wanderers 19 7-2-10 28:30 23; 14. Universidad de Concepción 19 6-4-9 23:31 22; 15. Palestino 19 6-3-10 21:28 21; 16. Deportes Puerto Montt 19 5-3-11 30:36 18; 17. Unión San Felipe 19 5-3-11 16:26 18; 18. Deportes Temuco 19 3-8-8 24:31 17; 19. Deportes Melipilla 19 4-5-10 14:30 17; 20. Audax Italiano 19 3-7-9 22:32 16 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 550 differs from sum GA 546]"
+ },
+ {
+  "id": "press-20051222-chile-torneo-clausura-2005-universidad-catolica-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-12-22",
+  "effective": "2005-12-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20051222-chile-torneo-clausura-2005-universidad-catolica-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Clausura 2005: champion Universidad Católica, runner-up Universidad de Chile; top scorer César Díaz (Cobresal) 13. Universidad Católica's 9th title as printed (a 2006 Copa Libertadores place); final first leg 18 December 2005 Estadio Nacional, Santiago, Universidad de Chile 0-1 Universidad Católica (Rubio 70'; attendance 50,000; referee P. Pozo), second leg 22 December 2005 Universidad Católica 1-2 Universidad de Chile (Osorno 5'; Salas 52', Rivarola 73'; attendance 54,635; referee R. Selman); the page prints a penalty shoot-out of 5-4 after the second leg with Universidad Católica's five kicks marked scored and Universidad de Chile's four, and does not state the aggregate or name the winner (the champion is Universidad Católica as printed); repechaje Cobreloa 5-0 Deportes Concepción; the Clausura Group C table in the page lists Santiago Morning with 18 played; promotion play-offs: O'Higgins promoted over Deportes Melipilla 4-3 on aggregate (1-0 on 26 Nov, 3-3 on 3 Dec 2005), Deportes Puerto Montt stayed up over Provincial Osorno on penalties (0-1 on 26 Nov, 1-2 and 5-3 on penalties on 30 Nov 2005); group tables not staged. Clausura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 19 15-4-0 33:3 49; 2. Colo-Colo 19 13-5-1 47:17 44; 3. Universidad de Chile 19 11-5-3 34:24 38; 4. Huachipato 19 10-4-5 31:20 34; 5. Deportes Concepción 19 9-6-4 28:24 33; 6. Cobresal 19 8-4-7 30:24 28; 7. Universidad de Concepción 19 8-3-8 27:28 27; 8. Deportes La Serena 19 6-6-7 24:24 24; 9. Unión Española 19 6-6-7 30:34 24; 10. Cobreloa 19 6-5-8 23:21 23; 11. Palestino 19 5-8-6 23:22 23; 12. Everton 19 5-8-6 23:22 23; 13. Santiago Wanderers 19 6-5-8 17:23 23; 14. Unión San Felipe 19 6-5-8 24:33 23; 15. Deportes Melipilla 19 6-2-11 17:23 20; 16. Deportes Temuco 19 6-1-12 17:39 19; 17. Audax Italiano 19 4-6-9 24:32 18; 18. Rangers 19 4-6-9 24:32 18; 19. Deportes Puerto Montt 19 5-3-11 17:31 18; 20. Coquimbo Unido 19 3-6-10 18:30 15 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 511 differs from sum GA 506]"
+ },
+ {
+  "id": "press-20061231-chile-torneo-apertura-2006-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-chile-torneo-apertura-2006-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Apertura 2006: champion Colo-Colo, runner-up Universidad de Chile; top scorer Humberto Suazo (Colo-Colo) 19. Colo-Colo's 24th title as printed; the runner-up is taken from the Clausura introduction ('Colo-Colo beat Universidad de Chile in the Apertura final'); the page's bracket is garbled, so the dates, venues and scores of the final are not printed here; repechaje Unión Española 2-2 Deportes La Serena and Universidad Católica 1-1 O'Higgins (both qualified 'due to better position in the regular season', no winner printed); highest attendance 61,000 (Colo-Colo 0-1 Universidad de Chile, date not printed); Matías Fernández 14 and Juan Quiroga 13 next on the scorer list; group tables not staged. Apertura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Colo-Colo 18 13-1-4 54:22 40; 2. Huachipato 18 11-3-4 32:19 36; 3. Universidad de Chile 18 10-5-3 27:20 35; 4. Universidad de Concepción 18 9-6-3 31:23 33; 5. Audax Italiano 18 9-5-4 32:22 32; 6. Universidad Católica 18 9-5-4 27:20 32; 7. Cobreloa 18 9-3-6 32:24 30; 8. Unión Española 18 8-4-6 24:21 28; 9. Deportes La Serena 18 5-7-6 32:31 22; 10. Cobresal 18 6-4-8 26:32 22; 11. O'Higgins 18 5-6-7 26:31 21; 12. Everton 18 5-6-7 20:27 21; 13. Deportes Antofagasta 18 5-6-7 26:31 21; 14. Deportes Puerto Montt 18 4-5-9 33:32 17; 15. Coquimbo Unido 18 3-8-7 16:26 17; 16. Santiago Wanderers 18 5-2-11 16:30 17; 17. Palestino 18 4-4-10 22:35 16; 18. Rangers 18 4-4-10 26:40 16; 19. Santiago Morning 18 2-6-10 15:31 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061231-chile-torneo-clausura-2006-colo-colo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-chile-torneo-clausura-2006-colo-colo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Primera_Divisi%C3%B3n_de_Chile"
+  ],
+  "notes": "R-258: Torneo Clausura 2006: champion Colo-Colo, runner-up not printed; top scorer Leonardo Monje (Universidad de Concepción) 17. Colo-Colo's 25th title as printed; the runner-up is not printed; the bracket values of the Clausura are garbled so the final's scores are not reliable and not staged; highest attendance 65,000 (Colo-Colo 3-2 Audax Italiano, 23 December); repechaje Santiago Wanderers 0-1 Universidad de Chile; Santiago Morning 19th above the printed label 'Relegation to Primera B'; Palestino (18th by the page) stayed up over Fernández Vial (1-3, 0-1); Lota Schwager promoted over Rangers (2-1, 1-2, 3-4 on penalties); Humberto Suazo (Colo-Colo) 15 next on the scorer list; the page's 36-match relegation table is printed and not staged; group tables not staged. Clausura, aggregate table (columns: team, played, W-D-L, GF:GA, points): 1. Cobreloa 18 11-4-3 40:24 37; 2. O'Higgins 18 10-5-3 31:20 35; 3. Deportes Puerto Montt 18 10-3-5 26:21 33; 4. Universidad Católica 18 9-4-5 24:18 31; 5. Audax Italiano 18 9-2-7 32:24 29; 6. Colo-Colo 18 8-5-5 37:31 29; 7. Coquimbo Unido 18 8-5-5 23:22 29; 8. Santiago Wanderers 18 8-4-6 22:21 28; 9. Universidad de Concepción 18 7-4-7 34:30 25; 10. Rangers 18 6-6-6 22:24 24; 11. Universidad de Chile 18 7-2-9 24:25 23; 12. Deportes Antofagasta 18 5-6-7 25:25 21; 13. Everton 18 5-6-7 23:27 21; 14. Huachipato 18 6-2-10 29:32 20; 15. Palestino 18 5-5-8 16:25 20; 16. Deportes La Serena 18 4-6-8 32:39 18; 17. Cobresal 18 5-3-10 20:28 18; 18. Santiago Morning 18 4-5-9 22:32 17; 19. Unión Española 18 3-5-10 20:34 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20030322-brazil-campeonato-paulista-2003-corinthians-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-03-22",
+  "effective": "2003-03-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20030322-brazil-campeonato-paulista-2003-corinthians-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2003"
+  ],
+  "notes": "R-258: Campeonato Paulista 2003: champion Corinthians, runner-up São Paulo; top scorer Luís Fabiano (São Paulo) 8. Corinthians' 25th title as printed; 21 clubs, 25 January to 22 March 2003; final first leg 16 March 2003 Morumbi, Corinthians 3-2 São Paulo (Rogério pen. 29', Fábio Luciano 69', Gil 84' for Corinthians; Luís Fabiano 33', Reinaldo 77' for São Paulo); second leg 22 March 2003 Morumbi, São Paulo 2-3 Corinthians (Luís Fabiano 49', Fabiano 62'; Liédson 21', Jorge Wagner 47' and 88'); semi-finals: first legs 5 March Palmeiras 2-2 Corinthians and 6 March São Paulo 5-0 Portuguesa Santista (both Morumbi), second legs 8 March Morumbi Corinthians 4-2 Palmeiras and 9 March Vila Belmiro Portuguesa Santista 0-1 São Paulo (Luís Fabiano pen. 27'); quarter-finals as single matches: 26 Feb Pacaembu Corinthians 2-1 União Barbarense, 26 Feb Anacleto Campanella São Caetano 0-2 Palmeiras, 27 Feb Morumbi São Paulo 4-2 Santo André, 27 Feb Ulrico Mursa Portuguesa Santista 0-0 Guarani (Portuguesa Santista won the shoot-out 3-2); relegated Inter de Limeira to Série A2 as the tables label it (a reference title says Botafogo-SP was relegated: Botafogo-SP lost a play-off to Atlético Sorocaba, 2 April 2003 Sorocaba 2-1 and 5 April 2003 Ribeirão Preto 0-0); scorers of the Santo André v São Paulo quarter-final and the play-off first leg not attributed on the page; the page was read to its first 100,000 characters. Primeira fase, Grupo 1 (columns: team, played, W-D-L, GF:GA, points): 1. União Barbarense 6 4-1-1 11:8 13; 2. Guarani 6 3-3-0 11:7 12; 3. Palmeiras 6 3-2-1 11:9 11; 4. Rio Branco-SP 6 3-0-3 12:9 9; 5. Ituano 6 2-0-4 9:12 6; 6. Ponte Preta 6 1-1-4 8:12 4; 7. Mogi Mirim 6 1-1-4 7:12 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Primeira fase, Grupo 2 (columns: team, played, W-D-L, GF:GA, points): 1. Portuguesa Santista 6 5-1-0 15:2 16; 2. São Paulo 6 3-2-1 15:6 11; 3. Santo André 6 3-2-1 9:6 11; 4. Santos 6 3-1-2 12:9 10; 5. Paulista 6 2-1-3 9:12 7; 6. Inter de Limeira 6 1-1-4 7:21 4; 7. Juventus-SP 6 0-0-6 5:16 0 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Primeira fase, Grupo 3 (columns: team, played, W-D-L, GF:GA, points): 1. São Caetano 6 6-0-0 16:2 18; 2. Corinthians 6 4-1-1 12:7 13; 3. América-SP 6 3-1-2 11:8 10; 4. Portuguesa 6 2-2-2 8:10 8; 5. União São João 6 1-1-4 5:11 4; 6. Botafogo-SP 6 1-0-5 5:11 3; 7. Marília 6 0-2-4 11:19 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Torneio da Morte (rebaixamento), Grupo A (columns: team, played, W-D-L, GF:GA, points): 1. América-SP 6 4-0-2 12:9 12; 2. Marília 6 3-3-0 10:4 12; 3. Mogi Mirim 6 3-0-3 12:10 9; 4. Ituano 6 2-2-2 10:8 8; 5. Portuguesa 6 2-2-2 12:12 8; 6. Inter de Limeira 6 0-1-5 3:12 1 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 59 differs from sum GA 55] Torneio da Morte (rebaixamento), Grupo B (columns: team, played, W-D-L, GF:GA, points): 1. Ponte Preta 6 4-0-2 12:8 12; 2. Paulista 6 3-1-2 15:9 10; 3. União São João 6 2-2-2 5:7 8; 4. Juventus-SP 6 2-1-3 5:8 7; 5. Rio Branco-SP 6 2-0-4 8:11 6; 6. Botafogo-SP 6 1-1-4 10:16 4 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 55 differs from sum GA 59]"
+ },
+ {
+  "id": "press-20040418-brazil-campeonato-paulista-2004-sao-caetano-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-04-18",
+  "effective": "2004-04-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20040418-brazil-campeonato-paulista-2004-sao-caetano-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2004"
+  ],
+  "notes": "R-258: Campeonato Paulista 2004: champion São Caetano, runner-up Paulista; top scorer Vágner Love (Palmeiras) 12. São Caetano's first title as printed; 21 clubs, 21 January to 18 April 2004; final first leg 11 April 2004 Estádio Municipal Paulo Machado de Carvalho (Pacaembu), Paulista 1-3 São Caetano (Canindé 12'; Euller 19'; a goal at 31' with no scorer named; Warley 90+2'; attendance 10,014); second leg 18 April 2004 same venue, São Caetano 2-0 Paulista (Marcinho 20', Mineiro 88'; attendance 25,221); semi-finals: Palmeiras 1-1 Paulista (27 March, Parque Antarctica) and Paulista 3-3 Palmeiras (4 April, Hermínio Ometto; printed '3 (4)-(3) 3', Paulista through on penalties as the notation shows, the page does not explain it), Santos 3-3 São Caetano (28 March, Vila Belmiro) and São Caetano 4-0 Santos (3 April, Anacleto Campanella); quarter-finals as single matches: 20 March Vila Belmiro Santos 1-0 União Barbarense, 20 March Jayme Cintra Paulista 4-3 Ponte Preta, 21 March Morumbi São Paulo 0-2 São Caetano, 21 March Ulrico Mursa Portuguesa Santista 1-2 Palmeiras; relegated Juventus and Oeste; Oeste was penalised twelve points for fielding irregular players (footnote); the printed 'Classificação final' rows disagree with the group tables for several clubs (for example União São João draws and points), kept as printed; no penalty rules printed. Primeira fase, Grupo 1 (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 9 8-1-0 21:5 25; 2. Portuguesa Santista 9 4-3-2 13:14 15; 3. Ponte Preta 9 3-4-2 12:9 13; 4. União Barbarense 9 3-4-2 8:9 13; 5. Rio Branco 9 4-0-5 10:10 12; 6. América 9 3-3-3 12:10 12; 7. Portuguesa 9 2-4-3 14:16 10; 8. Atlético Sorocaba 9 2-3-4 12:16 9; 9. Corinthians 9 2-2-5 9:12 8; 10. Juventus 9 2-0-7 13:23 6 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Primeira fase, Grupo 2 (columns: team, played, W-D-L, GF:GA, points): 1. Santos 10 7-2-1 27:13 23; 2. Paulista 10 7-1-2 24:17 22; 3. Palmeiras 10 6-2-2 25:13 20; 4. São Caetano 10 5-4-1 17:10 19; 5. Santo André 10 5-2-3 20:19 17; 6. Marília 10 5-2-3 17:16 17; 7. Ituano 10 3-1-6 13:15 10; 8. Guarani 10 1-5-4 12:19 8; 9. Mogi Mirim 10 1-2-7 11:20 5; 10. União São João 10 0-1-9 14:35 1; 11. Oeste 10 2-2-4 19:22 -2 [checked in code (3 points a win, draws 1); flags (kept as printed): Oeste: W+D+L=8 differs from P=10; Oeste: printed -2 points, 3W+D=8] Classificação final (columns: team, played, W-D-L, GF:GA, points): 1. São Caetano 15 9-5-1 31:13 32; 2. Paulista 15 8-3-4 33:29 27; 3. Santos 13 8-3-2 31:20 27; 4. Palmeiras 13 7-4-2 31:18 25; 5. São Paulo 10 8-1-1 21:7 25; 6. Portuguesa Santista 10 4-3-3 14:16 15; 7. Ponte Preta 10 3-4-3 15:13 13; 8. União Barbarense 10 3-4-3 8:10 13; 9. Santo André 10 5-2-3 20:19 17; 10. Marília 10 5-2-3 17:16 17; 11. Rio Branco 9 4-0-5 10:10 12; 12. América 9 3-3-3 12:10 12; 13. Portuguesa 9 2-4-3 14:16 10; 14. Ituano 10 3-1-6 13:15 10; 15. Atlético Sorocaba 9 2-3-4 12:16 9; 16. Corinthians 9 2-2-5 9:12 8; 17. Guarani 10 1-5-4 12:19 8; 18. Mogi Mirim 10 1-2-7 11:20 6; 19. União São João 10 0-6-9 14:35 6; 20. Juventus 9 2-0-7 13:23 6; 21. Oeste 10 2-4-4 19:22 -2 [checked in code (3 points a win, draws 1); flags (kept as printed): Mogi Mirim: printed 6 points, 3W+D=5; União São João: W+D+L=15 differs from P=10; Oeste: printed -2 points, 3W+D=10; sum GF 360 differs from sum GA 359]"
+ },
+ {
+  "id": "press-20050417-brazil-campeonato-paulista-2005-sao-paulo-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-04-17",
+  "effective": "2005-04-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050417-brazil-campeonato-paulista-2005-sao-paulo-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2005"
+  ],
+  "notes": "R-258: Campeonato Paulista 2005: champion São Paulo, runner-up Corinthians; top scorer Finazzi (América-SP) 17. São Paulo's 21st title as printed, decided on the table before the last round; single round-robin of 20 clubs, 19 January to 17 April 2005, 190 matches, 609 goals; no knockout stage; 'jogo do título' section: 3 April 2005 Santos 0-0 São Paulo, Estádio Wílson Fernandes de Barros, Mogi Mirim, attendance 12,382, referee Wilson Luiz Seneme, red cards Hallison (Santos) and Grafite (São Paulo), the page notes Santos could not be champion in this match; Santo André won the Campeão do Interior; relegated União Barbarense, União São João, Atlético Sorocaba, Inter de Limeira; América-SP lost 6 points for fielding the goalkeeper Pitarelli irregularly (footnote); tie-breaks wins, goal difference, goals for, head-to-head (two teams), a public draw. Classificação final (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 19 14-3-2 49:21 45; 2. Corinthians 19 11-4-4 33:15 37; 3. Santos 19 10-7-2 38:21 37; 4. Santo André 19 10-3-6 34:27 33; 5. São Caetano 19 10-2-7 35:30 32; 6. Paulista 19 9-4-6 33:25 31; 7. Ituano 19 8-4-7 34:34 28; 8. Mogi Mirim 19 8-3-8 31:37 27; 9. Palmeiras 19 7-4-8 31:32 25; 10. Portuguesa 19 6-6-7 27:32 24; 11. Guarani 19 6-6-7 20:25 24; 12. Marília 19 6-5-8 25:31 23; 13. Portuguesa Santista 19 6-5-8 19:26 23; 14. América-SP 19 8-4-7 37:30 22; 15. Ponte Preta 19 6-4-9 28:33 22; 16. Rio Branco-SP 19 6-3-10 27:34 21; 17. União Barbarense 19 5-5-9 25:30 20; 18. União São João 19 5-5-9 31:46 20; 19. Atlético Sorocaba 19 4-4-11 26:37 16; 20. Inter de Limeira 19 3-3-13 25:42 12 [checked in code (3 points a win, draws 1); flags (kept as printed): América-SP: printed 22 points, 3W+D=28]"
+ },
+ {
+  "id": "press-20060409-brazil-campeonato-paulista-2006-santos-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-04-09",
+  "effective": "2006-04-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20060409-brazil-campeonato-paulista-2006-santos-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_2006"
+  ],
+  "notes": "R-258: Campeonato Paulista 2006: champion Santos, runner-up São Paulo; top scorer Nilmar (Corinthians) 18. Santos' 16th title as printed (ending a 21-year drought in this competition); single round-robin of 20 clubs, 11 January to 9 April 2006; no knockout stage; last round 9 April 2006 Santos 2-0 Portuguesa at Vila Belmiro (Cléber Santana 23', Leonardo own goal 28'; attendance 19,658; referee Wilson Luiz Seneme); Noroeste won the Campeão do Interior; relegated Guarani, Portuguesa, Portuguesa Santista, Mogi Mirim; best attack São Paulo 46, best defence Santos 19 conceded; no deductions printed. Tabela de classificação, Série A1 (columns: team, played, W-D-L, GF:GA, points): 1. Santos 19 14-1-4 33:19 43; 2. São Paulo 19 13-3-3 46:21 42; 3. Palmeiras 19 11-3-5 37:28 36; 4. Noroeste 19 10-4-5 34:26 34; 5. São Caetano 19 9-5-5 26:23 32; 6. Corinthians 19 9-4-6 43:24 31; 7. Rio Branco 19 9-3-7 34:28 30; 8. Juventus 19 8-3-8 31:28 27; 9. Ituano 19 7-6-6 27:23 27; 10. América 19 8-1-10 25:30 25; 11. São Bento 19 7-4-8 23:27 25; 12. Paulista 19 7-4-8 28:33 25; 13. Ponte Preta 19 6-7-6 24:24 25; 14. Bragantino 19 6-6-7 24:26 24; 15. Santo André 19 6-3-10 26:38 21; 16. Marília 19 5-5-9 25:34 20; 17. Guarani 19 4-7-8 24:31 19; 18. Portuguesa 19 5-3-11 21:30 18; 19. Portuguesa Santista 19 5-2-12 22:38 17; 20. Mogi Mirim 19 2-4-13 18:40 10 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20031231-uruguay-uruguayan-primera-division-2003-penarol-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-31",
+  "effective": "2003-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20031231-uruguay-uruguayan-primera-division-2003-penarol-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-258: Uruguayan Primera División 2003: champion Peñarol, runner-up Nacional; top scorer not printed. 18 clubs; Peñarol won the championship play-off against Nacional 1-0 (date, venue and format not printed); the page does not label Nacional runner-up; no dates, top scorer, relegated clubs or deductions printed; the page prints no column headers (the usual order P W D L GF GA Pts used, and it checks); source cited by the page: RSSSF. Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 17 14-2-1 34:9 44; 2. Peñarol 17 12-2-3 43:20 38; 3. Danubio 17 10-4-3 34:19 34; 4. Montevideo Wanderers 17 10-3-4 40:28 33; 5. Fénix 17 9-2-6 41:38 29; 6. Cerro 17 8-4-5 25:21 28; 7. Deportivo Maldonado 17 8-4-5 24:26 28; 8. Defensor Sporting 17 8-3-6 28:23 27; 9. Liverpool 17 8-3-6 24:24 27; 10. Miramar Misiones 17 6-4-7 28:27 22; 11. Bella Vista 17 6-3-8 23:22 21; 12. Central Español 17 6-3-8 15:22 21; 13. Tacuarembó 17 5-5-7 25:26 20; 14. Villa Española 17 4-5-8 31:37 17; 15. River Plate 17 3-4-10 18:27 13; 16. Plaza Colonia 17 2-6-9 17:26 12; 17. Deportivo Colonia 17 2-3-12 13:36 9; 18. Juventud Las Piedras 17 1-2-14 11:43 5 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 17 12-3-2 30:13 39; 2. Liverpool 17 9-4-4 23:15 31; 3. Fénix 17 8-5-4 21:16 29; 4. Defensor Sporting 17 8-4-5 30:20 28; 5. Miramar Misiones 17 8-4-5 26:21 28; 6. Cerro 17 7-6-4 22:17 27; 7. River Plate 17 8-3-6 26:25 27; 8. Danubio 17 7-6-4 21:21 27; 9. Nacional 17 7-5-5 29:23 26; 10. Bella Vista 17 7-5-5 23:22 26; 11. Deportivo Maldonado 17 6-5-6 16:14 23; 12. Deportivo Colonia 17 6-5-6 24:23 23; 13. Central Español 17 7-1-9 17:20 22; 14. Montevideo Wanderers 17 4-7-6 19:24 19; 15. Tacuarembó 17 4-5-8 19:23 17; 16. Plaza Colonia 17 2-5-10 16:30 11; 17. Villa Española 17 1-5-11 14:29 8; 18. Juventud Las Piedras 17 2-2-13 17:37 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Overall (aggregate) (columns: team, played, W-D-L, GF:GA, points): 1. Peñarol 34 24-5-5 73:33 77; 2. Nacional 34 21-7-6 63:32 70; 3. Danubio 34 17-10-7 55:40 61; 4. Fénix 34 17-7-10 62:54 58; 5. Liverpool 34 17-7-10 47:39 58; 6. Defensor Sporting 34 16-7-11 58:43 55; 7. Cerro 34 15-10-9 47:38 55; 8. Montevideo Wanderers 34 14-10-10 59:52 52; 9. Deportivo Maldonado 34 14-9-11 40:40 51; 10. Miramar Misiones 34 14-8-12 54:48 50; 11. Bella Vista 34 13-8-13 46:44 47; 12. Central Español 34 13-4-17 32:42 43; 13. River Plate 34 11-7-16 44:52 40; 14. Tacuarembó 34 9-10-15 44:49 37; 15. Deportivo Colonia 34 8-8-18 37:59 32; 16. Villa Española 34 5-10-19 45:66 25; 17. Plaza Colonia 34 4-11-19 33:56 23; 18. Juventud Las Piedras 34 3-4-27 28:80 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20041215-uruguay-uruguayan-primera-division-2004-danubio-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-15",
+  "effective": "2004-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20041215-uruguay-uruguayan-primera-division-2004-danubio-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-258: Uruguayan Primera División 2004: champion Danubio, runner-up Nacional; top scorer not printed. Danubio's second title as printed (a 2005 Copa Libertadores place); the page does not label Nacional runner-up; championship play-off: first leg 12 December 2004 Estadio Centenario Nacional 4-1 Danubio (Ligüera 32', Méndez 41' and 45', Coelho 85'; Risso 26'; attendance 60,000; referee Fernando Cabrera), second leg 15 December 2004 Jardines del Hipódromo Danubio 1-0 Nacional (Perrone 90+3'; attendance 12,000; referee Roberto Silvera); the page says Danubio 'lost 4-2 on aggregate' as printed (the legs are 4-1 and 1-0, so the wording is unclear) and that Danubio became champion by winning the second leg, the Clausura and the annual table; top scorer not printed; relegated not labelled (a relegation group of positions 11-18 is printed); no deductions printed; no aggregate table printed. Torneo Clasificatorio (columns: team, played, W-D-L, GF:GA, points): 1. Danubio 17 12-5-0 32:11 41; 2. Cerrito 17 10-3-4 25:17 33; 3. Peñarol 17 9-5-3 34:17 32; 4. Nacional 17 8-5-4 26:15 29; 5. Liverpool 17 8-5-4 24:19 29; 6. Rentistas 17 6-7-4 23:18 25; 7. Montevideo Wanderers 17 7-4-6 15:18 25; 8. Fénix 17 6-6-5 27:21 24; 9. Defensor Sporting 17 5-7-5 22:24 22; 10. Cerro 17 7-1-9 21:26 22; 11. Miramar Misiones 17 5-6-6 24:25 21; 12. Plaza Colonia 17 3-9-5 29:32 18; 13. Deportivo Colonia 17 3-9-5 19:24 18; 14. Rocha 17 3-8-6 22:33 17; 15. Bella Vista 17 4-4-9 15:26 16; 16. Tacuarembó 17 3-4-10 18:28 13; 17. Central Español 17 2-6-9 14:25 12; 18. Deportivo Maldonado 17 1-8-8 12:23 11 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Apertura (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 9 6-3-0 17:6 21; 2. Defensor Sporting 9 6-2-1 18:7 20; 3. Danubio 9 5-3-1 11:5 18; 4. Liverpool 9 3-4-2 13:15 13; 5. Peñarol 9 3-3-3 16:14 12; 6. Rentistas 9 3-2-4 13:13 11; 7. Plaza Colonia 9 1-4-4 8:12 7; 8. Cerrito 9 2-1-6 8:14 7; 9. Montevideo Wanderers 9 1-4-4 7:13 7; 10. Fénix 9 0-4-5 7:19 4 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Clausura (columns: team, played, W-D-L, GF:GA, points): 1. Danubio 9 7-1-1 17:6 22; 2. Defensor Sporting 9 5-4-0 10:4 19; 3. Nacional 9 4-3-2 18:12 15; 4. Liverpool 9 5-0-4 17:12 15; 5. Peñarol 9 4-2-3 16:18 14; 6. Rentistas 9 2-4-3 8:17 10; 7. Fénix 9 2-3-4 16:16 9; 8. Montevideo Wanderers 9 2-3-4 6:9 9; 9. Cerrito 9 2-2-5 11:16 8; 10. Plaza Colonia 9 0-2-7 7:16 2 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row] Relegation group (positions 11-18) (columns: team, played, W-D-L, GF:GA, points): 11. Tacuarembó 31 12-7-12 42:39 43; 12. Miramar Misiones 31 9-12-10 47:51 39; 13. Deportivo Colonia 31 7-16-8 38:44 37; 14. Rocha 31 8-11-12 41:51 35; 15. Cerro 31 9-7-15 36:46 34; 16. Central Español 31 7-12-12 30:36 33; 17. Bella Vista 31 7-8-16 33:51 29; 18. Deportivo Maldonado 31 5-13-13 34:48 28 [checked in code (3 points a win, draws 1); flags (kept as printed): sum GF 301 differs from sum GA 366]"
+ },
+ {
+  "id": "press-20050706-uruguay-uruguayan-primera-division-2005-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-07-06",
+  "effective": "2005-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20050706-uruguay-uruguayan-primera-division-2005-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-258: Uruguayan Primera División 2005: champion Nacional, runner-up Defensor Sporting; top scorer Pablo Granoche (Miramar Misiones) 16. Nacional's 40th title as printed, awarded on 6 July 2005; single round-robin of 18 clubs, 5 March to 12 July 2005 (as printed); Nacional and Defensor finished level on 41 points; Defensor 'refused to play the tiebreaker match' after a contested penalty in Nacional's last match, so no match was played and the title was awarded; the page does not name a runner-up (Defensor second in the table); the winner qualified for the 2006 Copa Libertadores; the 2005 table also counts toward a combined table with the Apertura 2005 of 2005-06, the bottom three directly relegated, the combined table not printed here; no deductions printed. Standings 2005 (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 17 12-5-0 39:16 41; 2. Defensor Sporting 17 12-5-0 33:13 41; 3. Peñarol 17 10-5-2 28:19 35; 4. Danubio 17 8-4-5 23:16 28; 5. Rocha 17 6-7-4 27:21 25; 6. Liverpool 17 7-4-6 26:25 25; 7. Rentistas 17 6-6-5 30:25 24; 8. Miramar Misiones 17 7-2-8 33:29 23; 9. Montevideo Wanderers 17 6-5-6 30:33 23; 10. River Plate 17 6-4-7 34:32 22; 11. Cerrito 17 5-6-6 21:19 21; 12. Tacuarembó 17 5-6-6 17:18 21; 13. Fénix 17 5-4-8 19:26 19; 14. Paysandú 17 3-5-9 23:34 14; 15. Rampla Juniors 17 3-5-9 19:31 14; 16. Plaza Colonia 17 3-5-9 8:27 14; 17. Cerro 17 3-4-10 20:30 13; 18. Deportivo Colonia 17 3-4-10 15:31 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+ },
+ {
+  "id": "press-20061231-uruguay-uruguayan-primera-division-2005-06-nacional-champions",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-12-31",
+  "effective": "2006-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20061231-uruguay-uruguayan-primera-division-2005-06-nacional-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Uruguayan_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-258: Uruguayan Primera División 2005-06: champion Nacional, runner-up Rocha; top scorer José Pedro Cardozo (Rocha) 17. Nacional's 41st title as printed (after defending the previous title), over Rocha in the play-offs (Rocha won the Apertura, Nacional the Clausura); semi-final first leg 22 June 2006 Estadio Doctor Sobrero, Rocha: Rocha 1-4 Nacional (Caro 54'; Vázquez 22' and 45', Suárez 51', Garcés 88'; referee Prudente), second leg 25 June 2006 Estadio Parque Central, Montevideo: Nacional 2-0 Rocha (Suárez 62', Vázquez 77'; referee Silvera); the page gives no scores or dates for the two finals and does not explain the bracket numbers '1 0' (Rocha) and '4 2' (Nacional); relegated Deportivo Colonia and Cerro, promoted Progreso (lead text); Nacional footnote '3 points deducted?' printed with a question mark and unresolved; Clausura footnotes: Cerro had 6 points deducted after the murder incident with Peñarol, Peñarol had 12 deducted after various incidents including the murder of a Cerro fan on 11 March (as printed); the relegation table (2005 and 2005-06) rows 13-17 printed with inconsistent P values and not staged; the printed Apertura row for Nacional is flagged. Apertura 2005 (columns: team, played, W-D-L, GF:GA, points): 1. Rocha 17 10-3-4 37:25 33; 2. Nacional 17 9-7-1 32:16 31; 3. Danubio 17 8-3-6 36:25 27; 4. Rampla Juniors 17 8-2-7 35:25 26; 5. Deportivo Colonia 17 6-8-3 23:19 26; 6. Cerrito 17 6-7-4 20:18 25; 7. Peñarol 17 6-7-4 22:26 25; 8. River Plate 17 6-6-5 24:22 24; 9. Rentistas 17 7-3-7 21:22 24; 10. Liverpool 17 5-7-5 19:18 22; 11. Defensor Sporting 17 5-7-5 21:21 22; 12. Cerro 17 5-7-5 23:25 22; 13. Plaza Colonia 17 5-6-6 15:23 21; 14. Montevideo Wanderers 17 4-8-5 27:32 20; 15. Miramar Misiones 17 3-9-5 18:18 18; 16. Tacuarembó 17 4-5-8 13:21 17; 17. Fénix 17 3-4-10 22:31 13; 18. Paysandú 17 1-5-11 18:39 8 [checked in code (3 points a win, draws 1); flags (kept as printed): Nacional: printed 31 points, 3W+D=34] Relegation table (2005 and Apertura) (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 34 21-12-1 71:32 72; 2. Defensor Sporting 34 17-12-5 54:34 63; 3. Peñarol 34 16-12-6 50:45 60; 4. Rocha 34 16-10-8 64:46 58; 5. Danubio 34 16-7-11 59:41 55; 6. Rentistas 34 13-9-12 51:47 48; 7. Liverpool 34 12-11-11 45:43 47; 8. River Plate 34 12-10-12 58:54 46; 9. Cerrito 34 11-13-10 41:37 46; 10. Montevideo Wanderers 34 10-13-11 57:65 43; 11. Miramar Misiones 34 10-11-13 51:47 41; 12. Rampla Juniors 34 11-7-16 54:56 40; 13. Deportivo Colonia 34 9-12-13 38:50 39; 14. Tacuarembó 34 9-11-14 30:39 38; 15. Cerro 34 8-11-15 43:55 35; 16. Plaza Colonia 34 8-11-15 23:50 35; 17. Fénix 34 8-8-18 41:57 32; 18. Paysandú 34 4-10-20 41:73 22 [checked in code (3 points a win, draws 1); flags (kept as printed): Nacional: printed 72 points, 3W+D=75] Clausura 2006 (columns: team, played, W-D-L, GF:GA, points): 1. Nacional 16 12-2-2 31:12 38; 2. Defensor Sporting 16 10-5-1 34:15 35; 3. Danubio 16 9-3-4 31:24 30; 4. Central Español 16 8-3-5 19:16 27; 5. Liverpool 16 7-4-5 27:27 25; 6. Rentistas 16 7-3-6 28:22 24; 7. Cerrito 16 5-8-3 17:16 23; 8. Rampla Juniors 16 6-5-5 24:29 23; 9. River Plate 16 6-2-8 19:20 20; 10. Bella Vista 16 5-4-7 18:19 19; 11. Tacuarembó 16 4-6-6 12:19 18; 12. Montevideo Wanderers 16 4-4-8 18:19 16; 13. Cerro 16 6-3-7 23:16 15; 14. Miramar Misiones 16 3-5-8 17:30 14; 15. Rocha 16 3-3-10 18:29 12; 16. Deportivo Colonia 16 3-2-11 12:30 11; 17. Peñarol 16 5-4-7 20:25 7 [checked in code (3 points a win, draws 1); flags (kept as printed): Cerro: printed 15 points, 3W+D=21; Peñarol: printed 7 points, 3W+D=19]"
+ }
+]
