@@ -210,3 +210,5 @@
 - 2026-12-02 · CLAIM · SQD-03b.
 - 2026-12-02 · MERGE · MOR-04 @ 2ffd35bc · 'A word with him' on the player page (praise +4 / warn -2 / promise a place for 3 matches +5; one word a week; kept +3, broken -10 + letter; minute book of promises on the player page); AI secretaries speak to their lowest man on Mondays (Words.aiWeekly). SaveGame.promises, Player.lastWordOn (additive). WordsTests (5); no re-pins. SpendConfirm conflict with SQD-03 resolved keeping both; 67 tests green on the merged tree. Lane looped on a shell → stopped.
 - 2026-12-02 · CLAIM · COM-01.
+- 2026-12-02 · MERGE · SQD-03b @ 131fbe41 · AI-to-AI approaches were rare (seed 1888: 3 made / 2 moves; 48 of 65 passing draws died in canPay; a club with surplus to list was never 'under band size'). Now: room = under band size OR a listed man of its own to replace (only for a man its ClubJudges rate better than its weakest listed man); rivals look only at men they could pay at RAISE_MIN. Seed 1888: 13 made / 10 moves. GameplayMidTests asserts ≥ 1 AI approach + report line. No re-pins; 41 tests green on the merged tree.
+- 2026-12-02 · CLAIM · MOR-02.
