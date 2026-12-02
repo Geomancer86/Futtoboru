@@ -1,0 +1,50 @@
+[
+ {
+  "id": "livingston",
+  "name": "Livingston",
+  "fullName": "Livingston Football Club",
+  "country": "scotland",
+  "founded": 1943,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Livingston_F.C."
+  ],
+  "notes": "R-259: the page prints 1943 as the founding year (as Ferranti Amateurs, a works team of the Ferranti engineering company), renamed Ferranti Thistle in 1948, Meadowbank Thistle in 1974 when joining the Scottish Football League, and in 1995 the club moved to Livingston, West Lothian, and became Livingston Football Club; the page does not support 'Meadowbank Thistle' as the original name. Home ground Almondvale Stadium, capacity 9,713 (the page notes a sponsor name today). First top-flight (SPL) season 2001-02 after promotion in 2000-01, finishing third and qualifying for the UEFA Cup (beat FC Vaduz on away goals, then lost 8-6 on aggregate to Sturm Graz); 2002-03 finished 9th; won the 2003-04 League Cup, 2-0 v Hibernian at Hampden (Derek Lilley, Jamie McAllister; manager Davie Hay). Entered administration 3 February 2004 and emerged 13 May 2005 (Pearse Flynn's Lionheart Consortium; Hay sacked). 2005-06 managers as printed: Allan Preston (dismissed in November), Richard Gough, Paul Lambert (resigned 11 February 2006), John Robertson; relegated from the SPL in May 2006 with 18 points. The page text was read only to character 100000."
+ },
+ {
+  "id": "inverness-caledonian-thistle",
+  "name": "Inverness Caledonian Thistle",
+  "fullName": "Inverness Caledonian Thistle Football Club",
+  "country": "scotland",
+  "founded": 1994,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inverness_Caledonian_Thistle_F.C."
+  ],
+  "notes": "R-259: formed in July 1994 by the merger of Caledonian and Inverness Thistle (the staged `inverness-caledonian` is the older Caledonian club, not this one); placed in the Scottish Third Division for 1994 alongside Ross County, first league match 13 August 1994, a 5-2 win away at Arbroath (Telford Street Park per the page). Won the Scottish Challenge Cup in November 2003 (2-0 v Airdrie United, Steve Hislop and David Bingham) and the 2003-04 First Division title on the last day (3-1 v St Johnstone, pipping Clyde); promoted to the SPL in 2004, groundsharing for a season with Aberdeen, first SPL home game 29 January 2005 (the page does not label a first SPL season). Ground: the Caledonian Stadium, Inverness, beside the Moray Firth in the shadow of the Kessock Bridge (renamed the Tulloch Caledonian Stadium after expansion, no date printed); the only capacity printed is the current 7,512 seated. The page text was read only to character 100000."
+ },
+ {
+  "id": "ross-county",
+  "name": "Ross County",
+  "fullName": "Ross County Football Club",
+  "country": "scotland",
+  "founded": 1929,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ross_County_F.C."
+  ],
+  "notes": "R-259: formed in 1929 and based in Dingwall; Victoria Park, capacity 6,541 as printed in the infobox. After a vote on 11 January 1994 County were allocated one of two vacancies in the new Division Three for 1994-95. Honours listed in the 2002-06 window: Scottish Challenge Cup runners-up 2004-05 (no date, opponent or score on the page read). Ross County finished 8th of 10 in the 2002-03 First Division, 6th in 2003-04, 6th in 2004-05 and 4th in 2005-06 (from the staged tables). The page text was read only to character 100000."
+ },
+ {
+  "id": "gretna",
+  "name": "Gretna",
+  "fullName": "Gretna Football Club",
+  "country": "scotland",
+  "founded": 1946,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gretna_F.C."
+  ],
+  "notes": "R-259: formed in 1946 (the infobox prints 1946); based in the town of Gretna, Dumfries and Galloway, near the England-Scotland border; Raydale Park, capacity 3,000 as printed. Elected to the Scottish Football League in 2002 'at the third attempt', taking the place of Airdrieonians. Third Division champions 2004-05 (finished 1st) and Second Division champions 2005-06 (1st), 'from the Third Division to the Scottish Premier League in less than five years'; lost the 2006 Scottish Cup final to Heart of Midlothian on penalties after a 1-1 draw. Resigned from the Scottish Football League on 3 June 2008 and was formally liquidated on 8 August 2008. The page text was read only to character 100000."
+ }
+]

@@ -1,0 +1,2055 @@
+[
+ {
+  "id": "julian-speroni-1979",
+  "firstName": "Julián",
+  "lastName": "Speroni",
+  "born": "1979-05-18",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-05-18, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "jonay-hernandez-1979",
+  "firstName": "Jonay",
+  "lastName": "Hernández",
+  "born": "1979-02-15",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-02-15, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "nacho-novo-1979",
+  "firstName": "Nacho",
+  "lastName": "Novo",
+  "born": "1979-03-26",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee, Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-03-26, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "mikel-arteta-1982",
+  "firstName": "Mikel",
+  "lastName": "Arteta",
+  "born": "1982-03-26",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-03-26, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "georgi-nemsadze-1972",
+  "firstName": "Georgi",
+  "lastName": "Nemsadze",
+  "born": "1972-05-10",
+  "country": "georgia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-05-10, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "fabian-caballero-1978",
+  "firstName": "Fabián",
+  "lastName": "Caballero",
+  "born": "1978-01-31",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-01-31, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "michael-mols-1970",
+  "firstName": "Michael",
+  "lastName": "Mols",
+  "born": "1970-12-17",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1970-12-17, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "ronald-waterreus-1970",
+  "firstName": "Ronald",
+  "lastName": "Waterreus",
+  "born": "1970-08-25",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1970-08-25, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "bert-konterman-1971",
+  "firstName": "Bert",
+  "lastName": "Konterman",
+  "born": "1971-01-14",
+  "country": "netherlands",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1971-01-14, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "kevin-muscat-1973",
+  "firstName": "Kevin",
+  "lastName": "Muscat",
+  "born": "1973-08-07",
+  "country": "australia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-08-07, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "scott-mcdonald-1983",
+  "firstName": "Scott",
+  "lastName": "McDonald",
+  "born": "1983-08-21",
+  "country": "australia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/Helicopter_Sunday",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-08-21, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "richie-byrne-1981",
+  "firstName": "Richie",
+  "lastName": "Byrne",
+  "born": "1981-09-24",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-09-24, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "gary-dempsey-1981",
+  "firstName": "Gary",
+  "lastName": "Dempsey",
+  "born": "1981-01-15",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-01-15, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "michael-mcgovern-1984",
+  "firstName": "Michael",
+  "lastName": "McGovern",
+  "born": "1984-07-12",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-07-12, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "aiden-mcgeady-1986",
+  "firstName": "Aiden",
+  "lastName": "McGeady",
+  "born": "1986-04-04",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-04-04, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "colin-murdock-1975",
+  "firstName": "Colin",
+  "lastName": "Murdock",
+  "born": "1975-07-02",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-07-02, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "stephen-craigan-1976",
+  "firstName": "Stephen",
+  "lastName": "Craigan",
+  "born": "1976-10-29",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-10-29, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "richie-foran-1980",
+  "firstName": "Richie",
+  "lastName": "Foran",
+  "born": "1980-06-16",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-06-16, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "andrius-skerla-1977",
+  "firstName": "Andrius",
+  "lastName": "Skerla",
+  "born": "1977-04-29",
+  "country": "lithuania",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-04-29, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "david-grondin-1980",
+  "firstName": "David",
+  "lastName": "Grondin",
+  "born": "1980-05-08",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-05-08, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "julien-brellier-1982",
+  "firstName": "Julien",
+  "lastName": "Brellier",
+  "born": "1982-01-10",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-01-10, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "jerome-bonnissel-1973",
+  "firstName": "Jérôme",
+  "lastName": "Bonnissel",
+  "born": "1973-04-16",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-04-16, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "emmanuel-dorado-1973",
+  "firstName": "Emmanuel",
+  "lastName": "Dorado",
+  "born": "1973-03-28",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-03-28, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "mathias-kouo-doumbe-1979",
+  "firstName": "Mathias",
+  "lastName": "Kouo-Doumbé",
+  "born": "1979-10-28",
+  "country": "france",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-10-28, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "billy-mehmet-1984",
+  "firstName": "Billy",
+  "lastName": "Mehmet",
+  "born": "1984-01-03",
+  "country": "turkey",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-01-03, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "stanislav-varga-1972",
+  "firstName": "Stanislav",
+  "lastName": "Varga",
+  "born": "1972-10-08",
+  "country": "slovakia",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-10-08, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "craig-bellamy-1979",
+  "firstName": "Craig",
+  "lastName": "Bellamy",
+  "born": "1979-07-13",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-07-13, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "david-partridge-1978",
+  "firstName": "David",
+  "lastName": "Partridge",
+  "born": "1978-11-26",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-11-26, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "michael-ball-1979",
+  "firstName": "Michael",
+  "lastName": "Ball",
+  "born": "1979-10-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20030607.html",
+   "https://www.londonhearts.com/scotland/games/20030910.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-10-02, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "jason-scotland-1979",
+  "firstName": "Jason",
+  "lastName": "Scotland",
+  "born": "1979-02-18",
+  "country": "trinidad-and-tobago",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_First_Division",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-02-18, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "collin-samuel-1981",
+  "firstName": "Collin",
+  "lastName": "Samuel",
+  "born": "1981-08-27",
+  "country": "trinidad-and-tobago",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-08-27, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "marvin-andrews-1975",
+  "firstName": "Marvin",
+  "lastName": "Andrews",
+  "born": "1975-12-22",
+  "country": "trinidad-and-tobago",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20040530.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-12-22, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "ibrahim-tall-1981",
+  "firstName": "Ibrahim",
+  "lastName": "Tall",
+  "born": "1981-06-23",
+  "country": "senegal",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-06-23, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "takis-fyssas-1973",
+  "firstName": "Takis",
+  "lastName": "Fyssas",
+  "born": "1973-06-12",
+  "country": "greece",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-06-12, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "rudi-skacel-1979",
+  "firstName": "Rudi",
+  "lastName": "Skácel",
+  "born": "1979-07-17",
+  "country": "czech-republic",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-07-17, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "roman-bednar-1983",
+  "firstName": "Roman",
+  "lastName": "Bednář",
+  "born": "1983-03-26",
+  "country": "czech-republic",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-03-26, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "michal-pospisil-1979",
+  "firstName": "Michal",
+  "lastName": "Pospíšil",
+  "born": "1979-05-03",
+  "country": "czech-republic",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-05-03, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "matthew-berkeley-1987",
+  "firstName": "Matthew",
+  "lastName": "Berkeley",
+  "born": "1987-08-03",
+  "country": "saint-kitts-and-nevis",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-08-03, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "bartosz-tarachulski-1975",
+  "firstName": "Bartosz",
+  "lastName": "Tarachulski",
+  "born": "1975-05-14",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-05-14, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "artur-boruc-1980",
+  "firstName": "Artur",
+  "lastName": "Boruc",
+  "born": "1980-02-20",
+  "country": "poland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-02-20, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "shunsuke-nakamura-1978",
+  "firstName": "Shunsuke",
+  "lastName": "Nakamura",
+  "born": "1978-06-24",
+  "country": "japan",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-06-24, and the man's club list holds a club the page places him at."
+ },
+ {
+  "id": "lee-mair-1980",
+  "firstName": "Lee",
+  "lastName": "Mair",
+  "born": "1980-12-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-09, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steve-lovell-1980",
+  "firstName": "Steve",
+  "lastName": "Lovell",
+  "born": "1980-12-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-12-06, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "jamie-langfield-1979",
+  "firstName": "Jamie",
+  "lastName": "Langfield",
+  "born": "1979-12-22",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-12-22, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "garry-brady-1976",
+  "firstName": "Garry",
+  "lastName": "Brady",
+  "born": "1976-09-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-09-07, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steven-milne-1980",
+  "firstName": "Steven",
+  "lastName": "Milne",
+  "born": "1980-05-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-05-05, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "derek-stillie-1973",
+  "firstName": "Derek",
+  "lastName": "Stillie",
+  "born": "1973-12-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-12-03, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "darren-young-1978",
+  "firstName": "Darren",
+  "lastName": "Young",
+  "born": "1978-10-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-10-13, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "aaron-labonte-1983",
+  "firstName": "Aaron",
+  "lastName": "Labonte",
+  "born": "1983-11-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-11-27, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "gary-mason-1979",
+  "firstName": "Gary",
+  "lastName": "Mason",
+  "born": "1979-10-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-10-15, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "derek-young-1980",
+  "firstName": "Derek",
+  "lastName": "Young",
+  "born": "1980-05-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-05-27, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "andy-tod-1971",
+  "firstName": "Andy",
+  "lastName": "Tod",
+  "born": "1971-11-04",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1971-11-04, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "lee-bullen-1971",
+  "firstName": "Lee",
+  "lastName": "Bullen",
+  "born": "1971-03-29",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1971-03-29, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-marshall-1985",
+  "firstName": "David",
+  "lastName": "Marshall",
+  "born": "1985-03-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20040818.html",
+   "https://www.londonhearts.com/scotland/games/20041117.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-03-05, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "stephen-pearson-1982",
+  "firstName": "Stephen",
+  "lastName": "Pearson",
+  "born": "1982-10-02",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20031115.html",
+   "https://www.londonhearts.com/scotland/games/20040218.html",
+   "https://www.londonhearts.com/scotland/games/20040818.html",
+   "https://www.londonhearts.com/scotland/games/20040903.html",
+   "https://www.londonhearts.com/scotland/games/20041117.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic, Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-10-02, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "ross-wallace-1985",
+  "firstName": "Ross",
+  "lastName": "Wallace",
+  "born": "1985-05-23",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-05-23, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "craig-beattie-1984",
+  "firstName": "Craig",
+  "lastName": "Beattie",
+  "born": "1984-01-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-01-16, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "tony-bullock-1972",
+  "firstName": "Tony",
+  "lastName": "Bullock",
+  "born": "1972-02-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-02-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "garry-kenneth-1987",
+  "firstName": "Garry",
+  "lastName": "Kenneth",
+  "born": "1987-06-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-06-21, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "alan-archibald-1977",
+  "firstName": "Alan",
+  "lastName": "Archibald",
+  "born": "1977-12-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-12-13, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "mark-kerr-1982",
+  "firstName": "Mark",
+  "lastName": "Kerr",
+  "born": "1982-03-02",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-03-02, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "barry-robson-1978",
+  "firstName": "Barry",
+  "lastName": "Robson",
+  "born": "1978-11-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-11-07, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-mccracken-1981",
+  "firstName": "David",
+  "lastName": "McCracken",
+  "born": "1981-10-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-10-16, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "stuart-duff-1982",
+  "firstName": "Stuart",
+  "lastName": "Duff",
+  "born": "1982-01-23",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-01-23, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "james-grady-1971",
+  "firstName": "James",
+  "lastName": "Grady",
+  "born": "1971-03-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United, Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1971-03-14, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "derek-townsley-1973",
+  "firstName": "Derek",
+  "lastName": "Townsley",
+  "born": "1973-03-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-03-21, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "paul-hartley-1976",
+  "firstName": "Paul",
+  "lastName": "Hartley",
+  "born": "1976-10-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20051112.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian, Hearts). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-10-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "craig-gordon-1982",
+  "firstName": "Craig",
+  "lastName": "Gordon",
+  "born": "1982-12-31",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20040903.html",
+   "https://www.londonhearts.com/scotland/games/20050817.html",
+   "https://www.londonhearts.com/scotland/games/20051112.html",
+   "https://www.londonhearts.com/scotland/games/20060301.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-12-31, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "robbie-neilson-1980",
+  "firstName": "Robbie",
+  "lastName": "Neilson",
+  "born": "1980-06-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-06-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steve-banks-1972",
+  "firstName": "Steve",
+  "lastName": "Banks",
+  "born": "1972-02-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-02-09, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "christophe-berra-1985",
+  "firstName": "Christophe",
+  "lastName": "Berra",
+  "born": "1985-01-31",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-01-31, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "mark-birch-1977",
+  "firstName": "Mark",
+  "lastName": "Birch",
+  "born": "1977-01-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-01-05, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "ryan-mcguffie-1980",
+  "firstName": "Ryan",
+  "lastName": "McGuffie",
+  "born": "1980-07-22",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-07-22, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-nicholls-1972",
+  "firstName": "David",
+  "lastName": "Nicholls",
+  "born": "1972-04-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-04-05, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steve-tosh-1973",
+  "firstName": "Steve",
+  "lastName": "Tosh",
+  "born": "1973-04-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-04-27, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "gavin-skelton-1981",
+  "firstName": "Gavin",
+  "lastName": "Skelton",
+  "born": "1981-03-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-03-27, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "kenny-deuchar-1980",
+  "firstName": "Kenny",
+  "lastName": "Deuchar",
+  "born": "1980-08-06",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-08-06, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-mathieson-1978",
+  "firstName": "David",
+  "lastName": "Mathieson",
+  "born": "1978-01-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-01-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "jamie-mcquilken-1974",
+  "firstName": "Jamie",
+  "lastName": "McQuilken",
+  "born": "1974-10-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-10-03, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "niall-henderson-1988",
+  "firstName": "Niall",
+  "lastName": "Henderson",
+  "born": "1988-02-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1988-02-07, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "jamie-smith-1980",
+  "firstName": "Jamie",
+  "lastName": "Smith",
+  "born": "1980-11-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20030212.html",
+   "https://www.londonhearts.com/scotland/games/20030430.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-11-20, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "shaun-maloney-1983",
+  "firstName": "Shaun",
+  "lastName": "Maloney",
+  "born": "1983-01-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20051112.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-01-24, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "roland-edge-1978",
+  "firstName": "Roland",
+  "lastName": "Edge",
+  "born": "1978-11-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-11-25, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "scott-brown-1985",
+  "firstName": "Scott",
+  "lastName": "Brown",
+  "born": "1985-06-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20051112.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-06-25, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "kevin-thomson-1984",
+  "firstName": "Kevin",
+  "lastName": "Thomson",
+  "born": "1984-10-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-10-14, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "alan-reid-1980",
+  "firstName": "Alan",
+  "lastName": "Reid",
+  "born": "1980-10-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-10-21, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "derek-riordan-1983",
+  "firstName": "Derek",
+  "lastName": "Riordan",
+  "born": "1983-01-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/Helicopter_Sunday",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20050817.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-01-16, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "alistair-brown-1985",
+  "firstName": "Alistair",
+  "lastName": "Brown",
+  "born": "1985-12-12",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-12-12, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steven-whittaker-1984",
+  "firstName": "Steven",
+  "lastName": "Whittaker",
+  "born": "1984-06-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-06-16, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "kevin-nicol-1982",
+  "firstName": "Kevin",
+  "lastName": "Nicol",
+  "born": "1982-01-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-01-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "stephen-dobbie-1982",
+  "firstName": "Stephen",
+  "lastName": "Dobbie",
+  "born": "1982-12-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-12-05, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "tam-mcmanus-1981",
+  "firstName": "Tam",
+  "lastName": "McManus",
+  "born": "1981-02-28",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Hibernian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-02-28, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "roddy-mckenzie-1975",
+  "firstName": "Roddy",
+  "lastName": "McKenzie",
+  "born": "1975-08-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1975-08-08, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-mcnamee-1980",
+  "firstName": "David",
+  "lastName": "McNamee",
+  "born": "1980-10-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20060511.html",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-10-10, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "lee-makel-1973",
+  "firstName": "Lee",
+  "lastName": "Makel",
+  "born": "1973-01-11",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic, Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1973-01-11, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "burton-obrien-1981",
+  "firstName": "Burton",
+  "lastName": "O'Brien",
+  "born": "1981-06-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-06-10, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "derek-lilley-1974",
+  "firstName": "Derek",
+  "lastName": "Lilley",
+  "born": "1974-02-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-02-09, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "scott-mclaughlin-1984",
+  "firstName": "Scott",
+  "lastName": "McLaughlin",
+  "born": "1984-01-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-01-20, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "martyn-corrigan-1977",
+  "firstName": "Martyn",
+  "lastName": "Corrigan",
+  "born": "1977-08-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-08-14, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "steven-hammell-1982",
+  "firstName": "Steven",
+  "lastName": "Hammell",
+  "born": "1982-02-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20041117.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-02-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "kevin-mcbride-1981",
+  "firstName": "Kevin",
+  "lastName": "McBride",
+  "born": "1981-06-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-06-14, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "jim-paterson-1979",
+  "firstName": "Jim",
+  "lastName": "Paterson",
+  "born": "1979-09-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-09-25, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "barry-john-corr-1981",
+  "firstName": "Barry John",
+  "lastName": "Corr",
+  "born": "1981-01-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-01-13, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "paul-quinn-1985",
+  "firstName": "Paul",
+  "lastName": "Quinn",
+  "born": "1985-07-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-07-21, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "marc-fitzpatrick-1986",
+  "firstName": "Marc",
+  "lastName": "Fitzpatrick",
+  "born": "1986-05-11",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1986-05-11, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "shaun-fagan-1984",
+  "firstName": "Shaun",
+  "lastName": "Fagan",
+  "born": "1984-03-22",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-03-22, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "david-clarkson-1985",
+  "firstName": "David",
+  "lastName": "Clarkson",
+  "born": "1985-09-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-09-10, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "iain-campbell-1985",
+  "firstName": "Iain",
+  "lastName": "Campbell",
+  "born": "1985-06-28",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1985-06-28, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "greg-ross-1987",
+  "firstName": "Greg",
+  "lastName": "Ross",
+  "born": "1987-05-02",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1987-05-02, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "bryn-halliwell-1980",
+  "firstName": "Bryn",
+  "lastName": "Halliwell",
+  "born": "1980-10-01",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-10-01, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "stephen-mcmanus-1982",
+  "firstName": "Stephen",
+  "lastName": "McManus",
+  "born": "1982-09-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-09-10, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "paul-devlin-1972",
+  "firstName": "Paul",
+  "lastName": "Devlin",
+  "born": "1972-04-14",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20021015.html",
+   "https://www.londonhearts.com/scotland/games/20021120.html",
+   "https://www.londonhearts.com/scotland/games/20030212.html",
+   "https://www.londonhearts.com/scotland/games/20030329.html",
+   "https://www.londonhearts.com/scotland/games/20030402.html",
+   "https://www.londonhearts.com/scotland/games/20030430.html",
+   "https://www.londonhearts.com/scotland/games/20030527.html",
+   "https://www.londonhearts.com/scotland/games/20030607.html",
+   "https://www.londonhearts.com/scotland/games/20030906.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Birmingham City). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-04-14, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "andy-webster-1982",
+  "firstName": "Andy",
+  "lastName": "Webster",
+  "born": "1982-04-23",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20030430.html",
+   "https://www.londonhearts.com/scotland/games/20030527.html",
+   "https://www.londonhearts.com/scotland/games/20030607.html",
+   "https://www.londonhearts.com/scotland/games/20030906.html",
+   "https://www.londonhearts.com/scotland/games/20040218.html",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20040818.html",
+   "https://www.londonhearts.com/scotland/games/20040903.html",
+   "https://www.londonhearts.com/scotland/games/20041117.html",
+   "https://www.londonhearts.com/scotland/games/20050817.html",
+   "https://www.londonhearts.com/scotland/games/20051112.html",
+   "https://www.londonhearts.com/scotland/games/20060301.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1982-04-23, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "brian-kerr-1981",
+  "firstName": "Brian",
+  "lastName": "Kerr",
+  "born": "1981-10-12",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20030527.html",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Motherwell, Newcastle United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-10-12, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "graeme-murty-1974",
+  "firstName": "Graeme",
+  "lastName": "Murty",
+  "born": "1974-11-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040218.html",
+   "https://www.londonhearts.com/scotland/games/20060511.html",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Reading). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-11-13, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "paul-gallagher-1984",
+  "firstName": "Paul",
+  "lastName": "Gallagher",
+  "born": "1984-08-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040218.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Blackburn Rovers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1984-08-09, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "john-kennedy-1983",
+  "firstName": "John",
+  "lastName": "Kennedy",
+  "born": "1983-08-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040331.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-08-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "malky-mackay-1972",
+  "firstName": "Malky",
+  "lastName": "Mackay",
+  "born": "1972-02-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040428.html",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20040903.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Norwich City). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-02-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "peter-canero-1981",
+  "firstName": "Peter",
+  "lastName": "Canero",
+  "born": "1981-01-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040428.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Leicester City). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1981-01-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "richard-hughes-1979",
+  "firstName": "Richard",
+  "lastName": "Hughes",
+  "born": "1979-06-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20041117.html",
+   "https://www.londonhearts.com/scotland/games/20050817.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Portsmouth). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1979-06-25, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "nigel-quashie-1978",
+  "firstName": "Nigel",
+  "lastName": "Quashie",
+  "born": "1978-07-20",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20040527.html",
+   "https://www.londonhearts.com/scotland/games/20040530.html",
+   "https://www.londonhearts.com/scotland/games/20040818.html",
+   "https://www.londonhearts.com/scotland/games/20040903.html",
+   "https://www.londonhearts.com/scotland/games/20041117.html",
+   "https://www.londonhearts.com/scotland/games/20050817.html",
+   "https://www.londonhearts.com/scotland/games/20051112.html",
+   "https://www.londonhearts.com/scotland/games/20060301.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Portsmouth). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-07-20, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "barry-nicholson-1978",
+  "firstName": "Barry",
+  "lastName": "Nicholson",
+  "born": "1978-08-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20041117.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-08-24, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "neil-alexander-1978",
+  "firstName": "Neil",
+  "lastName": "Alexander",
+  "born": "1978-03-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20060301.html",
+   "https://www.londonhearts.com/scotland/games/20060511.html",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Cardiff City). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1978-03-10, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "kris-boyd-1983",
+  "firstName": "Kris",
+  "lastName": "Boyd",
+  "born": "1983-08-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_Premier_League",
+   "https://www.londonhearts.com/scotland/games/20060511.html",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-08-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "chris-burke-1983",
+  "firstName": "Chris",
+  "lastName": "Burke",
+  "born": "1983-12-02",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20060511.html",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-12-02, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "lee-miller-1983",
+  "firstName": "Lee",
+  "lastName": "Miller",
+  "born": "1983-05-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1983-05-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "alex-rae-1969",
+  "firstName": "Alex",
+  "lastName": "Rae",
+  "born": "1969-09-30",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1969-09-30, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "andy-gray-1977",
+  "firstName": "Andy",
+  "lastName": "Gray",
+  "born": "1977-11-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://www.londonhearts.com/scotland/games/20030402.html",
+   "https://www.londonhearts.com/scotland/games/20030527.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Bradford City). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1977-11-15, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "scott-thomson-1966",
+  "firstName": "Scott",
+  "lastName": "Thomson",
+  "born": "1966-11-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (see sources). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1966-11-08, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "dave-mackay-1865",
+  "firstName": "Dave",
+  "lastName": "Mackay",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Birth year 1865 is a placeholder: Wikidata returned two rows (born 1980-05-02 and 1981-05-02) with the same club list for the exact label: two dates for one man, so none used."
+ },
+ {
+  "id": "zurab-khizanishvili-1865",
+  "firstName": "Zurab",
+  "lastName": "Khizanishvili",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee, Rangers). Birth year 1865 is a placeholder: Wikidata returned two birth dates (1981-09-06 and 1981-10-06) for the exact label: none used."
+ },
+ {
+  "id": "bruno-aguiar-1865",
+  "firstName": "Bruno",
+  "lastName": "Aguiar",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Birth year 1865 is a placeholder: Wikidata returned two birth dates (1981-02-23 and 1981-02-24) for the exact label: none used."
+ },
+ {
+  "id": "graeme-smith-1865",
+  "firstName": "Graeme",
+  "lastName": "Smith",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Birth year 1865 is a placeholder: Wikidata returned two rows (1983-06-08 and 1982-10-03), both with Rangers in the club list: two men or two dates, none used."
+ },
+ {
+  "id": "david-graham-1865",
+  "firstName": "David",
+  "lastName": "Graham",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Birth year 1865 is a placeholder: the only Wikidata row (born 1978-10-06) lists Dunfermline Athletic but not Gretna, the club the page places him at (2006 Scottish Cup final)."
+ },
+ {
+  "id": "beto-carranza-1865",
+  "firstName": "Beto",
+  "lastName": "Carranza",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "deividas-cesnauskis-1865",
+  "firstName": "Deividas",
+  "lastName": "Cesnauskis",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/20031011.html"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "saulius-mikoliunas-1865",
+  "firstName": "Saulius",
+  "lastName": "Mikoliunas",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Heart of Midlothian). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "oscar-rubio-1865",
+  "firstName": "Óscar",
+  "lastName": "Rubio",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "david-fernandez-1865",
+  "firstName": "David",
+  "lastName": "Fernández",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic, Livingston). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label (the same printed name appears for a Celtic man in the 2003 UEFA Cup final and a Livingston man in the 2004 League Cup final: one placeholder, possibly one man)."
+ },
+ {
+  "id": "william-snowdon-1865",
+  "firstName": "William",
+  "lastName": "Snowdon",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "jon-paul-mcgovern-1865",
+  "firstName": "Jon Paul",
+  "lastName": "McGovern",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "fernando-pasquinelli-1865",
+  "firstName": "Fernando",
+  "lastName": "Pasquinelli",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Livingston). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "sotirios-kyrgiakos-1865",
+  "firstName": "Sotirios",
+  "lastName": "Kyrgiakos",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "steven-maclean-1865",
+  "firstName": "Steven",
+  "lastName": "MacLean",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Rangers). Birth year 1865 is a placeholder: no Wikidata row returned for 'Steve MacLean' (the page prints 'Steven MacLean')."
+ },
+ {
+  "id": "momo-sylla-1865",
+  "firstName": "Momo",
+  "lastName": "Sylla",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Celtic). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "frederic-daquin-1865",
+  "firstName": "Frederic",
+  "lastName": "Daquin",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Birth year 1865 is a placeholder: no Wikidata row returned for the exact label."
+ },
+ {
+  "id": "scott-thomson-1865",
+  "firstName": "Scott",
+  "lastName": "Thomson",
+  "born": "1865",
+  "country": "scotland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Birth year 1865 is a placeholder: no Wikidata row for the exact label; the 2006 League Cup final midfielder printed 'Scott Thomson' is not assumed to be the goalkeeper printed 'Scott Y. Thomson' in 2004."
+ },
+ {
+  "id": "chris-innes-1976",
+  "firstName": "Chris",
+  "lastName": "Innes",
+  "born": "1976-07-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Gretna). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-07-13, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "barry-smith-1974",
+  "firstName": "Barry",
+  "lastName": "Smith",
+  "born": "1974-02-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-02-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ },
+ {
+  "id": "greg-shields-1976",
+  "firstName": "Greg",
+  "lastName": "Shields",
+  "born": "1976-08-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: named in a staged R-259 line-up (Dunfermline Athletic). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1976-08-21, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
+ }
+]
