@@ -35,3 +35,15 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Forest, Live
 1. Cup Winners' Cup and UEFA Cup 1978-79 to 1981-82 non-British ties round by round; Eastern European league tables 1978-82.
 2. Euro 1980 squads page (national-team men with Wikidata births) and group-match XIs; national cup finals not yet read (KNVB, Taca de Portugal, Belgian Cup).
 3. Full club squads for Hamburg 1979-82, Bayern 1979-82, Real Sociedad 1980-82, Juventus 1980-82.
+
+## Fold (R-207, 2026-12-02)
+- `incoming/R-207/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 221 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 132 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1978-79/squads.json`: 5 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1979-80/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1980-81/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1981-82/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1978-79/squads.json: `borussia-monchengladbach` differs from the top-level record (top-level kept, sources/notes merged)
