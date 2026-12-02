@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane: RET-02b retained-list advice engine (trainer + committee verdicts with reasons; committee keeps its word on 1 May) — PT1-09 | WORKSTATION | `ws/RET-02b` | 2026-12-02 |
 | WS lane (D45): MD-02b sides told apart on the pitch (kit clash, ground marks, labels) — PT1-12 | WORKSTATION | `ws/MD-02b` | 2026-12-02 |
 | WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
-| WS fix: PT1-14 red square on the venue (friendly v Chatham Town) | WORKSTATION | `ws/PT1-14-venue` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
 | MOR-04 a word with a man: praise, warn, promise a place; promises remembered in the minute book (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-04` | 2026-12-02 |
 | SQD-03b AI-to-AI approaches actually happen in a real season (League squads start above the band size; measure + fix) | BOOK3PRO | `b3/SQD-03b` | 2026-12-02 |
