@@ -79,7 +79,18 @@ This is the one statement of the gate rule; CLAUDE.md "Tests: the whole rule" sa
 1. **While coding:** only the tests for the code you wrote, by name (`-Dtest=...` on `futtoboru-core`, or `tools/test-changed`).
 2. **Once before push:** your tests + `UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest` in one `-Dtest` run; data changes also `tools/data/validate.py` + `pytest tools/data`; docs nothing.
 3. **No local fast tier** (`./mvnw verify`, `tools/test_level.py --run`), no slow/full/smoke/soak, no playthrough on the desktop, no re-test after merging develop. The PM merges at once (guards only after a code conflict) and checks the latest Jenkins develop build once per batch; red is fixed first (D31).
-4. **Jenkins** runs the fast tier on every develop commit, unattended; nobody waits for it. Full + smoke + `PlaythroughIT` + soak run once before a 0.x.0 release (and in a daily verdict once GATE-01 lands), plus the hand-played script [PLAYTEST.md](PLAYTEST.md) for a 0.x.0 tag.
+4. **Jenkins** runs the fast tier on every develop commit, unattended; nobody waits for it. Full + smoke + `PlaythroughIT` + soak run unattended in the **daily verdict** (GATE-01, below) and once before a 0.x.0 release, plus the hand-played script [PLAYTEST.md](PLAYTEST.md) for a 0.x.0 tag.
+5. **Daily verdict (GATE-01 / INF-03):** "Futtoboru DEV" runs on develop every morning (cron `H 3 * * *`, tier `daily`):
+   `-Pfull,smoke,coverage` under xvfb (fast + slow, `DesktopSmokeIT`, `PlaythroughIT`), the game-data checks, the soak
+   (`-Psoak`: `SoakTests` 8 seeds x 3 seasons on the instant engine + `GameplayLongTests`) and the ECS soak (`SoakTests
+   -Dsoak.engine=ecs`, 2 seeds x 2 seasons, every match on the ECS engine, AI clubs included). Soak invariants: every
+   fixture once, the table adds up, cup winners, finite money, save round trip, plus the GATE-01 bounds (placeholder,
+   D30): at most half the clubs in debt at a rollover (`-Dsoak.maxInsolventShare`) and the champion's points between
+   0.50 and 0.97 of the most it could win. Green: `green/develop` moves to the SHA and the jar is archived as
+   `playable-latest`; red moves nothing and bisects (first parent) from the last green daily run. Per-commit builds
+   never move them. **Reading it:** `python tools/dev/verdict.py` prints one line (date, SHA, GREEN/RED, failing tests,
+   green runs in a row toward E-06's 7); the PM reads it once each morning and a red verdict gets a fix lane first (D31).
+   A daily run by hand: `python tools/ci_jenkins.py run --tier daily` (it publishes only for develop).
 
 Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen from `MenuEntries`/`GameScreenId` (plus settings tabs and letters) on the v0.6.1 save at 1280x720 and 2560x1440, and fails on an exception or `Log.error`, sideways overflow, a button with no listener, or a raw key/"null" label; a lane touching screens runs it by name.
 
@@ -108,7 +119,7 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 - **Gameplay autotests (A-01, `autotest/`: `PlayerBot` plays as the human, invariants every day/week, report in `target/autotest/<scenario>.md`):**
   short `-Dtest=GameplayShortTests` (6 weeks, 3 seeds; two seeds fast tier, determinism/reload run slow);
   mid `python tools/suite_lock.py run -- ./mvnw -B test -pl futtoboru-core -Dtest=GameplayMidTests` (one season to the 1889-90 rollover, slow; `-Dautotest.seed=`, `-Dautotest.club=`);
-  long `-Psoak` or `-Dtest=GameplayLongTests` (5 seasons x 3 seeds, tag `soak`, Jenkins "Futtoboru Soak" nightly; `-Dautotest.long.seeds=`, `-Dautotest.long.seasons=`).
+  long `-Psoak` or `-Dtest=GameplayLongTests` (5 seasons x 3 seeds, tag `soak`, in the daily verdict and "Futtoboru Soak" by hand; `-Dautotest.long.seeds=`, `-Dautotest.long.seasons=`).
 - `SeasonMemo` (test code) plays the seeded season once per test JVM and hands copies (save codec) to AutosaveTests
   and SaveGameTests.
 - No `clean` locally (a deleted test resource can survive in `target/` until you clean). One surefire fork: measured
@@ -123,11 +134,16 @@ git worktree add .worktrees/<item> -b b3/<item> origin/develop
 
 ## CI
 - **GitHub is git storage only (D32):** no GitHub Actions (the workflow was removed), no PRs, Releases or API use.
-- **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION). **Today** (before
-  GATE-01): `TEST_TIER=auto` runs the fast tier per develop commit (polls every 15 min; green moves `green/develop` and
-  archives `playable-latest`), full + smoke for main, the fast tier for other branches; the nightly was removed. **Target
-  (D36-1, GATE-01):** the daily verdict above, with a first-parent `git bisect` between the last green verdict and HEAD
-  when red. **To verify a lane's branch without a local full run:** "Build with Parameters",
+- **Local Jenkins**, job "Futtoboru DEV" (`Jenkinsfile`, agent `EXECUTOR_BACKUP` on WORKSTATION). `TEST_TIER=auto`
+  runs the fast tier per develop commit (polls every 15 min; moves nothing), the daily verdict from the cron (above:
+  the only run that moves `green/develop` and archives `playable-latest`), full + smoke for main, the fast tier for
+  other branches. The Futtoboru jobs live in the Jenkins list view "Futtoboru"; a job joins it by its name (it must
+  start with "Futtoboru"). "Futtoboru Soak" (`Jenkinsfile.soak`) stays a by-hand soak with its own knobs.
+- **"Futtoboru Branches"** (multibranch, ws/* and b3/*): **before INF-03** every pushed lane branch was built on its
+  own (branch indexing every 5 min, one fast-tier build per push) and flooded the four executors. **Since INF-03** the
+  branch source has the property "Suppress automatic SCM triggering" (`NoTriggerBranchProperty`): indexing still
+  creates a job per branch, but nothing builds until someone presses "Build" / "Build with Parameters" on that branch
+  (the first build of a new branch runs the fast tier and defines the parameters). **To verify a lane's branch without a local full run:** "Build with Parameters",
   `BUILD_BRANCH=b3/<item>`, `TEST_TIER=full`, or on the home LAN `python tools/ci_jenkins.py run --branch b3/<item>
   [--tier full]` (`status`: the last builds), which reads `~/.futtoboru/jenkins.properties` (`url=`, and `user=` + `token=` or
   `credentials=<file with them>`; never in the repo). Publishes JUnit results and archives the desktop jar. Job setup
