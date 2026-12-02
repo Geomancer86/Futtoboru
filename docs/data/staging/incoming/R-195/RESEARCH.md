@@ -15,7 +15,7 @@ No dead site, no Wikidata (the squads page prints every birth date).
   matches, CAF rounds 1-4); the Chile-Soviet Union walkover is one neutral line inside the 21 November 1973 event (the 26 September 1973 Moscow 0-0 is its own event); 4 summary events (host vote 6 July 1966,
   the draw 5 January 1974, the qualification summary with the firsts of Haiti, Zaire and Australia, the tournament result with the ranking, top scorers and venues).
 - people 254 new (98 of the 352 squad men already staged and reused, including 22 of Scotland's); grounds 7 new (Olympiastadion Munich, Westfalenstadion, Volksparkstadion, Neckarstadion, Parkstadion Gelsenkirchen,
-  Rheinstadion, Niedersachsenstadion); `seasons/1974/squads.json` 78 club rows (calendar-year season 1974, men of the squads at staged clubs, not full club squads).
+  Rheinstadion, Niedersachsenstadion); clubs 7 new with en + es histories (TP Mazembe, AS Vita Club, Stal Mielec, FC Carl Zeiss Jena, 1. FC Magdeburg, Atletico Madrid, Real Madrid; en.wikipedia club articles); `seasons/1974/squads.json` 85 club rows (calendar-year season 1974, men of the squads at staged clubs, not full club squads).
 - corrections 19: note rows on the three staged Scotland matches (group-page crowd, linesmen, cautions, both XIs by number), on the 14 qualifiers already staged (Scotland v Denmark/Czechoslovakia, Wales,
   England-Wales-Poland, Ireland v USSR/France: half-time and city from the German page) and on the grounds Waldstadion Frankfurt and Olympiastadion Berlin (1974 matches).
 
@@ -41,11 +41,11 @@ Puerto Rico, Hong Kong and South Vietnam have no core country and are left out o
 
 ## Gaps
 - Qualifier line-ups, referees and crowds are not printed anywhere read; only date, city, score and half-time.
-- Squads: only men whose club is already staged have a 1974 row; the men of unstaged clubs (e.g. Stal Mielec, Gwardia Warszawa, Carl Zeiss Jena, 1. FC Magdeburg, AS Vita Club, TP Mazembe, Violette, the Australian clubs and about 60 more) have none.
+- Squads: only men whose club is already staged have a 1974 row; the men of unstaged clubs (e.g. Gwardia Warszawa, Violette, Lokomotive Leipzig, the Australian clubs and about 50 more) have none.
 - "Total Football" is not described on any page read, so it is not staged; no pre-tournament friendlies of the finalists other than the staged Scotland and England ones.
 - Wikidata not used (the squads page prints births).
 
 ## Next
-1. Club records (en + es) for the unstaged 1974 squad clubs: TP Mazembe, AS Vita Club, Violette, Racing Club Haitien, Stal Mielec, Wisla's neighbours Gwardia and Odra, Carl Zeiss Jena, 1. FC Magdeburg, Lokomotive Leipzig, Dynamo Dresden, the Australian clubs (St George-Budapest, Marconi, Safeway), Hajduk's neighbours Zeljeznicar and Velez, Atletico Madrid, Real Madrid.
+1. Club records (en + es) for the other unstaged 1974 squad clubs: Violette, Racing Club Haitien, Aigle Noir, Gwardia Warszawa, Odra Opole, Lokomotive Leipzig, Dynamo Dresden, Hansa Rostock, the Australian clubs (St George-Budapest, Marconi, Safeway, Hakoah), Zeljeznicar, Velez Mostar, Olimpija Ljubljana, Twente, Hammarby, Oesters, Atvidaberg, Las Palmas, Levante, Sporting CP, Sao Paulo, Atletico Mineiro (all with 1974 men in the squads page).
 2. 1974-75 European club season and the 1974-75 English First Division.
 3. 1978 World Cup qualifiers and finals in the same model.

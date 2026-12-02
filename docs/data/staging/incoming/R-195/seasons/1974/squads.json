@@ -17,6 +17,16 @@
   "notes": "R-195: men of the 1974 FIFA World Cup squads (West Germany) whose club on the squads page is 1-fc-koeln (printed: 1. FC Köln); calendar-year season 1974, not a full club squad."
  },
  {
+  "club": "1-fc-magdeburg",
+  "players": [
+   "jurgen-pommerenke-1953",
+   "jurgen-sparwasser-1948",
+   "wolfgang-seguin-1945",
+   "martin-hoffmann-1955"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (East Germany) whose club on the squads page is 1-fc-magdeburg (printed: 1. FC Magdeburg); calendar-year season 1974, not a full club squad."
+ },
+ {
   "club": "ac-milan",
   "players": [
    "romeo-benetti-1945",
@@ -60,6 +70,28 @@
   "notes": "R-195: men of the 1974 FIFA World Cup squads (Yugoslavia) whose club on the squads page is as-troyes-savinienne (printed: Troyes AF); calendar-year season 1974, not a full club squad."
  },
  {
+  "club": "as-vita-club",
+  "players": [
+   "lobilo-boba-1950",
+   "kembo-uba-kembo-1947",
+   "tubilandu-ndimbi-1948",
+   "ndaye-mulamba-1948",
+   "mayanga-maku-1948",
+   "kibonge-mafu-1945",
+   "mavuba-mafuila-1949",
+   "jean-kalala-n-tumba-1949"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (Zaire) whose club on the squads page is as-vita-club (printed: AS Vita Club); calendar-year season 1974, not a full club squad."
+ },
+ {
+  "club": "atletico-madrid",
+  "players": [
+   "ruben-ayala-1950",
+   "ramon-heredia-1951"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (Argentina) whose club on the squads page is atletico-madrid (printed: Atlético Madrid); calendar-year season 1974, not a full club squad."
+ },
+ {
   "club": "borussia-monchengladbach",
   "players": [
    "berti-vogts-1946",
@@ -86,6 +118,19 @@
    "enrico-albertosi-1939"
   ],
   "notes": "R-195: men of the 1974 FIFA World Cup squads (Italy) whose club on the squads page is cagliari-calcio (printed: Cagliari); calendar-year season 1974, not a full club squad."
+ },
+ {
+  "club": "carl-zeiss-jena",
+  "players": [
+   "lothar-kurbjuweit-1950",
+   "bernd-bransch-1944",
+   "konrad-weise-1951",
+   "peter-ducke-1941",
+   "eberhard-vogel-1943",
+   "harald-irmscher-1946",
+   "wolfgang-blochwitz-1941"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (East Germany) whose club on the squads page is carl-zeiss-jena (printed: FC Carl Zeiss Jena); calendar-year season 1974, not a full club squad."
  },
  {
   "club": "celtic",
@@ -534,6 +579,13 @@
   "notes": "R-195: men of the 1974 FIFA World Cup squads (Scotland) whose club on the squads page is rangers (printed: Rangers); calendar-year season 1974, not a full club squad."
  },
  {
+  "club": "real-madrid",
+  "players": [
+   "gunter-netzer-1944"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (West Germany) whose club on the squads page is real-madrid (printed: Real Madrid); calendar-year season 1974, not a full club squad."
+ },
+ {
   "club": "red-star-belgrade",
   "players": [
    "vladislav-bogicevic-1950",
@@ -635,12 +687,34 @@
   "notes": "R-195: men of the 1974 FIFA World Cup squads (Italy) whose club on the squads page is ssc-napoli (printed: Napoli); calendar-year season 1974, not a full club squad."
  },
  {
+  "club": "stal-mielec",
+  "players": [
+   "henryk-kasperczak-1946",
+   "grzegorz-lato-1950",
+   "jan-domarski-1946"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (Poland) whose club on the squads page is stal-mielec (printed: Stal Mielec); calendar-year season 1974, not a full club squad."
+ },
+ {
   "club": "torino-fc",
   "players": [
    "paolo-pulici-1950",
    "luciano-castellini-1945"
   ],
   "notes": "R-195: men of the 1974 FIFA World Cup squads (Italy) whose club on the squads page is torino-fc (printed: Torino); calendar-year season 1974, not a full club squad."
+ },
+ {
+  "club": "tp-mazembe",
+  "players": [
+   "kazadi-mwamba-1947",
+   "mwepu-ilunga-1949",
+   "mwanza-mukombo-1945",
+   "bwanga-tshimen-1949",
+   "tshinabu-wa-munda-1946",
+   "kafula-ngoie-1945",
+   "kalambay-otepa-1948"
+  ],
+  "notes": "R-195: men of the 1974 FIFA World Cup squads (Zaire) whose club on the squads page is tp-mazembe (printed: TP Mazembe); calendar-year season 1974, not a full club squad."
  },
  {
   "club": "union-espanola",
