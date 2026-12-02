@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "ground",
+  "id": "muengersdorfer-stadion-cologne",
+  "field": "notes",
+  "old": "Groundbreaking 12 October 1921, opened 16 September 1923 (English page); the 1920s capacity and architect are not given. The coordinates on the page, 50.93361 N 6.875 E, are the present RheinEnergieStadion on the same site. The page lists no finals; the finals of 1931 and 1933 are from the season pages.",
+  "new": "Groundbreaking 12 October 1921, opened 16 September 1923 (English page); the 1920s capacity and architect are not given. The coordinates on the page, 50.93361 N 6.875 E, are the present RheinEnergieStadion on the same site. The page lists no finals; the finals of 1931 and 1933 are from the season pages. R-261: venue of 5 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: RheinEnergieStadion, opened 16 September 1923 as the Müngersdorfer Stadion, built on the site of the two earlier Müngersdorfer stadiums as its page prints; 45,965 capacity for international matches as the group and knockout-stage pages print them): 2006-06-20 Sweden 2-2 England (Group B, 45,000); 2006-06-11 Angola 0-1 Portugal (Group D, 45,000); 2006-06-17 Czech Republic 0-2 Ghana (Group E, 45,000); 2006-06-23 Togo 0-2 France (Group G, 45,000); 2006-06-26 Switzerland 0-0 Ukraine (Round of 16, 45,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "olympiastadion-berlin",
+  "field": "notes",
+  "old": "The stadium page does not itself name the football matches; the football page lists the semi-finals (10 and 11 August), the bronze match (13 August) and the final (15 August) here. No coordinates read. R-195: 1974 World Cup matches (West Berlin): West Germany 1-0 Chile 14 June (81,100); Chile 1-1 East Germany 18 June (28,300); Australia 0-0 Chile 22 June (17,400). The 1974 capacity in the tournament page's venue table is 86,000.",
+  "new": "The stadium page does not itself name the football matches; the football page lists the semi-finals (10 and 11 August), the bronze match (13 August) and the final (15 August) here. No coordinates read. R-195: 1974 World Cup matches (West Berlin): West Germany 1-0 Chile 14 June (81,100); Chile 1-1 East Germany 18 June (28,300); Australia 0-0 Chile 22 June (17,400). The 1974 capacity in the tournament page's venue table is 86,000. R-261: venue of 6 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Olympiastadion as the group and knockout-stage pages print them): 2006-06-20 Ecuador 0-3 Germany (Group A, 72,000); 2006-06-15 Sweden 1-0 Paraguay (Group B, 72,000); 2006-06-13 Brazil 1-0 Croatia (Group F, 72,000); 2006-06-23 Ukraine 1-0 Tunisia (Group H, 72,000); 2006-06-30 Germany 1-1 Argentina (Quarter-final, 72,000); 2006-07-09 Italy 1-1 France (Final, 69,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "westfalenstadion-dortmund",
+  "field": "notes",
+  "old": "R-195: opened 2 April 1974; architect Planungsgruppe Drahtler (infobox, citation needed); original maximum capacity 54,000 on the stadium page (53,872 in its capacity history for 1974-1992); tenant Borussia Dortmund from 1974; coordinates 51 deg 29'33\" N, 7 deg 27'6\" E. 1974 World Cup matches (4): Zaire 0-2 Scotland 14 June (27,000 on the group page, 25,000 on the stadium page, 25,800 on londonhearts); Netherlands 0-0 Sweden 19 June (53,700); Bulgaria 1-4 Netherlands 23 June (53,300; 52,100 on the stadium page); Netherlands 2-0 Brazil 3 July (53,700; 52,500 on the stadium page). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+  "new": "R-195: opened 2 April 1974; architect Planungsgruppe Drahtler (infobox, citation needed); original maximum capacity 54,000 on the stadium page (53,872 in its capacity history for 1974-1992); tenant Borussia Dortmund from 1974; coordinates 51 deg 29'33\" N, 7 deg 27'6\" E. 1974 World Cup matches (4): Zaire 0-2 Scotland 14 June (27,000 on the group page, 25,000 on the stadium page, 25,800 on londonhearts); Netherlands 0-0 Sweden 19 June (53,700); Bulgaria 1-4 Netherlands 23 June (53,300; 52,100 on the stadium page); Netherlands 2-0 Brazil 3 July (53,700; 52,500 on the stadium page). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400). R-261: venue of 6 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Westfalenstadion as the group and knockout-stage pages print them): 2006-06-14 Germany 1-0 Poland (Group A, 65,000); 2006-06-10 Trinidad and Tobago 0-0 Sweden (Group B, 62,959); 2006-06-22 Japan 1-4 Brazil (Group F, 65,000); 2006-06-19 Togo 0-2 Switzerland (Group G, 65,000); 2006-06-27 Brazil 3-0 Ghana (Round of 16, 65,000); 2006-07-04 Germany 0-2 Italy (Semi-final, 65,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "volksparkstadion-hamburg",
+  "field": "notes",
+  "old": "R-195: opened 12 July 1953 after rebuilding between 1951 and 1953; tenant Hamburger SV from 1953; coordinates 53 deg 35'14\" N, 9 deg 53'55\" E; later names AOL Arena 2001-07, HSH Nordbank Arena 2007-10, Imtech Arena 2010-15. 1974 World Cup matches (3): East Germany 2-0 Australia 14 June (17,000); Australia 0-3 West Germany 18 June (53,300); East Germany 1-0 West Germany 22 June (60,200). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+  "new": "R-195: opened 12 July 1953 after rebuilding between 1951 and 1953; tenant Hamburger SV from 1953; coordinates 53 deg 35'14\" N, 9 deg 53'55\" E; later names AOL Arena 2001-07, HSH Nordbank Arena 2007-10, Imtech Arena 2010-15. 1974 World Cup matches (3): East Germany 2-0 Australia 14 June (17,000); Australia 0-3 West Germany 18 June (53,300); East Germany 1-0 West Germany 22 June (60,200). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400). R-261: venue of 5 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Volksparkstadion (AOL Arena in the tournament list) as the group and knockout-stage pages print them): 2006-06-15 Ecuador 3-0 Costa Rica (Group A, 50,000); 2006-06-10 Argentina 2-1 Ivory Coast (Group C, 49,480); 2006-06-22 Czech Republic 0-2 Italy (Group E, 50,000); 2006-06-19 Saudi Arabia 0-4 Ukraine (Group H, 50,000); 2006-06-30 Italy 3-0 Ukraine (Quarter-final, 50,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "waldstadion-frankfurt",
+  "field": "notes",
+  "old": "Capacity 35,000 as at opening per the Deutsche Bank Park page (finals drew 40,000 per the season pages). Architect of the original stadium not named. Coordinates 50.0681, 8.6458. R-195: 1974 World Cup matches: Brazil 0-0 Yugoslavia 13 June (62,000); Scotland 0-0 Brazil 18 June (62,000); Scotland 1-1 Yugoslavia 22 June (56,000); Poland 2-1 Yugoslavia 30 June (58,000); Poland 0-1 West Germany 3 July (62,000, kick-off 16:35 after heavy rain). The 1974 capacity in the tournament page's venue table is 62,200.",
+  "new": "Capacity 35,000 as at opening per the Deutsche Bank Park page (finals drew 40,000 per the season pages). Architect of the original stadium not named. Coordinates 50.0681, 8.6458. R-195: 1974 World Cup matches: Brazil 0-0 Yugoslavia 13 June (62,000); Scotland 0-0 Brazil 18 June (62,000); Scotland 1-1 Yugoslavia 22 June (56,000); Poland 2-1 Yugoslavia 30 June (58,000); Poland 0-1 West Germany 3 July (62,000, kick-off 16:35 after heavy rain). The 1974 capacity in the tournament page's venue table is 62,200. R-261: venue of 5 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Waldstadion (Commerzbank-Arena in the tournament list) as the group and knockout-stage pages print them): 2006-06-10 England 1-0 Paraguay (Group B, 48,000); 2006-06-21 Netherlands 0-0 Argentina (Group C, 48,000); 2006-06-17 Portugal 2-0 Iran (Group D, 48,000); 2006-06-13 South Korea 2-1 Togo (Group G, 48,000); 2006-07-01 Brazil 0-1 France (Quarter-final, 48,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "niedersachsenstadion-hanover",
+  "field": "notes",
+  "old": "R-195: opened 26 September 1954; capacity 60,400 in 1974 after seating was raised for the World Cup (stadium page); tenant Hannover 96 from 1959; coordinates 52 deg 21'36\" N, 9 deg 43'52\" E. 1974 World Cup matches (4): Uruguay 0-2 Netherlands 15 June (55,100; 53,000 on the stadium page); Bulgaria 1-1 Uruguay 19 June (13,400; 12,000 on the stadium page); Brazil 1-0 East Germany 26 June (59,863; 58,463); Argentina 1-2 Brazil 30 June (39,400; 38,000).",
+  "new": "R-195: opened 26 September 1954; capacity 60,400 in 1974 after seating was raised for the World Cup (stadium page); tenant Hannover 96 from 1959; coordinates 52 deg 21'36\" N, 9 deg 43'52\" E. 1974 World Cup matches (4): Uruguay 0-2 Netherlands 15 June (55,100; 53,000 on the stadium page); Bulgaria 1-1 Uruguay 19 June (13,400; 12,000 on the stadium page); Brazil 1-0 East Germany 26 June (59,863; 58,463); Argentina 1-2 Brazil 30 June (39,400; 38,000). R-261: venue of 5 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Niedersachsenstadion as the group and knockout-stage pages print them): 2006-06-20 Costa Rica 1-2 Poland (Group A, 43,000); 2006-06-16 Mexico 0-0 Angola (Group D, 43,000); 2006-06-12 Italy 2-0 Ghana (Group E, 43,000); 2006-06-23 Switzerland 2-0 South Korea (Group G, 43,000); 2006-06-27 Spain 1-3 France (Round of 16, 43,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "neckarstadion-stuttgart",
+  "field": "notes",
+  "old": "R-195: opened 23 July 1933 (as the Adolf-Hitler-Kampfbahn; named Neckarstadion 1949-93); tenant VfB Stuttgart from 1933; coordinates 48 deg 47'32\" N, 9 deg 13'55\" E. 1974 World Cup matches (4): Poland 3-2 Argentina 15 June (32,700); Argentina 1-1 Italy 19 June (70,100); Poland 2-1 Italy 23 June (70,100); Sweden 0-1 Poland 26 June (44,955). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+  "new": "R-195: opened 23 July 1933 (as the Adolf-Hitler-Kampfbahn; named Neckarstadion 1949-93); tenant VfB Stuttgart from 1933; coordinates 48 deg 47'32\" N, 9 deg 13'55\" E. 1974 World Cup matches (4): Poland 3-2 Argentina 15 June (32,700); Argentina 1-1 Italy 19 June (70,100); Poland 2-1 Italy 23 June (70,100); Sweden 0-1 Poland 26 June (44,955). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400). R-261: venue of 6 matches of the 2006 World Cup (named FIFA WM-Stadion in the tournament; stage names: Gottlieb-Daimler-Stadion (MHPArena in the tournament list) as the group and knockout-stage pages print them): 2006-06-16 Netherlands 2-1 Ivory Coast (Group C, 52,000); 2006-06-22 Croatia 2-2 Australia (Group F, 52,000); 2006-06-13 France 0-0 Switzerland (Group G, 52,000); 2006-06-19 Spain 3-1 Tunisia (Group H, 52,000); 2006-06-25 England 1-0 Ecuador (Round of 16, 52,000); 2006-07-08 Germany 3-1 Portugal (Third place, 52,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_knockout_stage"
+  ]
+ }
+]
