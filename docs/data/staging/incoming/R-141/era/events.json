@@ -1,0 +1,231 @@
+[
+ {
+  "id": "press-1948-0627-dimayor-founded-barranquilla",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1948-06-27",
+  "effective": "1948-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1948-0627-dimayor-founded-barranquilla",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Categor%C3%ADa_Primera_A",
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948",
+   "https://es.wikipedia.org/wiki/El_Dorado_(f%C3%BAtbol)",
+   "https://en.wikipedia.org/wiki/Liga_DIMAYOR"
+  ],
+  "notes": "R-141: the División Mayor del Fútbol Colombiano (Dimayor) was founded on 27 June 1948 in Barranquilla to organise Colombia's first professional championship (es 'Categoría Primera A' and the Atlético Nacional page; the 1948 season page says the founding meetings were 24-26 June 1948 at the Club Barranquilla and the meeting with Adefútbol, the amateur federation, on 27 June, when Dimayor agreed to pay the regional amateur leagues 5% of ticket revenue). Ten clubs entered, two per city at most (Bogotá, Medellín, Cali, Barranquilla, Manizales; Universidad Nacional of Bogotá played at Pereira). The en.wikipedia Liga DIMAYOR infobox gives 15 August 1948 as the league's start. A dispute with the federation in 1948 split Colombian football and FIFA sanctioned Colombia (es 'El Dorado'), which freed Dimayor from paying transfer fees or capping wages. One account ties the league to Ospina Pérez's government after the assassination of Gaitán on 9 April 1948; Balón a Tierra, quoted on the 1948 page, says professionalisation began a year earlier."
+ },
+ {
+  "id": "press-1948-0815-colombia-professional-league-opens",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1948-08-15",
+  "effective": "1948-08-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1948-0815-colombia-professional-league-opens",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948",
+   "https://es.wikipedia.org/wiki/Historia_de_Millonarios_F%C3%BAtbol_Club",
+   "https://es.wikipedia.org/wiki/Am%C3%A9rica_de_Cali",
+   "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe",
+   "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Nacional"
+  ],
+  "notes": "R-141: opening day of the first Colombian professional championship, 15 August 1948 (first set for 7 August, postponed): Atlético Municipal 2-0 Universidad Nacional at the Hipódromo San Fernando (first goal, a penalty by Rafael Serna in the 15th minute); Millonarios 6-0 Once Deportivo at El Campín before about 25,000; América 4-0 Independiente Medellín at Pascual Guerrero; Once Deportivo 1-1 Santa Fe at Palogrande. Sources differ on the Medellín ground (Hipódromo San Fernando in Medellín in one table, Itagüí in the text)."
+ },
+ {
+  "id": "press-1948-santa-fe-champions-colombia-1948",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1948-12-31",
+  "effective": "1948-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1948-santa-fe-champions-colombia-1948",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948",
+   "https://es.wikipedia.org/wiki/Club_Independiente_Santa_Fe"
+  ],
+  "notes": "R-141: Independiente Santa Fe champions of the first Colombian professional championship, 1948 (10 clubs, single round robin home and away, 15 August to the end of 1948; the end date is not printed, so the event is dated to the year). The page calls the title a surprise, Millonarios being the favourite (fourth). 90 matches, 409 goals (4.544 a match). Top scorers: Alfredo Castillo (Argentina, Millonarios) 31; Jesús María Lires López (Spain, Santa Fe) 20; Hermenegildo Germán Antón (Argentina, Santa Fe) 18; Pedro Cabillón (Argentina, Millonarios) 14; Jaime Cardona (Colombia, Deportes Caldas) 14. Final table (es.wikipedia page, source Rsssf; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses; no flags): 1 Santa Fe 27 pts, P18 W12 D3 L3, GF 57 GA 29; 2 Junior 23 pts, P18 W11 D1 L6, GF 48 GA 35; 3 Deportes Caldas 20 pts, P18 W8 D4 L6, GF 45 GA 40; 4 Millonarios 19 pts, P18 W9 D1 L8, GF 58 GA 45; 5 América de Cali 18 pts, P18 W8 D2 L8, GF 40 GA 31; 6 Atlético Municipal 18 pts, P18 W7 D4 L7, GF 29 GA 36; 7 Independiente Medellín 17 pts, P18 W7 D3 L8, GF 37 GA 49; 8 Deportivo Cali 16 pts, P18 W6 D4 L8, GF 35 GA 41; 9 Once Deportivo 14 pts, P18 W5 D4 L9, GF 32 GA 50; 10 Universidad Nacional 8 pts, P18 W3 D2 L13, GF 28 GA 53. Junior (Barranquilla) runner-up. Universidad Nacional played its home matches in Pereira although founded in Bogotá. Dimayor was not yet under FIFA's rules: see the 1948-06-27 event."
+ },
+ {
+  "id": "press-1949-1204-millonarios-champions-colombia-1949",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1949-12-04",
+  "effective": "1949-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1949-1204-millonarios-champions-colombia-1949",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949",
+   "https://es.wikipedia.org/wiki/Millonarios_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-141: Millonarios champions of the 1949 Colombian championship, its first title: 14 clubs, 26 matches each from 1 May 1949 (the text says 25 April); Millonarios and Deportivo Cali tied on 44 points and Millonarios won the two-legged final, won 1-0 away on 20 November in Cali and 3-2 at home on 4 December in Bogotá (4-2 aggregate). 186 matches, 820 goals (4.408 a match). Top scorers: Pedro Cabillón (Argentina, Millonarios) 42; Hermenegildo Germán Antón (Argentina, Santa Fe) 30; Valeriano López (Peru, Deportivo Cali) 24, a record: he scored against every team he met, 24 in 14 official matches including the final series; Carlos Arango (Colombia, Deportes Caldas) 19; Guillermo Barbadillo (Peru, Deportivo Cali) 19. Alfredo Di Stéfano, Adolfo Pedernera and Manuel Giúdice are named in the final. Final table (es.wikipedia page, source Rsssf; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses; no flags): 1 Millonarios 44 pts, P26 W20 D4 L2, GF 99 GA 35; 2 Deportivo Cali 44 pts, P26 W20 D4 L2, GF 89 GA 41; 3 Santa Fe 39 pts, P26 W17 D5 L4, GF 102 GA 50; 4 Deportes Caldas 32 pts, P26 W16 D0 L10, GF 69 GA 53; 5 Independiente Medellín 29 pts, P26 W12 D5 L9, GF 58 GA 60; 6 Universidad Nacional 27 pts, P26 W9 D9 L8, GF 46 GA 42; 7 Atlético Municipal 24 pts, P26 W8 D8 L10, GF 40 GA 60; 8 Boca Juniors de Cali 23 pts, P26 W9 D5 L12, GF 45 GA 58; 9 Once Deportivo 20 pts, P26 W9 D2 L15, GF 40 GA 66; 10 América de Cali 18 pts, P26 W7 D4 L15, GF 53 GA 67; 11 Atlético Bucaramanga 18 pts, P26 W7 D4 L15, GF 48 GA 81; 12 Huracán 17 pts, P26 W6 D5 L15, GF 47 GA 75; 13 Deportivo Barranquilla 15 pts, P26 W5 D5 L16, GF 34 GA 49; 14 Deportivo Pereira 14 pts, P26 W4 D6 L16, GF 44 GA 77. Deportivo Barranquilla took Junior's place, Junior being at the South American Championship in Rio de Janeiro, and withdrew, so some opponents were awarded walkovers. Millonarios protested a match over two suspended opposing players (Saulo Flórez, Roaldo Viáfara)."
+ },
+ {
+  "id": "press-1950-0924-deportes-caldas-champions-colombia-1950",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1950-09-24",
+  "effective": "1950-09-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1950-0924-deportes-caldas-champions-colombia-1950",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950",
+   "https://es.wikipedia.org/wiki/Once_Caldas"
+  ],
+  "notes": "R-141: Deportes Caldas (Manizales) champions of the 1950 Colombian championship, its first title (III edition): 16 clubs, 30 matches each, 26 February to 24 September 1950, 240 matches, 1,006 goals (4.191 a match as printed); coach Alfredo Cuezzo, forward Julio Ávila (24 goals). Millonarios runner-up. Top scorers: Casimiro Ávalos (Paraguay, Deportivo Pereira) 27; Julio Ávila (Argentina, Deportes Caldas) 24; Alfredo Di Stéfano (Argentina, Millonarios) 23; Alejandrino Genes (Paraguay, Boca Juniors de Cali) 21; Fernando Walter (Argentina, Deportivo Cali) 21; Ramón Alberto Villaverde (Uruguay, Cúcuta Deportivo) 20. Final table (es.wikipedia page 'Campeonato colombiano 1950', source Rsssf; checked in code: W+D+L = P, points by the 2-1-0 rule, goals for = against, wins = losses; no flags): 1 Deportes Caldas 45 pts, P30 W20 D5 L5, GF 91 GA 48; 2 Millonarios 43 pts, P30 W17 D9 L4, GF 68 GA 41; 3 Deportivo Cali 41 pts, P30 W18 D5 L7, GF 73 GA 48; 4 Independiente Medellín 34 pts, P30 W15 D4 L11, GF 60 GA 45; 5 Boca Juniors de Cali 33 pts, P30 W12 D9 L9, GF 79 GA 60; 6 Cúcuta Deportivo 33 pts, P30 W15 D3 L12, GF 61 GA 56; 7 Atlético Bucaramanga 32 pts, P30 W13 D6 L11, GF 51 GA 46; 8 Santa Fe 32 pts, P30 W12 D8 L10, GF 67 GA 59; 9 Junior 31 pts, P30 W12 D7 L11, GF 52 GA 57; 10 América de Cali 30 pts, P30 W11 D8 L11, GF 62 GA 64; 11 Sporting 28 pts, P30 W10 D8 L12, GF 70 GA 79; 12 Universidad Nacional 23 pts, P30 W9 D5 L16, GF 55 GA 75; 13 Deportivo Pereira 23 pts, P30 W7 D9 L14, GF 62 GA 79; 14 Huracán 20 pts, P30 W7 D6 L17, GF 57 GA 96; 15 Atlético Municipal 16 pts, P30 W6 D4 L20, GF 55 GA 79; 16 Once Deportivo 16 pts, P30 W4 D8 L18, GF 44 GA 75. Junior returned after a year's absence and Cúcuta Deportivo made its debut. On 1 July 1950 Huracán and América drew 6-6, the highest-scoring draw in Colombian professional football; Medellín did not show up for a second-round match (protesting the rent of the San Fernando racecourse) and Municipal was awarded the win; a Junior v Universidad Nacional 2-2 became 0-1 after a protest. Juan Olivero (Argentina, Once Deportivo) scored the first Olympic goal (from a corner) of Colombian professional football on 9 April 1950, in a draw with Bucaramanga."
+ },
+ {
+  "id": "press-1949-millonarios-ballet-azul-pedernera-di-stefano-rossi",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1949-12-31",
+  "effective": "1949-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1949-millonarios-ballet-azul-pedernera-di-stefano-rossi",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/El_Dorado_(f%C3%BAtbol)",
+   "https://es.wikipedia.org/wiki/Millonarios_F%C3%BAtbol_Club",
+   "https://es.wikipedia.org/wiki/Historia_de_Millonarios_F%C3%BAtbol_Club",
+   "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+  ],
+  "notes": "R-141: the Ballet Azul. In 1949, during the Argentine players' strike, Millonarios' coach Carlos Aldabe travelled to Buenos Aires and signed Adolfo Pedernera (ex River Plate), who, after some months, returned to Argentina and came back with Néstor Raúl Rossi and the young Alfredo Di Stéfano (es 'El Dorado (fútbol)' and 'Categoría Primera A'; the Millonarios page says the Ballet Azul formed around 1949 with players mostly from River Plate and was rated the best team in the world by South American and European press in the 1950s). Millonarios won the 1949 title (see the 4 December 1949 event), was runner-up in 1950 (Di Stéfano 23 goals) and won 1951, 1952 and 1953 (Copa Colombia 1952-53; the Real Madrid jubilee tournament 1952; the Pequeña Copa del Mundo 1953). The exact dates of the signings are not printed; Di Stéfano's last River match was on 31 July 1949. The era ended with his transfer to Real Madrid in 1953. Colombia, outside FIFA, paid no transfer fees: see the Dimayor event."
+ },
+ {
+  "id": "press-1949-deportivo-cali-rodillo-negro-peruvians",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1949-12-31",
+  "effective": "1949-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1949-deportivo-cali-rodillo-negro-peruvians",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportivo_Cali",
+   "https://es.wikipedia.org/wiki/El_Dorado_(f%C3%BAtbol)",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949",
+   "https://es.wikipedia.org/wiki/Am%C3%A9rica_de_Cali"
+  ],
+  "notes": "R-141: Deportivo Cali signed the Peruvian Valeriano López and other Peruvians (among them Guillermo Barbadillo, 19 goals in 1949) for a side remembered as the 'Rodillo Negro de Cali'; the Deportivo Cali page dates it to 1949 (the es 'El Dorado' page says 1950). It finished second in 1949, tied with Millonarios on 44 points, and third in 1950. América de Cali had signed two Peruvians as early as 1947."
+ },
+ {
+  "id": "press-1949-junior-sanctioned-after-copa-america-call-up",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1949-12-31",
+  "effective": "1949-12-31",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1949-junior-sanctioned-after-copa-america-call-up",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Junior",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+  ],
+  "notes": "R-141: Junior was sanctioned by Dimayor for two years in 1949 after its players were called up for Colombia's 1949 South American Championship in Rio de Janeiro (Junior page); Deportivo Barranquilla played the 1949 league in its place and withdrew, and Junior returned in 1950 (Campeonato colombiano 1950 page: 'returned after a year's absence'), finishing ninth, and signed the Brazilian Heleno de Freitas that year."
+ },
+ {
+  "id": "press-1950-0508-franklin-mitten-join-santa-fe-bogota",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1950-05-08",
+  "effective": "1950-05-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1950-0508-franklin-mitten-join-santa-fe-bogota",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neil_Franklin",
+   "https://en.wikipedia.org/wiki/Charlie_Mitten"
+  ],
+  "notes": "R-141: Neil Franklin (Stoke City and England centre-half), who had declined a place in England's 1950 World Cup squad, left for Independiente Santa Fe on 8 May 1950 with his Stoke teammate George Mountford, for £60 a week plus a £2,000 signing-on fee (en.wikipedia 'Neil Franklin'); he was back in England by August 1950, Stoke suspended him and sold him to Hull City in February 1951 for £22,500. Charlie Mitten (Manchester United), approached on United's 1950 tour of America by a wealthy Colombian businessman, signed for Santa Fe for 'reputedly £5,000 plus a weekly wage of at least £40', scored 15 times in 34 games over a year, could not play for anyone but United once Colombia rejoined FIFA, and on his return was fined six months' wages and banned for six months by the FA (undated on the page). The Mitten page gives no exact date for the move; the 8 May 1950 date is Franklin's."
+ }
+]

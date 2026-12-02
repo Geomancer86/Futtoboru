@@ -1,0 +1,121 @@
+[
+ {
+  "id": "pedro-cabillon-1917",
+  "firstName": "Pedro",
+  "lastName": "Cabillón",
+  "born": "1917",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20018212",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+  ],
+  "notes": "R-141: Argentine forward of Millonarios; 14 goals in 1948, 42 in 1949 (top scorer). Wikidata Q20018212: birth year 1917 only (precision year); Millonarios Fútbol Club in his club list."
+ },
+ {
+  "id": "alfredo-castillo-1926",
+  "firstName": "Alfredo",
+  "lastName": "Castillo",
+  "born": "1926",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19698474",
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  ],
+  "notes": "R-141: Argentine forward of Millonarios, top scorer of the 1948 Colombian championship with 31 goals. Wikidata Q19698474: birth year 1926 only (precision year); Millonarios Fútbol Club in his club list."
+ },
+ {
+  "id": "jesus-maria-lires-1920",
+  "firstName": "Jesús María",
+  "lastName": "Lires",
+  "born": "1920-04-20",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Jes%C3%BAs_Lires",
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  ],
+  "notes": "R-141: Jesús María Lires López, born in Galicia on 20 April 1920 (es.wikipedia; the page lists Spanish and Argentine nationality), of Quilmes, Defensores de Belgrano, Santa Fe (1947-49 or 1948-49), Millonarios and Universidad Nacional; second scorer of 1948 with 20 goals for Santa Fe. Staged as Spanish.",
+  "knownAs": "Jesús Lires"
+ },
+ {
+  "id": "hermenegildo-anton-1925",
+  "firstName": "Hermenegildo Germán",
+  "lastName": "Antón",
+  "born": "1925-01-27",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28503619",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+  ],
+  "notes": "R-141: Argentine forward of Independiente Santa Fe: 18 goals in 1948, 30 in 1949. Wikidata Q28503619: born 27 January 1925 (day precision); Independiente Santa Fe in his club list.",
+  "knownAs": "Hermenegildo Antón"
+ },
+ {
+  "id": "julio-avila-1927",
+  "firstName": "Julio",
+  "lastName": "Ávila",
+  "born": "1927",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q54823966",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950",
+   "https://es.wikipedia.org/wiki/Once_Caldas"
+  ],
+  "notes": "R-141: Argentine forward of Deportes Caldas (Once Caldas), 24 goals in the 1950 championship won by the club. Wikidata Q54823966: birth year 1927 only (precision year); Once Caldas in his club list."
+ },
+ {
+  "id": "fernando-walter-1924",
+  "firstName": "Fernando",
+  "lastName": "Walter",
+  "born": "1924-12-18",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q139488947",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+  ],
+  "notes": "R-141: Argentine forward of Deportivo Cali, 21 goals in the 1950 championship (country as printed on the es page). Wikidata Q139488947: born 18 December 1924 (day precision), whose country item reads Germany; Deportivo Cali in his club list."
+ },
+ {
+  "id": "ramon-villaverde-1930",
+  "firstName": "Ramón Alberto",
+  "lastName": "Villaverde",
+  "born": "1930-03-16",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q935638",
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+  ],
+  "notes": "R-141: Uruguayan forward of Cúcuta Deportivo, 20 goals in the 1950 championship (country as printed on the es page). Wikidata Q935638: born 16 March 1930 (day precision), Cúcuta Deportivo and Millonarios in his club list; Cúcuta Deportivo has no staged record.",
+  "knownAs": "Ramón Villaverde"
+ },
+ {
+  "id": "casimiro-avalos-1865",
+  "firstName": "Casimiro",
+  "lastName": "Ávalos",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+  ],
+  "notes": "R-141: Paraguayan forward of Deportivo Pereira, top scorer of 1950 with 27 goals; 1865 placeholder birth: the Wikidata item Q27119032 (born 4 March 1925) lists Lanús, not Pereira, among his clubs, so the match is unsure. Deportivo Pereira has no staged record."
+ },
+ {
+  "id": "jaime-cardona-1865",
+  "firstName": "Jaime",
+  "lastName": "Cardona",
+  "born": "1865",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_Profesional_Colombiano_1948"
+  ],
+  "notes": "R-141: Colombian forward of Deportes Caldas, 14 goals in 1948 (fifth scorer); 1865 placeholder birth: the only Wikidata item found by name carries an impossible 1405 birth date."
+ }
+]
