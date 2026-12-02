@@ -2175,5 +2175,518 @@
     ]
    }
   ]
+ },
+ {
+  "id": "hnk-rijeka",
+  "name": "Rijeka",
+  "fullName": "Hrvatski nogometni klub Rijeka",
+  "country": "croatia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_Rijeka"
+  ],
+  "notes": "R-252: page prints founded 25 November 1906 (infobox), Club Sportivo Olimpia established 21 April 1904, historians differ on the foundation date, Rijeka; names include U.S. Fiumana 1926, Quarnero/Kvarner 1946-48, N.K. Rijeka 1954. Croatian titles 2016-17 and 2024-25; Yugoslav Cup 1978 and 1979; seven Croatian Cup wins (only 2006, 2016-17 and 2024-25 named). Stadion Rujevica capacity 8,191, played there since August 2015, opening not printed. First 100,000 of 269,332 characters read.",
+  "founded": 1906,
+  "nameHistory": [
+   {
+    "name": "C.S. Olimpia",
+    "from": 1904,
+    "to": 1918,
+    "sources": [
+     "https://en.wikipedia.org/wiki/HNK_Rijeka"
+    ]
+   },
+   {
+    "name": "U.S. Fiumana",
+    "from": 1926,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/HNK_Rijeka"
+    ]
+   },
+   {
+    "name": "Quarnero",
+    "from": 1946,
+    "to": 1954,
+    "sources": [
+     "https://en.wikipedia.org/wiki/HNK_Rijeka"
+    ]
+   },
+   {
+    "name": "NK Rijeka",
+    "from": 1954,
+    "sources": [
+     "https://en.wikipedia.org/wiki/HNK_Rijeka"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sk-dynamo-ceske-budejovice",
+  "name": "Dynamo České Budějovice",
+  "fullName": "Sportovní klub Dynamo České Budějovice",
+  "country": "czech-republic",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice"
+  ],
+  "notes": "R-252: page prints founded 1900 (infobox; the history says 1899 as Sportovni krouzek), Ceske Budejovice; 11 names, among them SK Slavia 1903, TJ Dynamo 1958, SK Dynamo 1991. Second Liga 2001-02, 2013-14, 2018-19. Stadion Strelecky ostrov capacity 6,681, opening not printed.",
+  "founded": 1900
+ },
+ {
+  "id": "fc-viktoria-plzen",
+  "name": "Viktoria Plzeň",
+  "fullName": "Football Club Viktoria Plzeň",
+  "country": "czech-republic",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+  ],
+  "notes": "R-252: page prints founded 11 June 1911 as SK Viktoria Plzen; Sokol Skoda 1949, Spartak LZ 1953, TJ Skoda Plzen 1965, FC Viktoria Plzen 1993 (the history says 1992). Czech First League 2010-11, 2012-13, 2014-15, 2015-16, 2017-18, 2021-22; Czech Cup 2009-10; 2. Liga 2002-03. Doosan Arena capacity 11,700, opening not printed. First 100,000 of 117,628 characters read.",
+  "founded": 1911,
+  "nameHistory": [
+   {
+    "name": "SK Viktoria Plzeň",
+    "from": 1911,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ]
+   },
+   {
+    "name": "Sokol Škoda Plzeň",
+    "from": 1949,
+    "to": 1952,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ]
+   },
+   {
+    "name": "Spartak LZ Plzeň",
+    "from": 1953,
+    "to": 1965,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ]
+   },
+   {
+    "name": "TJ Škoda Plzeň",
+    "from": 1965,
+    "to": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ]
+   },
+   {
+    "name": "FC Viktoria Plzeň",
+    "from": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fk-teplice",
+  "name": "Teplice",
+  "fullName": "Fotbalový klub Teplice",
+  "country": "czech-republic",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Teplice"
+  ],
+  "notes": "R-252: page prints founded June 1945 as SK Teplice-Sanov, Teplice; later names include TJ Sklo Union Teplice 1966, FK Frydrych Teplice 1993, FK Teplice 1994. Czech Cup 2002-03 and 2008-09; best league finish second in 1998-99. Na Stinadlech capacity 17,078, opening not printed.",
+  "founded": 1945,
+  "nameHistory": [
+   {
+    "name": "SK Teplice-Šanov",
+    "from": 1945,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Teplice"
+    ]
+   },
+   {
+    "name": "TJ Slovan Teplice",
+    "from": 1960,
+    "to": 1966,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Teplice"
+    ]
+   },
+   {
+    "name": "TJ Sklo Union Teplice",
+    "from": 1966,
+    "to": 1991,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Teplice"
+    ]
+   },
+   {
+    "name": "FK Frydrych Teplice",
+    "from": 1993,
+    "to": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Teplice"
+    ]
+   },
+   {
+    "name": "FK Teplice",
+    "from": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FK_Teplice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zalaegerszegi-te",
+  "name": "Zalaegerszeg",
+  "fullName": "Zalaegerszegi Torna Egylet Football Club",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zalaegerszegi_TE"
+  ],
+  "notes": "R-252: page prints founded 1920 in Zalaegerszeg (roots traced to 1912); former names not printed. League champions 2001-02, second division 2018-19; Hungarian Cup 2022-23 (over Budafok on 3 May 2023); a 2010 final is listed without result. ZTE Arena capacity 11,200, opening not printed. First 100,000 of 108,495 characters read.",
+  "founded": 1920
+ },
+ {
+  "id": "szombathelyi-haladas",
+  "name": "Haladás",
+  "fullName": "Szombathelyi Haladás",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Szombathelyi_Haladas"
+  ],
+  "notes": "R-252: page prints founded 1919 in Szombathely; renamed Szombathelyi MAV Haladas VSE in July 2024; former names not listed. Second division 1938-39 to 2007-08 (ten titles), Hungarian Cup runners-up 1974-75, 1992-93, 2001-02. Haladas Sportkomplexum capacity 8,903, opened 8 November 2017. First 100,000 of 113,624 characters read.",
+  "founded": 1919
+ },
+ {
+  "id": "vejle-boldklub",
+  "name": "Vejle",
+  "fullName": "Vejle Boldklub",
+  "country": "denmark",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vejle_Boldklub"
+  ],
+  "notes": "R-252: page prints founded 3 May 1891 by 23 residents as a cricket club (football from 1902), Vejle; former names not printed. Danish champions 1958, 1971, 1972, 1978, 1984, runners-up 1965, 1974, 1996-97; Danish Cup 1957-58, 1958-59, 1971-72, 1974-75, 1976-77, 1980-81, runners-up 1967-68. Vejle Stadium opened 2008, capacity 11,060 (7,567 seated); the club has been in Norreskoven since 1922.",
+  "founded": 1891
+ },
+ {
+  "id": "kongsvinger-il",
+  "name": "Kongsvinger",
+  "fullName": "Kongsvinger Idrettslag",
+  "country": "norway",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kongsvinger_IL"
+  ],
+  "notes": "R-252: page prints founded 31 January 1892, Kongsvinger (Innlandet); former names, honours, capacity and opening not printed; football ground Gjemselund Stadion.",
+  "founded": 1892
+ },
+ {
+  "id": "moss-fk",
+  "name": "Moss",
+  "fullName": "Moss Fotballklubb",
+  "country": "norway",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moss_FK"
+  ],
+  "notes": "R-252: page prints founded 28 August 1906, Moss; former names not printed. Top flight gold 1987 (as printed), silver 1979; Norwegian Cup winners 1983, runners-up 1981. Mellos Stadion built 1939, capacity 3,200 certified (the text also says around 10,000).",
+  "founded": 1906
+ },
+ {
+  "id": "vastra-frolunda-if",
+  "name": "Västra Frölunda",
+  "fullName": "Västra Frölunda Idrottsförening",
+  "country": "sweden",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A4stra_Fr%C3%B6lunda_IF"
+  ],
+  "notes": "R-252: page prints founded 2 January 1930, Gothenburg; former names not printed. Division 1 Vastra 1991, Division 1 Sodra 1997. Ruddalens IP capacity 3,700, opening not printed.",
+  "founded": 1930
+ },
+ {
+  "id": "fc-universitatea-cluj",
+  "name": "Universitatea Cluj",
+  "fullName": "Fotbal Club Universitatea Cluj",
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+  ],
+  "notes": "R-252: page prints founded 23 November 1919 as the Sports Society of University Students, Cluj-Napoca, refounded 2016; names include Stiinta Cluj 1946-48 and 1950-66, Universitatea Cluj 1966-94, AS FC Universitatea 1994-2015. Cupa Romaniei 1964-65 (six runners-up), league runners-up 1932-33 and 2025-26. Cluj Arena capacity 30,201, opened 2011 (first official match 16 October 2011). First 100,000 of 279,609 characters read.",
+  "founded": 1919,
+  "nameHistory": [
+   {
+    "name": "Societatea Sportivă a Studenților Universitari Cluj",
+    "from": 1919,
+    "to": 1940,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   },
+   {
+    "name": "Știința Cluj",
+    "from": 1946,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   },
+   {
+    "name": "Știința Cluj",
+    "from": 1950,
+    "to": 1966,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   },
+   {
+    "name": "Universitatea Cluj",
+    "from": 1966,
+    "to": 1994,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   },
+   {
+    "name": "AS FC Universitatea Cluj",
+    "from": 1994,
+    "to": 2015,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   },
+   {
+    "name": "FC Universitatea Cluj",
+    "from": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-sportul-studentesc-bucuresti",
+  "name": "Sportul Studențesc",
+  "fullName": "Fotbal Club Sportul Studențesc București",
+  "country": "romania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+  ],
+  "notes": "R-252: page prints founded 11 February 1916 as Sporting Club Universitar Studentesc, Bucharest, refounded 2026 (infobox); Sparta 1946-48, Stiinta 1954-66, Politehnica 1966-69, Sportul Studentesc 1969-2017. Balkans Cup 1979-80, league runners-up 1985-86, Divizia B 1936-37, 1971-72, 2000-01, 2003-04; Cupa Romaniei runners-up 1938-39, 1942-43, 1978-79. Traditional ground Regie Stadium; capacity and opening of either ground not printed.",
+  "founded": 1916,
+  "nameHistory": [
+   {
+    "name": "Sporting Club Universitar București",
+    "from": 1916,
+    "to": 1919,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   },
+   {
+    "name": "Sportul Studențesc București",
+    "from": 1919,
+    "to": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   },
+   {
+    "name": "Sparta București",
+    "from": 1946,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   },
+   {
+    "name": "Știința București",
+    "from": 1954,
+    "to": 1966,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   },
+   {
+    "name": "Politehnica București",
+    "from": 1966,
+    "to": 1969,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   },
+   {
+    "name": "Sportul Studențesc București",
+    "from": 1969,
+    "to": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Sportul_Studen%C8%9Besc_Bucure%C8%99ti"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pfc-lokomotiv-plovdiv",
+  "name": "Lokomotiv Plovdiv",
+  "fullName": "Professional Football Club Lokomotiv Plovdiv",
+  "country": "bulgaria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+  ],
+  "notes": "R-252: page prints founded 25 July 1926 as Sportclub Plovdiv; S.P. 45, Slavia, Energia and Torpedo 1946-49, Lokomotiv since 1951. First League 2003-04, Bulgarian Cup 2018-19 and 2019-20, Cup of the Soviet Army 1982-83. Hristo Bonev Stadium (Lauta) opened 6 September 1982, capacity 10,000 per the infobox, 24,000 initially per the stadium section. First 100,000 of 249,727 characters read.",
+  "founded": 1926,
+  "nameHistory": [
+   {
+    "name": "Sportclub Plovdiv",
+    "from": 1926,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+    ]
+   },
+   {
+    "name": "Slavia Plovdiv",
+    "from": 1946,
+    "to": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+    ]
+   },
+   {
+    "name": "Torpedo Plovdiv",
+    "from": 1949,
+    "to": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+    ]
+   },
+   {
+    "name": "Lokomotiv Plovdiv",
+    "from": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pfc-minyor-pernik",
+  "name": "Minyor Pernik",
+  "fullName": "Football Club Minyor Pernik",
+  "country": "bulgaria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+  ],
+  "notes": "R-252: page prints founded 16 April 1919 as SC Krakra, Pernik; Republikanets 46 1946-48, Torpedo 1948-52, Krakra 1969-70, Pernik 1970-73. First League fourth 1955 and 1960-61, Bulgarian Cup runner-up 1958, Second League 1965-66, 1971-72, 1978-79, 1986-87. Stadion Minyor home since 1954, capacity 8,000, opening not stated.",
+  "founded": 1919,
+  "nameHistory": [
+   {
+    "name": "Krakra Pernik",
+    "from": 1919,
+    "to": 1946,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   },
+   {
+    "name": "Republikanets 46",
+    "from": 1946,
+    "to": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   },
+   {
+    "name": "Torpedo Pernik",
+    "from": 1948,
+    "to": 1952,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   },
+   {
+    "name": "Krakra Pernik",
+    "from": 1969,
+    "to": 1970,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   },
+   {
+    "name": "Pernik",
+    "from": 1970,
+    "to": 1973,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   },
+   {
+    "name": "Minyor Pernik",
+    "from": 1973,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-dobrudzha-dobrich",
+  "name": "Dobrudzha Dobrich",
+  "fullName": "Football Club Dobrudzha Dobrich",
+  "country": "bulgaria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Dobrudzha_Dobrich"
+  ],
+  "notes": "R-252: page prints founded 1919 in the infobox, the history says a union of Vihar, Orlov and Slavia in 1916 (not reconciled), Dobrich; Cherveno zname, Spartak and Septemvri 1949-57. Best First League place seventh 1995-96, Second League 1965-66 and 2024-25, cup semi-finalist 1946, 1947, 1979-80. Stadion Druzhba capacity 12,000 infobox, 12,500 seats in the introduction, opening not printed.",
+  "founded": 1919
+ },
+ {
+  "id": "fc-spartak-varna",
+  "name": "Spartak Varna",
+  "fullName": "Football Club Spartak Varna",
+  "country": "bulgaria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spartak_Varna"
+  ],
+  "notes": "R-252: page prints founded 28 August 1918 as SC Balgarski Sokol, Varna; Spartak after a 1945 merger, JSK-Spartak after 1969, Spartak 1918 from 2010. First League 1932, Second League eight titles including 1994-95, 2005-06, 2023-24. Stadion Spartak capacity 7,000, opening not printed. First 100,000 of 177,216 characters read.",
+  "founded": 1918,
+  "nameHistory": [
+   {
+    "name": "Bulgarski Sokol Varna",
+    "from": 1918,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Spartak_Varna"
+    ]
+   },
+   {
+    "name": "Spartak Varna",
+    "from": 1945,
+    "to": 1969,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Spartak_Varna"
+    ]
+   },
+   {
+    "name": "JSK-Spartak Varna",
+    "from": 1969,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Spartak_Varna"
+    ]
+   }
+  ]
  }
 ]

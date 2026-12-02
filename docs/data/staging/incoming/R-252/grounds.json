@@ -609,5 +609,159 @@
   "notes": "R-252: Stadion na Banovom brdu, opened 1969, capacity 4,070 all-seated as printed; coordinates not read.",
   "capacity": 4070,
   "opened": 1969
+ },
+ {
+  "id": "stadion-rujevica-rijeka",
+  "name": "Stadion Rujevica",
+  "description": "Ground of Rijeka, capacity 8,191 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/HNK_Rijeka"
+  ],
+  "notes": "R-252: capacity 8,191 as printed, club there since August 2015; opening not printed; coordinates not read.",
+  "capacity": 8191
+ },
+ {
+  "id": "stadion-strelecky-ostrov-ceske-budejovice",
+  "name": "Stadion Střelecký ostrov",
+  "description": "Ground of Dynamo České Budějovice, capacity 6,681 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Dynamo_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice"
+  ],
+  "notes": "R-252: capacity 6,681 as printed; opening not printed; coordinates not read.",
+  "capacity": 6681
+ },
+ {
+  "id": "doosan-arena-plzen",
+  "name": "Doosan Arena",
+  "description": "Ground of Viktoria Plzeň, capacity 11,700 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88"
+  ],
+  "notes": "R-252: capacity 11,700 as printed; opening not printed; coordinates not read.",
+  "capacity": 11700
+ },
+ {
+  "id": "na-stinadlech-teplice",
+  "name": "Na Stínadlech",
+  "description": "Ground of Teplice, capacity 17,078 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Teplice"
+  ],
+  "notes": "R-252: capacity 17,078 as printed; opening not printed; coordinates not read.",
+  "capacity": 17078
+ },
+ {
+  "id": "zte-arena-zalaegerszeg",
+  "name": "ZTE Arena",
+  "description": "Ground of Zalaegerszeg, capacity 11,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zalaegerszegi_TE"
+  ],
+  "notes": "R-252: capacity 11,200 as printed; opening not printed; coordinates not read.",
+  "capacity": 11200
+ },
+ {
+  "id": "haladas-sportkomplexum-szombathely",
+  "name": "Haladás Sportkomplexum",
+  "description": "Ground of Haladás, capacity 8,903 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Szombathelyi_Haladas"
+  ],
+  "notes": "R-252: opened 8 November 2017, capacity 8,903 as printed; coordinates not read.",
+  "capacity": 8903,
+  "opened": 2017
+ },
+ {
+  "id": "vejle-stadion",
+  "name": "Vejle Stadion",
+  "description": "Ground of Vejle, capacity 11,060 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vejle_Boldklub"
+  ],
+  "notes": "R-252: opened 2008, capacity 11,060 (7,567 seated) as printed; the club has been in Norreskoven since 1922; coordinates not read.",
+  "capacity": 11060,
+  "opened": 2008
+ },
+ {
+  "id": "gjemselund-stadion-kongsvinger",
+  "name": "Gjemselund Stadion",
+  "description": "Ground of Kongsvinger.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kongsvinger_IL"
+  ],
+  "notes": "R-252: named as the football ground; capacity and opening not printed; coordinates not read."
+ },
+ {
+  "id": "mellos-stadion-moss",
+  "name": "Melløs Stadion",
+  "description": "Ground of Moss, capacity 3,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Moss_FK"
+  ],
+  "notes": "R-252: built 1939, capacity 3,200 certified per the infobox, the text says around 10,000; coordinates not read.",
+  "capacity": 3200,
+  "opened": 1939
+ },
+ {
+  "id": "ruddalens-ip-gothenburg",
+  "name": "Ruddalens IP",
+  "description": "Ground of Västra Frölunda, capacity 3,700 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%A4stra_Fr%C3%B6lunda_IF"
+  ],
+  "notes": "R-252: capacity 3,700 as printed; opening not printed; coordinates not read.",
+  "capacity": 3700
+ },
+ {
+  "id": "cluj-arena",
+  "name": "Cluj Arena",
+  "description": "Ground of Universitatea Cluj, capacity 30,201 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Universitatea_Cluj"
+  ],
+  "notes": "R-252: opened 2011, first official match 16 October 2011, capacity 30,201 as printed; coordinates not read.",
+  "capacity": 30201,
+  "opened": 2011
+ },
+ {
+  "id": "hristo-bonev-stadium-plovdiv",
+  "name": "Stadion Hristo Bonev",
+  "description": "Ground of Lokomotiv Plovdiv, capacity 10,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lokomotiv_Plovdiv"
+  ],
+  "notes": "R-252: Lauta, opened 6 September 1982, capacity 10,000 per the infobox, initially 24,000 per the stadium section; coordinates not read.",
+  "capacity": 10000,
+  "opened": 1982
+ },
+ {
+  "id": "stadion-minyor-pernik",
+  "name": "Stadion Minyor",
+  "description": "Ground of Minyor Pernik, capacity 8,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Minyor_Pernik"
+  ],
+  "notes": "R-252: home since 1954, capacity 8,000 as printed; opening not stated; coordinates not read.",
+  "capacity": 8000
+ },
+ {
+  "id": "stadion-druzhba-dobrich",
+  "name": "Stadion Druzhba",
+  "description": "Ground of Dobrudzha Dobrich, capacity 12,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PFC_Dobrudzha_Dobrich"
+  ],
+  "notes": "R-252: capacity 12,000 infobox, 12,500 seats in the introduction; opening not printed; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "stadion-spartak-varna",
+  "name": "Stadion Spartak",
+  "description": "Ground of Spartak Varna, capacity 7,000 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spartak_Varna"
+  ],
+  "notes": "R-252: capacity 7,000 as printed; opening not printed; coordinates not read.",
+  "capacity": 7000
  }
 ]
