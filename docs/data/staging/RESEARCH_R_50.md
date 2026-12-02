@@ -37,3 +37,17 @@ Validated with `python tools/data/validate_staging.py --incoming R-50`: 0 errors
 1. Hearts 1901-02 to 1903-04 by the same method (`/scores/sea/1901-02.html`), plus the Wikipedia births for the Hearts regulars and Third Lanark, Dundee and Queen's Park men not tried here.
 2. Hearts 1893-94 to 1895-96 gaps from R-26 and the Rangers/Celtic 1898-1901 Scottish Cup rounds not involving Hearts.
 3. Births for the 340 placeholders via the Wikipedia category pages (Scottish players of Rangers, Celtic, Hibernian, Third Lanark, Dundee, Queen's Park) and the English Derby County, Newcastle and Liverpool lists.
+
+## Fold (R-50, 2026-12-01)
+- `incoming/R-50/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 357 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 15 new, 1 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1897-98/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1898-99/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1899-1900/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/squads.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1896-97/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1897-98/squads.json: `rangers` differs from the top-level record (top-level kept, sources/notes merged)
