@@ -26,3 +26,13 @@
 1. Later rounds of the 1994-98 European competitions for Scottish, Welsh and Irish clubs (read each page past offset 100000), Celtic and Aberdeen first rounds, Intertoto Cup.
 2. Scotland, Wales, Northern Ireland and Republic of Ireland matches Nov 1997 to May 1998 plus Wales/NI/RoI XIs from other sources (e.g. national team archive pages).
 3. Scottish clubs' squads 1994-98 (Rangers, Celtic, Hearts, Aberdeen, Motherwell, Kilmarnock) from club-season pages.
+
+## Fold (R-234, 2026-12-02)
+- `incoming/R-234/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1994-95/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1995-96/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1996-97/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1997-98/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

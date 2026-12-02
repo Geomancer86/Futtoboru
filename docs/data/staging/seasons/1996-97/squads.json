@@ -64,5 +64,46 @@
     ],
     "ground": "filbert-street",
     "notes": "R-231: the 1996-97 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1997_Football_League_Cup_final."
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "dragoje-lekovic-1967",
+      "gus-macpherson-1968",
+      "dylan-kerr-1967",
+      "ray-montgomerie-1961",
+      "kevin-mcgowne-1969",
+      "mark-reilly-1969",
+      "david-bagan-1977",
+      "alex-burke-1977",
+      "gary-holt-1973",
+      "jim-mcintyre-1972",
+      "paul-wright-1865",
+      "ally-mitchell-1968",
+      "john-henry-1971",
+      "tom-brown-1865"
+    ],
+    "ground": "rugby-park-1877",
+    "notes": "R-234: the XI and substitutes of the Kilmarnock 1-0 Falkirk Scottish Cup final staged for 1997-05-24 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "falkirk",
+    "players": [
+      "craig-nelson-1971",
+      "jamie-mcgowan-1970",
+      "andy-seaton-1977",
+      "neil-oliver-1967",
+      "kevin-james-1975",
+      "andy-gray-1964",
+      "scott-mackenzie-1970",
+      "david-hagen-1973",
+      "kevin-mcallister-1962",
+      "scott-crabbe-1968",
+      "paul-mcgrillen-1971",
+      "paul-mathers-1970",
+      "albert-craig-1962"
+    ],
+    "ground": "brockville-park",
+    "notes": "R-234: the XI and substitutes of the Kilmarnock 1-0 Falkirk Scottish Cup final staged for 1997-05-24 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
   }
 ]

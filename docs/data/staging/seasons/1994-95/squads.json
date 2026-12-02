@@ -105,5 +105,45 @@
     ],
     "ground": "highbury",
     "notes": "R-231: the 1994-95 Cup Winners' Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_UEFA_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "pat-bonner-1865",
+      "tosh-mckinlay-1964",
+      "mark-mcnally-1971",
+      "tom-boyd-1965",
+      "peter-grant-1965",
+      "paul-mcstay-1964",
+      "brian-mclaughlin-1865",
+      "john-collins-1968",
+      "simon-donnelly-1974",
+      "gordon-marshall-1964",
+      "phil-o-donnell-1972",
+      "willie-falconer-1966"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-234: the XI and substitutes of the Celtic 1-0 Airdrieonians Scottish Cup final staged for 1995-05-27 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "airdrieonians",
+    "players": [
+      "john-martin-1958",
+      "sandy-stewart-1965",
+      "jimmy-sandison-1965",
+      "graham-hay-1965",
+      "paul-jack-1965",
+      "jimmy-boyle-1972",
+      "kenny-black-1963",
+      "paul-harvey-1865",
+      "steve-cooper-1964",
+      "andy-smith-1968",
+      "alan-lawrence-1962",
+      "willie-mcculloch-1948",
+      "jim-mcintyre-1972",
+      "tony-smith-1973"
+    ],
+    "ground": "broomfield-park",
+    "notes": "R-234: the XI and substitutes of the Celtic 1-0 Airdrieonians Scottish Cup final staged for 1995-05-27 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
   }
 ]

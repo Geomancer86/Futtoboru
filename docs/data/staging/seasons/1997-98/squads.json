@@ -92,5 +92,37 @@
     ],
     "ground": "riverside-stadium",
     "notes": "R-231: the 1997-98 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_Football_League_Cup_final."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "dave-mcpherson-1964",
+      "david-weir-1970",
+      "paul-ritchie-1975",
+      "gary-naysmith-1978",
+      "neil-mccann-1974",
+      "steve-fulton-1970",
+      "colin-cameron-1972",
+      "grant-murray-1975",
+      "john-robertson-1964",
+      "jim-hamilton-1976"
+    ],
+    "ground": "tynecastle-park",
+    "notes": "R-234: the XI and substitutes of the Heart of Midlothian 2-1 Rangers Scottish Cup final staged for 1998-05-16 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "andy-goram-1964",
+      "richard-gough-1962",
+      "ian-ferguson-1967",
+      "stuart-mccall-1964",
+      "gordon-durie-1965",
+      "brian-laudrup-1969",
+      "ian-durrant-1966",
+      "ally-mccoist-1962"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-234: the XI and substitutes of the Heart of Midlothian 2-1 Rangers Scottish Cup final staged for 1998-05-16 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
   }
 ]
