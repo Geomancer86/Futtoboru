@@ -1,0 +1,38 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-brown-1931",
+      "peter-baker-1931",
+      "ron-henry-1934",
+      "danny-blanchflower-1926",
+      "maurice-norman-1934",
+      "dave-mackay-1934",
+      "cliff-jones-1935",
+      "john-white-1937",
+      "bobby-smith-1933",
+      "les-allen-1937",
+      "terry-dyson-1934"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-169: the XI of the 1961 FA Cup final only (the page's XI; Bill Nicholson; Danny Blanchflower captain. Winners Tottenham 2-0 Leicester City (the Double)). The headings of the page's XIs are swapped or missing as noted in the event `fa-1961-cup-final-tottenham-hotspur-leicester-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-banks-1937",
+      "len-chalmers-1936",
+      "richie-norman-1935",
+      "frank-mclintock-1939",
+      "ian-king-1937",
+      "colin-appleton-1936",
+      "howard-riley-1938",
+      "jimmy-walsh-1930",
+      "hughie-mcilmoyle-1940",
+      "ken-keyworth-1934",
+      "albert-cheesebrough-1935"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-169: the XI of the 1961 FA Cup final only (the page's XI; Matt Gillies; Jimmy Walsh captain. Beaten finalists, Tottenham 2-0 Leicester City. Leicester City is the staged club leicester-fosse (renamed 1919)). The headings of the page's XIs are swapped or missing as noted in the event `fa-1961-cup-final-tottenham-hotspur-leicester-city`; assigned by scorers and managers."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-brown-1931",
+      "peter-baker-1931",
+      "ron-henry-1934",
+      "danny-blanchflower-1926",
+      "maurice-norman-1934",
+      "dave-mackay-1934",
+      "terry-medwin-1932",
+      "john-white-1937",
+      "bobby-smith-1933",
+      "jimmy-greaves-1940",
+      "cliff-jones-1935"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-169: the XI of the 1962 FA Cup final only (the page's XI; Bill Nicholson; Danny Blanchflower captain. Winners Tottenham 3-1 Burnley). The headings of the page's XIs are swapped or missing as noted in the event `fa-1962-cup-final-tottenham-hotspur-burnley`; assigned by scorers and managers."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "adam-blacklaw-1937",
+      "john-angus-1938",
+      "alex-elder-1941",
+      "jimmy-adamson-1929",
+      "tommy-cummings-1928",
+      "brian-miller-1937",
+      "john-connelly-1938",
+      "jimmy-mcilroy-1931",
+      "ray-pointer-1936",
+      "jimmy-robson-1939",
+      "gordon-harris-1940"
+    ],
+    "ground": "turf-moor",
+    "notes": "R-169: the XI of the 1962 FA Cup final only (the page's XI; Harry Potts; Jimmy Adamson captain. Beaten finalists, Tottenham 3-1 Burnley). The headings of the page's XIs are swapped or missing as noted in the event `fa-1962-cup-final-tottenham-hotspur-burnley`; assigned by scorers and managers."
+  }
+]
