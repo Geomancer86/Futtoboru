@@ -56,6 +56,13 @@
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
  {
+  "club": "sk-sturm-graz",
+  "players": [
+   "otto-konrad-1964"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
   "club": "fc-st-pauli",
   "players": [
    "jan-kocian-1958",
@@ -91,6 +98,13 @@
   "club": "san-diego-nomads",
   "players": [
    "marcelo-balboa-1967"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "atalanta-bc",
+  "players": [
+   "claudio-caniggia-1967"
   ],
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },
@@ -293,6 +307,13 @@
   "club": "al-masry-sc",
   "players": [
    "tarek-soliman-1962"
+  ],
+  "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
+ },
+ {
+  "club": "paok-thessaloniki",
+  "players": [
+   "magdy-tolba-1964"
   ],
   "notes": "R-233: men of the 1990 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 1990; club as printed; the club's other players are not claimed). Source: the squads page, read through the fetch tool (a small model summarised the page); club matched by name."
  },

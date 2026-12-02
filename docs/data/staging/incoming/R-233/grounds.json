@@ -262,5 +262,126 @@
    "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
   ],
   "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "stade-louis-ii",
+  "name": "Stade Louis II",
+  "capacity": 16360,
+  "ownedByClub": false,
+  "description": "Home ground of Monaco as its club page prints it, capacity 16,360 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "parc-des-princes",
+  "name": "Parc des Princes",
+  "capacity": 47929,
+  "ownedByClub": false,
+  "description": "Home ground of Paris Saint-Germain as its club page prints it, capacity 47,929 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C."
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "new-balance-arena-bergamo",
+  "name": "New Balance Arena (Bergamo)",
+  "capacity": 23439,
+  "ownedByClub": false,
+  "description": "Home ground of Atalanta as its club page prints it, capacity 23,439 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atalanta_B.C."
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "roazhon-park",
+  "name": "Roazhon Park",
+  "capacity": 29778,
+  "ownedByClub": false,
+  "description": "Home ground of Rennes as its club page prints it, capacity 29,778 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "merkur-arena-graz",
+  "name": "Merkur Arena",
+  "capacity": 16364,
+  "ownedByClub": false,
+  "description": "Home ground of Sturm Graz as its club page prints it, capacity 16,364 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Sturm_Graz"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "toumba-stadium",
+  "name": "Toumba Stadium",
+  "capacity": 28703,
+  "ownedByClub": false,
+  "description": "Home ground of PAOK as its club page prints it, capacity 28,703 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PAOK_FC"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "brondby-stadion",
+  "name": "Brøndby Stadion",
+  "capacity": 28000,
+  "ownedByClub": false,
+  "description": "Home ground of Brøndby as its club page prints it, capacity 28,000 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "araasen-stadion",
+  "name": "Åråsen Stadion",
+  "capacity": 12250,
+  "ownedByClub": false,
+  "description": "Home ground of Lillestrøm as its club page prints it, capacity 12,250 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lillestr%C3%B8m_SK"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "odense-stadion",
+  "name": "Nature Energy Park (Odense Stadion)",
+  "capacity": 15790,
+  "ownedByClub": false,
+  "description": "Home ground of Odense BK as its club page prints it, capacity 15,790 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense_Boldklub"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "kleanthis-vikelidis-stadium",
+  "name": "Kleanthis Vikelidis Stadium",
+  "capacity": 22800,
+  "ownedByClub": false,
+  "description": "Home ground of Aris as its club page prints it, capacity 22,800 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
+ },
+ {
+  "id": "rudolf-harbig-stadion",
+  "name": "Rudolf-Harbig-Stadion",
+  "capacity": 32085,
+  "ownedByClub": false,
+  "description": "Home ground of Dynamo Dresden as its club page prints it, capacity 32,085 (no opening year or coordinates read).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+  ],
+  "notes": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default."
  }
 ]

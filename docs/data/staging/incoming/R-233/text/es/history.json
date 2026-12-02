@@ -269,6 +269,126 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
    ]
+  },
+  "as-monaco-fc": {
+   "hook": "Los rojiblancos del Peñón, subcampeones de la Recopa de 1992.",
+   "history": [
+    "La página fecha el club en 1918, 1920 o 1924 según el apartado. Cuenta ocho títulos de liga (entre ellos 1961, 1978, 1982, 1988 y 1997), cinco Copas de Francia (entre ellas 1985 y 1991) y un doblete de liga y copa en 1963.",
+    "El Mónaco fue subcampeón de la Recopa de 1992. Su campo es el Stade Louis II (capacidad de 16.360 en la ficha; la sección del estadio dice 18.523)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+   ]
+  },
+  "paris-saint-germain-fc": {
+   "hook": "Fundado en 1970 con el Paris FC y el Stade Saint-Germain, campeón de Francia en 1986 y 1994.",
+   "history": [
+    "El Paris Saint-Germain se formó el 12 de agosto de 1970 con la fusión del Paris FC y el Stade Saint-Germain. Ganó la Ligue 2 en su primera temporada y fue descendido administrativamente a Tercera tras separarse del Paris FC en 1972.",
+    "Ganó su primer título de liga francesa en 1986 y el segundo en 1994, y en 1996 la Recopa, el único club francés que la ha ganado. Su campo es el Parc des Princes (capacidad de 47.929)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C."
+   ]
+  },
+  "atalanta-bc": {
+   "hook": "Fundado por estudiantes de Bérgamo en 1907, campeón de la Copa de Italia en 1963.",
+   "history": [
+    "El Atalanta fue fundado el 17 de octubre de 1907 por estudiantes del Liceo Classico Paolo Sarpi de Bérgamo y tomó el nombre de una atleta de la mitología griega. Se fusionó con el Bergamasca en 1920 como Atalanta Bergamasca Calcio y llegó por primera vez a la Serie A en 1937.",
+    "Ganó la Copa de Italia en 1963, tras vencer 3-1 al Torino, y títulos de Serie B en 1939-40, 1958-59, 2005-06 y 2010-11. Su campo de Bérgamo tiene una capacidad de 23.439 en la ficha."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atalanta_B.C."
+   ]
+  },
+  "stade-rennais-fc": {
+   "hook": "Los rojinegros de Bretaña, fundados por antiguos estudiantes en 1901.",
+   "history": [
+    "El Stade Rennais se fundó el 10 de marzo de 1901 por un grupo de antiguos estudiantes que vivían en Bretaña y se fusionó en 1904 con su rival, el FC Rennais, para formar el Stade Rennais Université Club. Fue socio fundador de la máxima categoría del fútbol profesional francés.",
+    "Ganó la Copa de Francia en 1965, 1971 y 2019. Su campo es el Roazhon Park (capacidad de 29.778)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+   ]
+  },
+  "sk-sturm-graz": {
+   "hook": "Los Negros de Graz, fundados por estudiantes en 1909, campeones de Austria en 1997-98 y 1998-99.",
+   "history": [
+    "El Sturm Graz se fundó el 1 de mayo de 1909 como Grazer Fussballclub Sturm, por estudiantes, y ganó 11 campeonatos regionales de Estiria entre 1921 y 1949. Entró en la liga nacional austriaca en 1949.",
+    "Con Ivica Osim desde 1994 ganó la Bundesliga en 1997-98 y 1998-99, con un triplete en 1999. Su campo es el Merkur Arena (capacidad de 16.364)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Sturm_Graz"
+   ]
+  },
+  "paok-thessaloniki": {
+   "hook": "Fundado en 1926 en Salónica por refugiados de Constantinopla.",
+   "history": [
+    "El PAOK se fundó el 20 de abril de 1926 en Salónica por refugiados griegos que habían dejado Constantinopla tras la guerra greco-turca. Ganó la liga griega en 1975-76 y 1984-85 y la Copa de Grecia en 1971-72, 1973-74, 2000-01 y 2002-03.",
+    "Su campo es el Estadio Toumba (capacidad de 28.703)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PAOK_FC"
+   ]
+  },
+  "brondby-if": {
+   "hook": "Fusionado en 1964 con dos clubes de Brøndby, campeón de Dinamarca desde 1985.",
+   "history": [
+    "El Brøndby IF se formó el 3 de diciembre de 1964 con la fusión del Brøndbyøster IF y el Brøndbyvester IF y llegó a la máxima categoría en 1981. Ganó su primer campeonato danés en 1985.",
+    "Ganó la Copa de Dinamarca en 1988-89, 1993-94 y 1997-98 y llegó a las semifinales de la Copa de la UEFA en 1990-91. Su campo es el Brøndby Stadion (capacidad de 28.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF"
+   ]
+  },
+  "lillestrom-sk": {
+   "hook": "Los Canarios de Lillestrøm, fundados en 1917, campeones de Noruega en 1976, 1977, 1986 y 1989.",
+   "history": [
+    "El Lillestrøm SK se fundó el 2 de abril de 1917 tras la fusión de dos clubes locales. Ganó la máxima categoría noruega en 1958-59, 1976, 1977, 1986 y 1989 y la Copa de Noruega en 1977, 1978, 1981 y 1985.",
+    "Su campo es el Åråsen Stadion (capacidad de 12.250)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lillestr%C3%B8m_SK"
+   ]
+  },
+  "odense-boldklub": {
+   "hook": "Fundado en 1887 como club de críquet, campeón de Dinamarca en 1977, 1982 y 1989.",
+   "history": [
+    "El Odense Boldklub empezó el 12 de julio de 1887 como Odense Cricketklub y añadió el fútbol en 1889, cuando tomó su nombre actual. Ganó el campeonato danés en 1977, 1982 y 1989 y la Copa de Dinamarca en 1982-83, 1990-91 y 1992-93.",
+    "En 1994-95 llegó a los cuartos de final de la Copa de la UEFA, con una victoria sobre el Real Madrid. Su campo es el Nature Energy Park (capacidad de 15.790)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odense_Boldklub"
+   ]
+  },
+  "aris-thessaloniki": {
+   "hook": "Fundado por 22 amigos en 1914 y bautizado con el nombre de Ares, el dios de la guerra.",
+   "history": [
+    "Un grupo de 22 jóvenes amigos fundó el Aris el 25 de marzo de 1914 en un café del barrio de Votsi, en Salónica, y le dio el nombre de Ares, el dios griego de la guerra. Fue uno de los equipos más fuertes de Grecia entre las dos guerras y ganó el campeonato griego en 1928, 1932 y 1946.",
+    "Ganó la Copa de Grecia en 1970, con el PAOK como rival en la final. Su campo es el Estadio Kleanthis Vikelidis, construido en 1951 (capacidad de 22.800)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+   ]
+  },
+  "ofi-crete": {
+   "hook": "El club de Heraclión, en Creta, fundado en 1925 y ganador de la Copa de Grecia de 1987.",
+   "history": [
+    "El OFI se fundó el 25 de noviembre de 1925 en Heraclión por un grupo de atletas cretenses que entrenaban juntos. Tras largos períodos en categorías inferiores ascendió a la máxima categoría griega en 1968.",
+    "Con el entrenador neerlandés Eugène Gerards (1985 a 2000) se convirtió en un equipo habitual de Primera y ganó la Copa de Grecia en 1987. La página imprime el Estadio Pankritio (capacidad de 26.240) como su campo, pero dice que el club juega allí solo desde 2025-26, de modo que no se registra ningún campo."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+   ]
+  },
+  "sg-dynamo-dresden": {
+   "hook": "El club de la policía de la RDA en Dresde, ocho veces campeón de la RDA.",
+   "history": [
+    "El Dynamo Dresden se fundó el 12 de abril de 1953 como filial de la policía de la Alemania Oriental y llegó a ser uno de los clubes más populares y exitosos del fútbol de la RDA. La página enumera ocho títulos de liga de la RDA, los dos últimos en 1988-89 y 1989-90, y victorias en la FDGB-Pokal en 1971, 1977, 1982, 1984, 1985 y 1990.",
+    "Tras la reunificación jugó cuatro temporadas en la Bundesliga, de 1991 a 1995. Su campo es el Rudolf-Harbig-Stadion (capacidad de 32.085 en la ficha)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+   ]
   }
  }
 }

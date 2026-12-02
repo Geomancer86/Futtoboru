@@ -320,5 +320,149 @@
    "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
   ],
   "notes": "R-233: Founded 1945 in Al Ghubaiba, Dubai; described as the oldest club in UAE football."
+ },
+ {
+  "id": "as-monaco-fc",
+  "name": "Monaco",
+  "fullName": "Association Sportive de Monaco Football Club",
+  "founded": 1924,
+  "country": "monaco",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+  ],
+  "notes": "R-233: The page is inconsistent: infobox 23 August 1924, the lead 1918, the history section 1 August 1920 (the multi-sport AS Monaco 23 August 1924). Fontvieille, Monaco. Nicknames Les Rouge et Blanc, Les Monegasques, Le Rocher."
+ },
+ {
+  "id": "paris-saint-germain-fc",
+  "name": "Paris Saint-Germain",
+  "fullName": "Paris Saint-Germain Football Club",
+  "founded": 1970,
+  "country": "france",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C."
+  ],
+  "notes": "R-233: Founded 12 August 1970 by the merger of Paris FC and Stade Saint-Germain (no founding place printed); split from Paris FC in 1972. Nicknames Les Parisiens, Les Rouge-et-Bleu."
+ },
+ {
+  "id": "atalanta-bc",
+  "name": "Atalanta",
+  "fullName": "Atalanta Bergamasca Calcio",
+  "founded": 1907,
+  "country": "italy",
+  "origin": "school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Atalanta_B.C."
+  ],
+  "notes": "R-233: Founded 17 October 1907 as SBG Atalanta by students of the Liceo Classico Paolo Sarpi (no founding place printed); merged with Bergamasca in 1920 as Atalanta Bergamasca Calcio (30 March 1920). Bergamo. Nicknames La Dea, Gli Orobici, I Nerazzurri."
+ },
+ {
+  "id": "stade-rennais-fc",
+  "name": "Rennes",
+  "fullName": "Stade Rennais Football Club",
+  "founded": 1901,
+  "country": "france",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+  ],
+  "notes": "R-233: Founded 10 March 1901 by former students living in Brittany; merged with its rival FC Rennais in 1904 to form Stade Rennais Universite Club. Rennes. Nicknames Les Rennais, Les Rouge et Noirs."
+ },
+ {
+  "id": "sk-sturm-graz",
+  "name": "Sturm Graz",
+  "fullName": "Sportklub Sturm Graz",
+  "founded": 1909,
+  "country": "austria",
+  "origin": "school",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Sturm_Graz"
+  ],
+  "notes": "R-233: Founded 1 May 1909 as Grazer Fussballclub Sturm, by students (no founding place printed). Graz. Nickname Die Schwoazn."
+ },
+ {
+  "id": "paok-thessaloniki",
+  "name": "PAOK",
+  "fullName": "Panthessalonikios Athlitikos Omilos Konstantinoupoliton",
+  "founded": 1926,
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PAOK_FC"
+  ],
+  "notes": "R-233: Founded 20 April 1926 in Thessaloniki by Greek refugees from Constantinople. Nicknames Dikefalos, Asprómavri."
+ },
+ {
+  "id": "brondby-if",
+  "name": "Brøndby",
+  "fullName": "Brøndbyernes Idrætsforening",
+  "founded": 1964,
+  "country": "denmark",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF"
+  ],
+  "notes": "R-233: Founded 3 December 1964 by the merger of Brondbyoster IF and Brondbyvester IF (no founding place printed); top flight from 1981. Nickname Drengene Fra Vestegnen."
+ },
+ {
+  "id": "lillestrom-sk",
+  "name": "Lillestrøm",
+  "fullName": "Lillestrøm Sportsklubb",
+  "founded": 1917,
+  "country": "norway",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lillestr%C3%B8m_SK"
+  ],
+  "notes": "R-233: Founded 2 April 1917 after the merger of two local football clubs (no founding place printed). Nicknames Kanarifugla, Fugla."
+ },
+ {
+  "id": "odense-boldklub",
+  "name": "Odense BK",
+  "fullName": "Odense Boldklub",
+  "founded": 1887,
+  "country": "denmark",
+  "origin": "cricket",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odense_Boldklub"
+  ],
+  "notes": "R-233: Founded 12 July 1887 as Odense Cricketklub (no founding place printed beyond Odense); added football in 1889. Nicknames De Stribede, Striwerne."
+ },
+ {
+  "id": "aris-thessaloniki",
+  "name": "Aris",
+  "fullName": "Aris Thessaloniki Football Club",
+  "founded": 1914,
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+  ],
+  "notes": "R-233: Founded 25 March 1914 in a coffee bar in the Votsi area of Thessaloniki by 22 young friends. Nicknames God of War, Kitrinomavroi."
+ },
+ {
+  "id": "ofi-crete",
+  "name": "OFI",
+  "fullName": "OFI Crete Football Club",
+  "founded": 1925,
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+  ],
+  "notes": "R-233: Founded 25 November 1925 in Heraklion by a group of Cretan athletes who trained together. Nickname O Omilos."
+ },
+ {
+  "id": "sg-dynamo-dresden",
+  "name": "Dynamo Dresden",
+  "fullName": "Sportgemeinschaft Dynamo Dresden",
+  "founded": 1953,
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+  ],
+  "notes": "R-233: Founded 12 April 1953 as an affiliate of the East German police (no founding place printed beyond Dresden). Played four Bundesliga seasons 1991-95. Nicknames SGD, Dynamo."
  }
 ]

@@ -269,6 +269,126 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Al-Nasr_SC_(Dubai)"
    ]
+  },
+  "as-monaco-fc": {
+   "hook": "The red-and-whites of the Rock, runners-up in the 1992 Cup Winners' Cup.",
+   "history": [
+    "The page dates the club to 1918, 1920 or 1924 in different places. It counts eight league titles (among them 1961, 1978, 1982, 1988 and 1997), five Coupes de France (among them 1985 and 1991) and a league and cup double in 1963.",
+    "Monaco was runner-up in the 1992 Cup Winners' Cup. Home ground: Stade Louis II (infobox capacity 16,360; the stadium section says 18,523)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AS_Monaco_FC"
+   ]
+  },
+  "paris-saint-germain-fc": {
+   "hook": "Founded in 1970 from Paris FC and Stade Saint-Germain, French champions in 1986 and 1994.",
+   "history": [
+    "Paris Saint-Germain was formed on 12 August 1970 by the merger of Paris FC and Stade Saint-Germain. It won Ligue 2 in its first season and was relegated administratively to Division 3 after splitting from Paris FC in 1972.",
+    "It won its first French league title in 1986 and a second in 1994, and in 1996 the Cup Winners' Cup, the only French club to win it. Home ground: Parc des Princes (capacity 47,929)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C."
+   ]
+  },
+  "atalanta-bc": {
+   "hook": "Founded by students of Bergamo in 1907, Coppa Italia winners in 1963.",
+   "history": [
+    "Atalanta was founded on 17 October 1907 by students of the Liceo Classico Paolo Sarpi in Bergamo and took its name from a female athlete of Greek myth. It merged with Bergamasca in 1920 as Atalanta Bergamasca Calcio and first reached Serie A in 1937.",
+    "It won the Coppa Italia in 1963, beating Torino 3-1, and Serie B titles in 1939-40, 1958-59, 2005-06 and 2010-11. Home ground in Bergamo: infobox capacity 23,439."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Atalanta_B.C."
+   ]
+  },
+  "stade-rennais-fc": {
+   "hook": "Brittany's red-and-blacks, founded by former students in 1901.",
+   "history": [
+    "Stade Rennais was founded on 10 March 1901 by a group of former students living in Brittany and merged with its rival FC Rennais in 1904 to form Stade Rennais Universite Club. It was among the founding members of French professional football's top division.",
+    "It won the Coupe de France in 1965, 1971 and 2019. Home ground: Roazhon Park (capacity 29,778)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stade_Rennais_F.C."
+   ]
+  },
+  "sk-sturm-graz": {
+   "hook": "Graz's Blacks, founded by students in 1909, Austrian champions in 1997-98 and 1998-99.",
+   "history": [
+    "Sturm Graz was founded on 1 May 1909 as Grazer Fussballclub Sturm by students and won 11 Styrian regional championships between 1921 and 1949. It entered the Austrian national league in 1949.",
+    "Under Ivica Osim from 1994 it won the Bundesliga in 1997-98 and 1998-99, with a treble in 1999. Home ground: Merkur Arena (capacity 16,364)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SK_Sturm_Graz"
+   ]
+  },
+  "paok-thessaloniki": {
+   "hook": "Founded in 1926 in Thessaloniki by refugees from Constantinople.",
+   "history": [
+    "PAOK was founded on 20 April 1926 in Thessaloniki by Greek refugees who had left Constantinople after the Greco-Turkish War. It won the Greek league in 1975-76 and 1984-85 and the Greek Cup in 1971-72, 1973-74, 2000-01 and 2002-03.",
+    "Home ground: Toumba Stadium (capacity 28,703)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PAOK_FC"
+   ]
+  },
+  "brondby-if": {
+   "hook": "Merged in 1964 from two Brøndby clubs, Danish champions from 1985.",
+   "history": [
+    "Brøndby IF was formed on 3 December 1964 by the merger of Brøndbyøster IF and Brøndbyvester IF and reached the top flight in 1981. It won its first Danish championship in 1985.",
+    "It won the Danish Cup in 1988-89, 1993-94 and 1997-98 and reached the UEFA Cup semi-finals in 1990-91. Home ground: Brøndby Stadium (capacity 28,000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF"
+   ]
+  },
+  "lillestrom-sk": {
+   "hook": "The Canaries of Lillestrøm, founded in 1917, Norwegian champions in 1976, 1977, 1986 and 1989.",
+   "history": [
+    "Lillestrøm SK was founded on 2 April 1917 after the merger of two local clubs. It won the Norwegian top flight in 1958-59, 1976, 1977, 1986 and 1989 and the Norwegian Cup in 1977, 1978, 1981 and 1985.",
+    "Home ground: Åråsen Stadion (capacity 12,250)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lillestr%C3%B8m_SK"
+   ]
+  },
+  "odense-boldklub": {
+   "hook": "Founded in 1887 as a cricket club, Danish champions in 1977, 1982 and 1989.",
+   "history": [
+    "Odense Boldklub began on 12 July 1887 as Odense Cricketklub and added football in 1889, when it took its current name. It won the Danish championship in 1977, 1982 and 1989 and the Danish Cup in 1982-83, 1990-91 and 1992-93.",
+    "In 1994-95 it reached the UEFA Cup quarter-finals, including a win over Real Madrid. Home ground: Nature Energy Park (capacity 15,790)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Odense_Boldklub"
+   ]
+  },
+  "aris-thessaloniki": {
+   "hook": "Founded by 22 friends in 1914, named after Ares, the god of war.",
+   "history": [
+    "A group of 22 young friends founded Aris on 25 March 1914 in a coffee bar in the Votsi area of Thessaloniki and named it after Ares, the Greek god of war. It was one of the strongest Greek sides between the wars and won the Greek championship in 1928, 1932 and 1946.",
+    "It won the Greek Cup in 1970, against PAOK in the final. Home ground: Kleanthis Vikelidis Stadium, built in 1951 (capacity 22,800)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C."
+   ]
+  },
+  "ofi-crete": {
+   "hook": "The Heraklion club of Crete, founded in 1925 and Greek Cup winner in 1987.",
+   "history": [
+    "OFI was founded on 25 November 1925 in Heraklion by a group of Cretan athletes who trained together. After long periods in the lower divisions it won promotion to the Greek top flight in 1968.",
+    "Under the Dutch coach Eugène Gerards (1985 to 2000) it became a regular top-flight side and won the Greek Cup in 1987. The page prints the Pankritio Stadium (capacity 26,240) as its ground, but says the club has played there only since 2025-26, so no ground is staged."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/OFI_Crete_F.C."
+   ]
+  },
+  "sg-dynamo-dresden": {
+   "hook": "The East German police club of Dresden, eight times DDR champions.",
+   "history": [
+    "Dynamo Dresden was founded on 12 April 1953 as an affiliate of the East German police and became one of the most popular and successful clubs in East German football. The page lists eight East German league titles, the last two in 1988-89 and 1989-90, and FDGB-Pokal wins in 1971, 1977, 1982, 1984, 1985 and 1990.",
+    "After reunification it played four Bundesliga seasons from 1991 to 1995. Home ground: Rudolf-Harbig-Stadion (infobox capacity 32,085)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+   ]
   }
  }
 }
