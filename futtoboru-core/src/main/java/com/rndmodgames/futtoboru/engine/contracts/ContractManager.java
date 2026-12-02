@@ -54,7 +54,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * retained; terms sent are answered the next day by a seeded draw ({@link ContractTerms#acceptChance}).</li>
  * <li><b>1 May</b>, the rollover: every club's engagements of the season that ended are settled. The manager's marks
  * count for his club (undecided men are decided by the committee; terms not yet answered are answered now); every
- * other club's committee retains and offers by its own seeded rule ({@link #committeeDecides}). A man who accepts
+ * other club decides through the same advice ({@link AiRetainedList}, RET-02g: its trainer or its committee by the
+ * committee's confidence). A man who accepts
  * gets a new one-season engagement; the others become free agents (before 1893-94 a man not re-engaged may join any
  * club). Then every club short of men (fewer than its band's minimum, or no 2-3-5) signs free agents, best first and
  * by the line it lacks, or a local man when the pool has none, so every club can field eleven.</li>
@@ -472,7 +473,13 @@ public class ContractManager {
         final List<String> stayed = new ArrayList<>();
         final List<String> left = new ArrayList<>();
         final List<String> signed = new ArrayList<>();
+        /** RET-02g: the men other clubs let go, with the club's name (for "Not retained elsewhere") */
+        final List<AiRetainedList.Choice> elsewhere = new ArrayList<>();
+        final java.util.Map<AiRetainedList.Choice, String> elsewhereClub = new IdentityHashMap<>();
     }
+
+    /** RET-02g: the notable men other clubs let go named in the close-season letter (placeholder, D30) */
+    static final int NOTABLE_ELSEWHERE = 5;
 
     /**
      * Settles every club's engagements of {@code season} and starts {@code season + 1}'s (see the class comment).
@@ -515,7 +522,19 @@ public class ContractManager {
                     byCommittee.add(c);
                 }
             }
-            committeeDecides(club, ending, season, day);
+            // RET-02g: the advice on the list as the secretary left it, for the committee's memory (no draws)
+            List<RetainedAdvice.Advice> advice = null;
+            if (managed) {
+                advice = RetainedAdvice.forClub(g, random(), club, season, day);
+                committeeDecides(club, ending, season, day);
+            } else {
+                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence)
+                AiRetainedList.Decision decision = AiRetainedList.decide(g, random(), club, ending, season, day);
+                for (AiRetainedList.Choice choice : decision.letGo()) {
+                    summary.elsewhere.add(choice);
+                    summary.elsewhereClub.put(choice, club.getName());
+                }
+            }
 
             ContractBand band = bandOf(club, next);
             for (PlayerContract c : ending) {
@@ -545,6 +564,11 @@ public class ContractManager {
                         summary.left.add(settledLine(name(p), c, byCommittee.contains(c)));
                     }
                 }
+            }
+            if (advice != null) {
+                // RET-02g: a decision against the advice that turned out badly is remembered
+                RetainedMemory.atRollover(club.getCommittee(), advice, byCommittee, now != null ? now : start,
+                        ContractCalendar.retainedListOpens(next).atStartOfDay());
             }
             // the season's money starts again from nothing (the Finances screen's "this season")
             club.setSeasonIncome(BigDecimal.ZERO);
@@ -583,9 +607,35 @@ public class ContractManager {
             letter(mine, MESSAGE_CLOSE_SEASON,
                     LanguageModLoader.format("contracts_close_season_title", ContractCalendar.seasonName(next)),
                     LanguageModLoader.format("contracts_close_season_body", ContractCalendar.seasonName(next),
-                            lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none)),
+                            lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none),
+                            lines(notRetainedElsewhere(g, mine, summary), none)),
                     true);
         }
+    }
+
+    /**
+     * RET-02g: the close-season letter's "Not retained elsewhere": the men other clubs let go that the player's club
+     * rates best among those still free (its judges' estimates, SCT-03; ties by id), at most {@link #NOTABLE_ELSEWHERE}, each with the
+     * reason the voice his club followed gave.
+     */
+    private List<String> notRetainedElsewhere(SaveGame g, Club mine, Summary summary) {
+        List<AiRetainedList.Choice> men = new ArrayList<>();
+        for (AiRetainedList.Choice c : summary.elsewhere) {
+            if (containsSame(g.getFreeAgents(), c.advice().player())) {
+                men.add(c); // still free once the clubs have signed theirs
+            }
+        }
+        ClubJudges judges = ClubJudges.of(g, mine, random());
+        men.sort(Comparator.comparingDouble((AiRetainedList.Choice c) -> -judges.clubAbility(c.advice().player()))
+                .thenComparing(c -> idOf(c.advice().player()), Comparator.nullsLast(Comparator.naturalOrder())));
+        List<String> out = new ArrayList<>();
+        for (AiRetainedList.Choice c : men.subList(0, Math.min(NOTABLE_ELSEWHERE, men.size()))) {
+            Player p = c.advice().player();
+            out.add(AdviceWords.elsewhere(name(p),
+                    p.getPosition() != null ? LanguageModLoader.getValue(p.getPosition().labelKey()) : "",
+                    summary.elsewhereClub.get(c), c));
+        }
+        return out;
     }
 
     /**
@@ -609,7 +659,7 @@ public class ContractManager {
     }
 
     /**
-     * A committee's retained list for the men it has not decided (all of them at an AI club): {@link CommitteeView}
+     * A committee's retained list for the men the secretary has not decided (the player's club): {@link CommitteeView}
      * (RET-02b), the same view the committee's advice on the retained list shows, applied to the undecided men.
      */
     void committeeDecides(Club club, List<PlayerContract> ending, int season, LocalDate day) {

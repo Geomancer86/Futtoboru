@@ -413,7 +413,7 @@ public final class WeeklyPaper {
         out.append(t("paper_committee_mood", own.getName(), mood)).append('\n');
         if (!c.getMovers().isEmpty()) {
             CommitteeMover mover = c.getMovers().get(0);
-            out.append(t("paper_committee_why", t("committee_mover_" + mover.getCause(), moverMatch(own, mover))))
+            out.append(t("paper_committee_why", t("committee_mover_" + mover.getCause(), mover.args(moverMatch(own, mover)))))
                     .append('\n');
         }
         if (own.getSupporters() != null) { // FAN-01

@@ -103,8 +103,12 @@ public final class RetainedAdvice {
         }
     }
 
-    /** Both voices on one man */
-    public record Advice(Player player, PlayerContract contract, Voice trainer, Voice committee) {
+    /**
+     * Both voices on one man; {@code facts} what the trainer knew of him and {@code asking} his ask (RET-02g: the
+     * numbers the reason sentences name).
+     */
+    public record Advice(Player player, PlayerContract contract, Voice trainer, Voice committee, TrainerFacts facts,
+            BigDecimal asking) {
         /** True when one would keep him and the other let him go */
         public boolean disagree() {
             return (trainer.verdict() == Verdict.LET_GO) != (committee.verdict() == Verdict.LET_GO);
@@ -209,16 +213,20 @@ public final class RetainedAdvice {
      * @param day the advice day (the April day the list is read, or 1 May at the rollover)
      */
     public static List<Advice> forClub(SaveGame g, RandomSource root, Club club, int season, LocalDate day) {
-        List<Advice> out = new ArrayList<>();
         if (club == null || root == null) {
-            return out;
+            return new ArrayList<>();
         }
+        return of(club, CommitteeView.of(g, root, club, ContractManager.endingOf(club, season), season, day), day);
+    }
+
+    /** RET-02g: the advice on the men of a committee view already computed (an AI club applies the same view). */
+    public static List<Advice> of(Club club, CommitteeView view, LocalDate day) {
+        List<Advice> out = new ArrayList<>();
         Map<String, Double> w = rules();
-        CommitteeView view = CommitteeView.of(g, root, club, ContractManager.endingOf(club, season), season, day);
         for (CommitteeView.Choice choice : view.choices()) {
             TrainerFacts tf = trainerFacts(club, choice.player(), day);
             out.add(new Advice(choice.player(), choice.contract(), trainer(tf, view.band(), choice.asking(), w),
-                    committee(committeeFacts(club, choice, view, tf), choice, w)));
+                    committee(committeeFacts(club, choice, view, tf), choice, w), tf, choice.asking()));
         }
         return out;
     }

@@ -98,22 +98,32 @@ public final class FollowAdvice {
             if (!undecided(c)) {
                 continue;
             }
-            if (!choice.keep()) {
-                c.setRetain(PlayerContract.Retain.NOT_RETAINED);
-                letGo.add(choice.player());
-                continue;
-            }
-            c.setRetain(PlayerContract.Retain.RETAINED);
-            if (choice.wage() != null) {
-                c.setOfferedWage(choice.wage());
-                c.setOfferedSummerWage(choice.summer());
-            } else if (c.getOfferedWage() == null) {
-                c.setOfferedWage(c.getWeeklyWage());
-                c.setOfferedSummerWage(c.getSummerWage());
-            }
-            kept.add(choice.player());
+            (applyCommittee(choice) ? kept : letGo).add(choice.player());
         }
         return new Result(kept, letGo);
+    }
+
+    /**
+     * The committee's choice for one man (RET-02g: an AI club following its trainer still lets the committee settle
+     * some men).
+     *
+     * @return true when it keeps him
+     */
+    static boolean applyCommittee(CommitteeView.Choice choice) {
+        PlayerContract c = choice.contract();
+        if (!choice.keep()) {
+            c.setRetain(PlayerContract.Retain.NOT_RETAINED);
+            return false;
+        }
+        c.setRetain(PlayerContract.Retain.RETAINED);
+        if (choice.wage() != null) {
+            c.setOfferedWage(choice.wage());
+            c.setOfferedSummerWage(choice.summer());
+        } else if (c.getOfferedWage() == null) {
+            c.setOfferedWage(c.getWeeklyWage());
+            c.setOfferedSummerWage(c.getSummerWage());
+        }
+        return true;
     }
 
     /** The wage a keeping voice offers: the named wage (keep if cheap, the committee's offer), else what he asks */

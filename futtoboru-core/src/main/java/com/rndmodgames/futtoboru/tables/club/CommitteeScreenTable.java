@@ -201,10 +201,19 @@ public class CommitteeScreenTable extends VisTable {
         String mood = LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence()));
         List<String> causes = new ArrayList<>();
         for (CommitteeMover m : CommitteeReadout.lately(c)) {
-            causes.add(LanguageModLoader.format(CommitteeReadout.moverKey(m), matchText(game, club, m)));
+            if (m.isRetainedList()) {
+                continue; // named on its own line below
+            }
+            causes.add(LanguageModLoader.format(CommitteeReadout.moverKey(m), m.args(matchText(game, club, m))));
         }
         lines.add(causes.isEmpty() ? LanguageModLoader.format("committee_why_nothing", mood)
                 : LanguageModLoader.format("committee_why_lately", mood, String.join(", ", causes)));
+        // RET-02g: a retained-list decision it disliked, named for a season
+        CommitteeMover regret = CommitteeReadout.retainedRegret(c, game.getGameDate());
+        if (regret != null) {
+            lines.add(LanguageModLoader.format("committee_why_retained",
+                    LanguageModLoader.format(CommitteeReadout.moverKey(regret), regret.args(""))));
+        }
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game, club);
         if (place != null && c.getTargetPosition() != null) {
             lines.add(LanguageModLoader.format("committee_why_place", GameFormat.integer(place.position()),

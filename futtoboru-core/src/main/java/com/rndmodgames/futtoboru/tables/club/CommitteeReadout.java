@@ -37,6 +37,24 @@ public final class CommitteeReadout {
         return new ArrayList<>(all.subList(0, Math.min(LATELY, all.size())));
     }
 
+    /** RET-02g: a retained-list regret is named for about a year */
+    public static final int REGRET_DAYS = 365;
+
+    /**
+     * RET-02g: the newest retained-list decision the committee disliked, while it still remembers it (within
+     * {@link #REGRET_DAYS} of {@code now}), or null.
+     */
+    public static CommitteeMover retainedRegret(ClubCommittee c, LocalDateTime now) {
+        if (c == null || c.getRetainedRegrets().isEmpty()) {
+            return null;
+        }
+        CommitteeMover r = c.getRetainedRegrets().get(0);
+        if (r == null || (now != null && r.getWeek() != null && r.getWeek().plusDays(REGRET_DAYS).isBefore(now))) {
+            return null;
+        }
+        return r;
+    }
+
     /** @return the bundle key of a mover's cause ({@code committee_mover_*}) */
     public static String moverKey(CommitteeMover mover) {
         return "committee_mover_" + mover.getCause();

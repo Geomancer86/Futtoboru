@@ -121,6 +121,22 @@ public final class AdviceWords {
                 : LanguageModLoader.format("retained_advice_why", verdict, why);
     }
 
+    /**
+     * RET-02g: one man another club let go, for the close-season letter's "Not retained elsewhere": "John Holmes,
+     * half-back, let go by Bolton Wanderers. Their committee: "his pace is going."" (the followed voice's first reason).
+     *
+     * @param position his position in words ("" when none)
+     */
+    public static String elsewhere(String name, String position, String club, AiRetainedList.Choice choice) {
+        String why = reasons(choice.voice(), 1, choice.advice().facts(), choice.advice().asking());
+        if (why.isEmpty()) {
+            return LanguageModLoader.format("retained_elsewhere_bare", name, position, club);
+        }
+        String voice = LanguageModLoader.getValue(choice.followed() == AiRetainedList.Followed.TRAINER
+                ? "retained_elsewhere_trainer" : "retained_elsewhere_committee");
+        return LanguageModLoader.format("retained_elsewhere_line", name, position, club, voice, why);
+    }
+
     /** @return the whole line: "Trainer: keep, played 19 of 22; among our best of late." */
     public static String line(String voiceKey, Voice voice, int n, TrainerFacts facts, BigDecimal asking) {
         return LanguageModLoader.format("retained_advice_line", LanguageModLoader.getValue(voiceKey),
