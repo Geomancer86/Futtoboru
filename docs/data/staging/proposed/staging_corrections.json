@@ -22664,5 +22664,17 @@
     ],
     "notes": "R-65: both XIs, secretaries, goal minutes and the positions in the League added to the event.",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1899-fa-cup-final-sheffield-united-derby",
+    "field": "notes",
+    "old": "FA Cup final, 15 April 1899, Crystal Palace, attendance 73,833, referee Aaron Scragg: Sheffield United 4-1 Derby County (Bennett, Beer, Almond, Priest; Boag for Derby). Derby had played Hearts in a friendly on 26 April 1899 (2-2).",
+    "new": "FA Cup final, 15 April 1899, Crystal Palace, attendance 73,833, referee Aaron Scragg: Sheffield United 4-1 Derby County (Bennett, Beer, Almond, Priest; Boag for Derby). Derby had played Hearts in a friendly on 26 April 1899 (2-2). Sheffield United (First Division, 16th; captain Ernest Needham, secretary John Nicholson): Willie Foulke; Harry Thickett, Peter Boyle; Harry Johnson, Tom Morren, Ernest Needham; Walter Bennett, Billy Beer, George Hedley, Jack Almond, Fred Priest. Derby County (First Division, 9th; secretary Harry Newbould): Jack Fryer; Jimmy Methven, Jonathan Staley; John Cox, Robert Paterson, Johnny May; Tommy Arkesden, Steve Bloomer, John Boag, Billy MacDonald, Harry Allen. Goals: Boag 12 (Derby led 1-0 at half-time), Bennett 60, Beer 65, Almond 69, Priest 89. Route: United beat Burnley (2-2, 2-1 replay), Preston (2-2, 2-1), Forest (1-0) and Liverpool in the semi-final after 2-2, 4-4, a second replay abandoned at half-time after a crowd crush at Fallowfield, and a 1-0 third replay at the Baseball Ground; Derby beat Woolwich Arsenal 6-0, Wolves 2-1, Southampton 2-1 and Stoke 3-1 (Bloomer all three, at Molineux). The page gives attendance as 73,833 and 73,883 and the semi-final venue as Burnden Park in the text and City Ground in a table.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: both XIs, secretaries, captain, goal minutes and the route added to the event.",
+    "applied": true
   }
 ]

@@ -49564,9 +49564,10 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1896_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
     ],
-    "notes": "R-68: name as printed on the Wikipedia page (1896_Scottish_Cup_final) for hibernian; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
+    "notes": "R-68: name as printed on the Wikipedia page (1896_Scottish_Cup_final) for hibernian; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged. R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): thomas-mcfarlane-1865. Position: full back."
   },
   {
     "id": "joe-murphy-1865-2",
@@ -49879,5 +49880,629 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Rangers_F.C._season"
     ],
     "notes": "R-68: name as printed on the Wikipedia page (1899%E2%80%931900_Rangers_F.C._season) for rangers; birth not given, placeholder 1865; nationality: club country (Scotland). Unsure: no same-name man staged."
+  },
+  {
+    "id": "di-jones-1865",
+    "firstName": "Di",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). Nationality from the page flag. Same name staged elsewhere (not merged, other club): di-jones-1867."
+  },
+  {
+    "id": "bill-smith-1865",
+    "firstName": "Bill",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). Nationality from the page flag. Same name staged elsewhere (not merged, other club): william-smith-1865-2, william-smith-1865-3, william-smith-1865-4, william-smith-1865-5, william-smith-1865-6, william-smith-1868."
+  },
+  {
+    "id": "andrew-cowie-1865",
+    "firstName": "Andrew",
+    "lastName": "Cowie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). No nationality on the page; club country used."
+  },
+  {
+    "id": "jimmy-ross-1865",
+    "firstName": "Jimmy",
+    "lastName": "Ross",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Manchester City squad table (staged under the club id ardwick; Second Division champions, 52 points, promoted; manager Sam Ormerod; initial-only S. Smith skipped; nationality blank where the page shows no flag). Nationality from the page flag. Same name staged elsewhere (not merged, other club): jimmy-ross-1866."
+  },
+  {
+    "id": "herbert-birchenough-1865",
+    "firstName": "Herbert",
+    "lastName": "Birchenough",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: goalkeeper."
+  },
+  {
+    "id": "tommy-clare-1865-3",
+    "firstName": "Tommy",
+    "lastName": "Clare",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): tommy-clare-1865-2, tommy-clare-1865. Position: full back."
+  },
+  {
+    "id": "george-hulme-1865",
+    "firstName": "George",
+    "lastName": "Hulme",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). No nationality on the page; club country used. Position: full back."
+  },
+  {
+    "id": "henry-platt-1865",
+    "firstName": "Henry",
+    "lastName": "Platt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). No nationality on the page; club country used. Position: full back."
+  },
+  {
+    "id": "thomas-spilsbury-1865",
+    "firstName": "Thomas",
+    "lastName": "Spilsbury",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: full back."
+  },
+  {
+    "id": "frank-stokes-1865",
+    "firstName": "Frank",
+    "lastName": "Stokes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: half back."
+  },
+  {
+    "id": "lucien-boullemier-1865-2",
+    "firstName": "Lucien",
+    "lastName": "Boullemier",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): lucien-boullemier-1865. Position: half back."
+  },
+  {
+    "id": "john-bowman-1865-2",
+    "firstName": "John",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): john-bowman-1865. Position: half back."
+  },
+  {
+    "id": "billy-heames-1865-2",
+    "firstName": "Billy",
+    "lastName": "Heames",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Same name staged elsewhere (not merged, other club): billy-heames-1865. Position: forward."
+  },
+  {
+    "id": "howard-harvey-1865",
+    "firstName": "Howard",
+    "lastName": "Harvey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "charles-hodgkinson-1865",
+    "firstName": "Charles",
+    "lastName": "Hodgkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "tommy-lander-1865",
+    "firstName": "Tommy",
+    "lastName": "Lander",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "frank-mitchell-1865",
+    "firstName": "Frank",
+    "lastName": "Mitchell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "james-peake-1865",
+    "firstName": "James",
+    "lastName": "Peake",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Burslem Port Vale squad table (Second Division, 9th on 39 points, first season back in the League; initial-only S. E. Bayley and R. H. Capener skipped). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "george-layton-1865",
+    "firstName": "George",
+    "lastName": "Layton",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: half back."
+  },
+  {
+    "id": "george-adey-1865",
+    "firstName": "George",
+    "lastName": "Adey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "arthur-gardner-1865",
+    "firstName": "Arthur",
+    "lastName": "Gardner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "bob-mcroberts-1865",
+    "firstName": "Bob",
+    "lastName": "McRoberts",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "walter-wigmore-1865-2",
+    "firstName": "Walter",
+    "lastName": "Wigmore",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): walter-wigmore-1865. Position: forward."
+  },
+  {
+    "id": "harry-wilcox-1865",
+    "firstName": "Harry",
+    "lastName": "Wilcox",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "jack-price-1865",
+    "firstName": "Jack",
+    "lastName": "Price",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: forward."
+  },
+  {
+    "id": "james-bradley-1865",
+    "firstName": "James",
+    "lastName": "Bradley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: half back."
+  },
+  {
+    "id": "jack-deakin-1865",
+    "firstName": "Jack",
+    "lastName": "Deakin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: half back."
+  },
+  {
+    "id": "tom-holford-1865",
+    "firstName": "Tom",
+    "lastName": "Holford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: half back."
+  },
+  {
+    "id": "ephraim-colclough-1865",
+    "firstName": "Ephraim",
+    "lastName": "Colclough",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "len-hales-1865",
+    "firstName": "Len",
+    "lastName": "Hales",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "george-tooth-1865",
+    "firstName": "George",
+    "lastName": "Tooth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "joe-turner-1865",
+    "firstName": "Joe",
+    "lastName": "Turner",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "ted-birnie-1865",
+    "firstName": "Ted",
+    "lastName": "Birnie",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Nationality from the page flag. Position: midfielder."
+  },
+  {
+    "id": "archie-mowatt-1865",
+    "firstName": "Archie",
+    "lastName": "Mowatt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Nationality from the page flag. Position: forward."
+  },
+  {
+    "id": "billy-reid-1865",
+    "firstName": "Billy",
+    "lastName": "Reid",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Nationality from the page flag. Same name staged elsewhere (not merged, other club): william-reid-1865, william-reid-1865-2. Position: forward."
+  },
+  {
+    "id": "general-stevenson-1865",
+    "firstName": "General",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Liverpool squad table (First Division, 2nd on 43 points, manager Tom Watson; the fold unions it with the R-50 and R-61 entries). Nationality from the page flag. Position: defender."
+  },
+  {
+    "id": "jack-scott-1865",
+    "firstName": "Jack",
+    "lastName": "Scott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "henry-parr-1865",
+    "firstName": "Henry",
+    "lastName": "Parr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "thomas-hoyle-1865",
+    "firstName": "Thomas",
+    "lastName": "Hoyle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "richard-howson-1865",
+    "firstName": "Richard",
+    "lastName": "Howson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "arthur-nightingale-1865",
+    "firstName": "Arthur",
+    "lastName": "Nightingale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "jack-morris-1865",
+    "firstName": "Jack",
+    "lastName": "Morris",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "andrew-hateley-1865",
+    "firstName": "Andrew",
+    "lastName": "Hateley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "john-jones-1865",
+    "firstName": "John",
+    "lastName": "Jones",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used."
+  },
+  {
+    "id": "william-harrison-1865-2",
+    "firstName": "William",
+    "lastName": "Harrison",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Blackpool_F.C._season"
+    ],
+    "notes": "R-69: 1898-99 Blackpool appearances list (Second Division, 16th on 20 points, failed re-election in 1899; no positions or nationalities on the page; initial-only entries such as F.A. Fletcher, E.L. Williams, W. Atherton skipped, and Nicholas Gillett with no appearances). No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): william-harrison-1865."
+  },
+  {
+    "id": "johnny-may-1865",
+    "firstName": "Johnny",
+    "lastName": "May",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used."
+  },
+  {
+    "id": "billy-macdonald-1865",
+    "firstName": "Billy",
+    "lastName": "MacDonald",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used."
+  },
+  {
+    "id": "harry-allen-1865",
+    "firstName": "Harry",
+    "lastName": "Allen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Derby County XI of the 1899 FA Cup final (15 April 1899; secretary Harry Newbould); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-allen-1866."
+  },
+  {
+    "id": "harry-johnson-1865",
+    "firstName": "Harry",
+    "lastName": "Johnson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-johnson-1876."
+  },
+  {
+    "id": "billy-beer-1865",
+    "firstName": "Billy",
+    "lastName": "Beer",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used."
+  },
+  {
+    "id": "george-hedley-1865",
+    "firstName": "George",
+    "lastName": "Hedley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used."
+  },
+  {
+    "id": "fred-priest-1865",
+    "firstName": "Fred",
+    "lastName": "Priest",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+    ],
+    "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): fred-priest-1875."
   }
 ]

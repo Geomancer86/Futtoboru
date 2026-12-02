@@ -3523,5 +3523,19 @@
     "notes": "R-65: New Brighton Tower, Tower Athletic Ground; the Wirral seaside resort in Cheshire then. No 1891 census figure on the page (2011: 14,859), so no population; area lancashire is the nearest staged area, as Liverpool-side clubs of the time.",
     "lat": 53.432,
     "lon": -3.049
+  },
+  {
+    "id": "chesterfield",
+    "name": "Chesterfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield,_Derbyshire"
+    ],
+    "notes": "R-69: Chesterfield Town, Saltergate; Derbyshire. No 1891 census figure read on the page (1841: 6,212).",
+    "lat": 53.236,
+    "lon": -1.429
   }
 ]

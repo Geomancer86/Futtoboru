@@ -37,3 +37,18 @@ Each new man whose name is staged at another club has those ids in his note (not
 1. 1898-99 depth: club heritage sites for Everton, Villa, Sunderland, Burnley, Bolton, Wednesday, Bury (R-43 rule).
 2. Births for the 53 new men and the R-65 men (R-71).
 3. Season 1899-1900 (R-70): Chesterfield and Middlesbrough's first season, Loughborough's end.
+
+## Fold (R-69, 2026-12-01)
+- `incoming/R-69/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 52 new, 0 identical, 1 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/squads.json`: 6 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `tom-mcfarlane-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1898-99/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)

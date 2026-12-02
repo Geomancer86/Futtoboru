@@ -7940,7 +7940,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
     ],
-    "notes": "FA Cup final, 15 April 1899, Crystal Palace, attendance 73,833, referee Aaron Scragg: Sheffield United 4-1 Derby County (Bennett, Beer, Almond, Priest; Boag for Derby). Derby had played Hearts in a friendly on 26 April 1899 (2-2)."
+    "notes": "FA Cup final, 15 April 1899, Crystal Palace, attendance 73,833, referee Aaron Scragg: Sheffield United 4-1 Derby County (Bennett, Beer, Almond, Priest; Boag for Derby). Derby had played Hearts in a friendly on 26 April 1899 (2-2). Sheffield United (First Division, 16th; captain Ernest Needham, secretary John Nicholson): Willie Foulke; Harry Thickett, Peter Boyle; Harry Johnson, Tom Morren, Ernest Needham; Walter Bennett, Billy Beer, George Hedley, Jack Almond, Fred Priest. Derby County (First Division, 9th; secretary Harry Newbould): Jack Fryer; Jimmy Methven, Jonathan Staley; John Cox, Robert Paterson, Johnny May; Tommy Arkesden, Steve Bloomer, John Boag, Billy MacDonald, Harry Allen. Goals: Boag 12 (Derby led 1-0 at half-time), Bennett 60, Beer 65, Almond 69, Priest 89. Route: United beat Burnley (2-2, 2-1 replay), Preston (2-2, 2-1), Forest (1-0) and Liverpool in the semi-final after 2-2, 4-4, a second replay abandoned at half-time after a crowd crush at Fallowfield, and a 1-0 third replay at the Baseball Ground; Derby beat Woolwich Arsenal 6-0, Wolves 2-1, Southampton 2-1 and Stoke 3-1 (Bloomer all three, at Molineux). The page gives attendance as 73,833 and 73,883 and the semi-final venue as Burnden Park in the text and City Ground in a table."
   },
   {
     "id": "press-1900-fa-cup-final-bury-southampton",
@@ -13436,5 +13436,81 @@
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_in_Scottish_football"
     ],
     "notes": "Scottish Football Alliance 1892-93 (10 clubs: Airdrieonians, Cambuslang, Cowlairs, Kilmarnock, Linthouse, Northern, Partick Thistle, St Bernard's, Thistle, Vale of Leven): Cowlairs champions. In summer 1893 the Alliance clubs became the core of the Scottish League's Second Division. The final table is not on any readable page; the day is a year-level placeholder."
+  },
+  {
+    "id": "press-1899-manchester-city-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1899-04-01",
+    "effective": "1899-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-manchester-city-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "Manchester City won the 1898-99 Second Division with 52 points (23 won, 6 drawn, 5 lost, 92 goals for, 35 against, goal average 2.629); Glossop North End 2nd on 46 (20-6-8, 76-38) were promoted with them, Leicester Fosse 3rd 45, Newton Heath 4th 43, New Brighton Tower 5th 43, Walsall 6th 42, Woolwich Arsenal 7th 41, Small Heath 8th 41, Burslem Port Vale 9th 39 and Barnsley 11th, the four new clubs all surviving their first season. Eighteen clubs, 34 games each. Top scorer Walter Abbott (Small Heath) 33 goals (the Small Heath page counts 42 in all competitions). Bottom: Blackpool 16th 20 points, Loughborough 17th 18, Darwen 18th 9 (22 goals for, 141 against, both all-time League records). Month only: the last match day is not on the page. Manager Sam Ormerod (City page)."
+  },
+  {
+    "id": "press-1899-first-automatic-promotion-and-relegation",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1899-04-29",
+    "effective": "1899-04-29",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-first-automatic-promotion-and-relegation",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "The first season of automatic promotion and relegation (core league-1898-automatic-promotion carries the parameters): in the First Division Bolton Wanderers (17th, 25 points, 9-7-18, 37-51) and The Wednesday (18th, 24 points, 8-8-18, 32-61) went down; Manchester City and Glossop North End came up from the Second. The First Division finished Aston Villa 45, Liverpool 43, Burnley 39, Everton 38, Notts County 37; Sheffield United, the 1898 champions, finished 16th with 29, level with Preston (15th). Eighteen clubs, 34 games. Highest attendance 41,000, Aston Villa 5-0 Liverpool on 29 April 1899 (the title decider, staged in press-1899-aston-villa-league-champions); lowest 1,000, Bury 1-1 Newcastle United (22 Oct 1898); average 10,004 (Villa 23,045, Newcastle 17,390, Everton 15,190, West Bromwich Albion lowest 5,020). Top scorer Steve Bloomer (Derby) 23. Date: the last First Division match day, month only for the promotion. Nottingham Forest finished 11th and Derby County 9th."
+  },
+  {
+    "id": "league-1899-chesterfield-middlesbrough-elected",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1899-06-01",
+    "effective": "1899-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1899-chesterfield-middlesbrough-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Football_League",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "notes": "Annual meeting of 1899 (no day, venue or vote count on any page read; 1 June is a placeholder, certainty year). Blackpool (16th, 20 points) and Darwen (18th, 9 points) failed re-election to the Second Division and left the League (Darwen's last League season); Loughborough (17th, 18 points) were re-elected, and went under after 1899-1900. Chesterfield Town (Midland League, third in 1898-99; the Chesterfield page says the third place led to a successful application) and Middlesbrough (professional permanently in 1899 after reverting to amateur status in 1892) were elected, keeping the division at eighteen with Bolton and The Wednesday coming down and Manchester City and Glossop going up. Verified against: the 1899-1900 League page infobox lists Chesterfield Town and Middlesbrough as the new clubs; the 1898-99 page marks Blackpool and Darwen as failing re-election and Loughborough as re-elected. Chesterfield's ground was Saltergate (club tenant since 1871)."
   }
 ]
