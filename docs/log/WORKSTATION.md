@@ -513,3 +513,4 @@
 - 2026-12-02 · MERGE · R-187 @ afc1e290 (208 duplicate merges applied, 15,764 people) and R-186 @ b7916dba (1970 World Cup), folded; validate 0 errors. CLAIM R-189 rest of the world 1966-70, R-190 checks.
 - 2026-12-02 · MERGE · R-190 @ 6547b0fe, folded (7 corrections, 30 merges) · Hampton split, probables resolved. FIX tools/data/staging.py fold: a certain dedupe row from a later lane now upgrades an existing probable row (it was silently kept as probable); test added, tools/data 134 passed. CLAIM R-191 England 1970-74.
 - 2026-12-02 · MERGE · R-188 @ 039afa62 (partial), folded · continental gaps 1966-70; validate 0 errors. CLAIM R-192 Scotland/Wales/Ireland 1970-74.
+- 2026-12-02 · MERGE · R-189 @ 6e046eb3 (partial), folded · rest of the world 1966-70; validate 0 errors. CLAIM R-193 South America 1971-74.

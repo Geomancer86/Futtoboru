@@ -37,3 +37,12 @@ Dead or not found: en.wikipedia pages "1967 United Soccer Association season", "
 1. Hungary/Bulgaria/Japan/Mexico 1968 Olympic squads as squad entries; Olympic final minute-by-minute; Israel 1966-68 and Maccabi/Hapoel Tel Aviv histories.
 2. Mexican Segunda and Campeon de Campeones 1966-70; Egyptian and Ghanaian cups; Stade d'Abidjan/Etoile Filante/Asante Kotoko 1966-70 continental runs; US Open Cup early rounds.
 3. NASL player/coach rosters 1968 (Kowalik, McParland, Motaung, Delroy Scott) with Wikidata births.
+
+## Fold (R-189, 2026-12-02)
+- `incoming/R-189/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 165 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -197841,5 +197841,3962 @@
       "https://en.wikipedia.org/wiki/1969%E2%80%9370_Inter-Cities_Fairs_Cup"
     ],
     "notes": "R-188 (en.wikipedia Inter-Cities Fairs Cup 1969-70): Semi-finals, the ties of clubs outside the British Isles (ties with English, Scottish, Welsh or Irish clubs are left to other lanes). Format 'home side of leg 1 v away side: aggregate (leg 1, leg 2)', scores as printed in the page's score tables through the fetch tool's page summary and checked in code (leg 1 + leg 2 = aggregate for every tie listed; a few lines are marked away goals or coin toss as printed). Scorers, venues and dates not read.  Ties: Anderlecht v Internazionale: 2-1 on aggregate (legs 0-1, 2-0). Date is a month placeholder (the round was played over several weeks)."
+  },
+  {
+    "id": "press-1968-1013-olympics-1968-group-a-mexico-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-13",
+    "effective": "1968-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1013-olympics-1968-group-a-mexico-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: Mexico 1-0 Colombia. Estadio Azteca, Mexico City; goals: Estrada 6'; referee Istvan Zsolt (Hungary)."
+  },
+  {
+    "id": "press-1968-1013-olympics-1968-group-a-france-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-13",
+    "effective": "1968-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1013-olympics-1968-group-a-france-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: France 3-1 Guinea. Estadio Cuauhtemoc, Puebla; goals: Hallet 61', Horlaville 64', Perigaud 70' (France); Camara 79' (Guinea); referee Milivoje Gugulovic (Yugoslavia)."
+  },
+  {
+    "id": "press-1968-1015-olympics-1968-group-a-france-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-15",
+    "effective": "1968-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1015-olympics-1968-group-a-france-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: France 4-1 Mexico. Estadio Azteca, Mexico City; goals: Case 20', 69', Teamboueon 30', Medina 36' (own goal, for France); Victorino 26' (Mexico); referee Erwin Hieger (Peru)."
+  },
+  {
+    "id": "press-1968-1015-olympics-1968-group-a-guinea-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-15",
+    "effective": "1968-10-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1015-olympics-1968-group-a-guinea-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: Guinea 3-2 Colombia. Estadio Cuauhtemoc, Puebla; goals: M. Camara 26', F. Camara 58', 84' (Guinea); Santa 49', Mosquera 66' (Colombia); referee Dimitar Rumenchev (Bulgaria)."
+  },
+  {
+    "id": "press-1968-1017-olympics-1968-group-a-mexico-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-17",
+    "effective": "1968-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1017-olympics-1968-group-a-mexico-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: Mexico 4-0 Guinea. Estadio Azteca, Mexico City; goals: Pereda 70', 85', Pulido 86', 88'; referee Suvaree Wanchai (Thailand)."
+  },
+  {
+    "id": "press-1968-1017-olympics-1968-group-a-colombia-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-17",
+    "effective": "1968-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1017-olympics-1968-group-a-colombia-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group A: Colombia 2-1 France. Estadio Cuauhtemoc, Puebla; goals: Tamayo 14', Jaramillo 35' (Colombia); Teamboueon 59' (France); referee Karol Galba (Czechoslovakia)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-b-spain-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-b-spain-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Spain 1-0 Brazil. Estadio Azteca, Mexico City; goals: Fernandez 77'; referee Abraham Klein (Israel)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-b-japan-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-b-japan-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Japan 3-1 Nigeria. Estadio Cuauhtemoc, Puebla; goals: Kamamoto 24', 72', 89' (Japan); Garba 33' (Nigeria); referee Ramon Marmol (El Salvador)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-b-spain-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-b-spain-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Spain 3-0 Nigeria. Estadio Azteca, Mexico City; goals: Ortuno 27', Grande 52', 69'; referee Augusto Robles (Guatemala)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-b-brazil-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-b-brazil-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Brazil 1-1 Japan. Estadio Cuauhtemoc, Puebla; goals: Ferretti 9' (Brazil); Watanabe 83' (Japan); referee George Lamptey (Ghana)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-b-brazil-nigeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "nigeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-b-brazil-nigeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Brazil 3-3 Nigeria. Estadio Cuauhtemoc, Puebla; goals: Ferretti 50', Olumodeji 59' (own goal, for Brazil), Tiao 65' (Brazil); Olayombo 10', 41', Anieke 19' (Nigeria); referee George Lamptey (Ghana)."
+  },
+  {
+    "id": "press-1968-1018-olympics-1968-group-b-spain-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-18",
+    "effective": "1968-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1018-olympics-1968-group-b-spain-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group B: Spain 0-0 Japan. Estadio Azteca, Mexico City; no goals; referee Erwin Hieger (page prints Austria; Peru for the same man on 15 October)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-c-hungary-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-c-hungary-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: Hungary 4-0 El Salvador. Estadio Jalisco, Guadalajara; goals: Menczel 19', Dunai 47', Fazekas 51', Sarkozi 68'; referee Diego Di Leo (Mexico)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-c-israel-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-c-israel-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: Israel 5-3 Ghana. Estadio Leon, Leon; goals: Spiegel 11', 75', Faigenbaum 16', 30', 70' (Israel); Jabir 18', 79', Gbadamosi 35' (Ghana); referee Michel Kitabdjian (France)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-c-hungary-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-c-hungary-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: Hungary 2-2 Ghana. Estadio Jalisco, Guadalajara; goals: Dunai 15', Menczel 17' (Hungary); Sunday 12', Sampene 33' (Ghana); referee Yoshiyuki Maruyama (Japan)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-c-israel-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-c-israel-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: Israel 3-1 El Salvador. Estadio Leon, Leon; goals: Talbi 20', Spiegler 44', Bar 85' (Israel); Martinez 35' (El Salvador); referee Shakibudeen Thompson (Nigeria)."
+  },
+  {
+    "id": "press-1968-1018-olympics-1968-group-c-hungary-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-18",
+    "effective": "1968-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1018-olympics-1968-group-c-hungary-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: Hungary 2-0 Israel. Estadio Jalisco, Guadalajara; goals: Dunai 40', 75'; referee Arturo Yamasaki (Peru)."
+  },
+  {
+    "id": "press-1968-1018-olympics-1968-group-c-el-salvador-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-18",
+    "effective": "1968-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1018-olympics-1968-group-c-el-salvador-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group C: El Salvador 1-1 Ghana. Estadio Leon, Leon; goals: Rodriguez 42' (El Salvador); Kofi 55' (Ghana); referee Mariano Medina Iglesias (Spain)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-d-guatemala-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-d-guatemala-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Guatemala 1-0 Czechoslovakia. Estadio Jalisco, Guadalajara; goals: Stokes 28'; referee Romualdo Arppi Filho (Brazil)."
+  },
+  {
+    "id": "press-1968-1014-olympics-1968-group-d-bulgaria-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-14",
+    "effective": "1968-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1014-olympics-1968-group-d-bulgaria-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Bulgaria 7-0 Thailand. Estadio Nou Camp, Leon; goals: Gyonin 25', Zhekov 55', Mihaylov 56', 61', Zafirov 73', Nikodimov 85', Ivkov 88'; referee Guillermo Velasquez (Colombia)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-d-bulgaria-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-d-bulgaria-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Bulgaria 2-2 Czechoslovakia. Estadio Jalisco, Guadalajara; goals: Georgiev 44', Zhekov 77' (Bulgaria); Jarabinsky 25', Petras 42' (Czechoslovakia); referee Abel Aguilar Elizalde (Mexico)."
+  },
+  {
+    "id": "press-1968-1016-olympics-1968-group-d-guatemala-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-16",
+    "effective": "1968-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1016-olympics-1968-group-d-guatemala-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Guatemala 4-1 Thailand. Estadio Nou Camp, Leon; goals: N. Melgar 23', 85', Roldan 55', Lopez Oliva 67' (Guatemala); Udomsilp 44' (Thailand); referee Jean-Louis Faber (Guinea)."
+  },
+  {
+    "id": "press-1968-1018-olympics-1968-group-d-bulgaria-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-18",
+    "effective": "1968-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1018-olympics-1968-group-d-bulgaria-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Bulgaria 2-1 Guatemala. Estadio Nou Camp, Leon; goals: Nikodimov 50', Zhekov 84' (Bulgaria); Lopez Oliva 88' (Guatemala); referee Raul Osorio (Mexico)."
+  },
+  {
+    "id": "press-1968-1018-olympics-1968-group-d-czechoslovakia-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-18",
+    "effective": "1968-10-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1018-olympics-1968-group-d-czechoslovakia-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, Group D: Czechoslovakia 8-0 Thailand. Estadio Jalisco, Guadalajara; goals: Herbst 12', Petras 17', 18', 67', Stratil 28', 34', Vecerek 38', Krnac 83'; referee Felipe Buergo Elcuaz (Mexico)."
+  },
+  {
+    "id": "press-1968-1020-olympics-1968-quarter-final-japan-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-20",
+    "effective": "1968-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1020-olympics-1968-quarter-final-japan-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, quarter-final: Japan 3-1 France. Estadio Azteca, Mexico City; goals: Kamamoto 27', 59', Watanabe 70' (Japan); Teamboueon 32' (France); referee Seyoum Tarekegn (Ethiopia)."
+  },
+  {
+    "id": "press-1968-1020-olympics-1968-quarter-final-mexico-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-20",
+    "effective": "1968-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1020-olympics-1968-quarter-final-mexico-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, quarter-final: Mexico 2-0 Spain. Estadio Cuauhtemoc, Puebla (en.wikipedia; de.wikipedia says Puebla); goals: Morales 34', Pereda 48'; referee Milivoje Gugulovic (Yugoslavia); half-time 1-0."
+  },
+  {
+    "id": "press-1968-1020-olympics-1968-quarter-final-hungary-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-20",
+    "effective": "1968-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1020-olympics-1968-quarter-final-hungary-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, quarter-final: Hungary 1-0 Guatemala. Estadio Jalisco, Guadalajara; goals: Szucs 69'; referee Arturo Yamasaki (Peru)."
+  },
+  {
+    "id": "press-1968-1020-olympics-1968-quarter-final-bulgaria-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-20",
+    "effective": "1968-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1020-olympics-1968-quarter-final-bulgaria-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, quarter-final: Bulgaria 1-1 Israel. Estadio Nou Camp, Leon; after extra time 1-1, Bulgaria went through on the toss of a coin; goals: Hristakiev 5' (Bulgaria); Feigenbaum 89' (Israel); referee Michel Kitabdjian (France)."
+  },
+  {
+    "id": "press-1968-1022-olympics-1968-semi-final-hungary-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-22",
+    "effective": "1968-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1022-olympics-1968-semi-final-hungary-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, semi-final: Hungary 5-0 Japan. Estadio Azteca, Mexico City; goals: Szucs 30', 60', 75', Novak 53', 65'; referee Romualdo Arppi Filho (Brazil)."
+  },
+  {
+    "id": "press-1968-1022-olympics-1968-semi-final-mexico-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-22",
+    "effective": "1968-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1022-olympics-1968-semi-final-mexico-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, semi-final: Mexico 2-3 Bulgaria. Estadio Jalisco, Guadalajara; goals: Morales 39', Pulido Rodriguez 48' (Mexico); Zhekov 8', Mihaylov 9', Veselinov 58' (Bulgaria); referee Seyoum Tarekegn (Ethiopia)."
+  },
+  {
+    "id": "press-1968-1024-olympics-1968-bronze-medal-match-japan-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-24",
+    "effective": "1968-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1024-olympics-1968-bronze-medal-match-japan-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, bronze-medal match: Japan 2-0 Mexico. Estadio Azteca, Mexico City; goals: Kamamoto 20', 40'; attendance 105,000; referee Abraham Klein (Israel). Japan won the bronze medal."
+  },
+  {
+    "id": "press-1968-1026-olympics-1968-gold-medal-match-bulgaria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-26",
+    "effective": "1968-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1026-olympics-1968-gold-medal-match-bulgaria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics",
+      "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1968/Fu%C3%9Fball",
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football tournament, gold-medal match: Bulgaria 1-4 Hungary. Estadio Azteca, Mexico City; attendance 75,000; referee Diego Di Leo (Mexico); half-time 1-2. Hungary won the gold medal, Bulgaria the silver. Goals (en.wikipedia): Veselinov 22' (Bulgaria); Menczel 40', A. Dunai 41', 49', Juhasz 62' (Hungary); de.wikipedia prints the Bulgarian goal as Dimitrow 20' and Menczel 41', Dunai 42', 49', Juhasz 62'. Hungary XI (de.wikipedia, goalkeeper first, rows as printed, no positions labelled; full names from the en.wikipedia squads page): Károly Fatér; Dezső Novák, Lajos Dunai, Miklós Páncsics, Iván Menczel; Lajos Szűcs, László Fazekas, Antal Dunai; László Nagy, Ernő Noskó, István Juhász; no substitutions printed; coach Károly Sós on de.wikipedia (en.wikipedia squads page: Károly Lakat). Bulgaria XI: Stoyan Yordanov; Atanas Gerov, Georgi Hristakiev, Milko Gaydarski, Kiril Ivkov; Ivaylo Georgiev, Yancho Dimitrov, Evgeni Yanchovski; Petar Zhekov, Atanas Mihaylov, Asparukh Nikodimov; substitutions: Kiril Stankov for Yanchovski (54'), Georgi Ivanov for Nikodimov (62'); coach Georgi Berkov. The de.wikipedia page spells Bulgarian names in German transliteration; the forms here follow the en.wikipedia squads page."
+  },
+  {
+    "id": "press-1968-1026-olympics-1968-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-10-26",
+    "effective": "1968-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "bulgaria",
+        "japan",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1026-olympics-1968-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1968_Summer_Olympics"
+    ],
+    "notes": "R-189: 1968 Mexico City Olympic football final standings as printed (P W D L GF-GA Pts): 1 Hungary 6 5 1 0 18-3 11 (gold); 2 Bulgaria 6 3 2 1 16-10 8 (silver); 3 Japan 6 3 2 1 9-8 8 (bronze); 4 Mexico 6 3 0 3 10-9 6; 5 Israel 4 2 1 1 9-7 5; 6 Spain 4 2 1 1 4-2 5; 7 France 4 2 0 2 9-7 4; 8 Guatemala 4 2 0 2 6-4 4; 9 Czechoslovakia 3 1 1 1 10-3 3; 10 Colombia 3 1 0 2 4-5 2; 11 Guinea 3 1 0 2 4-9 2; 12 Ghana 3 0 2 1 6-8 2; 13 Brazil 3 0 2 1 4-5 2; 14 Nigeria 3 0 1 2 4-9 1; 15 El Salvador 3 0 1 2 2-8 1; 16 Thailand 3 0 0 3 1-19 0. Group tables (checked in code against the staged scores, 2 points a win): see the group matches. Top scorers: Kunishige Kamamoto (Japan) 7; Antal Dunai (Hungary) 6; Petar Zhekov, Ladislav Petras, Lajos Szucs, Yehoshua Feigenbaum 4 each."
+  },
+  {
+    "id": "press-1967-0305-concacaf-1967-honduras-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-05",
+    "effective": "1967-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0305-concacaf-1967-honduras-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Honduras 1-0 Trinidad and Tobago. Goals: Cruz 35'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0306-concacaf-1967-guatemala-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-06",
+    "effective": "1967-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0306-concacaf-1967-guatemala-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Guatemala 2-1 Haiti. Goals: Pena 60', Recinos 62'; Saint-Vil 21' (Haiti). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0306-concacaf-1967-mexico-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-06",
+    "effective": "1967-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0306-concacaf-1967-mexico-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Mexico 4-0 Nicaragua. Goals: Arellano 36', 43', 53'; Lapuente 85'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0308-concacaf-1967-trinidad-and-tobago-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-08",
+    "effective": "1967-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0308-concacaf-1967-trinidad-and-tobago-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Trinidad and Tobago 3-2 Haiti. Goals: Browne 4', Corneal 17', 52' (pen.); Saint-Vil 33' (pen.), Pierre 56' (Haiti). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0308-concacaf-1967-honduras-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-08",
+    "effective": "1967-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0308-concacaf-1967-honduras-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Honduras 1-1 Nicaragua. Goals: Maximo 25' (Honduras); Sobalvarro 10' (Nicaragua). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0310-concacaf-1967-haiti-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-10",
+    "effective": "1967-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0310-concacaf-1967-haiti-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Haiti 2-1 Nicaragua. Goals: Nemurin 75', Desir 85'; Romero 14' (Nicaragua). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0310-concacaf-1967-guatemala-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-10",
+    "effective": "1967-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0310-concacaf-1967-guatemala-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Guatemala 1-0 Mexico. Goals: Recinos 83'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0312-concacaf-1967-mexico-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-12",
+    "effective": "1967-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0312-concacaf-1967-mexico-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Mexico 4-0 Trinidad and Tobago. Goals: Estrada 22', 53'; Cerda Canela 40'; Bustos 83'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0312-concacaf-1967-honduras-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-12",
+    "effective": "1967-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0312-concacaf-1967-honduras-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Honduras 0-0 Guatemala. Goals: no goals. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0314-concacaf-1967-guatemala-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-14",
+    "effective": "1967-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0314-concacaf-1967-guatemala-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Guatemala 2-0 Trinidad and Tobago. Goals: Roldan 35', De Leon 79'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0314-concacaf-1967-mexico-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-14",
+    "effective": "1967-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0314-concacaf-1967-mexico-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Mexico 1-0 Haiti. Goals: Estrada 39'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0317-concacaf-1967-trinidad-and-tobago-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-17",
+    "effective": "1967-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0317-concacaf-1967-trinidad-and-tobago-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Trinidad and Tobago 3-1 Nicaragua. Goals: Browne 30', Berassa 85', 86'; Cuadra 82' (Nicaragua). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0317-concacaf-1967-honduras-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-17",
+    "effective": "1967-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0317-concacaf-1967-honduras-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Honduras 2-0 Haiti. Goals: Grey 40', 78'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0319-concacaf-1967-guatemala-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-19",
+    "effective": "1967-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0319-concacaf-1967-guatemala-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Guatemala 2-0 Nicaragua. Goals: Pena 30', Recinos 33'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0319-concacaf-1967-honduras-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-19",
+    "effective": "1967-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0319-concacaf-1967-honduras-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship (Tegucigalpa, Honduras, Estadio Tiburcio Carias Andino, 5-19 March 1967): Honduras 0-1 Mexico. Goals: Prado 34' (Mexico). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1123-concacaf-1969-costa-rica-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-23",
+    "effective": "1969-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1123-concacaf-1969-costa-rica-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Costa Rica 3-0 Jamaica. Goals: Cascante 1', Saenz 62', Dawkins 67' (own goal); attendance 7,389. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1127-concacaf-1969-guatemala-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-27",
+    "effective": "1969-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1127-concacaf-1969-guatemala-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Guatemala 2-0 Trinidad and Tobago. Goals: Gamboa 8', Fion 84'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1127-concacaf-1969-mexico-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-27",
+    "effective": "1969-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1127-concacaf-1969-mexico-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Mexico 2-0 Jamaica. Goals: Mancilla 15', Sabater 83'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1127-concacaf-1969-costa-rica-netherlands-antilles",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-27",
+    "effective": "1969-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1127-concacaf-1969-costa-rica-netherlands-antilles",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Costa Rica 2-1 Netherlands Antilles. Goals: Grant 1', Cascante 75'; Croes 30' (Netherlands Antilles). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1129-concacaf-1969-guatemala-netherlands-antilles",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-29",
+    "effective": "1969-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1129-concacaf-1969-guatemala-netherlands-antilles",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Guatemala 6-1 Netherlands Antilles. Goals: Melgar 4', 82', Salamanca 24', 49', Valdez 32', Meulens 54' (own goal); Regales 22' (Netherlands Antilles); attendance 1,309. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1130-concacaf-1969-trinidad-and-tobago-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-30",
+    "effective": "1969-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "trinidad-and-tobago",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1130-concacaf-1969-trinidad-and-tobago-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Trinidad and Tobago 3-2 Jamaica. Goals: Cummings 33', Douglas 40', Haynes 49'; Scott 20', Hamilton 31' (Jamaica). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1130-concacaf-1969-costa-rica-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-30",
+    "effective": "1969-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1130-concacaf-1969-costa-rica-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Costa Rica 2-0 Mexico. Goals: Grant 4', Saenz 33'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1202-concacaf-1969-netherlands-antilles-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-02",
+    "effective": "1969-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1202-concacaf-1969-netherlands-antilles-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Netherlands Antilles 3-1 Trinidad and Tobago. Goals: Loefstok 11', 49', Martijn 65'; Haynes 4' (Trinidad and Tobago). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1202-concacaf-1969-guatemala-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-02",
+    "effective": "1969-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1202-concacaf-1969-guatemala-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Guatemala 1-0 Mexico. Goals: Fion 46'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1204-concacaf-1969-mexico-netherlands-antilles",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-04",
+    "effective": "1969-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1204-concacaf-1969-mexico-netherlands-antilles",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Mexico 2-2 Netherlands Antilles. Goals: Alvarez 69', Barba 71'; Toppenberg 42', 65' (Netherlands Antilles); attendance 10,234. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1204-concacaf-1969-guatemala-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-04",
+    "effective": "1969-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1204-concacaf-1969-guatemala-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Guatemala 0-0 Jamaica. Goals: no goals; the page repeats attendance 10,234. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1204-concacaf-1969-costa-rica-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-04",
+    "effective": "1969-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1204-concacaf-1969-costa-rica-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Costa Rica 5-0 Trinidad and Tobago. Goals: Ruiz 10', 59', 65', 75', Elizondo 88' (pen.). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1206-concacaf-1969-netherlands-antilles-jamaica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-06",
+    "effective": "1969-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1206-concacaf-1969-netherlands-antilles-jamaica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Netherlands Antilles 2-1 Jamaica. Goals: Regales 6', Martis 48'; Largie 50' (Jamaica); attendance 170. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1207-concacaf-1969-mexico-trinidad-and-tobago",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-07",
+    "effective": "1969-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "trinidad-and-tobago"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1207-concacaf-1969-mexico-trinidad-and-tobago",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Mexico 0-0 Trinidad and Tobago. Goals: no goals. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1969-1207-concacaf-1969-costa-rica-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-07",
+    "effective": "1969-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1207-concacaf-1969-costa-rica-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship (San Jose, Costa Rica, Estadio Nacional, 23 November-7 December 1969): Costa Rica 1-1 Guatemala. Goals: Vaughns 50' (Costa Rica); Fion 7' (Guatemala). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1967-0319-concacaf-1967-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-19",
+    "effective": "1967-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "mexico",
+        "honduras",
+        "trinidad-and-tobago",
+        "haiti",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0319-concacaf-1967-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1967 CONCACAF Championship final table (Honduras host; round robin of six): 1 Guatemala 5 4 1 0 7-1 9 pts (first title); 2 Mexico 5 4 0 1 10-1 8; 3 Honduras 5 2 2 1 4-2 6; 4 Trinidad and Tobago 5 2 0 3 6-10 4; 5 Haiti 5 1 0 4 5-9 2; 6 Nicaragua 5 0 1 4 3-12 1 (2 points a win; recomputed in code from the 15 staged matches, all rows agree)."
+  },
+  {
+    "id": "press-1969-1207-concacaf-1969-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-07",
+    "effective": "1969-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala",
+        "netherlands",
+        "mexico",
+        "trinidad-and-tobago",
+        "jamaica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1207-concacaf-1969-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_CONCACAF_Championship"
+    ],
+    "notes": "R-189: 1969 CONCACAF Championship final table (Costa Rica host, San Jose; round robin of six): 1 Costa Rica 5 4 1 0 13-2 9 pts (second title); 2 Guatemala 5 3 2 0 10-2 8; 3 Netherlands Antilles 5 2 1 2 9-12 5; 4 Mexico 5 1 2 2 4-5 4; 5 Trinidad and Tobago 5 1 1 3 4-12 3; 6 Jamaica 5 0 1 4 3-10 1 (recomputed in code from the 15 staged matches). The page dates the tournament 23 November-7 December in the infobox and 23 November-8 December in the text."
+  },
+  {
+    "id": "press-1968-0112-afcon-1968-group-a-ethiopia-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-12",
+    "effective": "1968-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0112-afcon-1968-group-a-ethiopia-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Ethiopia 2-1 Uganda. Addis Ababa (Haile Selassie Stadium, 20,000, referee Ali Kandil, Egypt); goals: Asmerom, Vassallo (pen.) (Ethiopia); Ouma (Uganda). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0112-afcon-1968-group-a-ivory-coast-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-12",
+    "effective": "1968-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0112-afcon-1968-group-a-ivory-coast-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Ivory Coast 3-0 Algeria. Addis Ababa (20,000, referee Abdoul Latif Gueye, Senegal); goals: Bozon 15', Pokou 25', 65'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0112-afcon-1968-group-b-ghana-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-12",
+    "effective": "1968-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0112-afcon-1968-group-b-ghana-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Ghana 2-2 Senegal. Asmara (Cicero Stadium, 3,000, referee Ad-Diba, Egypt); goals: Kofi 63', Mfum 87' (Ghana); Diongue 10', Diop 65' (Senegal). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0112-afcon-1968-group-b-congo-kinshasa-congo-brazzaville",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-12",
+    "effective": "1968-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0112-afcon-1968-group-b-congo-kinshasa-congo-brazzaville",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Congo-Kinshasa 3-0 Congo-Brazzaville. Asmara (4,000, referee Ahmed Khelifi, Algeria); goals: Muwawa 19', Kabamba 27' (pen.), 51'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0114-afcon-1968-group-a-ethiopia-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-14",
+    "effective": "1968-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0114-afcon-1968-group-a-ethiopia-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Ethiopia 1-0 Ivory Coast. Addis Ababa (25,000, referee Ahmed Gindil Saleh, Sudan); goal: Bekuretsion 86'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0114-afcon-1968-group-a-algeria-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-14",
+    "effective": "1968-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "algeria",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0114-afcon-1968-group-a-algeria-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Algeria 4-0 Uganda. Addis Ababa (25,000, referee Alphonse Mahombe, Congo-Kinshasa); goals: Lalmas 15', 25', 70', Kalem 60'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0114-afcon-1968-group-b-senegal-congo-brazzaville",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-14",
+    "effective": "1968-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "senegal",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0114-afcon-1968-group-b-senegal-congo-brazzaville",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Senegal 2-1 Congo-Brazzaville. Asmara (3,000, referee Ahmed Rajab, Uganda); goals: Diop 27', Diouck 86' (Senegal); Foutika 31' (Congo-Brazzaville). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0114-afcon-1968-group-b-ghana-congo-kinshasa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-14",
+    "effective": "1968-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0114-afcon-1968-group-b-ghana-congo-kinshasa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Ghana 2-1 Congo-Kinshasa. Asmara (3,000, referee Pierre Boua, Ivory Coast); goals: Kofi 17' (pen.), Mfum 84' (Ghana); Mokili 42' (Congo-Kinshasa). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0116-afcon-1968-group-a-ivory-coast-uganda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-16",
+    "effective": "1968-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "uganda"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0116-afcon-1968-group-a-ivory-coast-uganda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Ivory Coast 2-1 Uganda. Addis Ababa (15,000, referee George Lamptey, Ghana); goals: Pokou, Mangle (Ivory Coast); Obua (Uganda). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0116-afcon-1968-group-a-ethiopia-algeria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-16",
+    "effective": "1968-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "algeria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0116-afcon-1968-group-a-ethiopia-algeria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group A: Ethiopia 3-1 Algeria. Addis Ababa (20,000, referee Joseph Angaud, Congo-Brazzaville); goals: Worku 16', Shewangizaw 19', Vassallo 27' (pen.) (Ethiopia); Amirouche 68' (Algeria). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0116-afcon-1968-group-b-congo-kinshasa-senegal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-16",
+    "effective": "1968-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "senegal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0116-afcon-1968-group-b-congo-kinshasa-senegal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Congo-Kinshasa 2-1 Senegal. Asmara (3,000, referee Seyoum Tarekegn, Ethiopia); goals: Kidumu, Tshimanga (pen.) (Congo-Kinshasa); Diouck (Senegal). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0116-afcon-1968-group-b-ghana-congo-brazzaville",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-16",
+    "effective": "1968-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0116-afcon-1968-group-b-ghana-congo-brazzaville",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Group B: Ghana 3-1 Congo-Brazzaville. Asmara (3,000, referee Joseph Awanda, Kenya); goals: Kofi (2), Mfum (Ghana); M'Bono (Congo-Brazzaville). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0119-afcon-1968-semi-final-ethiopia-congo-kinshasa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-19",
+    "effective": "1968-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ethiopia",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0119-afcon-1968-semi-final-ethiopia-congo-kinshasa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Semi-final: Ethiopia 2-3 Congo-Kinshasa. Addis Ababa (25,000, referee Ali Kandil, Egypt), after extra time; goals: Vassallo 25', Worku 65' (Ethiopia); Kidumu 3', Mungamuni 16', 100' (Congo-Kinshasa). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0119-afcon-1968-semi-final-ghana-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-19",
+    "effective": "1968-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0119-afcon-1968-semi-final-ghana-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Semi-final: Ghana 4-3 Ivory Coast. Asmara (5,000, referee Ad-Diba, Egypt); goals: Mfum, Sunday, Odoi (Ghana); Pokou (2), Konan (pen.) (Ivory Coast); the page notes other sources give different scorers and sequences. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0121-afcon-1968-third-place-match-ivory-coast-ethiopia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-21",
+    "effective": "1968-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0121-afcon-1968-third-place-match-ivory-coast-ethiopia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Third-place match: Ivory Coast 1-0 Ethiopia. Addis Ababa (10,000, referee Ahmed Khelifi, Algeria); goal: Pokou 28'. Ivory Coast took third place. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0121-afcon-1968-final-congo-kinshasa-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-21",
+    "effective": "1968-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0121-afcon-1968-final-congo-kinshasa-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, Addis Ababa and Asmara, 12-21 January 1968), Final: Congo-Kinshasa 1-0 Ghana. Addis Ababa (25,000, referee Ad-Diba, Egypt); goal: Kalala 66'. Congo-Kinshasa won their first African Cup of Nations; top scorer Laurent Pokou (Ivory Coast) 6 goals, best player Kazadi Mwamba. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0206-afcon-1970-group-a-cameroon-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-06",
+    "effective": "1970-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0206-afcon-1970-group-a-cameroon-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Cameroon 3-2 Ivory Coast. Khartoum (14,464, referee Mahmoud, Egypt); goals: Koum 57', 66', N'Doga 60' (Cameroon); Pokou 25', 45' (Ivory Coast). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0206-afcon-1970-group-a-sudan-ethiopia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-06",
+    "effective": "1970-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sudan",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0206-afcon-1970-group-a-sudan-ethiopia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Sudan 3-0 Ethiopia. Khartoum (14,464, referee Faber, Guinea); goals: Gagarin 43', Hasabu El-Sagheer 47', Jaksa 85'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0207-afcon-1970-group-b-ghana-congo-kinshasa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-07",
+    "effective": "1970-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ghana",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0207-afcon-1970-group-b-ghana-congo-kinshasa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: Ghana 2-0 Congo-Kinshasa. Wad Madani (7,525, referee Obeid, Sudan); goals: Owusu 29', 32'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0207-afcon-1970-group-b-united-arab-republic-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-07",
+    "effective": "1970-02-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0207-afcon-1970-group-b-united-arab-republic-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: United Arab Republic 4-1 Guinea. Wad Madani (7,525, referee Gebreyesus, Ethiopia); goals: Abo Greisha 5', 10', El-Shazly 73' (pen.), Basry 66' (UAR); Soumah 25' (pen.) (Guinea). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0208-afcon-1970-group-a-cameroon-ethiopia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-08",
+    "effective": "1970-02-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cameroon",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0208-afcon-1970-group-a-cameroon-ethiopia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Cameroon 3-2 Ethiopia. Khartoum (9,864, referee Quarshie, Ghana); goals: Tsebo 21', Manga-Onguene 43', N'Doga 70' (Cameroon); Mengistu 12', 75' (Ethiopia). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0208-afcon-1970-group-a-ivory-coast-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-08",
+    "effective": "1970-02-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0208-afcon-1970-group-a-ivory-coast-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Ivory Coast 1-0 Sudan. Khartoum (9,864, referee Mahombe, Congo-Kinshasa); goal: Tahi 89'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0209-afcon-1970-group-b-congo-kinshasa-guinea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-09",
+    "effective": "1970-02-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "guinea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0209-afcon-1970-group-b-congo-kinshasa-guinea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: Congo-Kinshasa 2-2 Guinea. Wad Madani (3,342, referee Koudou, Ivory Coast); goals: Kalonzo 70', Mungamuni 72' (Congo-Kinshasa); Petit Sory 5', Soumah 55' (pen.) (Guinea). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0209-afcon-1970-group-b-united-arab-republic-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-09",
+    "effective": "1970-02-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0209-afcon-1970-group-b-united-arab-republic-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: United Arab Republic 1-1 Ghana. Wad Madani (3,342, referee Kandem, Cameroon); goals: Bazooka 70' (UAR); Sunday 60' (Ghana). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0210-afcon-1970-group-a-ivory-coast-ethiopia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-10",
+    "effective": "1970-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0210-afcon-1970-group-a-ivory-coast-ethiopia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Ivory Coast 6-1 Ethiopia. Khartoum (9,770, referee Boukili, Morocco); goals: Losseni 16', Pokou 21', 60', 71', 80', 87' (Ivory Coast); Mengistu 33' (Ethiopia). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0210-afcon-1970-group-a-sudan-cameroon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-10",
+    "effective": "1970-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sudan",
+        "cameroon"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0210-afcon-1970-group-a-sudan-cameroon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group A: Sudan 2-1 Cameroon. Khartoum (9,770, referee Ngom, Senegal); goals: Jaksa 20', Hasabu El-Sagheer 60' (Sudan); Tsebo 34' (Cameroon). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0211-afcon-1970-group-b-guinea-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-11",
+    "effective": "1970-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guinea",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0211-afcon-1970-group-b-guinea-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: Guinea 1-1 Ghana. Wad Madani (3,927, referee Khelifi, Algeria); goals: Thiam 10' (Guinea); Owusu 50' (Ghana). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0211-afcon-1970-group-b-united-arab-republic-congo-kinshasa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-11",
+    "effective": "1970-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0211-afcon-1970-group-b-united-arab-republic-congo-kinshasa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Group B: United Arab Republic 1-0 Congo-Kinshasa. Wad Madani (3,927, referee Simfukwe, Zimbabwe); goal: Abo Greisha 71'. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0214-afcon-1970-semi-final-ivory-coast-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-14",
+    "effective": "1970-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0214-afcon-1970-semi-final-ivory-coast-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Semi-final: Ivory Coast 1-2 Ghana. Khartoum (12,350), after extra time; goals: Losseni 78' (Ivory Coast); Sunday 21', Jabir 100' (Ghana). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0214-afcon-1970-semi-final-united-arab-republic-sudan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-14",
+    "effective": "1970-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "sudan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0214-afcon-1970-semi-final-united-arab-republic-sudan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Semi-final: United Arab Republic 1-2 Sudan. Khartoum (12,350), after extra time; goals: El-Shazly 84' (UAR); El-Asyad 83', 102' (Sudan). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0216-afcon-1970-third-place-match-united-arab-republic-ivory-coast",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-16",
+    "effective": "1970-02-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0216-afcon-1970-third-place-match-united-arab-republic-ivory-coast",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Third-place match: United Arab Republic 3-1 Ivory Coast. Khartoum (12,187, referee Boukkili, Morocco); goals: El-Shazly 3', 14', 50' (UAR); Pokou 72' (Ivory Coast). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1970-0216-afcon-1970-final-sudan-ghana",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-16",
+    "effective": "1970-02-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sudan",
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0216-afcon-1970-final-sudan-ghana",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, Khartoum and Wad Madani, 6-16 February 1970), Final: Sudan 1-0 Ghana. Khartoum (12,187, referee Gebreyesus Tesfaye, Ethiopia); goal: Hasabu El-Sagheer 12'. Sudan won their first and only title; top scorer and best player Laurent Pokou (Ivory Coast), 8 goals. The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0121-afcon-1968-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-01-21",
+    "effective": "1968-01-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "ghana",
+        "ivory-coast",
+        "ethiopia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0121-afcon-1968-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1968 African Cup of Nations (Ethiopia, 12-21 January 1968, the sixth edition; 16 matches, 52 goals, 209,000 spectators): 1 Congo-Kinshasa (first title, 1-0 over Ghana in the final); 2 Ghana; 3 Ivory Coast; 4 Ethiopia. Group A: Ethiopia 3 3 0 0 6-2 6; Ivory Coast 3 2 0 1 5-2 4; Algeria 3 1 0 2 5-6 2; Uganda 3 0 0 3 2-8 0. Group B: Ghana 3 2 1 0 7-4 5; Congo-Kinshasa 3 2 0 1 6-3 4; Senegal 3 1 1 1 5-5 3; Congo-Brazzaville 3 0 0 3 2-8 0 (recomputed in code from the staged scores, all rows agree). Top scorer Laurent Pokou (Ivory Coast) 6; best player Kazadi Mwamba. The page prints no line-ups."
+  },
+  {
+    "id": "press-1970-0216-afcon-1970-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-02-16",
+    "effective": "1970-02-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sudan",
+        "ghana",
+        "egypt",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0216-afcon-1970-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations"
+    ],
+    "notes": "R-189: 1970 African Cup of Nations (Sudan, 6-16 February 1970; 16 matches, 51 goals, 146,858 spectators): 1 Sudan (first title, 1-0 over Ghana); 2 Ghana; 3 United Arab Republic (Egypt); 4 Ivory Coast. Group A: Ivory Coast 3 2 0 1 9-4 4; Sudan 3 2 0 1 5-2 4; Cameroon 3 2 0 1 7-6 4; Ethiopia 3 0 0 3 3-12 0. Group B: UAR 3 2 1 0 6-2 5; Ghana 3 1 2 0 4-2 4; Guinea 3 0 2 1 4-7 2; Congo-Kinshasa 3 0 1 2 2-5 1 (recomputed in code, all rows agree; Group A's three clubs level on 4 points are ranked as printed). Top scorer and best player Laurent Pokou 8 goals. The page prints no line-ups."
+  },
+  {
+    "id": "press-1968-0510-asian-cup-1968-iran-hong-kong",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-10",
+    "effective": "1968-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0510-asian-cup-1968-iran-hong-kong",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Iran 2-0 Hong Kong. Goals: Behzadi 70', Jabbari 89'; attendance 28,000; referee Norman Boswell (Malaysia). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0511-asian-cup-1968-republic-of-china-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-11",
+    "effective": "1968-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "taiwan",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0511-asian-cup-1968-republic-of-china-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Republic of China 1-1 Burma. Goals: Wong Chi-keung 64' (Republic of China); Hla Htay 14' (Burma); attendance 6,000; referee S. K. Bhattacharya (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0512-asian-cup-1968-hong-kong-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-12",
+    "effective": "1968-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0512-asian-cup-1968-hong-kong-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Hong Kong 1-6 Israel. Goals: Yuan Kuan Yick 75' (Hong Kong); Spiegler 10', 65', Spiegel 52', 53', Romano 61', 70' (Israel); attendance 15,000; referee Alex Vaz (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0513-asian-cup-1968-iran-republic-of-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-13",
+    "effective": "1968-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "taiwan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0513-asian-cup-1968-iran-republic-of-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Iran 4-0 Republic of China. Goals: Behzadi 34', Kalani 35', Eftekhari 51', Farzami 57'; attendance 25,000; referee S. K. Bhattacharya (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0514-asian-cup-1968-burma-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-14",
+    "effective": "1968-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0514-asian-cup-1968-burma-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Burma 1-0 Israel. Goals: Ye Nyunt 42'; attendance 20,000; referee Norman Boswell (Malaysia). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0515-asian-cup-1968-hong-kong-republic-of-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-15",
+    "effective": "1968-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "taiwan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0515-asian-cup-1968-hong-kong-republic-of-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Hong Kong 1-1 Republic of China. Goals: Li Kwok Keung 14' (Hong Kong); Mak Tian-fu 37' (Republic of China); attendance 3,000; referee S. K. Bhattacharya (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0516-asian-cup-1968-burma-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-16",
+    "effective": "1968-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0516-asian-cup-1968-burma-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Burma 1-3 Iran. Goals: Hla Htay 50' (Burma); Kalani 2', Eftekhari 60', Behzadi 70' (Iran); attendance 25,000; referee Alex Vaz (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0517-asian-cup-1968-israel-republic-of-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-17",
+    "effective": "1968-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "taiwan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0517-asian-cup-1968-israel-republic-of-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Israel 4-1 Republic of China. Goals: Romano 2', 60', Rosenthal 70', Spiegel 76' (Israel); Li Huan-wen 45+1' (Republic of China); attendance 20,000; referee S. K. Bhattacharya (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0518-asian-cup-1968-burma-hong-kong",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-18",
+    "effective": "1968-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0518-asian-cup-1968-burma-hong-kong",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Burma 2-0 Hong Kong. Goals: Aung Khin 80', Suk Bahadur 85'; attendance 2,000; referee Norman Boswell (Malaysia). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0519-asian-cup-1968-iran-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-19",
+    "effective": "1968-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0519-asian-cup-1968-iran-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup (Iran, Amjadieh Stadium, Tehran, 10-19 May 1968): Iran 2-1 Israel. Goals: Behzadi 75', Ghelichkhani 87' (Iran); Spiegel 52' (Israel); attendance 38,000; referee Alex Vaz (India). The page prints no line-ups for this match."
+  },
+  {
+    "id": "press-1968-0519-asian-cup-1968-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-19",
+    "effective": "1968-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "myanmar",
+        "israel",
+        "taiwan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0519-asian-cup-1968-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_AFC_Asian_Cup"
+    ],
+    "notes": "R-189: 1968 AFC Asian Cup final table (round robin of five, hosts Iran, Tehran): 1 Iran 4 4 0 0 11-2 8 pts (first title); 2 Burma 4 2 1 1 5-4 5; 3 Israel 4 2 0 2 11-5 4; 4 Republic of China 4 0 2 2 3-10 2; 5 Hong Kong 4 0 1 3 2-11 1 (recomputed in code from the ten staged matches, all rows agree). Top scorers Homayoun Behzadi (Iran), Giora Spiegel and Moshe Romano (Israel), 4 each. Qualified: Iran as hosts, Hong Kong (Central Zone), Republic of China (Eastern Zone), Israel (Western Zone 1), Burma (Western Zone 2)."
+  },
+  {
+    "id": "press-1970-1210-asian-games-1970-first-round-group-a-india-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-10",
+    "effective": "1970-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1210-asian-games-1970-first-round-group-a-india-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group A: India 2-2 Thailand. Goals: Bhowmick 35', 57'; Sahas 13', Preecha 21'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1211-asian-games-1970-first-round-group-a-india-south-vietnam",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-11",
+    "effective": "1970-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1211-asian-games-1970-first-round-group-a-india-south-vietnam",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group A: India 2-0 South Vietnam. Goals: Habib 76', Rajvi 85'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1213-asian-games-1970-first-round-group-a-thailand-south-vietnam",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-13",
+    "effective": "1970-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "vietnam"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1213-asian-games-1970-first-round-group-a-thailand-south-vietnam",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group A: Thailand 1-0 South Vietnam. Goals: Sudtha 41'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1210-asian-games-1970-first-round-group-b-japan-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-10",
+    "effective": "1970-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1210-asian-games-1970-first-round-group-b-japan-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Japan 1-0 Malaysia. Goals: Kamamoto 34'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1210-asian-games-1970-first-round-group-b-burma-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-10",
+    "effective": "1970-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1210-asian-games-1970-first-round-group-b-burma-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Burma 2-1 Khmer Republic. Goals: Win Maung 26', Myo Win Nyunt 50'; Doeuk Miladord 90' (pen.). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1212-asian-games-1970-first-round-group-b-japan-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-12",
+    "effective": "1970-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1212-asian-games-1970-first-round-group-b-japan-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Japan 1-0 Khmer Republic. Goals: Yuguchi 58'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1212-asian-games-1970-first-round-group-b-burma-malaysia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-12",
+    "effective": "1970-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "malaysia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1212-asian-games-1970-first-round-group-b-burma-malaysia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Burma 1-0 Malaysia. Goals: Win Maung 33'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1214-asian-games-1970-first-round-group-b-japan-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-14",
+    "effective": "1970-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1214-asian-games-1970-first-round-group-b-japan-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Japan 2-1 Burma. Goals: Miyamoto 50', Ueda 75' (Japan); Win Maung 28' (Burma). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1214-asian-games-1970-first-round-group-b-malaysia-khmer-republic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-14",
+    "effective": "1970-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "malaysia",
+        "cambodia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1214-asian-games-1970-first-round-group-b-malaysia-khmer-republic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group B: Malaysia 0-2 Khmer Republic. Goals: Slayman Salim 12', Pen Phath 68'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1210-asian-games-1970-first-round-group-c-indonesia-iran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-10",
+    "effective": "1970-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "iran"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1210-asian-games-1970-first-round-group-c-indonesia-iran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group C: Indonesia 2-2 Iran. Goals: Soentoro 71', Idris 83' (Indonesia); Ashtiani 37', Sharafi 77' (Iran). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1211-asian-games-1970-first-round-group-c-iran-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-11",
+    "effective": "1970-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "iran",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1211-asian-games-1970-first-round-group-c-iran-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group C: Iran 0-1 South Korea. Goals: Lee Hoe-taik 59' (South Korea). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1213-asian-games-1970-first-round-group-c-indonesia-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-13",
+    "effective": "1970-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1213-asian-games-1970-first-round-group-c-indonesia-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), First round Group C: Indonesia 0-0 South Korea. Goals: no goals. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1215-asian-games-1970-second-round-group-a-india-indonesia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-15",
+    "effective": "1970-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1215-asian-games-1970-second-round-group-a-india-indonesia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group A: India 3-0 Indonesia. Goals: Nataraj 74', Rajvi 79', Thapa 83'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1216-asian-games-1970-second-round-group-a-indonesia-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-16",
+    "effective": "1970-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1216-asian-games-1970-second-round-group-a-indonesia-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group A: Indonesia 1-2 Japan. Goals: Sihasale 74' (Indonesia); Kamamoto 40', 64' (Japan). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1217-asian-games-1970-second-round-group-a-japan-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-17",
+    "effective": "1970-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1217-asian-games-1970-second-round-group-a-japan-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group A: Japan 1-0 India. Goals: Kimura 88'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1215-asian-games-1970-second-round-group-b-south-korea-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-15",
+    "effective": "1970-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1215-asian-games-1970-second-round-group-b-south-korea-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group B: South Korea 2-1 Thailand. Goals: Park Lee-chun 9', Park Soo-il 22' (South Korea); Chatchai 72' (Thailand). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1216-asian-games-1970-second-round-group-b-thailand-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-16",
+    "effective": "1970-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "thailand",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1216-asian-games-1970-second-round-group-b-thailand-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group B: Thailand 2-2 Burma. Goals: Niwat 56', Chatchai 58' (Thailand); Win Maung 39', 49' (Burma). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1217-asian-games-1970-second-round-group-b-burma-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-17",
+    "effective": "1970-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1217-asian-games-1970-second-round-group-b-burma-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Second round Group B: Burma 1-0 South Korea. Goals: Than Soe 70' (Burma). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1218-asian-games-1970-semi-final-japan-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-18",
+    "effective": "1970-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1218-asian-games-1970-semi-final-japan-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Semi-final: Japan 1-2 South Korea. Goals: after extra time; Ueda 73' (Japan); Jeong Kang-ji 15', Park Lee-chun 114' (South Korea). The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1218-asian-games-1970-semi-final-burma-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-18",
+    "effective": "1970-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "myanmar",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1218-asian-games-1970-semi-final-burma-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Semi-final: Burma 2-0 India. Goals: Ye Nyunt 15', 48'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1219-asian-games-1970-fifth-place-play-off-indonesia-thailand",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-19",
+    "effective": "1970-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "indonesia",
+        "thailand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1219-asian-games-1970-fifth-place-play-off-indonesia-thailand",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Fifth-place play-off: Indonesia 1-0 Thailand. Goals: Kadir 32'. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1219-asian-games-1970-bronze-medal-match-japan-india",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-19",
+    "effective": "1970-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1219-asian-games-1970-bronze-medal-match-japan-india",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Bronze-medal match: Japan 0-1 India. Goals: Manjit Singh 36' (India). India won the bronze medal. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1220-asian-games-1970-gold-medal-match-south-korea-burma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-20",
+    "effective": "1970-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "myanmar"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1220-asian-games-1970-gold-medal-match-south-korea-burma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football (Bangkok, 9-20 December 1970), Gold-medal match: South Korea 0-0 Burma. Goals: after extra time, no goals; South Korea and Burma shared the gold medal and the silver was not awarded. The page prints no venues or line-ups."
+  },
+  {
+    "id": "press-1970-1220-asian-games-1970-final-standings",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-20",
+    "effective": "1970-12-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "myanmar",
+        "india",
+        "japan",
+        "indonesia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1220-asian-games-1970-final-standings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1970_Asian_Games"
+    ],
+    "notes": "R-189: 1970 Asian Games football, Bangkok: gold shared by South Korea and Burma after a goalless gold-medal match with extra time (the silver medal was not awarded); bronze India (1-0 over Japan); fifth Indonesia (1-0 over Thailand). Two group rounds (three groups, then two groups of three/four as printed) with every table recomputed in code from the staged scores (2 points a win): all rows agree. Placings six to ten are not on the page."
+  },
+  {
+    "id": "press-1967-0531-mexico-primera-division-1966-67-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-31",
+    "effective": "1967-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0531-mexico-primera-division-1966-67-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-189: 1966-67 Mexican Primera Division (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Toluca 30 17 7 6 48-24 41; 2 America 30 14 11 5 46-29 39; 3 Guadalajara 30 12 10 8 36-28 34; 4 Necaxa 30 11 12 7 48-36 34; 5 Leon 30 14 6 10 43-38 34; 6 Nuevo Leon 30 11 10 9 36-30 32; 7 Atlas 30 9 13 8 41-37 31; 8 Monterrey 30 10 10 10 35-34 30; 9 Irapuato 30 10 10 10 28-35 30; 10 Cruz Azul 30 10 9 11 45-42 29; 11 Oro 30 9 9 12 38-44 27; 12 Atlante 30 11 4 15 34-36 26; 13 UNAM 30 7 12 11 45-53 26; 14 Veracruz 30 7 11 12 45-55 25; 15 Morelia 30 8 8 14 32-51 24; 16 Ciudad Madero 30 5 8 17 33-61 18. Toluca won their first league title; the page describes the title as decided by the table (no final). Copa Mexico 1966-67 final: Leon 2-1 Guadalajara (en.wikipedia Copa Mexico page)."
+  },
+  {
+    "id": "press-1968-0531-mexico-primera-division-1967-68-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-05-31",
+    "effective": "1968-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0531-mexico-primera-division-1967-68-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-189: 1967-68 Mexican Primera Division (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Toluca 30 18 8 4 56-28 44; 2 UNAM 30 16 8 6 46-31 40; 3 Veracruz 30 15 9 6 46-28 39; 4 Necaxa 30 14 8 8 38-28 36; 5 Leon 30 13 9 8 46-35 35; 6 Guadalajara 30 13 8 9 51-35 34; 7 Cruz Azul 30 12 10 8 36-30 34; 8 Atlante 30 14 5 11 56-42 33; 9 America 30 6 17 7 27-25 29; 10 Atlas 30 8 10 12 33-39 26; 11 Irapuato 30 7 11 12 34-41 25; 12 Pachuca 30 8 8 14 37-52 24; 13 Nuevo Leon 30 8 6 16 41-61 22; 14 Monterrey 30 6 9 15 30-45 21; 15 Oro 30 5 11 14 35-57 21; 16 Morelia 30 6 5 19 23-58 17. Toluca won their second title; no final or playoff on the page. Copa Mexico 1967-68 final: Atlas 2-1 Veracruz."
+  },
+  {
+    "id": "press-1969-0531-mexico-primera-division-1968-69-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-05-31",
+    "effective": "1969-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0531-mexico-primera-division-1968-69-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-189: 1968-69 Mexican Primera Division (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Cruz Azul 30 18 8 4 49-26 44; 2 Guadalajara 30 14 10 6 45-30 38; 3 Toluca 30 13 8 9 43-30 34; 4 UNAM 30 13 8 9 50-42 34; 5 America 30 14 6 10 38-36 34; 6 Atlas 30 13 8 9 41-39 34; 7 Leon 30 13 5 12 54-50 31; 8 Atlante 30 12 7 11 43-44 31; 9 Necaxa 30 10 9 11 38-31 29; 10 Pachuca 30 11 6 13 49-51 28; 11 Monterrey 30 10 8 12 37-46 28; 12 Veracruz 30 8 11 11 29-35 27; 13 Laguna 30 7 9 14 34-45 23; 14 Irapuato 30 7 9 14 38-52 23; 15 Nuevo Leon 30 7 7 16 33-44 21; 16 Oro 30 7 7 16 34-54 21. Cruz Azul won their first league title (table, RSSSF as cited on the page). Relegation play-off Nuevo Leon v Oro: 1-1 a.e.t. (6 March 1969), 2-2 a.e.t. (9 March), 0-1 replay (13 March); Oro won 4-3 on aggregate and Nuevo Leon went down to the Segunda Division. Copa Mexico 1968-69 final: Cruz Azul 2-1 Monterrey after extra time."
+  },
+  {
+    "id": "press-1970-0531-mexico-primera-division-1969-70-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-05-31",
+    "effective": "1970-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0531-mexico-primera-division-1969-70-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-189: 1969-70 Mexican Primera Division (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Guadalajara 30 18 9 3 54-24 45; 2 Cruz Azul 30 14 11 5 40-19 39; 3 Veracruz 30 16 7 7 47-36 39; 4 Toluca 30 13 7 10 46-35 33; 5 Necaxa 30 11 11 8 32-26 33; 6 America 30 12 7 11 50-49 31; 7 Leon 30 11 9 10 43-43 31; 8 Pachuca 30 11 7 12 41-49 29; 9 Monterrey 30 9 10 11 39-41 28; 10 Atlante 30 10 8 12 51-55 28; 11 Oro 30 10 7 13 41-58 27; 12 Atlas 30 8 10 12 25-37 26; 13 UNAM 30 8 9 13 42-43 25; 14 Irapuato 30 8 8 14 26-36 24; 15 Torreon 30 5 13 12 24-37 23; 16 Laguna 30 6 7 17 31-44 19. Guadalajara won their eighth title (the brief's list names Cruz Azul for 1970; the page for this season names Guadalajara, with Cruz Azul second on 39). No relegation. Top scorer Vicente Pereda (Toluca), 20 goals. Copa Mexico 1969-70 final: Guadalajara beat Torreon 3-2 and 2-1."
+  },
+  {
+    "id": "press-1967-1231-japan-soccer-league-1967-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-12-31",
+    "effective": "1967-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-1231-japan-soccer-league-1967-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Japan_Soccer_League"
+    ],
+    "notes": "R-189: 1967 Japan Soccer League (eight clubs, 14 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Toyo Industries 14 10 2 2 37-16 22; 2 Furukawa Electric 14 8 4 2 39-22 20; 3 Mitsubishi Motors 14 9 1 4 38-19 19; 4 Yawata Steel 14 8 2 4 29-22 18; 5 Yanmar Diesel 14 6 2 6 28-27 14; 6 Hitachi 14 5 2 7 26-27 12; 7 Nippon Kokan 14 2 1 11 16-40 5; 8 Toyoda Automatic Loom Works 14 0 2 12 12-52 2. Toyo Industries champions (third title on the season page; the JSL list page gives Mazda SC as 1967 champion and Furukawa Electric as runner-up). Top scorer Takeo Kimura, 15 goals. The page tags the table 'citation needed'."
+  },
+  {
+    "id": "press-1968-1231-japan-soccer-league-1968-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-12-31",
+    "effective": "1968-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-1231-japan-soccer-league-1968-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Japan_Soccer_League"
+    ],
+    "notes": "R-189: 1968 Japan Soccer League (eight clubs, 14 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Toyo Industries 14 10 1 3 31-11 21; 2 Yanmar Diesel 14 7 5 2 29-18 19; 3 Mitsubishi Motors 14 7 4 3 25-18 18; 4 Yawata Steel 14 7 3 4 32-19 17; 5 Furukawa Electric 14 7 3 4 24-17 17; 6 Nagoya Mutual Bank 14 3 3 8 17-25 9; 7 Hitachi 14 3 2 9 17-31 8; 8 Nippon Kokan 14 0 3 11 10-46 3. Toyo Industries champions (fourth title); top scorer Kunishige Kamamoto (Yanmar Diesel), 14 goals; table from RSSSF as cited on the page."
+  },
+  {
+    "id": "press-1969-1231-japan-soccer-league-1969-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-12-31",
+    "effective": "1969-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-1231-japan-soccer-league-1969-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Japan_Soccer_League"
+    ],
+    "notes": "R-189: 1969 Japan Soccer League (eight clubs, 14 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Mitsubishi Motors 14 10 4 0 29-8 24; 2 Toyo Industries 14 10 1 3 31-10 21; 3 Yawata Steel 14 5 5 4 24-23 15; 4 Furukawa Electric 14 5 4 5 20-20 14; 5 Yanmar Diesel 14 6 1 7 25-25 13; 6 Nippon Kokan 14 4 3 7 18-32 11; 7 Hitachi 14 3 4 7 17-27 10; 8 Nagoya Mutual Bank 14 2 0 12 12-31 4. Mitsubishi Motors won their first JSL title; top scorer Hiroshi Ochiai, 12 goals (RSSSF, single source on the page)."
+  },
+  {
+    "id": "press-1970-1231-japan-soccer-league-1970-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-japan-soccer-league-1970-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Japan_Soccer_League"
+    ],
+    "notes": "R-189: 1970 Japan Soccer League (eight clubs, 14 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Toyo Industries 14 11 1 2 33-5 23; 2 Mitsubishi Motors 14 7 4 3 24-13 18; 3 Hitachi 14 6 4 4 21-18 16; 4 Yanmar Diesel 14 7 1 6 26-21 15; 5 Furukawa Electric 14 5 4 5 21-21 14; 6 Nippon Steel 14 5 3 6 31-29 13; 7 Nippon Kokan 14 3 2 9 14-38 8; 8 Nagoya Mutual Bank 14 1 3 10 9-34 5. Toyo Industries champions (the page says their fifth title; the JSL list page names Mazda SC, the same club, as 1970 champion and Mitsubishi Motors runner-up). Top scorer Kamamoto (Yanmar Diesel), 16 goals. Emperor's Cup: Toyota Motors won, Kofu SC runners-up."
+  },
+  {
+    "id": "press-1967-0630-turkey-1-lig-1966-67-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-30",
+    "effective": "1967-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0630-turkey-1-lig-1966-67-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig"
+    ],
+    "notes": "R-189: 1966-67 Turkish First League (seventeen clubs, 32 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Besiktas 32 16 13 3 44-15 45; 2 Fenerbahce 32 17 9 6 37-20 43; 3 Galatasaray 32 12 17 3 53-33 41; 4 Goztepe 32 14 10 8 47-31 38; 5 Altay 32 11 10 11 27-27 32; 6 Genclerbirligi 32 8 15 9 35-28 31; 7 Turk Telekomspor 32 9 13 10 34-30 31; 8 Eskisehirspor 32 10 11 11 29-44 31; 9 Ankaragucu 32 8 14 10 29-36 30; 10 Ankara Demirspor 32 8 14 10 27-35 30; 11 Ferikoy 32 10 10 12 29-39 30; 12 Altinordu 32 10 9 13 39-42 29; 13 Vefa 32 9 11 12 31-35 29; 14 Hacettepe 32 8 13 11 24-33 29; 15 Istanbulspor 32 10 8 14 25-28 28; 16 Izmirspor 32 6 13 13 21-37 25; 17 Karsiyaka 32 6 10 16 18-36 22. Besiktas champions (the page says fifth title, the champions list tenth). Top scorer Ertan Adatepe, 18 goals. Istanbulspor, Izmirspor and Karsiyaka relegated."
+  },
+  {
+    "id": "press-1968-0630-turkey-1-lig-1967-68-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-06-30",
+    "effective": "1968-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0630-turkey-1-lig-1967-68-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_1.Lig"
+    ],
+    "notes": "R-189: 1967-68 Turkish First League (seventeen clubs, 32 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Fenerbahce 32 19 11 2 38-12 49; 2 Besiktas 32 15 12 5 42-24 42; 3 Galatasaray 32 13 10 9 44-36 36; 4 Goztepe 32 13 9 10 46-34 35; 5 Altay 32 11 13 8 37-30 35; 6 Bursaspor 32 10 13 9 37-33 33; 7 Turk Telekomspor 32 10 13 9 34-31 33; 8 Genclerbirligi 32 11 10 11 28-26 32; 9 Eskisehirspor 32 11 9 12 40-36 31; 10 Mersin Idman Yurdu 32 12 6 14 42-44 30; 11 Ankara Demirspor 32 8 14 10 29-33 30; 12 Vefa 32 8 13 11 31-35 29; 13 Altinordu 32 11 7 14 33-47 29; 14 Beypazari Sekerspor 32 9 10 13 32-41 28; 15 Hacettepe 32 9 10 13 32-45 28; 16 Ankaragucu 32 8 6 18 30-47 22; 17 Ferikoy 32 8 6 18 27-48 22. Fenerbahce champions (page: fifth title; champions list: 14th). Top scorer Fevzi Zemzem (Goztepe), 19 goals. Hacettepe, Ankaragucu and Ferikoy relegated."
+  },
+  {
+    "id": "press-1969-0630-turkey-1-lig-1968-69-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-turkey-1-lig-1968-69-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_1.Lig"
+    ],
+    "notes": "R-189: 1968-69 Turkish First League (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Galatasaray 30 19 8 3 49-14 46; 2 Eskisehirspor 30 17 9 4 39-18 43; 3 Besiktas 30 14 10 6 30-20 38; 4 Fenerbahce 30 13 9 8 34-25 35; 5 Bursaspor 30 12 8 10 32-28 32; 6 Mersin Idman Yurdu 30 11 9 10 35-29 31; 7 Goztepe 30 9 12 9 30-26 30; 8 Istanbulspor 30 9 11 10 27-30 29; 9 Turk Telekomspor 30 9 10 11 28-37 28; 10 Genclerbirligi 30 8 11 11 28-26 27; 11 Altay 30 7 12 11 20-23 26; 12 Ankara Demirspor 30 8 10 12 29-35 26; 13 Vefa 30 8 8 14 27-37 24; 14 Altinordu 30 6 12 12 20-40 24; 15 Beypazari Sekerspor 30 6 9 15 24-44 21; 16 Izmirspor 30 4 12 14 19-39 20. Galatasaray champions (page: third title; champions list: fourth). Top scorer Metin Oktay, 17 goals. Beypazari Sekerspor and Izmirspor relegated."
+  },
+  {
+    "id": "press-1970-0630-turkey-1-lig-1969-70-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-turkey-1-lig-1969-70-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_1.Lig"
+    ],
+    "notes": "R-189: 1969-70 Turkish First League (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Fenerbahce 30 17 10 3 31-6 44; 2 Eskisehirspor 30 14 9 7 46-26 37; 3 Altay 30 13 10 7 27-17 36; 4 Mersin Idman Yurdu 30 12 12 6 32-27 36; 5 Goztepe 30 12 11 7 33-29 35; 6 Samsunspor 30 11 9 10 24-28 31; 7 Bursaspor 30 10 10 10 26-20 30; 8 Galatasaray 30 10 10 10 27-21 30; 9 Besiktas 30 10 10 10 26-26 30; 10 Istanbulspor 30 10 9 11 30-27 29; 11 Ankaragucu 30 7 13 10 19-23 27; 12 Ankara Demirspor 30 6 14 10 25-31 26; 13 Vefa 30 7 11 12 19-28 25; 14 Turk Telekomspor 30 7 11 12 21-34 25; 15 Genclerbirligi 30 7 8 15 17-33 22; 16 Altinordu 30 5 7 18 16-43 17. Fenerbahce champions (page: sixth title; champions list: 15th). Top scorer Fethi Heper (Eskisehirspor), 13 goals. Genclerbirligi and Altinordu relegated."
+  },
+  {
+    "id": "press-1971-0630-turkey-1-lig-1970-71-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-turkey-1-lig-1970-71-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_1.Lig"
+    ],
+    "notes": "R-189: 1970-71 Turkish First League (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Galatasaray 30 17 8 5 51-18 42; 2 Fenerbahce 30 14 13 3 43-23 41; 3 Goztepe 30 14 9 7 38-21 37; 4 Eskisehirspor 30 10 14 6 29-24 34; 5 Bursaspor 30 11 12 7 25-25 34; 6 Besiktas 30 10 13 7 31-20 33; 7 Istanbulspor 30 12 9 9 29-22 33; 8 Altay 30 12 8 10 32-22 32; 9 Ankaragucu 30 7 17 6 18-17 31; 10 Samsunspor 30 10 9 11 29-33 29; 11 Mersin Idman Yurdu 30 11 6 13 27-26 28; 12 Karsiyaka 30 8 11 11 15-27 27; 13 Boluspor 30 6 12 12 17-31 24; 14 Vefa 30 4 14 12 28-48 22; 15 Ankara Demirspor 30 3 12 15 17-37 18; 16 Turk Telekomspor 30 5 5 20 16-51 15. Galatasaray champions (page: fourth title; champions list: fifth). Top scorer Ogun Altiparmak (Fenerbahce), 16 goals. Ankara Demirspor and Turk Telekomspor relegated."
+  },
+  {
+    "id": "press-1969-0630-israel-liga-leumit-1968-69-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-06-30",
+    "effective": "1969-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0630-israel-liga-leumit-1968-69-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968%E2%80%9369_Liga_Leumit"
+    ],
+    "notes": "R-189: 1968-69 Liga Leumit (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Hapoel Tel Aviv 30 19 6 5 55-21 44; 2 Maccabi Tel Aviv 30 18 7 5 45-23 43; 3 Maccabi Netanya 30 16 9 5 71-32 41; 4 Hapoel Haifa 30 11 15 4 34-16 37; 5 Maccabi Haifa 30 13 7 10 36-35 33; 6 Hapoel Jerusalem 30 10 11 9 39-31 31; 7 Hapoel Kfar Saba 30 9 10 11 34-40 28; 8 Bnei Yehuda 30 11 5 14 36-38 27; 9 Hapoel Petah Tikva 30 8 10 12 27-30 26; 10 Hakoah Ramat Gan 30 8 10 12 30-40 26; 11 Maccabi Jaffa 30 10 6 14 28-41 26; 12 Shimshon Tel Aviv 30 8 10 12 29-45 26; 13 Beitar Jerusalem 30 6 14 10 24-42 26; 14 Hapoel Beer Sheva 30 9 7 14 37-48 25; 15 Maccabi Sha'arayim 30 7 9 14 32-44 23; 16 Hapoel Ramat Gan 30 5 8 17 11-42 18. Hapoel Tel Aviv champions (seventh title) and qualified for the Asian Club Championship; top scorer Mordechai Spiegler (Maccabi Netanya), 25 goals. The table marks only Maccabi Sha'arayim as relegated, the infobox also Hapoel Ramat Gan."
+  },
+  {
+    "id": "press-1970-0630-israel-liga-leumit-1969-70-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-06-30",
+    "effective": "1970-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0630-israel-liga-leumit-1969-70-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969%E2%80%9370_Liga_Leumit"
+    ],
+    "notes": "R-189: 1969-70 Liga Leumit (sixteen clubs, 30 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Maccabi Tel Aviv 30 15 9 6 51-21 39; 2 Hapoel Tel Aviv 30 13 13 4 48-24 39; 3 Maccabi Haifa 30 10 13 7 29-24 33; 4 Shimshon Tel Aviv 30 10 11 9 35-27 31; 5 Beitar Jerusalem 30 10 10 10 29-29 30; 6 Hapoel Jerusalem 30 10 10 10 35-37 30; 7 Hapoel Petah Tikva 30 8 14 8 25-28 30; 8 Hakoah Ramat Gan 30 6 17 7 21-26 29; 9 Beitar Tel Aviv 30 8 13 9 28-34 29; 10 Hapoel Haifa 30 7 14 9 19-18 28; 11 Maccabi Netanya 30 7 14 9 29-30 28; 12 Maccabi Petah Tikva 30 7 14 9 32-37 28; 13 Hapoel Kfar Saba 30 7 14 9 27-32 28; 14 Bnei Yehuda 30 6 15 9 24-28 27; 15 Maccabi Jaffa 30 7 12 11 17-29 26; 16 Hapoel Beer Sheva 30 10 5 15 24-49 25. Maccabi Tel Aviv champions (11th title) on goal difference over Hapoel Tel Aviv, level on 39; top scorer Moshe Romano (Shimshon Tel Aviv), 15 goals. The page prints Hapoel Beer Sheva with 10 wins and 25 points (2W+D = 25 holds)."
+  },
+  {
+    "id": "press-1967-0507-egypt-premier-league-1966-67-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-05-07",
+    "effective": "1967-05-07",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0507-egypt-premier-league-1966-67-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Egyptian_Premier_League"
+    ],
+    "notes": "R-189: 1966-67 Egyptian Premier League (twelve clubs, 22 games each, 30 September 1966 to 7 May 1967). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA): 1 Ismaily 22 15 6 1 34-17 36; 2 Al Ahly 22 14 4 4 30-14 32; 3 Tersana 22 11 6 5 31-20 28; 4 Zamalek 22 10 7 5 29-14 27; 5 Al Ittihad 22 9 4 9 24-22 22; 6 Olympic Club 22 8 5 9 27-25 21; 7 Al Masry 22 7 6 9 20-23 20; 8 Ghazl El Mahalla 22 5 8 9 19-23 18; 9 Aviation 22 4 9 9 16-24 17; 10 Damietta 22 4 8 10 12-28 16; 11 El Sekka El Hadid 22 5 4 13 13-29 14; 12 Suez 22 4 5 13 12-28 13. Ismaily won the league for the first time. Suez and El Sekka El Hadid relegated. Top scorer Ali Abo Gresha (Ismaily), 15 goals. The Egyptian Premier League page marks 1967-71 as not played (Six-Day War); the league resumed in 1971-72."
+  },
+  {
+    "id": "press-1971-0630-mexico-primera-division-1970-71-group-1-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-mexico-primera-division-1970-71-group-1-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-189: 1970-71 Mexican Primera Division, Group 1 (nine clubs, 34 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA (a group of a two-group league: the two groups together have 707 goals for and against)): 1 Toluca 34 14 15 5 38-21 43; 2 Jalisco 34 12 14 8 35-29 38; 3 Zacatepec 34 14 10 10 39-37 38; 4 Cruz Azul 34 11 15 8 39-39 37; 5 UNAM 34 10 15 9 43-38 35; 6 Necaxa 34 10 11 13 44-39 31; 7 Irapuato 34 8 13 13 34-53 29; 8 Laguna 34 10 8 16 37-47 28; 9 Atlas 34 5 12 17 32-48 22. The top two of each group played off; Atlas (Group 1) and Pachuca (Group 2) went to a relegation play-off, Pachuca winning 5-3 on aggregate (2-2, 1-1, 2-0) and Atlas being relegated. Toluca and America met in the final (see the 1970-71 final note)."
+  },
+  {
+    "id": "press-1971-0630-mexico-primera-division-1970-71-group-2-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-mexico-primera-division-1970-71-group-2-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-189: 1970-71 Mexican Primera Division, Group 2 (nine clubs, 34 games each). Full table (pos club P W D L GF-GA Pts; checked in code: W+D+L = P, 2W+D = Pts, total GF = total GA (a group of a two-group league: the two groups together have 707 goals for and against)): 1 America 34 17 10 7 56-33 44; 2 Monterrey 34 15 10 9 46-37 40; 3 Leon 34 14 10 10 50-41 38; 4 Atlante 34 9 16 9 33-31 34; 5 Veracruz 34 12 9 13 39-40 33; 6 Puebla 34 11 10 13 43-49 32; 7 Torreon 34 11 9 14 27-35 31; 8 Guadalajara 34 11 8 15 34-44 30; 9 Pachuca 34 11 7 16 38-46 29. America won the final against Toluca 2-0 on aggregate (0-0 at Toluca's Nemesio Diez, then 2-0 at the Estadio Azteca on 1 August 1971, Carlos Reinoso 13' and Horacio Lopez Salgado 75'): America's second title. Top scorer Enrique Borja (America), 20 goals. The brief names Cruz Azul 1970; on this page Cruz Azul finished fourth in Group 1."
+  },
+  {
+    "id": "press-1967-0714-1967-0714-usa-united-soccer-association-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-07-14",
+    "effective": "1967-07-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0714-1967-0714-usa-united-soccer-association-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_Soccer_Association"
+    ],
+    "notes": "R-189: 1967 United Soccer Association (twelve foreign clubs imported to play as US and Canadian city teams, 12 games each in two divisions): championship final, Los Angeles Memorial Coliseum, 14 July 1967: Los Angeles Wolves (Wolverhampton Wanderers) 6-5 Washington Whips (Aberdeen) after extra time, attendance 17,842 (the season narrative on the page gives 17,824). Imported clubs: Boston Rovers = Shamrock Rovers; Chicago Mustangs = Cagliari; Cleveland Stokers = Stoke City; Dallas Tornado = Dundee United; Detroit Cougars = Glentoran; Houston Stars = Bangu; New York Skyliners = Cerro; San Francisco Golden Gate Gales = ADO Den Haag; Toronto City = Hibernian; Vancouver Royal Canadians = Sunderland. Eastern Division (P W D L GF GA Pts): Washington 12 5 5 2 19-11 15; Cleveland 12 5 4 3 19-13 14; Toronto 12 4 5 3 23-17 13; Detroit 12 3 6 3 11-18 12; New York 12 2 6 4 15-17 10; Boston 12 2 3 7 12-26 7. Western Division: Los Angeles 12 5 5 2 21-14 15; San Francisco 12 5 3 4 25-19 13; Chicago 12 3 7 2 20-14 13; Houston 12 4 4 4 19-18 12; Vancouver 12 3 5 4 20-28 11; Dallas 12 3 3 6 14-23 9."
+  },
+  {
+    "id": "press-1967-0909-1967-0909-usa-npsl-final-oakland-baltimore",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-09-09",
+    "effective": "1967-09-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0909-1967-0909-usa-npsl-final-oakland-baltimore",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Professional_Soccer_League_(1967)"
+    ],
+    "notes": "R-189: 1967 National Professional Soccer League (ten clubs, 32 games each, 6 points a win, 3 a draw, plus a point per goal up to three): Oakland Clippers champions, beating Baltimore Bays 4-2 on aggregate in the final: first leg 3 September 1967 at Memorial Stadium, Baltimore, Baltimore 1-0 Oakland (16,619); second leg 9 September at the Oakland-Alameda Coliseum, Oakland 4-1 Baltimore (9,037). Eastern Division (P W L T GF-GA Pts): Baltimore Bays 32 14 9 9 53-47 162; Philadelphia Spartans 32 14 9 9 53-43 157; New York Generals 32 11 13 8 60-58 143; Atlanta Chiefs 31 10 12 9 51-46 135; Pittsburgh Phantoms 31 10 14 7 59-74 132. Western Division: Oakland Clippers 32 19 8 5 64-34 185; St. Louis Stars 32 14 11 7 54-57 156; Chicago Spurs 32 10 11 11 50-55 142; Toronto Falcons 32 10 17 5 59-70 127; Los Angeles Toros 32 7 15 10 42-61 114. Games per club and wins/draws/losses add up for every row; the Atlanta and Pittsburgh rows show 31 games."
+  },
+  {
+    "id": "press-1968-0928-1968-0928-usa-nasl-final-atlanta-san-diego",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-09-28",
+    "effective": "1968-09-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-0928-1968-0928-usa-nasl-final-atlanta-san-diego",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_North_American_Soccer_League_season"
+    ],
+    "notes": "R-189: 1968 North American Soccer League, the first NASL season, formed by the merger of the United Soccer Association and the National Professional Soccer League (seventeen clubs: eight from the NPSL, nine from the USA; the page says the NPSL's Philadelphia and Pittsburgh and the USA's New York, San Francisco and Toronto sides folded or did not carry over). Champions Atlanta Chiefs: NASL Final over two legs, first leg 21 September 1968 at Balboa Stadium, San Diego, 0-0 (9,360); second leg 28 September at Atlanta Stadium, Atlanta 3-0 San Diego Toros (14,994; Peter McParland, Delroy Scott, Kaizer Motaung). Conference finals: Atlanta 3-2 Cleveland (1-1 on 11 September, 2-1 after extra time on 14 September); San Diego 2-1 Kansas City (1-1, 1-0 after two extra periods). Premiers (most points) San Diego Toros, 186 points; top scorer and MVP Janusz Kowalik (Chicago), 30 goals. Standings (W-L-T GF-GA Pts; 6 points a win, 3 a draw, plus a point per goal up to three a game): Atlantic Division Atlanta 18-7-6 50-32 174; Washington 15-10-7 50-32 167; New York 12-8-12 62-54 164; Baltimore 13-16-3 42-43 128; Boston 9-17-6 51-69 121. Lakes Division Cleveland 14-7-11 62-44 175; Chicago 13-10-9 68-68 164; Toronto 13-13-6 55-69 144; Detroit 6-21-4 48-65 88. Gulf Division Kansas City 16-11-5 61-43 158; Houston 14-12-6 58-41 150; St. Louis 12-14-6 47-59 130; Dallas 2-26-4 28-109 52. Pacific Division San Diego 18-8-6 65-38 186; Oakland 18-8-6 71-38 185; Los Angeles 11-13-8 55-52 139; Vancouver 12-15-5 51-60 136. The Atlanta row prints 31 results of 32 (a match was cancelled)."
+  },
+  {
+    "id": "press-1969-0831-1969-0831-usa-nasl-1969-kansas-city-spurs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-08-31",
+    "effective": "1969-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-0831-1969-0831-usa-nasl-1969-kansas-city-spurs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_North_American_Soccer_League_season"
+    ],
+    "notes": "R-189: 1969 North American Soccer League (five clubs): no final was held and the title went to the club with most points, Kansas City Spurs (110 points, 10-2-4, 53-28), one point ahead of Atlanta Chiefs (109 points, 11-2-3, 46-20). Dallas Tornado 8-6-2 32-31 82; St. Louis Stars 3-11-2 24-47 47; Baltimore Bays 2-13-1 27-56 42. Top scorer Kaizer Motaung (Atlanta), 16 goals."
+  },
+  {
+    "id": "press-1970-0913-1970-0913-usa-nasl-final-rochester-washington",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-09-13",
+    "effective": "1970-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0913-1970-0913-usa-nasl-final-rochester-washington",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_North_American_Soccer_League_season"
+    ],
+    "notes": "R-189: 1970 North American Soccer League (six clubs): NASL Final, Rochester Lancers (Northern Division champions) beat Washington Darts (Southern champions) 4-3 on aggregate: 5 September at Aquinas Memorial Stadium, Rochester, 3-0 (9,321); 13 September at Brookland Stadium, Washington, Washington 3-1 Rochester (5,543). Premiers (most points) Washington Darts, 137; top scorer Koulis Apostolidis (Greece), 16 goals. Northern: Rochester 9-9-6 41-45 111; Kansas City Spurs 8-10-6 42-44 100; St. Louis Stars 5-17-2 26-71 60. Southern: Washington 14-6-4 52-29 137; Atlanta Chiefs 11-8-5 53-33 123; Dallas Tornado 8-12-4 39-39 92."
+  },
+  {
+    "id": "press-1970-1231-1970-usa-open-cup-finals-1966-70",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-1970-usa-open-cup-finals-1966-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
+    ],
+    "notes": "R-189: US Open Cup (National Challenge Cup) finals as printed, by year: 1966 Philadelphia Ukrainian Nationals beat Orange County SC 1-0 and 3-0 (two legs, Rancho Cienega, Los Angeles, and Philadelphia); 1967 Greek American AA 4-2 Orange County SC (Eintracht Oval, Queens, New York); 1968 Greek American AA beat Chicago Olympic 1-1 and 1-0 (two legs, Chicago and Queens); 1969 Greek American AA 1-0 Montabello Armenians (Rancho Cienega, Los Angeles); 1970 Elizabeth SC 2-1 Los Angeles Croatia (Randall's Island Stadium, New York). 1971 for reference: New York Hota Bavarian SC 6-4 after extra time San Pedro Yugoslavs. Greek American AA's three titles are counted 1967, 1968, 1969."
+  },
+  {
+    "id": "press-1970-0109-1969-1222-caf-champions-cup-finals-1966-70",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-01-09",
+    "effective": "1970-01-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "egypt",
+        "ghana",
+        "ivory-coast"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-0109-1969-1222-caf-champions-cup-finals-1966-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/1968_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/1969_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-189: African Cup of Champions Clubs finals 1966-70 as printed: 1966 Stade d'Abidjan beat AS Real Bamako (home leg 1-3, away 4-1, 5-4 on aggregate); 1967 TP Englebert (TP Mazembe) beat Asante Kotoko (two draws, 1-1 and 2-2; Kotoko did not show for the play-off); 1968 final (played March 1969): TP Englebert beat Etoile Filante of Lome 6-4 on aggregate: first leg 16 March 1969 at the 20 May Stadium, Kinshasa, 5-0 (Kalala 3', 75', Kalonzo 40', Tshinabu 46', 57'); second leg 30 March at Stade General Eyadema, Lome, Etoile Filante 4-1 (Docteur Kaolo 2, Ananou 2; Kalonzo); 1969 final: TP Englebert v Ismaily, first leg 22 December 1969, 20 May Stadium, Kinshasa, 2-2 (Tshinabu 8' pen., Mulenda 42'; Abdel-Razak 9', El-Sennari 11'; 80,000; referee Stanislas Kamdem, Cameroon); second leg 9 January 1970, Naser Stadium, Cairo, Ismaily 3-1 (Abo Greisha 31', Abdel-Razak 70' pen., 88'; Kalonzo 52'; 130,000; referee Tsimba, Ethiopia); Ismaily won 5-3 on aggregate (computed from the two legs; the page prints no aggregate), their first CAF title; 1970 Asante Kotoko beat TP Mazembe 3-2 on aggregate (1-1 home, 2-1 away). The 1967 and 1968 finals list shows no other score on the main page."
+  },
+  {
+    "id": "press-1970-1231-1970-ghana-premier-league-champions-1966-70",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ghana"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-1970-ghana-premier-league-champions-1966-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghana_Premier_League"
+    ],
+    "notes": "R-189: Ghana league champions 1966 to 1970 as printed: 1966 Mysterious Dwarfs (first title), 1967 Asante Kotoko (fourth), 1968 Asante Kotoko (fifth), 1969 Asante Kotoko (sixth), 1970 Accra Great Olympics (first). No tables or runners-up on the page."
+  },
+  {
+    "id": "press-1967-0605-1970-egypt-premier-league-1967-71-not-played",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-05",
+    "effective": "1967-06-05",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-0605-1970-egypt-premier-league-1967-71-not-played",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_Premier_League"
+    ],
+    "notes": "R-189: Egyptian Premier League: after Ismaily's 1966-67 title the page marks the seasons 1967-68 to 1970-71 as not played because of the Six-Day War; the league resumed in 1971-72. (The 1969 CAF final shows Ismaily, Egyptian champions of 1966-67, still took part in continental football.)"
+  },
+  {
+    "id": "press-1970-1231-1970-japan-soccer-league-champions-1967-70",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-1970-japan-soccer-league-champions-1967-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Japan_Soccer_League"
+    ],
+    "notes": "R-189: Japan Soccer League champions and runners-up 1967-70 on the JSL list page: 1967 Mazda SC (Toyo Industries) over Furukawa Electric; 1968 Mazda SC over Yanmar Diesel; 1969 Mitsubishi Motors (first title) over Mazda SC; 1970 Mazda SC over Mitsubishi Motors. Top scorers: 1967 Takeo Kimura (Furukawa Electric) 15; 1968 Kunishige Kamamoto (Yanmar Diesel) 14; 1969 Hiroshi Ochiai (Mitsubishi Motors) 12; 1970 Kamamoto 16. The list page names only the later club names (Mazda SC); the season pages use Toyo Industries."
+  },
+  {
+    "id": "press-1971-0630-1970-turkey-1-lig-champions-1966-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-30",
+    "effective": "1971-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0630-1970-turkey-1-lig-champions-1966-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Turkish_football_champions"
+    ],
+    "notes": "R-189: Turkish league champions on the champions list: 1966-67 Besiktas (runner-up Fenerbahce; 10th title on the list), 1967-68 Fenerbahce (Besiktas; 14th), 1968-69 Galatasaray (Eskisehirspor; 4th), 1969-70 Fenerbahce (Eskisehirspor; 15th), 1970-71 Galatasaray (Fenerbahce; 5th). The season pages count the titles differently (Besiktas fifth, Fenerbahce fifth and sixth, Galatasaray third and fourth); the numbering here is as printed on each page."
+  },
+  {
+    "id": "press-1970-1231-mexico-copa-mexico-finals-1966-70",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-12-31",
+    "effective": "1970-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-1231-mexico-copa-mexico-finals-1966-70",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-189: Copa Mexico finals as printed: 1966-67 Leon 2-1 Guadalajara; 1967-68 Atlas 2-1 Veracruz; 1968-69 Cruz Azul 2-1 after extra time Monterrey; 1969-70 Guadalajara beat Torreon 3-2 and 2-1 (two legs). The page prints no venues or dates."
+  },
+  {
+    "id": "press-1971-0801-mexico-primera-division-champions-1966-71",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-08-01",
+    "effective": "1971-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-0801-mexico-primera-division-champions-1966-71",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-189: Mexican Primera Division champions as printed on the season pages: 1966-67 Toluca (first title), 1967-68 Toluca (second), 1968-69 Cruz Azul (first), 1969-70 Guadalajara (eighth), 1970-71 America (second; two group tables and a two-leg final). Full tables are in the separate events per season."
   }
 ]
