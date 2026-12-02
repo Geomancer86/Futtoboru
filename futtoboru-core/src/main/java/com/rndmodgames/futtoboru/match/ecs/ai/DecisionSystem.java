@@ -393,7 +393,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             act[h].set(ActionIntent.THROW_IN, pc.x[best], pc.y[best], 0, 0.6, ap.armTicks);
         } else {
             double ty = b.y >= 0 ? hw * 0.5 : -hw * 0.5;
-            act[h].set(ActionIntent.CLEAR, clampX(b.x + s * 50), ty, 0, 1, ap.armTicks);
+            act[h].set(ActionIntent.CLEAR, clearX(b.x + s * 50, s), ty, 0, 1, ap.armTicks);
         }
     }
 
@@ -706,9 +706,11 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double wClear = r.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
             double u = p.wClear * (0.25 + pressure);
-            consider(u + wClear, ActionIntent.CLEAR, clampX(bx + s * 45), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
+            consider(u + wClear, ActionIntent.CLEAR, clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
-            consider(0.35 * pressure + wClear, ActionIntent.CLEAR, clampX(bx + s * 40), clampY(by), 0, 1);
+            // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
+            // (it did from the other half, and rolled dead: ~57 goal kicks a match)
+            consider(0.35 * pressure + wClear, ActionIntent.CLEAR, clearX(bx + s * 40, s), clampY(by), 0, 1);
         }
 
         // dribble
@@ -1107,15 +1109,16 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
             case THROW_IN: {
                 intent = ActionIntent.THROW_IN;
-                int mate = openMate(i, sx, sy, 25);
-                tx = mate >= 0 ? pc.x[mate] : clampX(sx + s * 12);
+                int mate = throwMate(i, sx, sy, 25);
+                // no open man: up the line, out of his own corner
+                tx = mate >= 0 ? pc.x[mate] : clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
                 ty = mate >= 0 ? pc.y[mate] : sy * 0.7;
                 power = 0.6;
                 break;
             }
             case GOAL_KICK:
                 intent = ActionIntent.CLEAR;
-                tx = clampX(sx + s * 45);
+                tx = clearX(sx + s * 45, s);
                 ty = sy >= 0 ? hw * 0.5 : -hw * 0.5;
                 power = 1;
                 break;
@@ -1130,7 +1133,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     power = 0.9;
                 } else if (fwd < -hl / 3) {
                     intent = ActionIntent.CLEAR;
-                    tx = clampX(sx + s * 45);
+                    tx = clearX(sx + s * 45, s);
                     ty = sy >= 0 ? hw * 0.5 : -hw * 0.5;
                     power = 1;
                 } else if (fwd > hl - 35) {
@@ -1187,6 +1190,42 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         return best;
+    }
+
+    /**
+     * FIX-DEADBALL: the open team-mate for a throw-in, never one deep by his own goal line or back toward it from his
+     * own half (such throws ran on over his own goal line: a corner given away); -1 = none, throw up the line.
+     */
+    private int throwMate(int i, double x, double y, double max) {
+        int s = tactics[side[i]].attackSign;
+        PerceptionComponent pc = perception[i];
+        int best = -1;
+        double bs = 0;
+        for (int j = 0; j < cached; j++) {
+            if (j == i || side[j] != side[i] || !onField(j) || tactics[side[i]].slotOf[body[j].slot] == 0) {
+                continue;
+            }
+            double fwdJ = s * pc.x[j];
+            if (fwdJ < -hl + p.throwOwnLineMarginM || s * x < 0 && fwdJ < s * x - p.throwBackM) {
+                continue;
+            }
+            double d = dist(x, y, pc.x[j], pc.y[j]);
+            if (d < 4 || d > max) {
+                continue;
+            }
+            double score = clamp01(nearestOpponent(pc, side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            if (score > bs) {
+                bs = score;
+                best = j;
+            }
+        }
+        return best;
+    }
+
+    /** Where a clearance may land: in play, {@code clearLandMarginM} short of the goal line it is kicked toward. */
+    private double clearX(double x, int s) {
+        double far = hl - p.clearLandMarginM;
+        return s > 0 ? clamp(x, -hl + 1, far) : clamp(x, -far, hl - 1);
     }
 
     private int openMate(int i, double x, double y, double max) {
