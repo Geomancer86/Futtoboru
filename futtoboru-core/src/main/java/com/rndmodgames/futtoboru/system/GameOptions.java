@@ -35,7 +35,33 @@ public final class GameOptions {
     }
 
     private static final Set<StopRule> STOPS = EnumSet.allOf(StopRule.class);
-    private static boolean showFigures;
+    /**
+     * CRAM-FIGURES (D46): how the game shows what it judges: words only, words and 1-5 stars (default), or the
+     * figures too. The spread of the stars is the observer's ({@code PerceptionStars}); this only decides what shows.
+     */
+    public enum FiguresMode {
+        WORDS, WORDS_STARS, FIGURES;
+
+        /** {@code figures_mode_words}, {@code figures_mode_words_stars}, {@code figures_mode_figures} */
+        public String labelKey() {
+            return "figures_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static FiguresMode parse(String saved) {
+            if (saved != null) {
+                for (FiguresMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_FIGURES_MODE;
+        }
+    }
+
+    public static final FiguresMode DEFAULT_FIGURES_MODE = FiguresMode.WORDS_STARS;
+    private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
     private static MatchEventLevel feedLevel = DEFAULT_FEED_LEVEL;
@@ -191,12 +217,28 @@ public final class GameOptions {
         labelMode = mode == null ? LabelPass.Mode.BALL : mode;
     }
 
-    public static boolean showFigures() {
-        return showFigures;
+    public static FiguresMode figuresMode() {
+        return figuresMode;
     }
 
+    /** null keeps the default */
+    public static void setFiguresMode(FiguresMode mode) {
+        figuresMode = mode == null ? DEFAULT_FIGURES_MODE : mode;
+    }
+
+    /** true in the figures mode: the number shows beside the word */
+    public static boolean showFigures() {
+        return figuresMode == FiguresMode.FIGURES;
+    }
+
+    /** true unless the words-only mode: the 1-5 stars show beside the word */
+    public static boolean showStars() {
+        return figuresMode != FiguresMode.WORDS;
+    }
+
+    /** the old on/off: on is the figures mode, off the default (words and stars) */
     public static void setShowFigures(boolean show) {
-        showFigures = show;
+        figuresMode = show ? FiguresMode.FIGURES : DEFAULT_FIGURES_MODE;
     }
 
     public static MatchEventLevel feedLevel() {
@@ -278,7 +320,7 @@ public final class GameOptions {
         if (preferences == null) {
             return;
         }
-        showFigures = preferences.getShowFigures();
+        figuresMode = preferences.getFiguresMode();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
@@ -291,7 +333,7 @@ public final class GameOptions {
 
     /** tests */
     public static void reset() {
-        showFigures = false;
+        figuresMode = DEFAULT_FIGURES_MODE;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;
