@@ -1,0 +1,73 @@
+[
+ {
+  "id": "orjans-vall-halmstad",
+  "name": "Orjans Vall",
+  "description": "Stadium of Halmstads BK in Halmstad, capacity 10,873, built in 1922 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Halmstads_BK"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 10873,
+  "opened": 1922
+ },
+ {
+  "id": "stadion-obilic-belgrade",
+  "name": "Obilic Stadium",
+  "description": "Stadium of FK Obilic in Belgrade, capacity 4,600 in the infobox (about 4,550 in the text).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FK_Obili%C4%87"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 4600
+ },
+ {
+  "id": "widzew-lodz-stadium",
+  "name": "Widzew Lodz Stadium",
+  "description": "Stadium of RTS Widzew Lodz, capacity 18,018 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Widzew_%C5%81%C3%B3d%C5%BA"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 18018
+ },
+ {
+  "id": "wladyslaw-krol-stadium-lodz",
+  "name": "Wladyslaw Krol Municipal Stadium",
+  "description": "Stadium of LKS Lodz, capacity 18,033 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C5%81KS_%C5%81%C3%B3d%C5%BA"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 18033
+ },
+ {
+  "id": "stadion-u-nisy-liberec",
+  "name": "Stadion u Nisy",
+  "description": "Stadium of FC Slovan Liberec in Liberec, capacity 9,900 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Slovan_Liberec"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 9900
+ },
+ {
+  "id": "republican-spartak-stadium-vladikavkaz",
+  "name": "Republican Spartak Stadium",
+  "description": "Stadium of Spartak/Alania Vladikavkaz, capacity 32,464 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Spartak_Vladikavkaz"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 32464
+ },
+ {
+  "id": "tivoli-neu-innsbruck",
+  "name": "Tivoli-Neu",
+  "description": "Stadium of FC Tirol Innsbruck in Innsbruck, capacity 17,200 as printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Tirol_Innsbruck"
+  ],
+  "notes": "R-250: capacity and opening as printed on the club page; coordinates not read.",
+  "capacity": 17200
+ }
+]
