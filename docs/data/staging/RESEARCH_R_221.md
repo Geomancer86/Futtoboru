@@ -24,3 +24,8 @@ Method: a script (scratch, not committed) read people.json, every seasons/*/squa
 ## Next
 - Portuguese 1986 WC names once the squads page can be read in pieces (would make up to 10 certain).
 - A squad-entry split pass for placeholders whose seasons straddle two men (Watkins).
+
+## Fold (R-221, 2026-12-02)
+- `incoming/R-221/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 75 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

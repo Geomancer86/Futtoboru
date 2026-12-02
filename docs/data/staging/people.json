@@ -20294,9 +20294,11 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Joe_Leiper"
+      "https://en.wikipedia.org/wiki/Joe_Leiper",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
     ],
-    "notes": "Joseph Leiper, full back, born Govan; Derby 1892-1900 (his page)."
+    "notes": "Joseph Leiper, full back, born Govan; Derby 1892-1900 (his page). Merged duplicate joe-leiper-1865. R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
   {
     "id": "fred-erentz-1865",
@@ -52855,9 +52857,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/James_Conlin"
+      "https://en.wikipedia.org/wiki/James_Conlin",
+      "https://www.londonhearts.com/scores/games/191209071.html"
     ],
-    "notes": "R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Bradford City. Birth: 1881-07-06 per https://en.wikipedia.org/wiki/James_Conlin."
+    "notes": "R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Bradford City. Birth: 1881-07-06 per https://en.wikipedia.org/wiki/James_Conlin. Merged duplicate james-conlin-1865. R-83: named in a printed line-up of londonhearts.com match pages (airdrieonians; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
     "id": "james-connor-1877",
@@ -53325,9 +53328,10 @@
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19080307.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=88",
-      "https://www.englandstats.com/matches.php?mid=93"
+      "https://www.englandstats.com/matches.php?mid=93",
+      "https://www.londonhearts.com/scores/games/190910301.html"
     ],
-    "notes": "R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (11): 2 Mar 1901 v Scotland (Racecourse Ground, Wrexham) for Liverpool; 18 Mar 1901 v England (St James' Park, Newcastle) for Liverpool; 23 Mar 1901 v Ireland (Solitude, Belfast) for Liverpool; 22 Feb 1902 v Ireland (Cardiff Arms Park, Cardiff) for Liverpool; 3 Mar 1902 v England (Racecourse Ground, Wrexham) for Liverpool; 15 Mar 1902 v Scotland (Cappielow Park, Greenock) for Liverpool; 2 Mar 1903 v England (Fratton Park, Portsmouth) for Liverpool; 9 Mar 1903 v Scotland (Cardiff Arms Park, Cardiff) for Liverpool; 29 Feb 1904 v England (Racecourse Ground, Wrexham) for Liverpool; 21 Mar 1904 v Ireland (Penrhyn Park (Cricket Ground), Bangor) for Liverpool; 19 Mar 1906 v England (Cardiff Arms Park, Cardiff) for Liverpool. Birth: 1877 per https://en.wikipedia.org/wiki/Maurice_Parry (1877-1935, Liverpool). | R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (5): 7 Mar 1908 v Scotland (Dens Park, Dundee) for Liverpool; 16 Mar 1908 v England (Racecourse Ground, Wrexham) for Liverpool; 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Liverpool; 1 Mar 1909 v Scotland (Racecourse Ground, Wrexham) for Liverpool; 15 Mar 1909 v England (City Ground, Nottingham) for Liverpool."
+    "notes": "R-67: Wales caps in the Home Championship 1900-01 to 1905-06 (11): 2 Mar 1901 v Scotland (Racecourse Ground, Wrexham) for Liverpool; 18 Mar 1901 v England (St James' Park, Newcastle) for Liverpool; 23 Mar 1901 v Ireland (Solitude, Belfast) for Liverpool; 22 Feb 1902 v Ireland (Cardiff Arms Park, Cardiff) for Liverpool; 3 Mar 1902 v England (Racecourse Ground, Wrexham) for Liverpool; 15 Mar 1902 v Scotland (Cappielow Park, Greenock) for Liverpool; 2 Mar 1903 v England (Fratton Park, Portsmouth) for Liverpool; 9 Mar 1903 v Scotland (Cardiff Arms Park, Cardiff) for Liverpool; 29 Feb 1904 v England (Racecourse Ground, Wrexham) for Liverpool; 21 Mar 1904 v Ireland (Penrhyn Park (Cricket Ground), Bangor) for Liverpool; 19 Mar 1906 v England (Cardiff Arms Park, Cardiff) for Liverpool. Birth: 1877 per https://en.wikipedia.org/wiki/Maurice_Parry (1877-1935, Liverpool). | R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (5): 7 Mar 1908 v Scotland (Dens Park, Dundee) for Liverpool; 16 Mar 1908 v England (Racecourse Ground, Wrexham) for Liverpool; 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Liverpool; 1 Mar 1909 v Scotland (Racecourse Ground, Wrexham) for Liverpool; 15 Mar 1909 v England (City Ground, Nottingham) for Liverpool. Merged duplicate maurice-pryce-parry-1865. R-83: named in a printed line-up of londonhearts.com match pages (partick-thistle; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
     "id": "michael-joseph-oconnor-1877",
@@ -60873,19 +60877,6 @@
     "lastName": "Jones",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
-  },
-  {
-    "id": "joe-leiper-1865",
-    "firstName": "Joe",
-    "lastName": "Leiper",
-    "born": "1865",
-    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
@@ -68695,18 +68686,6 @@
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (raith-rovers; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "james-conlin-1865",
-    "firstName": "James",
-    "lastName": "Conlin",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.londonhearts.com/scores/games/191209071.html"
-    ],
-    "notes": "R-83: named in a printed line-up of londonhearts.com match pages (airdrieonians; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth."
-  },
-  {
     "id": "james-connelly-1865",
     "firstName": "James",
     "lastName": "Connelly",
@@ -71431,18 +71410,6 @@
       "https://www.londonhearts.com/scores/games/191210261.html"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1911-12, 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth."
-  },
-  {
-    "id": "maurice-pryce-parry-1865",
-    "firstName": "Maurice Pryce",
-    "lastName": "Parry",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.londonhearts.com/scores/games/190910301.html"
-    ],
-    "notes": "R-83: named in a printed line-up of londonhearts.com match pages (partick-thistle; 1909-10); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
     "id": "maurice-wilson-1865",
@@ -78672,18 +78639,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Bradford_City_A.F.C._season",
       "https://en.wikipedia.org/wiki/Gerald_Kirk"
-    ],
-    "notes": "R-89: name as printed on the 1907-08 page for this club (bradford-city); birth not given, placeholder 1865; nationality not checked (England by default)."
-  },
-  {
-    "id": "herbert-kneeshaw-1865",
-    "firstName": "Herbert",
-    "lastName": "Kneeshaw",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Bradford_City_A.F.C._season"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (bradford-city); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -88966,18 +88921,6 @@
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
   {
-    "id": "jack-cock-1865",
-    "firstName": "Jack",
-    "lastName": "Cock",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
-    ],
-    "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
-  },
-  {
     "id": "ralph-shields-1865",
     "firstName": "Ralph",
     "lastName": "Shields",
@@ -98258,9 +98201,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/1925_FA_Cup_final",
-      "https://www.wikidata.org/wiki/Q27862594"
+      "https://www.wikidata.org/wiki/Q27862594",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Bradford_City_A.F.C._season"
     ],
-    "notes": "R-106: birth 1883 from Wikidata (https://www.wikidata.org/wiki/Q27862594, exact name + club in his club list); year only (Wikidata gives 1 January); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final. Nationality defaults to England unless a page prints one."
+    "notes": "R-106: birth 1883 from Wikidata (https://www.wikidata.org/wiki/Q27862594, exact name + club in his club list); year only (Wikidata gives 1 January); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final. Nationality defaults to England unless a page prints one. Merged duplicate herbert-kneeshaw-1865. R-89: name as printed on the 1907-08 page for this club (bradford-city); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
   {
     "id": "denis-lawson-1897",
@@ -107933,9 +107877,11 @@
     "country": "paraguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2479930",
+      "https://albicelestes.com/1926/argentina-paraguay-3"
     ],
-    "notes": "R-112: 1930 World Cup squad of Paraguay (GK, club printed 'Nacional'). Birth from the en.wikipedia squads page."
+    "notes": "R-112: 1930 World Cup squad of Paraguay (GK, club printed 'Nacional'). Birth from the en.wikipedia squads page. Merged duplicate modesto-denis-1865. Paraguay XI 1926 (albicelestes). Wikidata gives 9 Mar 1901 and 15 Jun 1898: placeholder year kept."
   },
   {
     "id": "eusebio-diaz-1898",
@@ -108045,9 +107991,11 @@
     "country": "paraguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2697476",
+      "https://albicelestes.com/1929/argentina-paraguay"
     ],
-    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Libertad'). Birth from the en.wikipedia squads page."
+    "notes": "R-112: 1930 World Cup squad of Paraguay (FW, club printed 'Libertad'). Birth from the en.wikipedia squads page. Merged duplicate lino-nessi-1865. Paraguay XI 1926 and 1929; scored v Peru (10) in 1929. Wikidata gives 23 Sep 1905 and 1 Jan 1904: placeholder year kept."
   },
   {
     "id": "quiterio-olmedo-1901",
@@ -108406,9 +108354,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q32191",
+      "https://albicelestes.com/1927/argentina-bolivia"
     ],
-    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Racing'). Birth from the en.wikipedia squads page."
+    "notes": "R-112: 1928 Olympic squad of Argentina (club printed 'Racing'). Birth from the en.wikipedia squads page. Merged duplicate pedro-ochoa-1865. Racing Club (albicelestes: Pedro Ochoa); v Bolivia 1927. Wikidata gives two birth dates in different years (22 Feb 1900 and 22 Feb 1908): placeholder year kept."
   },
   {
     "id": "raimundo-orsi-1901",
@@ -108498,9 +108448,11 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q2357471",
+      "https://albicelestes.com/1927/argentina-uruguay-2"
     ],
-    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Montevideo Wanderers'). Birth from the en.wikipedia squads page."
+    "notes": "R-112: 1928 Olympic squad of Uruguay (club printed 'Montevideo Wanderers'). Birth from the en.wikipedia squads page. Merged duplicate roberto-figueroa-1865. Top scorer of the 1927 Copa América (4 goals: 49 v Peru, 19, 67, 69 v Bolivia). Wikidata gives 20 Mar 1904 and 20 Mar 1906: placeholder year kept."
   },
   {
     "id": "john-langenus-1891",
@@ -109630,19 +109582,6 @@
     "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; v Bolivia 1927. Wikidata has 1 Jan 1902: year only."
   },
   {
-    "id": "pedro-ochoa-1865",
-    "firstName": "Pedro",
-    "lastName": "Ochoa",
-    "born": "1865",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q32191",
-      "https://albicelestes.com/1927/argentina-bolivia"
-    ],
-    "notes": "Racing Club (albicelestes: Pedro Ochoa); v Bolivia 1927. Wikidata gives two birth dates in different years (22 Feb 1900 and 22 Feb 1908): placeholder year kept."
-  },
-  {
     "id": "benjamin-delgado-1897",
     "firstName": "Benjamin",
     "lastName": "Delgado",
@@ -109655,19 +109594,6 @@
       "https://albicelestes.com/1926/argentina-paraguay-3"
     ],
     "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Boca Juniors; scored 43 v Bolivia and 40, 42 v Paraguay at the 1926 Copa América."
-  },
-  {
-    "id": "roberto-figueroa-1865",
-    "firstName": "Roberto",
-    "lastName": "Figueroa",
-    "born": "1865",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q2357471",
-      "https://albicelestes.com/1927/argentina-uruguay-2"
-    ],
-    "notes": "Top scorer of the 1927 Copa América (4 goals: 49 v Peru, 19, 67, 69 v Bolivia). Wikidata gives 20 Mar 1904 and 20 Mar 1906: placeholder year kept."
   },
   {
     "id": "juan-pedro-arremon-1899",
@@ -109722,19 +109648,6 @@
     "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Scored v Bolivia (43) at the 1927 Copa América. Wikidata has 1 Jan 1899: year only."
   },
   {
-    "id": "lino-nessi-1865",
-    "firstName": "Lino",
-    "lastName": "Nessi",
-    "born": "1865",
-    "country": "paraguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q2697476",
-      "https://albicelestes.com/1929/argentina-paraguay"
-    ],
-    "notes": "Paraguay XI 1926 and 1929; scored v Peru (10) in 1929. Wikidata gives 23 Sep 1905 and 1 Jan 1904: placeholder year kept."
-  },
-  {
     "id": "manuel-fleitas-solich-1900",
     "firstName": "Manuel",
     "lastName": "Fleitas Solich",
@@ -109746,19 +109659,6 @@
       "https://albicelestes.com/1926/argentina-paraguay-3"
     ],
     "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Scored a penalty v Uruguay (58) at the 1926 Copa América."
-  },
-  {
-    "id": "modesto-denis-1865",
-    "firstName": "Modesto",
-    "lastName": "Denis",
-    "born": "1865",
-    "country": "paraguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q2479930",
-      "https://albicelestes.com/1926/argentina-paraguay-3"
-    ],
-    "notes": "Paraguay XI 1926 (albicelestes). Wikidata gives 9 Mar 1901 and 15 Jun 1898: placeholder year kept."
   },
   {
     "id": "cliff-bastin-1912",
@@ -135267,9 +135167,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q3805562"
+      "https://www.wikidata.org/wiki/Q3805562",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
     ],
-    "notes": "R-134: birth 1893-11-14, birthplace Hayle from Wikidata Q3805562 (exact English label, footballer, club in his club list unless noted below). Millwall manager."
+    "notes": "R-134: birth 1893-11-14, birthplace Hayle from Wikidata Q3805562 (exact English label, footballer, club in his club list unless noted below). Millwall manager. Merged duplicate jack-cock-1865. R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
   {
     "id": "joe-smith-1889-2",
@@ -173892,22 +173793,6 @@
     "notes": "R-163: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (Clyde right-back); named in: press-1955-0423-scottish-cup-final-clyde-celtic; press-1958-0426-scottish-cup-final-clyde-hibernian. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "archie-robertson-1865",
-    "firstName": "Archie",
-    "lastName": "Robertson",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.londonhearts.com/scotland/games/19550504.html",
-      "https://www.londonhearts.com/scotland/games/19550519.html",
-      "https://www.londonhearts.com/scotland/games/19550529.html",
-      "https://en.wikipedia.org/wiki/1955_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/1958_Scottish_Cup_final"
-    ],
-    "notes": "R-163: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (Clyde inside-right); named in: press-1955-0504-scotland-v-portugal; press-1955-0519-austria-v-scotland; press-1955-0529-hungary-v-scotland; press-1955-0423-scottish-cup-final-clyde-celtic; press-1958-0426-scottish-cup-final-clyde-hibernian. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
-  },
-  {
     "id": "alfie-conn-1865",
     "firstName": "Alfie",
     "lastName": "Conn",
@@ -182512,9 +182397,14 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads",
+      "https://www.londonhearts.com/scotland/games/19550504.html",
+      "https://www.londonhearts.com/scotland/games/19550519.html",
+      "https://www.londonhearts.com/scotland/games/19550529.html",
+      "https://en.wikipedia.org/wiki/1955_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1958_Scottish_Cup_final"
     ],
-    "notes": "R-167: 1958 World Cup squad (shirt 20, Scotland); birth date as printed on the squads page, caps and club as printed."
+    "notes": "R-167: 1958 World Cup squad (shirt 20, Scotland); birth date as printed on the squads page, caps and club as printed. Merged duplicate archie-robertson-1865. R-163: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (Clyde inside-right); named in: press-1955-0504-scotland-v-portugal; press-1955-0519-austria-v-scotland; press-1955-0529-hungary-v-scotland; press-1955-0423-scottish-cup-final-clyde-celtic; press-1958-0426-scottish-cup-final-clyde-hibernian. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "orvar-bergmark-1930",
@@ -183450,9 +183340,13 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads",
+      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
     ],
-    "notes": "R-167: 1958 World Cup squad (shirt 15, Brazil); birth date as printed on the squads page, caps and club as printed."
+    "notes": "R-167: 1958 World Cup squad (shirt 15, Brazil); birth date as printed on the squads page, caps and club as printed. Merged duplicate orlando-1865-2. R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder). Merged duplicate orlando-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "joel-antonio-martins-1931",
@@ -194703,9 +194597,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q10308171"
+      "https://www.wikidata.org/wiki/Q10308171",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-176: birth 1929-05-05 from Wikidata Q10308171 (exact English label 'Jorge Maldonado', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Jorge Maldonado. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1929-05-05 from Wikidata Q10308171 (exact English label 'Jorge Maldonado', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Jorge Maldonado. Country as the team's country (nationality not read). Merged duplicate jorge-maldonado-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "josip-pirmajer-1944",
@@ -195076,9 +194973,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q10326478",
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-176: birth 1937-10-20 from Wikidata Q10326478 (exact English label 'Mario Rodríguez', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Mario Rodríguez. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-176: birth 1937-10-20 from Wikidata Q10326478 (exact English label 'Mario Rodríguez', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Mario Rodríguez. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate mario-rodriguez-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "mario-trebbi-1939",
@@ -195112,9 +195012,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q6844684"
+      "https://www.wikidata.org/wiki/Q6844684",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
     ],
-    "notes": "R-176: birth 1943-05-17 from Wikidata Q6844684 (exact English label 'Miguel Mori', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Miguel Mori. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1943-05-17 from Wikidata Q6844684 (exact English label 'Miguel Mori', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Miguel Mori. Country as the team's country (nationality not read). Merged duplicate miguel-mori-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, play-off; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "miguel-angel-santoro-1942",
@@ -195230,9 +195133,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q21208957"
+      "https://www.wikidata.org/wiki/Q21208957",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-176: birth 1941-07-24 from Wikidata Q21208957 (exact English label 'Pedro Prospitti', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Pedro Prospitti. Country as the team's country (nationality not read)."
+    "notes": "R-176: birth 1941-07-24 from Wikidata Q21208957 (exact English label 'Pedro Prospitti', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Pedro Prospitti. Country as the team's country (nationality not read). Merged duplicate pedro-prospitti-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "pedro-zaballa-1938",
@@ -195352,9 +195258,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q610064",
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-176: birth 1941-01-01 from Wikidata Q610064 (exact English label 'Raúl Bernao', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Wikidata prints two birth dates one day apart (1941-11-04 and 1941-11-05): staged as 1941-01-01 with this note. Printed in the XI as Raúl Bernao. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-176: birth 1941-01-01 from Wikidata Q610064 (exact English label 'Raúl Bernao', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Wikidata prints two birth dates one day apart (1941-11-04 and 1941-11-05): staged as 1941-01-01 with this note. Printed in the XI as Raúl Bernao. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate raul-bernao-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "raul-decaria-club-atletico-independiente-1865",
@@ -195401,9 +195310,12 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q2096033",
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-176: birth 1935-04-25 from Wikidata Q2096033 (exact English label 'Roberto Ferreiro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Roberto Ferreiro. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-176: birth 1935-04-25 from Wikidata Q2096033 (exact English label 'Roberto Ferreiro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Roberto Ferreiro. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate roberto-ferreiro-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "rodri-fc-barcelona-1865",
@@ -195619,37 +195531,9 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "orlando-1865",
-    "firstName": "",
-    "lastName": "Orlando",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "elgar-baeza-1865",
     "firstName": "Elgar",
     "lastName": "Baeza",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "luis-ramos-1865",
-    "firstName": "Luis",
-    "lastName": "Ramos",
     "born": "1865-01-01",
     "country": "uruguay",
     "confidence": "placeholder",
@@ -195689,20 +195573,6 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "jose-urruzmendi-1865",
-    "firstName": "José",
-    "lastName": "Urruzmendi",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "hector-zerrillo-1865",
     "firstName": "Héctor",
     "lastName": "Zerrillo",
@@ -195731,48 +195601,6 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "roberto-ferreiro-1865",
-    "firstName": "Roberto",
-    "lastName": "Ferreiro",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "jorge-maldonado-1865",
-    "firstName": "Jorge",
-    "lastName": "Maldonado",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "raul-bernao-1865",
-    "firstName": "Raúl",
-    "lastName": "Bernao",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "luis-suarez-1865",
     "firstName": "Luis",
     "lastName": "Suárez",
@@ -195787,51 +195615,9 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "mario-rodriguez-1865",
-    "firstName": "Mario",
-    "lastName": "Rodríguez",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "raul-savoy-1865",
-    "firstName": "Raúl",
-    "lastName": "Savoy",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "juan-c-guzman-1865",
     "firstName": "Juan C.",
     "lastName": "Guzmán",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, second leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "pedro-prospitti-1865",
-    "firstName": "Pedro",
-    "lastName": "Prospitti",
     "born": "1865-01-01",
     "country": "argentina",
     "confidence": "placeholder",
@@ -195977,34 +195763,6 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "miguel-mori-1865",
-    "firstName": "Miguel",
-    "lastName": "Mori",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, play-off; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "nelson-diaz-1865",
-    "firstName": "Nelson",
-    "lastName": "Díaz",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "j-carlos-guzman-1865",
     "firstName": "J. Carlos",
     "lastName": "Guzmán",
@@ -196092,34 +195850,6 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate)."
-  },
-  {
-    "id": "jorge-solari-1865",
-    "firstName": "Jorge",
-    "lastName": "Solari",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "ermindo-onega-1865",
-    "firstName": "Ermindo",
-    "lastName": "Onega",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "juan-lallana-1865",
@@ -196293,18 +196023,6 @@
     "sources": [
       "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965",
       "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "orlando-1865-2",
-    "firstName": "",
-    "lastName": "Orlando",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://pt.wikipedia.org/wiki/Ta%C3%A7a_Brasil_de_1965"
     ],
     "notes": "R-177: printed in the XI/substitutes of the Taça Brasil 1965 final; no birth printed on the pages read (placeholder)."
   },
@@ -196616,9 +196334,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Chacarita Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate raul-savoy-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "jose-ricardo-vasquez-1940",
@@ -199548,9 +199269,12 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 8), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 8), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate jose-urruzmendi-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "nelson-diaz-1942",
@@ -199560,9 +199284,12 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
     ],
-    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 13), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 13), club as printed 'Peñarol'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate nelson-diaz-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "luis-ubina-1940",
@@ -199608,9 +199335,12 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 20), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 20), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate luis-ramos-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "victor-esparrago-1944",
@@ -199673,18 +199403,6 @@
     "notes": "R-179: 1966 World Cup squad of Argentina (shirt 6), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "jose-omar-pastoriza-1942",
-    "firstName": "José Omar",
-    "lastName": "Pastoriza",
-    "born": "1942-05-23",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 11), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
-  },
-  {
     "id": "nelson-lopez-1941",
     "firstName": "Nelson",
     "lastName": "López",
@@ -199716,9 +199434,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
     ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 15), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 15), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate jorge-solari-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "luis-artime-1938",
@@ -199740,9 +199461,12 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
     ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 20), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 20), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate ermindo-onega-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "oscar-mas-1946",
@@ -200322,9 +200046,12 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1969"
     ],
-    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 12), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for.",
+    "notes": "R-179: 1966 World Cup squad of Brazil (shirt 12), club as printed 'Botafogo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate manga-1865-2. R-184: printed in Copa Libertadores 1969 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed).",
     "knownAs": "Manga"
   },
   {
@@ -206047,20 +205774,6 @@
     "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
-    "id": "juan-mujica-1865",
-    "firstName": "Juan",
-    "lastName": "Mujica",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
     "id": "julio-montero-castillo-1944",
     "firstName": "Julio",
     "lastName": "Montero Castillo",
@@ -206101,20 +205814,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
     ],
     "notes": "R-184: printed in Copa Libertadores 1967 final, play-off (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "julio-morales-1865",
-    "firstName": "Julio",
-    "lastName": "Morales",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "rodolfo-fucceneco-1865",
@@ -206297,20 +205996,6 @@
       "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
     ],
     "notes": "R-184: printed in Copa Libertadores 1968 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
-  },
-  {
-    "id": "manga-1865-2",
-    "firstName": "",
-    "lastName": "Manga",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1969"
-    ],
-    "notes": "R-184: printed in Copa Libertadores 1969 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "atilio-ancheta-1948",
@@ -208823,9 +208508,12 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
     ],
-    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 6), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 6), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate juan-mujica-1865. R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "julio-morales-1945",
@@ -208835,9 +208523,12 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
     ],
-    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 11), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-186: 1970 World Cup squad of Uruguay (shirt 11), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate julio-morales-1865. R-184: printed in Copa Libertadores 1967 final, play-off; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
     "id": "hector-santos-1944",
@@ -211888,18 +211579,6 @@
     "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record by the printed name; listed as the printed name only (Celtic). Named in: press-1972-0506-scottish-cup-final-celtic-hibernian; press-1973-0505-scottish-cup-final-rangers-celtic; press-1974-0504-scottish-cup-final-celtic-dundee-united; press-1972-0913-european-cup-r1-celtic-rosenborg. Country is the nation of his club or national side in the matches printed."
   },
   {
-    "id": "andy-gray-1865",
-    "firstName": "Andy",
-    "lastName": "Gray",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
-    ],
-    "notes": "R-192: birth not staged (placeholder 1865): Wikidata has Andy Gray (b. 1955, Aston Villa, Everton, Rangers...) but the six clubs returned do not show Dundee United; listed as the printed name only (Dundee United). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united. Country is the nation of his club or national side in the matches printed."
-  },
-  {
     "id": "ian-scott-1865",
     "firstName": "Ian",
     "lastName": "Scott",
@@ -212034,19 +211713,6 @@
       "https://en.wikipedia.org/wiki/1972_European_Cup_Winners%27_Cup_final"
     ],
     "notes": "R-192: birth not staged (placeholder 1865): no Wikidata record by the printed name; the older alfie-conn-1865 is Alfie Conn Snr of Hearts; listed as the printed name only (Rangers). Named in: press-1973-0505-scottish-cup-final-rangers-celtic; press-1970-1024-scottish-league-cup-final-rangers-celtic; press-1972-0524-cup-winners-cup-final-rangers-dynamo-moscow. Country is the nation of his club or national side in the matches printed."
-  },
-  {
-    "id": "george-stewart-1865-4",
-    "firstName": "George",
-    "lastName": "Stewart",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
-      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
-    ],
-    "notes": "R-192: birth not staged (placeholder 1865): two Wikidata George Stewarts list Dundee (b. 1927, b. 1947): not told apart; listed as the printed name only (Dundee). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic. Country is the nation of his club or national side in the matches printed."
   },
   {
     "id": "charlie-george-1950",
@@ -213928,19 +213594,6 @@
     "notes": "R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
   },
   {
-    "id": "juan-masnik-1865",
-    "firstName": "Juan",
-    "lastName": "Masnik",
-    "born": "1865-01-01",
-    "country": "uruguay",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
-    ],
-    "notes": "R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
-  },
-  {
     "id": "juan-carlos-mamelli-1948",
     "firstName": "Juan Carlos",
     "lastName": "Mamelli",
@@ -214133,9 +213786,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
     ],
-    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg. Merged duplicate jose-omar-pastoriza-1942. R-179: 1966 World Cup squad of Argentina (shirt 11), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "miguel-angel-raimondo-1943",
@@ -214634,19 +214288,6 @@
     "id": "piau-1865",
     "firstName": "",
     "lastName": "Piau",
-    "born": "1865-01-01",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
-    ],
-    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
-  },
-  {
-    "id": "chicao-1865",
-    "firstName": "",
-    "lastName": "Chicão",
     "born": "1865-01-01",
     "country": "brazil",
     "confidence": "placeholder",
@@ -216317,9 +215958,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics"
+      "https://en.wikipedia.org/wiki/Football_at_the_1972_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 5, midfielder), club as printed 'Legia Warsaw'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged."
+    "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 5, midfielder), club as printed 'Legia Warsaw'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. Merged duplicate lesaw-cmikiewicz-1948. R-195: 1974 FIFA World Cup squad of Poland (shirt 11), club as printed 'Legia Warsaw'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
   },
   {
     "id": "jerzy-gorgon-1949",
@@ -218331,9 +217973,11 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
     ],
-    "notes": "R-195: 1974 FIFA World Cup squad of Uruguay (shirt 3), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+    "notes": "R-195: 1974 FIFA World Cup squad of Uruguay (shirt 3), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page. Merged duplicate juan-masnik-1865. R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
   },
   {
     "id": "fernando-morena-1952",
@@ -218562,18 +218206,6 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-195: 1974 FIFA World Cup squad of Poland (shirt 10), club as printed 'Wisła Kraków'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
-  },
-  {
-    "id": "lesaw-cmikiewicz-1948",
-    "firstName": "Lesław",
-    "lastName": "Ćmikiewicz",
-    "born": "1948-08-25",
-    "country": "poland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-195: 1974 FIFA World Cup squad of Poland (shirt 11), club as printed 'Legia Warsaw'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
   },
   {
     "id": "henryk-kasperczak-1946",
@@ -220328,9 +219960,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q516216",
-      "https://en.wikipedia.org/wiki/1977_Football_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1977_Football_League_Cup_final",
+      "https://en.wikipedia.org/wiki/1974_Scottish_Cup_final"
     ],
-    "notes": "R-198: birth 1955-11-30 from Wikidata Q516216 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa 1976-77). Country is the nation of his club or national side (nationality not read). Seen at: Aston Villa 1976-77."
+    "notes": "R-198: birth 1955-11-30 from Wikidata Q516216 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa 1976-77). Country is the nation of his club or national side (nationality not read). Seen at: Aston Villa 1976-77. Merged duplicate andy-gray-1865. R-192: birth not staged (placeholder 1865): Wikidata has Andy Gray (b. 1955, Aston Villa, Everton, Rangers...) but the six clubs returned do not show Dundee United; listed as the printed name only (Dundee United). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united. Country is the nation of his club or national side in the matches printed."
   },
   {
     "id": "gordon-cowans-1958",
@@ -224089,19 +223722,6 @@
       "https://en.wikipedia.org/wiki/1977_UEFA_Cup_final"
     ],
     "notes": "R-201: named in the XI/substitutes of athletic-club 1976-77 (press-1977-0518-uefa-cup-final-1976-77-juventus-v-athletic-bilbao); country is the nation of his club (nationality not read). Birth 1950-01-21 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding a club the page places him at."
-  },
-  {
-    "id": "dani-1865",
-    "firstName": "",
-    "lastName": "Dani",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Dani",
-      "https://en.wikipedia.org/wiki/1977_UEFA_Cup_final"
-    ],
-    "notes": "R-201: named in the XI/substitutes of athletic-club 1976-77 (press-1977-0518-uefa-cup-final-1976-77-juventus-v-athletic-bilbao); no birth year found, 1865 is a placeholder (Burnley precedent); no usable Wikidata row for the label (two rows born 1993 and 2001)."
   },
   {
     "id": "jose-ignacio-churruca-1865",
@@ -228038,9 +227658,11 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
     ],
-    "notes": "R-202: 1978 FIFA World Cup squad of Brazil (shirt 21), club as printed 'São Paulo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page.",
+    "notes": "R-202: 1978 FIFA World Cup squad of Brazil (shirt 21), club as printed 'São Paulo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page. Merged duplicate chicao-1865. R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints).",
     "knownAs": "Chicão"
   },
   {
@@ -228124,9 +227746,11 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Dani",
+      "https://en.wikipedia.org/wiki/1977_UEFA_Cup_final"
     ],
-    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 7), club as printed 'Athletic Bilbao'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page.",
+    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 7), club as printed 'Athletic Bilbao'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page. Merged duplicate dani-1865. R-201: named in the XI/substitutes of athletic-club 1976-77 (press-1977-0518-uefa-cup-final-1976-77-juventus-v-athletic-bilbao); no birth year found, 1865 is a placeholder (Burnley precedent); no usable Wikidata row for the label (two rows born 1993 and 2001).",
     "knownAs": "Dani"
   },
   {
@@ -228204,9 +227828,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1981_European_Cup_final"
     ],
-    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 13), club as printed 'Real Madrid'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page.",
+    "notes": "R-202: 1978 FIFA World Cup squad of Spain (shirt 13), club as printed 'Real Madrid'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page. Merged duplicate miguel-angel-1865. R-204: Miguel Ángel in an XI or squad printed on https://en.wikipedia.org/wiki/1981_European_Cup_final (Real Madrid 1980-81); no Wikidata footballer with this exact label and a club list holding the club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read). Seen at: Real Madrid 1980-81.",
     "knownAs": "Miguel Ángel"
   },
   {
@@ -230391,18 +230016,6 @@
     "notes": "R-204: birth 1959-01-31 from Wikidata Q3751032 (exact English label, footballer, a club of the match in his Wikidata club list: Real Madrid). Country is the nation of his club or national side (nationality not read). Seen at: Real Madrid 1980-81."
   },
   {
-    "id": "miguel-angel-1865",
-    "firstName": "",
-    "lastName": "Miguel Ángel",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1981_European_Cup_final"
-    ],
-    "notes": "R-204: Miguel Ángel in an XI or squad printed on https://en.wikipedia.org/wiki/1981_European_Cup_final (Real Madrid 1980-81); no Wikidata footballer with this exact label and a club list holding the club the page places him at was returned: 1865 placeholder (Burnley precedent). Country as the team's country (nationality not read). Seen at: Real Madrid 1980-81."
-  },
-  {
     "id": "francisco-garcia-hernandez-1954",
     "firstName": "Francisco",
     "lastName": "García Hernández",
@@ -231639,9 +231252,11 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q5544854",
       "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+      "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/1973%E2%80%9374_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/1973_Scottish_League_Cup_final"
     ],
-    "notes": "R-205: born 1947-08-29 per Wikidata Q5544854 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+    "notes": "R-205: born 1947-08-29 per Wikidata Q5544854 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian. Merged duplicate george-stewart-1865-4. R-192: birth not staged (placeholder 1865): two Wikidata George Stewarts list Dundee (b. 1927, b. 1947): not told apart; listed as the printed name only (Dundee). Named in: press-1973-1215-scottish-league-cup-final-dundee-celtic. Country is the nation of his club or national side in the matches printed."
   },
   {
     "id": "jim-leighton-1958",
@@ -233153,21 +232768,6 @@
     "notes": "R-206: birth from Wikidata (exact label, footballer, the club list holds Club Atlético Peñarol, the club the match page places him at; date as printed). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1982 final, first leg, Copa Libertadores 1982 final, second leg, Intercontinental Cup 1982."
   },
   {
-    "id": "mario-soto-1865",
-    "firstName": "Mario",
-    "lastName": "Soto",
-    "born": "1865",
-    "country": "chile",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores_Finals"
-    ],
-    "notes": "R-206: placeholder birth 1865 (no usable Wikidata match for the exact name with the club; the XI pages print no births). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1981 final, play-off, Copa Libertadores 1982 final, first leg, Copa Libertadores 1982 final, second leg."
-  },
-  {
     "id": "mark-jones-villa-1865",
     "firstName": "Mark",
     "lastName": "Jones",
@@ -233906,18 +233506,6 @@
     "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Barcelona 1978-79."
   },
   {
-    "id": "tente-sanchez-1865",
-    "firstName": "Tente",
-    "lastName": "Sánchez",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1979_European_Cup_Winners%27_Cup_final"
-    ],
-    "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Barcelona 1978-79."
-  },
-  {
     "id": "lobo-carrasco-1959",
     "firstName": "Lobo",
     "lastName": "Carrasco",
@@ -234583,18 +234171,6 @@
       "https://en.wikipedia.org/wiki/1979_UEFA_Cup_final"
     ],
     "notes": "R-207: birth 1957-09-05 from Wikidata Q372928 (exact English label, footballer, club list holds Borussia Mönchengladbach which the page places him at). Country is the nation of his club (nationality not read). Seen at: Borussia Mönchengladbach 1978-79."
-  },
-  {
-    "id": "lothar-matthaus-1865",
-    "firstName": "Lothar",
-    "lastName": "Matthäus",
-    "born": "1865",
-    "country": "germany",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1980_UEFA_Cup_final"
-    ],
-    "notes": "R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Borussia Mönchengladbach 1979-80."
   },
   {
     "id": "harald-nickel-1953",
@@ -236887,9 +236463,13 @@
     "country": "chile",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1981_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1982_Copa_Libertadores_Finals"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Chile (shirt 10, DF, club Cobreloa; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Chile (shirt 10, DF, club Cobreloa; birth date as printed on the squads page). Country = the national team. Merged duplicate mario-soto-1865. R-206: placeholder birth 1865 (no usable Wikidata match for the exact name with the club; the XI pages print no births). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1981 final, play-off, Copa Libertadores 1982 final, first leg, Copa Libertadores 1982 final, second leg."
   },
   {
     "id": "gustavo-moscoso-1955",
@@ -237079,9 +236659,10 @@
     "country": "germany",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1980_UEFA_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of West Germany (shirt 18, MF, club Borussia Mönchengladbach; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of West Germany (shirt 18, MF, club Borussia Mönchengladbach; birth date as printed on the squads page). Country = the national team. Merged duplicate lothar-matthaus-1865. R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Borussia Mönchengladbach 1979-80."
   },
   {
     "id": "bernd-franke-1948",
@@ -238479,9 +238060,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1979_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-209: 1982 FIFA World Cup squad of Spain (shirt 16, MF, club Barcelona; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-209: 1982 FIFA World Cup squad of Spain (shirt 16, MF, club Barcelona; birth date as printed on the squads page). Country = the national team. Merged duplicate tente-sanchez-1865. R-207: printed in a lineup on the source page; no matching Wikidata row whose club list holds the club (or name not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: Barcelona 1978-79."
   },
   {
     "id": "ricardo-gallego-1959",
@@ -242254,18 +241836,6 @@
     "notes": "R-212: named in a staged R-212 Celtic line-up; the Wikidata query returned no birth under this exact name, so 1865 is a placeholder (Burnley precedent). Country set from the club."
   },
   {
-    "id": "adrian-bumbescu-1865",
-    "firstName": "Adrian",
-    "lastName": "Bumbescu",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q372707 (b. 1960-02-23) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
-  },
-  {
     "id": "adrian-domenech-1959",
     "firstName": "Adrián",
     "lastName": "Domenech",
@@ -242816,18 +242386,6 @@
     "notes": "R-213: birth 1954-01-27 from Wikidata Q540382 (exact English label, footballer, the club list holds Club Atlético Independiente, the club the match page places him at; date as printed). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1984; Copa Libertadores 1984 final, first leg; Copa Libertadores 1984 final, second leg."
   },
   {
-    "id": "ilie-barbulescu-1865",
-    "firstName": "Ilie",
-    "lastName": "Bărbulescu",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q162994 (b. 1957-06-24) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
-  },
-  {
     "id": "joao-marcos-1953",
     "firstName": "João",
     "lastName": "Marcos",
@@ -243042,18 +242600,6 @@
     "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at. Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Copa Libertadores 1985 final, second leg; Copa Libertadores 1985 final play-off; Copa Libertadores 1986 final, first leg; Copa Libertadores 1986 final, second leg."
   },
   {
-    "id": "lucian-balan-1865",
-    "firstName": "Lucian",
-    "lastName": "Bălan",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q786470 (b. 1959-06-25) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
-  },
-  {
     "id": "luis-carlos-1865",
     "firstName": "Luís",
     "lastName": "Carlos",
@@ -243178,18 +242724,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-213: birth 1960-06-30 from Wikidata Q6844723 (exact English label, footballer, the club list holds Club Atlético Peñarol, the club the match page places him at; date as printed). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Copa Libertadores 1983 final, first leg."
-  },
-  {
-    "id": "mihail-majearu-1865",
-    "firstName": "Mihail",
-    "lastName": "Majearu",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q537451 (b. 1960-07-15) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "miodrag-belodedici-1964",
@@ -243480,18 +243014,6 @@
     "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at. Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Copa Libertadores 1984 final, first leg; Copa Libertadores 1984 final, second leg."
   },
   {
-    "id": "stefan-iovan-1865",
-    "firstName": "Ștefan",
-    "lastName": "Iovan",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q397112 (b. 1960-08-23) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
-  },
-  {
     "id": "stefano-pioli-1965",
     "firstName": "Stefano",
     "lastName": "Pioli",
@@ -243518,18 +243040,6 @@
       "https://en.wikipedia.org/wiki/1984_Copa_Libertadores_Finals"
     ],
     "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at. Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1983; Copa Libertadores 1983 final; Copa Libertadores 1984 final."
-  },
-  {
-    "id": "tudorel-stoica-1865",
-    "firstName": "Tudorel",
-    "lastName": "Stoica",
-    "born": "1865",
-    "country": "romania",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
-    ],
-    "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q596952 (b. 1954-09-07) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "victor-espinoza-america-1865",
@@ -243743,9 +243253,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q397112",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-214: birth 1960-08-23 from Wikidata Q397112 (exact English label \"Ștefan Iovan\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86."
+    "notes": "R-214: birth 1960-08-23 from Wikidata Q397112 (exact English label \"Ștefan Iovan\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86. Merged duplicate stefan-iovan-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q397112 (b. 1960-08-23) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "ilie-barbulescu-1957",
@@ -243756,9 +243267,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q162994",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-214: birth 1957-06-24 from Wikidata Q162994 (exact English label \"Ilie Bărbulescu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86."
+    "notes": "R-214: birth 1957-06-24 from Wikidata Q162994 (exact English label \"Ilie Bărbulescu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86. Merged duplicate ilie-barbulescu-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q162994 (b. 1957-06-24) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "adrian-bumbescu-1960",
@@ -243769,9 +243281,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q372707",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-214: birth 1960-02-23 from Wikidata Q372707 (exact English label \"Adrian Bumbescu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86."
+    "notes": "R-214: birth 1960-02-23 from Wikidata Q372707 (exact English label \"Adrian Bumbescu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86. Merged duplicate adrian-bumbescu-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q372707 (b. 1960-02-23) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "lucian-balan-1959",
@@ -243782,9 +243295,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q786470",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-214: birth 1959-06-25 from Wikidata Q786470 (exact English label \"Lucian Bălan\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86."
+    "notes": "R-214: birth 1959-06-25 from Wikidata Q786470 (exact English label \"Lucian Bălan\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86. Merged duplicate lucian-balan-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q786470 (b. 1959-06-25) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "mihail-majearu-1960",
@@ -243795,9 +243309,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q537451",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-214: birth 1960-07-15 from Wikidata Q537451 (exact English label \"Mihail Majearu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86."
+    "notes": "R-214: birth 1960-07-15 from Wikidata Q537451 (exact English label \"Mihail Majearu\", footballer, club list holds a club the page places him at: steaua-bucuresti). Country is the nation of his club (nationality not read). Seen at: steaua-bucuresti 1985-86. Merged duplicate mihail-majearu-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q537451 (b. 1960-07-15) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "laszlo-boloni-1953",
@@ -244057,30 +243572,6 @@
     "notes": "R-214: birth 1962-03-19 from Wikidata Q1356054 (exact English label \"Ivan Yaremchuk\", footballer, club list holds a club the page places him at: dynamo-kyiv). Country is the nation of his club (nationality not read). Seen at: dynamo-kyiv 1985-86. R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 7, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "pavel-yakovenko-1865",
-    "firstName": "Pavel",
-    "lastName": "Yakovenko",
-    "born": "1865",
-    "country": "russia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
-    ],
-    "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: dynamo-kyiv 1985-86."
-  },
-  {
-    "id": "aleksandr-zavarov-1865",
-    "firstName": "Aleksandr",
-    "lastName": "Zavarov",
-    "born": "1865",
-    "country": "russia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
-    ],
-    "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: dynamo-kyiv 1985-86."
-  },
-  {
     "id": "igor-belanov-1960",
     "firstName": "Igor",
     "lastName": "Belanov",
@@ -244089,9 +243580,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q311410",
-      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
+      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final",
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
     ],
-    "notes": "R-214: birth 1960-09-25 from Wikidata Q311410 (exact English label \"Igor Belanov\", footballer, club list holds a club the page places him at: dynamo-kyiv). Country is the nation of his club (nationality not read). Seen at: dynamo-kyiv 1985-86."
+    "notes": "R-214: birth 1960-09-25 from Wikidata Q311410 (exact English label \"Igor Belanov\", footballer, club list holds a club the page places him at: dynamo-kyiv). Country is the nation of his club (nationality not read). Seen at: dynamo-kyiv 1985-86. Merged duplicate ihor-belanov-1960. R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 19, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team."
   },
   {
     "id": "andrey-bal-1865",
@@ -244202,18 +243694,6 @@
       "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
     ],
     "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: athletic-club-de-madrid 1985-86; athletic-club-de-madrid 1984-85."
-  },
-  {
-    "id": "jorge-da-silva-1865",
-    "firstName": "Jorge",
-    "lastName": "da Silva",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
-    ],
-    "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: athletic-club-de-madrid 1985-86."
   },
   {
     "id": "jesus-landaburu-1955",
@@ -245287,18 +244767,6 @@
     "notes": "R-214: birth 1959-04-13 from Wikidata Q16568999 (exact English label \"Francisco Güerri\", footballer, club list holds a club the page places him at: real-zaragoza). Country is the nation of his club (nationality not read). Seen at: real-zaragoza 1985-86."
   },
   {
-    "id": "juan-senor-1865",
-    "firstName": "Juan",
-    "lastName": "Señor",
-    "born": "1865",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final"
-    ],
-    "notes": "R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: real-zaragoza 1985-86."
-  },
-  {
     "id": "pedro-herrera-1865",
     "firstName": "Pedro",
     "lastName": "Herrera",
@@ -245586,9 +245054,10 @@
     "country": "russia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 9, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 9, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team. Merged duplicate aleksandr-zavarov-1865. R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: dynamo-kyiv 1985-86."
   },
   {
     "id": "alemao-1961",
@@ -246097,18 +245566,6 @@
       "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
     ],
     "notes": "R-215: 1986 FIFA World Cup squad of Argentina (shirt 20, club Boca Juniors, Argentina; birth date as printed on the squads page). Country = the national team."
-  },
-  {
-    "id": "casagrande-1963",
-    "firstName": "",
-    "lastName": "Casagrande",
-    "born": "1963-04-15",
-    "country": "brazil",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Brazil (shirt 8, club Corinthians, Brazil; birth date as printed on the squads page). Country = the national team."
   },
   {
     "id": "celso-otero-1958",
@@ -247003,18 +246460,6 @@
     "notes": "R-215: 1986 FIFA World Cup squad of Canada (shirt 10, club Seraing, Belgium; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "ihor-belanov-1960",
-    "firstName": "Ihor",
-    "lastName": "Belanov",
-    "born": "1960-09-25",
-    "country": "russia",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 19, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team."
-  },
-  {
     "id": "iliya-dyakov-1963",
     "firstName": "Iliya",
     "lastName": "Dyakov",
@@ -247322,9 +246767,10 @@
     "country": "uruguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Uruguay (shirt 9, club Atlético Madrid, Spain; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Uruguay (shirt 9, club Atlético Madrid, Spain; birth date as printed on the squads page). Country = the national team. Merged duplicate jorge-da-silva-1865. R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: athletic-club-de-madrid 1985-86."
   },
   {
     "id": "jose-antonio-1865",
@@ -247478,9 +246924,10 @@
     "country": "spain",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1986_Copa_del_Rey_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Spain (shirt 7, club Real Zaragoza, Spain; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Spain (shirt 7, club Real Zaragoza, Spain; birth date as printed on the squads page). Country = the national team. Merged duplicate juan-senor-1865. R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: real-zaragoza 1985-86."
   },
   {
     "id": "juan-torales-1956",
@@ -248476,9 +247923,10 @@
     "country": "russia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1986_European_Cup_Winners%27_Cup_final"
     ],
-    "notes": "R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 8, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team."
+    "notes": "R-215: 1986 FIFA World Cup squad of Soviet Union (shirt 8, club Dynamo Kyiv, Soviet Union; birth date as printed on the squads page). Country = the national team. Merged duplicate pavel-yakovenko-1865. R-214: printed in a lineup on the source page; no Wikidata row whose club list holds the club (or the name is not unique), so birth year unknown (1865 placeholder, Burnley precedent). Nationality assumed from his club. Seen at: dynamo-kyiv 1985-86."
   },
   {
     "id": "pedro-pasculli-1960",
@@ -252500,9 +251948,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q596952",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1954-09-07 from Wikidata Q596952 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1954-09-07 from Wikidata Q596952 (exact English label, footballer, the club list holds FCSB, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. Merged duplicate tudorel-stoica-1865. R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at; Wikidata Q596952 (b. 1954-09-07) lists FCSB only (candidate, not accepted). Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Intercontinental Cup 1986."
   },
   {
     "id": "uli-bayerschmidt-1967",
@@ -252555,9 +252004,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q1378124",
       "https://en.wikipedia.org/wiki/1987_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
     ],
-    "notes": "R-219: birth 1963-04-15 from Wikidata Q1378124 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-04-15 from Wikidata Q1378124 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. Merged duplicate casagrande-1963. R-215: 1986 FIFA World Cup squad of Brazil (shirt 8, club Corinthians, Brazil; birth date as printed on the squads page). Country = the national team."
   },
   {
     "id": "wando-1963",
