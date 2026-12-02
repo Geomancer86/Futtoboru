@@ -29,3 +29,11 @@ Not checked against sources, only name matches in other clubs: Samuel Meston and
 1. Season 1901-02 structure (Bristol City, Doncaster first season; Sunderland champions; Blackpool/Stockport; Sheffield United FA Cup 1902; the 1902 meeting).
 2. 1900-01 depth: club heritage sites for Everton, Sunderland, Wolves, Bury, Wednesday, Bolton, Grimsby, Burnley, Middlesbrough (R-43 rule).
 3. Births for the 95 new men (category method).
+
+## Fold (R-74, 2026-12-01)
+- `incoming/R-74/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 95 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1900-01/squads.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
