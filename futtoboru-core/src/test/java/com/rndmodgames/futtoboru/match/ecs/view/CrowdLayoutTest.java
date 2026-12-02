@@ -42,4 +42,17 @@ class CrowdLayoutTest {
         assertEquals(CrowdLayout.groundFill(8000, 0), CrowdLayout.groundFill(8000, CrowdLayout.FALLBACK_CAPACITY), 0,
                 "unknown capacity falls back");
     }
+
+    @Test
+    void neutralVenueUsesTheVenuesCapacity() {
+        com.rndmodgames.futtoboru.data.Stadium home = new com.rndmodgames.futtoboru.data.Stadium();
+        home.setCapacity(5000);
+        com.rndmodgames.futtoboru.data.Stadium venue = new com.rndmodgames.futtoboru.data.Stadium();
+        venue.setCapacity(25000);
+        java.util.function.Function<String, com.rndmodgames.futtoboru.data.Stadium> grounds = id -> venue;
+        assertEquals(25000, CrowdLayout.groundCapacity(true, "oval", grounds, home));
+        assertEquals(5000, CrowdLayout.groundCapacity(false, "oval", grounds, home));
+        assertEquals(5000, CrowdLayout.groundCapacity(true, "oval", id -> null, home), "unknown venue: home ground");
+        assertEquals(0, CrowdLayout.groundCapacity(false, null, grounds, null));
+    }
 }

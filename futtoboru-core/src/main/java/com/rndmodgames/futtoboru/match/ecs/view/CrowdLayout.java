@@ -33,4 +33,18 @@ public final class CrowdLayout {
         double f = groundFill(attendance, capacity);
         return Math.min(FULL[stand], f * SPEED[stand] * FULL[stand]);
     }
+
+    /**
+     * Capacity of the ground the match is played at: the venue's on a neutral ground (cup semi-final or final), else
+     * the home club's; 0 when unknown (as MatchSimulator picks the ground).
+     */
+    public static int groundCapacity(boolean neutral, String venue,
+            java.util.function.Function<String, com.rndmodgames.futtoboru.data.Stadium> grounds,
+            com.rndmodgames.futtoboru.data.Stadium homeGround) {
+        com.rndmodgames.futtoboru.data.Stadium ground = neutral && venue != null ? grounds.apply(venue) : null;
+        if (ground == null || ground.getCapacity() == null) {
+            ground = homeGround;
+        }
+        return ground != null && ground.getCapacity() != null ? ground.getCapacity() : 0;
+    }
 }
