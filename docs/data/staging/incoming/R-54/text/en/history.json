@@ -1,0 +1,47 @@
+{
+  "club": {
+    "royal-arsenal": {
+      "hook": "Munitions workers from Woolwich who in 1893 became the first southern club in the Football League.",
+      "history": [
+        "Workers at the Royal Arsenal armaments factory in Woolwich founded Dial Square in 1886; the club was soon renamed Royal Arsenal. It played on Plumstead Common, at the Sportsman Ground and, from 1888, on the Manor Ground, moved to the Invicta Ground in 1890 and went back to the Manor Ground in 1893 because the Invicta's rent was too dear.",
+        "The club turned professional in 1891, which led the London FA to ban it from local competitions. In 1893 it formed a limited company as Woolwich Arsenal and was elected to the Second Division on 31 May 1893, the first southern club in the League. It finished ninth in 1893-94 (28 points) with Charles Booth, James Henderson and Walter Shaw among its scorers."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)",
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+      ]
+    },
+    "newcastle-united": {
+      "hook": "Formed from East End and West End in 1892, in the Second Division from 1893.",
+      "history": [
+        "Newcastle West End, which had held St James' Park since 1886, was wound up in 1892 and Newcastle East End took over the lease, playing the first game there on 3 September 1892; the name Newcastle United came in December 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord.",
+        "Elected to the Second Division in 1893, United finished fourth in 1893-94 (66 goals scored, 39 against), with Joseph Wallace (17 goals) and Thomas Crate (13), and lost 1-2 to Bolton in the second round of the FA Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park",
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+      ]
+    },
+    "middlesbrough-ironopolis": {
+      "hook": "A professional breakaway of 1889 that won the Northern League three times and lasted one League season.",
+      "history": [
+        "Members of the amateur Middlesbrough club formed Ironopolis in 1889 because they wanted a professional team in the town; it played on a former rugby pitch on Linthorpe Road, the Paradise Ground, next to Ayresome Park, in cardinal-and-green and later cherry-and-white. It won the Northern League in 1890-91, 1891-92 and 1892-93 and reached the FA Cup quarter-finals in 1892-93.",
+        "Invited to replace Accrington in the Second Division in 1893, it finished 11th with 20 points. Gate money did not cover wages and long away trips, the club lost its ground, played its last match on 30 April 1894 and disbanded in May."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+      ]
+    },
+    "rotherham-town": {
+      "hook": "Midland League champions who spent three seasons in the Second Division.",
+      "history": [
+        "Rotherham Town, formed in 1878 as Lunar Rovers, won the Midland League in 1891-92 and 1892-93 and was elected to the Second Division in 1893. Arthur Wharton, widely regarded as the first black professional footballer, played for the club from 1889 to 1894.",
+        "In 1893-94 Town finished 14th of 15 (15 points) and was re-elected. The club collapsed after 1895-96, when it did not apply for re-election."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+      ]
+    }
+  }
+}
