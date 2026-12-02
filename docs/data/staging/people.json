@@ -235376,5 +235376,317 @@
       "https://en.wikipedia.org/wiki/1982_Copa_del_Rey_final"
     ],
     "notes": "R-207: birth 1959-06-30 from Wikidata Q26713931 (exact English label, footballer, club list holds Sporting de Gijón which the page places him at). Country is the nation of his club (nationality not read). Seen at: Sporting Gijón 1981-82."
+  },
+  {
+    "id": "stanislav-seman-1952",
+    "firstName": "Stanislav",
+    "lastName": "Seman",
+    "born": "1952-08-06",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 1), club as printed 'Lokomotiva Košice'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "josef-mazura-1956",
+    "firstName": "Josef",
+    "lastName": "Mazura",
+    "born": "1956-04-23",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 3), club as printed 'Zbrojovka Brno'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "ludek-macela-1950",
+    "firstName": "Luděk",
+    "lastName": "Macela",
+    "born": "1950-10-03",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 2), club as printed 'Dukla Prague'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "libor-radimec-1950",
+    "firstName": "Libor",
+    "lastName": "Radimec",
+    "born": "1950-05-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 4), club as printed 'Baník Ostrava'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "zdenek-rygel-1951",
+    "firstName": "Zdeněk",
+    "lastName": "Rygel",
+    "born": "1951-03-01",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 5), club as printed 'Baník Ostrava'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "oldrich-rott-1951",
+    "firstName": "Oldřich",
+    "lastName": "Rott",
+    "born": "1951-05-26",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 14), club as printed 'Dukla Prague'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "jan-berger-1955",
+    "firstName": "Jan",
+    "lastName": "Berger",
+    "born": "1955-11-27",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 8), club as printed 'Sparta Prague'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "frantisek-stambachr-1953",
+    "firstName": "František",
+    "lastName": "Štambachr",
+    "born": "1953-01-13",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 16), club as printed 'Dukla Prague'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "ladislav-vizek-1955",
+    "firstName": "Ladislav",
+    "lastName": "Vízek",
+    "born": "1955-01-22",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 7), club as printed 'Dukla Prague'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "werner-licka-1954",
+    "firstName": "Werner",
+    "lastName": "Lička",
+    "born": "1954-09-15",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 11), club as printed 'Baník Ostrava'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "lubomir-pokluda-1958",
+    "firstName": "Lubomír",
+    "lastName": "Pokluda",
+    "born": "1958-03-17",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 10), club as printed 'RH Cheb'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "jindrich-svoboda-1952",
+    "firstName": "Jindřich",
+    "lastName": "Svoboda",
+    "born": "1952-09-14",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 9), club as printed 'Zbrojovka Brno'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "petr-nemec-1957",
+    "firstName": "Petr",
+    "lastName": "Němec",
+    "born": "1957-06-07",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: Czechoslovakia 1980 Olympic football squad (shirt 6), club as printed 'Baník Ostrava'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "bodo-rudwaleit-1957",
+    "firstName": "Bodo",
+    "lastName": "Rudwaleit",
+    "born": "1957-08-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 1), club as printed 'BFC Dynamo'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "matthias-muller-1954",
+    "firstName": "Matthias",
+    "lastName": "Müller",
+    "born": "1954-10-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 13), club as printed 'SG Dynamo Dresden'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "lothar-hause-1955",
+    "firstName": "Lothar",
+    "lastName": "Hause",
+    "born": "1955-10-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 3), club as printed 'FC Vorwärts Frankfurt'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "norbert-trieloff-1957",
+    "firstName": "Norbert",
+    "lastName": "Trieloff",
+    "born": "1957-08-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 12), club as printed 'BFC Dynamo'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "artur-ullrich-1957",
+    "firstName": "Artur",
+    "lastName": "Ullrich",
+    "born": "1957-10-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 2), club as printed 'BFC Dynamo'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "frank-terletzki-1950",
+    "firstName": "Frank",
+    "lastName": "Terletzki",
+    "born": "1950-08-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 7), club as printed 'BFC Dynamo'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "wolfgang-steinbach-1954",
+    "firstName": "Wolfgang",
+    "lastName": "Steinbach",
+    "born": "1954-09-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 8), club as printed '1. FC Magdeburg'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "frank-baum-1956",
+    "firstName": "Frank",
+    "lastName": "Baum",
+    "born": "1956-01-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 5), club as printed '1. FC Lokomotive Leipzig'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "wolf-rudiger-netz-1950",
+    "firstName": "Wolf-Rüdiger",
+    "lastName": "Netz",
+    "born": "1950-12-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 17), club as printed 'BFC Dynamo'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "dieter-kuhn-1956",
+    "firstName": "Dieter",
+    "lastName": "Kühn",
+    "born": "1956-07-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 11), club as printed '1. FC Lokomotive Leipzig'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
+  },
+  {
+    "id": "matthias-liebers-1958",
+    "firstName": "Matthias",
+    "lastName": "Liebers",
+    "born": "1958-11-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1980_Summer_Olympics"
+    ],
+    "notes": "R-208: East Germany 1980 Olympic football squad (shirt 14), club as printed '1. FC Lokomotive Leipzig'; birth date as printed on the squads page (en.wikipedia; Wikidata not used, the page prints the birth and club). Country is the team he played for. Name order as printed. Named in: press-1980-0802-olympics-1980-gold-medal-match-czechoslovakia-east-germany."
   }
 ]

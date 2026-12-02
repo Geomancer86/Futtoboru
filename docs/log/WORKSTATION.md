@@ -530,3 +530,4 @@
 - 2026-12-02 · MERGE · R-205 @ 25e3a14b, folded · Scotland/Wales/Ireland 1978-82; validate 0 errors. CLAIM R-208 rest of the world 1978-82.
 - 2026-12-02 · MERGE · R-206 @ b37cc1df, folded · South America 1979-82; validate 0 errors. CLAIM R-209 1982 World Cup.
 - 2026-12-02 · MERGE · R-207 @ ac387e9c, folded · continental Europe 1978-82; validate 0 errors. CLAIM R-210 continental gaps 1974-82.
+- 2026-12-02 · MERGE · R-208 @ 5d977e56, folded · rest of the world 1978-82; validate 0 errors. CLAIM R-211 England 1982-86.

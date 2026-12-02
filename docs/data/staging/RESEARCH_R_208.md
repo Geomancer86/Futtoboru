@@ -37,3 +37,12 @@ en.wikipedia pages only: the four Mexican Primera season pages, four NASL season
 1. NASL 1979-82 rosters (Cosmos, Whitecaps, Sting) and Mexican Primera 1978-82 title squads with Wikidata births.
 2. Olympic 1980 squads (other teams), AFCON 1980/1982 squads pages, 1982 Asian Games squads.
 3. Iran/Egypt/Ghana/Nigeria leagues 1978-82, Emperor's Cup and JSL Division 2, Israel and Turkish cups.
+
+## Fold (R-208, 2026-12-02)
+- `incoming/R-208/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 179 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 24 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
