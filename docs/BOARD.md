@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
+| UI-REG Registrations and approaches screen (pending registrations, poaching approaches, open offers) + unknown screen ids fall back to Home | BOOK3PRO | `b3/UI-REG` | 2026-12-01 |
+| MOR-01b1 spirits in words: player page + trainer note (sheet/squad parts wait on WS PT-C02c/QOL-04) | BOOK3PRO | `b3/MOR-01b1` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
