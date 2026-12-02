@@ -389,3 +389,4 @@
 - 2026-12-02 · CLAIM · ws/MD-01i, ws/RET-02f.
 - 2026-12-02 · MERGE · R-102 @ f3fd2d5d, folded · Ireland 1900-20 + 1921 split; validate 0 errors. CLAIM R-104 interwar England 1920-23. Queued R-105.
 - 2026-12-02 · MERGE · MD-02d @ 4ff5034e · watch playback by feed level: Key (8 s before / 4 after) and Extended (5/3) clips with run-ahead and a "minute N" card between, Full as before (placeholders). `ClipPlayback` (no Gdx), `MatchViewer.runAhead/shownTick`, `ReplayBuffer.copyLast`; paused viewer now holds replays. `ClipPlaybackDeterminismTest`: same score/log/hash at every level. PT1-12 watch side done apart from MD-02g/h. Clean merge.
+- 2026-12-02 · CLAIM · ws/MD-02g, ws/MD-02h.
