@@ -1,0 +1,105 @@
+{
+ "club": {
+  "sk-admira-wien": {
+   "hook": "Un club vienés de Jedlesee que ganó cuatro títulos austriacos entre 1927 y 1934 y llegó a la final de la Copa Mitropa en 1934.",
+   "history": [
+    "El Admira se fundó el 17 de junio de 1905 en Jedlesee, en la orilla norte del Danubio, con la fusión del Burschenschaft Einigkeit y el Sportklub Vindobona. Fue uno de los clubes vieneses que se hicieron profesionales cuando empezó, en 1924-25, la primera liga profesional de la Europa continental.",
+    "El Admira ganó el campeonato austriaco en 1926-27 y 1927-28, de nuevo en 1931-32 y 1933-34, y la copa en 1927-28, 1931-32 y 1933-34. En la Copa Mitropa de 1934 ganó la ida de la final por 3-2 en el Praterstadion, con goles de Stoiber, Vogl y Schall, pero perdió la vuelta por 5-1 en Bolonia. La fusión con el Wacker que le dio su nombre actual llegó solo en 1971."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Admira_Wacker_M%C3%B6dling",
+    "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions",
+    "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
+   ]
+  },
+  "viktoria-zizkov": {
+   "hook": "Un club de Praga fundado por estudiantes en Žižkov que ganó el título checoslovaco de 1927-28.",
+   "history": [
+    "El Viktoria se fundó en 1903 por estudiantes de Žižkov como Sportovní kroužek Viktoria Žižkov y pasó a llamarse SK Viktoria Žižkov en 1904; Žižkov se integró en Praga en 1922. Su primer campo, en el distrito de Ohrada, cerró en 1928.",
+    "En 1927-28 el Viktoria ganó la Primera Liga checoslovaca por delante del Slavia y rompió el dominio de los dos grandes de Praga; en 1928 jugó la Copa Mitropa. Eliminó al Građanski de Zagreb en cuartos (6-1 en casa en la ida) y se enfrentó al Rapid de Viena en semifinales: quedó empatado tras los dos partidos y perdió el desempate."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FK_Viktoria_%C5%BDi%C5%BEkov",
+    "https://en.wikipedia.org/wiki/1928_Mitropa_Cup",
+    "https://en.wikipedia.org/wiki/Czechoslovak_First_League"
+   ]
+  },
+  "bocskai-fc": {
+   "hook": "Un club de Debrecen de la era profesional que jugó la Copa Mitropa a comienzos de los años treinta.",
+   "history": [
+    "El Bocskai (escrito primero Bocskay) se fundó en Debrecen en 1926, el año en que el fútbol húngaro se hizo profesional; el Nemzeti Sport informó de la fundación el 1 de agosto de 1926. Jugó al principio en el campo de los ferroviarios de la calle Diószegi, y el nuevo campo de Nagyerdő, proyectado por el copresidente István Sajó, estuvo listo en el verano de 1934.",
+    "En la Copa Mitropa de 1931 el Bocskai perdió los cuartos de final ante el First Vienna por 0-3 y 0-4, y en 1934 cayó en la primera ronda ante el Bolonia. El club fue disuelto por un decreto del Ministerio del Interior firmado el 31 de julio de 1940."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bocskai_FC",
+    "https://en.wikipedia.org/wiki/1931_Mitropa_Cup",
+    "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
+   ]
+  },
+  "first-vienna-fc": {
+   "hook": "El club de fútbol más antiguo de Austria, fundado en Döbling en 1894 y ganador de la Copa Mitropa de 1931.",
+   "history": [
+    "El First Vienna se fundó el 22 de agosto de 1894 en Döbling y jugó su primer partido el 15 de noviembre de 1894, con derrota por 0-4 ante el Vienna Cricket and Football-Club. Sus colores procedían de las casacas de las cuadras de carreras de los Rothschild, y el jugador de la isla de Man William Beale dibujó el emblema del triskelion. Ganó la Challenge Cup en 1899 y 1900 e hizo del estadio de Hohe Warte su casa.",
+    "En la era profesional el Vienna ganó la copa austriaca en 1929 y 1930 y la liga en 1930-31 y 1932-33. En 1931 ganó la Copa Mitropa sin perder ningún partido: venció al Wiener AC por 3-2 en Zúrich y por 2-1 en Hohe Warte el 12 de noviembre, en una final entre dos clubes vieneses, con dos goles de Franz Erdl en la vuelta."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/First_Vienna_FC",
+    "https://en.wikipedia.org/wiki/1931_Mitropa_Cup",
+    "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
+   ]
+  },
+  "ferencvarosi-tc": {
+   "hook": "Los verdiblancos del distrito IX de Budapest, primeros ganadores húngaros de la Copa Mitropa en 1928.",
+   "history": [
+    "El Ferencvárosi TC se fundó el 3 de mayo de 1899 por vecinos del distrito IX de Budapest, entre ellos Ferenc Springer, y viste de verde y blanco; las nueve franjas del escudo representan el distrito. Su campo de Üllői út se empezó en el otoño de 1910 y se inauguró el 12 de febrero de 1911 con una victoria sobre el MTK, con capacidad para unos 40.000 espectadores.",
+    "El fútbol húngaro se hizo profesional en 1926 y el Ferencváros ganó los tres primeros campeonatos, de 1925-26 a 1927-28, y de nuevo en 1931-32 y 1933-34. En 1928 ganó la Copa Mitropa al vencer al Rapid de Viena por 7-1 en casa y perder 3-5 fuera, 10-6 en el global; en 1935 perdió la final ante el Sparta de Praga."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC",
+    "https://en.wikipedia.org/wiki/1928_Mitropa_Cup",
+    "https://en.wikipedia.org/wiki/1935_Mitropa_Cup"
+   ]
+  },
+  "mtk-budapest": {
+   "hook": "El club de la clase media judía asimilada de Budapest, fundado en 1888, que ganó nueve campeonatos seguidos tras la guerra.",
+   "history": [
+    "El MTK se fundó el 16 de noviembre de 1888 como Magyar Testgyakorlók Köre por miembros de la clase media judía asimilada de Budapest, que querían promover lo que llamaban el hungarismo universal y el atletismo moderno. Entró en la liga nacional en 1903, ganó su primer título en 1904 e inauguró su propio campo de Hungária körút el 31 de marzo de 1912 con una victoria por 1-0 sobre el Ferencváros.",
+    "De 1916-17 a 1924-25 ganó todos los campeonatos húngaros, nueve seguidos, y volvió a ganar en 1928-29 con el nombre de Hungária. En la Copa Mitropa el MTK perdió en 1927 una semifinal que había empatado por alinear a un jugador no autorizado, y en 1928 cayó en el desempate de cuartos ante el Rapid."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/MTK_Budapest_FC",
+    "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
+    "https://en.wikipedia.org/wiki/1927_Mitropa_Cup"
+   ]
+  },
+  "hakoah-vienna": {
+   "hook": "El club deportivo sionista de Viena cuya victoria en 1923 en casa del West Ham y su título de 1924-25 lo hicieron famoso.",
+   "history": [
+    "El Hakoah se fundó en 1909 por sionistas austriacos, entre ellos Fritz Löhner e Ignaz Herman Körner. En 1922 alquiló un terreno deportivo en el Prater, con asientos para 25.000 personas, y terminó segundo en la liga austriaca.",
+    "En 1923 el Hakoah viajó a Londres y venció al West Ham United por 5-1, el primer club continental que ganaba en Inglaterra, aunque el equipo local era en buena parte de reservas. En 1924-25 ganó el campeonato austriaco, el primer título profesional del país. Una gira por Estados Unidos en 1926 llevó a 46.000 espectadores al Polo Grounds de Nueva York, y varios jugadores se quedaron allí. Los nazis cerraron el club tres días después del Anschluss, en 1938."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hakoah_Vienna",
+    "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
+   ]
+  }
+ },
+ "person": {
+  "hugo-meisl-1881": {
+   "bio": "Nacido en Malešov, Bohemia, el 16 de noviembre de 1881, Meisl llegó a secretario general de la federación austriaca de fútbol y desde 1919 dirigió él solo la selección hasta su muerte, tras compartirla con Heinrich Retschury desde 1913. Impulsó el profesionalismo en 1924 y fundó la Copa Mitropa en 1927; su Wunderteam encadenó 14 partidos sin perder entre abril de 1931 y octubre de 1932. Murió en Viena el 17 de febrero de 1937.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hugo_Meisl",
+    "https://en.wikipedia.org/wiki/Wunderteam",
+    "https://en.wikipedia.org/wiki/Mitropa_Cup"
+   ]
+  },
+  "matthias-sindelar-1903": {
+   "bio": "Nacido en Kozlov, Moravia, el 10 de febrero de 1903, Sindelar jugó en el Hertha de Viena y, de 1924 a 1939, en el Austria de Viena, con 240 goles en 312 partidos de liga. Apodado Der Papierene, el hombre de papel, fue capitán del Wunderteam, marcó a Escocia en 1931 e hizo un triplete en la vuelta de la final de la Copa Mitropa de 1933. Murió en Viena el 23 de enero de 1939 por intoxicación de monóxido de carbono.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Matthias_Sindelar",
+    "https://en.wikipedia.org/wiki/Wunderteam",
+    "https://en.wikipedia.org/wiki/1933_Mitropa_Cup"
+   ]
+  }
+ }
+}
