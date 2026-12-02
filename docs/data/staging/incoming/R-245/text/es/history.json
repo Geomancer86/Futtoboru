@@ -439,6 +439,276 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
    ]
+  },
+  "royal-excel-mouscron": {
+   "hook": "El club fronterizo de Hainaut cuyo antecesor en quiebra, el R.E. Mouscron, se fusionó con el Péruwelz en 2010.",
+   "history": [
+    "Esta página trata del club formado en la primavera de 2010 como Royal Mouscron-Péruwelz, por la fusión del R.E. Mouscron en quiebra, el club de la plantilla de 1998, y el R.R.C. Péruwelz. Pasó a llamarse Royal Excel Mouscron en 2016.",
+    "Descendió de primera en 2021, se le negó la licencia profesional y bajó dos categorías en mayo de 2022, y se declaró en quiebra el 31 de mayo de 2022. Su campo era el Stade Le Canonnier (10.800)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Excel_Mouscron"
+   ]
+  },
+  "sc-eendracht-aalst": {
+   "hook": "El club de Aalst de 1919, en primera belga desde 1939 y en quiebra en 2025.",
+   "history": [
+    "El Eendracht Aalst se fundó el 25 de junio de 1919, subió por las divisiones regionales y llegó a la máxima categoría nacional en 1939. Cambió de nombre en 2002 tras la liquidación del K.S.C. Eendracht Aalst y recuperó el nombre en 2011.",
+    "Sin licencia tras ganar su división en 2023-24, cayó a las ligas provinciales y se declaró en quiebra en febrero de 2025. Su campo era el Pierre Cornelisstadion (4.500)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.C._Eendracht_Aalst"
+   ]
+  },
+  "krc-genk": {
+   "hook": "El club de Limburgo formado en 1988 con el Waterschei y el Winterslag, ganador de la Copa de Bélgica en 1998.",
+   "history": [
+    "El Racing Genk se formó en 1988 por la fusión del Waterschei Thor y el KFC Winterslag, fundado en 1923, y heredó el número de matrícula del Winterslag.",
+    "En 1998 había ganado la Copa de Bélgica 1997-98 y fue subcampeón de liga esa temporada. Su estadio es el Cegeka Arena (23.718)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.R.C._Genk"
+   ]
+  },
+  "beijing-guoan": {
+   "hook": "El club de Pekín profesional desde 1992 que ganó la Copa china en 1996 y 1997.",
+   "history": [
+    "El Beijing Guoan, sucesor del Beijing Football Club, fue reconocido como club plenamente profesional el 29 de diciembre de 1992 y fue miembro fundador de la primera liga profesional de China.",
+    "Con Jin Zhiyang fue subcampeón de liga en 1995 y ganó la Copa china en 1996, 4-1 al Jinan Taishan, y en 1997, 2-1 al Shanghai Shenhua. Su estadio es el Estadio de los Trabajadores (68.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C."
+   ]
+  },
+  "shahrdari-tabriz": {
+   "hook": "El club de Tabriz nacido en 1979 como club deportivo de los bomberos de la ciudad.",
+   "history": [
+    "El Shahrdari Tabriz nació en 1979 como Club Deportivo de Bomberos de Tabriz y adoptó el nombre Shahrdari Tabriz en 1985.",
+    "Ganó la liga Azadegan en 2009-10, pero se le retiró el ascenso por un escándalo de partidos amañados; su licencia pasó a Pashazadeh Company y la página lo da por disuelto en 2020. Jugaba en el estadio Marzdaran (5.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shahrdari_Tabriz_F.C."
+   ]
+  },
+  "zob-ahan": {
+   "hook": "El club de las acerías de Isfahán, de 1969, en primera iraní desde 1973 salvo en 1995.",
+   "history": [
+    "El Zob Ahan se fundó el 6 de julio de 1969 por Mohammad Ali Taghizadeh Farahmand en Fuladshahr y juega en la máxima división iraní desde 1973, salvo en 1995, cuando estuvo en segunda.",
+    "Su primer título importante fue la Copa Hazfi de 2003; perdió la final de la Liga de Campeones de la AFC de 2010 por 3-1 ante el Seongnam Ilhwa Chunma. Su campo es el Foolad Shahr Stadium (20.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zob_Ahan_F.C."
+   ]
+  },
+  "sanat-naft-abadan": {
+   "hook": "El club petrolero de Abadán de 1973, exiliado en Shiraz en los años ochenta.",
+   "history": [
+    "El Sanat Naft Abadan se fundó el 11 de enero de 1973; a Abadán se le dio una plaza en la liga, que empezó en 1972, para que la gestionara la industria petrolera iraní.",
+    "El fútbol se detuvo tras la revolución de 1978 y la guerra con Irak, y el club tuvo su base en Shiraz de 1980 a 1988. Después alternó entre la liga Azadegan y la primera. Su estadio es el Takhti de Abadán (20.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sanat_Naft_Abadan_F.C."
+   ]
+  },
+  "tampa-bay-mutiny": {
+   "hook": "Un club fundador de la MLS en Florida que ganó el Supporters' Shield de 1996 y desapareció en 2001.",
+   "history": [
+    "El Tampa Bay Mutiny se fundó el 16 de noviembre de 1994 y jugó en la Major League Soccer de 1996 a 2001, en el Tampa Stadium y luego en el Raymond James Stadium.",
+    "Ganó el Supporters' Shield de 1996 y la Copa de Puerto Rico en 2000. La caída de público y la falta de un propietario local acabaron con el cierre del club por la MLS antes de 2002, tras perder 2-1 su último partido ante el Columbus Crew el 4 de septiembre de 2001."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tampa_Bay_Mutiny"
+   ]
+  },
+  "sporting-kansas-city": {
+   "hook": "La franquicia de la MLS de Lamar Hunt, de 1995: los Wiz en 1996 y los Wizards desde 1997.",
+   "history": [
+    "Lamar Hunt fundó la franquicia el 6 de junio de 1995 y empezó a jugar en 1996 como Kansas City Wiz, en el Arrowhead Stadium. Tras una acción legal de la cadena The Wiz pasó a llamarse Wizards en 1997.",
+    "Ganó la MLS Cup y el Supporters' Shield en 2000, se llamó Sporting Kansas City tras una compra corporativa en 2010 y se mudó al Sporting Park en 2011."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sporting_Kansas_City"
+   ]
+  },
+  "vfl-wolfsburg": {
+   "hook": "El club de la fábrica Volkswagen, de 1945, que llegó a la Bundesliga en 1997.",
+   "history": [
+    "El VfL Wolfsburg nació de un club polideportivo para los trabajadores de Volkswagen, formado el 12 de septiembre de 1945 como VSK Wolfsburg y rebautizado VfL Wolfsburg en diciembre de 1945.",
+    "Subió a primera tras acabar segundo en 1997. El fútbol profesional lo dirige una filial de Volkswagen de su plena propiedad; la Volkswagen Arena tiene capacidad para 30.000."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/VfL_Wolfsburg"
+   ]
+  },
+  "us-lecce": {
+   "hook": "El club del Salento de 1908, último de la Serie A con 11 puntos en 1994.",
+   "history": [
+    "El Lecce se remonta al Sporting Club Lecce de marzo de 1908 (la página imprime el 15 y el 17 de marzo) y se refundó como Unione Sportiva Lecce el 16 de septiembre de 1927.",
+    "En 1993-94 fue último de la Serie A con 11 puntos, lo que la página llama el peor total de la historia; Giampiero Ventura logró después dos ascensos de la Serie C a la A. Ganó 1-0 en el campo del Milan en octubre de 1997 y volvió a subir en 1999. Su estadio es el Stadio Via del Mare (31.533)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Lecce"
+   ]
+  },
+  "deportes-tolima": {
+   "hook": "El club de Ibagué de 1954 que llegó a semifinales de la Libertadores en 1982.",
+   "history": [
+    "El Deportes Tolima se fundó en Ibagué el 18 de diciembre de 1954 por Manuel Rubio Chávez, que financió la contratación de jugadores argentinos y colombianos, y jugó por primera vez en la liga colombiana en 1955.",
+    "Llegó a semifinales de la Copa Libertadores de 1982 y ganó su primer título de liga en 2003-II. Su estadio es el Manuel Murillo Toro (28.100)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deportes_Tolima"
+   ]
+  },
+  "ud-salamanca": {
+   "hook": "El club castellano que jugó en Primera en 1995-96 y fue liquidado en 2013.",
+   "history": [
+    "La página del Salamanca fecha el club el 9 de febrero de 1923, aunque dice que lo formaron al principio estudiantes irlandeses y que disputó los primeros campeonatos españoles desde 1907.",
+    "Tras acabar cuarto en la Segunda División 1994-95 ganó una promoción, 0-2 en casa y 5-0 fuera, y volvió a primera tras once años, acabando último en 1995-96. Fue liquidado el 18 de junio de 2013. Su campo era el Estadio Helmántico (17.341)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/UD_Salamanca"
+   ]
+  },
+  "real-jaen-cf": {
+   "hook": "El club andaluz de Jaén, tres temporadas en Primera en los años cincuenta.",
+   "history": [
+    "El Real Jaén se fundó en 1922 y se refundó en 1929 como Sociedad Olímpica Jiennense, y adoptó su nombre actual en 1947; la ficha da 1929.",
+    "Ganó el grupo sur de Segunda División de 1952-53, subió a Primera y pasó allí tres temporadas en los cincuenta. Cayó a Tercera en 2017. Juega en el Nuevo La Victoria (12.569)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Real_Ja%C3%A9n_CF"
+   ]
+  },
+  "olympique-de-beja": {
+   "hook": "Los rojiblancos de Béja, ganadores de la Copa de Túnez en 1993 y quintos en la liga en 1998.",
+   "history": [
+    "El Olympique Béja se fundó el 17 de julio de 1929 y viste de rojo y blanco. Ganó la Copa de Túnez en 1992-93, 2009-10 y 2022-23 y la Supercopa en 1995 y 2023.",
+    "Su mejor puesto en primera fue el quinto en 1997-98, y llegó a cuartos de la Recopa de la CAF de 1994. Su estadio es el Boujemaa Kmiti (15.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olympique_B%C3%A9ja"
+   ]
+  },
+  "nk-osijek": {
+   "hook": "El club eslavonio fundado en 1947 como FK Proleter, ganador de la Copa de Croacia en 1999.",
+   "history": [
+    "El Osijek celebra el 27 de febrero de 1947, cuando dos clubes locales se fusionaron como FK Proleter; el texto menciona también una fundación en 1945 con otro nombre. El Proleter llegó a la Primera División yugoslava en 1953 y pasó a llamarse NK Osijek en 1967.",
+    "El club ganó la Copa de Croacia en 1998-99, llegó a la tercera ronda de la Copa UEFA 2000-01 y nunca ha descendido de la liga croata. La ficha da el Opus Arena (13.005)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/NK_Osijek"
+   ]
+  },
+  "nk-hrvatski-dragovoljac": {
+   "hook": "El club de Novi Zagreb rebautizado en 1994 en honor de los voluntarios de la guerra de independencia croata.",
+   "history": [
+    "El Hrvatski Dragovoljac se fundó en 1975 como NK Trnsko '75, pasó a ser ONK Novi Zagreb en 1976 y NK Novi Zagreb en 1990. Cuando empezó la guerra en 1991 muchos socios se alistaron como voluntarios.",
+    "Al reanudar el juego en 1994 adoptó el nombre Hrvatski Dragovoljac, en honor de los que lucharon y murieron, y el negro como color. Ascendió en 1995 y fue tercero en la Prva HNL en 1997, lo que le dio la Copa Intertoto. Su campo es el Stadion NŠC Stjepan Spajić (5.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/NK_Hrvatski_Dragovoljac"
+   ]
+  },
+  "violet-kickers": {
+   "hook": "Un club de Montego Bay que ganó la liga jamaicana en 1994 y 1996.",
+   "history": [
+    "El Violet Kickers es un club de Montego Bay que ganó la liga nacional de Jamaica en 1993-94 y 1995-96 (la lista de logros da 1994 y 1996). La página no imprime fecha de fundación.",
+    "Pasó a llamarse Mount Salem en 2000-01, y la federación prohibió después ese nombre durante tres años; volvió a jugar en 2004-05. Juega ahora en la Western Confederation Super League, en el UDC Field."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Violet_Kickers_F.C."
+   ]
+  },
+  "portmore-united": {
+   "hook": "El club de May Pen de 1985 que se convirtió en el Portmore United.",
+   "history": [
+    "El Hazard United se formó en 1985 en la Segunda División de la Liga de Clarendon, pasó dos años en Primera y se clasificó para la Premier League. Con sede en May Pen, ganó títulos de liga en 1993 y 2003.",
+    "Después se trasladó a Clarendon y a St Catherine, donde usó el Ferdi Neita Sports Complex (2.500), y luego a Portmore, donde se rebautizó Portmore United."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hazard_United_F.C."
+   ]
+  },
+  "olympic-gardens-fc": {
+   "hook": "Un club comunitario de Kingston, ganador de la Copa Jackie Bell de la KSAFA en 1998.",
+   "history": [
+    "El Olympic Gardens es un club de fútbol de Kingston, Jamaica, con sección juvenil y equipo femenino. Ganó la Copa Jackie Bell de la KSAFA en 1997-98, tras ser subcampeón en 1990-91.",
+    "El equipo masculino ganó la KSAFA Major League en 2018-19. La página no imprime fecha de fundación ni estadio."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Olympic_Gardens_F.C."
+   ]
+  },
+  "arnett-gardens-fc": {
+   "hook": "El club de Kingston de 1977, campeón en su primera temporada y de nuevo en 2001 y 2002.",
+   "history": [
+    "El Arnett Gardens se formó en 1977 en Kingston por la fusión de los equipos All Saints y Jones Town y ganó la liga en su primera temporada, 1978. Tras una larga sequía ganó los títulos de 2000-01 y 2001-02.",
+    "Ganó el CFU Caribbean Club Shield, su primera copa internacional. Su campo es el Anthony Spaulding Sports Complex (7.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arnett_Gardens_F.C."
+   ]
+  },
+  "constant-spring-fc": {
+   "hook": "El club de St Andrew nacido como Golden Aces, subcampeón de la Premier jamaicana en 1995.",
+   "history": [
+    "El Constant Spring se fundó a mediados del siglo XX como Golden Aces (la ficha imprime 1955) en Constant Spring, St Andrew, un suburbio de Kingston.",
+    "Fue subcampeón de la Premier League en 1994-95, ganó la National A League en 1999-00 y cuatro títulos de la KSAFA Major League, y jugó por última vez en la Premier League en 2005-06. Su campo es el Constant Spring Sports Ground (2.500)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Constant_Spring_F.C."
+   ]
+  },
+  "waterhouse-fc": {
+   "hook": "El club comunitario de Kingston de 1968, nacido como Harlem Kickers.",
+   "history": [
+    "El Waterhouse se fundó en Kingston en 1968 como Harlem Kickers FC, pasó a llamarse The Great West Football Club en 1972 y Waterhouse en 1979, jugando al principio en el Emmett Park.",
+    "Ganó la liga en 2005-06, una temporada dedicada a su difunto entrenador Peter Cargill, que murió en un accidente de coche. Su estadio es el Waterhouse Stadium (5.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Waterhouse_F.C."
+   ]
+  },
+  "fc-reno": {
+   "hook": "El club de Westmoreland que ganó tres veces el título jamaicano en los años noventa.",
+   "history": [
+    "El Reno es un club de Savanna-la-Mar, en la parroquia de Westmoreland, al oeste de Jamaica, tres veces campeón de Jamaica en los años noventa. La página no imprime fecha de fundación.",
+    "Tras más de diez años en la liga nacional descendió en 2009, volvió en 2010 y bajó de nuevo en 2012; el nombre pasó de Reno FC a FC Reno en 2015. Su campo es el Frome Sports Club (2.000)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reno_F.C."
+   ]
+  },
+  "lucchese-1905": {
+   "hook": "El club de Lucca de 1905 que jugó en la Serie A antes de 1952.",
+   "history": [
+    "El Lucchese se fundó el 25 de mayo de 1905 por los hermanos Vittorio y Guido Mensini como Lucca Football Club. Ganó la Copa del Rey (Goblet of the King) en 1919-20 y se fusionó con otro equipo local en 1924 como Unione Sportiva Lucchese-Libertas.",
+    "Llegó a la Serie A en 1936 y 1947 y jugó allí por última vez en 1952, sufrió quiebras en 2008, 2011 y 2019 y fue excluido de la Serie C tras 2024-25. Su estadio es el Stadio Porta Elisa (7.386)."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lucchese_1905"
+   ]
+  },
+  "polyacryl-esfahan": {
+   "hook": "Un club desaparecido de Isfahán, de 1981, que mantuvo un equipo juvenil.",
+   "history": [
+    "El Polyacryl Esfahan fue un club de fútbol de Isfahán, Irán, fundado en 1981 según la página, que lo da por desaparecido pero dice que el equipo sigue en categorías juveniles.",
+    "Los únicos entrenadores que cita son Hossein Charkhabi (1995-97) y Firouz Karimi (1997-98); no imprime ningún estadio."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Polyacryl_Esfahan_F.C."
+   ]
+  },
+  "germinal-ekeren": {
+   "hook": "El club de Ekeren de 1920 que se fusionó con el Beerschot en 1999.",
+   "history": [
+    "El Germinal Ekeren nació en 1920 como F.C. Germinal Ekeren, con sede en Ekeren, un suburbio del norte de Amberes.",
+    "En 1999 se fusionó con el Beerschot, entonces en tercera división, y adoptó el nombre Germinal Beerschot y el Olympisch Stadion (12.771). Jugó en primera de 1999-2000 a 2012-13, pasó a ser Beerschot AC en 2011 y se declaró en quiebra el 21 de mayo de 2013."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.F.C._Germinal_Ekeren"
+   ]
   }
  }
 }

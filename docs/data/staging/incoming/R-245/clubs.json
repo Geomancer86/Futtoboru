@@ -526,5 +526,325 @@
   ],
   "notes": "R-245: Founded 18 March 1931 in San Salvador de Jujuy; Thomas Yufra served three terms as president; Liga Jujeña 1945; Primera B Nacional 1993-94 and top flight to 2008-09. Nickname of the ground La Tacita de Plata.",
   "founded": 1931
+ },
+ {
+  "id": "royal-excel-mouscron",
+  "name": "Mouscron",
+  "fullName": "Royal Excel Mouscron",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Royal_Excel_Mouscron"
+  ],
+  "notes": "R-245: The page is the club formed in spring 2010 as Royal Mouscron-Péruwelz by the merger of the bankrupt R.E. Mouscron (the 1998 squad man's club) and R.R.C. Péruwelz, renamed Royal Excel Mouscron in 2016; infobox founded 1922 \"as RC Péruwelz\"; relegated 2021, no professional licence and dropped two tiers in May 2022, bankrupt 31 May 2022. No founding year staged: the page prints none for R.E. Mouscron itself."
+ },
+ {
+  "id": "sc-eendracht-aalst",
+  "name": "Eendracht Aalst",
+  "fullName": "Sporting Club Eendracht Aalst",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.C._Eendracht_Aalst"
+  ],
+  "notes": "R-245: Founded 25 June 1919; top national division from 1939; renamed in 2002 after K.S.C. Eendracht Aalst (the club of the 1998 squad man) went into liquidation, back to S.C. Eendracht Aalst in 2011; refused licences and relegated to the provincial leagues after winning its division in 2023-24; declared bankrupt in February 2025.",
+  "founded": 1919
+ },
+ {
+  "id": "krc-genk",
+  "name": "Genk",
+  "fullName": "Koninklijke Racing Club Genk",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.R.C._Genk"
+  ],
+  "notes": "R-245: Founded 1988 by merging Waterschei Thor with KFC Winterslag (founded 1923), taking over Winterslag's matricule number; Belgian Cup 1997-98 and league runners-up that season. Capacity 23,718 (21,500 for UEFA matches).",
+  "founded": 1988
+ },
+ {
+  "id": "beijing-guoan",
+  "name": "Beijing Guoan",
+  "fullName": "Beijing Guoan Football Club",
+  "country": "china",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C."
+  ],
+  "notes": "R-245: Recognised as a fully professional club on 29 December 1992 (predecessor Beijing Football Club) and a founding member of China's first fully professional top league; league runners-up 1995 under Jin Zhiyang; Chinese FA Cup 1996 (4-1 v Jinan Taishan) and 1997 (2-1 v Shanghai Shenhua).",
+  "founded": 1992
+ },
+ {
+  "id": "shahrdari-tabriz",
+  "name": "Shahrdari Tabriz",
+  "fullName": "Shahrdari Tabriz Football Club",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shahrdari_Tabriz_F.C."
+  ],
+  "notes": "R-245: Began in 1979 as Tabriz Firefighters Sports Club; renamed Shahrdari Tabriz in 1985; Azadegan League winners 2009-10 but promotion revoked over a match-fixing scandal; license moved to Pashazadeh Company; the page says dissolved in 2020.",
+  "founded": 1979
+ },
+ {
+  "id": "zob-ahan",
+  "name": "Zob Ahan",
+  "fullName": "Zob Ahan Esfahan Football Club",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zob_Ahan_F.C."
+  ],
+  "notes": "R-245: Founded 6 July 1969 by Mohammad Ali Taghizadeh Farahmand in Fuladshahr; in the top division since 1973 except 1995 (second division); Hazfi Cup 2003, 2015, 2016; Iranian Super Cup 2016; lost the 2010 AFC Champions League final 3-1 to Seongnam Ilhwa Chunma.",
+  "founded": 1969
+ },
+ {
+  "id": "sanat-naft-abadan",
+  "name": "Sanat Naft",
+  "fullName": "Sanat Naft Abadan Football Club",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sanat_Naft_Abadan_F.C."
+  ],
+  "notes": "R-245: Founded 11 January 1973 in Abadan; the city got one league spot, run by the oil industry, when the Takhte Jamshid League began in 1972; based in Shiraz 1980-88 after the revolution and the Iran-Iraq War, then back in Abadan; promoted 2010, relegated 2013, top flight again 2015-16.",
+  "founded": 1973
+ },
+ {
+  "id": "tampa-bay-mutiny",
+  "name": "Tampa Bay Mutiny",
+  "fullName": "Tampa Bay Mutiny",
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tampa_Bay_Mutiny"
+  ],
+  "notes": "R-245: Founded 16 November 1994; charter MLS member 1996-2001 at Tampa Stadium, then Raymond James Stadium (capacities 74,301 and 65,857, not matched to each by the page, so none staged); 1996 MLS Supporters' Shield and Eastern Conference regular season; Copa de Puerto Rico 2000; folded by MLS before 2002 after a 2-1 loss to Columbus Crew on 4 September 2001.",
+  "founded": 1994
+ },
+ {
+  "id": "sporting-kansas-city",
+  "name": "Kansas City Wizards",
+  "fullName": "Sporting Kansas City",
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sporting_Kansas_City"
+  ],
+  "notes": "R-245: Founded 6 June 1995 by Lamar Hunt; played from 1996 as the Kansas City Wiz, the Wizards from 1997 after legal action by the retailer The Wiz, at Arrowhead Stadium (1996-98 ground per the page, capacity not printed); MLS Cup and Supporters' Shield 2000; renamed Sporting Kansas City in 2010 and in Sporting Park (capacity 18,491) from 2011.",
+  "founded": 1995
+ },
+ {
+  "id": "vfl-wolfsburg",
+  "name": "VfL Wolfsburg",
+  "fullName": "Verein für Leibesübungen Wolfsburg e. V.",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/VfL_Wolfsburg"
+  ],
+  "notes": "R-245: Grew from a multi-sports club for Volkswagen workers; formed 12 September 1945 as VSK Wolfsburg, VfL Wolfsburg from December 1945; the professional side is a wholly owned Volkswagen Group subsidiary; reached the top flight after finishing second in 1997.",
+  "founded": 1945
+ },
+ {
+  "id": "us-lecce",
+  "name": "Lecce",
+  "fullName": "Unione Sportiva Lecce",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Lecce"
+  ],
+  "notes": "R-245: Founded as Sporting Club Lecce (infobox 17 March 1908, body 15 March 1908); re-founded as Unione Sportiva Lecce on 16 September 1927; 1993-94 last in Serie A on 11 points, the page says the lowest total ever; second relegation next year; two promotions from Serie C to A under Giampiero Ventura; won 1-0 at Milan in October 1997; back in Serie A in 1999.",
+  "founded": 1908
+ },
+ {
+  "id": "deportes-tolima",
+  "name": "Deportes Tolima",
+  "fullName": "Club Deportes Tolima S.A.",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deportes_Tolima"
+  ],
+  "notes": "R-245: Founded 18 December 1954 by Manuel Rubio Chávez, who paid for Argentine and Colombian players; first in the Colombian league in 1955; first title 2003-II, then 2018-I and 2021-I; Copa Colombia 2014; Superliga 2022; 1982 Copa Libertadores semi-finals. Ibagué, Tolima.",
+  "founded": 1954
+ },
+ {
+  "id": "ud-salamanca",
+  "name": "Salamanca",
+  "fullName": "Unión Deportiva Salamanca, S.A.D.",
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/UD_Salamanca"
+  ],
+  "notes": "R-245: Founded 9 February 1923; the club was first formed by Irish students and played early Spanish championships from 1907; fourth in the 1994-95 Segunda División, won a play-off (0-2 home, 5-0 away) to return to the top flight after eleven years; last in La Liga 1995-96; liquidated 18 June 2013 (the page lists successors from 2013 but describes no refoundation).",
+  "founded": 1923
+ },
+ {
+  "id": "real-jaen-cf",
+  "name": "Real Jaén",
+  "fullName": "Real Jaén Club de Fútbol, S.A.D.",
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Ja%C3%A9n_CF"
+  ],
+  "notes": "R-245: Infobox and lead 1929; the history section says founded in 1922 and refounded in 1929 as Sociedad Olímpica Jiennense, current name from 1947; national division 1943; won the 1952-53 Segunda División southern group; three La Liga seasons in the 1950s; Tercera División in 2017.",
+  "founded": 1929
+ },
+ {
+  "id": "olympique-de-beja",
+  "name": "Olympique Béja",
+  "fullName": "Olympique de Béja",
+  "country": "tunisia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympique_B%C3%A9ja"
+  ],
+  "notes": "R-245: Founded 17 July 1929, colours red and white; Tunisian Cup 1992-93, 2009-10, 2022-23; Super Cup 1995 and 2023; Ligue 2 titles 1984-85, 2005-06, 2019-20; best Ligue 1 finish fifth in 1997-98; CAF Cup Winners' Cup quarter-finals 1994.",
+  "founded": 1929
+ },
+ {
+  "id": "nk-osijek",
+  "name": "Osijek",
+  "fullName": "Nogometni klub Osijek",
+  "country": "croatia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/NK_Osijek"
+  ],
+  "notes": "R-245: Conventional anniversary 27 February 1947, when two earlier local clubs merged as FK Proleter (the text also mentions a 1945 founding under an earlier name); Yugoslav First League 1953; NK Osijek from 1967; Croatian Cup 1998-99; UEFA Cup third round 2000-01; private ownership from 2016. The body text names Stadion Gradski vrt and a new 12,000 stadium; the infobox Opus Arena figure is staged.",
+  "founded": 1947
+ },
+ {
+  "id": "nk-hrvatski-dragovoljac",
+  "name": "Hrvatski Dragovoljac",
+  "fullName": "Nogometni klub Hrvatski dragovoljac",
+  "country": "croatia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/NK_Hrvatski_Dragovoljac"
+  ],
+  "notes": "R-245: Founded 1975 as NK Trnsko '75; ONK Novi Zagreb 1976, NK Novi Zagreb 1990; many members volunteered in the 1991 war; renamed Hrvatski Dragovoljac when play resumed in 1994 (black as the team colour); promoted 1995 and third in the Prva HNL in 1997 (UEFA Intertoto Cup). Capacity 5,000, infobox 5,350.",
+  "founded": 1975
+ },
+ {
+  "id": "violet-kickers",
+  "name": "Violet Kickers",
+  "fullName": "Violet Kickers Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Violet_Kickers_F.C."
+  ],
+  "notes": "R-245: Montego Bay; Jamaica National Premier League 1993-94 and 1995-96 (the achievements list says 1994 and 1996); renamed Mount Salem in 2000-01 (the federation then barred the name for three years); back in 2004-05; now in the Western Confederation Super League. Founding date and capacity not printed."
+ },
+ {
+  "id": "portmore-united",
+  "name": "Hazard United",
+  "fullName": "Portmore United Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hazard_United_F.C."
+  ],
+  "notes": "R-245: Page is Portmore United: formed as Hazard United in 1985 (Clarendon League Division 2), based in May Pen, titles 1993 and 2003; moved to Clarendon, then St Catherine, then Portmore and renamed Portmore United (2003 in the infobox); four titles since moving to Portmore; inaugural Lynk Cup 2023. Hazard United is the 1998 name.",
+  "founded": 1985
+ },
+ {
+  "id": "olympic-gardens-fc",
+  "name": "Olympic Gardens",
+  "fullName": "Olympic Gardens Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Olympic_Gardens_F.C."
+  ],
+  "notes": "R-245: Kingston; men's team won the KSAFA Major League 2018-19; KSAFA Jackie Bell Knockout 1997-98 (runners-up 1990-91); youth department and women's team. Founding date and ground not printed."
+ },
+ {
+  "id": "arnett-gardens-fc",
+  "name": "Arnett Gardens",
+  "fullName": "Arnett Gardens Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arnett_Gardens_F.C."
+  ],
+  "notes": "R-245: Formed 1977 from a merger of the All Saints and Jones Town teams in Kingston; league champions in its first season, 1978, and in 2000-01 and 2001-02; CFU Caribbean Club Shield winners. Capacity 7,000 infobox, 6,000+ in the venue section.",
+  "founded": 1977
+ },
+ {
+  "id": "constant-spring-fc",
+  "name": "Constant Spring",
+  "fullName": "Constant Spring Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constant_Spring_F.C."
+  ],
+  "notes": "R-245: Founded in the mid-20th century as Golden Aces (infobox 1955); Constant Spring, St Andrew, a suburb of Kingston; Premier League runners-up 1994-95; National A League champions 1999-00; four KSAFA Major League titles (1987-88, 1990-91, 1992-93, 2017-18); last in the Premier League in 2005-06; rivalry with Shortwood United.",
+  "founded": 1955
+ },
+ {
+  "id": "waterhouse-fc",
+  "name": "Waterhouse",
+  "fullName": "Waterhouse Football Club",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Waterhouse_F.C."
+  ],
+  "notes": "R-245: Founded 1968 as Harlem Kickers FC; The Great West Football Club in 1972; renamed Waterhouse in 1979 (first at Emmett Park); league title 2005-06, dedicated to the late coach Peter Cargill, who died in a car crash.",
+  "founded": 1968
+ },
+ {
+  "id": "fc-reno",
+  "name": "Reno",
+  "fullName": "Football Club Reno",
+  "country": "jamaica",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reno_F.C."
+  ],
+  "notes": "R-245: Savanna-la-Mar, Westmoreland, western Jamaica; Jamaican champions three times in the 1990s; relegated to the Western Super League in 2009, back 2010, relegated again 2012; known as Reno FC until 2015, then FC Reno. Founding date not printed."
+ },
+ {
+  "id": "lucchese-1905",
+  "name": "Lucchese",
+  "fullName": "Lucchese 1905 s.r.l.",
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucchese_1905"
+  ],
+  "notes": "R-245: Founded 25 May 1905 by the Vittorio brothers and Guido Mensini as Lucca Football Club; Goblet of the King 1919-20; merged in 1924 as Unione Sportiva Lucchese-Libertas; Serie A in 1936 and 1947, last in 1952; financial failures in 2008, 2011 and 2019; excluded from Serie C at the end of 2024-25. The page prints the capacity as 7.386 (staged 7,386).",
+  "founded": 1905
+ },
+ {
+  "id": "polyacryl-esfahan",
+  "name": "Polyacryl",
+  "fullName": "Polyacryl Esfahan Football Club",
+  "country": "iran",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polyacryl_Esfahan_F.C."
+  ],
+  "notes": "R-245: Defunct club of Esfahan (founded \"1981; 41 years ago\" on the page); still runs a youth team; coaches listed Hossein Charkhabi 1995-97 and Firouz Karimi 1997-98. Ground and capacity not printed; the page is tagged for notability and single-source issues.",
+  "founded": 1981
+ },
+ {
+  "id": "germinal-ekeren",
+  "name": "Germinal Ekeren",
+  "fullName": "Koninklijke Football Club Germinal Ekeren",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.F.C._Germinal_Ekeren"
+  ],
+  "notes": "R-245: The page (title K. Beerschot AC) prints: began in 1920 as F.C. Germinal Ekeren in Ekeren, a northern suburb of Antwerp; merged in 1999 with Beerschot (then third division) as Germinal Beerschot at the Olympisch Stadion (12,771); Belgian Pro League 1999-2000 to 2012-13; Beerschot AC in 2011; bankrupt 21 May 2013. The 1998 ground in Ekeren is not printed.",
+  "founded": 1920
  }
 ]
