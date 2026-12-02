@@ -1,0 +1,34 @@
+[
+ {
+  "club": "real-oviedo",
+  "players": [
+   "isidro-langara-1912"
+  ],
+  "ground": "buenavista-oviedo",
+  "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+ },
+ {
+  "club": "athletic-club",
+  "players": [
+   "agustin-sauto-1908"
+  ],
+  "ground": "san-mames-1913",
+  "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+ },
+ {
+  "club": "madrid-fc",
+  "players": [
+   "fernando-sanudo-1912"
+  ],
+  "ground": "chamartin-madrid-1924",
+  "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+ },
+ {
+  "club": "ca-osasuna",
+  "players": [
+   "julian-vergara-1865"
+  ],
+  "ground": "san-juan-pamplona",
+  "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+ }
+]

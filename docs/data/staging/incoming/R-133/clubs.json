@@ -1,0 +1,135 @@
+[
+ {
+  "id": "real-betis",
+  "name": "Betis",
+  "fullName": "Real Betis Balompié",
+  "founded": 1907,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Betis"
+  ],
+  "notes": "R-133: the page gives 12 September 1907 as the founding date (Sevilla Balompié, founded by students of the local Polytechnic Academy, recognised in 1909); Betis Football Club split from Sevilla FC and merged with Sevilla Balompié in 1914, when royal patronage made it Real Betis Balompié. First Segunda title 1931-32, two points ahead of Real Oviedo; Copa 1931 finalist (3-1 v Athletic, Chamartín, 21 June 1931); La Liga champions 1934-35 (title on 28 April 1935, one point over Madrid FC) under the Irish coach Patrick O'Connell. League pages 1932-40 name Patronato Obrero as the ground; the club page names the Estadio de la Exposición (now Benito Villamarín) pictured in 1929 without dates. Relegated 1939-40."
+ },
+ {
+  "id": "valencia-cf",
+  "name": "Valencia",
+  "fullName": "Valencia Club de Fútbol",
+  "founded": 1919,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Valencia_CF"
+  ],
+  "notes": "R-133: established 5 March 1919 and officially approved 18 March 1919 (infobox date); first president Octavio Augusto Milego Díaz, decided by a coin toss. Played at Algirós from 7 December 1919; Mestalla was inaugurated on 20 May 1923 with a friendly against Levante. Segunda champions 1930-31; Copa finalist 1934 (lost 2-1 to Madrid FC). The page says the Civil War halted the club's progress 'until 1941' (it played in 1939-40) and that Mestalla was badly damaged and used as a concentration camp and a junk warehouse."
+ },
+ {
+  "id": "real-oviedo",
+  "name": "Oviedo",
+  "fullName": "Real Oviedo",
+  "founded": 1926,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Oviedo"
+  ],
+  "notes": "R-133: founded 26 March 1926 by the merger of Stadium Ovetense and Real Club Deportivo Oviedo (the page calls the first club Stadium Ovetense). Segunda champions 1932-33; La Liga debut 1933-34 (6th), third in 1934-35 and 1935-36. Isidro Lángara, Emilín, Galé and Herrerita formed the 'Delanteras Eléctricas'. The team broke up when the Civil War began and Franco's troops used the stadium as an ammunition dump, leaving the pitch unplayable for 1939-40. League pages name Buenavista as the ground; the club page gives no date for it."
+ },
+ {
+  "id": "deportivo-alaves",
+  "name": "Alavés",
+  "fullName": "Deportivo Alavés",
+  "founded": 1921,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s"
+  ],
+  "notes": "R-133: founded 23 January 1921 as Sport Friends Club (the history section also mentions 1920); Mendizorroza opened in 1924. Won the 1929-30 Segunda División, the first club to be promoted from the Segunda to La Liga; 8th, 9th and 10th in 1930-31 to 1932-33, relegated in 1933. Lost the 1939 Copa del Generalísimo semi-final to Sevilla (6-5 and 1-1, 7-6 on aggregate; the Copa pages, not the club page)."
+ },
+ {
+  "id": "ce-sabadell",
+  "name": "Sabadell",
+  "fullName": "Centre d'Esports Sabadell Futbol Club",
+  "founded": 1903,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+  ],
+  "notes": "R-133: infobox date 11 December 1903; the history section says Joan Saus and a group of youngsters founded the club in 1901 and that it was legalised on 5 June 1906. Tercera winners 1931-32, first promotion to the Segunda 1933, Catalan champions 1933-34, Segunda runners-up 1934-35, Copa runners-up 1935 (0-3 to Sevilla at Chamartín). A stadium in the Creu Alta district was inaugurated on 3 June 1906 (the page names the ground Estadi de la Nova Creu Alta)."
+ },
+ {
+  "id": "racing-ferrol",
+  "name": "Racing de Ferrol",
+  "fullName": "Racing Club de Ferrol",
+  "founded": 1919,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Racing_de_Ferrol"
+  ],
+  "notes": "R-133: infobox date 5 October 1919 (the history section traces origins to July 1919). Tercera champions 1929-30 and 1931-32, Segunda in 1934-35 (8th, then relegated); Galician champions 1928-29, 1937-38 and 1938-39; Copa del Generalísimo runners-up 1939 (2-6 to Sevilla, Montjuïc, 25 June 1939). Played at O Inferniño until 1954 (no opening dates on the page)."
+ },
+ {
+  "id": "rc-celta-de-vigo",
+  "name": "Celta",
+  "fullName": "Real Club Celta de Vigo",
+  "founded": 1923,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+   "https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+  ],
+  "notes": "R-133: founded 23 August 1923 as Club Celta by the merger of Real Vigo Sporting and Real Fortuna. Copa 1932 semi-finalist (lost to Barcelona 0-3 and 2-1, i.e. 4-2 on aggregate; es.wikipedia prints the ties as 3-0 and 1-2); Segunda champions 1935-36 and promoted; 10th in 1939-40, saved by a 1-0 play-off win over Deportivo de La Coruña at Chamartín. League pages name Balaídos as the ground."
+ },
+ {
+  "id": "hercules-cf",
+  "name": "Hércules",
+  "fullName": "Hércules de Alicante Club de Fútbol",
+  "founded": 1922,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/H%C3%A9rcules_CF"
+  ],
+  "notes": "R-133: founded 25 October 1922 as Hércules Foot-ball Club. Estadio Bardín opened on 18 September 1932 with a friendly against Real Madrid. Won the Tercera and rose to the Segunda in 1934, won the 1934-35 Segunda and reached the top flight; first La Liga season 1935-36, sixth; sixth again in 1939-40."
+ },
+ {
+  "id": "ca-osasuna",
+  "name": "Osasuna",
+  "fullName": "Club Atlético Osasuna",
+  "founded": 1920,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CA_Osasuna"
+  ],
+  "notes": "R-133: founded 24 October 1920. Promoted to the Segunda in 1931-32 and, per the page, to La Liga in 1934-35; last in 1935-36 and due to be relegated, it lost a play-off against Atlético Aviación (Athletic Madrid). Semi-finalist of the 1935 Copa (per the Copa page). League pages name San Juan (Pamplona) as the ground; the page gives no opening date."
+ },
+ {
+  "id": "real-zaragoza",
+  "name": "Zaragoza",
+  "fullName": "Real Zaragoza",
+  "founded": 1932,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Zaragoza"
+  ],
+  "notes": "R-133: founded 18 March 1932, 'originally formed from two rival teams', Iberia SC and Real Zaragoza CD (no merger date on the page). Second in the 1935-36 Segunda; first La Liga season 1939-40, seventh of twelve. League pages name Torrero as the ground; it left El Torrero for La Romareda on 8 September 1957."
+ },
+ {
+  "id": "real-murcia",
+  "name": "Murcia",
+  "fullName": "Real Murcia Club de Fútbol",
+  "founded": 1919,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Murcia"
+  ],
+  "notes": "R-133: founded 6 December 1919; La Condomina opened in 1924. Segunda champions 1939-40 (first of the promotion round, nine points) and promoted to La Liga; third in the Segunda in 1932-33 and 1933-34 (the Segunda season pages)."
+ }
+]
