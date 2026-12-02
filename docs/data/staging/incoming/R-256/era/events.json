@@ -1,0 +1,1221 @@
+[
+  {
+    "id": "press-20030630-turkey-turkish-super-lig-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-turkey-turkish-super-lig-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_S%C3%BCper_Lig"
+    ],
+    "notes": "R-256: Turkish Süper Lig 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Beşiktaş 34 26-7-1 63-21 85 pts [(C)]; 2 Galatasaray 34 24-5-5 61-27 77 pts; 3 Gençlerbirliği 34 19-9-6 76-40 66 pts; 4 Gaziantepspor 34 16-9-9 61-41 57 pts; 5 Malatyaspor 34 14-10-10 56-45 52 pts; 6 Fenerbahçe 34 13-12-9 55-42 51 pts [[a]]; 7 Trabzonspor 34 13-12-9 44-33 51 pts [[a][b]]; 8 MKE Ankaragücü 34 15-4-15 44-42 49 pts; 9 İstanbulspor 34 12-7-15 42-48 43 pts; 10 Denizlispor 34 10-10-14 37-42 40 pts [[c]]; 11 Adanaspor 34 10-10-14 44-54 40 pts [[c]]; 12 Samsunspor 34 10-9-15 42-59 39 pts; 13 Elazığspor 34 10-7-17 40-59 37 pts; 14 Diyarbakırspor 34 9-9-16 34-47 36 pts [[d]]; 15 Bursaspor 34 9-9-16 42-62 36 pts [[d]]; 16 Altay 34 9-8-17 48-69 35 pts [(R)]; 17 Göztepe A.Ş. 34 5-11-18 32-57 26 pts [(R)]; 18 Kocaelispor 34 6-4-24 32-66 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: GF 853 vs GA 854. Champions Beşiktaş (12th title); top scorer Okan Yılmaz (Bursaspor) 24 goals; relegated: Altay, Göztepe, Kocaelispor. Footnotes as printed: [a] Fenerbahçe ahead of Trabzonspor on head-to-head record; [c] Denizlispor ahead of Adanaspor on head-to-head goal difference; [d] Diyarbakırspor ahead of Bursaspor on head-to-head goal difference. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040630-turkey-turkish-super-lig-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-30",
+    "effective": "2004-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040630-turkey-turkish-super-lig-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_S%C3%BCper_Lig"
+    ],
+    "notes": "R-256: Turkish Süper Lig 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Fenerbahçe 34 23-7-4 82-41 76 pts [(C)]; 2 Trabzonspor 34 22-6-6 60-38 72 pts; 3 Beşiktaş 34 18-8-8 65-45 62 pts; 4 Gaziantepspor 34 18-3-13 52-51 57 pts; 5 Denizlispor 34 17-4-13 52-43 55 pts; 6 Galatasaray 34 15-9-10 56-47 54 pts; 7 Samsunspor 34 13-7-14 46-47 46 pts; 8 Malatyaspor 34 11-12-11 51-40 45 pts [[b]]; 9 MKE Ankaragücü 34 13-6-15 48-53 45 pts [[b]]; 10 Gençlerbirliği 34 12-8-14 56-52 44 pts [[c]]; 11 Konyaspor 34 10-14-10 53-54 44 pts [[c]]; 12 Diyarbakırspor 34 12-7-15 44-54 43 pts; 13 Akçaabat Sebatspor 34 11-9-14 45-53 42 pts [[e]]; 14 Çaykur Rizespor 34 13-3-18 37-53 42 pts [[e]]; 15 İstanbulspor 34 11-8-15 46-45 41 pts; 16 Bursaspor 34 10-10-14 40-40 40 pts [(R)]; 17 Adanaspor 34 6-4-24 38-73 22 pts [[f](R)]; 18 Elazığspor 34 5-7-22 37-79 22 pts [[f](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Fenerbahçe (15th title); top scorer Zafer Biryol (Konyaspor) 25 goals; relegated: Bursaspor, Adanaspor, Elazığspor. Footnote letters [a]-[f] as printed; their texts were not read in full (head-to-head tiebreakers and European places). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050630-turkey-turkish-super-lig-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-30",
+    "effective": "2005-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050630-turkey-turkish-super-lig-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_S%C3%BCper_Lig"
+    ],
+    "notes": "R-256: Turkish Süper Lig 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Fenerbahçe 34 26-2-6 77-24 80 pts [(C)[a]]; 2 Trabzonspor 34 24-5-5 73-29 77 pts; 3 Galatasaray 34 24-4-6 64-25 76 pts [[b]]; 4 Beşiktaş 34 20-9-5 70-39 69 pts; 5 Gençlerbirliği 34 14-9-11 52-41 51 pts; 6 Denizlispor 34 13-10-11 46-45 49 pts; 7 Ankaraspor 34 13-9-12 52-48 48 pts; 8 Konyaspor 34 11-12-11 62-62 45 pts; 9 Gaziantepspor 34 13-5-16 49-55 44 pts; 10 Çaykur Rizespor 34 11-10-13 36-37 43 pts; 11 Malatyaspor 34 12-7-15 47-53 43 pts; 12 Samsunspor 34 10-8-16 40-55 38 pts [[c]]; 13 MKE Ankaragücü 34 10-8-16 37-61 38 pts [[c]]; 14 Kayserispor 34 8-10-16 42-65 34 pts [[d]]; 15 Diyarbakırspor 34 9-7-18 31-53 34 pts [[d]]; 16 Sakaryaspor 34 9-5-20 51-72 32 pts [(R)]; 17 İstanbulspor 34 5-12-17 32-59 27 pts [(R)]; 18 Akçaabat Sebatspor 34 3-10-21 40-78 19 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Fenerbahçe (16th title); top scorer Fatih Tekke (Trabzonspor) 31 goals; relegated: Sakaryaspor, İstanbulspor, Akçaabat Sebatspor. Notes as printed: a Fenerbahçe took the Champions League group-stage place because Liverpool, holders, played the first qualifying round; b Galatasaray won the 2004-05 Turkish Cup; c Samsunspor ahead of MKE Ankaragücü on head-to-head record; d Kayserispor ahead of Diyarbakırspor on head-to-head goal difference. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060630-turkey-turkish-super-lig-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-06-30",
+    "effective": "2006-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060630-turkey-turkish-super-lig-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_S%C3%BCper_Lig"
+    ],
+    "notes": "R-256: Turkish Süper Lig 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Galatasaray 34 26-5-3 82-34 83 pts [(C)]; 2 Fenerbahçe 34 25-6-3 90-34 81 pts; 3 Beşiktaş 34 15-9-10 52-39 54 pts [[a]]; 4 Trabzonspor 34 15-7-12 51-42 52 pts; 5 Kayserispor 34 15-6-13 59-42 51 pts [[b]]; 6 Gençlerbirliği 34 14-9-11 47-39 51 pts [[b]]; 7 Konyaspor 34 12-10-12 39-43 46 pts; 8 Sivasspor 34 10-13-11 34-44 43 pts; 9 Çaykur Rizespor 34 10-11-13 35-44 41 pts; 10 Kayseri Erciyesspor 34 9-13-12 36-47 40 pts [[c]]; 11 Gaziantepspor 34 10-10-14 34-50 40 pts [[c]]; 12 Manisaspor 34 11-7-16 52-61 40 pts [[c]]; 13 MKE Ankaragücü 34 10-9-15 43-48 39 pts [[d]]; 14 Ankaraspor 34 9-12-13 44-51 39 pts [[d]]; 15 Denizlispor 34 9-10-15 41-50 37 pts; 16 Malatyaspor 34 9-9-16 34-50 36 pts [[e](R)]; 17 Samsunspor 34 9-9-16 45-62 36 pts [[e](R)]; 18 Diyarbakırspor 34 8-5-21 31-69 29 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Galatasaray (16th title); top scorer Gökhan Ünal (Kayserispor) 25 goals; relegated: Malatyaspor, Samsunspor, Diyarbakırspor. Page text mentions a Diyarbakırspor-Konyaspor match halted and awarded 3-0 to Konyaspor (a match award, not a points deduction). Footnote letters [a]-[e] as printed; texts not read. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20021231-russia-russian-premier-league-2002-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20021231-russia-russian-premier-league-2002-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Russian_Premier_League"
+    ],
+    "notes": "R-256: Russian Premier League 2002 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Lokomotiv Moscow 30 19-9-2 46-14 66 pts [(C)[a]]; 2 CSKA Moscow 30 21-3-6 60-26 66 pts; 3 Spartak Moscow 30 16-7-7 49-36 55 pts; 4 Torpedo Moscow 30 14-8-8 47-32 50 pts [[b]]; 5 Krylia Sovetov Samara 30 15-4-11 39-32 49 pts; 6 Saturn 30 13-8-9 41-37 47 pts; 7 Shinnik Yaroslavl 30 13-8-9 42-37 47 pts; 8 Dynamo Moscow 30 12-6-12 38-33 42 pts; 9 Rotor Volgograd 30 11-5-14 27-34 38 pts; 10 Zenit St. Petersburg 30 8-9-13 36-42 33 pts; 11 Rostselmash 30 7-10-13 29-49 31 pts; 12 Alania Vladikavkaz 30 8-6-16 31-42 30 pts; 13 Uralan Elista 30 6-11-13 32-42 29 pts; 14 Torpedo-ZIL Moscow 30 6-10-14 20-39 28 pts; 15 Anzhi Makhachkala 30 5-10-15 22-43 25 pts [(R)]; 16 Sokol Saratov 30 5-8-17 24-45 23 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Lokomotiv Moscow (after a championship play-off with CSKA Moscow, level on points); top scorer Rolan Gusev and Dmitri Kirichenko (both CSKA) 15 goals; relegated: Anzhi Makhachkala, Sokol Saratov. Footnotes as printed: [a] Lokomotiv and CSKA finished level on points, title decided in a championship play-off; [b] Torpedo Moscow took a UEFA Cup place because Spartak won the 2003 Russian Cup. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20031231-russia-russian-premier-league-2003-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031231-russia-russian-premier-league-2003-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Russian_Premier_League"
+    ],
+    "notes": "R-256: Russian Premier League 2003 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 CSKA Moscow 30 17-8-5 56-32 59 pts [(C)]; 2 Zenit St. Petersburg 30 16-8-6 48-32 56 pts; 3 Rubin Kazan 30 15-8-7 44-29 53 pts; 4 Lokomotiv Moscow 30 15-7-8 54-33 52 pts; 5 Shinnik Yaroslavl 30 12-11-7 43-34 47 pts; 6 Dynamo Moscow 30 12-10-8 42-29 46 pts; 7 Saturn 30 12-9-9 40-37 45 pts; 8 Torpedo Moscow 30 11-10-9 42-38 43 pts; 9 Krylia Sovetov Samara 30 11-9-10 38-33 42 pts; 10 Spartak Moscow 30 10-6-14 38-48 36 pts; 11 Rostov 30 8-10-12 30-42 34 pts; 12 Rotor Volgograd 30 9-5-16 33-44 32 pts; 13 Spartak-Alania Vladikavkaz 30 9-4-17 23-43 31 pts; 14 Torpedo-Metallurg Moscow 30 8-5-17 25-39 29 pts; 15 Uralan Elista 30 6-10-14 23-47 28 pts [(R)]; 16 Chernomorets Novorossiysk 30 6-6-18 30-49 24 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions CSKA Moscow; top scorer Dmitri Loskov (Lokomotiv) 14 goals; relegated: Uralan Elista, Chernomorets Novorossiysk. Rules for classification as printed: points, wins, head-to-head, goal difference. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20041231-russia-russian-premier-league-2004-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20041231-russia-russian-premier-league-2004-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Russian_Premier_League"
+    ],
+    "notes": "R-256: Russian Premier League 2004 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Lokomotiv Moscow 30 18-7-5 44-19 61 pts [(C)]; 2 CSKA Moscow 30 17-9-4 53-22 60 pts; 3 Krylia Sovetov Samara 30 17-5-8 50-41 56 pts; 4 Zenit St. Petersburg 30 17-5-8 55-37 56 pts; 5 Torpedo Moscow 30 16-6-8 53-37 54 pts; 6 Shinnik Yaroslavl 30 12-8-10 29-29 44 pts; 7 Saturn 30 10-11-9 37-30 41 pts; 8 Spartak Moscow 30 11-7-12 43-44 40 pts; 9 FC Moscow 30 10-10-10 38-39 40 pts; 10 Rubin Kazan 30 7-12-11 32-31 33 pts; 11 Amkar Perm 30 6-12-12 27-42 30 pts; 12 Rostov 30 7-8-15 28-42 29 pts; 13 Dynamo Moscow 30 6-11-13 27-38 29 pts; 14 Alania Vladikavkaz 30 7-7-16 28-52 28 pts; 15 Kuban Krasnodar 30 6-10-14 26-42 28 pts [(R)]; 16 Rotor Volgograd 30 4-10-16 28-53 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Lokomotiv Moscow (second Premier League title); top scorer Aleksandr Kerzhakov (Zenit) 18 goals (as of 12 November 2004); relegated: Kuban Krasnodar, Rotor Volgograd. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20051231-russia-russian-premier-league-2005-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20051231-russia-russian-premier-league-2005-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Russian_Premier_League"
+    ],
+    "notes": "R-256: Russian Premier League 2005 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 CSKA Moscow 30 18-8-4 48-20 62 pts [(C)]; 2 Spartak Moscow 30 16-8-6 47-26 56 pts; 3 Lokomotiv Moscow 30 14-14-2 41-18 56 pts [[a]]; 4 Rubin Kazan 30 14-9-7 45-31 51 pts; 5 FC Moscow 30 14-8-8 36-26 50 pts; 6 Zenit St. Petersburg 30 13-10-7 45-26 49 pts; 7 Torpedo Moscow 30 12-9-9 37-33 45 pts; 8 Dynamo Moscow 20 12-2-6 36-46 38 pts; 9 Shinnik Yaroslavl 30 9-11-10 26-31 38 pts; 10 Tom Tomsk 30 9-10-11 28-33 37 pts; 11 Saturn 30 8-9-13 23-25 33 pts; 12 Amkar Perm 30 7-12-11 25-36 33 pts; 13 Rostov 30 8-7-15 26-41 31 pts; 14 Krylia Sovetov Samara 30 7-8-15 29-44 29 pts; 15 Alania Vladikavkaz 30 5-8-17 27-53 23 pts [(R)]; 16 Terek Grozny 30 5-5-20 20-50 14 pts [[b](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Terek Grozny 14 points vs 20 from 3W+D; wins 171 vs losses 161. Champions CSKA Moscow; top scorer Dmitri Kirichenko (FC Moscow) 14 goals (as of 19 November 2005); relegated: Alania Vladikavkaz, Terek Grozny. The page text: \"Terek had 6 points deducted for failing to pay transfer fee in time\" (the Terek row is printed 14 points, flagged [b]). The Dynamo Moscow row is printed with P 20 (its W-D-L sums to 20 while every other club has 30); left as printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-ukraine-ukrainian-premier-league-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-ukraine-ukrainian-premier-league-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Ukrainian_Premier_League"
+    ],
+    "notes": "R-256: Ukrainian Premier League 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Dynamo Kyiv 30 23-4-3 66-20 73 pts [(C)]; 2 Shakhtar Donetsk 30 22-4-4 61-24 70 pts; 3 Metalurh Donetsk 30 18-6-6 44-26 60 pts; 4 Dnipro Dnipropetrovsk 30 18-5-7 48-27 59 pts; 5 Arsenal Kyiv 30 16-8-6 49-24 56 pts; 6 Volyn Lutsk 30 12-5-13 37-44 41 pts; 7 Karpaty Lviv 30 9-9-12 29-37 36 pts; 8 Chornomorets Odesa 30 10-4-16 31-45 34 pts; 9 Tavriya Simferopol 30 9-7-14 36-50 34 pts; 10 Illichivets Mariupol 30 8-10-12 34-38 34 pts; 11 Vorskla Poltava 30 8-8-14 26-41 32 pts; 12 Kryvbas Kryvyi Rih 30 8-7-15 25-37 31 pts; 13 PFC Oleksandriya 30 7-9-14 26-43 30 pts [(D)]; 14 Obolon Kyiv 30 7-7-16 32-45 28 pts; 15 Metalurh Zaporizhzhia 30 6-8-16 22-41 26 pts; 16 Metalist Kharkiv 30 6-5-19 19-43 23 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Dynamo Kyiv (10th title); top scorer Maksim Shatskikh (Dynamo Kyiv) 22 goals (printed 22(1), the bracket not explained); relegated: Metalist Kharkiv (the table also marks PFC Oleksandriya (D) disqualified/withdrew; the infobox lists Oleksandriya as relegated). Flags as printed: (D) disqualified/withdrew on Oleksandriya, no points deduction printed. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040619-ukraine-ukrainian-premier-league-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-19",
+    "effective": "2004-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040619-ukraine-ukrainian-premier-league-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ukrainian_Premier_League"
+    ],
+    "notes": "R-256: Ukrainian Premier League 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Dynamo Kyiv 30 23-4-3 68-20 73 pts [(C)]; 2 Shakhtar Donetsk 30 22-4-4 62-19 70 pts; 3 Dnipro Dnipropetrovsk 30 16-9-5 44-23 57 pts; 4 Metalurh Donetsk 30 14-10-6 51-34 52 pts; 5 Chornomorets Odesa 30 11-12-7 38-33 45 pts; 6 Obolon Kyiv 30 11-8-11 34-35 41 pts; 7 Borysfen Boryspil 30 11-8-11 25-29 41 pts; 8 Illichivets Mariupol 30 10-10-10 34-36 40 pts; 9 Arsenal Kyiv 30 10-7-13 38-44 37 pts; 10 Kryvbas Kryvyi Rih 30 10-6-14 26-41 36 pts; 11 Metalurh Zaporizhzhia 30 8-8-14 26-40 32 pts; 12 Tavriya Simferopol 30 7-11-12 22-28 32 pts; 13 Volyn Lutsk 30 7-8-15 25-44 29 pts; 14 Vorskla-Naftohaz Poltava 30 6-9-15 26-49 27 pts; 15 Karpaty Lviv 30 6-8-16 22-39 26 pts [(R)]; 16 Zirka Kirovohrad 30 3-8-19 16-43 14 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Zirka Kirovohrad 14 points vs 17 from 3W+D. Champions Dynamo Kyiv (11th title); top scorer Georgi Demetradze (Metalurh Donetsk) 18 goals (printed 18 (5), the bracket not explained); relegated: Karpaty Lviv and Zirka Kirovohrad (table); the infobox instead names Metalist Kharkiv and Polihraftekhnika Oleksandriia, not reconciled on the page. Season 12 July 2003 to 19 June 2004 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050616-ukraine-ukrainian-premier-league-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-16",
+    "effective": "2005-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050616-ukraine-ukrainian-premier-league-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ukrainian_Premier_League"
+    ],
+    "notes": "R-256: Ukrainian Premier League 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Shakhtar Donetsk 30 26-2-2 63-19 80 pts [(C)]; 2 Dynamo Kyiv 30 23-4-3 58-14 73 pts; 3 Metalurh Donetsk 30 14-7-9 38-35 49 pts; 4 Dnipro Dnipropetrovsk 30 13-9-8 38-34 48 pts; 5 Illichivets Mariupol 30 12-8-10 38-34 44 pts; 6 Chornomorets Odesa 30 12-6-12 29-29 42 pts; 7 Tavriya Simferopol 30 11-9-10 34-28 42 pts; 8 Volyn Lutsk 30 11-7-12 35-37 40 pts; 9 Arsenal Kyiv 30 9-10-11 30-33 37 pts; 10 Metalurh Zaporizhzhia 30 8-11-11 25-32 35 pts; 11 Metalist Kharkiv 30 9-7-14 25-37 34 pts; 12 Zakarpattia Uzhhorod 30 7-10-13 21-30 31 pts; 13 Kryvbas Kryvyi Rih 30 7-10-13 24-38 31 pts; 14 Vorskla-Naftohaz Poltava 30 8-6-16 18-35 30 pts; 15 Obolon Kyiv 30 4-9-17 18-43 21 pts [(R)]; 16 Borysfen Boryspil 30 3-11-16 15-31 20 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Shakhtar Donetsk (2nd title); top scorer Oleksandr Kosyrin (Chornomorets Odesa) 14 goals; relegated: Obolon Kyiv, Borysfen Boryspil. Season 15 July 2004 to 16 June 2005 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060510-ukraine-ukrainian-premier-league-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-10",
+    "effective": "2006-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060510-ukraine-ukrainian-premier-league-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ukrainian_Premier_League"
+    ],
+    "notes": "R-256: Ukrainian Premier League 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Shakhtar Donetsk 30 23-6-1 64-14 75 pts [(C)]; 2 Dynamo Kyiv 30 23-6-1 68-20 75 pts; 3 Chornomorets Odesa 30 13-6-11 36-31 45 pts; 4 Illychivets Mariupol 30 12-7-11 30-34 43 pts; 5 Metalist Kharkiv 30 12-7-11 35-42 43 pts; 6 Dnipro Dnipropetrovsk 30 11-10-9 33-23 43 pts; 7 Tavriya Simferopol 30 11-6-13 29-31 39 pts; 8 Metalurh Zaporizhya 30 11-6-13 32-40 39 pts; 9 Metalurh Donetsk 30 10-9-11 35-35 39 pts; 10 Vorskla Poltava 30 9-10-11 28-34 37 pts; 11 Stal Alchevsk 30 9-9-12 26-39 36 pts; 12 Arsenal Kyiv 30 9-8-13 31-39 35 pts; 13 FC Kharkiv 30 9-6-15 29-36 33 pts; 14 Kryvbas Kryvyi Rih 30 9-6-15 27-35 33 pts; 15 Volyn Lutsk 30 9-6-15 31-45 33 pts [(R)]; 16 Zakarpattia Uzhhorod 30 3-6-21 17-53 15 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Shakhtar Donetsk (3rd title per the infobox); top scorer Brandão and Emmanuel Okoduwa 15 goals each per the infobox (the scorers table also lists Oleksandr Kosyrin, Arsenal Kyiv, with 15, not reconciled); relegated: Volyn Lutsk, Zakarpattia Uzhhorod. Shakhtar and Dynamo level on 75 points; a Golden Match between the top two was held 14 May 2006 (result not read). Season started 12 July 2005, last day 10 May 2006 as printed. The page was read to 100,000 of 100,791 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040523-switzerland-swiss-super-league-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-23",
+    "effective": "2004-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040523-switzerland-swiss-super-league-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Swiss_Super_League"
+    ],
+    "notes": "R-256: Swiss Super League 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Basel 36 26-7-3 86-32 85 pts [(C)]; 2 Young Boys 36 22-6-8 75-48 72 pts; 3 Servette 36 15-7-14 61-62 52 pts; 4 Zürich 36 14-8-14 58-52 50 pts; 5 St. Gallen 36 14-8-14 54-57 50 pts; 6 Thun 36 13-10-13 51-57 49 pts; 7 Grasshopper 36 12-5-19 62-74 41 pts; 8 Aarau 36 9-11-16 57-69 38 pts; 9 Neuchâtel Xamax 36 10-6-20 46-63 36 pts; 10 Wil 36 7-8-21 37-73 29 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Basel (10th title); top scorer Stéphane Chapuisat (Young Boys) 23 goals; relegated: Wil (Neuchâtel Xamax went to the relegation play-off). Single round-robin of 36 matches; rules as printed: points, goal difference, goals scored. Season began 16 July 2003 and ended 23 May 2004 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050529-switzerland-swiss-super-league-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-switzerland-swiss-super-league-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Swiss_Super_League"
+    ],
+    "notes": "R-256: Swiss Super League 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Basel 34 21-7-6 81-45 70 pts [(C)]; 2 Thun 34 18-6-10 69-42 60 pts; 3 Grasshopper 34 12-14-8 51-50 50 pts; 4 Young Boys 34 12-13-9 60-52 49 pts; 5 Zürich 34 13-9-12 55-57 48 pts [[a]]; 6 Neuchâtel Xamax 34 10-8-16 36-48 38 pts; 7 St. Gallen 34 8-12-14 51-60 36 pts; 8 Aarau 34 7-11-16 42-64 32 pts; 9 Schaffhausen 34 7-11-16 36-59 32 pts [(O)]; 10 Servette 18 6-5-7 24-28 20 pts [[b][c](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Servette 20 points vs 23 from 3W+D. Champions Basel (11th title); top scorer Christian Giménez (Basel) 27 goals; relegated: Servette (withdrew at the end of the first round and was demoted; Schaffhausen marked (O) as printed). Footnotes as printed: [a] Zürich's qualification \"via 2004-05 Swiss Cup\"; [b] Servette docked three points for financial irregularities; [c] Servette forced to withdraw at the end of the first round and demoted to the Second Division. Servette's row shows 18 matches. Season began 17 July 2004 and ended 29 May 2005 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060514-switzerland-swiss-super-league-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-14",
+    "effective": "2006-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060514-switzerland-swiss-super-league-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Swiss_Super_League"
+    ],
+    "notes": "R-256: Swiss Super League 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Zürich 36 23-9-4 86-36 78 pts [(C)]; 2 Basel 36 23-9-4 87-42 78 pts; 3 Young Boys 36 17-11-8 60-46 62 pts; 4 Grasshopper 36 14-13-9 44-33 55 pts; 5 Thun 36 14-7-15 50-53 49 pts; 6 St. Gallen 36 11-7-18 51-56 40 pts; 7 Aarau 36 8-11-17 29-63 35 pts; 8 Schaffhausen 36 7-12-17 32-55 33 pts; 9 Neuchâtel Xamax 36 9-6-21 41-70 33 pts [(R)]; 10 Yverdon-Sport 36 9-5-22 38-64 32 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Zürich (10th title); top scorer Alhassane Keita (Zürich) 20 goals; relegated: Yverdon-Sport (Neuchâtel Xamax went to the relegation play-off, lost 0-3 on aggregate to Sion per the page; its final status is not stated). Zürich and Basel level on 78 points; classification rules as printed: points, goal difference, goals scored. First match 13 July 2005 per the infobox (the text says 19 July 2005); last match 14 May 2006 per the infobox (the text says 13 May 2006). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-switzerland-swiss-nationalliga-a-2002-03-qualification-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-switzerland-swiss-nationalliga-a-2002-03-qualification-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Nationalliga_A"
+    ],
+    "notes": "R-256: Swiss Nationalliga A, qualification round 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Grasshopper Club 22 15-4-3 58-26 49 pts; 2 Basel 22 14-5-3 57-25 47 pts; 3 Thun 22 9-4-9 33-33 31 pts; 4 Wil 22 8-7-7 43-45 31 pts; 5 Zürich 22 9-4-9 35-37 31 pts; 6 Neuchâtel Xamax 22 8-7-7 30-33 31 pts; 7 Young Boys 22 8-6-8 41-41 30 pts; 8 Servette 22 8-5-9 45-37 29 pts; 9 Luzern 22 7-5-10 31-38 24 pts; 10 St. Gallen 22 6-6-10 31-48 24 pts; 11 SR Delémont 22 6-2-14 24-44 20 pts; 12 Aarau 22 5-3-14 19-40 18 pts. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Luzern 24 points vs 26 from 3W+D. Champions Qualification round only (champions Grasshopper Club, see the championship round); top scorer Richard Núñez 27 goals (whole season); relegated: Luzern and Delémont (per the infobox). Luzern 2 points deducted for irregularities in the licence application, \"therefore total points: 24\" as printed. Top eight went to the championship round; Luzern, St. Gallen, Delémont and Aarau to the promotion/relegation round. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-switzerland-swiss-nationalliga-a-2002-03-championship-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-switzerland-swiss-nationalliga-a-2002-03-championship-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Nationalliga_A"
+    ],
+    "notes": "R-256: Swiss Nationalliga A, championship round 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Grasshopper Club 14 9-5-0 37-15 57 pts [(C)(Q)]; 2 Basel 14 10-2-2 38-17 56 pts [(C)(Q)]; 3 Neuchâtel Xamax 14 5-4-5 18-17 35 pts [(Q)]; 4 Young Boys 14 6-1-7 21-29 34 pts [(Q)]; 5 Zürich 14 4-3-7 20-23 31 pts; 6 Servette 14 4-4-6 16-26 31 pts; 7 Thun 14 3-3-8 18-30 28 pts [(Q)]; 8 Wil 14 2-4-8 19-30 26 pts [(Q)]. Table checked in code (P = W+D+L, points not checked against a rule (halved bonus carried), points in order, wins = losses, GF = GA): no defects. Champions Grasshopper Club (27th title); top scorer Richard Núñez 27 goals (whole season); relegated: Luzern and Delémont (per the infobox). Championship round of the top eight; the points carry the halved qualification-round bonus (rounded up), so no points rule is checked. Basel marked Swiss Cup winners (UEFA Cup first round). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-austria-austrian-bundesliga-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-austria-austrian-bundesliga-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-256: Austrian Bundesliga 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Austria Wien 36 21-7-8 59-28 70 pts [(C)]; 2 Grazer AK 36 15-12-9 56-39 57 pts; 3 Austria Salzburg 36 15-11-10 51-46 56 pts; 4 Rapid Wien 36 13-12-11 40-38 51 pts; 5 Pasching 36 13-10-13 41-37 49 pts; 6 Sturm Graz 36 14-5-17 50-62 47 pts; 7 Admira Wacker Mödling 36 11-11-14 36-46 44 pts; 8 Kärnten 36 11-8-17 45-57 41 pts [[a]]; 9 Bregenz 36 9-12-15 48-58 39 pts; 10 Ried 36 10-8-18 41-56 38 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions FK Austria Wien; top scorer Axel Lawarée (SW Bregenz) 21 goals; relegated: Ried. Footnote [a] on Kärnten: Austria Wien won the 2002-03 Austrian Cup, so cup runners-up Kärnten entered the UEFA Cup qualifying round. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040520-austria-austrian-bundesliga-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-20",
+    "effective": "2004-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040520-austria-austrian-bundesliga-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-256: Austrian Bundesliga 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Grazer AK 36 21-9-6 62-32 72 pts [(C)]; 2 Austria Wien 36 21-8-7 63-31 71 pts; 3 Pasching 36 17-12-7 59-41 63 pts; 4 Rapid Wien 36 16-9-11 50-47 57 pts; 5 Bregenz 36 11-12-13 47-58 45 pts; 6 Admira Wacker Mödling 36 11-9-16 42-49 42 pts; 7 Austria Salzburg 36 11-5-20 44-48 38 pts; 8 Mattersburg 36 9-10-17 39-61 37 pts; 9 Sturm Graz 36 8-11-17 39-52 35 pts; 10 Kärnten 36 7-11-18 36-62 32 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Grazer AK; top scorer Roland Kollmann (Grazer AK) 27 goals; relegated: Kärnten. The season is listed as 16 July 2003 to 20 May 2004 (the page prints no separate last match date). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050529-austria-austrian-bundesliga-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-austria-austrian-bundesliga-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-256: Austrian Bundesliga 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Rapid Wien 36 21-8-7 67-31 71 pts [(C)]; 2 Grazer AK 36 21-7-8 58-28 70 pts; 3 Austria Wien 36 19-12-5 64-24 69 pts; 4 Pasching 36 17-9-10 53-48 60 pts; 5 Mattersburg 36 12-9-15 48-58 45 pts; 6 Wacker Tirol 36 11-11-14 48-48 44 pts; 7 Sturm Graz 36 10-10-16 37-47 40 pts; 8 Admira Wacker Mödling 36 10-8-18 36-63 38 pts; 9 Austria Salzburg 36 9-9-18 37-51 36 pts; 10 Bregenz 36 4-9-23 30-80 21 pts [(R)[a]]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions SK Rapid Wien; top scorer Christian Mayrleb (Pasching) 21 goals; relegated: Bregenz (to the Austrian Landesliga instead of the First League because it went into administration, note a as printed). Season span printed 13 July 2004 to 29 May 2005. Austria Wien 0-3 Grazer AK carries the note \"Match awarded\" (not described as a points deduction). Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060513-austria-austrian-bundesliga-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-austria-austrian-bundesliga-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-256: Austrian Bundesliga 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Austria Wien 36 19-10-7 51-33 67 pts [(C)]; 2 Red Bull Salzburg 36 20-3-13 62-42 63 pts; 3 Pasching 36 16-10-10 43-32 58 pts; 4 Ried 36 13-13-10 48-47 52 pts; 5 Rapid Wien 36 13-10-13 51-41 49 pts; 6 Grazer AK 36 13-6-17 47-48 45 pts; 7 Mattersburg 36 12-8-16 40-54 44 pts [[a]]; 8 Sturm Graz 36 10-12-14 44-51 42 pts; 9 Wacker Tirol 36 10-12-14 44-55 42 pts; 10 Admira Wacker Mödling 36 9-6-21 42-69 33 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions FK Austria Wien; top scorer Sanel Kuljic (Ried) 15 goals; relegated: Admira Wacker Mödling. Infobox season 12 July 2005 to 13 May 2006. Red Bull Salzburg carries a citation marker [2] and Mattersburg a note [a] whose text was not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030622-denmark-danish-superliga-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-22",
+    "effective": "2003-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030622-denmark-danish-superliga-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Danish_Superliga"
+    ],
+    "notes": "R-256: Danish Superliga 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 FC København 33 17-10-6 51-32 61 pts [(C)]; 2 Brøndby IF 33 15-11-7 61-35 56 pts; 3 Farum BK 33 16-3-14 49-58 51 pts; 4 Odense BK 33 12-12-9 55-50 48 pts; 5 Esbjerg fB 33 12-11-10 65-57 47 pts; 6 Aalborg BK 33 14-4-15 42-45 46 pts; 7 FC Midtjylland 33 11-11-11 49-45 44 pts; 8 Viborg FF 33 11-10-12 58-55 43 pts; 9 AB Copenhagen 33 10-12-11 44-48 42 pts; 10 Aarhus GF 33 10-10-13 49-59 40 pts; 11 Silkeborg IF 33 9-9-15 52-54 36 pts [(R)]; 12 Køge BK 33 8-3-22 45-82 27 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions FC København; top scorer Søren Frederiksen (Viborg FF) 18 goals (the page lists Jan Kristiansen, Esbjerg, at rank 1 with no figure); relegated: Silkeborg IF, Køge BK. First match 27 July 2002, last match 22 June 2003 as printed. Rules: points, goal difference, goals scored. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040529-denmark-danish-superliga-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-29",
+    "effective": "2004-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040529-denmark-danish-superliga-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Danish_Superliga"
+    ],
+    "notes": "R-256: Danish Superliga 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 FC København 33 20-8-5 56-27 68 pts [(C)]; 2 Brøndby IF 33 20-7-6 55-29 67 pts; 3 Esbjerg fB 33 18-8-7 71-44 62 pts; 4 Odense BK 33 16-9-8 66-46 57 pts; 5 Aalborg BK 33 16-9-8 55-41 57 pts [[a]]; 6 FC Midtjylland 33 14-6-13 65-51 48 pts; 7 Viborg FF 33 11-9-13 47-44 42 pts; 8 Aarhus GF 33 11-3-19 45-67 36 pts; 9 FC Nordsjælland 33 7-11-15 35-59 32 pts; 10 Herfølge BK 33 8-7-18 34-57 31 pts; 11 BK Frem 33 8-3-22 40-65 27 pts [(R)]; 12 AB Copenhagen 33 8-2-23 31-70 17 pts [[b](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: AB Copenhagen 17 points vs 26 from 3W+D. Champions FC København; top scorer Steffen Højer (OB) 19 goals; relegated: BK Frem and AB Copenhagen. Footnotes as printed: [a] Aalborg BK qualified for the UEFA Cup second qualifying round as 2003-04 Danish Cup runners-up; [b] \"AB Copenhagen lost 9 points, by use of Ali Akida with fake passport.\" First match 26 July 2003, last 29 May 2004. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050619-denmark-danish-superliga-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-19",
+    "effective": "2005-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050619-denmark-danish-superliga-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Danish_Superliga"
+    ],
+    "notes": "R-256: Danish Superliga 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Brøndby IF 33 20-9-4 61-23 69 pts [(C)]; 2 FC København 33 16-9-8 53-39 57 pts; 3 FC Midtjylland 33 17-6-10 49-40 57 pts; 4 Aalborg BK 33 15-8-10 59-45 53 pts; 5 Esbjerg fB 33 13-10-10 61-47 49 pts [[a]]; 6 Odense BK 33 13-9-11 61-41 48 pts; 7 Viborg FF 33 13-9-11 43-45 48 pts; 8 Silkeborg IF 33 13-8-12 50-52 47 pts; 9 Aarhus GF 33 11-6-16 47-53 39 pts; 10 FC Nordsjælland 33 8-6-19 36-59 30 pts; 11 Herfølge BK 33 6-7-20 29-71 25 pts [(R)]; 12 Randers FC 33 5-9-19 30-64 24 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Brøndby IF; top scorer Steffen Højer (OB) 20 goals; relegated: Herfølge BK and Randers FC. Season 24 July 2004 to 19 June 2005 as printed. Footnote [a] Esbjerg fB qualified for the UEFA Cup first qualifying round via the UEFA Fair Play ranking. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060514-denmark-danish-superliga-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-14",
+    "effective": "2006-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060514-denmark-danish-superliga-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Danish_Superliga"
+    ],
+    "notes": "R-256: Danish Superliga 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 FC København 33 22-7-4 62-27 73 pts [(C)]; 2 Brøndby IF 33 21-4-8 60-32 67 pts; 3 Odense BK 33 17-7-9 49-28 58 pts; 4 Viborg FF 33 15-9-9 62-43 54 pts; 5 Aalborg BK 33 11-12-10 48-44 45 pts; 6 Esbjerg fB 33 12-6-15 43-45 42 pts; 7 FC Midtjylland 33 10-11-12 42-52 41 pts; 8 Silkeborg IF 33 11-6-16 33-51 39 pts; 9 FC Nordsjælland 33 9-11-13 49-55 38 pts; 10 AC Horsens 33 8-13-12 29-41 37 pts; 11 SønderjyskE 33 6-8-19 41-72 26 pts [(R)]; 12 Aarhus GF 33 4-10-19 36-63 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: GF 554 vs GA 553. Champions FC København; top scorer Steffen Højer (Viborg FF) 16 goals; relegated: SønderjyskE and Aarhus GF. First match 19 July 2005, last 14 May 2006 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20021102-sweden-allsvenskan-2002-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-11-02",
+    "effective": "2002-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20021102-sweden-allsvenskan-2002-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Allsvenskan"
+    ],
+    "notes": "R-256: Allsvenskan 2002 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Djurgårdens IF 26 16-4-6 51-33 52 pts [(C)]; 2 Malmö FF 26 14-4-8 52-32 46 pts; 3 Örgryte IS 26 12-8-6 49-38 44 pts; 4 Helsingborgs IF 26 10-8-8 38-38 38 pts; 5 AIK 26 9-10-7 35-38 37 pts [[a]]; 6 Halmstads BK 26 8-12-6 35-28 36 pts; 7 Örebro SK 26 9-8-9 32-39 35 pts; 8 GIF Sundsvall 26 8-9-9 29-35 33 pts; 9 Hammarby IF 26 8-8-10 43-42 32 pts; 10 IF Elfsborg 26 8-8-10 25-31 32 pts; 11 Landskrona BoIS 26 8-6-12 41-39 30 pts; 12 IFK Göteborg 26 8-4-14 25-39 28 pts [(O)]; 13 IFK Norrköping 26 6-9-11 37-40 27 pts [(R)]; 14 Kalmar FF 26 6-6-14 20-40 24 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Djurgårdens IF; top scorer Peter Ijeh (Malmö FF) 24 goals; relegated: IFK Norrköping and Kalmar FF (IFK Göteborg won the relegation play-off, (O) as printed). First match 6 April 2002, last 2 November 2002 as printed. Footnote [a] AIK qualified for the UEFA Cup as 2002 Svenska Cupen runners-up. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20031026-sweden-allsvenskan-2003-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-26",
+    "effective": "2003-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031026-sweden-allsvenskan-2003-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Allsvenskan"
+    ],
+    "notes": "R-256: Allsvenskan 2003 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Djurgårdens IF 26 19-1-6 62-26 58 pts [(C)]; 2 Hammarby IF 26 15-6-5 50-30 51 pts; 3 Malmö FF 26 14-6-6 50-23 48 pts; 4 Örgryte IS 26 14-3-9 42-40 45 pts; 5 AIK 26 11-6-9 39-34 39 pts; 6 Helsingborgs IF 26 11-5-10 35-36 38 pts; 7 IFK Göteborg 26 10-7-9 37-28 37 pts; 8 Örebro SK 26 10-7-9 29-33 37 pts; 9 Halmstads BK 26 11-3-12 41-37 36 pts; 10 IF Elfsborg 26 9-7-10 29-34 34 pts [[a]]; 11 Landskrona BoIS 26 8-8-10 26-39 32 pts; 12 GIF Sundsvall 26 3-10-13 25-43 19 pts [(O)]; 13 Östers IF 26 3-8-15 31-56 17 pts [[b](R)]; 14 Enköpings SK 26 3-5-18 22-59 14 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Djurgårdens IF; top scorer Niklas Skoog (Malmö FF) 22 goals; relegated: Östers IF and Enköpings SK (GIF Sundsvall marked (O), play-off). First match 5 April 2003, last 26 October 2003 as printed. Footnotes [a] (Elfsborg) and [b] (Östers) texts not read. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20041030-sweden-allsvenskan-2004-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-10-30",
+    "effective": "2004-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20041030-sweden-allsvenskan-2004-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Allsvenskan"
+    ],
+    "notes": "R-256: Allsvenskan 2004 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Malmö FF 26 15-7-4 44-21 52 pts [(C)]; 2 Halmstads BK 26 14-8-4 53-27 50 pts; 3 IFK Göteborg 26 14-5-7 33-20 47 pts; 4 Djurgårdens IF 26 11-8-7 38-32 41 pts [[a]]; 5 Kalmar FF 26 10-10-6 27-18 40 pts; 6 Hammarby IF 26 10-7-9 28-28 37 pts; 7 GIF Sundsvall 26 9-7-10 30-29 34 pts; 8 Örebro SK 26 9-6-11 32-45 33 pts [[b](R)]; 9 IF Elfsborg 26 8-8-10 25-32 32 pts; 10 Helsingborgs IF 26 7-9-10 41-33 30 pts; 11 Landskrona BoIS 26 7-9-10 27-33 30 pts; 12 Örgryte IS 26 6-9-11 24-35 27 pts [(O)]; 13 AIK 26 5-10-11 23-35 25 pts [(R)]; 14 Trelleborgs FF 26 2-7-17 18-55 13 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Malmö FF; top scorer Markus Rosenberg (Halmstads BK) 14 goals; relegated: Örebro SK (denied a licence for financial reasons), AIK and Trelleborgs FF (Örgryte IS marked (O)). First match 3 April 2004, last 30 October 2004 as printed. Footnotes: [a] Djurgården qualified for the UEFA Cup as 2004 Svenska Cupen champions; [b] Örebro denied a licence for the next season due to the club's economic situation. The page summary says Örgryte \"was stripped of one point\" from the GIF Sundsvall-Örgryte game, the result changed to a 3-0 win for Sundsvall; the table shows no separate deduction. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20051023-sweden-allsvenskan-2005-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-10-23",
+    "effective": "2005-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20051023-sweden-allsvenskan-2005-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Allsvenskan"
+    ],
+    "notes": "R-256: Allsvenskan 2005 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Djurgårdens IF 26 16-5-5 60-26 53 pts [(C)]; 2 IFK Göteborg 26 14-7-5 38-22 49 pts; 3 Kalmar FF 26 11-10-5 36-21 43 pts; 4 Hammarby IF 26 12-7-7 43-30 43 pts; 5 Malmö FF 26 12-5-9 38-27 41 pts; 6 Helsingborgs IF 26 12-3-11 32-38 39 pts; 7 IF Elfsborg 26 10-7-9 35-43 37 pts; 8 BK Häcken 26 11-3-12 29-29 36 pts; 9 Örgryte IS 26 10-5-11 37-38 35 pts; 10 Halmstads BK 26 9-5-12 38-38 32 pts; 11 Gefle IF 26 9-4-13 27-33 31 pts [[a]]; 12 Landskrona BoIS 26 8-6-12 26-44 30 pts [(R)]; 13 GIF Sundsvall 26 6-7-13 31-46 25 pts [(R)]; 14 Assyriska FF 26 4-2-20 17-52 14 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Djurgårdens IF; top scorer Gunnar Heiðar Þorvaldsson (Halmstads BK) 16 goals; relegated: Landskrona BoIS (after play-offs), GIF Sundsvall, Assyriska FF. First match 9 April 2005, last 23 October 2005 as printed. Footnote [a] on Gefle IF: Sweden's UEFA Fair Play ranking gave an extra first-qualifying-round place. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20021027-norway-tippeligaen-2002-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-10-27",
+    "effective": "2002-10-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20021027-norway-tippeligaen-2002-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Tippeligaen"
+    ],
+    "notes": "R-256: Tippeligaen 2002 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Rosenborg 26 17-5-4 57-30 56 pts [(C)]; 2 Molde 26 15-5-6 48-26 50 pts; 3 Lyn 26 14-5-7 36-29 47 pts; 4 Viking 26 11-11-4 44-31 44 pts; 5 Stabæk 26 12-6-8 48-34 42 pts; 6 Odd Grenland 26 12-5-9 36-30 41 pts; 7 Lillestrøm 26 10-6-10 37-30 36 pts; 8 Vålerenga 26 7-12-7 38-31 33 pts [[a]]; 9 Bryne 26 8-7-11 38-39 31 pts; 10 Bodø/Glimt 26 9-4-13 38-41 31 pts; 11 Sogndal 26 8-6-12 37-51 30 pts; 12 Brann 26 8-3-15 35-52 27 pts [(O)]; 13 Moss 26 6-6-14 32-49 24 pts [(R)]; 14 Start 26 2-5-19 21-72 11 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Rosenborg (17th title); top scorer Harald Martin Brattbakk (Rosenborg) 17 goals; relegated: Moss and Start (Brann won the relegation play-off, (O) as printed). The page gives the season as 13 April to 27 October (year taken from the page title); rules: points, goal difference, goals scored. Note [a] Vålerenga qualified for the UEFA Cup first round as Norwegian Cup winners. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20031101-norway-tippeligaen-2003-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-11-01",
+    "effective": "2003-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031101-norway-tippeligaen-2003-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Tippeligaen"
+    ],
+    "notes": "R-256: Tippeligaen 2003 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Rosenborg 26 19-4-3 68-28 61 pts [(C)]; 2 Bodø/Glimt 26 14-5-7 45-30 47 pts; 3 Stabæk 26 11-9-6 51-35 42 pts; 4 Odd Grenland 26 11-5-10 46-43 38 pts; 5 Viking 26 9-10-7 46-34 37 pts; 6 Brann 26 10-7-9 45-47 37 pts; 7 Lillestrøm 26 10-7-9 33-35 37 pts; 8 Sogndal 26 9-8-9 43-46 35 pts; 9 Molde 26 9-4-13 32-41 31 pts; 10 Lyn 26 8-6-12 34-45 30 pts; 11 Tromsø 26 8-5-13 30-52 29 pts; 12 Vålerenga 26 6-10-10 30-33 28 pts [(O)]; 13 Aalesund 26 7-7-12 30-43 28 pts [(R)]; 14 Bryne 26 7-1-18 35-56 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Rosenborg (18th title); top scorer Harald Martin Brattbakk (Rosenborg) 17 goals; relegated: Aalesund and Bryne (Vålerenga marked (O)). The page gives the season as 12 April to 1 November (year taken from the page title); rules: points, goal difference, goals scored. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20041030-norway-tippeligaen-2004-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-10-30",
+    "effective": "2004-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20041030-norway-tippeligaen-2004-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Tippeligaen"
+    ],
+    "notes": "R-256: Tippeligaen 2004 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Rosenborg 26 14-6-6 52-34 48 pts [(C)]; 2 Vålerenga 26 13-9-4 40-22 48 pts; 3 Brann 26 12-4-10 46-40 40 pts [[a]]; 4 Tromsø 26 12-4-10 38-32 40 pts; 5 Ham-Kam 26 10-8-8 34-33 38 pts; 6 Lyn 26 9-10-7 30-31 37 pts; 7 Lillestrøm 26 8-11-7 45-33 35 pts; 8 Odd Grenland 26 9-8-9 47-44 35 pts; 9 Viking 26 7-12-7 31-33 33 pts [[b]]; 10 Fredrikstad 26 9-5-12 42-54 32 pts; 11 Molde 26 7-10-9 34-37 31 pts; 12 Bodø/Glimt 26 7-6-13 28-41 27 pts [(O)]; 13 Stabæk 26 7-6-13 25-40 27 pts [(R)]; 14 Sogndal 26 5-7-14 39-57 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Rosenborg (19th title); top scorer Frode Johnsen (Rosenborg) 19 goals; relegated: Stabæk and Sogndal (Bodø/Glimt marked (O)). First match 12 April 2004, last 30 October 2004 as printed. Rosenborg and Vålerenga level on 48 points (goal difference +18 each as printed). Footnotes: [a] Brann qualified for the UEFA Cup second qualifying round as Norwegian Cup winners; [b] Viking qualified for the UEFA Cup first qualifying round through the UEFA Fair Play award. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20051029-norway-tippeligaen-2005-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-10-29",
+    "effective": "2005-10-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20051029-norway-tippeligaen-2005-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Tippeligaen"
+    ],
+    "notes": "R-256: Tippeligaen 2005 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Vålerenga 26 13-7-6 40-27 46 pts [(C)]; 2 Start 26 13-6-7 47-35 45 pts; 3 Lyn 26 12-8-6 37-21 44 pts; 4 Lillestrøm 26 12-6-8 37-31 42 pts; 5 Viking 26 12-5-9 37-32 41 pts; 6 Brann 26 10-7-9 43-32 37 pts [[a]]; 7 Rosenborg 26 10-4-12 50-42 34 pts; 8 Tromsø 26 8-10-8 31-30 34 pts; 9 Odd Grenland 26 9-6-11 28-51 33 pts; 10 Ham-Kam 26 8-7-11 31-37 31 pts; 11 Fredrikstad 26 8-7-11 35-44 31 pts; 12 Molde 26 8-6-12 40-46 30 pts [[b](O)]; 13 Aalesund 26 6-9-11 30-42 27 pts [(R)]; 14 Bodø/Glimt 26 6-6-14 29-45 24 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Vålerenga (5th title); top scorer Ole Martin Årst (Tromsø) 16 goals; relegated: Aalesund and Bodø/Glimt (Molde marked (O)). First match 10 April 2005, last 29 October 2005 as printed. Footnotes: [a] Brann qualified for the UEFA Cup first qualifying round through the UEFA Fair Play ranking award; [b] Molde qualified for the UEFA Cup second qualifying round as Norwegian Cup winners. The page was read to 100,000 of 105,952 characters. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-poland-polish-ekstraklasa-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-poland-polish-ekstraklasa-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Ekstraklasa"
+    ],
+    "notes": "R-256: Polish Ekstraklasa 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Wisła Kraków 30 21-5-4 75-28 68 pts [(C)]; 2 Dyskobolia Grodzisk Wielkopolski 30 18-8-4 56-26 62 pts; 3 Dospel Katowice 30 19-4-7 39-21 61 pts; 4 Legia Warsaw 30 17-9-4 61-29 60 pts; 5 Odra Wodzisław 30 17-5-8 55-42 56 pts; 6 Amica Wronki 30 11-10-9 43-34 43 pts; 7 Górnik Zabrze 30 10-11-9 46-32 41 pts; 8 Polonia Warsaw 30 11-8-11 37-45 41 pts; 9 Widzew Łódź 30 10-7-13 29-39 37 pts; 10 Wisła Płock 30 10-7-13 29-38 37 pts; 11 Lech Poznań 30 8-11-11 41-38 35 pts; 12 Zagłębie Lubin 30 8-8-14 34-44 32 pts [(R)]; 13 Szczakowianka Jaworzno 30 8-8-14 40-54 32 pts [(R)]; 14 Ruch Chorzów 30 7-11-12 29-39 32 pts [(R)]; 15 KSZO Ostrowiec Świętokrzyski 30 4-3-23 21-63 15 pts [(R)]; 16 Pogoń Szczecin 30 2-3-25 14-77 9 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Wisła Kraków (9th Ekstraklasa title, 8th Polish title); top scorer Stanko Svitlica (Legia Warsaw) 24 goals; relegated: Zagłębie Lubin, Szczakowianka Jaworzno, Ruch Chorzów, KSZO Ostrowiec Świętokrzyski, Pogoń Szczecin per the infobox; the table itself marks all five (R) while saying only Ruch Chorzów was \"Relegated to II liga\" and Zagłębie and Szczakowianka went to the relegation play-offs (14, 15, 21, 22 June 2003). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040630-poland-polish-ekstraklasa-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-30",
+    "effective": "2004-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040630-poland-polish-ekstraklasa-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ekstraklasa"
+    ],
+    "notes": "R-256: Polish Ekstraklasa 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Wisła Kraków 26 21-2-3 73-30 65 pts [(C)]; 2 Legia Warsaw 26 18-6-2 56-19 60 pts; 3 Amica Wronki 26 14-6-6 47-25 48 pts; 4 Dyskobolia Grodzisk Wielkopolski 26 13-7-6 59-31 46 pts; 5 Wisła Płock 26 10-8-8 41-39 38 pts; 6 Lech Poznań 26 10-7-9 43-34 37 pts; 7 Górnik Zabrze 26 8-9-9 26-33 33 pts; 8 Górnik Łęczna 26 10-3-13 22-38 33 pts; 9 Odra Wodzisław 26 8-4-14 27-40 28 pts; 10 Dospel Katowice 26 6-8-12 20-42 26 pts; 11 Polonia Warsaw 26 6-7-13 25-40 25 pts; 12 Górnik Polkowice 26 6-5-15 17-37 23 pts [(R)]; 13 Świt Nowy Dwór Mazowiecki 26 5-7-14 21-42 22 pts [(R)]; 14 Widzew Łódź 26 4-7-15 25-52 19 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Wisła Kraków (10th Ekstraklasa title, 9th Polish title); top scorer Maciej Żurawski (Wisła Kraków) 20 goals; relegated: Górnik Polkowice, Lukullus Świt Nowy Dwór Mazowiecki, Widzew Łódź per the infobox (KS Cracovia beat Polkowice 8-0 on aggregate in a relegation play-off on 19 and 26 June 2004; the page does not state Polkowice's final status). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050630-poland-polish-ekstraklasa-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-30",
+    "effective": "2005-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050630-poland-polish-ekstraklasa-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ekstraklasa"
+    ],
+    "notes": "R-256: Polish Ekstraklasa 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Wisła Kraków 26 19-5-2 70-23 62 pts [(C)]; 2 Dyskobolia Grodzisk Wielkopolski 26 16-3-7 46-28 51 pts; 3 Legia Warsaw 26 13-8-5 42-19 47 pts; 4 Wisła Płock 26 12-5-9 35-30 41 pts; 5 KS Cracovia 26 12-4-10 37-29 40 pts; 6 Amica Wronki 26 10-8-8 29-28 38 pts; 7 Górnik Łęczna 26 10-6-10 36-36 36 pts; 8 Lech Poznań 26 10-4-12 34-40 34 pts; 9 Pogoń Szczecin 26 7-10-9 34-43 31 pts; 10 Polonia Warsaw 26 8-5-13 27-52 29 pts; 11 Górnik Zabrze 26 7-7-12 27-30 28 pts; 12 Zagłębie Lubin 26 6-10-10 31-41 28 pts; 13 Odra Wodzisław 26 7-3-16 27-41 24 pts [(O)]; 14 GKS Katowice 26 4-4-18 23-58 16 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Wisła Kraków (11th Ekstraklasa title, 10th Polish title); top scorer Tomasz Frankowski (Wisła Kraków) 25 goals; relegated: GKS Katowice (Odra Wodzisław won the play-off, (O) as printed). Page note: \"PZPN punished GKS and verified the result as 0-3\" (a result change, no points deduction stated). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060513-poland-polish-ekstraklasa-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-poland-polish-ekstraklasa-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ekstraklasa"
+    ],
+    "notes": "R-256: Polish Ekstraklasa 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Legia Warsaw 30 20-6-4 47-17 66 pts [(C)]; 2 Wisła Kraków 30 19-7-4 50-20 64 pts; 3 Zagłębie Lubin 30 14-7-9 45-32 49 pts; 4 Amica Wronki 30 14-7-9 50-28 49 pts [[a]]; 5 Korona Kielce 30 12-11-7 46-33 47 pts; 6 Odra Wodzisław 30 10-10-10 23-27 40 pts; 7 Dyskobolia Grodzisk 30 10-7-13 37-45 37 pts; 8 KS Cracovia 30 10-7-13 32-44 37 pts; 9 GKS Bełchatów 30 9-10-11 30-32 37 pts; 10 Pogoń Szczecin 30 9-10-11 29-34 37 pts; 11 Wisła Płock 30 10-4-16 30-45 34 pts [[b]]; 12 Górnik Łęczna 30 7-12-11 23-31 33 pts; 13 Górnik Zabrze 30 8-5-17 29-46 29 pts; 14 Arka Gdynia 30 4-15-11 21-33 27 pts [(O)]; 15 Polonia Warsaw 30 6-7-17 20-45 25 pts [(R)]; 16 Lech Poznań 30 11-9-10 45-45 42 pts [[a](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: points out of order (Polonia Warsaw 25 above Lech Poznań 42). Champions Legia Warsaw (8th title); top scorer Grzegorz Piechna (Korona Kielce) 21 goals; relegated: Polonia Warsaw and Lech Poznań (the table marks Lech \"Dissolved\", the infobox lists both as relegated). Season 24 July 2005 to 13 May 2006 as printed (no separate match dates). Footnotes: [a] Amica Wronki and Lech Poznań merged after the season, Lech stayed in the top division and Amica joined the third division as a feeder club; [b] Wisła Płock took part in the UEFA Cup as Puchar Polski winners (3-1 against Zagłębie Lubin). The Lech Poznań row (11-9-10, 42 points) sits at 16th with an (R) flag as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-czech-republic-czech-first-league-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-czech-republic-czech-first-league-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Czech_First_League"
+    ],
+    "notes": "R-256: Czech First League (Gambrinus liga) 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Sparta Prague 30 20-5-5 51-17 65 pts [(C)]; 2 Slavia Prague 30 18-10-2 65-19 64 pts; 3 Viktoria Žižkov 30 14-8-8 38-33 50 pts; 4 Slovan Liberec 30 14-8-8 43-36 50 pts; 5 Baník Ostrava 30 13-6-11 41-38 45 pts; 6 Teplice 30 13-6-11 33-32 45 pts [[a]]; 7 Tescoma Zlín 30 11-9-10 34-41 42 pts; 8 Synot 30 11-7-12 39-40 40 pts; 9 Brno 30 10-9-11 35-31 39 pts; 10 Marila Příbram 30 9-12-9 34-30 39 pts; 11 Sigma Olomouc 30 8-10-12 29-33 34 pts; 12 Jablonec 30 7-13-10 29-39 34 pts; 13 České Budějovice 30 8-6-16 36-54 30 pts; 14 Blšany 30 7-7-16 28-39 28 pts; 15 Bohemians Prague 30 5-9-16 34-56 24 pts [(R)]; 16 Hradec Králové 30 3-13-14 23-54 22 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Sparta Prague; top scorer Jiří Kowalík (Synot) 16 goals; relegated: Bohemians Prague and Hradec Králové. Footnote [a] Teplice won the 2002-03 Czech Cup (UEFA Cup first round). Page note: Bohemians Prague v Sparta Prague abandoned at 1-2 for crowd riots and recorded 0-3 (not a points deduction). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040630-czech-republic-czech-first-league-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-30",
+    "effective": "2004-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040630-czech-republic-czech-first-league-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Czech_First_League"
+    ],
+    "notes": "R-256: Czech First League (Gambrinus liga) 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Baník Ostrava 30 18-9-3 60-25 63 pts [(C)]; 2 Sparta Prague 30 16-10-4 48-24 58 pts; 3 Sigma Olomouc 30 16-7-7 43-24 55 pts [[a]]; 4 Slavia Prague 30 15-7-8 43-24 52 pts; 5 Synot 30 14-6-10 43-37 48 pts; 6 Slovan Liberec 30 12-10-8 38-27 46 pts; 7 Tescoma Zlín 30 12-5-13 31-39 41 pts; 8 České Budějovice 30 11-7-12 38-38 40 pts; 9 Teplice 30 9-12-9 32-32 39 pts; 10 Jablonec 30 8-14-8 27-32 38 pts; 11 Marila Příbram 30 10-7-13 33-37 37 pts; 12 Opava 30 8-7-15 34-55 31 pts; 13 Blšany 30 8-6-16 34-54 30 pts; 14 Brno 30 7-9-14 33-43 30 pts; 15 Viktoria Žižkov 30 6-9-15 18-34 27 pts [(R)]; 16 Viktoria Plzeň 30 4-7-19 23-53 19 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Baník Ostrava; top scorer Marek Heinz (Baník Ostrava) 19 goals; relegated: Viktoria Žižkov and Viktoria Plzeň. Footnote [a] on Sigma Olomouc: because the Cup finalists were already qualified for the Champions League, the UEFA Cup place shifted down the table. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050630-czech-republic-czech-first-league-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-30",
+    "effective": "2005-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050630-czech-republic-czech-first-league-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Czech_First_League"
+    ],
+    "notes": "R-256: Czech First League (Gambrinus liga) 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Sparta Prague 30 20-4-6 53-28 64 pts [(C)]; 2 Slavia Prague 30 15-8-7 39-25 53 pts; 3 Teplice 30 14-11-5 36-27 53 pts; 4 Sigma Olomouc 30 15-6-9 39-34 51 pts; 5 Slovan Liberec 30 14-10-6 45-26 46 pts [[a]]; 6 Jablonec 30 12-9-9 33-27 45 pts; 7 Baník Ostrava 30 9-10-11 33-36 37 pts; 8 Drnovice 30 9-8-13 30-34 35 pts [(R)[c]]; 9 Marila Příbram 30 9-8-13 30-41 35 pts; 10 Tescoma Zlín 30 7-12-11 29-35 33 pts; 11 Brno 30 9-6-15 30-42 33 pts; 12 Blšany 30 7-11-12 25-38 32 pts; 13 Slovácko 30 10-14-6 30-22 32 pts [[d]]; 14 Mladá Boleslav 30 6-13-11 26-35 31 pts; 15 Dynamo České Budějovice 30 6-7-17 28-39 25 pts [(R)]; 16 Opava 30 5-9-16 25-42 18 pts [(R)[e]]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Slovan Liberec 46 points vs 52 from 3W+D; Slovácko 32 points vs 44 from 3W+D; Opava 18 points vs 24 from 3W+D. Champions Sparta Prague; top scorer Tomáš Jun (Sparta Prague) 14 goals; relegated: Drnovice, Dynamo České Budějovice, Opava. Points deductions as printed: Slovan Liberec 6 points, Slovácko 12 points and SFC Opava 6 points \"as a result of proven corruption\" (the rows below are as printed, with the deductions already in them). Footnote letters [a]-[e] as printed; texts not read. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060630-czech-republic-czech-first-league-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-06-30",
+    "effective": "2006-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060630-czech-republic-czech-first-league-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Czech_First_League"
+    ],
+    "notes": "R-256: Czech First League (Gambrinus liga) 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Slovan Liberec 30 16-11-3 43-22 59 pts [(C)]; 2 Mladá Boleslav 30 16-6-8 50-36 54 pts [[a]]; 3 Slavia Prague 30 15-9-6 56-34 54 pts [[a]]; 4 Teplice 30 12-16-2 38-24 52 pts; 5 Sparta Prague 30 13-6-11 43-39 45 pts; 6 Baník Ostrava 30 10-10-10 35-32 40 pts; 7 Slovácko 30 9-11-10 29-28 38 pts; 8 Jablonec 30 10-7-13 35-39 37 pts [[c]]; 9 Sigma Olomouc 30 10-7-13 34-44 37 pts [[c]]; 10 Most 30 10-6-14 34-41 36 pts; 11 Tescoma Zlín 30 8-11-11 27-33 35 pts [[d]]; 12 Brno 30 7-14-9 35-36 35 pts [[d]]; 13 Marila Příbram 30 8-10-12 36-36 34 pts; 14 Viktoria Plzeň 30 7-10-13 30-43 31 pts; 15 Vysočina Jihlava 30 6-11-13 20-36 29 pts [(R)]; 16 Blšany 30 5-11-14 22-44 26 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Slovan Liberec; top scorer Milan Ivana (Slovácko) 11 goals; relegated: Vysočina Jihlava and Blšany. Footnote letters [a]-[d] as printed; texts not read. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030531-croatia-croatian-prva-hnl-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-31",
+    "effective": "2003-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030531-croatia-croatian-prva-hnl-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Prva_HNL"
+    ],
+    "notes": "R-256: Croatian Prva HNL (championship group, then relegation group) 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Dinamo Zagreb 32 25-3-4 76-27 78 pts [(C)]; 2 Hajduk Split 32 22-4-6 56-22 70 pts; 3 Varteks 32 18-3-11 52-38 57 pts; 4 Kamen Ingrad 32 11-11-10 34-34 44 pts; 5 Cibalia 32 12-7-13 39-44 43 pts; 6 NK Zagreb 32 9-9-14 40-52 36 pts; || 7 Slaven Belupo 32 12-4-16 37-36 40 pts; 8 Osijek 32 10-9-13 32-51 39 pts; 9 Rijeka 32 9-6-17 40-41 33 pts; 10 Zadar 32 9-6-17 36-71 33 pts; 11 Pomorac 32 7-11-14 42-52 32 pts [(R)]; 12 Šibenik 32 8-7-17 37-53 31 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Dinamo Zagreb (7th Croatian title, 11th domestic title); top scorer Ivica Olić (Dinamo Zagreb) 16 goals; relegated: Šibenik and Pomorac (Pomorac marked (R) with a relegation play-off place in the table, the infobox names both). Two group tables of 6 as printed (positions 1-6 championship group, 7-12 relegation group); the season started 24 July 2002 and ended 31 May 2003 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040515-croatia-croatian-prva-hnl-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-15",
+    "effective": "2004-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040515-croatia-croatian-prva-hnl-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Prva_HNL"
+    ],
+    "notes": "R-256: Croatian Prva HNL (championship group, then relegation group) 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Hajduk Split 32 25-3-4 63-24 78 pts [(C)]; 2 Dinamo Zagreb 32 23-7-2 77-25 76 pts; 3 Rijeka 32 11-9-12 36-41 42 pts; 4 Osijek 32 11-6-15 50-57 39 pts; 5 Varteks 32 9-11-12 33-42 38 pts; 6 Zadar 32 7-11-14 46-71 32 pts; || 7 Kamen Ingrad 32 13-7-12 45-36 46 pts; 8 Inter Zaprešić 32 11-9-12 40-38 42 pts; 9 Slaven Belupo 32 10-10-12 37-39 40 pts; 10 NK Zagreb 32 8-12-12 33-41 36 pts; 11 Cibalia 32 8-7-17 39-53 31 pts [(R)]; 12 Marsonia 32 5-10-17 32-64 25 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Hajduk Split; top scorer Robert Špehar (Osijek) 18 goals; relegated: Cibalia and Marsonia. Two group tables of 6 as printed; first match 24 July 2003, last 15 May 2004. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050528-croatia-croatian-prva-hnl-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-28",
+    "effective": "2005-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050528-croatia-croatian-prva-hnl-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Prva_HNL"
+    ],
+    "notes": "R-256: Croatian Prva HNL (championship group, then relegation group) 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Hajduk Split 32 16-8-8 58-33 56 pts [(C)]; 2 Inter Zaprešić 32 15-9-8 44-39 54 pts; 3 NK Zagreb 32 15-5-12 50-42 50 pts; 4 Rijeka 32 11-14-7 52-40 47 pts; 5 Varteks 32 14-3-15 53-50 45 pts; 6 Slaven Belupo 32 12-9-11 37-41 45 pts; || 7 Dinamo Zagreb 32 12-11-9 55-37 47 pts; 8 Osijek 32 9-14-9 41-45 41 pts; 9 Kamen Ingrad 32 12-5-15 36-39 41 pts; 10 Pula 1856 32 7-14-11 28-31 35 pts; 11 Međimurje 32 9-6-17 29-52 33 pts [(O)]; 12 Zadar 32 10-2-20 36-70 32 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Hajduk Split; top scorer Tomislav Erceg (Rijeka) 17 goals; relegated: Zadar. Two group tables of 6 as printed; season 23 July 2004 to 28 May 2005 as printed. The first-stage table flags NK Zagreb and Dinamo Zagreb on 33 points with a head-to-head note. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060513-croatia-croatian-prva-hnl-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-croatia-croatian-prva-hnl-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Prva_HNL"
+    ],
+    "notes": "R-256: Croatian Prva HNL (championship group, then relegation group) 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Dinamo Zagreb 32 24-4-4 78-21 76 pts [(C)]; 2 Rijeka 32 20-5-7 61-36 65 pts; 3 Varteks 32 15-2-15 51-48 47 pts; 4 Osijek 32 13-5-14 31-48 44 pts; 5 Hajduk Split 32 10-10-12 40-35 40 pts; 6 Kamen Ingrad 32 11-5-16 33-47 38 pts; || 7 Pula Staro Češko 32 13-6-13 44-36 45 pts; 8 Slaven Belupo 32 10-11-11 46-48 41 pts; 9 Cibalia 32 9-10-13 33-47 37 pts; 10 NK Zagreb 32 11-4-17 26-43 37 pts; 11 Međimurje 32 9-9-14 40-51 36 pts [(O)]; 12 Inter Zaprešić 32 8-7-17 30-53 31 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Dinamo Zagreb; top scorer Ivan Bošnjak (Dinamo Zagreb) 22 goals; relegated: Inter Zaprešić (to the Croatian Second Football League). Two group tables of 6 as printed; first match 20 July 2005, last 13 May 2006. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-romania-romanian-divizia-a-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-romania-romanian-divizia-a-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Divizia_A"
+    ],
+    "notes": "R-256: Romanian Divizia A 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Rapid București 30 20-3-7 59-25 63 pts [(C)]; 2 Steaua București 30 16-8-6 42-27 56 pts; 3 Gloria Bistrița 30 13-6-11 32-33 45 pts [[a]]; 4 Brașov 30 13-6-11 37-33 45 pts [[a]]; 5 Ceahlăul Piatra Neamț 30 12-8-10 43-33 44 pts [[b]]; 6 Dinamo București 30 13-5-12 49-46 44 pts [[b]]; 7 Universitatea Craiova 30 12-8-10 36-37 44 pts [[b]]; 8 Național București 30 12-7-11 41-36 43 pts; 9 Astra Ploiești 30 13-3-14 42-42 42 pts; 10 Farul Constanța 30 12-4-14 35-47 40 pts; 11 Argeș Pitești 30 11-5-14 37-41 38 pts [[c]]; 12 Bacău 30 10-8-12 31-31 38 pts [[c]]; 13 Oțelul Galați 30 9-9-12 25-37 36 pts; 14 Politehnica AEK Timișoara 30 11-2-17 37-52 35 pts; 15 Sportul Studențesc București 30 9-4-17 44-55 31 pts [(R)]; 16 UTA Arad 30 8-6-16 37-52 30 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Rapid București (champions on 24 May 2003 as printed); top scorer Claudiu Răducanu (Steaua București) 21 goals; relegated: Sportul Studențesc București and UTA Arad. Season began August 2002 and ended May 2003 (no match dates printed). Footnotes as printed (head-to-head results): [a] GLO 3-1 BRA; BRA 0-1 GLO; [b] CH 3-2 D; D 5-0 CH; CR 3-1 D; D 1-0 CR; CR 0-0 CH; CH 3-0 CR; [c] ARG 3-1 BAC; BAC 2-3 ARG. The page was read to 100,000 of 102,616 characters. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040630-romania-romanian-divizia-a-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-30",
+    "effective": "2004-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040630-romania-romanian-divizia-a-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Divizia_A"
+    ],
+    "notes": "R-256: Romanian Divizia A 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Dinamo București 30 22-4-4 71-30 70 pts [(C)]; 2 Steaua București 30 18-10-2 60-20 64 pts; 3 Rapid București 30 16-7-7 51-32 55 pts; 4 Universitatea Craiova 30 11-11-8 38-34 44 pts; 5 Oțelul Galați 30 10-13-7 30-26 43 pts; 6 Apulum Alba Iulia 30 11-8-11 32-47 41 pts; 7 Național București 30 11-6-13 36-39 39 pts [[a]]; 8 Politehnica AEK Timișoara 30 9-12-9 30-40 39 pts [[a]]; 9 Farul Constanța 30 9-10-11 39-42 37 pts; 10 Argeș Pitești 30 9-9-12 31-35 36 pts [[b]]; 11 Brașov 30 10-6-14 40-42 36 pts [[b]]; 12 Gloria Bistrița 30 9-8-13 36-48 35 pts; 13 FCM Bacău 30 7-10-13 29-43 31 pts; 14 Ceahlăul Piatra Neamț 30 7-9-14 34-50 30 pts [(R)]; 15 Petrolul Ploiești 30 6-9-15 38-55 27 pts [(R)]; 16 FC Oradea 30 6-6-18 38-50 24 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Dinamo București (champions on 3 June 2004 as printed); top scorer Ionel Dănciulescu (Dinamo București) 21 goals; relegated: Ceahlăul Piatra Neamț, Petrolul Ploiești, FC Oradea. Season August 2003 to June 2004 (no match dates printed). Footnotes as printed: [a] TIM 0-0 PRO; PRO 0-0 TIM; [b] ARG 2-0 BRA; BRA 1-2 ARG. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050630-romania-romanian-divizia-a-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-30",
+    "effective": "2005-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050630-romania-romanian-divizia-a-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Divizia_A"
+    ],
+    "notes": "R-256: Romanian Divizia A 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Steaua București 30 19-6-5 47-18 63 pts [(C)]; 2 Dinamo București 30 20-2-8 60-30 62 pts; 3 Rapid București 30 16-9-5 51-27 57 pts [[a]]; 4 Național București 30 17-6-7 50-33 57 pts [[a]]; 5 Farul Constanța 30 15-7-8 42-28 52 pts; 6 Politehnica Timișoara 30 13-6-11 37-34 45 pts [[b]]; 7 Sportul Studențesc București 30 12-9-9 37-27 45 pts [[b]]; 8 Oțelul Galați 30 12-4-14 33-44 40 pts; 9 Politehnica Iași 30 10-8-12 28-41 38 pts; 10 Argeș Pitești 30 8-12-10 32-37 36 pts [[c]]; 11 CFR Cluj 30 9-9-12 31-32 36 pts [[c]]; 12 FCM Bacău 30 8-9-13 20-28 33 pts; 13 Gloria Bistrița 30 9-5-16 38-46 32 pts; 14 Apulum Alba Iulia 30 6-8-16 28-62 26 pts [(R)]; 15 Brașov 30 5-6-19 28-45 21 pts [(R)]; 16 Universitatea Craiova 30 4-8-18 24-54 20 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Steaua București (champions on 11 June 2005 as printed); top scorer Gheorghe Bucur (Sportul Studențesc) and Claudiu Niculescu (Dinamo București) 21 goals each; relegated: Apulum Alba Iulia, Brașov, Universitatea Craiova. Season July 2004 to June 2005 (no match dates printed). Footnotes as printed: [a] RAP 3-0 PRO; PRO 3-3 RAP; [b] TIM 2-0 SPO; SPO 0-0 TIM; [c] ARG 2-0 CFR; CFR 1-1 ARG. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060630-romania-romanian-liga-i-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-06-30",
+    "effective": "2006-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060630-romania-romanian-liga-i-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Divizia_A"
+    ],
+    "notes": "R-256: Romanian Liga I 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Steaua București 30 19-7-4 49-16 64 pts [(C)]; 2 Rapid București 30 17-8-5 47-23 59 pts; 3 Dinamo București 30 17-5-8 56-32 56 pts [[a]]; 4 Sportul Studențesc București 30 17-5-8 54-35 55 pts [[a][b](R)]; 5 CFR Cluj 30 14-8-8 36-27 50 pts; 6 Național București 30 13-7-10 32-37 46 pts; 7 Farul Constanța 30 14-3-13 39-38 45 pts; 8 Politehnica Timișoara 30 10-10-10 34-31 40 pts; 9 Oțelul Galați 30 10-9-11 35-37 39 pts [[c]]; 10 Gloria Bistrița 30 11-6-13 27-34 39 pts [[c]]; 11 Politehnica Iași 30 11-6-13 28-31 39 pts [[c]]; 12 Argeș Pitești 30 8-8-14 27-37 32 pts; 13 Jiul Petroșani 30 7-9-14 28-39 30 pts; 14 Vaslui 30 6-11-13 23-37 29 pts; 15 Pandurii Târgu Jiu 30 6-7-17 22-44 25 pts [[b]]; 16 Bacău 30 3-5-22 16-55 14 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Sportul Studențesc București 55 points vs 56 from 3W+D. Champions Steaua București (champions on 7 June 2006 as printed); top scorer Ionuț Mazilu (Sportul Studențesc) 22 goals; relegated: Bacău and Sportul Studențesc București (the latter denied a licence for the next Liga I season, so Pandurii Târgu Jiu, 15th, was spared relegation, note [b] as printed). Season August 2005 to June 2006 (no match dates printed). Footnotes as printed: [a] DIN 4-5 SPO; SPO 0-2 DIN (head-to-head); [c] OȚE 8 pts; GLO 5 pts; POL 2 pts (head-to-head). Sportul Studențesc is marked (R) at 4th with 55 points. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20030630-serbia-first-league-of-serbia-and-montenegro-2002-03-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-30",
+    "effective": "2003-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030630-serbia-first-league-of-serbia-and-montenegro-2002-03-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_First_League_of_Serbia_and_Montenegro"
+    ],
+    "notes": "R-256: First League of Serbia and Montenegro 2002-03 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Partizan 34 29-2-3 88-36 89 pts [(C)]; 2 Red Star Belgrade 34 21-7-6 68-26 70 pts [[a]]; 3 OFK Beograd 34 19-6-9 57-36 63 pts; 4 Sutjeska 34 19-5-10 43-32 62 pts; 5 Železnik 34 18-8-8 56-37 62 pts; 6 Vojvodina 34 17-5-12 48-36 56 pts; 7 Obilić 34 14-9-11 45-35 51 pts; 8 Zeta 34 15-6-13 51-43 51 pts; 9 Hajduk Kula 34 13-9-12 39-29 48 pts; 10 Zemun 34 13-8-13 42-39 47 pts; 11 Sartid 34 10-15-9 44-44 45 pts [[a]]; 12 Radnički Obrenovac 34 11-11-12 35-41 44 pts; 13 Rad 34 11-10-13 39-43 43 pts [(R)]; 14 Čukarički 34 10-7-17 42-56 37 pts [(R)]; 15 Javor Ivanjica 34 9-7-18 21-44 34 pts [(R)]; 16 Mogren 34 5-6-23 33-76 21 pts [(R)]; 17 Rudar Pljevlja 34 4-6-24 19-62 18 pts [(R)]; 18 Radnički Niš 34 2-5-27 23-78 11 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Partizan (18th domestic title); top scorer Zvonimir Vukić (Partizan) 22 goals; relegated: Rad, Čukarički, Javor Ivanjica, Rudar Pljevlja, Mogren, Radnički Niš. Footnote [a]: Sartid qualified for the 2003-04 UEFA Cup as winner of the 2002-03 Serbia and Montenegro Cup (the page also puts [a] on Red Star in the qualification column). Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20040630-serbia-first-league-of-serbia-and-montenegro-2003-04-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-30",
+    "effective": "2004-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040630-serbia-first-league-of-serbia-and-montenegro-2003-04-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_First_League_of_Serbia_and_Montenegro"
+    ],
+    "notes": "R-256: First League of Serbia and Montenegro 2003-04 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Red Star Belgrade 30 23-5-2 59-13 74 pts [(C)]; 2 Partizan 30 19-6-5 48-20 63 pts; 3 Železnik 30 17-7-6 48-20 58 pts; 4 OFK Beograd 30 14-9-7 50-57 51 pts; 5 Sartid 30 14-7-9 43-36 49 pts; 6 Obilić 30 14-4-12 42-29 46 pts; 7 Zemun 30 11-8-11 27-29 41 pts; 8 Sutjeska 30 12-4-14 38-36 40 pts; 9 Vojvodina 30 10-10-10 33-33 40 pts; 10 Hajduk Kula 30 11-5-14 28-29 38 pts; 11 Zeta 30 10-6-14 38-41 36 pts; 12 Borac Čačak 30 8-11-11 30-41 35 pts; 13 Budućnost Banatski Dvor 30 10-4-16 30-49 34 pts [[a](R)]; 14 Napredak Kruševac 30 7-4-19 28-46 25 pts [(R)]; 15 Radnički Obrenovac 30 4-12-14 18-47 24 pts [(R)]; 16 Kom 30 4-2-24 21-67 14 pts [(R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: GF 581 vs GA 593. Champions Red Star Belgrade (24th domestic title); top scorer Nikola Žigić (Red Star) 19 goals; relegated: Budućnost Banatski Dvor, Napredak Kruševac, Radnički Obrenovac, Kom. Footnote [a]: Budućnost Banatski Dvor qualified for the 2004-05 UEFA Cup as 2003-04 Serbia and Montenegro Cup runners-up. Classification rules printed: points, goal difference, goals scored. Season dates not printed. The Obilić and Radnički Obrenovac rows carry no deduction in the page text. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20050630-serbia-first-league-of-serbia-and-montenegro-2004-05-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-06-30",
+    "effective": "2005-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050630-serbia-first-league-of-serbia-and-montenegro-2004-05-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_First_League_of_Serbia_and_Montenegro"
+    ],
+    "notes": "R-256: First League of Serbia and Montenegro 2004-05 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Partizan 30 25-5-0 81-20 80 pts [(C)]; 2 Red Star Belgrade 30 23-5-2 66-18 74 pts; 3 Zeta 30 18-5-7 52-30 59 pts; 4 OFK Beograd 30 16-2-12 51-36 50 pts; 5 Zemun 30 12-7-11 31-34 43 pts; 6 Budućnost Podgorica 30 12-5-13 37-37 41 pts; 7 Hajduk Kula 30 10-9-11 34-37 39 pts; 8 Vojvodina 30 10-8-12 31-37 38 pts; 9 Železnik 30 11-5-14 38-45 38 pts; 10 Smederevo 30 9-10-11 28-36 37 pts; 11 Obilić 30 10-6-14 35-47 36 pts; 12 Radnički Beograd 30 10-5-15 33-38 35 pts [[a](R)]; 13 Borac Čačak 30 9-7-14 34-44 34 pts [[a]]; 14 Čukarički 30 8-8-14 32-41 32 pts [(R)]; 15 Sutjeska 30 5-7-18 21-48 22 pts [(R)]; 16 Hajduk Beograd 30 2-6-22 20-76 12 pts [[b](R)]. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA): no defects. Champions Partizan (19th domestic title); top scorer Marko Pantelić (Red Star) 21 goals; relegated: Radnički Beograd, Čukarički, Sutjeska, Hajduk Beograd (per the infobox). Footnotes as printed: [a] \"Radnički Beograd had withdrawn from the competition due to financial problems\" (Borac Čačak spared from relegation); [b] Hajduk Beograd relegated to the Serbian League due to financial problems. Season dates not printed. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  },
+  {
+    "id": "press-20060630-serbia-first-league-of-serbia-and-montenegro-2005-06-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-06-30",
+    "effective": "2006-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060630-serbia-first-league-of-serbia-and-montenegro-2005-06-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_First_League_of_Serbia_and_Montenegro"
+    ],
+    "notes": "R-256: First League of Serbia and Montenegro 2005-06 final table (pos club P W-D-L GF-GA pts [flag as printed]; flags are not an inferred deduction): 1 Red Star Belgrade 30 25-3-2 73-23 78 pts [(C)]; 2 Partizan 30 22-5-3 53-17 71 pts [[a]]; 3 Voždovac 30 15-6-9 52-38 51 pts; 4 Hajduk Kula 30 13-11-6 41-26 50 pts [[a]]; 5 Zeta 30 14-5-11 42-36 47 pts; 6 OFK Beograd 30 13-5-12 35-29 44 pts [[a]]; 7 Borac Čačak 30 12-8-10 32-27 44 pts; 8 Budućnost Banatski Dvor 30 13-5-12 34-31 44 pts; 9 Vojvodina 30 11-10-9 28-27 43 pts; 10 Zemun 30 11-8-11 34-39 41 pts; 11 Smederevo 30 11-6-13 30-37 39 pts; 12 Javor Ivanjica 30 8-8-14 22-35 32 pts [(R)]; 13 Rad 30 9-4-17 27-35 31 pts [(R)]; 14 Budućnost Podgorica 30 6-10-14 24-43 25 pts [[b]]; 15 Obilić 30 3-6-21 23-53 15 pts [(R)]; 16 Jedinstvo Bijelo Polje 30 3-2-25 18-72 11 pts. Table checked in code (P = W+D+L, pts = 3W+D, points in order, wins = losses, GF = GA); defects left as printed: Budućnost Podgorica 25 points vs 28 from 3W+D. Champions Red Star Belgrade (25th domestic title); top scorer Srđan Radonjić (Partizan) 20 goals; relegated: Javor Ivanjica, Rad, Obilić. Footnotes as printed: [a] OFK Beograd qualified for the 2006-07 UEFA Cup as 2005-06 Serbia and Montenegro Cup runners-up; [b] Budućnost Podgorica \"were deducted 3 points due to leaving the pitch in protest\" 11 minutes before full time in their March 2006 match v FK Zeta (the row is printed 25 points = 28 less 3). Season dates not printed. Jedinstvo Bijelo Polje is printed without a relegation flag. The page prints no last-match date, so the event date is a year-certainty placeholder. Source: the page named in sources, read through the fetch tool (a small model summarised it), so figures are unverified."
+  }
+]
