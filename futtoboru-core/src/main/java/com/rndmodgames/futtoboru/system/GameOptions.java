@@ -61,6 +61,34 @@ public final class GameOptions {
     }
 
     public static final FiguresMode DEFAULT_FIGURES_MODE = FiguresMode.WORDS_STARS;
+
+    /**
+     * CRAM-MONEY: how sums of money are written. Display only: every amount stays a decimal {@code BigDecimal}
+     * inside; the period default is pounds, shillings and pence (12d = 1s, 20s = 1 pound).
+     */
+    public enum MoneyFormat {
+        SD, DECIMAL;
+
+        /** {@code money_format_sd}, {@code money_format_decimal} */
+        public String labelKey() {
+            return "money_format_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved format; the default when null or unknown */
+        public static MoneyFormat parse(String saved) {
+            if (saved != null) {
+                for (MoneyFormat format : values()) {
+                    if (format.name().equalsIgnoreCase(saved.trim())) {
+                        return format;
+                    }
+                }
+            }
+            return DEFAULT_MONEY_FORMAT;
+        }
+    }
+
+    public static final MoneyFormat DEFAULT_MONEY_FORMAT = MoneyFormat.SD;
+    private static volatile MoneyFormat moneyFormat = DEFAULT_MONEY_FORMAT;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
@@ -217,6 +245,15 @@ public final class GameOptions {
         labelMode = mode == null ? LabelPass.Mode.BALL : mode;
     }
 
+    public static MoneyFormat moneyFormat() {
+        return moneyFormat;
+    }
+
+    /** null keeps the default */
+    public static void setMoneyFormat(MoneyFormat format) {
+        moneyFormat = format == null ? DEFAULT_MONEY_FORMAT : format;
+    }
+
     public static FiguresMode figuresMode() {
         return figuresMode;
     }
@@ -321,6 +358,7 @@ public final class GameOptions {
             return;
         }
         figuresMode = preferences.getFiguresMode();
+        moneyFormat = preferences.getMoneyFormat();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
@@ -334,6 +372,7 @@ public final class GameOptions {
     /** tests */
     public static void reset() {
         figuresMode = DEFAULT_FIGURES_MODE;
+        moneyFormat = DEFAULT_MONEY_FORMAT;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;

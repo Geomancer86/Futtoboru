@@ -61,6 +61,8 @@ public class PreferencesManager {
 	public static final String GAME_SHOW_FIGURES_PREF = "game.show_figures";
 	/** CRAM-FIGURES: WORDS / WORDS_STARS / FIGURES; supersedes the on/off above */
 	public static final String GAME_FIGURES_MODE_PREF = "game.figures_mode";
+	/** CRAM-MONEY: how money is written (SD or DECIMAL); a preference, not a save field */
+	public static final String GAME_MONEY_FORMAT_PREF = "game.money_format";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -339,6 +341,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setFiguresMode(mode);
 		updateUserPreference(GAME_FIGURES_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.figuresMode().name());
+	}
+
+	/** CRAM-MONEY: the money format; pounds, shillings and pence by default */
+	public com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat getMoneyFormat() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.parse(prefs.getString(GAME_MONEY_FORMAT_PREF, null));
+	}
+
+	/** CRAM-MONEY: saves the money format and applies it at once */
+	public void updateMoneyFormat(com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat format) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setMoneyFormat(format);
+		updateUserPreference(GAME_MONEY_FORMAT_PREF, com.rndmodgames.futtoboru.system.GameOptions.moneyFormat().name());
 	}
 
 	/** DESK-01d (kept): true in the figures mode */

@@ -98,6 +98,8 @@ public class SettingsScreen implements Screen {
     static final String MATCH_ENGINE = "match_engine";
     /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
     static final String SHOW_FIGURES = "show_figures";
+    /** CRAM-MONEY: pounds, shillings and pence or decimal */
+    static final String MONEY_FORMAT = "money_format";
     static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
@@ -243,6 +245,7 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
                 GameOptions.figuresMode().name());
+        model.add(TAB_GAMEPLAY, MONEY_FORMAT, GameOptions.DEFAULT_MONEY_FORMAT.name(), GameOptions.moneyFormat().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -440,6 +443,16 @@ public class SettingsScreen implements Screen {
                 GameOptions.FiguresMode.parse(model.get(SHOW_FIGURES)).ordinal(),
                 i -> change(SHOW_FIGURES, figureModes[i].name()));
         row(pane, SHOW_FIGURES, text("settings_show_figures"), figures, text("settings_show_figures_help"));
+
+        // CRAM-MONEY: how sums are written (display only; the books keep decimals)
+        GameOptions.MoneyFormat[] moneyFormats = GameOptions.MoneyFormat.values();
+        String[] moneyLabels = new String[moneyFormats.length];
+        for (int i = 0; i < moneyFormats.length; i++) {
+            moneyLabels[i] = text(moneyFormats[i].labelKey());
+        }
+        ShellChoice money = skin.segmented(moneyLabels, GameOptions.MoneyFormat.parse(model.get(MONEY_FORMAT)).ordinal(),
+                i -> change(MONEY_FORMAT, moneyFormats[i].name()));
+        row(pane, MONEY_FORMAT, text("settings_money_format"), money, text("settings_money_format_help"));
 
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
@@ -780,6 +793,9 @@ public class SettingsScreen implements Screen {
             break;
         case SHOW_FIGURES:
             game.preferences.updateFiguresMode(GameOptions.FiguresMode.parse(value));
+            break;
+        case MONEY_FORMAT:
+            game.preferences.updateMoneyFormat(GameOptions.MoneyFormat.parse(value));
             break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
