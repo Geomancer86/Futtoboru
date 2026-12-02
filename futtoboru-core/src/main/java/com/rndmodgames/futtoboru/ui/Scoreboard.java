@@ -8,6 +8,7 @@ import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.match.ecs.view.KitColours;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -33,10 +34,17 @@ public final class Scoreboard extends VisTable {
      * @param awayKit the away shirt colour, null when unknown
      */
     public Scoreboard(String homeName, Color homeKit, String awayName, Color awayKit) {
+        this(homeName, homeKit, awayName, awayKit, UiTheme.size("scoreboard.name.w"));
+    }
+
+    /**
+     * MD-01f: a strip whose names take {@code nameW} each ({@link #nameWidthFor}), for a card narrower than the watch
+     * screen's strip (the minute ticker, the result screen).
+     */
+    public Scoreboard(String homeName, Color homeKit, String awayName, Color awayKit, float nameW) {
         setBackground(tinted(PAPER));
         pad(UiTheme.space("xs"), UiTheme.space("sm"), UiTheme.space("xs"), UiTheme.space("sm"));
         setTouchable(Touchable.disabled);
-        float nameW = UiTheme.size("scoreboard.name.w");
         float chip = UiTheme.size("scoreboard.chip");
         add(name(homeName, Align.right)).width(nameW).right();
         add(chip(homeKit)).size(chip).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
@@ -63,6 +71,39 @@ public final class Scoreboard extends VisTable {
     public static float preferredWidth() {
         return 2 * UiTheme.size("scoreboard.name.w") + 2 * UiTheme.size("scoreboard.chip")
                 + UiTheme.size("scoreboard.centre.w") + 4 * UiTheme.space("xs") + 2 * UiTheme.space("sm");
+    }
+
+    /** MD-01f: the strip's width with names of {@code nameW} each */
+    public static float preferredWidth(float nameW) {
+        return preferredWidth() - 2 * UiTheme.size("scoreboard.name.w") + 2 * nameW;
+    }
+
+    /**
+     * MD-01f: the name width that makes the strip fit {@code width}: the theme's when it already fits, never below a
+     * quarter of it.
+     */
+    public static float nameWidthFor(float width) {
+        float full = UiTheme.size("scoreboard.name.w");
+        float fit = (width - (preferredWidth() - 2 * full)) / 2f;
+        return Math.max(full / 4f, Math.min(full, fit));
+    }
+
+    /**
+     * MD-01f: both chips told apart. When the two colours are still too close after the kit-clash rule (two clubs in
+     * like shirts, or two with no kit sheet and so both the neutral grey), the visitors' chip takes the neutral change
+     * colour farther from the home chip ({@link KitColours#neutral}; the threshold {@link KitColours#CLASH_DISTANCE}
+     * is a placeholder). Copies, never the cached colours.
+     *
+     * @return {home, away}
+     */
+    public static Color[] distinctChips(Color home, Color away) {
+        Color h = chipColour(home);
+        Color a = chipColour(away);
+        int homeRgb = Color.rgb888(h);
+        if (KitColours.distance(homeRgb, Color.rgb888(a)) < KitColours.CLASH_DISTANCE) {
+            a = chipColour(KitColours.neutral(homeRgb));
+        }
+        return new Color[] { h, a };
     }
 
     /** "2 - 1" */

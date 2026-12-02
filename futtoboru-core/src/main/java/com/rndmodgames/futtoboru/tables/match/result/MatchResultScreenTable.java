@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
 import com.rndmodgames.futtoboru.engine.report.MatchReport;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.engine.report.MatchWhy;
 import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
@@ -27,6 +29,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.ui.GroundArt;
+import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -71,10 +74,15 @@ public class MatchResultScreenTable extends VisTable {
 
     /** When a build shows the ticker (PT1-11: it survives the re-parent into the content scroll pane). */
     private final TickerFlow tickerFlow = new TickerFlow();
-    private VisLabel tickerScore;
-    private VisLabel tickerMinute;
+    /** MD-01f: the scoreboard strip over the ticker */
+    private Scoreboard tickerBoard;
     private VisTable tickerLines;
     private int tickerLinesShown;
+    /** MD-01g: the reporter's and the crowd's lines of the match on the ticker */
+    private List<MatchVoices.Line> tickerVoices = List.of();
+    private Color[] tickerChips;
+    /** MD-01g: the newest lines the ticker keeps on screen (older ones roll off the top) */
+    static final int TICKER_LINES = 12;
 
     /** CMP-01: the next build (the match just played) starts with the minute ticker. */
     public void playTickerNext() {
@@ -101,29 +109,44 @@ public class MatchResultScreenTable extends VisTable {
         return out;
     }
 
-    private void buildTicker(Club homeClub, Club awayClub) {
-        float column = CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+    /** the width of the result and ticker cards */
+    static float cardWidth() {
+        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+    }
+
+    /** the room inside a card (its padding off) */
+    static float cardInner() {
+        return cardWidth() - 2 * UiTheme.space("md");
+    }
+
+    /** MD-01f: the strip of a match, chips after the clash rule and told apart, names fitted to the card */
+    private static Scoreboard scoreboard(Club homeClub, Club awayClub, Color[] chips) {
+        return new Scoreboard(homeClub.getName(), chips[0], awayClub.getName(), chips[1],
+                Scoreboard.nameWidthFor(cardInner()));
+    }
+
+    /** MD-01f: both chips of a match: the kit-clash rule of the pitch, then never two alike */
+    static Color[] chips(Club homeClub, Club awayClub, Match match) {
+        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        Color[] kits = MatchPreviewScreenTable.kitColours(homeClub, awayClub, day);
+        return Scoreboard.distinctChips(kits[0], kits[1]);
+    }
+
+    private void buildTicker(Club homeClub, Club awayClub, Match match) {
         VisTable card = new VisTable();
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("md"));
-        VisTable scoreTable = new VisTable();
-        VisLabel homeLabel = CompetitionUi.title(homeClub.getName());
-        homeLabel.setAlignment(Align.right);
-        homeLabel.setEllipsis(true);
-        scoreTable.add(homeLabel).width(UiTheme.size("col.club")).right();
-        tickerScore = new VisLabel("", Align.center);
-        tickerScore.setFontScale(UiTheme.fontScale("display"));
-        scoreTable.add(tickerScore).width(UiTheme.size("col.long")).center();
-        VisLabel awayLabel = CompetitionUi.title(awayClub.getName());
-        awayLabel.setEllipsis(true);
-        scoreTable.add(awayLabel).width(UiTheme.size("col.club")).left();
-        card.add(scoreTable).center().row();
-        tickerMinute = new VisLabel("");
-        tickerMinute.setColor(UiTheme.color("text.heading"));
-        card.add(tickerMinute).center().padTop(UiTheme.space("xs")).row();
-        tickerLines = new VisTable(true);
-        tickerLinesShown = 0;
-        card.add(tickerLines).center().padTop(UiTheme.space("sm")).row();
+        tickerChips = chips(homeClub, awayClub, match);
+        tickerBoard = scoreboard(homeClub, awayClub, tickerChips);
+        tickerBoard.setName("ticker-scoreboard");
+        card.add(tickerBoard).center().row();
+        // MD-01g: the reporter and the crowd, from what the instant result knows (no new draw)
+        tickerVoices = MatchVoices.lines(MatchVoices.inputOf(game.getSession().getGame(), match,
+                Futtoboru.randomOf(game)));
+        tickerLines = new VisTable();
+        tickerLines.setName("ticker-lines");
+        tickerLinesShown = -1;
+        card.add(tickerLines).growX().padTop(UiTheme.space("sm")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
@@ -133,29 +156,86 @@ public class MatchResultScreenTable extends VisTable {
         });
         card.add(skip).center().padTop(UiTheme.space("md")).row();
         this.row().padTop(UiTheme.space("md"));
-        this.add(card).width(column).row();
+        this.add(card).width(cardWidth()).row();
         refreshTicker();
+    }
+
+    /** MD-01f: the strip's clock line: the half and minute, "Half time" at the interval, "Full time" at the end */
+    static String clockLine(int minute, int length) {
+        if (minute >= length) {
+            return Scoreboard.clockText(minute, true, true);
+        }
+        if (minute == MinuteTicker.HALF) {
+            return LanguageModLoader.getValue("ticker_half_time");
+        }
+        return Scoreboard.clockText(minute, minute > MinuteTicker.HALF, false);
+    }
+
+    /** MD-01g: how many of the lines the ticker has reached by {@code minute} */
+    static int linesBy(List<MatchVoices.Line> lines, int minute) {
+        int n = 0;
+        while (n < lines.size() && lines.get(n).minute() <= minute) {
+            n++;
+        }
+        return n;
     }
 
     private void refreshTicker() {
         MinuteTicker ticker = tickerFlow.ticker();
-        if (ticker == null || tickerScore == null) {
+        if (ticker == null || tickerBoard == null) {
             return;
         }
-        tickerScore.setText(ticker.homeScore() + " - " + ticker.awayScore());
         int minute = ticker.minute();
-        tickerMinute.setText(minute >= ticker.length() ? LanguageModLoader.getValue("ticker_full_time")
-                : minute == MinuteTicker.HALF ? LanguageModLoader.getValue("ticker_half_time")
-                : LanguageModLoader.format("ticker_minute", minute));
-        List<MinuteTicker.Goal> shown = ticker.shown();
-        for (int i = tickerLinesShown; i < shown.size(); i++) {
-            MinuteTicker.Goal g = shown.get(i);
-            String scorer = g.scorer() != null ? g.scorer() : LanguageModLoader.getValue("match_scorer_unknown");
-            String minuteText = LanguageModLoader.format("match_goal_minute", g.minute());
-            tickerLines.add(new VisLabel(g.home() ? scorer + "  " + minuteText : "")).width(UiTheme.size("col.club")).right();
-            tickerLines.add(new VisLabel(g.home() ? "" : minuteText + "  " + scorer)).width(UiTheme.size("col.club")).left().row();
+        tickerBoard.set(ticker.homeScore(), ticker.awayScore(), clockLine(minute, ticker.length()));
+        int reached = linesBy(tickerVoices, minute);
+        if (reached == tickerLinesShown) {
+            return;
         }
-        tickerLinesShown = shown.size();
+        tickerLines.clear();
+        float minuteW = UiTheme.size("col.short");
+        float chip = UiTheme.size("scoreboard.chip");
+        float voiceW = UiTheme.size("col.number");
+        float gap = UiTheme.space("xs");
+        float textW = Math.max(minuteW, cardInner() - minuteW - chip - voiceW - 3 * gap);
+        for (int i = Math.max(0, reached - TICKER_LINES); i < reached; i++) {
+            MatchVoices.Line line = tickerVoices.get(i);
+            VisTable row = new VisTable();
+            row.setName("voice-line");
+            row.add(CompetitionUi.dim(LanguageModLoader.format("ticker_minute", line.minute()))).width(minuteW)
+                    .left().top();
+            if (line.side() == MatchVoices.Side.NONE || tickerChips == null) {
+                row.add().size(chip).padLeft(gap);
+            } else {
+                row.add(swatch(tickerChips[line.side() == MatchVoices.Side.HOME ? 0 : 1])).size(chip).padLeft(gap)
+                        .top();
+            }
+            VisLabel voice = CompetitionUi.dim(LanguageModLoader.getValue(line.voice().labelKey));
+            voice.setEllipsis(true);
+            row.add(voice).width(voiceW).padLeft(gap).left().top();
+            VisLabel text = new VisLabel(line.text());
+            text.setWrap(true);
+            if (line.voice() == MatchVoices.Voice.REPORTER && line.side() != MatchVoices.Side.NONE) {
+                text.setColor(UiTheme.color("text.heading")); // a goal stands out
+            }
+            row.add(text).width(textW).padLeft(gap).left().top();
+            tickerLines.add(row).left().padTop(UiTheme.space("xxs")).row();
+        }
+        tickerLinesShown = reached;
+    }
+
+    /** MD-01g: the lines on the ticker now (tests) */
+    List<MatchVoices.Line> tickerLinesNow() {
+        MinuteTicker ticker = tickerFlow.ticker();
+        if (ticker == null) {
+            return List.of();
+        }
+        int reached = linesBy(tickerVoices, ticker.minute());
+        return tickerVoices.subList(Math.max(0, reached - TICKER_LINES), reached);
+    }
+
+    /** MD-01g: lets the running ticker's clock move on (tests) */
+    void advanceTicker(float seconds) {
+        act(seconds);
     }
 
     @Override
@@ -221,7 +301,7 @@ public class MatchResultScreenTable extends VisTable {
         // PT1-11: the ticker no longer ends when the screen is re-parented (the content scroll pane wraps it right
         // after this build, which took the stage away and dropped the ticker: Skip and Space found nothing to skip)
         if (tickerFlow.build(() -> report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null)) {
-            buildTicker(homeClub, awayClub);
+            buildTicker(homeClub, awayClub, match);
             return;
         }
 
@@ -233,29 +313,17 @@ public class MatchResultScreenTable extends VisTable {
 
         // U-20 lane C: a header card: both clubs (kit swatch, name) either side of the score in the display role,
         // the result line and the date under it
-        float column = CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+        float column = cardWidth();
         int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
         int awayGoals = match.getAwayGoals() != null ? match.getAwayGoals() : 0;
-        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         VisTable card = new VisTable();
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("md"));
-        VisTable scoreTable = new VisTable();
-        // MD-02b: both chips after the kit-clash rule, as the pitch drew them
-        com.badlogic.gdx.graphics.Color[] chips = MatchPreviewScreenTable.kitColours(homeClub, awayClub, day);
-        VisLabel homeLabel = CompetitionUi.title(homeClub.getName());
-        homeLabel.setAlignment(Align.right);
-        homeLabel.setEllipsis(true);
-        scoreTable.add(homeLabel).width(UiTheme.size("col.club")).right();
-        scoreTable.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
-        VisLabel scoreLabel = new VisLabel(homeGoals + " - " + awayGoals, Align.center);
-        scoreLabel.setFontScale(UiTheme.fontScale("display"));
-        scoreTable.add(scoreLabel).width(UiTheme.size("col.long")).center();
-        scoreTable.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
-        VisLabel awayLabel = CompetitionUi.title(awayClub.getName());
-        awayLabel.setEllipsis(true);
-        scoreTable.add(awayLabel).width(UiTheme.size("col.club")).left();
-        card.add(scoreTable).center().row();
+        // MD-01f: the scoreboard strip at full time, both chips after the kit-clash rule (MD-02b) and told apart
+        Scoreboard board = scoreboard(homeClub, awayClub, chips(homeClub, awayClub, match));
+        board.setName("result-scoreboard");
+        board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
+        card.add(board).center().row();
 
         // Result
         String result;
